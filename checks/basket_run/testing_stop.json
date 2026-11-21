@@ -1,0 +1,7 @@
+{
+  "UTC": "2026-10-21T22:28:17.471882+00:00",
+  "reason": "Confirmed sizing precision defect in read-only full-volume SL-risk audit; user instruction requires stop, no source fixes.",
+  "native_button": "Start",
+  "collector_stopped": true,
+  "source_changed": false
+}

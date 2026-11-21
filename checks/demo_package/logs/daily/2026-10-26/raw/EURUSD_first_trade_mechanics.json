@@ -1,0 +1,70 @@
+{
+  "position_id": 1374381188,
+  "entry": 1.12105,
+  "original_SL": 1.1219999999999999,
+  "original_TP": 1.119,
+  "lots": 0.04,
+  "budget_logged": 4.9702,
+  "native_SL_loss_logged": 4.0,
+  "intended_quote_logged": 1.121,
+  "expected_TP_from_quote": 1.1190000000000002,
+  "entry_commission": 0.0,
+  "entry_fee": 0.0,
+  "original_R_price_units": 0.0009499999999997844,
+  "BE_Ask_threshold": 1.1201000000000003,
+  "ticks_returned": 3026,
+  "first_qualifying_tick": {
+    "broker_label": "2026-10-26T12:22:45+00:00",
+    "time_msc": 1793017365642,
+    "bid": 1.12002,
+    "ask": 1.1201
+  },
+  "BE_log_Lagos": "2026-10-26 11:22:49.520",
+  "BE_log_broker_equivalent": "2026-10-26 12:22:49.520",
+  "current_positions": [
+    {
+      "ticket": 1374381188,
+      "time": 1793014506,
+      "time_msc": 1793014506788,
+      "time_update": 1793014506,
+      "time_update_msc": 1793014506788,
+      "type": 1,
+      "magic": 26021201,
+      "identifier": 1374381188,
+      "reason": 3,
+      "volume": 0.04,
+      "price_open": 1.12105,
+      "sl": 1.12105,
+      "tp": 1.119,
+      "price_current": 1.11975,
+      "swap": 0.0,
+      "profit": 5.2,
+      "symbol": "EURUSD",
+      "comment": "ORB|0|20261026",
+      "external_id": ""
+    }
+  ],
+  "deals_asof": [
+    {
+      "ticket": 1183965303,
+      "order": 1374381188,
+      "time": 1793014506,
+      "time_msc": 1793014506788,
+      "type": 1,
+      "entry": 0,
+      "magic": 26021201,
+      "position_id": 1374381188,
+      "reason": 3,
+      "volume": 0.04,
+      "price": 1.12105,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": 0.0,
+      "fee": 0.0,
+      "symbol": "EURUSD",
+      "comment": "ORB|0|20261026",
+      "external_id": ""
+    }
+  ],
+  "clock_basis": "Native MT5 broker wall labels encoded as UTC epochs, corroborated by DIAG explicit broker_time vs Lagos Experts clock"
+}

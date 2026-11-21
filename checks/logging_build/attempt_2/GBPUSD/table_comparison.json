@@ -1,0 +1,18 @@
+{
+  "Orders": {
+    "rows_old": 98,
+    "rows_new": 98,
+    "all_fields_identical": true,
+    "differences": [],
+    "old_sha256": "c81ad7a51e0229399010e8711203bee9eed7940227712f5fe51980da29c0309a",
+    "new_sha256": "c81ad7a51e0229399010e8711203bee9eed7940227712f5fe51980da29c0309a"
+  },
+  "Deals": {
+    "rows_old": 99,
+    "rows_new": 99,
+    "all_fields_identical": true,
+    "differences": [],
+    "old_sha256": "53cddde9e4a176abe3a32ba8b8ad85692cc8dc406a6cb582d139a3d9daf96f98",
+    "new_sha256": "53cddde9e4a176abe3a32ba8b8ad85692cc8dc406a6cb582d139a3d9daf96f98"
+  }
+}

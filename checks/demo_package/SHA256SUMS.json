@@ -1,0 +1,882 @@
+{
+  "activation_2026-10-24/account_after.json": {
+    "sha256": "df0d3668cbaaa5b7ab01205832df291179f69997236bc5e3e57c9d99f1deb6c2",
+    "bytes": 397
+  },
+  "activation_2026-10-24/attach_ui.py": {
+    "sha256": "2cd71affeba43ec8fdc2b9fd74d238293a28b841c6a24f9620795f3616947af7",
+    "bytes": 5109
+  },
+  "activation_2026-10-24/audit_dialog.png": {
+    "sha256": "9bf7f9d5c1835d6b36dc83c404b917c184feba3c93dfcd8127cd994dc8adb5ee",
+    "bytes": 118844
+  },
+  "activation_2026-10-24/before.png": {
+    "sha256": "d1a5c76cb6dc7e2ef29ba15372292eb9dcb5c4f5ca0de57b44ff6ee0e0f8aac7",
+    "bytes": 149916
+  },
+  "activation_2026-10-24/charts.png": {
+    "sha256": "81ab488f707edfac8e5108eba63cf57bb8f52f6ae00cc4757acb4782097cb3ec",
+    "bytes": 99613
+  },
+  "activation_2026-10-24/charts_after.csv": {
+    "sha256": "7e6858af34c5d00e6533438e581aff4a4c379bd1be0a6cc9de2ab515222bfd1c",
+    "bytes": 1167
+  },
+  "activation_2026-10-24/charts_before.csv": {
+    "sha256": "3cb5a1d6ed419c0bbc51e246b43244befe01599aad59355216a858fef50cad38",
+    "bytes": 995
+  },
+  "activation_2026-10-24/charts_prepared.csv": {
+    "sha256": "b80dd4b45585191fc3714bb248be50a1a6ff048fdfd3c56dc4bb8c050b06c4e6",
+    "bytes": 358
+  },
+  "activation_2026-10-24/commission_schedule.json": {
+    "sha256": "f348e5eff7df1c826b11969ed9762d7068054538cf644903f971fbce30176ccf",
+    "bytes": 617
+  },
+  "activation_2026-10-24/current_after_reload.png": {
+    "sha256": "ab92e14d3cad52b838856cfd75391680c3ac847231dc477f695befd18943ddc0",
+    "bytes": 163526
+  },
+  "activation_2026-10-24/equity_log_2026-10_snapshot.csv": {
+    "sha256": "0c49eb602affe258bb6459d6d545b3ea586ce0bd6f96a4c5ec30027ddeb5fa01",
+    "bytes": 3157
+  },
+  "activation_2026-10-24/EURUSD_active.png": {
+    "sha256": "a78f7d1accc7f73cfb04486a1b7c534def3dc7c85fea0c520b67798c466b161c",
+    "bytes": 133759
+  },
+  "activation_2026-10-24/EURUSD_allow_algo.png": {
+    "sha256": "3e2af4522f6b3f57664d8f940c93ef8c15043ffed1eca4171a5290065984957c",
+    "bytes": 134381
+  },
+  "activation_2026-10-24/EURUSD_input_verification.json": {
+    "sha256": "2d569671d7f79b70a19f4520e91ca134559c85128e53bf9f441aac39ddb9728d",
+    "bytes": 344
+  },
+  "activation_2026-10-24/EURUSD_inputs_before_OK.png": {
+    "sha256": "f62e906d9cd67f84ebb426cdb2040ac569a53b00765770e7e8868aa6b1cf49a4",
+    "bytes": 143839
+  },
+  "activation_2026-10-24/eurusd_loaded_before_ok.set": {
+    "sha256": "217e5ef3147a625287d59468f3868d839512a603e3007f4b1616e356ef7a20c3",
+    "bytes": 3438
+  },
+  "activation_2026-10-24/Experts_20261024.log": {
+    "sha256": "d5ded48731bf05d9a9d63906fdcb77968b98090d398b4e6de917d23df05c0c21",
+    "bytes": 5496
+  },
+  "activation_2026-10-24/experts_after_EURUSD.txt": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "activation_2026-10-24/GBPUSD_allow_algo.png": {
+    "sha256": "d4970a2b77400c32a220aad4301e14634e4a61590afc8528dc53f5430fe45ff5",
+    "bytes": 232181
+  },
+  "activation_2026-10-24/GBPUSD_input_verification.json": {
+    "sha256": "acbabedc520a49c92e7058945fa38341e11b114f6bc51073aaedf394ab4f79c1",
+    "bytes": 344
+  },
+  "activation_2026-10-24/GBPUSD_inputs_before_OK.png": {
+    "sha256": "575582ca0f33759058c71f596203cb1ac01cbe5c8403da46810789e5867f743e",
+    "bytes": 242510
+  },
+  "activation_2026-10-24/gbpusd_loaded_before_ok.set": {
+    "sha256": "132a2d1ffcc99929fa6bb74a04845ca3ecf4f67643fab41b47c0eb215b15373d",
+    "bytes": 3438
+  },
+  "activation_2026-10-24/initialization_lines.txt": {
+    "sha256": "0c20ed7a3fc7ea43d9ee97a4617b3ea0421bc5343f12bf2e6bf383de13b665f8",
+    "bytes": 2175
+  },
+  "activation_2026-10-24/logger_reload_prompt.png": {
+    "sha256": "e17d35854dd875bfbfcfcffa93150531545b80e87623f5e38a6a1df1e39e83f7",
+    "bytes": 172034
+  },
+  "activation_2026-10-24/logger_runtime.json": {
+    "sha256": "bc3e7caabb878d44a9c6b32de98d9cc5b10cb2621462baad2739981e3dee1e46",
+    "bytes": 598
+  },
+  "activation_2026-10-24/nav.png": {
+    "sha256": "0fc15639b8532dab23378760035167dbed82c5ed3e77bd6158196f33dda95aa8",
+    "bytes": 94820
+  },
+  "activation_2026-10-24/ORB_Activation_Audit.compile.log": {
+    "sha256": "1564ca7b2c19a2fec414d5b28355db7c5879e6c9453e0e8d60d4245df486dfb1",
+    "bytes": 3164
+  },
+  "activation_2026-10-24/ORB_Activation_Audit.ex5": {
+    "sha256": "613ad6887cbc52cace6a9290a13730b81873ac7e0423ffd91a1b5b32168eb993",
+    "bytes": 9796
+  },
+  "activation_2026-10-24/ORB_Activation_Audit.mq5": {
+    "sha256": "f3d8231888baaf8e4bc5e80d3b9eb93cf0a24336e552d4b701f547c7476b0873",
+    "bytes": 1164
+  },
+  "activation_2026-10-24/ORB_Activation_Prepare.compile.log": {
+    "sha256": "498cd7d0c5395028e8853ab3a4d4558d76c0303ab60bde0c3f13cff268b98674",
+    "bytes": 3174
+  },
+  "activation_2026-10-24/ORB_Activation_Prepare.ex5": {
+    "sha256": "72216db1a0e88f25798108bb1daad9f4e07994603506865c74a7905e33fc5221",
+    "bytes": 11184
+  },
+  "activation_2026-10-24/ORB_Activation_Prepare.mq5": {
+    "sha256": "48ea892dc6cb4e1a1ab67363966509726ddca74ac576d45f0f92d23cb598520b",
+    "bytes": 2057
+  },
+  "activation_2026-10-24/pending_dialog.png": {
+    "sha256": "3e5fc1cf2b9b7fe79ca6394c2399179018495e83e709229c39cdc27b8326a446",
+    "bytes": 351238
+  },
+  "activation_2026-10-24/portal_account_type.png": {
+    "sha256": "9300d8ae0125a9a0dcbde13bdd9957a1ac00b7f96563ef30868862fca3588a86",
+    "bytes": 27775
+  },
+  "activation_2026-10-24/prepare_dialog_2.png": {
+    "sha256": "5290ee817fd51b3f471ad4260d5166c295f3d812df7076e8076bef691ebb7a17",
+    "bytes": 127903
+  },
+  "activation_2026-10-24/prepare_state.png": {
+    "sha256": "00c9ca925c87f7628f0fb377e8a2deb245cd90940a9371b10e6452bbea02426e",
+    "bytes": 110296
+  },
+  "activation_2026-10-24/record_activation.py": {
+    "sha256": "22ba03e6dc50be1a7d0acb79bca5565b45d22c87f812c10cd04e0fb2899a39c8",
+    "bytes": 13485
+  },
+  "activation_2026-10-24/refresh_menu.png": {
+    "sha256": "3b67d51bbeadafb0018cc072a0b766dee837563197dfda43895aeb892b9d09fb",
+    "bytes": 105079
+  },
+  "activation_2026-10-24/scripts_refresh.png": {
+    "sha256": "7dbff5a3a7e22fe2f618e2a12bad3cbe70c9d96180f804410e0f1824ece7733e",
+    "bytes": 116226
+  },
+  "activation_2026-10-24/USDJPY_allow_algo.png": {
+    "sha256": "5d9c2f2c96f30b46dcd8cade646c7ee32a6db8dd328f3c4ba985bf69cc55c8b1",
+    "bytes": 238396
+  },
+  "activation_2026-10-24/USDJPY_input_verification.json": {
+    "sha256": "b44f6a2438c8bcc7c649baa6acbb4856b3160e5b337a78a9c44692b665192502",
+    "bytes": 344
+  },
+  "activation_2026-10-24/USDJPY_inputs_before_OK.png": {
+    "sha256": "da49eb5d5be61c93a3010852b5fb66ad52c1a6ba650701149f6fbf5f82946954",
+    "bytes": 242302
+  },
+  "activation_2026-10-24/usdjpy_loaded_before_ok.set": {
+    "sha256": "d6c36639f11d591febf4846b40be406df8b42ec54d23332f7eb4faa01423720b",
+    "bytes": 3438
+  },
+  "activation_2026-10-24/WEEKEND_SETUP.md": {
+    "sha256": "bac0584b0693ecda8693336ce3c9c26f4dddd463956baf822aef882caf528799",
+    "bytes": 4282
+  },
+  "AMENDMENTS.md": {
+    "sha256": "87063cfee72f96083c9f2ad91e5c0a887cb4a3e84502d1a9cbf4e3653b04f255",
+    "bytes": 2798
+  },
+  "baseline/EURUSD/basket_EURUSD.set": {
+    "sha256": "0120edb8aebff7a4ed6b96b1d431d110cc1317b0f598ee72e1ab50e66d775e52",
+    "bytes": 2848
+  },
+  "baseline/EURUSD/deals.csv": {
+    "sha256": "85cac7d89efeb19284ded1432f7fc18210d453efb9b680f0b01aeea9078e56a1",
+    "bytes": 8757
+  },
+  "baseline/EURUSD/EA_Journal.txt": {
+    "sha256": "d83e8530faf037e110d9a170508be49be8fec72ac3b8c8b9ddd6febf78380646",
+    "bytes": 312094
+  },
+  "baseline/EURUSD/orders.csv": {
+    "sha256": "31692af2fa023f2686d8a7154bf8db492f587a8202b75faa77bfcd092fceb4e8",
+    "bytes": 9880
+  },
+  "baseline/EURUSD/verification.json": {
+    "sha256": "a16e827c9f1e6b5d573c8d39e2a36b729b7ff7d0f5825943d465af6180e60916",
+    "bytes": 1532
+  },
+  "baseline/GBPUSD/basket_GBPUSD.set": {
+    "sha256": "52d4bc59c53379c5cc77b2d8c5a956a35d049fdeb2580aacf0d4abe7c5ea3765",
+    "bytes": 2848
+  },
+  "baseline/GBPUSD/deals.csv": {
+    "sha256": "53cddde9e4a176abe3a32ba8b8ad85692cc8dc406a6cb582d139a3d9daf96f98",
+    "bytes": 8990
+  },
+  "baseline/GBPUSD/EA_Journal.txt": {
+    "sha256": "277d7609199cd02d3d19b8ba6e9cd89b924b4a9aa0170a23e74c99c5150f59b7",
+    "bytes": 269453
+  },
+  "baseline/GBPUSD/orders.csv": {
+    "sha256": "c81ad7a51e0229399010e8711203bee9eed7940227712f5fe51980da29c0309a",
+    "bytes": 10298
+  },
+  "baseline/GBPUSD/verification.json": {
+    "sha256": "d558181c642da4d1f0058653a68d3be3bfcae7645d1ce7d8baab4a1b3b7465a4",
+    "bytes": 1595
+  },
+  "baseline/metadata.json": {
+    "sha256": "78017c93a04688884dc8238008c6cc41ccb7fe8ca721b6960765844a04f50cad",
+    "bytes": 7779
+  },
+  "baseline/trades.csv": {
+    "sha256": "ec62082826611e16728c65f8738e311ea4161ffe5efa4ecf2862789f6646ee10",
+    "bytes": 646491
+  },
+  "baseline/USDJPY/basket_USDJPY.set": {
+    "sha256": "05e7c0d2c5529a6fdbd7d06101dcf15df9b88c68c046e330791abecce6c1a198",
+    "bytes": 2848
+  },
+  "baseline/USDJPY/deals.csv": {
+    "sha256": "246ceaca42781a24a4357b57559792f7d2ed3980c08539a893a12d5c890582f4",
+    "bytes": 7690
+  },
+  "baseline/USDJPY/EA_Journal.txt": {
+    "sha256": "4bb37c7bbee0930f11eb23e8f01268cfebfb845732ab204a6e37df1fb8b25312",
+    "bytes": 335672
+  },
+  "baseline/USDJPY/orders.csv": {
+    "sha256": "9fd18376e196b5924bd16d814dd2ba7ae5cab2568c4b15ffa6d3652d87b0aa92",
+    "bytes": 8470
+  },
+  "baseline/USDJPY/verification.json": {
+    "sha256": "069e31244c11c74a126a9c044516d94062b5f11e28038bbade57777c03fb7a34",
+    "bytes": 1399
+  },
+  "build_after.json": {
+    "sha256": "0932a6085722c56afdeada93707ccac4f7f3062abd7c18f7579261f9ec9ce12e",
+    "bytes": 2961
+  },
+  "build_before.json": {
+    "sha256": "38e0843fa3d2ab22795de9aee67956ee4e03848a4af82a366f4cfa2081d1dd22",
+    "bytes": 2481
+  },
+  "build_manifest.json": {
+    "sha256": "4d810b5eabeddcdf4edd7f0a5d27d04d91de2e524ad46df68250552db08979ee",
+    "bytes": 7532
+  },
+  "COMPARE.md": {
+    "sha256": "c8a0d5a0c484ddfef0eda0c87fbf713d798c32a1b0847d427702ec37ecd2271e",
+    "bytes": 5473
+  },
+  "completion.json": {
+    "sha256": "0aab6726388b07340a4c0f5e55109757a5cc1eb5e799dc3dd7d0f53b33425178",
+    "bytes": 6285
+  },
+  "DAILY_EXPORT.md": {
+    "sha256": "0dbc70cb72954fdb2d7597b9bbc33f9d336881a3bf555bfcb6dbacb2bccc323e",
+    "bytes": 10278
+  },
+  "equity_logger/build_manifest.json": {
+    "sha256": "cc9f9bd0b820756b2beb22b3f0cb2f85f912100de174a2c4568518bf6496961e",
+    "bytes": 1373
+  },
+  "equity_logger/check_audit.py": {
+    "sha256": "2969b2a7959c7eb27d13d96c17c076993cb8711511babbb4ca153bd603d439d3",
+    "bytes": 3384
+  },
+  "equity_logger/Equity_Logger.compile.log": {
+    "sha256": "06d3149456e8a0a882e7984a7955c838155c3781c2b7c652df44bedc40594c88",
+    "bytes": 3106
+  },
+  "equity_logger/Equity_Logger.ex5": {
+    "sha256": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+    "bytes": 25588
+  },
+  "equity_logger/Equity_Logger.mq5": {
+    "sha256": "397c8b742e0e1ccc90274406402e0b5a76508627df29760feba0b92d4503fddf",
+    "bytes": 9080
+  },
+  "equity_logger/README.md": {
+    "sha256": "f6ecc51c47710ddc0aa2df0bac5e961d45e2e73ecd6a9d1b357b06fedbda3cd0",
+    "bytes": 5113
+  },
+  "equity_logger/source_audit.json": {
+    "sha256": "2a69cbe96b4bc6b9414aef2d9f0543fe0df455a41340716194eccca4be64d0a8",
+    "bytes": 1236
+  },
+  "evidence/build_manifest.json": {
+    "sha256": "9acd1fd8c1794a2b8156a4c988616523e0fbc3799986664a08ecf1268ecd5c7c",
+    "bytes": 4112
+  },
+  "evidence/completion.json": {
+    "sha256": "28a6050a349c74e03c3e93e011d46fc6d8530eddf11298042c95379e2318680c",
+    "bytes": 2183
+  },
+  "evidence/fixture_comparison.json": {
+    "sha256": "b7d768c2deac0b4f8fd04fdf4dd5d9b250b46082a676bb143141fb694998c80e",
+    "bytes": 3221
+  },
+  "evidence/fixture_log_lines.txt": {
+    "sha256": "71c16ab9b02881b0eba63dfb51ca3ed27876a976233d59873a87a5c5392c3c60",
+    "bytes": 3136
+  },
+  "evidence/harness_results.json": {
+    "sha256": "fb3c34abd662c72c8e3f48e514fa7028e0074f6153a32cf6fc193cd32330f5cc",
+    "bytes": 546
+  },
+  "evidence/NOT_VERIFIED.md": {
+    "sha256": "7c936b48cd69d337ac68e1bc37dba27dc74a8c78184f91be9c478335723a8b0f",
+    "bytes": 2665
+  },
+  "evidence/regression_results.json": {
+    "sha256": "2e1969fd6d166611e49faeeeecaef103a63c40de89d38b2ff61eb17a073fefc5",
+    "bytes": 4922
+  },
+  "evidence/static_diff_review.json": {
+    "sha256": "c495005ff3592f0508e5f5c871cac538fcc5d734ce36137787b06dbca130b8eb",
+    "bytes": 546
+  },
+  "LOGGING_AUDIT.md": {
+    "sha256": "dae800d9aabf31c137c74e0eb4586ee697d2fc8fc7f71b85cf4b6ed49c7bffe1",
+    "bytes": 5161
+  },
+  "logs/COMMISSION_CHECK.csv": {
+    "sha256": "01518467cb1c620323a0da0615466bf693758d23a2407955b2dca8b377470e38",
+    "bytes": 607
+  },
+  "logs/DAILY_MECHANICS_REVIEW.csv": {
+    "sha256": "57a4d2951e75db12d3946067e408f5b7c79e970e7d3087dd2b7cbefe376382e7",
+    "bytes": 106
+  },
+  "logs/EQUITY_OBSERVATIONS.csv": {
+    "sha256": "7e701da7cf56070a66911a73ba9a124ef72c7a4f4e788d3bab3f9249ea3ca5f5",
+    "bytes": 107
+  },
+  "logs/OFFICIAL_from_2026-11-02.csv": {
+    "sha256": "e71c047ee200fde4e8a693fa94f4ab1d7950bf4dedc6dd0bd56c1ac6381595e5",
+    "bytes": 107
+  },
+  "logs/PRE_START_2026-10-26_to_2026-11-01.csv": {
+    "sha256": "635a42882dcf4e10ec67cde340969e440cde1575690233cb1d1ca0ed5b6e6cff",
+    "bytes": 2843
+  },
+  "logs/PRE_START_DAY_ZERO_2026-10-24.csv": {
+    "sha256": "13a723cb55e65d3ece8142720fc8c3984678fab70f2ece1d61619a2c7cf99d69",
+    "bytes": 2413
+  },
+  "logs/PRE_START_RESTORE_2026-10-25.csv": {
+    "sha256": "fa31fe27a26972063ec7f32c6c166f2d5d4e0f1793af405fc7efc46e9aa80e6a",
+    "bytes": 1491
+  },
+  "MANIFEST.md": {
+    "sha256": "e14905d5407d9e892dc8d82223e200b3a9443b0ddea399e719dab011c42eb2a1",
+    "bytes": 8599
+  },
+  "MANUAL_DEMO_TEST_REFERENCE.md": {
+    "sha256": "d3e90fc667a2b152a7c6300ead51482693d31d1fb820b47709c875d104fbaedd",
+    "bytes": 8169
+  },
+  "PASS_FAIL.md": {
+    "sha256": "ee703730bc84fdfcbda23f15cad9750d1e7182811ca97e126778caaa725a6ca4",
+    "bytes": 8516
+  },
+  "README.md": {
+    "sha256": "4eb18a14ef6d0e347de07b4a25af138ab6b6120c9d92c2669cbe25dd334b9bf5",
+    "bytes": 3700
+  },
+  "RESTART_PLAN.md": {
+    "sha256": "d9fc00642b712e1085af277b9ec546b283453b34fb9ca7682af5b9cfbef1d2bd",
+    "bytes": 3512
+  },
+  "restore_2026-10-25/account_after.json": {
+    "sha256": "7b0d4c2fad4c78fdda59b7bb7028444ad7e025b48b0dd490afe476c487e6ff1e",
+    "bytes": 446
+  },
+  "restore_2026-10-25/account_before.json": {
+    "sha256": "82c570cdf0957e6d501e86dcc449e987b9cd84abe12687f3f99ba1d7ee1e2f2b",
+    "bytes": 391
+  },
+  "restore_2026-10-25/before_restore.png": {
+    "sha256": "f295a477da473337aa79b569ffe3c80d33f67695aec09cbcfe4aaea5d4300f5a",
+    "bytes": 142886
+  },
+  "restore_2026-10-25/charts_after.csv": {
+    "sha256": "6cc01d80fc1073ee310b815cbfe0ad830229125770ab9798e6656e7ee6708bef",
+    "bytes": 1163
+  },
+  "restore_2026-10-25/charts_before.csv": {
+    "sha256": "34d7ff5632fc5c2349732e7cc514819808b5dae26da177c4d4279e0bc58b1bbf",
+    "bytes": 1132
+  },
+  "restore_2026-10-25/charts_mapping.csv": {
+    "sha256": "dbfdabf216f7db7970d76fc441ffebd08f942545a72292f1dc7a8a55507b7147",
+    "bytes": 169
+  },
+  "restore_2026-10-25/completion.json": {
+    "sha256": "ce4ce9b59e4159dc2cd5270ea69dd2f85f2488700bd46794ee636c8b40ff5e80",
+    "bytes": 1638
+  },
+  "restore_2026-10-25/dialog_state.png": {
+    "sha256": "92016bbea0160b05df01e3305e0eba85a92d303c9d0daf854dd6c35b44806909",
+    "bytes": 170599
+  },
+  "restore_2026-10-25/equity_log_after.csv": {
+    "sha256": "9f672496f4d6feec0dce61fa5c591be1eeaa86f4056018afe41d01b7b1c18d28",
+    "bytes": 5875
+  },
+  "restore_2026-10-25/EURUSD_allow_algo.png": {
+    "sha256": "afdb3d6b0f2c1b3e0e59ec3b8acd6c9b0a649bdd938950ba04c6ed6d64918065",
+    "bytes": 123343
+  },
+  "restore_2026-10-25/EURUSD_input_verification.json": {
+    "sha256": "69575e9a0edff6fafca09ddaea2b17a54a01465a702d7e3d0b011ef9e93e2d63",
+    "bytes": 341
+  },
+  "restore_2026-10-25/EURUSD_inputs_before_OK.png": {
+    "sha256": "99a53df46fd1f7c0a1af586c972ac924a76b2a259b271495c7cd07cf7dbf28d6",
+    "bytes": 132960
+  },
+  "restore_2026-10-25/eurusd_loaded_before_ok.set": {
+    "sha256": "217e5ef3147a625287d59468f3868d839512a603e3007f4b1616e356ef7a20c3",
+    "bytes": 3438
+  },
+  "restore_2026-10-25/finalize_evidence.py": {
+    "sha256": "58514951cec7dbdefeb7beebf3e2e8e695797be228d34204e819b35807e74888",
+    "bytes": 16851
+  },
+  "restore_2026-10-25/frozen_verification.json": {
+    "sha256": "747b562c03488f72254abd752e0d8d401f2207ccb17ab36414560843a09a4d47",
+    "bytes": 96
+  },
+  "restore_2026-10-25/GBPUSD_allow_algo.png": {
+    "sha256": "8cccf5fc0390e8667a628cd253e9b583bf4b7908b871b1d58bf3117091767ab1",
+    "bytes": 139279
+  },
+  "restore_2026-10-25/GBPUSD_input_verification.json": {
+    "sha256": "86bfc5a839c023a6c91569aaf2e22070ff54476bc4255384f4198c9caeb187bc",
+    "bytes": 341
+  },
+  "restore_2026-10-25/GBPUSD_inputs_before_OK.png": {
+    "sha256": "b53ef3603d8a0828fa780cc6ab5949b309c6585a610ec7bca58fb604f09418f5",
+    "bytes": 148245
+  },
+  "restore_2026-10-25/gbpusd_loaded_before_ok.set": {
+    "sha256": "132a2d1ffcc99929fa6bb74a04845ca3ecf4f67643fab41b47c0eb215b15373d",
+    "bytes": 3438
+  },
+  "restore_2026-10-25/initialization_lines.txt": {
+    "sha256": "87ba9b2cd51d4217a84f538189d37b26b8a861d7e9f3357eee445454b49c1b08",
+    "bytes": 1834
+  },
+  "restore_2026-10-25/logger_hash_verification.json": {
+    "sha256": "33b3174b6a89d38fc61286fb0aa68675ad79aea96626a41c33681aa23c8e7ee5",
+    "bytes": 644
+  },
+  "restore_2026-10-25/logger_runtime.json": {
+    "sha256": "512346da48a0b9bcfd2885434dd375883a175e8b217b051cc036078d8d4eceb0",
+    "bytes": 616
+  },
+  "restore_2026-10-25/native_save.png": {
+    "sha256": "291a7d528b2126a607b66ab3892c5f5b94551d4cddc76b1eaf7cb5c909cec64d",
+    "bytes": 169371
+  },
+  "restore_2026-10-25/previous_prepared_mapping.csv": {
+    "sha256": "b80dd4b45585191fc3714bb248be50a1a6ff048fdfd3c56dc4bb8c050b06c4e6",
+    "bytes": 358
+  },
+  "restore_2026-10-25/profile_before_Default/chart01.chr": {
+    "sha256": "50e31988aa52983df942c668b50b65bcd270088dea171821de1c8449cf50b1d6",
+    "bytes": 37312
+  },
+  "restore_2026-10-25/profile_before_Default/chart02.chr": {
+    "sha256": "fb0fac5c609533051a63a392b28a05090c7ee5d8efc5afcdb29fae417152f8de",
+    "bytes": 25614
+  },
+  "restore_2026-10-25/profile_before_Default/chart03.chr": {
+    "sha256": "4ace86b1d8a704bfd4dd0ef71c5c8c2f7a8388ea374319ebd48d392fab5bd53c",
+    "bytes": 26578
+  },
+  "restore_2026-10-25/profile_before_Default/chart04.chr": {
+    "sha256": "d676ba8c6d006e8d0d31b1a748488cefe90f1b3977272f7063066c480509b656",
+    "bytes": 28784
+  },
+  "restore_2026-10-25/profile_before_Default/chart05.chr": {
+    "sha256": "6e2435212f2373574a0e9f466a5c6533053ad0518629f5895288c6b740b8fbf4",
+    "bytes": 4114
+  },
+  "restore_2026-10-25/profile_before_Default/chart06.chr": {
+    "sha256": "3eb34245b9611f715a72e5382fc7223961b0b3567b2b0297def303cad71876db",
+    "bytes": 63176
+  },
+  "restore_2026-10-25/profile_before_Default/chart07.chr": {
+    "sha256": "f784dc8f78c7527ffe22b2a7fce1d5f8a9336d3348e5c49caf5ccf02dd3b0ff9",
+    "bytes": 7404
+  },
+  "restore_2026-10-25/profile_before_Default/chart08.chr": {
+    "sha256": "dd8c006d46d160c82e0dd379b23810d1fb4160d0e69ade9e7680661c4c25672e",
+    "bytes": 61224
+  },
+  "restore_2026-10-25/profile_before_Default/chart09.chr": {
+    "sha256": "d242b2d3ce38569e2aa3ca3875b0e4ef80f43aa443f5a1bc5253838038e46fff",
+    "bytes": 61224
+  },
+  "restore_2026-10-25/profile_before_Default/chart10.chr": {
+    "sha256": "35a4b44f487d6a11ff8985547c7fcc3bd8edacdfe53fc2060ec340aa1d36263d",
+    "bytes": 61214
+  },
+  "restore_2026-10-25/profile_before_Default/chart11.chr": {
+    "sha256": "5fd95828faa8de71372cf4034d58825f9cf0a31bff24a7276052e42ec6cef1a7",
+    "bytes": 61224
+  },
+  "restore_2026-10-25/profile_before_Default/chart12.chr": {
+    "sha256": "b3cec6e4965ced93eddb6f337715dee4663b0e8b223dc15f1058ad76ec3fe77b",
+    "bytes": 63762
+  },
+  "restore_2026-10-25/profile_before_Default/chart13.chr": {
+    "sha256": "1cd88c094ca93547199b03b36e3fb22322885e41349328d9a56016f55993f108",
+    "bytes": 54434
+  },
+  "restore_2026-10-25/profile_before_Default/chart14.chr": {
+    "sha256": "87b18b33f6b92dabc2d3c71a23951986222bbc2bbecaa498c07e176df901114f",
+    "bytes": 61230
+  },
+  "restore_2026-10-25/profile_before_Default/chart15.chr": {
+    "sha256": "937d4dc398507f1a4c0787abf14e0c1a4e2f5a0143902989e0cdda5cbbeca9b4",
+    "bytes": 63762
+  },
+  "restore_2026-10-25/profile_before_Default/chart16.chr": {
+    "sha256": "b02bdac7f51dfa1dd718ebfad01b37e1733cd9f81f1e597e544b3148432e07e5",
+    "bytes": 54434
+  },
+  "restore_2026-10-25/profile_before_Default/chart17.chr": {
+    "sha256": "11901d71f8adc3030282135b71c318a4d7df74f34d5089cff13e15faebfff662",
+    "bytes": 62436
+  },
+  "restore_2026-10-25/profile_before_Default/chart18.chr": {
+    "sha256": "de66bb1882e967d96ceb8d05054f252bc9b39997b1be8e872ab5aa4546eea9ff",
+    "bytes": 64980
+  },
+  "restore_2026-10-25/profile_before_Default/chart19.chr": {
+    "sha256": "248aade3cf2fc47e7f4ae38713373387d7f1f81f420fe140aead3de721c1e704",
+    "bytes": 61224
+  },
+  "restore_2026-10-25/profile_before_Default/chart20.chr": {
+    "sha256": "1ee9c4c0730ea3403e989a7b10669e6e0156a2293ff29c14b545c239916dc4d4",
+    "bytes": 63762
+  },
+  "restore_2026-10-25/profile_before_Default/chart21.chr": {
+    "sha256": "ac5c634a04dfca10415da2ee06b7ac97495fe8a1c1e418e5abefabd4ed4de2ed",
+    "bytes": 54434
+  },
+  "restore_2026-10-25/profile_before_Default/chart22.chr": {
+    "sha256": "16140ede85a7785b2a579f88c2d4fabe8f2fbb7247ec2f19cf7cd2b833247b28",
+    "bytes": 61224
+  },
+  "restore_2026-10-25/profile_before_Default/chart23.chr": {
+    "sha256": "623a5dc1d966df2e92faf8b923cc39cd5c1b15ab99bf33db299cc9f512022d41",
+    "bytes": 63762
+  },
+  "restore_2026-10-25/profile_before_Default/chart24.chr": {
+    "sha256": "8a83826077fd08df960ce7f8a9e8182056dfe0fdd580a5ce3da03e2b3ef0a54c",
+    "bytes": 54434
+  },
+  "restore_2026-10-25/profile_before_Default/chart25.chr": {
+    "sha256": "4fd2f7c1630d66b479e3357f43a4392350e1a13cc7a6d9eeffd9758da91197d0",
+    "bytes": 64974
+  },
+  "restore_2026-10-25/profile_before_Default/chart26.chr": {
+    "sha256": "b43342f40161084dda2da375326eb646b5723e18126e6740356df16c77729dae",
+    "bytes": 6336
+  },
+  "restore_2026-10-25/profile_before_Default/chart27.chr": {
+    "sha256": "16292f5aac3338516853c6acc69960800251dd38d70a8a083b283b359c3005f7",
+    "bytes": 6336
+  },
+  "restore_2026-10-25/profile_before_Default/chart28.chr": {
+    "sha256": "4acb6eaf8b0ca69cf3d5eb112fb97e1243b71fc00ba2ee82c27cf1a2cc2c7908",
+    "bytes": 9302
+  },
+  "restore_2026-10-25/profile_before_Default/chart29.chr": {
+    "sha256": "df8e295513398a9fabc5a7840af7c8cc732955ba9675b46f26206fae18b9089e",
+    "bytes": 5402
+  },
+  "restore_2026-10-25/profile_before_Default/chart30.chr": {
+    "sha256": "aa029dd0be04c955ea8d9341969262ae4f2ec5d3a49b203b23a3fd1245cdde3b",
+    "bytes": 5432
+  },
+  "restore_2026-10-25/profile_before_Default/chart31.chr": {
+    "sha256": "78a077220f3aa5220da42cb214aa4b8ba4ad59f70333855d5738735a11415963",
+    "bytes": 2006
+  },
+  "restore_2026-10-25/profile_before_Default/order.wnd": {
+    "sha256": "11988df47800bfcd9fdc32f7a2e4a810ae00102ea847224e2affce9da50e715d",
+    "bytes": 782
+  },
+  "restore_2026-10-25/profile_menu_verified.png": {
+    "sha256": "25a011fcea9e463618311baf0d8705d4f10663d3ca41478fccb04205146a9fd8",
+    "bytes": 178489
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart01.chr": {
+    "sha256": "7cc927573e8855d4d15232b82b059f4065b5844a8aa52a9bd3bf50ece5fcbac3",
+    "bytes": 37312
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart02.chr": {
+    "sha256": "5a27eab7b70b3828126755c376dd042fd0687f5ab70eeb556ca9de420144ba50",
+    "bytes": 25614
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart03.chr": {
+    "sha256": "75c6d4425611f3de2f1ec591bec2ad64f312d9f9ecdd78f20d8d44ee786c2bac",
+    "bytes": 26576
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart04.chr": {
+    "sha256": "43ab9b9c152e0ab8f287fa9662ac14daa65e4804d9b59f422f9183abb612bddb",
+    "bytes": 28778
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart05.chr": {
+    "sha256": "7494eb8a4e80906981ddd711300324144d73f810d17a19ab798201f103ff7207",
+    "bytes": 4112
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart06.chr": {
+    "sha256": "c462eee085c5b66ec3fa67f509842580c06e2b82ca89db52d8e15c662287fb9a",
+    "bytes": 63174
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart07.chr": {
+    "sha256": "5406a1f25cd51ef417d7c8e617fdaf93193659bdb9dc786692713fa59e44d09f",
+    "bytes": 7410
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart08.chr": {
+    "sha256": "75305be0b12e075032dc7798302fe3cf3415ad7eb07fa157252d54a1d3d6d5f6",
+    "bytes": 61232
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart09.chr": {
+    "sha256": "1892d4d89a4db3c4ee58319b4a8c022090800d34f8c22895488e39391babfeb8",
+    "bytes": 61232
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart10.chr": {
+    "sha256": "e420c4ff8867295396ab91fbd2681fb4473e03ccd90ff187a9a9315b9e322afd",
+    "bytes": 61222
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart11.chr": {
+    "sha256": "d0918f5089bb2f953c8b3e3bfb2609ecdd7bb905fabd861c3217659a0b4305fb",
+    "bytes": 61228
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart12.chr": {
+    "sha256": "eaf88bffd11fa96744e91a3d7ecaac1bb2c88d46ea937b327dca6beff850ee43",
+    "bytes": 63770
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart13.chr": {
+    "sha256": "0d53b366d2f84b175b9aa4e49c3c344a5932173498f6bebc7e32b6e0ea70c1c9",
+    "bytes": 54442
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart14.chr": {
+    "sha256": "54236fd2a0bcd8526278ffa34f5266bd5dda8189b609af65ee51b79c18aaee00",
+    "bytes": 61232
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart15.chr": {
+    "sha256": "0fdc85d3bf8fd3682078cd8812811a522244293ce17d81518d70f4e952e7adb5",
+    "bytes": 63770
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart16.chr": {
+    "sha256": "56e3d5bb746f2680d7ca090f4745aeb91f24c172d53d338c5870942822670aa9",
+    "bytes": 54438
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart17.chr": {
+    "sha256": "01d29b7a04a5e3a58cef536beb0f6ad980cbcf8012d20b95e55b4c2e66b13f34",
+    "bytes": 62444
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart18.chr": {
+    "sha256": "3abca6f7ce9d15f7abaed71c6e7b0d9eb09b83f1fc690d4db58d142adcecb4e7",
+    "bytes": 64982
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart19.chr": {
+    "sha256": "b299580962e830f58f4a6e110d55362b038774701c9c89f863c6867d2c0f3419",
+    "bytes": 61232
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart20.chr": {
+    "sha256": "7f42b2531932b4344ee918d6d0e46e03bc8bf05f5971fb3fb1cb06d27acc3550",
+    "bytes": 63770
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart21.chr": {
+    "sha256": "6b7bebf8cfc9182bf669339267cc65cfcc085b09fd8be4a319c07023eaa2af26",
+    "bytes": 54438
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart22.chr": {
+    "sha256": "40fc63ac5aa21d5ab2ac730945f713d26c0c9f3b351595c246a606bdcb0f8b71",
+    "bytes": 61232
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart23.chr": {
+    "sha256": "0468d68782f4ccb58949852291fe5289e1fa1b8338dce64a0d573c3b9ed56c1c",
+    "bytes": 63770
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart24.chr": {
+    "sha256": "4fad0a252c5e85c6716b11cb6dc2a253d2ce9abfaf320a1602ddca12bea8127e",
+    "bytes": 54442
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart25.chr": {
+    "sha256": "cf5c1404d01697ce2c00b35d0b9abf924df8f950932d770a61e173c1d673eab3",
+    "bytes": 64982
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart26.chr": {
+    "sha256": "20f5ed5a5a20bbb093ac293911f72bc98002a47886752a7d7a23857138e7dd37",
+    "bytes": 6338
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart27.chr": {
+    "sha256": "78b49c618514172c2cdb785d30c1237f942060bc0f955a8dc83cdf41a9ae3fd2",
+    "bytes": 6342
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart28.chr": {
+    "sha256": "2e4eef2042c3c5e25b715c8cf96b2d209e049597bb9c7da129cc0b4d8613560d",
+    "bytes": 14270
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart29.chr": {
+    "sha256": "40ffdd5cb4c51774f28315037707ef961bd76932afdb066570e7eda8014c4834",
+    "bytes": 10378
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart30.chr": {
+    "sha256": "080470d429dbc2994ca58a2bf098360f7dac139280c85968f38beaca4dbe2434",
+    "bytes": 10404
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/chart31.chr": {
+    "sha256": "1379705d8069388305cc5b55ef2fb43490979de9bbec9c7c42d9c36afde0a147",
+    "bytes": 5620
+  },
+  "restore_2026-10-25/profile_saved_ORB_Forward_Frozen_20261025/order.wnd": {
+    "sha256": "ed80e94bdc6e9a7e4c15211f6f23c3ff56a1410fb9b2d6ae3c3ef15bdd0c77d3",
+    "bytes": 808
+  },
+  "restore_2026-10-25/profile_ui.json": {
+    "sha256": "61ef116696444eee8c4a54bc4b0590fd48b064c2a4144c1e3a63947a3c68df94",
+    "bytes": 268
+  },
+  "restore_2026-10-25/profile_verification.json": {
+    "sha256": "62be66cd8f35c62ea1050b9630e62bed535b8f1742d61b667a63edeb2bfda54d",
+    "bytes": 1842
+  },
+  "restore_2026-10-25/RESTORATION.md": {
+    "sha256": "e727a2ced7a75456e3c84a999a7179cea0b558b47f8239db3d07c3178f1e6d2d",
+    "bytes": 4349
+  },
+  "restore_2026-10-25/restore_ui.py": {
+    "sha256": "1793e64739571ab40bf803267deb41abec7a7706253cd6a23f3dbdc9183f8fee",
+    "bytes": 1691
+  },
+  "restore_2026-10-25/restored_runtime.png": {
+    "sha256": "0a3484f534cc6fa52815ca03655740dfa88d6ac8b602b6a6ef9528f63ac066ef",
+    "bytes": 155786
+  },
+  "restore_2026-10-25/USDJPY_allow_algo.png": {
+    "sha256": "e7022e2d61e5a12b7ce8745ef00cce50bf16c806197da1c748044c5856792719",
+    "bytes": 153556
+  },
+  "restore_2026-10-25/USDJPY_input_verification.json": {
+    "sha256": "f865c0f7796ddc1b1ef3a1dd643a48e1b3fc36f2e8cf458bf654149b4bc11014",
+    "bytes": 341
+  },
+  "restore_2026-10-25/USDJPY_inputs_before_OK.png": {
+    "sha256": "715ae81f617aa97100ac66010ed07cf8db4a406c778a8fbacdb8de8a425c1f77",
+    "bytes": 162959
+  },
+  "restore_2026-10-25/usdjpy_loaded_before_ok.set": {
+    "sha256": "d6c36639f11d591febf4846b40be406df8b42ec54d23332f7eb4faa01423720b",
+    "bytes": 3438
+  },
+  "settings/ORB_EURUSD_DEMO.json": {
+    "sha256": "321c52738619c2a1f441a34650f4455b7190486577054f459e2dc1ea5c88f8a7",
+    "bytes": 277
+  },
+  "settings/ORB_EURUSD_DEMO.set": {
+    "sha256": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8",
+    "bytes": 2848
+  },
+  "settings/ORB_GBPUSD_DEMO.json": {
+    "sha256": "6243b6fc4c90921509f9587452c09e1014c0cbd570ef0149058ebe6dba7b2e4f",
+    "bytes": 277
+  },
+  "settings/ORB_GBPUSD_DEMO.set": {
+    "sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256",
+    "bytes": 2848
+  },
+  "settings/ORB_USDJPY_DEMO.json": {
+    "sha256": "90e62b68fdd5d1e09b26d4e5e48ccec999afa4f535e988d12ecf8f8229ed5519",
+    "bytes": 277
+  },
+  "settings/ORB_USDJPY_DEMO.set": {
+    "sha256": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f",
+    "bytes": 2848
+  },
+  "SETTINGS_DIFF.csv": {
+    "sha256": "fe03a4bd94aa03089553e9b446f685f13983203e3e1b9a13694842852630d222",
+    "bytes": 9168
+  },
+  "SETTINGS_DIFF.md": {
+    "sha256": "3611aa3d5f24c18b29bd513bfb8911eff78b96b6a5c6a0ac0cc09fd1bb7a2c02",
+    "bytes": 1411
+  },
+  "SETUP_CHECKLIST.md": {
+    "sha256": "0f9b834bbf1d613ecdacdc6fe9ebb8b4de3c57a8b68e7f03a89eb4ea789cc721",
+    "bytes": 4974
+  },
+  "templates/daily_trades.csv": {
+    "sha256": "386fa09b309fb3aa3a9e9162d2797c71e7696724f16437051ffb3d57aa152c54",
+    "bytes": 274
+  },
+  "templates/fresh_tester_metadata.json": {
+    "sha256": "572f1ed781fef7e99302b80873dc145484c257107923879ebc404bc1740b16d8",
+    "bytes": 462
+  },
+  "tools/audit_equity.py": {
+    "sha256": "acc66cb38488e23b2bb77ce8a47439a3548c363f07575ff9d5448f3ffebe0495",
+    "bytes": 5458
+  },
+  "tools/check_tools.py": {
+    "sha256": "f98f3185066ab514402c8fca2c20e4818eb62064c998076f79430701e62cd5c5",
+    "bytes": 5444
+  },
+  "tools/compare_trades.py": {
+    "sha256": "d7b49efe35c4f5db1cff5f7c209837a98f5c78f8262f046158adffed1b3da05d",
+    "bytes": 6678
+  },
+  "tools/extract_experts.py": {
+    "sha256": "8b38f98c4a1c964a4e903bca7ae4d9853d3264ac1f6b6c3b19f3825ccc3849d0",
+    "bytes": 5713
+  },
+  "tools/namespace.py": {
+    "sha256": "1b8a73aa7dc8ace8ca029f0c7e684fa8813f00ca8733cba7c30ad66bd454756c",
+    "bytes": 1148
+  },
+  "tools/refresh_archive.py": {
+    "sha256": "30a9460c14568aacd83bf80e982e296e01ecd26d2843ff8548b223cfc2ed4de8",
+    "bytes": 1392
+  },
+  "tools/verify_frozen_files.py": {
+    "sha256": "51fa3b52e0afb8f9ef138bd4125147d9f9f557a94e26c2df96de417f7668fa0a",
+    "bytes": 2523
+  },
+  "verification/account_snapshot.json": {
+    "sha256": "9fe968d8e14c941de66c4b281fa73404e2f40407aeb151453dcbf1dec6614788",
+    "bytes": 765
+  },
+  "verification/historical_log_split/2026-10-14_EURUSD_experts.csv": {
+    "sha256": "98cc25e813be29f341ef9b06f3b26efbca808ac28a286e68932110298803d17f",
+    "bytes": 7459
+  },
+  "verification/historical_log_split/2026-10-14_GBPUSD_experts.csv": {
+    "sha256": "12e74339df22f0c9d5f407befb218605c2ac6ba9ec2c24d6facb3102806f577d",
+    "bytes": 1725
+  },
+  "verification/historical_log_split/2026-10-14_log_export.json": {
+    "sha256": "ab959d77e33f152d81355be37c9df3d1982c5056e50294833df099cf30532c46",
+    "bytes": 1005
+  },
+  "verification/historical_log_split/2026-10-14_USDJPY_experts.csv": {
+    "sha256": "7a11e94386ed9122eac0b550b2372c70b737762cc842fedac9fb1f1e36967230",
+    "bytes": 33451
+  },
+  "verification/M1_preload.json": {
+    "sha256": "fce5b88b34e4afa023a5aabe3b18ee46baa32f30f7e6f851ff35040558007795",
+    "bytes": 703
+  },
+  "verification/results.json": {
+    "sha256": "0725c7e9a6851851a5ae1897d3338a4e637b33373ab75cc551846f9ece18bd84",
+    "bytes": 849
+  },
+  "verification/self_comparison.csv": {
+    "sha256": "01196fa7c6457edbd452814b93d5fa292a00aaca7e11c57abdf7bd62ba295735",
+    "bytes": 43199
+  }
+}

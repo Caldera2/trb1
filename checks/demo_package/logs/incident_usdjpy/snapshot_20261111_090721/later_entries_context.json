@@ -1,0 +1,106 @@
+{
+  "1452937759": {
+    "deals": [
+      {
+        "ticket": 1249381357,
+        "order": 1452937759,
+        "time": 1794391500,
+        "time_msc": 1794391500912,
+        "type": 1,
+        "entry": 0,
+        "magic": 26021201,
+        "position_id": 1452937759,
+        "reason": 3,
+        "volume": 0.87,
+        "price": 1.1153,
+        "commission": 0.0,
+        "swap": 0.0,
+        "profit": 0.0,
+        "fee": 0.0,
+        "symbol": "EURUSD",
+        "comment": "ORB|0|20261111",
+        "external_id": ""
+      }
+    ],
+    "orders": [
+      {
+        "ticket": 1452937759,
+        "time_setup": 1794391500,
+        "time_setup_msc": 1794391500621,
+        "time_done": 1794391500,
+        "time_done_msc": 1794391500912,
+        "time_expiration": 0,
+        "type": 1,
+        "type_time": 0,
+        "type_filling": 0,
+        "state": 4,
+        "magic": 26021201,
+        "position_id": 1452937759,
+        "position_by_id": 0,
+        "reason": 3,
+        "volume_initial": 0.87,
+        "volume_current": 0.0,
+        "price_open": 0.0,
+        "sl": 1.11583,
+        "tp": 1.11424,
+        "price_current": 1.1153,
+        "price_stoplimit": 0.0,
+        "symbol": "EURUSD",
+        "comment": "ORB|0|20261111",
+        "external_id": ""
+      }
+    ]
+  },
+  "1452969472": {
+    "deals": [
+      {
+        "ticket": 1249405526,
+        "order": 1452969472,
+        "time": 1794392101,
+        "time_msc": 1794392101263,
+        "type": 0,
+        "entry": 0,
+        "magic": 26021203,
+        "position_id": 1452969472,
+        "reason": 3,
+        "volume": 0.62,
+        "price": 158.928,
+        "commission": 0.0,
+        "swap": 0.0,
+        "profit": 0.0,
+        "fee": 0.0,
+        "symbol": "USDJPY",
+        "comment": "ORB|0|20261111",
+        "external_id": ""
+      }
+    ],
+    "orders": [
+      {
+        "ticket": 1452969472,
+        "time_setup": 1794392100,
+        "time_setup_msc": 1794392100930,
+        "time_done": 1794392101,
+        "time_done_msc": 1794392101263,
+        "time_expiration": 0,
+        "type": 0,
+        "type_time": 0,
+        "type_filling": 0,
+        "state": 4,
+        "magic": 26021203,
+        "position_id": 1452969472,
+        "position_by_id": 0,
+        "reason": 3,
+        "volume_initial": 0.62,
+        "volume_current": 0.0,
+        "price_open": 0.0,
+        "sl": 158.803,
+        "tp": 159.175,
+        "price_current": 158.927,
+        "price_stoplimit": 0.0,
+        "symbol": "USDJPY",
+        "comment": "ORB|0|20261111",
+        "external_id": ""
+      }
+    ]
+  }
+}

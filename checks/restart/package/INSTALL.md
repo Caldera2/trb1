@@ -1,0 +1,5 @@
+# Current Prompt 3 verified source/binary package
+
+Copy the enclosed MQL5 tree into the intended terminal data folder: EA source/binary in Experts, both ORB_Common.mqh and ORB_Sizing.mqh in Include, and the range diagnostic in Scripts. Both includes are required. build_manifest.json records this tested installed output's exact size/time/hash. Recompiling elsewhere may produce a different binary identity; record and validate that build separately.
+
+There is no production recovery code change in this package. It contains the freshly compiled, regression-tested output. Manual restart procedures are instructions, not proof of real process tests or authorization to start a forward deployment. From an extracted package directory, use `python namespace.py ...` for the offline F3-key calculator. The manual command's longer checks/restart path applies inside the source workspace. Keep identity and frozen trading inputs unchanged within a restart case. Final demo presets/magics belong to Prompt 4 and are not supplied here.

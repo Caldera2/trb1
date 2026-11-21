@@ -1,0 +1,13 @@
+{
+  "At": "2026-10-26T12:30:46.3443797+01:00",
+  "MT5": {
+    "ProcessId": 13216,
+    "CreationDate": "2026-10-26T08:59:42.426845+01:00"
+  },
+  "Power": {
+    "PowerOnline": true,
+    "Charging": false,
+    "Discharging": false
+  },
+  "TimeStatus": "Leap Indicator: 3(not synchronized)\r\nStratum: 0 (unspecified)\r\nPrecision: -23 (119.209ns per tick)\r\nRoot Delay: 0.0000000s\r\nRoot Dispersion: 0.0000000s\r\nReferenceId: 0x00000000 (unspecified)\r\nLast Successful Sync Time: unspecified\r\nSource: Local CMOS Clock\r\nPoll Interval: 10 (1024s)\r\n\r\nPhase Offset: 0.0000000s\r\nClockRate: 0.0156250s\r\nState Machine: 0 (Unset)\r\nTime Source Flags: 0 (None)\r\nServer Role: 0 (None)\r\nLast Sync Error: 1 (The computer did not resync because no time data was available.)\r\nTime since Last Good Sync Time: 12799.6756897s\r\n\r\n"
+}

@@ -1,0 +1,23 @@
+HP	0	18:05:48.553	Tester	"ORB_EA.ex5" X64
+ME	0	18:05:48.897	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+RS	0	18:05:48.905	Tester	XAUUSD: preliminary downloading of history ticks started, it may take quite a long time
+DN	0	18:05:48.906	Tester	XAUUSD: preliminary downloading of history ticks completed
+IH	0	18:05:48.906	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+HQ	0	18:05:48.906	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+MG	0	18:05:48.906	Tester	XAUUSD: preliminary downloading of history ticks started, it may take quite a long time
+RJ	0	18:05:48.906	Tester	XAUUSD: preliminary downloading of history ticks completed
+OS	0	18:05:48.906	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+FL	0	18:05:48.927	Core 1	agent process started on 127.0.0.1:3000
+CK	0	18:05:48.927	Core 1	connecting to 127.0.0.1:3000
+FN	2	18:06:13.817	Core 1	tester agent authorization error
+RN	0	18:06:13.818	Core 1	connection closed
+DI	0	18:07:03.101	Tester	"ORB_EA.ex5" X64
+MN	0	18:07:03.159	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+PH	0	18:07:03.159	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+IQ	0	18:07:03.159	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+DJ	0	18:07:03.159	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+JE	0	18:07:03.171	Core 1	agent process started on 127.0.0.1:3000
+GR	0	18:07:03.171	Core 1	connecting to 127.0.0.1:3000
+IS	0	18:07:11.945	Core 1	connected
+GJ	0	18:07:12.099	Core 1	authorized (agent build 6230)
+DO	0	18:07:12.118	Tester	XAUUSD,M5 (Headway-Demo): visual testing of Experts\ORB_EA.ex5 from 2026.10.12 00:00 to 2026.10.17 00:00

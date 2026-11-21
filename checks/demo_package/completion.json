@@ -1,0 +1,379 @@
+{
+  "UTC": "2026-10-22T13:18:04.661020+00:00",
+  "status": "28 OCT PRE_START DEMO OBSERVATION ACTIVE; HOST NOT CLEAN AT SESSION START; OFFICIAL START UNQUALIFIED",
+  "observation_2026_10_28": {
+    "stage": "INTERIM",
+    "MT5_PID": 14572,
+    "recorder_PID": 25136,
+    "recorder_recovery": "Resumed 13:53 Lagos after prior collector ended on a Windows readback timeout. Offline collector now marks timeout as unavailable evidence; real timeout and normal readback probes passed. Frozen MQL5 files and live settings unchanged.",
+    "afternoon_evidence": "logs/daily/2026-10-28/AFTERNOON_STATUS.md",
+    "closed_positions": "EURUSD broker SL 4.86 loss; GBPUSD broker SL 5.10 loss; both within 115 percent budget limit. GBPUSD 1R occurred while disconnected and no BE move was recorded.",
+    "recorder_deadline_Lagos": "2026-10-28 16:05",
+    "host_clean_status": "NOT CLEAN",
+    "baseline_values": "1002.24 on all three symbols",
+    "installed_eight_frozen_hashes_match": true,
+    "clock_check": "NOT MEASURED; no resync or setting change",
+    "source_binary_presets_inputs_and_trading_controls_unchanged": true,
+    "report": "logs/daily/2026-10-28.md",
+    "planned_reboot_test": "After session and daily review, only when flat with no pending orders; NOT EXERCISED. No automatic reboot scheduled."
+  },
+  "reference_EA_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "reference_EA_bytes": 140802,
+  "MT5_MetaEditor_build": 6230,
+  "symbol_magics": {
+    "EURUSD": 26021201,
+    "GBPUSD": 26021202,
+    "USDJPY": 26021203
+  },
+  "inputs_per_symbol": 76,
+  "approved_differences": "InpMagic only",
+  "source_changed": false,
+  "installed_binary_changed": false,
+  "terminal_inputs_changed": false,
+  "chart_attached": true,
+  "EA_started": true,
+  "orders_sent": false,
+  "tester_started": false,
+  "daily_trade_export": "Detailed manual instructions plus offline Experts CSV script",
+  "comparison": "Offline normalized CSV tool; requires same-date verified tester coverage",
+  "pre_start": "2026-10-26 through 2026-11-01",
+  "official_start": "2026-11-02",
+  "manual_restarts": "NOT EXERCISED; c/d tester-only",
+  "commission_schedule": "Standard zero; first closed EURUSD trade confirmed entry/exit commission, swap and fee zero on 26 October",
+  "not_verified": "Future range/clock checks, live final-magic trades, actual restart behavior, continuous equity DD, future same-date tester runs",
+  "amended_UTC": "2026-10-22T14:00:31.992919+00:00",
+  "equity_logger": {
+    "files": {
+      "Equity_Logger.mq5": {
+        "package_path": "equity_logger/Equity_Logger.mq5",
+        "sha256": "397c8b742e0e1ccc90274406402e0b5a76508627df29760feba0b92d4503fddf",
+        "bytes": 9080,
+        "mtime_UTC": "2026-10-22T13:50:16.392386+00:00",
+        "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.mq5"
+      },
+      "Equity_Logger.ex5": {
+        "package_path": "equity_logger/Equity_Logger.ex5",
+        "sha256": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+        "bytes": 25588,
+        "mtime_UTC": "2026-10-22T13:50:20.039330+00:00",
+        "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.ex5"
+      }
+    },
+    "MT5_MetaEditor_build": 6230,
+    "compile_result": "0 errors, 0 warnings",
+    "sampling_interval_seconds": 60,
+    "monthly_output": "MQL5/Files/equity_log_YYYY-MM.csv (UTC month)",
+    "installed": true,
+    "attached": true,
+    "runtime_verified": true,
+    "restart_recovery_verified_live": true,
+    "native_call_allowlist_passed": true,
+    "offline_equity_audit_checks": 8,
+    "offline_equity_audit_failures": 0,
+    "restart_scope": "Native logger reattachment only; no Windows/terminal restart",
+    "activation_date": "2026-10-24"
+  },
+  "P11": "Amended: evidenced active init + daily range + no crossing + connection -> PASS",
+  "P5": "Unchanged all-in 115%; Standard schedule zero commission, actual first deal costs pending",
+  "M1_history_preloaded_bars_per_pair": 7200,
+  "chart_attachment": "Four frozen instances restored 25 October; native saved profile verified",
+  "approved_terminal_chart_inputs_loaded": true,
+  "orders_sent_by_setup_tools": false,
+  "installed_ORB_binary_changed": false,
+  "activation": {
+    "status": "PASS",
+    "chart_programs": [
+      {
+        "chart_id": "82284240355065",
+        "symbol": "EURUSD",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "3674336"
+      },
+      {
+        "chart_id": "82284247989037",
+        "symbol": "GBPUSD",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "2036172"
+      },
+      {
+        "chart_id": "82284254418140",
+        "symbol": "USDJPY",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "10554628"
+      },
+      {
+        "chart_id": "82284260113454",
+        "symbol": "USDCAD",
+        "period": "5",
+        "expert": "Equity_Logger",
+        "script": "ORB_Activation_Audit",
+        "window_handle": "4067196"
+      }
+    ],
+    "all_228_loaded_inputs_verified": true,
+    "algo_trading": true,
+    "commission_account_type": "Standard",
+    "commission_schedule_per_lot_per_side_USD": 0,
+    "actual_deal_costs": "Pending first closed ORB trade",
+    "no_positions_or_orders": true,
+    "logger_runtime_evidence": "activation_2026-10-24/logger_runtime.json",
+    "ORB_and_presets_unchanged": true
+  },
+  "restoration_2026_10_25": {
+    "observed_UTC": "2026-10-25T01:50:30.595152+00:00",
+    "status": "FOUR FROZEN INSTANCES RESTORED AND VERIFIED",
+    "authorization": "User: Verify and restore frozen instances",
+    "instances": [
+      {
+        "chart_id": "82284240355065",
+        "symbol": "EURUSD",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "133524"
+      },
+      {
+        "chart_id": "82284247989037",
+        "symbol": "GBPUSD",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "68000"
+      },
+      {
+        "chart_id": "82284254418140",
+        "symbol": "USDJPY",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "68008"
+      },
+      {
+        "chart_id": "82368160752674",
+        "symbol": "USDCAD",
+        "period": "5",
+        "expert": "Equity_Logger",
+        "script": "ORB_Activation_Audit",
+        "window_handle": "68016"
+      }
+    ],
+    "all_228_loaded_inputs_verified": true,
+    "frozen_ORB_files_verified": 6,
+    "logger_unchanged": true,
+    "algo_trading": true,
+    "positions": 0,
+    "orders": 0,
+    "saved_profile": "ORB_Forward_Frozen_20261025",
+    "profile_chart_count": 31,
+    "profile_inputs_verified": 228,
+    "MT5_restarted_by_restoration": false,
+    "MT5_PID": 14720,
+    "source_binary_preset_changes": false,
+    "logger_runtime": "restore_2026-10-25/logger_runtime.json",
+    "gap_remains_missing_evidence": true,
+    "actual_terminal_restart": "NOT EXERCISED",
+    "natural_trade_restart_cases": "NOT EXERCISED; no open trades during restoration",
+    "Monday_range_and_first_trade_checks": "PENDING"
+  },
+  "official_start_condition": "Earliest 2026-11-02 only after all four 27-30 October host days are clean; otherwise delay or VPS clean week",
+  "observation_2026_10_26": {
+    "broker_date": "2026-10-26",
+    "phase": "PRE_START",
+    "session_status": "INTERRUPTED",
+    "comparison_eligible": false,
+    "comparison_excluded_symbols": [
+      "EURUSD",
+      "GBPUSD",
+      "USDJPY"
+    ],
+    "comparison_exclusion_reason": "Overnight gap and restart inside the session; range rebuilt after late startup",
+    "power_action_provenance": "User explicitly confirmed both were intentional",
+    "user_confirmation": "Yes, both were intentional",
+    "confirmed_actions_Lagos": [
+      "2026-10-25 20:23 shutdown request",
+      "2026-10-26 08:56 restart request"
+    ],
+    "spontaneous_PC_failure_inferred_from_these_actions": false,
+    "daily_verdict": "INVESTIGATE",
+    "verdict_is_mechanics_halt": false,
+    "baseline_check": "PASS: six lines, each 994.04",
+    "commission_check": "CLOSED: native entry and exit commission 0.00; swap and fee 0.00",
+    "planned_reboot_test": "2026-10-28 after 16:00 Lagos, only when no position or pending order; NOT EXERCISED",
+    "earliest_official_start": "2026-11-02",
+    "official_start_condition": "All four host days 2026-10-27 through 2026-10-30 clean; otherwise delay or move to a VPS and qualify its own clean week",
+    "clock_time_is_check": "NOT MEASURED: site navigation timed out, browser connection ended; no clock or browser setting changed",
+    "no_EA_binary_source_input_global_changes": true
+  },
+  "observation_2026_10_27": {
+    "recorded_UTC": "2026-10-27T09:31:21.453103+00:00",
+    "stage": "INTERIM: final Prompt B after 16:00 Lagos",
+    "verdict": "INVESTIGATE",
+    "host_clean_status": "NOT CLEAN",
+    "sampling_gap_Lagos": {
+      "from": "2026-10-27 06:38:26",
+      "to": "2026-10-27 10:26:12",
+      "seconds": 13666,
+      "duration": "03:47:46"
+    },
+    "session_coverage_missing": "07:00-10:26:12 Lagos; session window 07:00-16:00",
+    "Windows_evidence": {
+      "standby_entry_Lagos": "06:38:53 Screen Off Request; 06:38:57 Lid",
+      "network_standby_disconnected_Lagos": "06:39:16 Adaptive Connected Standby; 07:00:48 Policy Setting",
+      "hibernate_Lagos": "09:03:30 Hibernate from Sleep - Standby Battery Budget Exceeded",
+      "resume_Lagos": "10:26:05 Modern Standby exit Reason: Lid",
+      "MT5_PID_unchanged": 14020,
+      "reboot_observed_today": false,
+      "human_intent": "User confirmed closing lid and unplugging PC while travelling"
+    },
+    "native_network_loss_lines": [
+      {
+        "Lagos": "2026-10-27T07:00:39.094000+01:00",
+        "line": "CR\t1\t07:00:39.094\tNetwork\t'5636781': connection to Headway-Demo lost",
+        "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261027.log",
+        "line_number": 39
+      },
+      {
+        "Lagos": "2026-10-27T10:26:49.904000+01:00",
+        "line": "RG\t1\t10:26:49.904\tNetwork\t'5636781': connection to Headway-Demo lost",
+        "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261027.log",
+        "line_number": 48
+      }
+    ],
+    "logged_disconnected_samples_so_far": 1,
+    "ranges": {
+      "EURUSD": {
+        "logged_high_low": [
+          1.11679,
+          1.11643
+        ],
+        "native_M1_and_M5_match": true,
+        "differences_points": {
+          "M1": [
+            0.0,
+            0.0
+          ],
+          "M5": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "GBPUSD": {
+        "logged_high_low": [
+          1.33347,
+          1.33295
+        ],
+        "native_M1_and_M5_match": true,
+        "differences_points": {
+          "M1": [
+            0.0,
+            0.0
+          ],
+          "M5": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "USDJPY": {
+        "logged_high_low": [
+          157.833,
+          157.699
+        ],
+        "native_M1_and_M5_match": true,
+        "differences_points": {
+          "M1": [
+            0.0,
+            0.0
+          ],
+          "M5": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "account_at_review": {
+      "login": 5636781,
+      "server": "Headway-Demo",
+      "currency": "USD",
+      "balance": 1002.24,
+      "equity": 1002.24,
+      "margin": 0.0
+    },
+    "positions_at_review": [],
+    "orders_at_review": [],
+    "installed_hashes_match": true,
+    "time_sync_at_1027_Lagos": "Leap 0, stratum 5, time.windows.com, last successful synchronization 10:26:28; no resync command run by agent",
+    "PC_power_at_1027_Lagos": "Battery, discharging, 89%; physical cause not established",
+    "phone_status": "User confirmed charging and hotspot auto-off disabled before session",
+    "baseline_26Oct": "All six 08:48/09:00 lines 994.04; none zero",
+    "Sunday_and_Monday_morning_actions": "User confirmed both intentional",
+    "Monday_1631_restart_intent": "Still unconfirmed; outside today session",
+    "official_start_status": "NOT QUALIFIED for 2 November under required all-four-days-clean gate. Delay or VPS/new clean qualification needed; no new start date or migration selected.",
+    "comparison_eligible": false,
+    "no_mechanics_halt_identified_so_far": true,
+    "no_trading_or_setting_changes": true,
+    "recorder": "Continues read-only to 16:05 Lagos; no protective or trading actions",
+    "travel_interruption_confirmation": {
+      "recorded_UTC": "2026-10-27T09:52:16.960725+00:00",
+      "user_reply": "yes i did\ni was travelling",
+      "confirmed_actions": [
+        "closed the lid",
+        "unplugged the PC"
+      ],
+      "context": "travelling",
+      "scope": "27 October lid/power question; does not answer Monday 16:31 restart intent",
+      "interpretation": "Travel-related operator interruption explains the lid and power context. Windows standby/hibernate events remain system observations; no unexplained reboot or charger fault inferred.",
+      "host_clean_status": "NOT CLEAN: missing session coverage and disconnect remain disqualifying regardless of intent"
+    },
+    "after_session_review": {
+      "captured_UTC": "2026-10-27T18:28:13.680914+00:00",
+      "captured_Lagos": "2026-10-27T19:28:13.680914+01:00",
+      "verdict": "INVESTIGATE",
+      "host_clean_status": "NOT CLEAN",
+      "trade_count": 0,
+      "current_positions": 0,
+      "current_orders": 0,
+      "MT5_PID": 14572,
+      "connected": true,
+      "algo_trading": true,
+      "session_logger_gaps_UTC": [
+        {
+          "from_UTC": "2026-10-27T05:38:26+00:00",
+          "to_UTC": "2026-10-27T09:26:12+00:00",
+          "seconds": 13666.0
+        },
+        {
+          "from_UTC": "2026-10-27T13:05:08+00:00",
+          "to_UTC": "2026-10-27T17:54:46+00:00",
+          "seconds": 17378.0
+        }
+      ],
+      "session_disconnected_samples": 142,
+      "daily_rule_counts": {
+        "NOT EXERCISED": 21,
+        "PASS": 6,
+        "INVESTIGATE": 9
+      },
+      "rule_rows": 36,
+      "ranges_match_native_M1_M5": true,
+      "installed_frozen_hashes_match": true,
+      "morning_intent": "User confirmed lid closure and unplugging while travelling",
+      "afternoon_event": "Windows Explorer power-off request at 14:05:58 Lagos; subsequent sleep/hibernate; new MT5 PID started 18:54:36. Intent not confirmed.",
+      "recorder": "Recorder process absent; final report not produced automatically at 16:05. This late review was performed read-only at user follow-up.",
+      "baseline_26Oct": "All six 08:48/09:00 lines 994.04; no zero baseline",
+      "commission_today": "NOT EXERCISED: no trades; first closed position on 26 October had zero costs",
+      "official_start": "Not qualified under original four-clean-days gate. No replacement date selected.",
+      "next_prestart_session": "Wednesday 28 October: range 07:00-07:30 Lagos; entries possible 07:35 until before 11:00; hard exit 16:00",
+      "no_terminal_or_PC_setting_changes": true
+    }
+  },
+  "official_start_status": "NOT QUALIFIED for 2 November under required all-four-days-clean gate. Delay or VPS/new clean qualification needed; no new start date or migration selected."
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "file": "Equity_Logger.mq5",
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.mq5",
+    "sha256": "397c8b742e0e1ccc90274406402e0b5a76508627df29760feba0b92d4503fddf",
+    "bytes": 9080,
+    "unchanged": true
+  },
+  {
+    "file": "Equity_Logger.ex5",
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.ex5",
+    "sha256": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+    "bytes": 25588,
+    "unchanged": true
+  }
+]

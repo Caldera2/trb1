@@ -1,0 +1,35 @@
+{
+  "captured_utc": "2026-11-11T09:00:28.872575+00:00",
+  "login": 5636781,
+  "demo": true,
+  "currency": "USD",
+  "balance": 1017.73,
+  "equity": 999.0,
+  "margin": 62.0,
+  "connected": true,
+  "algo_trading_allowed": true,
+  "positions": [
+    {
+      "ticket": 1452969472,
+      "time": 1794392101,
+      "time_msc": 1794392101263,
+      "time_update": 1794392101,
+      "time_update_msc": 1794392101263,
+      "type": 0,
+      "magic": 26021203,
+      "identifier": 1452969472,
+      "reason": 3,
+      "volume": 0.62,
+      "price_open": 158.928,
+      "sl": 158.803,
+      "tp": 159.175,
+      "price_current": 158.88,
+      "swap": 0.0,
+      "profit": -18.73,
+      "symbol": "USDJPY",
+      "comment": "ORB|0|20261111",
+      "external_id": ""
+    }
+  ],
+  "orders": []
+}

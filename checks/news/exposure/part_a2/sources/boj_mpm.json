@@ -1,0 +1,10 @@
+{
+  "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
+  "retrieved_utc": "2026-11-18T10:32:19.670610+00:00",
+  "status": 200,
+  "response_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 42437,
+  "sha256": "3db0003b2421795baeb5ca90f48e433350cc46e4e068d8a346b29f53ea4ab824",
+  "snapshot": "boj_mpm.body"
+}

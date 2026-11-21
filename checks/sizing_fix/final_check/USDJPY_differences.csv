@@ -1,0 +1,125 @@
+comparison,table,CSV_line,record_id,time,field,old,new
+original_pre_fix_vs_prompt3,orders,26,26,2026.08.19 08:35:00,Volume,0.06 / 0.06,0.07 / 0.07
+original_pre_fix_vs_prompt3,orders,27,27,2026.08.19 08:56:13,Volume,0.06 / 0.06,0.07 / 0.07
+original_pre_fix_vs_prompt3,deals,27,26,2026.08.19 08:35:00,Volume,0.06,0.07
+original_pre_fix_vs_prompt3,deals,28,27,2026.08.19 08:56:13,Volume,0.06,0.07
+original_pre_fix_vs_prompt3,deals,28,27,2026.08.19 08:56:13,Profit,-4.29,-5.01
+original_pre_fix_vs_prompt3,deals,28,27,2026.08.19 08:56:13,Balance,998.45,997.73
+original_pre_fix_vs_prompt3,deals,29,28,2026.08.20 09:20:00,Balance,998.45,997.73
+original_pre_fix_vs_prompt3,deals,30,29,2026.08.20 10:26:21,Balance,998.32,997.60
+original_pre_fix_vs_prompt3,deals,31,30,2026.08.21 08:35:00,Balance,998.32,997.60
+original_pre_fix_vs_prompt3,deals,32,31,2026.08.21 08:50:36,Balance,1 007.84,1 007.12
+original_pre_fix_vs_prompt3,deals,33,32,2026.08.25 09:25:00,Balance,1 007.84,1 007.12
+original_pre_fix_vs_prompt3,deals,34,33,2026.08.25 11:24:51,Balance,1 007.84,1 007.12
+original_pre_fix_vs_prompt3,deals,35,34,2026.08.26 08:35:01,Balance,1 007.84,1 007.12
+original_pre_fix_vs_prompt3,deals,36,35,2026.08.26 09:03:21,Balance,1 002.93,1 002.21
+original_pre_fix_vs_prompt3,deals,37,36,2026.08.28 11:55:00,Balance,1 002.93,1 002.21
+original_pre_fix_vs_prompt3,deals,38,37,2026.08.28 15:57:22,Balance,1 002.93,1 002.21
+original_pre_fix_vs_prompt3,deals,39,38,2026.08.31 08:55:00,Balance,1 002.93,1 002.21
+original_pre_fix_vs_prompt3,deals,40,39,2026.08.31 10:06:50,Balance,998.61,997.89
+original_pre_fix_vs_prompt3,deals,41,40,2026.09.01 09:15:00,Balance,998.61,997.89
+original_pre_fix_vs_prompt3,deals,42,41,2026.09.01 14:04:57,Balance,1 008.30,1 007.58
+original_pre_fix_vs_prompt3,deals,43,42,2026.09.03 08:40:00,Balance,1 008.30,1 007.58
+original_pre_fix_vs_prompt3,deals,44,43,2026.09.03 09:52:41,Balance,1 018.08,1 017.36
+original_pre_fix_vs_prompt3,deals,45,44,2026.09.04 09:30:00,Balance,1 018.08,1 017.36
+original_pre_fix_vs_prompt3,deals,46,45,2026.09.04 10:17:21,Balance,1 013.57,1 012.85
+original_pre_fix_vs_prompt3,deals,47,46,2026.09.07 08:40:00,Balance,1 013.57,1 012.85
+original_pre_fix_vs_prompt3,deals,48,47,2026.09.07 09:19:36,Balance,1 023.37,1 022.65
+original_pre_fix_vs_prompt3,deals,49,48,2026.09.09 09:05:00,Balance,1 023.37,1 022.65
+original_pre_fix_vs_prompt3,deals,50,49,2026.09.09 11:25:35,Balance,1 018.84,1 018.12
+original_pre_fix_vs_prompt3,deals,51,50,2026.09.10 08:35:02,Balance,1 018.84,1 018.12
+original_pre_fix_vs_prompt3,deals,52,51,2026.09.10 08:38:14,Balance,1 013.63,1 012.91
+original_pre_fix_vs_prompt3,deals,53,52,2026.09.11 08:40:00,Balance,1 013.63,1 012.91
+original_pre_fix_vs_prompt3,deals,54,53,2026.09.11 11:21:15,Balance,1 008.65,1 007.93
+original_pre_fix_vs_prompt3,deals,55,54,2026.09.18 10:40:00,Balance,1 008.65,1 007.93
+original_pre_fix_vs_prompt3,deals,56,55,2026.09.18 17:00:00,Balance,1 013.59,1 012.87
+original_pre_fix_vs_prompt3,deals,57,56,2026.09.21 08:45:00,Balance,1 013.59,1 012.87
+original_pre_fix_vs_prompt3,deals,58,57,2026.09.21 12:35:47,Balance,1 023.07,1 022.35
+original_pre_fix_vs_prompt3,deals,59,58,2026.09.22 09:05:00,Balance,1 023.07,1 022.35
+original_pre_fix_vs_prompt3,deals,60,59,2026.09.22 11:39:50,Balance,1 023.07,1 022.35
+original_pre_fix_vs_prompt3,deals,61,60,2026.09.23 08:35:00,Balance,1 023.07,1 022.35
+original_pre_fix_vs_prompt3,deals,62,61,2026.09.23 10:09:09,Balance,1 032.97,1 032.25
+original_pre_fix_vs_prompt3,deals,63,62,2026.09.24 08:35:00,Balance,1 032.97,1 032.25
+original_pre_fix_vs_prompt3,deals,64,63,2026.09.24 09:37:06,Balance,1 042.72,1 042.00
+original_pre_fix_vs_prompt3,deals,65,64,2026.09.30 08:35:00,Balance,1 042.72,1 042.00
+original_pre_fix_vs_prompt3,deals,66,65,2026.09.30 10:58:18,Balance,1 042.72,1 042.00
+original_pre_fix_vs_prompt3,deals,67,66,2026.10.01 08:55:00,Balance,1 042.72,1 042.00
+original_pre_fix_vs_prompt3,deals,68,67,2026.10.01 09:11:33,Balance,1 037.60,1 036.88
+original_pre_fix_vs_prompt3,deals,69,68,2026.10.02 10:25:00,Balance,1 037.60,1 036.88
+original_pre_fix_vs_prompt3,deals,70,69,2026.10.02 10:32:23,Balance,1 033.08,1 032.36
+original_pre_fix_vs_prompt3,deals,71,70,2026.10.08 08:45:00,Balance,1 033.08,1 032.36
+original_pre_fix_vs_prompt3,deals,72,71,2026.10.08 09:04:24,Balance,1 028.21,1 027.49
+original_pre_fix_vs_prompt3,deals,73,72,2026.10.09 08:55:00,Balance,1 028.21,1 027.49
+original_pre_fix_vs_prompt3,deals,74,73,2026.10.09 11:04:48,Balance,1 038.02,1 037.30
+original_pre_fix_vs_prompt3,deals,75,74,2026.10.12 10:05:01,Balance,1 038.02,1 037.30
+original_pre_fix_vs_prompt3,deals,76,75,2026.10.12 17:00:00,Balance,1 046.54,1 045.82
+original_pre_fix_vs_prompt3,deals,77,76,2026.10.14 08:45:00,Balance,1 046.54,1 045.82
+original_pre_fix_vs_prompt3,deals,78,77,2026.10.14 15:31:44,Balance,1 054.52,1 053.80
+original_pre_fix_vs_prompt3,deals,79,78,2026.10.15 08:50:00,Balance,1 054.52,1 053.80
+original_pre_fix_vs_prompt3,deals,80,79,2026.10.15 09:08:43,Balance,1 049.92,1 049.20
+original_pre_fix_vs_prompt3,deals,81,80,2026.10.19 09:40:00,Balance,1 049.92,1 049.20
+original_pre_fix_vs_prompt3,deals,82,81,2026.10.19 10:55:26,Balance,1 044.76,1 044.04
+original_pre_fix_vs_prompt3,deals,83,82,2026.10.20 08:40:00,Balance,1 044.76,1 044.04
+original_pre_fix_vs_prompt3,deals,84,83,2026.10.20 15:25:48,Balance,1 054.96,1 054.24
+original_pre_fix_vs_sizing_fix,orders,26,26,2026.08.19 08:35:00,Volume,0.06 / 0.06,0.07 / 0.07
+original_pre_fix_vs_sizing_fix,orders,27,27,2026.08.19 08:56:13,Volume,0.06 / 0.06,0.07 / 0.07
+original_pre_fix_vs_sizing_fix,deals,27,26,2026.08.19 08:35:00,Volume,0.06,0.07
+original_pre_fix_vs_sizing_fix,deals,28,27,2026.08.19 08:56:13,Volume,0.06,0.07
+original_pre_fix_vs_sizing_fix,deals,28,27,2026.08.19 08:56:13,Profit,-4.29,-5.01
+original_pre_fix_vs_sizing_fix,deals,28,27,2026.08.19 08:56:13,Balance,998.45,997.73
+original_pre_fix_vs_sizing_fix,deals,29,28,2026.08.20 09:20:00,Balance,998.45,997.73
+original_pre_fix_vs_sizing_fix,deals,30,29,2026.08.20 10:26:21,Balance,998.32,997.60
+original_pre_fix_vs_sizing_fix,deals,31,30,2026.08.21 08:35:00,Balance,998.32,997.60
+original_pre_fix_vs_sizing_fix,deals,32,31,2026.08.21 08:50:36,Balance,1 007.84,1 007.12
+original_pre_fix_vs_sizing_fix,deals,33,32,2026.08.25 09:25:00,Balance,1 007.84,1 007.12
+original_pre_fix_vs_sizing_fix,deals,34,33,2026.08.25 11:24:51,Balance,1 007.84,1 007.12
+original_pre_fix_vs_sizing_fix,deals,35,34,2026.08.26 08:35:01,Balance,1 007.84,1 007.12
+original_pre_fix_vs_sizing_fix,deals,36,35,2026.08.26 09:03:21,Balance,1 002.93,1 002.21
+original_pre_fix_vs_sizing_fix,deals,37,36,2026.08.28 11:55:00,Balance,1 002.93,1 002.21
+original_pre_fix_vs_sizing_fix,deals,38,37,2026.08.28 15:57:22,Balance,1 002.93,1 002.21
+original_pre_fix_vs_sizing_fix,deals,39,38,2026.08.31 08:55:00,Balance,1 002.93,1 002.21
+original_pre_fix_vs_sizing_fix,deals,40,39,2026.08.31 10:06:50,Balance,998.61,997.89
+original_pre_fix_vs_sizing_fix,deals,41,40,2026.09.01 09:15:00,Balance,998.61,997.89
+original_pre_fix_vs_sizing_fix,deals,42,41,2026.09.01 14:04:57,Balance,1 008.30,1 007.58
+original_pre_fix_vs_sizing_fix,deals,43,42,2026.09.03 08:40:00,Balance,1 008.30,1 007.58
+original_pre_fix_vs_sizing_fix,deals,44,43,2026.09.03 09:52:41,Balance,1 018.08,1 017.36
+original_pre_fix_vs_sizing_fix,deals,45,44,2026.09.04 09:30:00,Balance,1 018.08,1 017.36
+original_pre_fix_vs_sizing_fix,deals,46,45,2026.09.04 10:17:21,Balance,1 013.57,1 012.85
+original_pre_fix_vs_sizing_fix,deals,47,46,2026.09.07 08:40:00,Balance,1 013.57,1 012.85
+original_pre_fix_vs_sizing_fix,deals,48,47,2026.09.07 09:19:36,Balance,1 023.37,1 022.65
+original_pre_fix_vs_sizing_fix,deals,49,48,2026.09.09 09:05:00,Balance,1 023.37,1 022.65
+original_pre_fix_vs_sizing_fix,deals,50,49,2026.09.09 11:25:35,Balance,1 018.84,1 018.12
+original_pre_fix_vs_sizing_fix,deals,51,50,2026.09.10 08:35:02,Balance,1 018.84,1 018.12
+original_pre_fix_vs_sizing_fix,deals,52,51,2026.09.10 08:38:14,Balance,1 013.63,1 012.91
+original_pre_fix_vs_sizing_fix,deals,53,52,2026.09.11 08:40:00,Balance,1 013.63,1 012.91
+original_pre_fix_vs_sizing_fix,deals,54,53,2026.09.11 11:21:15,Balance,1 008.65,1 007.93
+original_pre_fix_vs_sizing_fix,deals,55,54,2026.09.18 10:40:00,Balance,1 008.65,1 007.93
+original_pre_fix_vs_sizing_fix,deals,56,55,2026.09.18 17:00:00,Balance,1 013.59,1 012.87
+original_pre_fix_vs_sizing_fix,deals,57,56,2026.09.21 08:45:00,Balance,1 013.59,1 012.87
+original_pre_fix_vs_sizing_fix,deals,58,57,2026.09.21 12:35:47,Balance,1 023.07,1 022.35
+original_pre_fix_vs_sizing_fix,deals,59,58,2026.09.22 09:05:00,Balance,1 023.07,1 022.35
+original_pre_fix_vs_sizing_fix,deals,60,59,2026.09.22 11:39:50,Balance,1 023.07,1 022.35
+original_pre_fix_vs_sizing_fix,deals,61,60,2026.09.23 08:35:00,Balance,1 023.07,1 022.35
+original_pre_fix_vs_sizing_fix,deals,62,61,2026.09.23 10:09:09,Balance,1 032.97,1 032.25
+original_pre_fix_vs_sizing_fix,deals,63,62,2026.09.24 08:35:00,Balance,1 032.97,1 032.25
+original_pre_fix_vs_sizing_fix,deals,64,63,2026.09.24 09:37:06,Balance,1 042.72,1 042.00
+original_pre_fix_vs_sizing_fix,deals,65,64,2026.09.30 08:35:00,Balance,1 042.72,1 042.00
+original_pre_fix_vs_sizing_fix,deals,66,65,2026.09.30 10:58:18,Balance,1 042.72,1 042.00
+original_pre_fix_vs_sizing_fix,deals,67,66,2026.10.01 08:55:00,Balance,1 042.72,1 042.00
+original_pre_fix_vs_sizing_fix,deals,68,67,2026.10.01 09:11:33,Balance,1 037.60,1 036.88
+original_pre_fix_vs_sizing_fix,deals,69,68,2026.10.02 10:25:00,Balance,1 037.60,1 036.88
+original_pre_fix_vs_sizing_fix,deals,70,69,2026.10.02 10:32:23,Balance,1 033.08,1 032.36
+original_pre_fix_vs_sizing_fix,deals,71,70,2026.10.08 08:45:00,Balance,1 033.08,1 032.36
+original_pre_fix_vs_sizing_fix,deals,72,71,2026.10.08 09:04:24,Balance,1 028.21,1 027.49
+original_pre_fix_vs_sizing_fix,deals,73,72,2026.10.09 08:55:00,Balance,1 028.21,1 027.49
+original_pre_fix_vs_sizing_fix,deals,74,73,2026.10.09 11:04:48,Balance,1 038.02,1 037.30
+original_pre_fix_vs_sizing_fix,deals,75,74,2026.10.12 10:05:01,Balance,1 038.02,1 037.30
+original_pre_fix_vs_sizing_fix,deals,76,75,2026.10.12 17:00:00,Balance,1 046.54,1 045.82
+original_pre_fix_vs_sizing_fix,deals,77,76,2026.10.14 08:45:00,Balance,1 046.54,1 045.82
+original_pre_fix_vs_sizing_fix,deals,78,77,2026.10.14 15:31:44,Balance,1 054.52,1 053.80
+original_pre_fix_vs_sizing_fix,deals,79,78,2026.10.15 08:50:00,Balance,1 054.52,1 053.80
+original_pre_fix_vs_sizing_fix,deals,80,79,2026.10.15 09:08:43,Balance,1 049.92,1 049.20
+original_pre_fix_vs_sizing_fix,deals,81,80,2026.10.19 09:40:00,Balance,1 049.92,1 049.20
+original_pre_fix_vs_sizing_fix,deals,82,81,2026.10.19 10:55:26,Balance,1 044.76,1 044.04
+original_pre_fix_vs_sizing_fix,deals,83,82,2026.10.20 08:40:00,Balance,1 044.76,1 044.04
+original_pre_fix_vs_sizing_fix,deals,84,83,2026.10.20 15:25:48,Balance,1 054.96,1 054.24

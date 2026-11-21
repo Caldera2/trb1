@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\tools\daily_monitor.py", line 596, in <module>
+    main()
+  File "C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\tools\daily_monitor.py", line 584, in main
+    review(args.date, out, snap, False); last_review = time.monotonic()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\tools\daily_monitor.py", line 373, in review
+    eq, log, ev = equity(day, out, final), logs(day, out), events(day)
+                                                           ^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\tools\daily_monitor.py", line 83, in events
+    result = powershell("$e=Get-WinEvent -FilterHashtable @{LogName='System';"
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\tools\daily_monitor.py", line 62, in powershell
+    result = subprocess.run(["powershell.exe", "-NoProfile", "-Command", code],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1632, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['powershell.exe', '-NoProfile', '-Command', "$e=Get-WinEvent -FilterHashtable @{LogName='System';StartTime=[datetime]'2026-10-28T00:00:00';EndTime=[datetime]'2026-10-29T00:00:00';Id=1074,41,42,12,13,6005,6006,6008} -ErrorAction SilentlyContinue | Where-Object {$_.ProviderName -in @('User32','Microsoft-Windows-Kernel-Power','Microsoft-Windows-Kernel-General','EventLog')};ConvertTo-Json -InputObject @($e | Select-Object @{n='time';e={$_.TimeCreated.ToString('o')}},Id,ProviderName,Message) -Depth 3"]' timed out after 30 seconds

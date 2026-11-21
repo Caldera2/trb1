@@ -1,0 +1,11 @@
+{
+  "symbol": "USDJPY",
+  "entry": 160.0,
+  "SL": 160.05,
+  "target_volume": 0.07,
+  "reference_volume": 100.0,
+  "reference_loss": 3124.02,
+  "estimated_candidate_loss": 2.186814,
+  "native_candidate_loss": 2.19,
+  "budget": 2.1884069999999998
+}

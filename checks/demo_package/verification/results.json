@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "offline_tool_checks": 14,
+  "tool_check_failures": 0,
+  "self_comparison_trades": 137,
+  "self_comparison_same": 137,
+  "wrong_period_rejected": true,
+  "all_14_L1_to_L4_names_preserved": true,
+  "historical_2026_10_14_log_split_lines": 127,
+  "all_6_installed_and_workspace_files_unchanged": true,
+  "all_228_input_comparisons_checked": true,
+  "only_3_magic_values_changed_in_package_presets": true,
+  "tests_command": "python tools/check_tools.py",
+  "frozen_files_command": "python tools/verify_frozen_files.py",
+  "scope": "Offline package verification; no new MT5 test run or actual restart",
+  "equity_audit_checks": 8,
+  "equity_audit_failures": 0,
+  "logger_native_compile": "0 errors, 0 warnings",
+  "logger_read_only_source_audit": "PASS",
+  "logger_runtime": "NOT EXERCISED; not attached"
+}

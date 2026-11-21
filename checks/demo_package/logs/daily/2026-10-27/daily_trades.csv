@@ -1,0 +1,4 @@
+date,symbol,magic,session,position_id,side,signal_price,intended_entry_quote,entry_time,entry,SL,TP,lots,intended_risk_USD,native_loss_at_SL_USD,exit_time,exit_price,exit_reason,entry_slippage,exit_slippage,net_profit_USD,BE_count,skip_reasons,evidence_status,evidence_ref
+2026-10-27,EURUSD,26021201,0,,NONE,,,,,,,,,,,,,,,,,,AS_OF_EXPORT_NO_ENTRY,review_final.json or review_latest.json
+2026-10-27,GBPUSD,26021202,0,,NONE,,,,,,,,,,,,,,,,,,AS_OF_EXPORT_NO_ENTRY,review_final.json or review_latest.json
+2026-10-27,USDJPY,26021203,0,,NONE,,,,,,,,,,,,,,,,,,AS_OF_EXPORT_NO_ENTRY,review_final.json or review_latest.json

@@ -1,0 +1,789 @@
+KO	0	23:02:06.078	Tester	"ORB_EA.ex5" X64
+DD	0	23:02:06.307	Tester	ETHUSD: history check started
+DO	0	23:02:06.652	Tester	ETHUSD: preliminary downloading of M1 history started
+MD	0	23:02:52.597	Tester	ETHUSD: 20% history downloaded
+DO	0	23:03:07.766	Tester	ETHUSD: 31% history downloaded
+CF	0	23:03:30.446	Tester	ETHUSD: 40% history downloaded
+GI	0	23:03:54.609	Tester	ETHUSD: 50% history downloaded
+CP	0	23:04:17.138	Tester	ETHUSD: 60% history downloaded
+NK	0	23:04:43.979	Tester	ETHUSD: 70% history downloaded
+PR	0	23:05:01.902	Tester	ETHUSD: 80% history downloaded
+EJ	0	23:05:25.509	Tester	ETHUSD: 91% history downloaded
+PN	0	23:05:44.242	Tester	ETHUSD: preliminary downloading of M1 history completed in 0:03:38.140
+PJ	0	23:05:44.242	Tester	ETHUSD: history data begins from 2024.12.30 00:00
+PI	0	23:05:44.243	Tester	ETHUSD: preliminary downloading of history ticks started, it may take quite a long time
+HO	0	23:05:44.243	Tester	ETHUSD: "bases\Headway-Demo\ticks\ETHUSD\202610.tkc" download
+IQ	0	23:11:07.066	Tester	ETHUSD: 32% ticks downloaded (39.71 Kb/sec)
+IG	0	23:11:07.066	Tester	ETHUSD: "bases\Headway-Demo\ticks\ETHUSD\202609.tkc" download (39.71 Kb/sec)
+NL	0	23:12:55.001	Tester	ETHUSD: 41% ticks downloaded (39.77 Kb/sec)
+PS	0	23:15:41.600	Tester	ETHUSD: 54% ticks downloaded (36.26 Kb/sec)
+JJ	0	23:17:19.527	Tester	ETHUSD: 64% ticks downloaded (37.67 Kb/sec)
+JL	0	23:17:19.527	Tester	ETHUSD: "bases\Headway-Demo\ticks\ETHUSD\202608.tkc" download (35.89 Kb/sec)
+EE	0	23:18:15.043	Tester	ETHUSD: 70% ticks downloaded (40.38 Kb/sec)
+OL	0	23:18:44.251	Tester	ETHUSD: 88% ticks downloaded (44.16 Kb/sec)
+PS	0	23:19:15.490	Tester	ETHUSD: preliminary downloading of history ticks completed, 37.47 Mb in 0:13:31.250 (47.30 Kb/sec)
+IJ	0	23:19:15.490	Tester	ETHUSD: ticks data begins from 2026.07.22 00:00
+ND	0	23:19:15.490	Tester	ETHUSD: history data begins from 2024.01.01 00:00
+EO	0	23:19:15.490	Tester	ETHUSD: ticks data begins from 2026.07.22 00:00
+GF	0	23:19:15.857	Core 1	agent process started on 127.0.0.1:3000
+RN	0	23:19:15.857	Core 1	connecting to 127.0.0.1:3000
+KG	0	23:19:16.370	Core 1	connected
+OF	0	23:19:16.382	Core 1	authorized (agent build 6230)
+JQ	0	23:19:16.385	Tester	ETHUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00
+QL	0	23:19:16.395	Core 1	common synchronization completed
+EG	0	23:19:16.496	Core 1	ETHUSD: history for 2025 year synchronized
+RL	0	23:19:16.571	Core 1	ETHUSD: history for 2026 year synchronized
+DH	0	23:19:16.571	Core 1	ETHUSD: history synchronization completed [7492 Kb]
+RJ	0	23:19:16.572	Core 1	ETHUSD: 7.32 Mb of history processed in 0:00:00.172
+KS	0	23:19:16.620	Core 1	ETHUSD: ticks synchronization [13173 Kb]
+HK	0	23:19:16.788	Core 1	ETHUSD: ticks synchronization [14053 Kb]
+NS	0	23:19:16.926	Core 1	ETHUSD: ticks synchronization [10275 Kb]
+IF	0	23:19:17.017	Core 1	ETHUSD: ticks synchronization completed [405 Kb]
+FR	0	23:19:20.730	Core 1	MetaTester 5 started on 127.0.0.1:3000
+JH	0	23:19:20.730	Core 1	cloud network mode is off
+GR	0	23:19:20.730	Core 1	initialization finished
+LK	0	23:19:20.730	Core 1	login (build 6230)
+LD	0	23:19:20.730	Core 1	22188 bytes of account info loaded
+KQ	0	23:19:20.730	Core 1	1478 bytes of tester parameters loaded
+CE	0	23:19:20.730	Core 1	43716 bytes of input parameters loaded
+RR	0	23:19:20.730	Core 1	1579 bytes of symbols list loaded (300 symbols)
+CS	0	23:19:20.730	Core 1	expert file added: Experts\ORB_EA.ex5. 131206 bytes loaded
+DH	0	23:19:20.730	Core 1	7526 Mb available, 93 blocks set for ticks generating
+CR	0	23:19:20.730	Core 1	initial deposit 993.00 USD, leverage 1:1000
+PJ	0	23:19:20.730	Core 1	successfully initialized
+OP	0	23:19:20.730	Core 1	131 Kb of total initialization data received
+OG	0	23:19:20.730	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+DN	0	23:19:20.730	Core 1	ETHUSD: symbol to be synchronized
+PI	0	23:19:20.730	Core 1	ETHUSD: symbol synchronized, 3880 bytes of symbol info received
+II	0	23:19:20.730	Core 1	ETHUSD: load 7.32 Mb of history data to synchronize in 0:00:00.207
+RS	0	23:19:20.730	Core 1	ETHUSD: history synchronized from 2025.01.01 to 2026.10.21
+CK	0	23:19:20.730	Core 1	ETHUSD: ticks synchronization started
+HS	0	23:19:20.730	Core 1	ETHUSD: load 36.98 Mb of tick data to synchronize in 0:00:00.421
+OQ	0	23:19:20.730	Core 1	ETHUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+ND	0	23:19:20.730	Core 1	ETHUSD,M5: history cache allocated for 181942 bars and contains 163222 bars from 2025.01.01 00:00 to 2026.07.21 23:55
+MS	0	23:19:20.730	Core 1	ETHUSD,M5: history begins from 2025.01.01 00:00
+NI	0	23:19:20.730	Core 1	ETHUSD,M5 (Headway-Demo): generating based on real ticks
+FM	0	23:19:20.730	Core 1	ETHUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00 started with inputs:
+PR	0	23:19:20.730	Core 1	  01 Identity and signal=
+EK	0	23:19:20.730	Core 1	  InpMagic=26021105
+HL	0	23:19:20.730	Core 1	  InpSignalTF=5
+ON	0	23:19:20.730	Core 1	  InpTouchEntry=false
+DF	0	23:19:20.730	Core 1	  InpRangeMinutes=30
+QQ	0	23:19:20.730	Core 1	  InpMaxTrades=1
+JP	0	23:19:20.730	Core 1	  InpBufferMode=0
+EH	0	23:19:20.730	Core 1	  InpBufferPoints=10
+PQ	0	23:19:20.730	Core 1	  InpATRPeriod=14
+MM	0	23:19:20.730	Core 1	  InpBufferATR=0.10
+OG	0	23:19:20.730	Core 1	  02 Broker clock (explicit in live AND tester)=
+NS	0	23:19:20.730	Core 1	  InpBrokerUTCMinutes=120
+PE	0	23:19:20.730	Core 1	  InpBrokerDST=1
+LS	0	23:19:20.730	Core 1	  03 Session A=
+RR	0	23:19:20.730	Core 1	  InpSessionA=true
+RD	0	23:19:20.730	Core 1	  InpZoneA=0
+PL	0	23:19:20.730	Core 1	  InpStartA=08:00
+GQ	0	23:19:20.730	Core 1	  InpEndA=17:00
+RE	0	23:19:20.730	Core 1	  InpCutoffA=12:00
+GQ	0	23:19:20.730	Core 1	  04 Session B (optional)=
+RJ	0	23:19:20.730	Core 1	  InpSessionB=false
+HF	0	23:19:20.730	Core 1	  InpZoneB=3
+MR	0	23:19:20.730	Core 1	  InpStartB=09:30
+CG	0	23:19:20.730	Core 1	  InpEndB=16:00
+EF	0	23:19:20.730	Core 1	  InpCutoffB=12:00
+DS	0	23:19:20.730	Core 1	  05 Stops, targets and management=
+DK	0	23:19:20.730	Core 1	  InpStopMode=0
+NQ	0	23:19:20.730	Core 1	  InpStopATR=1.5
+IQ	0	23:19:20.730	Core 1	  InpTargetMode=0
+FE	0	23:19:20.730	Core 1	  InpTargetR=2.0
+CP	0	23:19:20.730	Core 1	  InpTargetRange=2.0
+DM	0	23:19:20.730	Core 1	  InpBreakEven=true
+II	0	23:19:20.730	Core 1	  InpBreakEvenR=1.0
+IL	0	23:19:20.730	Core 1	  InpPartial=false
+OG	0	23:19:20.730	Core 1	  InpPartialR=1.0
+LJ	0	23:19:20.730	Core 1	  InpPartialPercent=50.0
+EP	0	23:19:20.730	Core 1	  InpTrailing=0
+QF	0	23:19:20.730	Core 1	  InpTrailATR=1.0
+MI	0	23:19:20.730	Core 1	  InpTrailRange=0.5
+DP	0	23:19:20.730	Core 1	  InpHardExit=true
+JF	0	23:19:20.730	Core 1	  InpExitTime=
+RF	0	23:19:20.730	Core 1	  06 Risk and execution=
+MR	0	23:19:20.730	Core 1	  InpSizing=0
+LK	0	23:19:20.730	Core 1	  InpRiskPercent=0.5
+HR	0	23:19:20.730	Core 1	  InpFixedLots=0.01
+IS	0	23:19:20.730	Core 1	  InpMaxDailyLoss=2.0
+MH	0	23:19:20.730	Core 1	  InpMaxConsecutiveLosses=3
+QQ	0	23:19:20.730	Core 1	  InpDeviationPoints=20
+KK	0	23:19:20.730	Core 1	  InpRetries=2
+JJ	0	23:19:20.730	Core 1	  InpRetryDelayMs=200
+HN	0	23:19:20.730	Core 1	  07 Trend, range and volatility filters=
+DG	0	23:19:20.730	Core 1	  InpEMAFilter=true
+KP	0	23:19:20.730	Core 1	  InpTrendTF=16385
+MH	0	23:19:20.730	Core 1	  InpEMAPeriod=200
+FG	0	23:19:20.730	Core 1	  InpVWAPFilter=false
+OQ	0	23:19:20.730	Core 1	  InpRangeFilter=false
+LK	0	23:19:20.730	Core 1	  InpRangeMinATR=0.05
+MP	0	23:19:20.730	Core 1	  InpRangeMaxATR=0.80
+OL	0	23:19:20.730	Core 1	  InpVolatilityFilter=false
+GH	0	23:19:20.730	Core 1	  InpVolatilityDays=60
+MQ	0	23:19:20.730	Core 1	  InpVolatilityLow=10
+KD	0	23:19:20.730	Core 1	  InpVolatilityHigh=90
+RD	0	23:19:20.730	Core 1	  08 Spread, news, weekday and gap filters=
+NE	0	23:19:20.730	Core 1	  InpSpreadFilter=true
+CF	0	23:19:20.730	Core 1	  InpMaxSpreadPoints=40
+CN	0	23:19:20.730	Core 1	  InpNewsFilter=false
+MK	0	23:19:20.730	Core 1	  InpNewsBeforeMinutes=30
+RO	0	23:19:20.730	Core 1	  InpNewsAfterMinutes=30
+QR	0	23:19:20.730	Core 1	  InpNewsCurrencies=
+QF	0	23:19:20.730	Core 1	  InpManualBlackouts=
+KQ	0	23:19:20.730	Core 1	  InpWeekdayFilter=true
+GF	0	23:19:20.730	Core 1	  InpMonday=true
+HG	0	23:19:20.730	Core 1	  InpTuesday=true
+GM	0	23:19:20.730	Core 1	  InpWednesday=true
+QE	0	23:19:20.730	Core 1	  InpThursday=true
+DI	0	23:19:20.730	Core 1	  InpFriday=true
+OL	0	23:19:20.730	Core 1	  InpSaturday=false
+DJ	0	23:19:20.730	Core 1	  InpSunday=false
+NM	0	23:19:20.730	Core 1	  InpGapFilter=false
+CN	0	23:19:20.730	Core 1	  InpGapMaxATR=0.50
+DJ	0	23:19:20.730	Core 1	  09 Display and diagnostics=
+FP	0	23:19:20.730	Core 1	  InpVerbosity=2
+CI	0	23:19:20.730	Core 1	  InpPanel=true
+JD	0	23:19:20.730	Core 1	  InpPush=false
+KR	0	23:19:20.730	Core 1	  InpAlerts=false
+FH	0	23:19:20.730	Core 1	ETHUSD,Daily: history cache allocated for 632 bars and contains 567 bars from 2025.01.01 00:00 to 2026.07.21 00:00
+NK	0	23:19:20.730	Core 1	ETHUSD,Daily: history begins from 2025.01.01 00:00
+EQ	0	23:19:20.730	Core 1	ETHUSD,H1: history cache allocated for 15168 bars and contains 13608 bars from 2025.01.01 00:00 to 2026.07.21 23:00
+DN	0	23:19:20.730	Core 1	ETHUSD,H1: history begins from 2025.01.01 00:00
+OD	0	23:19:20.730	Core 1	2026.07.22 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260722 equity baseline 993.00
+RH	0	23:19:20.730	Core 1	2026.07.22 00:00:00   ORB [ETHUSD / 26021105] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+HE	0	23:19:20.730	Core 1	2026.07.22 00:00:00   ORB [ETHUSD / 26021105] News filter disabled by input
+LI	0	23:19:20.730	Core 1	ETHUSD : real ticks begin from 2026.07.22 00:00:00
+KN	0	23:19:20.730	Core 1	ETHUSD,M1: history cache allocated for 908161 bars and contains 814561 bars from 2025.01.01 00:00 to 2026.07.21 23:59
+FM	0	23:19:20.730	Core 1	ETHUSD,M1: 510 bars from 2026.07.22 00:00 to 2026.07.22 08:30 added
+CR	0	23:19:20.730	Core 1	ETHUSD,M1: history begins from 2025.01.01 00:00
+GG	0	23:19:20.730	Core 1	2026.07.22 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260722 range high=1936.63 low=1921.31 server [2026.07.22 08:00,2026.07.22 08:30)
+OJ	0	23:19:20.730	Core 1	2026.07.22 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+PG	0	23:19:20.730	Core 1	2026.07.22 08:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+CD	0	23:19:20.730	Core 1	2026.07.22 11:15:02   ORB [ETHUSD / 26021105] PASS session weekday
+KQ	0	23:19:20.730	Core 1	2026.07.22 11:15:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=477.00 max=40.00
+DN	0	23:19:20.730	Core 1	2026.07.22 11:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+KJ	0	23:19:20.730	Core 1	2026.07.22 11:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+MG	0	23:19:20.730	Core 1	2026.07.23 00:00:20   ORB [ETHUSD / 26021105] Broker day 20260723 equity baseline 993.00
+KG	0	23:19:20.730	Core 1	2026.07.23 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260723 range high=1925.30 low=1917.98 server [2026.07.23 08:00,2026.07.23 08:30)
+MM	0	23:19:20.730	Core 1	2026.07.23 08:35:07   ORB [ETHUSD / 26021105] PASS session weekday
+DF	0	23:19:20.730	Core 1	2026.07.23 08:35:07   ORB [ETHUSD / 26021105] BLOCK spread points actual=474.00 max=40.00
+MG	0	23:19:20.730	Core 1	2026.07.23 09:50:07   ORB [ETHUSD / 26021105] PASS session weekday
+HP	0	23:19:20.730	Core 1	2026.07.23 09:50:07   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+FQ	0	23:19:20.730	Core 1	2026.07.23 10:15:10   ORB [ETHUSD / 26021105] PASS session weekday
+NJ	0	23:19:20.730	Core 1	2026.07.23 10:15:10   ORB [ETHUSD / 26021105] BLOCK spread points actual=501.00 max=40.00
+RD	0	23:19:20.730	Core 1	2026.07.24 00:00:09   ORB [ETHUSD / 26021105] Broker day 20260724 equity baseline 993.00
+EH	0	23:19:20.730	Core 1	2026.07.24 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260724 range high=1880.96 low=1872.80 server [2026.07.24 08:00,2026.07.24 08:30)
+EM	0	23:19:20.730	Core 1	2026.07.24 09:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+MI	0	23:19:20.730	Core 1	2026.07.24 09:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=484.00 max=40.00
+II	0	23:19:20.730	Core 1	2026.07.25 00:00:17   ORB [ETHUSD / 26021105] Broker day 20260725 equity baseline 993.00
+OG	0	23:19:20.730	Core 1	2026.07.25 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260725 M1 coverage 29/30 (history unavailable or missing minutes)
+EI	0	23:19:20.730	Core 1	2026.07.26 00:00:08   ORB [ETHUSD / 26021105] Broker day 20260726 equity baseline 993.00
+DD	0	23:19:20.730	Core 1	2026.07.26 08:30:09   ORB [ETHUSD / 26021105] ORB|0|20260726 M1 coverage 29/30 (history unavailable or missing minutes)
+JF	0	23:19:20.730	Core 1	2026.07.27 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260727 equity baseline 993.00
+JF	0	23:19:20.730	Core 1	2026.07.27 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260727 range high=1959.70 low=1951.70 server [2026.07.27 08:00,2026.07.27 08:30)
+CK	0	23:19:20.730	Core 1	2026.07.27 08:55:03   ORB [ETHUSD / 26021105] PASS session weekday
+GG	0	23:19:20.730	Core 1	2026.07.27 08:55:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=484.00 max=40.00
+RJ	0	23:19:20.730	Core 1	2026.07.28 00:00:10   ORB [ETHUSD / 26021105] Broker day 20260728 equity baseline 993.00
+ES	0	23:19:20.730	Core 1	2026.07.28 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260728 range high=1888.97 low=1877.94 server [2026.07.28 08:00,2026.07.28 08:30)
+DI	0	23:19:20.730	Core 1	2026.07.29 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260729 equity baseline 993.00
+EE	0	23:19:20.730	Core 1	2026.07.29 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260729 range high=1910.14 low=1902.85 server [2026.07.29 08:00,2026.07.29 08:30)
+NH	0	23:19:20.730	Core 1	2026.07.29 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+FD	0	23:19:20.730	Core 1	2026.07.29 08:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=484.00 max=40.00
+JE	0	23:19:20.730	Core 1	2026.07.29 09:15:03   ORB [ETHUSD / 26021105] PASS session weekday
+PN	0	23:19:20.730	Core 1	2026.07.29 09:15:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=475.00 max=40.00
+DP	0	23:19:20.730	Core 1	2026.07.30 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260730 equity baseline 993.00
+GL	0	23:19:20.730	Core 1	2026.07.30 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260730 range high=1903.76 low=1899.38 server [2026.07.30 08:00,2026.07.30 08:30)
+HQ	0	23:19:20.730	Core 1	2026.07.30 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+FM	0	23:19:20.730	Core 1	2026.07.30 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=482.00 max=40.00
+JK	0	23:19:20.730	Core 1	2026.07.30 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+GG	0	23:19:20.730	Core 1	2026.07.30 09:30:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=483.00 max=40.00
+NE	0	23:19:20.730	Core 1	2026.07.30 10:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+PQ	0	23:19:20.730	Core 1	2026.07.30 10:05:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=475.00 max=40.00
+GN	0	23:19:20.730	Core 1	2026.07.30 10:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+EK	0	23:19:20.730	Core 1	2026.07.30 10:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=479.00 max=40.00
+JH	0	23:19:20.730	Core 1	2026.07.30 11:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+RE	0	23:19:20.730	Core 1	2026.07.30 11:15:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=505.00 max=40.00
+RM	0	23:19:20.730	Core 1	2026.07.31 00:00:29   ORB [ETHUSD / 26021105] Broker day 20260731 equity baseline 993.00
+PQ	0	23:19:20.730	Core 1	2026.07.31 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260731 range high=1908.65 low=1903.80 server [2026.07.31 08:00,2026.07.31 08:30)
+CD	0	23:19:20.730	Core 1	2026.07.31 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+GP	0	23:19:20.730	Core 1	2026.07.31 08:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=495.00 max=40.00
+GN	0	23:19:20.730	Core 1	2026.07.31 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+KJ	0	23:19:20.730	Core 1	2026.07.31 09:30:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=491.00 max=40.00
+KK	0	23:19:20.730	Core 1	2026.07.31 09:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+ID	0	23:19:20.730	Core 1	2026.07.31 09:45:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=471.00 max=40.00
+IJ	0	23:19:20.730	Core 1	2026.08.01 00:00:37   ORB [ETHUSD / 26021105] Broker day 20260801 equity baseline 993.00
+CP	0	23:19:20.730	Core 1	2026.08.01 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260801 M1 coverage 29/30 (history unavailable or missing minutes)
+OJ	0	23:19:20.730	Core 1	2026.08.02 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260802 equity baseline 993.00
+IS	0	23:19:20.730	Core 1	2026.08.02 08:31:00   ORB [ETHUSD / 26021105] ORB|0|20260802 range high=1882.02 low=1876.18 server [2026.08.02 08:00,2026.08.02 08:30)
+RK	0	23:19:20.730	Core 1	2026.08.02 08:40:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+PO	0	23:19:20.730	Core 1	2026.08.02 09:10:13   ORB [ETHUSD / 26021105] BLOCK session weekday
+FR	0	23:19:20.730	Core 1	2026.08.02 10:55:18   ORB [ETHUSD / 26021105] BLOCK session weekday
+MF	0	23:19:20.730	Core 1	2026.08.02 11:25:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+FH	0	23:19:20.730	Core 1	2026.08.03 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260803 equity baseline 993.00
+RD	0	23:19:20.730	Core 1	2026.08.03 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260803 range high=1858.11 low=1852.93 server [2026.08.03 08:00,2026.08.03 08:30)
+PI	0	23:19:20.730	Core 1	2026.08.03 08:50:02   ORB [ETHUSD / 26021105] PASS session weekday
+NE	0	23:19:20.730	Core 1	2026.08.03 08:50:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=486.00 max=40.00
+OS	0	23:19:20.730	Core 1	2026.08.03 09:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+LO	0	23:19:20.730	Core 1	2026.08.03 09:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=511.00 max=40.00
+DS	0	23:19:20.730	Core 1	2026.08.04 00:00:32   ORB [ETHUSD / 26021105] Broker day 20260804 equity baseline 993.00
+QK	0	23:19:20.730	Core 1	2026.08.04 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260804 range high=1870.09 low=1864.06 server [2026.08.04 08:00,2026.08.04 08:30)
+RN	0	23:19:20.730	Core 1	2026.08.04 09:15:12   ORB [ETHUSD / 26021105] PASS session weekday
+GJ	0	23:19:20.730	Core 1	2026.08.04 09:15:12   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+LH	0	23:19:20.730	Core 1	2026.08.04 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+KD	0	23:19:20.730	Core 1	2026.08.04 09:30:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+LM	0	23:19:20.730	Core 1	2026.08.05 00:00:27   ORB [ETHUSD / 26021105] Broker day 20260805 equity baseline 993.00
+RR	0	23:19:20.730	Core 1	2026.08.05 08:30:09   ORB [ETHUSD / 26021105] ORB|0|20260805 range high=1877.25 low=1866.60 server [2026.08.05 08:00,2026.08.05 08:30)
+RG	0	23:19:20.730	Core 1	2026.08.05 10:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+OP	0	23:19:20.730	Core 1	2026.08.05 10:20:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=483.00 max=40.00
+FN	0	23:19:20.730	Core 1	2026.08.06 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260806 equity baseline 993.00
+DN	0	23:19:20.730	Core 1	2026.08.06 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260806 range high=1918.24 low=1906.89 server [2026.08.06 08:00,2026.08.06 08:30)
+KL	0	23:19:20.730	Core 1	2026.08.07 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260807 equity baseline 993.00
+MQ	0	23:19:20.730	Core 1	2026.08.07 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260807 range high=1898.87 low=1895.92 server [2026.08.07 08:00,2026.08.07 08:30)
+JD	0	23:19:20.730	Core 1	2026.08.07 08:35:05   ORB [ETHUSD / 26021105] PASS session weekday
+CP	0	23:19:20.730	Core 1	2026.08.07 08:35:05   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+RN	0	23:19:20.730	Core 1	2026.08.07 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+MJ	0	23:19:20.730	Core 1	2026.08.07 08:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+MG	0	23:19:20.730	Core 1	2026.08.08 00:00:55   ORB [ETHUSD / 26021105] Broker day 20260808 equity baseline 993.00
+HJ	0	23:19:20.730	Core 1	2026.08.08 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260808 M1 coverage 26/30 (history unavailable or missing minutes)
+FD	0	23:19:20.730	Core 1	2026.08.09 00:01:17   ORB [ETHUSD / 26021105] Broker day 20260809 equity baseline 993.00
+OJ	0	23:19:20.730	Core 1	2026.08.09 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260809 M1 coverage 26/30 (history unavailable or missing minutes)
+KD	0	23:19:20.730	Core 1	2026.08.10 00:00:35   ORB [ETHUSD / 26021105] Broker day 20260810 equity baseline 993.00
+KI	0	23:19:20.730	Core 1	2026.08.10 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260810 range high=1921.24 low=1915.80 server [2026.08.10 08:00,2026.08.10 08:30)
+FL	0	23:19:20.730	Core 1	2026.08.10 08:40:05   ORB [ETHUSD / 26021105] PASS session weekday
+LH	0	23:19:20.730	Core 1	2026.08.10 08:40:05   ORB [ETHUSD / 26021105] BLOCK spread points actual=468.00 max=40.00
+QI	0	23:19:20.730	Core 1	2026.08.11 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260811 equity baseline 993.00
+MG	0	23:19:20.730	Core 1	2026.08.11 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260811 M1 coverage 27/30 (history unavailable or missing minutes)
+HF	0	23:19:20.730	Core 1	2026.08.12 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260812 equity baseline 993.00
+MF	0	23:19:20.730	Core 1	2026.08.12 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260812 range high=1891.64 low=1887.50 server [2026.08.12 08:00,2026.08.12 08:30)
+NK	0	23:19:20.730	Core 1	2026.08.12 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+OG	0	23:19:20.730	Core 1	2026.08.12 08:35:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=483.00 max=40.00
+RE	0	23:19:20.730	Core 1	2026.08.12 09:25:03   ORB [ETHUSD / 26021105] PASS session weekday
+JQ	0	23:19:20.730	Core 1	2026.08.12 09:25:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=466.00 max=40.00
+PO	0	23:19:20.730	Core 1	2026.08.12 09:55:04   ORB [ETHUSD / 26021105] PASS session weekday
+FK	0	23:19:20.730	Core 1	2026.08.12 09:55:04   ORB [ETHUSD / 26021105] BLOCK spread points actual=493.00 max=40.00
+RH	0	23:19:20.730	Core 1	2026.08.12 11:00:01   ORB [ETHUSD / 26021105] PASS session weekday
+GE	0	23:19:20.730	Core 1	2026.08.12 11:00:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+HM	0	23:19:20.730	Core 1	2026.08.13 00:00:16   ORB [ETHUSD / 26021105] Broker day 20260813 equity baseline 993.00
+JQ	0	23:19:20.730	Core 1	2026.08.13 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260813 range high=1900.51 low=1892.40 server [2026.08.13 08:00,2026.08.13 08:30)
+DD	0	23:19:20.730	Core 1	2026.08.13 11:35:02   ORB [ETHUSD / 26021105] PASS session weekday
+QP	0	23:19:20.730	Core 1	2026.08.13 11:35:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+IN	0	23:19:20.730	Core 1	2026.08.13 11:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+DJ	0	23:19:20.730	Core 1	2026.08.13 11:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=496.00 max=40.00
+LG	0	23:19:20.730	Core 1	2026.08.14 00:00:34   ORB [ETHUSD / 26021105] Broker day 20260814 equity baseline 993.00
+CH	0	23:19:20.730	Core 1	2026.08.14 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260814 range high=1886.23 low=1881.16 server [2026.08.14 08:00,2026.08.14 08:30)
+EM	0	23:19:20.730	Core 1	2026.08.14 09:15:01   ORB [ETHUSD / 26021105] PASS session weekday
+CI	0	23:19:20.730	Core 1	2026.08.14 09:15:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=471.00 max=40.00
+DH	0	23:19:20.730	Core 1	2026.08.15 00:00:18   ORB [ETHUSD / 26021105] Broker day 20260815 equity baseline 993.00
+MF	0	23:19:20.730	Core 1	2026.08.15 08:30:03   ORB [ETHUSD / 26021105] ORB|0|20260815 M1 coverage 26/30 (history unavailable or missing minutes)
+DI	0	23:19:20.730	Core 1	2026.08.16 00:02:23   ORB [ETHUSD / 26021105] Broker day 20260816 equity baseline 993.00
+OG	0	23:19:20.730	Core 1	2026.08.16 08:30:20   ORB [ETHUSD / 26021105] ORB|0|20260816 M1 coverage 27/30 (history unavailable or missing minutes)
+KI	0	23:19:20.730	Core 1	2026.08.17 00:00:04   ORB [ETHUSD / 26021105] Broker day 20260817 equity baseline 993.00
+FF	0	23:19:20.730	Core 1	2026.08.17 08:30:03   ORB [ETHUSD / 26021105] ORB|0|20260817 range high=1904.23 low=1900.02 server [2026.08.17 08:00,2026.08.17 08:30)
+DK	0	23:19:20.730	Core 1	2026.08.17 08:40:02   ORB [ETHUSD / 26021105] PASS session weekday
+LD	0	23:19:20.730	Core 1	2026.08.17 08:40:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=477.00 max=40.00
+CE	0	23:19:20.730	Core 1	2026.08.17 09:00:04   ORB [ETHUSD / 26021105] PASS session weekday
+HQ	0	23:19:20.730	Core 1	2026.08.17 09:00:04   ORB [ETHUSD / 26021105] BLOCK spread points actual=489.00 max=40.00
+RO	0	23:19:20.730	Core 1	2026.08.17 09:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+KK	0	23:19:20.730	Core 1	2026.08.17 09:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=487.00 max=40.00
+FI	0	23:19:20.730	Core 1	2026.08.17 10:25:04   ORB [ETHUSD / 26021105] PASS session weekday
+OE	0	23:19:20.730	Core 1	2026.08.17 10:25:04   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+MS	0	23:19:20.730	Core 1	2026.08.17 11:05:08   ORB [ETHUSD / 26021105] PASS session weekday
+RO	0	23:19:20.730	Core 1	2026.08.17 11:05:08   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+QR	0	23:19:20.730	Core 1	2026.08.18 00:00:11   ORB [ETHUSD / 26021105] Broker day 20260818 equity baseline 993.00
+JK	0	23:19:20.730	Core 1	2026.08.18 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260818 range high=1898.92 low=1895.11 server [2026.08.18 08:00,2026.08.18 08:30)
+PN	0	23:19:20.730	Core 1	2026.08.18 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+NJ	0	23:19:20.730	Core 1	2026.08.18 08:35:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=475.00 max=40.00
+CH	0	23:19:20.730	Core 1	2026.08.18 09:05:11   ORB [ETHUSD / 26021105] PASS session weekday
+LD	0	23:19:20.730	Core 1	2026.08.18 09:05:11   ORB [ETHUSD / 26021105] BLOCK spread points actual=476.00 max=40.00
+ER	0	23:19:20.730	Core 1	2026.08.18 09:25:02   ORB [ETHUSD / 26021105] PASS session weekday
+CN	0	23:19:20.730	Core 1	2026.08.18 09:25:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=486.00 max=40.00
+ML	0	23:19:20.730	Core 1	2026.08.18 11:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+JH	0	23:19:20.730	Core 1	2026.08.18 11:20:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=472.00 max=40.00
+RF	0	23:19:20.730	Core 1	2026.08.18 11:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+KR	0	23:19:20.730	Core 1	2026.08.18 11:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=474.00 max=40.00
+GS	0	23:19:20.730	Core 1	2026.08.18 11:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+DL	0	23:19:20.730	Core 1	2026.08.18 11:55:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+MR	0	23:19:20.730	Core 1	2026.08.19 00:00:08   ORB [ETHUSD / 26021105] Broker day 20260819 equity baseline 993.00
+MJ	0	23:19:20.730	Core 1	2026.08.19 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260819 range high=1913.72 low=1910.10 server [2026.08.19 08:00,2026.08.19 08:30)
+EO	0	23:19:20.730	Core 1	2026.08.19 09:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+CK	0	23:19:20.730	Core 1	2026.08.19 09:05:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=468.00 max=40.00
+GI	0	23:19:20.730	Core 1	2026.08.19 09:50:01   ORB [ETHUSD / 26021105] PASS session weekday
+ME	0	23:19:20.730	Core 1	2026.08.19 09:50:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=471.00 max=40.00
+OL	0	23:19:20.730	Core 1	2026.08.20 00:00:02   ORB [ETHUSD / 26021105] Broker day 20260820 equity baseline 993.00
+DQ	0	23:19:20.730	Core 1	2026.08.20 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260820 range high=2256.48 low=2249.13 server [2026.08.20 08:00,2026.08.20 08:30)
+HD	0	23:19:20.730	Core 1	2026.08.20 08:50:01   ORB [ETHUSD / 26021105] PASS session weekday
+GP	0	23:19:20.730	Core 1	2026.08.20 08:50:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=472.00 max=40.00
+RN	0	23:19:20.730	Core 1	2026.08.20 09:40:05   ORB [ETHUSD / 26021105] PASS session weekday
+QJ	0	23:19:20.730	Core 1	2026.08.20 09:40:05   ORB [ETHUSD / 26021105] BLOCK spread points actual=481.00 max=40.00
+CH	0	23:19:20.730	Core 1	2026.08.20 10:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+JD	0	23:19:20.730	Core 1	2026.08.20 10:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=483.00 max=40.00
+ER	0	23:19:20.730	Core 1	2026.08.20 11:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+MN	0	23:19:20.730	Core 1	2026.08.20 11:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=477.00 max=40.00
+QS	0	23:19:20.730	Core 1	2026.08.21 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260821 equity baseline 993.00
+OL	0	23:19:20.730	Core 1	2026.08.21 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260821 range high=2361.80 low=2348.68 server [2026.08.21 08:00,2026.08.21 08:30)
+CQ	0	23:19:20.730	Core 1	2026.08.21 09:00:01   ORB [ETHUSD / 26021105] PASS session weekday
+DM	0	23:19:20.730	Core 1	2026.08.21 09:00:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=573.00 max=40.00
+KK	0	23:19:20.730	Core 1	2026.08.21 09:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+GG	0	23:19:20.730	Core 1	2026.08.21 09:35:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=563.00 max=40.00
+EJ	0	23:19:20.730	Core 1	2026.08.22 00:00:08   ORB [ETHUSD / 26021105] Broker day 20260822 equity baseline 993.00
+JS	0	23:19:20.730	Core 1	2026.08.22 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260822 range high=2517.87 low=2381.51 server [2026.08.22 08:00,2026.08.22 08:30)
+EI	0	23:19:20.730	Core 1	2026.08.23 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260823 equity baseline 993.00
+GE	0	23:19:20.730	Core 1	2026.08.23 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260823 range high=2386.37 low=2355.21 server [2026.08.23 08:00,2026.08.23 08:30)
+HE	0	23:19:20.730	Core 1	2026.08.23 09:20:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+CK	0	23:19:20.730	Core 1	2026.08.24 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260824 equity baseline 993.00
+CS	0	23:19:20.730	Core 1	2026.08.24 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260824 range high=2459.31 low=2432.71 server [2026.08.24 08:00,2026.08.24 08:30)
+LF	0	23:19:20.730	Core 1	2026.08.24 09:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+OR	0	23:19:20.730	Core 1	2026.08.24 09:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=599.00 max=40.00
+NS	0	23:19:20.730	Core 1	2026.08.24 10:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+IL	0	23:19:20.730	Core 1	2026.08.24 10:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=504.00 max=40.00
+DR	0	23:19:20.730	Core 1	2026.08.25 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260825 equity baseline 993.00
+OJ	0	23:19:20.730	Core 1	2026.08.25 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260825 range high=2508.72 low=2492.62 server [2026.08.25 08:00,2026.08.25 08:30)
+RO	0	23:19:20.730	Core 1	2026.08.25 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+LK	0	23:19:20.730	Core 1	2026.08.25 08:35:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=482.00 max=40.00
+LI	0	23:19:20.730	Core 1	2026.08.25 09:15:13   ORB [ETHUSD / 26021105] PASS session weekday
+RE	0	23:19:20.730	Core 1	2026.08.25 09:15:13   ORB [ETHUSD / 26021105] BLOCK spread points actual=479.00 max=40.00
+CS	0	23:19:20.730	Core 1	2026.08.25 10:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+RO	0	23:19:20.730	Core 1	2026.08.25 10:05:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=483.00 max=40.00
+QL	0	23:19:20.730	Core 1	2026.08.25 10:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+JI	0	23:19:20.730	Core 1	2026.08.25 10:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=599.00 max=40.00
+QF	0	23:19:20.730	Core 1	2026.08.25 11:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+ES	0	23:19:20.730	Core 1	2026.08.25 11:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=488.00 max=40.00
+DO	0	23:19:20.730	Core 1	2026.08.26 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260826 equity baseline 993.00
+CO	0	23:19:20.730	Core 1	2026.08.26 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260826 range high=2463.69 low=2451.01 server [2026.08.26 08:00,2026.08.26 08:30)
+NR	0	23:19:20.730	Core 1	2026.08.26 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+DN	0	23:19:20.730	Core 1	2026.08.26 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=475.00 max=40.00
+LL	0	23:19:20.730	Core 1	2026.08.26 08:50:03   ORB [ETHUSD / 26021105] PASS session weekday
+CH	0	23:19:20.730	Core 1	2026.08.26 08:50:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+FI	0	23:19:20.730	Core 1	2026.08.26 09:00:03   ORB [ETHUSD / 26021105] PASS session weekday
+MR	0	23:19:20.730	Core 1	2026.08.26 09:00:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=476.00 max=40.00
+QS	0	23:19:20.730	Core 1	2026.08.26 10:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+LL	0	23:19:20.730	Core 1	2026.08.26 10:05:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=483.00 max=40.00
+KM	0	23:19:20.730	Core 1	2026.08.26 10:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+CF	0	23:19:20.730	Core 1	2026.08.26 10:15:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=499.00 max=40.00
+MG	0	23:19:20.730	Core 1	2026.08.26 10:35:02   ORB [ETHUSD / 26021105] PASS session weekday
+DS	0	23:19:20.730	Core 1	2026.08.26 10:35:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=487.00 max=40.00
+CQ	0	23:19:20.730	Core 1	2026.08.26 11:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+CM	0	23:19:20.730	Core 1	2026.08.26 11:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=491.00 max=40.00
+FD	0	23:19:20.730	Core 1	2026.08.27 00:00:18   ORB [ETHUSD / 26021105] Broker day 20260827 equity baseline 993.00
+HI	0	23:19:20.730	Core 1	2026.08.27 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260827 range high=2490.58 low=2482.96 server [2026.08.27 08:00,2026.08.27 08:30)
+JL	0	23:19:20.730	Core 1	2026.08.27 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+EI	0	23:19:20.730	Core 1	2026.08.27 08:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=490.00 max=40.00
+GF	0	23:19:20.730	Core 1	2026.08.27 09:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+ES	0	23:19:20.730	Core 1	2026.08.27 09:55:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=497.00 max=40.00
+MP	0	23:19:20.730	Core 1	2026.08.27 10:15:01   ORB [ETHUSD / 26021105] PASS session weekday
+EL	0	23:19:20.730	Core 1	2026.08.27 10:15:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=495.00 max=40.00
+JJ	0	23:19:20.730	Core 1	2026.08.27 10:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+FF	0	23:19:20.730	Core 1	2026.08.27 10:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=484.00 max=40.00
+QK	0	23:19:20.730	Core 1	2026.08.28 00:00:04   ORB [ETHUSD / 26021105] Broker day 20260828 equity baseline 993.00
+FD	0	23:19:20.730	Core 1	2026.08.28 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260828 range high=2489.56 low=2481.58 server [2026.08.28 08:00,2026.08.28 08:30)
+MI	0	23:19:20.730	Core 1	2026.08.28 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+RR	0	23:19:20.730	Core 1	2026.08.28 08:35:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=490.00 max=40.00
+JL	0	23:19:20.730	Core 1	2026.08.29 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260829 equity baseline 993.00
+HP	0	23:19:20.730	Core 1	2026.08.29 08:30:10   ORB [ETHUSD / 26021105] ORB|0|20260829 range high=2441.74 low=2438.71 server [2026.08.29 08:00,2026.08.29 08:30)
+QH	0	23:19:20.730	Core 1	2026.08.29 08:35:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+QL	0	23:19:20.730	Core 1	2026.08.29 08:55:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+CR	0	23:19:20.730	Core 1	2026.08.30 00:00:15   ORB [ETHUSD / 26021105] Broker day 20260830 equity baseline 993.00
+LH	0	23:19:20.730	Core 1	2026.08.30 08:30:29   ORB [ETHUSD / 26021105] ORB|0|20260830 M1 coverage 29/30 (history unavailable or missing minutes)
+IR	0	23:19:20.730	Core 1	2026.08.31 00:00:08   ORB [ETHUSD / 26021105] Broker day 20260831 equity baseline 993.00
+EK	0	23:19:20.730	Core 1	2026.08.31 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260831 range high=2441.17 low=2413.64 server [2026.08.31 08:00,2026.08.31 08:30)
+HN	0	23:19:20.730	Core 1	2026.08.31 09:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+KJ	0	23:19:20.730	Core 1	2026.08.31 09:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=591.00 max=40.00
+GH	0	23:19:20.730	Core 1	2026.08.31 10:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+DD	0	23:19:20.730	Core 1	2026.08.31 10:20:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+DR	0	23:19:20.730	Core 1	2026.08.31 10:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+QN	0	23:19:20.730	Core 1	2026.08.31 10:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+GL	0	23:19:20.730	Core 1	2026.08.31 11:45:06   ORB [ETHUSD / 26021105] PASS session weekday
+FH	0	23:19:20.730	Core 1	2026.08.31 11:45:06   ORB [ETHUSD / 26021105] BLOCK spread points actual=487.00 max=40.00
+NI	0	23:19:20.730	Core 1	2026.09.01 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260901 equity baseline 993.00
+PF	0	23:19:20.730	Core 1	2026.09.01 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260901 range high=2476.50 low=2468.60 server [2026.09.01 08:00,2026.09.01 08:30)
+GK	0	23:19:20.730	Core 1	2026.09.01 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+QG	0	23:19:20.730	Core 1	2026.09.01 08:35:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=486.00 max=40.00
+QE	0	23:19:20.730	Core 1	2026.09.01 09:40:06   ORB [ETHUSD / 26021105] PASS session weekday
+MQ	0	23:19:20.730	Core 1	2026.09.01 09:40:06   ORB [ETHUSD / 26021105] BLOCK spread points actual=495.00 max=40.00
+FO	0	23:19:20.730	Core 1	2026.09.01 10:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+NK	0	23:19:20.730	Core 1	2026.09.01 10:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=642.00 max=40.00
+CI	0	23:19:20.730	Core 1	2026.09.01 11:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+ME	0	23:19:20.730	Core 1	2026.09.01 11:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=644.00 max=40.00
+QL	0	23:19:20.730	Core 1	2026.09.02 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260902 equity baseline 993.00
+PQ	0	23:19:20.730	Core 1	2026.09.02 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260902 range high=2422.37 low=2409.01 server [2026.09.02 08:00,2026.09.02 08:30)
+HD	0	23:19:20.730	Core 1	2026.09.02 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+MP	0	23:19:20.730	Core 1	2026.09.02 08:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=483.00 max=40.00
+FN	0	23:19:20.730	Core 1	2026.09.02 10:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+KJ	0	23:19:20.730	Core 1	2026.09.02 10:15:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+GH	0	23:19:20.730	Core 1	2026.09.02 10:40:05   ORB [ETHUSD / 26021105] PASS session weekday
+ND	0	23:19:20.730	Core 1	2026.09.02 10:40:05   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+HR	0	23:19:20.730	Core 1	2026.09.02 11:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+MN	0	23:19:20.730	Core 1	2026.09.02 11:35:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=542.00 max=40.00
+JS	0	23:19:20.730	Core 1	2026.09.03 00:00:18   ORB [ETHUSD / 26021105] Broker day 20260903 equity baseline 993.00
+KL	0	23:19:20.730	Core 1	2026.09.03 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260903 range high=2410.61 low=2380.00 server [2026.09.03 08:00,2026.09.03 08:30)
+PQ	0	23:19:20.730	Core 1	2026.09.03 10:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+KM	0	23:19:20.730	Core 1	2026.09.03 10:05:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=498.00 max=40.00
+RD	0	23:19:20.730	Core 1	2026.09.04 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260904 equity baseline 993.00
+IH	0	23:19:20.730	Core 1	2026.09.04 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260904 range high=2516.02 low=2505.94 server [2026.09.04 08:00,2026.09.04 08:30)
+CL	0	23:19:20.730	Core 1	2026.09.04 08:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+QI	0	23:19:20.730	Core 1	2026.09.04 08:55:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=507.00 max=40.00
+CF	0	23:19:20.730	Core 1	2026.09.04 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+CS	0	23:19:20.730	Core 1	2026.09.04 09:30:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=594.00 max=40.00
+LP	0	23:19:20.730	Core 1	2026.09.04 09:50:09   ORB [ETHUSD / 26021105] PASS session weekday
+IM	0	23:19:20.730	Core 1	2026.09.04 09:50:09   ORB [ETHUSD / 26021105] BLOCK spread points actual=506.00 max=40.00
+MJ	0	23:19:20.730	Core 1	2026.09.04 10:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+RF	0	23:19:20.730	Core 1	2026.09.04 10:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=544.00 max=40.00
+CD	0	23:19:20.730	Core 1	2026.09.04 10:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+MP	0	23:19:20.730	Core 1	2026.09.04 10:55:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=503.00 max=40.00
+DN	0	23:19:20.730	Core 1	2026.09.04 11:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+MJ	0	23:19:20.730	Core 1	2026.09.04 11:30:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=524.00 max=40.00
+NG	0	23:19:20.730	Core 1	2026.09.05 00:00:16   ORB [ETHUSD / 26021105] Broker day 20260905 equity baseline 993.00
+QH	0	23:19:20.730	Core 1	2026.09.05 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260905 range high=2450.78 low=2444.32 server [2026.09.05 08:00,2026.09.05 08:30)
+QP	0	23:19:20.730	Core 1	2026.09.05 09:05:07   ORB [ETHUSD / 26021105] BLOCK session weekday
+PD	0	23:19:20.730	Core 1	2026.09.05 09:15:10   ORB [ETHUSD / 26021105] BLOCK session weekday
+KM	0	23:19:20.730	Core 1	2026.09.06 00:00:04   ORB [ETHUSD / 26021105] Broker day 20260906 equity baseline 993.00
+DR	0	23:19:20.730	Core 1	2026.09.06 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260906 range high=2506.45 low=2500.55 server [2026.09.06 08:00,2026.09.06 08:30)
+KJ	0	23:19:20.730	Core 1	2026.09.06 08:35:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+RN	0	23:19:20.730	Core 1	2026.09.06 09:40:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+GQ	0	23:19:20.730	Core 1	2026.09.06 09:55:03   ORB [ETHUSD / 26021105] BLOCK session weekday
+RE	0	23:19:20.730	Core 1	2026.09.06 10:15:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+JK	0	23:19:20.730	Core 1	2026.09.07 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260907 equity baseline 993.00
+RS	0	23:19:20.730	Core 1	2026.09.07 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260907 range high=2513.66 low=2496.84 server [2026.09.07 08:00,2026.09.07 08:30)
+EF	0	23:19:20.730	Core 1	2026.09.07 10:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+LR	0	23:19:20.730	Core 1	2026.09.07 10:05:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+FP	0	23:19:20.730	Core 1	2026.09.07 10:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+CL	0	23:19:20.730	Core 1	2026.09.07 10:25:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=506.00 max=40.00
+JR	0	23:19:20.730	Core 1	2026.09.08 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260908 equity baseline 993.00
+NJ	0	23:19:20.730	Core 1	2026.09.08 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260908 range high=2484.27 low=2475.47 server [2026.09.08 08:00,2026.09.08 08:30)
+HO	0	23:19:20.730	Core 1	2026.09.08 08:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+CK	0	23:19:20.730	Core 1	2026.09.08 08:45:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+II	0	23:19:20.730	Core 1	2026.09.08 08:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+ME	0	23:19:20.730	Core 1	2026.09.08 08:55:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=499.00 max=40.00
+OS	0	23:19:20.730	Core 1	2026.09.08 10:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+MO	0	23:19:20.730	Core 1	2026.09.08 10:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=479.00 max=40.00
+QM	0	23:19:20.730	Core 1	2026.09.08 11:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+RI	0	23:19:20.730	Core 1	2026.09.08 11:05:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=472.00 max=40.00
+JI	0	23:19:20.730	Core 1	2026.09.09 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260909 equity baseline 993.00
+LE	0	23:19:20.730	Core 1	2026.09.09 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260909 range high=2511.12 low=2502.29 server [2026.09.09 08:00,2026.09.09 08:30)
+CH	0	23:19:20.730	Core 1	2026.09.09 08:35:03   ORB [ETHUSD / 26021105] PASS session weekday
+DD	0	23:19:20.730	Core 1	2026.09.09 08:35:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=481.00 max=40.00
+HR	0	23:19:20.730	Core 1	2026.09.09 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+DN	0	23:19:20.730	Core 1	2026.09.09 09:30:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=509.00 max=40.00
+LL	0	23:19:20.730	Core 1	2026.09.09 10:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+HH	0	23:19:20.730	Core 1	2026.09.09 10:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=514.00 max=40.00
+QF	0	23:19:20.730	Core 1	2026.09.09 11:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+DR	0	23:19:20.730	Core 1	2026.09.09 11:05:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=492.00 max=40.00
+IL	0	23:19:20.730	Core 1	2026.09.10 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260910 equity baseline 993.00
+IP	0	23:19:20.730	Core 1	2026.09.10 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260910 range high=2482.03 low=2473.90 server [2026.09.10 08:00,2026.09.10 08:30)
+OE	0	23:19:20.730	Core 1	2026.09.10 08:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+RQ	0	23:19:20.730	Core 1	2026.09.10 08:55:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=483.00 max=40.00
+LO	0	23:19:20.730	Core 1	2026.09.10 09:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+OK	0	23:19:20.730	Core 1	2026.09.10 09:25:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=481.00 max=40.00
+HI	0	23:19:20.730	Core 1	2026.09.10 10:25:02   ORB [ETHUSD / 26021105] PASS session weekday
+DE	0	23:19:20.730	Core 1	2026.09.10 10:25:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=484.00 max=40.00
+HS	0	23:19:20.730	Core 1	2026.09.10 11:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+EO	0	23:19:20.730	Core 1	2026.09.10 11:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+HS	0	23:19:20.730	Core 1	2026.09.11 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260911 equity baseline 993.00
+NK	0	23:19:20.730	Core 1	2026.09.11 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260911 range high=2461.91 low=2457.27 server [2026.09.11 08:00,2026.09.11 08:30)
+KN	0	23:19:20.730	Core 1	2026.09.11 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+LJ	0	23:19:20.730	Core 1	2026.09.11 08:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=490.00 max=40.00
+FG	0	23:19:20.730	Core 1	2026.09.12 00:00:09   ORB [ETHUSD / 26021105] Broker day 20260912 equity baseline 993.00
+JH	0	23:19:20.730	Core 1	2026.09.12 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260912 range high=2512.66 low=2508.90 server [2026.09.12 08:00,2026.09.12 08:30)
+KP	0	23:19:20.730	Core 1	2026.09.12 09:35:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+MI	0	23:19:20.730	Core 1	2026.09.13 00:00:04   ORB [ETHUSD / 26021105] Broker day 20260913 equity baseline 993.00
+GD	0	23:19:20.730	Core 1	2026.09.13 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260913 M1 coverage 26/30 (history unavailable or missing minutes)
+LF	0	23:19:20.730	Core 1	2026.09.14 00:00:10   ORB [ETHUSD / 26021105] Broker day 20260914 equity baseline 993.00
+NF	0	23:19:20.730	Core 1	2026.09.14 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260914 range high=2514.61 low=2510.12 server [2026.09.14 08:00,2026.09.14 08:30)
+HJ	0	23:19:20.730	Core 1	2026.09.14 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+GG	0	23:19:20.730	Core 1	2026.09.14 08:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=490.00 max=40.00
+ED	0	23:19:20.730	Core 1	2026.09.14 09:00:00   ORB [ETHUSD / 26021105] PASS session weekday
+CQ	0	23:19:20.730	Core 1	2026.09.14 09:00:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=497.00 max=40.00
+HN	0	23:19:20.730	Core 1	2026.09.14 09:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+FK	0	23:19:20.730	Core 1	2026.09.14 09:45:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=486.00 max=40.00
+MH	0	23:19:20.730	Core 1	2026.09.14 10:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+JD	0	23:19:20.730	Core 1	2026.09.14 10:05:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=481.00 max=40.00
+QM	0	23:19:20.730	Core 1	2026.09.15 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260915 equity baseline 993.00
+EQ	0	23:19:20.730	Core 1	2026.09.15 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260915 range high=2493.55 low=2477.89 server [2026.09.15 08:00,2026.09.15 08:30)
+DG	0	23:19:20.730	Core 1	2026.09.15 08:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+FP	0	23:19:20.730	Core 1	2026.09.15 08:55:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=482.00 max=40.00
+PQ	0	23:19:20.730	Core 1	2026.09.15 10:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+FJ	0	23:19:20.730	Core 1	2026.09.15 10:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=565.00 max=40.00
+DD	0	23:19:20.730	Core 1	2026.09.16 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260916 equity baseline 993.00
+RH	0	23:19:20.730	Core 1	2026.09.16 08:30:03   ORB [ETHUSD / 26021105] ORB|0|20260916 range high=2404.12 low=2393.18 server [2026.09.16 08:00,2026.09.16 08:30)
+MM	0	23:19:20.730	Core 1	2026.09.16 08:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+JI	0	23:19:20.730	Core 1	2026.09.16 08:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=504.00 max=40.00
+OG	0	23:19:20.730	Core 1	2026.09.16 09:00:00   ORB [ETHUSD / 26021105] PASS session weekday
+LS	0	23:19:20.730	Core 1	2026.09.16 09:00:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=498.00 max=40.00
+CP	0	23:19:20.730	Core 1	2026.09.16 09:10:03   ORB [ETHUSD / 26021105] PASS session weekday
+KM	0	23:19:20.730	Core 1	2026.09.16 09:10:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=499.00 max=40.00
+KJ	0	23:19:20.730	Core 1	2026.09.16 10:00:00   ORB [ETHUSD / 26021105] PASS session weekday
+LG	0	23:19:20.730	Core 1	2026.09.16 10:00:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=678.00 max=40.00
+MD	0	23:19:20.730	Core 1	2026.09.16 11:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+EQ	0	23:19:20.730	Core 1	2026.09.16 11:05:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=598.00 max=40.00
+FQ	0	23:19:20.730	Core 1	2026.09.17 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260917 equity baseline 993.00
+EM	0	23:19:20.730	Core 1	2026.09.17 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260917 range high=2445.18 low=2438.08 server [2026.09.17 08:00,2026.09.17 08:30)
+PP	0	23:19:20.730	Core 1	2026.09.17 09:00:00   ORB [ETHUSD / 26021105] PASS session weekday
+QL	0	23:19:20.730	Core 1	2026.09.17 09:00:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=470.00 max=40.00
+GM	0	23:19:20.730	Core 1	2026.09.17 09:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+EF	0	23:19:20.730	Core 1	2026.09.17 09:25:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=486.00 max=40.00
+KG	0	23:19:20.730	Core 1	2026.09.17 10:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+CP	0	23:19:20.730	Core 1	2026.09.17 10:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=660.00 max=40.00
+MQ	0	23:19:20.730	Core 1	2026.09.17 11:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+IJ	0	23:19:20.730	Core 1	2026.09.17 11:05:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=505.00 max=40.00
+NK	0	23:19:20.730	Core 1	2026.09.17 11:40:03   ORB [ETHUSD / 26021105] PASS session weekday
+PG	0	23:19:20.730	Core 1	2026.09.17 11:40:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=475.00 max=40.00
+EE	0	23:19:20.730	Core 1	2026.09.17 11:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+EQ	0	23:19:20.730	Core 1	2026.09.17 11:55:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=480.00 max=40.00
+MP	0	23:19:20.730	Core 1	2026.09.18 00:00:11   ORB [ETHUSD / 26021105] Broker day 20260918 equity baseline 993.00
+JM	0	23:19:20.730	Core 1	2026.09.18 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260918 range high=2491.84 low=2476.07 server [2026.09.18 08:00,2026.09.18 08:30)
+DP	0	23:19:20.730	Core 1	2026.09.18 10:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+OM	0	23:19:20.730	Core 1	2026.09.18 10:25:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=702.00 max=40.00
+JJ	0	23:19:20.730	Core 1	2026.09.18 11:05:03   ORB [ETHUSD / 26021105] PASS session weekday
+CG	0	23:19:20.730	Core 1	2026.09.18 11:05:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=487.00 max=40.00
+HD	0	23:19:20.730	Core 1	2026.09.18 11:25:10   ORB [ETHUSD / 26021105] PASS session weekday
+DP	0	23:19:20.730	Core 1	2026.09.18 11:25:10   ORB [ETHUSD / 26021105] BLOCK spread points actual=488.00 max=40.00
+RQ	0	23:19:20.730	Core 1	2026.09.19 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260919 equity baseline 993.00
+MM	0	23:19:20.730	Core 1	2026.09.19 08:30:03   ORB [ETHUSD / 26021105] ORB|0|20260919 range high=2631.93 low=2619.46 server [2026.09.19 08:00,2026.09.19 08:30)
+CN	0	23:19:20.730	Core 1	2026.09.19 08:40:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+FQ	0	23:19:20.730	Core 1	2026.09.19 10:20:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+CE	0	23:19:20.730	Core 1	2026.09.19 11:15:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+FK	0	23:19:20.730	Core 1	2026.09.20 00:00:16   ORB [ETHUSD / 26021105] Broker day 20260920 equity baseline 993.00
+HS	0	23:19:20.730	Core 1	2026.09.20 08:30:05   ORB [ETHUSD / 26021105] ORB|0|20260920 range high=2585.03 low=2573.72 server [2026.09.20 08:00,2026.09.20 08:30)
+CK	0	23:19:20.730	Core 1	2026.09.20 09:55:03   ORB [ETHUSD / 26021105] BLOCK session weekday
+MO	0	23:19:20.730	Core 1	2026.09.20 10:05:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+FS	0	23:19:20.730	Core 1	2026.09.20 10:20:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+JG	0	23:19:20.730	Core 1	2026.09.20 11:45:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+RH	0	23:19:20.730	Core 1	2026.09.21 00:00:21   ORB [ETHUSD / 26021105] Broker day 20260921 equity baseline 993.00
+PE	0	23:19:20.730	Core 1	2026.09.21 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260921 range high=2672.77 low=2658.46 server [2026.09.21 08:00,2026.09.21 08:30)
+HH	0	23:19:20.730	Core 1	2026.09.21 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+ME	0	23:19:20.730	Core 1	2026.09.21 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=470.00 max=40.00
+CR	0	23:19:20.730	Core 1	2026.09.21 09:20:02   ORB [ETHUSD / 26021105] PASS session weekday
+DN	0	23:19:20.730	Core 1	2026.09.21 09:20:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=504.00 max=40.00
+RL	0	23:19:20.730	Core 1	2026.09.21 09:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+IH	0	23:19:20.730	Core 1	2026.09.21 09:45:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=522.00 max=40.00
+JF	0	23:19:20.730	Core 1	2026.09.21 10:25:04   ORB [ETHUSD / 26021105] PASS session weekday
+ER	0	23:19:20.730	Core 1	2026.09.21 10:25:04   ORB [ETHUSD / 26021105] BLOCK spread points actual=490.00 max=40.00
+GP	0	23:19:20.730	Core 1	2026.09.21 10:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+NL	0	23:19:20.730	Core 1	2026.09.21 10:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=506.00 max=40.00
+IJ	0	23:19:20.730	Core 1	2026.09.21 11:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+MF	0	23:19:20.730	Core 1	2026.09.21 11:25:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=491.00 max=40.00
+IH	0	23:19:20.730	Core 1	2026.09.22 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260922 equity baseline 993.00
+RD	0	23:19:20.730	Core 1	2026.09.22 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260922 range high=2731.77 low=2715.93 server [2026.09.22 08:00,2026.09.22 08:30)
+OI	0	23:19:20.730	Core 1	2026.09.22 08:45:01   ORB [ETHUSD / 26021105] PASS session weekday
+JE	0	23:19:20.730	Core 1	2026.09.22 08:45:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=474.00 max=40.00
+LS	0	23:19:20.730	Core 1	2026.09.22 09:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+QO	0	23:19:20.730	Core 1	2026.09.22 09:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=492.00 max=40.00
+EM	0	23:19:20.730	Core 1	2026.09.22 10:10:02   ORB [ETHUSD / 26021105] PASS session weekday
+GI	0	23:19:20.730	Core 1	2026.09.22 10:10:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=497.00 max=40.00
+FG	0	23:19:20.730	Core 1	2026.09.22 11:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+RS	0	23:19:20.730	Core 1	2026.09.22 11:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=480.00 max=40.00
+KP	0	23:19:20.730	Core 1	2026.09.22 11:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+PM	0	23:19:20.730	Core 1	2026.09.22 11:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=696.00 max=40.00
+HE	0	23:19:20.730	Core 1	2026.09.23 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260923 equity baseline 993.00
+LI	0	23:19:20.730	Core 1	2026.09.23 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260923 range high=2779.79 low=2764.24 server [2026.09.23 08:00,2026.09.23 08:30)
+ML	0	23:19:20.730	Core 1	2026.09.23 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+EH	0	23:19:20.730	Core 1	2026.09.23 08:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=572.00 max=40.00
+LI	0	23:19:20.730	Core 1	2026.09.24 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260924 equity baseline 993.00
+EF	0	23:19:20.730	Core 1	2026.09.24 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260924 range high=2700.23 low=2681.86 server [2026.09.24 08:00,2026.09.24 08:30)
+KK	0	23:19:20.730	Core 1	2026.09.24 11:25:01   ORB [ETHUSD / 26021105] PASS session weekday
+JD	0	23:19:20.730	Core 1	2026.09.24 11:25:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=650.00 max=40.00
+HJ	0	23:19:20.730	Core 1	2026.09.25 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260925 equity baseline 993.00
+KR	0	23:19:20.730	Core 1	2026.09.25 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260925 range high=2682.64 low=2674.92 server [2026.09.25 08:00,2026.09.25 08:30)
+MG	0	23:19:20.730	Core 1	2026.09.25 08:40:03   ORB [ETHUSD / 26021105] PASS session weekday
+CS	0	23:19:20.730	Core 1	2026.09.25 08:40:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=479.00 max=40.00
+IP	0	23:19:20.730	Core 1	2026.09.25 09:35:02   ORB [ETHUSD / 26021105] PASS session weekday
+GM	0	23:19:20.730	Core 1	2026.09.25 09:35:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=482.00 max=40.00
+LJ	0	23:19:20.730	Core 1	2026.09.25 10:00:01   ORB [ETHUSD / 26021105] PASS session weekday
+OG	0	23:19:20.730	Core 1	2026.09.25 10:00:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=508.00 max=40.00
+KD	0	23:19:20.730	Core 1	2026.09.25 10:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+HQ	0	23:19:20.730	Core 1	2026.09.25 10:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=472.00 max=40.00
+RN	0	23:19:20.730	Core 1	2026.09.25 11:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+KJ	0	23:19:20.730	Core 1	2026.09.25 11:20:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=502.00 max=40.00
+RG	0	23:19:20.730	Core 1	2026.09.26 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260926 equity baseline 993.00
+DE	0	23:19:20.730	Core 1	2026.09.26 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260926 M1 coverage 29/30 (history unavailable or missing minutes)
+DD	0	23:19:20.730	Core 1	2026.09.27 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260927 equity baseline 993.00
+JJ	0	23:19:20.730	Core 1	2026.09.27 08:30:43   ORB [ETHUSD / 26021105] ORB|0|20260927 M1 coverage 29/30 (history unavailable or missing minutes)
+MD	0	23:19:20.730	Core 1	2026.09.28 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260928 equity baseline 993.00
+MI	0	23:19:20.730	Core 1	2026.09.28 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260928 range high=2660.27 low=2644.86 server [2026.09.28 08:00,2026.09.28 08:30)
+OL	0	23:19:20.730	Core 1	2026.09.28 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+KI	0	23:19:20.730	Core 1	2026.09.28 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=495.00 max=40.00
+IF	0	23:19:20.730	Core 1	2026.09.28 10:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+CR	0	23:19:20.730	Core 1	2026.09.28 10:25:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=530.00 max=40.00
+NP	0	23:19:20.730	Core 1	2026.09.28 10:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+JL	0	23:19:20.730	Core 1	2026.09.28 10:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=536.00 max=40.00
+NJ	0	23:19:20.730	Core 1	2026.09.28 11:00:07   ORB [ETHUSD / 26021105] PASS session weekday
+JF	0	23:19:20.730	Core 1	2026.09.28 11:00:07   ORB [ETHUSD / 26021105] BLOCK spread points actual=466.00 max=40.00
+OD	0	23:19:20.730	Core 1	2026.09.28 11:25:01   ORB [ETHUSD / 26021105] PASS session weekday
+IP	0	23:19:20.730	Core 1	2026.09.28 11:25:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=611.00 max=40.00
+PN	0	23:19:20.730	Core 1	2026.09.28 11:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+QJ	0	23:19:20.730	Core 1	2026.09.28 11:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=470.00 max=40.00
+ID	0	23:19:20.730	Core 1	2026.09.29 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260929 equity baseline 993.00
+FH	0	23:19:20.730	Core 1	2026.09.29 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260929 range high=2673.51 low=2664.02 server [2026.09.29 08:00,2026.09.29 08:30)
+DM	0	23:19:20.730	Core 1	2026.09.29 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+CI	0	23:19:20.730	Core 1	2026.09.29 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=481.00 max=40.00
+GG	0	23:19:20.730	Core 1	2026.09.29 08:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+NS	0	23:19:20.730	Core 1	2026.09.29 08:55:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=474.00 max=40.00
+NN	0	23:19:20.730	Core 1	2026.09.30 00:00:16   ORB [ETHUSD / 26021105] Broker day 20260930 equity baseline 993.00
+QO	0	23:19:20.730	Core 1	2026.09.30 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260930 range high=2674.65 low=2666.09 server [2026.09.30 08:00,2026.09.30 08:30)
+HR	0	23:19:20.730	Core 1	2026.09.30 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+MO	0	23:19:20.730	Core 1	2026.09.30 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=470.00 max=40.00
+GL	0	23:19:20.730	Core 1	2026.09.30 09:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+FH	0	23:19:20.730	Core 1	2026.09.30 09:15:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=513.00 max=40.00
+LF	0	23:19:20.730	Core 1	2026.09.30 09:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+QR	0	23:19:20.730	Core 1	2026.09.30 09:35:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=496.00 max=40.00
+GP	0	23:19:20.730	Core 1	2026.09.30 10:45:01   ORB [ETHUSD / 26021105] PASS session weekday
+IL	0	23:19:20.730	Core 1	2026.09.30 10:45:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=479.00 max=40.00
+LE	0	23:19:20.730	Core 1	2026.10.01 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261001 equity baseline 993.00
+IJ	0	23:19:20.730	Core 1	2026.10.01 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261001 range high=2715.13 low=2704.65 server [2026.10.01 08:00,2026.10.01 08:30)
+KO	0	23:19:20.730	Core 1	2026.10.01 08:35:07   ORB [ETHUSD / 26021105] PASS session weekday
+HH	0	23:19:20.730	Core 1	2026.10.01 08:35:07   ORB [ETHUSD / 26021105] BLOCK spread points actual=472.00 max=40.00
+QI	0	23:19:20.730	Core 1	2026.10.01 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+JE	0	23:19:20.730	Core 1	2026.10.01 08:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=485.00 max=40.00
+HS	0	23:19:20.730	Core 1	2026.10.01 09:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+FO	0	23:19:20.730	Core 1	2026.10.01 09:55:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=497.00 max=40.00
+QM	0	23:19:20.730	Core 1	2026.10.01 10:10:01   ORB [ETHUSD / 26021105] PASS session weekday
+OI	0	23:19:20.730	Core 1	2026.10.01 10:10:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=486.00 max=40.00
+RG	0	23:19:20.730	Core 1	2026.10.01 10:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+HS	0	23:19:20.730	Core 1	2026.10.01 10:25:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=644.00 max=40.00
+RN	0	23:19:20.730	Core 1	2026.10.02 00:00:10   ORB [ETHUSD / 26021105] Broker day 20261002 equity baseline 993.00
+GO	0	23:19:20.730	Core 1	2026.10.02 08:30:11   ORB [ETHUSD / 26021105] ORB|0|20261002 range high=2742.32 low=2724.62 server [2026.10.02 08:00,2026.10.02 08:30)
+OR	0	23:19:20.730	Core 1	2026.10.02 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+PN	0	23:19:20.730	Core 1	2026.10.02 08:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=607.00 max=40.00
+ML	0	23:19:20.730	Core 1	2026.10.02 10:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+LH	0	23:19:20.730	Core 1	2026.10.02 10:40:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=539.00 max=40.00
+QF	0	23:19:20.730	Core 1	2026.10.02 11:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+NR	0	23:19:20.730	Core 1	2026.10.02 11:20:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=519.00 max=40.00
+LO	0	23:19:20.730	Core 1	2026.10.03 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261003 equity baseline 993.00
+PP	0	23:19:20.730	Core 1	2026.10.03 08:30:04   ORB [ETHUSD / 26021105] ORB|0|20261003 range high=2676.94 low=2673.42 server [2026.10.03 08:00,2026.10.03 08:30)
+IH	0	23:19:20.730	Core 1	2026.10.03 08:35:30   ORB [ETHUSD / 26021105] BLOCK session weekday
+PL	0	23:19:20.730	Core 1	2026.10.03 09:00:29   ORB [ETHUSD / 26021105] BLOCK session weekday
+OG	0	23:19:20.730	Core 1	2026.10.03 09:35:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+MK	0	23:19:20.730	Core 1	2026.10.03 09:55:04   ORB [ETHUSD / 26021105] BLOCK session weekday
+CM	0	23:19:20.730	Core 1	2026.10.04 00:00:37   ORB [ETHUSD / 26021105] Broker day 20261004 equity baseline 993.00
+CS	0	23:19:20.730	Core 1	2026.10.04 08:30:58   ORB [ETHUSD / 26021105] ORB|0|20261004 M1 coverage 26/30 (history unavailable or missing minutes)
+OM	0	23:19:20.730	Core 1	2026.10.05 00:00:02   ORB [ETHUSD / 26021105] Broker day 20261005 equity baseline 993.00
+FR	0	23:19:20.730	Core 1	2026.10.05 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261005 range high=2702.79 low=2694.46 server [2026.10.05 08:00,2026.10.05 08:30)
+PG	0	23:19:20.730	Core 1	2026.10.05 08:40:06   ORB [ETHUSD / 26021105] PASS session weekday
+JS	0	23:19:20.730	Core 1	2026.10.05 08:40:06   ORB [ETHUSD / 26021105] BLOCK spread points actual=479.00 max=40.00
+PN	0	23:19:20.730	Core 1	2026.10.06 00:00:27   ORB [ETHUSD / 26021105] Broker day 20261006 equity baseline 993.00
+DN	0	23:19:20.730	Core 1	2026.10.06 08:30:13   ORB [ETHUSD / 26021105] ORB|0|20261006 range high=2706.00 low=2700.68 server [2026.10.06 08:00,2026.10.06 08:30)
+LR	0	23:19:20.730	Core 1	2026.10.06 08:55:03   ORB [ETHUSD / 26021105] PASS session weekday
+QO	0	23:19:20.730	Core 1	2026.10.06 08:55:03   ORB [ETHUSD / 26021105] BLOCK spread points actual=487.00 max=40.00
+CL	0	23:19:20.730	Core 1	2026.10.06 10:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+LI	0	23:19:20.730	Core 1	2026.10.06 10:45:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=526.00 max=40.00
+HI	0	23:19:20.730	Core 1	2026.10.07 00:00:01   ORB [ETHUSD / 26021105] Broker day 20261007 equity baseline 993.00
+CE	0	23:19:20.730	Core 1	2026.10.07 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261007 range high=2616.05 low=2609.40 server [2026.10.07 08:00,2026.10.07 08:30)
+FH	0	23:19:20.730	Core 1	2026.10.07 08:35:02   ORB [ETHUSD / 26021105] PASS session weekday
+ED	0	23:19:20.730	Core 1	2026.10.07 08:35:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=490.00 max=40.00
+MR	0	23:19:20.730	Core 1	2026.10.07 09:25:09   ORB [ETHUSD / 26021105] PASS session weekday
+PN	0	23:19:20.730	Core 1	2026.10.07 09:25:09   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+MO	0	23:19:20.730	Core 1	2026.10.07 09:35:06   ORB [ETHUSD / 26021105] PASS session weekday
+RH	0	23:19:20.730	Core 1	2026.10.07 09:35:06   ORB [ETHUSD / 26021105] BLOCK spread points actual=494.00 max=40.00
+GI	0	23:19:20.730	Core 1	2026.10.07 11:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+KR	0	23:19:20.730	Core 1	2026.10.07 11:05:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=499.00 max=40.00
+GS	0	23:19:20.730	Core 1	2026.10.07 11:35:41   ORB [ETHUSD / 26021105] PASS session weekday
+RL	0	23:19:20.730	Core 1	2026.10.07 11:35:41   ORB [ETHUSD / 26021105] BLOCK spread points actual=465.00 max=40.00
+IR	0	23:19:20.730	Core 1	2026.10.08 00:00:11   ORB [ETHUSD / 26021105] Broker day 20261008 equity baseline 993.00
+IJ	0	23:19:20.730	Core 1	2026.10.08 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261008 range high=2574.75 low=2560.08 server [2026.10.08 08:00,2026.10.08 08:30)
+OO	0	23:19:20.730	Core 1	2026.10.08 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+OK	0	23:19:20.730	Core 1	2026.10.08 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=514.00 max=40.00
+IH	0	23:19:20.730	Core 1	2026.10.08 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+JE	0	23:19:20.730	Core 1	2026.10.08 09:30:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=580.00 max=40.00
+KR	0	23:19:20.730	Core 1	2026.10.08 11:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+QO	0	23:19:20.730	Core 1	2026.10.08 11:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=718.00 max=40.00
+OL	0	23:19:20.730	Core 1	2026.10.08 11:55:04   ORB [ETHUSD / 26021105] PASS session weekday
+GI	0	23:19:20.730	Core 1	2026.10.08 11:55:04   ORB [ETHUSD / 26021105] BLOCK spread points actual=501.00 max=40.00
+FI	0	23:19:20.730	Core 1	2026.10.09 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261009 equity baseline 993.00
+DE	0	23:19:20.730	Core 1	2026.10.09 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261009 range high=2498.01 low=2485.63 server [2026.10.09 08:00,2026.10.09 08:30)
+OH	0	23:19:20.730	Core 1	2026.10.09 09:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+CD	0	23:19:20.730	Core 1	2026.10.09 09:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=491.00 max=40.00
+QE	0	23:19:20.730	Core 1	2026.10.09 10:00:02   ORB [ETHUSD / 26021105] PASS session weekday
+HN	0	23:19:20.730	Core 1	2026.10.09 10:00:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=474.00 max=40.00
+MO	0	23:19:20.730	Core 1	2026.10.09 10:20:06   ORB [ETHUSD / 26021105] PASS session weekday
+RH	0	23:19:20.730	Core 1	2026.10.09 10:20:06   ORB [ETHUSD / 26021105] BLOCK spread points actual=490.00 max=40.00
+GI	0	23:19:20.730	Core 1	2026.10.09 11:40:09   ORB [ETHUSD / 26021105] PASS session weekday
+JR	0	23:19:20.730	Core 1	2026.10.09 11:40:09   ORB [ETHUSD / 26021105] BLOCK spread points actual=483.00 max=40.00
+OS	0	23:19:20.730	Core 1	2026.10.09 11:50:02   ORB [ETHUSD / 26021105] PASS session weekday
+GO	0	23:19:20.730	Core 1	2026.10.09 11:50:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=484.00 max=40.00
+RR	0	23:19:20.730	Core 1	2026.10.10 00:00:07   ORB [ETHUSD / 26021105] Broker day 20261010 equity baseline 993.00
+IH	0	23:19:20.730	Core 1	2026.10.10 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261010 M1 coverage 29/30 (history unavailable or missing minutes)
+MS	0	23:19:20.730	Core 1	2026.10.11 00:00:08   ORB [ETHUSD / 26021105] Broker day 20261011 equity baseline 993.00
+NI	0	23:19:20.730	Core 1	2026.10.11 08:30:29   ORB [ETHUSD / 26021105] ORB|0|20261011 M1 coverage 29/30 (history unavailable or missing minutes)
+LS	0	23:19:20.730	Core 1	2026.10.12 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261012 equity baseline 993.00
+GL	0	23:19:20.730	Core 1	2026.10.12 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261012 range high=2571.52 low=2559.86 server [2026.10.12 08:00,2026.10.12 08:30)
+PQ	0	23:19:20.730	Core 1	2026.10.12 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+NJ	0	23:19:20.730	Core 1	2026.10.12 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=486.00 max=40.00
+LK	0	23:19:20.730	Core 1	2026.10.12 09:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+PG	0	23:19:20.730	Core 1	2026.10.12 09:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=477.00 max=40.00
+NE	0	23:19:20.730	Core 1	2026.10.12 10:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+EQ	0	23:19:20.730	Core 1	2026.10.12 10:05:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=476.00 max=40.00
+JO	0	23:19:20.730	Core 1	2026.10.12 10:30:08   ORB [ETHUSD / 26021105] PASS session weekday
+FK	0	23:19:20.730	Core 1	2026.10.12 10:30:08   ORB [ETHUSD / 26021105] BLOCK spread points actual=518.00 max=40.00
+RI	0	23:19:20.730	Core 1	2026.10.12 11:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+HE	0	23:19:20.730	Core 1	2026.10.12 11:05:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=503.00 max=40.00
+RS	0	23:19:20.730	Core 1	2026.10.12 11:15:02   ORB [ETHUSD / 26021105] PASS session weekday
+CO	0	23:19:20.730	Core 1	2026.10.12 11:15:02   ORB [ETHUSD / 26021105] BLOCK spread points actual=539.00 max=40.00
+JL	0	23:19:20.730	Core 1	2026.10.12 11:40:04   ORB [ETHUSD / 26021105] PASS session weekday
+QI	0	23:19:20.730	Core 1	2026.10.12 11:40:04   ORB [ETHUSD / 26021105] BLOCK spread points actual=489.00 max=40.00
+FI	0	23:19:20.730	Core 1	2026.10.13 00:00:10   ORB [ETHUSD / 26021105] Broker day 20261013 equity baseline 993.00
+NE	0	23:19:20.730	Core 1	2026.10.13 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261013 range high=2536.07 low=2512.52 server [2026.10.13 08:00,2026.10.13 08:30)
+LH	0	23:19:20.730	Core 1	2026.10.13 10:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+ND	0	23:19:20.730	Core 1	2026.10.13 10:40:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=479.00 max=40.00
+QR	0	23:19:20.730	Core 1	2026.10.13 11:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+CN	0	23:19:20.730	Core 1	2026.10.13 11:15:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=534.00 max=40.00
+NS	0	23:19:20.730	Core 1	2026.10.14 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261014 equity baseline 993.00
+OL	0	23:19:20.730	Core 1	2026.10.14 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261014 range high=2514.59 low=2502.24 server [2026.10.14 08:00,2026.10.14 08:30)
+RQ	0	23:19:20.730	Core 1	2026.10.14 08:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+PM	0	23:19:20.730	Core 1	2026.10.14 08:55:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=471.00 max=40.00
+HK	0	23:19:20.730	Core 1	2026.10.14 09:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+GG	0	23:19:20.730	Core 1	2026.10.14 09:05:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=508.00 max=40.00
+RE	0	23:19:20.730	Core 1	2026.10.14 11:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+LQ	0	23:19:20.730	Core 1	2026.10.14 11:05:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=482.00 max=40.00
+QO	0	23:19:20.730	Core 1	2026.10.14 11:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+KK	0	23:19:20.730	Core 1	2026.10.14 11:30:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=497.00 max=40.00
+QF	0	23:19:20.730	Core 1	2026.10.15 00:00:00   ORB [ETHUSD / 26021105] Broker day 20261015 equity baseline 993.00
+IG	0	23:19:20.730	Core 1	2026.10.15 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261015 range high=2384.90 low=2362.17 server [2026.10.15 08:00,2026.10.15 08:30)
+KJ	0	23:19:20.730	Core 1	2026.10.15 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+IF	0	23:19:20.730	Core 1	2026.10.15 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=482.00 max=40.00
+DD	0	23:19:20.730	Core 1	2026.10.15 08:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+LP	0	23:19:20.730	Core 1	2026.10.15 08:45:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=501.00 max=40.00
+EN	0	23:19:20.730	Core 1	2026.10.15 09:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+IJ	0	23:19:20.730	Core 1	2026.10.15 09:45:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=518.00 max=40.00
+KG	0	23:19:20.730	Core 1	2026.10.16 00:00:04   ORB [ETHUSD / 26021105] Broker day 20261016 equity baseline 993.00
+HH	0	23:19:20.730	Core 1	2026.10.16 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261016 range high=2456.98 low=2444.22 server [2026.10.16 08:00,2026.10.16 08:30)
+RM	0	23:19:20.730	Core 1	2026.10.16 09:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+IF	0	23:19:20.730	Core 1	2026.10.16 09:10:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=511.00 max=40.00
+JG	0	23:19:20.730	Core 1	2026.10.16 10:20:01   ORB [ETHUSD / 26021105] PASS session weekday
+GS	0	23:19:20.730	Core 1	2026.10.16 10:20:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=470.00 max=40.00
+QQ	0	23:19:20.730	Core 1	2026.10.16 11:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+GM	0	23:19:20.730	Core 1	2026.10.16 11:05:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=503.00 max=40.00
+NK	0	23:19:20.730	Core 1	2026.10.16 11:30:01   ORB [ETHUSD / 26021105] PASS session weekday
+PG	0	23:19:20.730	Core 1	2026.10.16 11:30:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=493.00 max=40.00
+RJ	0	23:19:20.730	Core 1	2026.10.17 00:00:03   ORB [ETHUSD / 26021105] Broker day 20261017 equity baseline 993.00
+OS	0	23:19:20.730	Core 1	2026.10.17 08:30:04   ORB [ETHUSD / 26021105] ORB|0|20261017 range high=2430.09 low=2425.57 server [2026.10.17 08:00,2026.10.17 08:30)
+FK	0	23:19:20.730	Core 1	2026.10.17 09:15:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+EM	0	23:19:20.730	Core 1	2026.10.18 00:01:03   ORB [ETHUSD / 26021105] Broker day 20261018 equity baseline 993.00
+OQ	0	23:19:20.730	Core 1	2026.10.18 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20261018 range high=2417.58 low=2411.06 server [2026.10.18 08:00,2026.10.18 08:30)
+JI	0	23:19:20.730	Core 1	2026.10.18 08:35:15   ORB [ETHUSD / 26021105] BLOCK session weekday
+NM	0	23:19:20.730	Core 1	2026.10.18 09:20:01   ORB [ETHUSD / 26021105] BLOCK session weekday
+PQ	0	23:19:20.730	Core 1	2026.10.18 09:55:10   ORB [ETHUSD / 26021105] BLOCK session weekday
+KD	0	23:19:20.730	Core 1	2026.10.18 10:20:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+RH	0	23:19:20.730	Core 1	2026.10.18 11:30:10   ORB [ETHUSD / 26021105] BLOCK session weekday
+HL	0	23:19:20.730	Core 1	2026.10.18 11:50:01   ORB [ETHUSD / 26021105] BLOCK session weekday
+FR	0	23:19:20.730	Core 1	2026.10.19 00:00:03   ORB [ETHUSD / 26021105] Broker day 20261019 equity baseline 993.00
+LJ	0	23:19:20.730	Core 1	2026.10.19 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261019 range high=2429.05 low=2420.71 server [2026.10.19 08:00,2026.10.19 08:30)
+NO	0	23:19:20.730	Core 1	2026.10.19 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+CK	0	23:19:20.730	Core 1	2026.10.19 08:35:01   ORB [ETHUSD / 26021105] BLOCK spread points actual=474.00 max=40.00
+NI	0	23:19:20.730	Core 1	2026.10.19 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+PE	0	23:19:20.730	Core 1	2026.10.19 08:50:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=482.00 max=40.00
+ES	0	23:19:20.730	Core 1	2026.10.19 11:15:06   ORB [ETHUSD / 26021105] PASS session weekday
+HO	0	23:19:20.730	Core 1	2026.10.19 11:15:06   ORB [ETHUSD / 26021105] BLOCK spread points actual=487.00 max=40.00
+PR	0	23:19:20.730	Core 1	2026.10.20 00:00:03   ORB [ETHUSD / 26021105] Broker day 20261020 equity baseline 993.00
+QK	0	23:19:20.730	Core 1	2026.10.20 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20261020 range high=2413.47 low=2406.09 server [2026.10.20 08:00,2026.10.20 08:30)
+QN	0	23:19:20.730	Core 1	2026.10.20 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+MJ	0	23:19:20.730	Core 1	2026.10.20 08:35:00   ORB [ETHUSD / 26021105] BLOCK spread points actual=477.00 max=40.00
+RI	0	23:19:20.730	Core 1	final balance 993.00 USD
+DO	0	23:19:20.730	Core 1	ETHUSD,M5: 7236884 ticks, 26202 bars generated. Environment synchronized in 0:00:00.634. Test passed in 0:00:03.715 (including ticks preprocessing 0:00:00.562).
+OH	0	23:19:20.730	Core 1	ETHUSD,M5: total time from login to stop testing 0:00:04.349 (including 0:00:00.634 for history data synchronization)
+KF	0	23:19:20.730	Core 1	295 Mb memory used including 67 Mb of history data, 192 Mb of tick data
+HF	0	23:19:20.730	Core 1	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261021.log" written
+RD	0	23:19:20.740	Core 1	connection closed

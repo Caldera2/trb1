@@ -1,0 +1,5876 @@
+{
+  "session": {
+    "first_boundary_sample_UTC": "2026-10-27T05:38:26+00:00",
+    "last_boundary_sample_UTC": "2026-10-27T17:54:46+00:00",
+    "boundaries_observed": true,
+    "gaps_over_120s": [
+      {
+        "from_UTC": "2026-10-27T05:38:26+00:00",
+        "to_UTC": "2026-10-27T09:26:12+00:00",
+        "seconds": 13666.0
+      },
+      {
+        "from_UTC": "2026-10-27T13:05:08+00:00",
+        "to_UTC": "2026-10-27T17:54:46+00:00",
+        "seconds": 17378.0
+      }
+    ],
+    "max_gap_seconds": 17378.0,
+    "disconnected_rows": [
+      {
+        "utc_time": "2026.10.27 09:26:12",
+        "broker_time": "2026.10.27 11:26:12",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 07:39:11"
+      },
+      {
+        "utc_time": "2026.10.27 10:07:07",
+        "broker_time": "2026.10.27 12:07:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:08:07",
+        "broker_time": "2026.10.27 12:08:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:09:07",
+        "broker_time": "2026.10.27 12:09:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:10:07",
+        "broker_time": "2026.10.27 12:10:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:11:07",
+        "broker_time": "2026.10.27 12:11:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:12:07",
+        "broker_time": "2026.10.27 12:12:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:13:08",
+        "broker_time": "2026.10.27 12:13:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:14:08",
+        "broker_time": "2026.10.27 12:14:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:15:08",
+        "broker_time": "2026.10.27 12:15:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:16:08",
+        "broker_time": "2026.10.27 12:16:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:17:08",
+        "broker_time": "2026.10.27 12:17:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:18:08",
+        "broker_time": "2026.10.27 12:18:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:19:08",
+        "broker_time": "2026.10.27 12:19:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:20:08",
+        "broker_time": "2026.10.27 12:20:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:21:08",
+        "broker_time": "2026.10.27 12:21:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:22:08",
+        "broker_time": "2026.10.27 12:22:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:23:08",
+        "broker_time": "2026.10.27 12:23:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:24:08",
+        "broker_time": "2026.10.27 12:24:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:25:08",
+        "broker_time": "2026.10.27 12:25:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:26:08",
+        "broker_time": "2026.10.27 12:26:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:27:08",
+        "broker_time": "2026.10.27 12:27:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:28:08",
+        "broker_time": "2026.10.27 12:28:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:29:08",
+        "broker_time": "2026.10.27 12:29:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:30:08",
+        "broker_time": "2026.10.27 12:30:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:31:08",
+        "broker_time": "2026.10.27 12:31:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:32:08",
+        "broker_time": "2026.10.27 12:32:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:33:08",
+        "broker_time": "2026.10.27 12:33:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:34:08",
+        "broker_time": "2026.10.27 12:34:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:35:08",
+        "broker_time": "2026.10.27 12:35:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:36:08",
+        "broker_time": "2026.10.27 12:36:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:37:08",
+        "broker_time": "2026.10.27 12:37:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:38:08",
+        "broker_time": "2026.10.27 12:38:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:39:08",
+        "broker_time": "2026.10.27 12:39:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:40:08",
+        "broker_time": "2026.10.27 12:40:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:41:08",
+        "broker_time": "2026.10.27 12:41:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:42:08",
+        "broker_time": "2026.10.27 12:42:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:43:08",
+        "broker_time": "2026.10.27 12:43:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:44:08",
+        "broker_time": "2026.10.27 12:44:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:45:08",
+        "broker_time": "2026.10.27 12:45:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:46:08",
+        "broker_time": "2026.10.27 12:46:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:47:08",
+        "broker_time": "2026.10.27 12:47:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:48:08",
+        "broker_time": "2026.10.27 12:48:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:49:08",
+        "broker_time": "2026.10.27 12:49:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:50:08",
+        "broker_time": "2026.10.27 12:50:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:51:08",
+        "broker_time": "2026.10.27 12:51:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:52:08",
+        "broker_time": "2026.10.27 12:52:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:53:08",
+        "broker_time": "2026.10.27 12:53:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:54:08",
+        "broker_time": "2026.10.27 12:54:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:55:08",
+        "broker_time": "2026.10.27 12:55:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:56:08",
+        "broker_time": "2026.10.27 12:56:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:57:08",
+        "broker_time": "2026.10.27 12:57:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:58:08",
+        "broker_time": "2026.10.27 12:58:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 10:59:08",
+        "broker_time": "2026.10.27 12:59:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:00:08",
+        "broker_time": "2026.10.27 13:00:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:01:08",
+        "broker_time": "2026.10.27 13:01:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:02:08",
+        "broker_time": "2026.10.27 13:02:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:03:08",
+        "broker_time": "2026.10.27 13:03:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:04:08",
+        "broker_time": "2026.10.27 13:04:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:05:08",
+        "broker_time": "2026.10.27 13:05:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:06:08",
+        "broker_time": "2026.10.27 13:06:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:07:08",
+        "broker_time": "2026.10.27 13:07:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:08:08",
+        "broker_time": "2026.10.27 13:08:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:09:08",
+        "broker_time": "2026.10.27 13:09:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:10:08",
+        "broker_time": "2026.10.27 13:10:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:11:08",
+        "broker_time": "2026.10.27 13:11:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:12:08",
+        "broker_time": "2026.10.27 13:12:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:13:08",
+        "broker_time": "2026.10.27 13:13:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:14:08",
+        "broker_time": "2026.10.27 13:14:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:15:08",
+        "broker_time": "2026.10.27 13:15:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:16:08",
+        "broker_time": "2026.10.27 13:16:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:17:08",
+        "broker_time": "2026.10.27 13:17:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:18:08",
+        "broker_time": "2026.10.27 13:18:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:19:08",
+        "broker_time": "2026.10.27 13:19:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:20:08",
+        "broker_time": "2026.10.27 13:20:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:21:08",
+        "broker_time": "2026.10.27 13:21:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:22:08",
+        "broker_time": "2026.10.27 13:22:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:23:08",
+        "broker_time": "2026.10.27 13:23:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:24:08",
+        "broker_time": "2026.10.27 13:24:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 11:25:08",
+        "broker_time": "2026.10.27 13:25:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      {
+        "utc_time": "2026.10.27 12:02:08",
+        "broker_time": "2026.10.27 14:02:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:03:08",
+        "broker_time": "2026.10.27 14:03:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:04:08",
+        "broker_time": "2026.10.27 14:04:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:05:08",
+        "broker_time": "2026.10.27 14:05:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:06:08",
+        "broker_time": "2026.10.27 14:06:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:07:08",
+        "broker_time": "2026.10.27 14:07:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:08:08",
+        "broker_time": "2026.10.27 14:08:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:09:08",
+        "broker_time": "2026.10.27 14:09:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:10:08",
+        "broker_time": "2026.10.27 14:10:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:11:08",
+        "broker_time": "2026.10.27 14:11:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:12:08",
+        "broker_time": "2026.10.27 14:12:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:13:08",
+        "broker_time": "2026.10.27 14:13:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:14:08",
+        "broker_time": "2026.10.27 14:14:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:15:08",
+        "broker_time": "2026.10.27 14:15:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:16:08",
+        "broker_time": "2026.10.27 14:16:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:17:08",
+        "broker_time": "2026.10.27 14:17:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:18:08",
+        "broker_time": "2026.10.27 14:18:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:19:08",
+        "broker_time": "2026.10.27 14:19:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:20:08",
+        "broker_time": "2026.10.27 14:20:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:21:08",
+        "broker_time": "2026.10.27 14:21:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:22:08",
+        "broker_time": "2026.10.27 14:22:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:23:08",
+        "broker_time": "2026.10.27 14:23:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:24:08",
+        "broker_time": "2026.10.27 14:24:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:25:08",
+        "broker_time": "2026.10.27 14:25:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:26:08",
+        "broker_time": "2026.10.27 14:26:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      {
+        "utc_time": "2026.10.27 12:27:08",
+        "broker_time": "2026.10.27 14:27:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:27:05"
+      },
+      {
+        "utc_time": "2026.10.27 12:30:08",
+        "broker_time": "2026.10.27 14:30:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:31:08",
+        "broker_time": "2026.10.27 14:31:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:32:08",
+        "broker_time": "2026.10.27 14:32:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:33:08",
+        "broker_time": "2026.10.27 14:33:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:34:08",
+        "broker_time": "2026.10.27 14:34:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:35:08",
+        "broker_time": "2026.10.27 14:35:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:36:08",
+        "broker_time": "2026.10.27 14:36:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:37:08",
+        "broker_time": "2026.10.27 14:37:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:38:08",
+        "broker_time": "2026.10.27 14:38:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:39:08",
+        "broker_time": "2026.10.27 14:39:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:40:08",
+        "broker_time": "2026.10.27 14:40:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:41:08",
+        "broker_time": "2026.10.27 14:41:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:42:08",
+        "broker_time": "2026.10.27 14:42:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:43:08",
+        "broker_time": "2026.10.27 14:43:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:44:08",
+        "broker_time": "2026.10.27 14:44:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:45:08",
+        "broker_time": "2026.10.27 14:45:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:46:08",
+        "broker_time": "2026.10.27 14:46:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:47:08",
+        "broker_time": "2026.10.27 14:47:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:48:08",
+        "broker_time": "2026.10.27 14:48:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:49:08",
+        "broker_time": "2026.10.27 14:49:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:50:08",
+        "broker_time": "2026.10.27 14:50:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:51:08",
+        "broker_time": "2026.10.27 14:51:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:52:08",
+        "broker_time": "2026.10.27 14:52:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:53:08",
+        "broker_time": "2026.10.27 14:53:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:54:08",
+        "broker_time": "2026.10.27 14:54:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:55:08",
+        "broker_time": "2026.10.27 14:55:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:56:08",
+        "broker_time": "2026.10.27 14:56:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:57:08",
+        "broker_time": "2026.10.27 14:57:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:58:08",
+        "broker_time": "2026.10.27 14:58:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 12:59:08",
+        "broker_time": "2026.10.27 14:59:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 13:00:08",
+        "broker_time": "2026.10.27 15:00:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 13:01:08",
+        "broker_time": "2026.10.27 15:01:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 13:02:08",
+        "broker_time": "2026.10.27 15:02:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 13:03:08",
+        "broker_time": "2026.10.27 15:03:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 13:04:08",
+        "broker_time": "2026.10.27 15:04:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      {
+        "utc_time": "2026.10.27 13:05:08",
+        "broker_time": "2026.10.27 15:05:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      }
+    ],
+    "sample_count_in_window": 220
+  },
+  "overnight_since_yesterday_1600_Lagos": {
+    "first_boundary_sample_UTC": "2026-10-26T14:59:57+00:00",
+    "last_boundary_sample_UTC": "2026-10-27T09:26:12+00:00",
+    "boundaries_observed": true,
+    "gaps_over_120s": [
+      {
+        "from_UTC": "2026-10-26T15:30:57+00:00",
+        "to_UTC": "2026-10-26T15:34:23+00:00",
+        "seconds": 206.0
+      },
+      {
+        "from_UTC": "2026-10-27T05:38:26+00:00",
+        "to_UTC": "2026-10-27T09:26:12+00:00",
+        "seconds": 13666.0
+      }
+    ],
+    "max_gap_seconds": 13666.0,
+    "disconnected_rows": [
+      {
+        "utc_time": "2026.10.26 15:34:23",
+        "broker_time": "2026.10.26 15:34:23",
+        "balance": "0.00000000",
+        "equity": "0.00000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "100.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 16:56:28"
+      },
+      {
+        "utc_time": "2026.10.26 15:35:23",
+        "broker_time": "2026.10.26 15:35:23",
+        "balance": "0.00000000",
+        "equity": "0.00000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "100.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 16:56:28"
+      },
+      {
+        "utc_time": "2026.10.26 15:36:23",
+        "broker_time": "2026.10.26 15:36:23",
+        "balance": "0.00000000",
+        "equity": "0.00000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "100.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 16:56:28"
+      },
+      {
+        "utc_time": "2026.10.26 18:03:24",
+        "broker_time": "2026.10.26 20:03:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 20:01:56"
+      },
+      {
+        "utc_time": "2026.10.26 18:58:24",
+        "broker_time": "2026.10.26 20:58:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 20:56:17"
+      },
+      {
+        "utc_time": "2026.10.26 18:59:24",
+        "broker_time": "2026.10.26 20:59:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 20:56:17"
+      },
+      {
+        "utc_time": "2026.10.26 19:02:24",
+        "broker_time": "2026.10.26 21:02:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:02:11"
+      },
+      {
+        "utc_time": "2026.10.26 19:03:24",
+        "broker_time": "2026.10.26 21:03:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:02:11"
+      },
+      {
+        "utc_time": "2026.10.26 19:07:24",
+        "broker_time": "2026.10.26 21:07:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:06:58"
+      },
+      {
+        "utc_time": "2026.10.26 19:08:24",
+        "broker_time": "2026.10.26 21:08:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:06:58"
+      },
+      {
+        "utc_time": "2026.10.26 19:10:24",
+        "broker_time": "2026.10.26 21:10:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:10:06"
+      },
+      {
+        "utc_time": "2026.10.26 19:50:24",
+        "broker_time": "2026.10.26 21:50:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:49:03"
+      },
+      {
+        "utc_time": "2026.10.26 19:51:24",
+        "broker_time": "2026.10.26 21:51:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:50:32"
+      },
+      {
+        "utc_time": "2026.10.26 19:52:24",
+        "broker_time": "2026.10.26 21:52:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:50:32"
+      },
+      {
+        "utc_time": "2026.10.26 19:58:24",
+        "broker_time": "2026.10.26 21:58:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:57:16"
+      },
+      {
+        "utc_time": "2026.10.26 19:59:24",
+        "broker_time": "2026.10.26 21:59:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:57:16"
+      },
+      {
+        "utc_time": "2026.10.26 20:00:24",
+        "broker_time": "2026.10.26 22:00:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:57:16"
+      },
+      {
+        "utc_time": "2026.10.26 20:01:24",
+        "broker_time": "2026.10.26 22:01:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:57:16"
+      },
+      {
+        "utc_time": "2026.10.26 20:02:24",
+        "broker_time": "2026.10.26 22:02:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:57:16"
+      },
+      {
+        "utc_time": "2026.10.26 20:03:24",
+        "broker_time": "2026.10.26 22:03:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 21:57:16"
+      },
+      {
+        "utc_time": "2026.10.26 20:04:24",
+        "broker_time": "2026.10.26 22:04:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 22:04:14"
+      },
+      {
+        "utc_time": "2026.10.26 21:54:24",
+        "broker_time": "2026.10.26 23:54:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 23:54:14"
+      },
+      {
+        "utc_time": "2026.10.26 21:55:24",
+        "broker_time": "2026.10.26 23:55:24",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 23:54:14"
+      },
+      {
+        "utc_time": "2026.10.26 23:07:25",
+        "broker_time": "2026.10.27 01:07:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      {
+        "utc_time": "2026.10.26 23:08:25",
+        "broker_time": "2026.10.27 01:08:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      {
+        "utc_time": "2026.10.26 23:09:25",
+        "broker_time": "2026.10.27 01:09:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      {
+        "utc_time": "2026.10.26 23:10:25",
+        "broker_time": "2026.10.27 01:10:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      {
+        "utc_time": "2026.10.26 23:11:25",
+        "broker_time": "2026.10.27 01:11:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      {
+        "utc_time": "2026.10.26 23:12:25",
+        "broker_time": "2026.10.27 01:12:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      {
+        "utc_time": "2026.10.26 23:13:25",
+        "broker_time": "2026.10.27 01:13:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      {
+        "utc_time": "2026.10.26 23:19:25",
+        "broker_time": "2026.10.27 01:19:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      },
+      {
+        "utc_time": "2026.10.26 23:20:25",
+        "broker_time": "2026.10.27 01:20:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      },
+      {
+        "utc_time": "2026.10.26 23:21:25",
+        "broker_time": "2026.10.27 01:21:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      },
+      {
+        "utc_time": "2026.10.26 23:22:25",
+        "broker_time": "2026.10.27 01:22:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      },
+      {
+        "utc_time": "2026.10.26 23:23:25",
+        "broker_time": "2026.10.27 01:23:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      }
+    ],
+    "sample_count_in_window": 876
+  },
+  "latest_row": {
+    "utc_time": "2026.10.27 18:27:48",
+    "broker_time": "2026.10.27 20:27:48",
+    "balance": "1002.24000000",
+    "equity": "1002.24000000",
+    "margin": "0.00000000",
+    "open_positions": "0",
+    "running_peak": "1002.24000000",
+    "drawdown_pct": "0.00000000",
+    "account": "5636781",
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "connected": "1",
+    "last_quote_broker": "2026.10.27 20:27:45"
+  },
+  "latest_age_seconds": 24.694238,
+  "valid_day_samples": 557,
+  "excluded_day_rows": [
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:07:25",
+        "broker_time": "2026.10.27 01:07:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:08:25",
+        "broker_time": "2026.10.27 01:08:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:09:25",
+        "broker_time": "2026.10.27 01:09:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:10:25",
+        "broker_time": "2026.10.27 01:10:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:11:25",
+        "broker_time": "2026.10.27 01:11:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:12:25",
+        "broker_time": "2026.10.27 01:12:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:13:25",
+        "broker_time": "2026.10.27 01:13:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:05:53"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:19:25",
+        "broker_time": "2026.10.27 01:19:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:20:25",
+        "broker_time": "2026.10.27 01:20:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:21:25",
+        "broker_time": "2026.10.27 01:21:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:22:25",
+        "broker_time": "2026.10.27 01:22:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 23:23:25",
+        "broker_time": "2026.10.27 01:23:25",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 01:18:46"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 09:26:12",
+        "broker_time": "2026.10.27 11:26:12",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 07:39:11"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:07:07",
+        "broker_time": "2026.10.27 12:07:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:08:07",
+        "broker_time": "2026.10.27 12:08:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:09:07",
+        "broker_time": "2026.10.27 12:09:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:10:07",
+        "broker_time": "2026.10.27 12:10:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:11:07",
+        "broker_time": "2026.10.27 12:11:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:12:07",
+        "broker_time": "2026.10.27 12:12:07",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:13:08",
+        "broker_time": "2026.10.27 12:13:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:14:08",
+        "broker_time": "2026.10.27 12:14:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:15:08",
+        "broker_time": "2026.10.27 12:15:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:16:08",
+        "broker_time": "2026.10.27 12:16:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:17:08",
+        "broker_time": "2026.10.27 12:17:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:18:08",
+        "broker_time": "2026.10.27 12:18:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:19:08",
+        "broker_time": "2026.10.27 12:19:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:20:08",
+        "broker_time": "2026.10.27 12:20:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:21:08",
+        "broker_time": "2026.10.27 12:21:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:22:08",
+        "broker_time": "2026.10.27 12:22:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:23:08",
+        "broker_time": "2026.10.27 12:23:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:24:08",
+        "broker_time": "2026.10.27 12:24:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:25:08",
+        "broker_time": "2026.10.27 12:25:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:26:08",
+        "broker_time": "2026.10.27 12:26:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:27:08",
+        "broker_time": "2026.10.27 12:27:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:28:08",
+        "broker_time": "2026.10.27 12:28:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:29:08",
+        "broker_time": "2026.10.27 12:29:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:30:08",
+        "broker_time": "2026.10.27 12:30:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:31:08",
+        "broker_time": "2026.10.27 12:31:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:32:08",
+        "broker_time": "2026.10.27 12:32:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:33:08",
+        "broker_time": "2026.10.27 12:33:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:34:08",
+        "broker_time": "2026.10.27 12:34:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:35:08",
+        "broker_time": "2026.10.27 12:35:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:36:08",
+        "broker_time": "2026.10.27 12:36:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:37:08",
+        "broker_time": "2026.10.27 12:37:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:38:08",
+        "broker_time": "2026.10.27 12:38:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:39:08",
+        "broker_time": "2026.10.27 12:39:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:40:08",
+        "broker_time": "2026.10.27 12:40:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:41:08",
+        "broker_time": "2026.10.27 12:41:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:42:08",
+        "broker_time": "2026.10.27 12:42:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:43:08",
+        "broker_time": "2026.10.27 12:43:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:44:08",
+        "broker_time": "2026.10.27 12:44:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:45:08",
+        "broker_time": "2026.10.27 12:45:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:46:08",
+        "broker_time": "2026.10.27 12:46:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:47:08",
+        "broker_time": "2026.10.27 12:47:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:48:08",
+        "broker_time": "2026.10.27 12:48:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:49:08",
+        "broker_time": "2026.10.27 12:49:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:50:08",
+        "broker_time": "2026.10.27 12:50:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:51:08",
+        "broker_time": "2026.10.27 12:51:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:52:08",
+        "broker_time": "2026.10.27 12:52:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:53:08",
+        "broker_time": "2026.10.27 12:53:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:54:08",
+        "broker_time": "2026.10.27 12:54:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:55:08",
+        "broker_time": "2026.10.27 12:55:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:56:08",
+        "broker_time": "2026.10.27 12:56:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:57:08",
+        "broker_time": "2026.10.27 12:57:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:58:08",
+        "broker_time": "2026.10.27 12:58:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 10:59:08",
+        "broker_time": "2026.10.27 12:59:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:00:08",
+        "broker_time": "2026.10.27 13:00:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:01:08",
+        "broker_time": "2026.10.27 13:01:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:02:08",
+        "broker_time": "2026.10.27 13:02:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:03:08",
+        "broker_time": "2026.10.27 13:03:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:04:08",
+        "broker_time": "2026.10.27 13:04:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:05:08",
+        "broker_time": "2026.10.27 13:05:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:06:08",
+        "broker_time": "2026.10.27 13:06:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:07:08",
+        "broker_time": "2026.10.27 13:07:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:08:08",
+        "broker_time": "2026.10.27 13:08:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:09:08",
+        "broker_time": "2026.10.27 13:09:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:10:08",
+        "broker_time": "2026.10.27 13:10:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:11:08",
+        "broker_time": "2026.10.27 13:11:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:12:08",
+        "broker_time": "2026.10.27 13:12:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:13:08",
+        "broker_time": "2026.10.27 13:13:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:14:08",
+        "broker_time": "2026.10.27 13:14:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:15:08",
+        "broker_time": "2026.10.27 13:15:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:16:08",
+        "broker_time": "2026.10.27 13:16:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:17:08",
+        "broker_time": "2026.10.27 13:17:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:18:08",
+        "broker_time": "2026.10.27 13:18:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:19:08",
+        "broker_time": "2026.10.27 13:19:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:20:08",
+        "broker_time": "2026.10.27 13:20:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:21:08",
+        "broker_time": "2026.10.27 13:21:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:22:08",
+        "broker_time": "2026.10.27 13:22:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:23:08",
+        "broker_time": "2026.10.27 13:23:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:24:08",
+        "broker_time": "2026.10.27 13:24:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 11:25:08",
+        "broker_time": "2026.10.27 13:25:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 12:06:01"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:02:08",
+        "broker_time": "2026.10.27 14:02:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:03:08",
+        "broker_time": "2026.10.27 14:03:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:04:08",
+        "broker_time": "2026.10.27 14:04:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:05:08",
+        "broker_time": "2026.10.27 14:05:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:06:08",
+        "broker_time": "2026.10.27 14:06:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:07:08",
+        "broker_time": "2026.10.27 14:07:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:08:08",
+        "broker_time": "2026.10.27 14:08:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:09:08",
+        "broker_time": "2026.10.27 14:09:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:10:08",
+        "broker_time": "2026.10.27 14:10:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:11:08",
+        "broker_time": "2026.10.27 14:11:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:12:08",
+        "broker_time": "2026.10.27 14:12:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:13:08",
+        "broker_time": "2026.10.27 14:13:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:14:08",
+        "broker_time": "2026.10.27 14:14:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:15:08",
+        "broker_time": "2026.10.27 14:15:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:16:08",
+        "broker_time": "2026.10.27 14:16:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:17:08",
+        "broker_time": "2026.10.27 14:17:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:18:08",
+        "broker_time": "2026.10.27 14:18:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:19:08",
+        "broker_time": "2026.10.27 14:19:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:20:08",
+        "broker_time": "2026.10.27 14:20:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:21:08",
+        "broker_time": "2026.10.27 14:21:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:22:08",
+        "broker_time": "2026.10.27 14:22:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:23:08",
+        "broker_time": "2026.10.27 14:23:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:24:08",
+        "broker_time": "2026.10.27 14:24:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:25:08",
+        "broker_time": "2026.10.27 14:25:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:26:08",
+        "broker_time": "2026.10.27 14:26:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:01:29"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:27:08",
+        "broker_time": "2026.10.27 14:27:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:27:05"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:30:08",
+        "broker_time": "2026.10.27 14:30:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:31:08",
+        "broker_time": "2026.10.27 14:31:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:32:08",
+        "broker_time": "2026.10.27 14:32:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:33:08",
+        "broker_time": "2026.10.27 14:33:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:34:08",
+        "broker_time": "2026.10.27 14:34:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:35:08",
+        "broker_time": "2026.10.27 14:35:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:36:08",
+        "broker_time": "2026.10.27 14:36:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:37:08",
+        "broker_time": "2026.10.27 14:37:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:38:08",
+        "broker_time": "2026.10.27 14:38:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:39:08",
+        "broker_time": "2026.10.27 14:39:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:40:08",
+        "broker_time": "2026.10.27 14:40:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:41:08",
+        "broker_time": "2026.10.27 14:41:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:42:08",
+        "broker_time": "2026.10.27 14:42:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:43:08",
+        "broker_time": "2026.10.27 14:43:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:44:08",
+        "broker_time": "2026.10.27 14:44:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:45:08",
+        "broker_time": "2026.10.27 14:45:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:46:08",
+        "broker_time": "2026.10.27 14:46:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:47:08",
+        "broker_time": "2026.10.27 14:47:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:48:08",
+        "broker_time": "2026.10.27 14:48:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:49:08",
+        "broker_time": "2026.10.27 14:49:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:50:08",
+        "broker_time": "2026.10.27 14:50:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:51:08",
+        "broker_time": "2026.10.27 14:51:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:52:08",
+        "broker_time": "2026.10.27 14:52:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:53:08",
+        "broker_time": "2026.10.27 14:53:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:54:08",
+        "broker_time": "2026.10.27 14:54:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:55:08",
+        "broker_time": "2026.10.27 14:55:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:56:08",
+        "broker_time": "2026.10.27 14:56:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:57:08",
+        "broker_time": "2026.10.27 14:57:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:58:08",
+        "broker_time": "2026.10.27 14:58:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 12:59:08",
+        "broker_time": "2026.10.27 14:59:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 13:00:08",
+        "broker_time": "2026.10.27 15:00:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 13:01:08",
+        "broker_time": "2026.10.27 15:01:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 13:02:08",
+        "broker_time": "2026.10.27 15:02:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 13:03:08",
+        "broker_time": "2026.10.27 15:03:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 13:04:08",
+        "broker_time": "2026.10.27 15:04:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 13:05:08",
+        "broker_time": "2026.10.27 15:05:08",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:29:04"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 17:54:46",
+        "broker_time": "2026.10.27 17:54:46",
+        "balance": "0.00000000",
+        "equity": "0.00000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "100.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 14:28:33"
+      },
+      "reasons": [
+        "disconnected",
+        "uninitialized/nonpositive equity",
+        "broker timestamp not UTC+2"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.27 18:17:48",
+        "broker_time": "2026.10.27 20:17:48",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.27 20:17:39"
+      },
+      "reasons": [
+        "disconnected"
+      ]
+    }
+  ],
+  "day_start_sample": {
+    "utc_time": "2026.10.26 22:00:24",
+    "broker_time": "2026.10.27 00:00:24",
+    "balance": "1002.24000000",
+    "equity": "1002.24000000",
+    "margin": "0.00000000",
+    "open_positions": "0",
+    "running_peak": "1002.24000000",
+    "drawdown_pct": "0.00000000",
+    "account": "5636781",
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "connected": "1",
+    "last_quote_broker": "2026.10.27 00:00:25"
+  },
+  "day_end_sample": {
+    "utc_time": "2026.10.27 18:27:48",
+    "broker_time": "2026.10.27 20:27:48",
+    "balance": "1002.24000000",
+    "equity": "1002.24000000",
+    "margin": "0.00000000",
+    "open_positions": "0",
+    "running_peak": "1002.24000000",
+    "drawdown_pct": "0.00000000",
+    "account": "5636781",
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "connected": "1",
+    "last_quote_broker": "2026.10.27 20:27:45"
+  },
+  "day_high_sampled_equity": 1002.24,
+  "day_low_sampled_equity": 1002.24,
+  "phase_peak": "1002.24000000",
+  "phase_max_sampled_drawdown_pct": "0.1478639651520601047036726212",
+  "phase_current_sampled_drawdown_pct": "0",
+  "sample_limit": "Minute samples do not prove absence of between-sample excursions; excluded raw rows are retained"
+}

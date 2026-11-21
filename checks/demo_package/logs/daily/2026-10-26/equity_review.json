@@ -1,0 +1,128 @@
+{
+  "last_sample": {
+    "utc_time": "2026.10.26 15:04:57",
+    "broker_time": "2026.10.26 17:04:57",
+    "balance": "1002.24000000",
+    "equity": "1002.24000000",
+    "margin": "0.00000000",
+    "open_positions": "0",
+    "running_peak": "1002.24000000",
+    "drawdown_pct": "0.00000000",
+    "account": "5636781",
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "connected": "1",
+    "last_quote_broker": "2026.10.26 17:04:58"
+  },
+  "sample_age_seconds": 3.1,
+  "gaps_since_Sunday_restoration": [
+    {
+      "from_UTC": "2026.10.25 19:22:58",
+      "to_UTC": "2026.10.26 07:48:51",
+      "seconds": 44753.0
+    },
+    {
+      "from_UTC": "2026.10.26 07:55:51",
+      "to_UTC": "2026.10.26 08:00:01",
+      "seconds": 250.0
+    }
+  ],
+  "disconnected_samples_since_restoration": 262,
+  "today_sample_count": 433,
+  "today_usable_sample_count": 429,
+  "today_disconnected_samples": 4,
+  "excluded_from_equity_metrics": [
+    {
+      "row": {
+        "utc_time": "2026.10.26 07:48:51",
+        "broker_time": "2026.10.26 07:48:51",
+        "balance": "0.00000000",
+        "equity": "0.00000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "994.04000000",
+        "drawdown_pct": "100.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.25 21:07:45"
+      },
+      "reasons": [
+        "disconnected account sample",
+        "nonpositive/uninitialized equity or peak",
+        "startup broker timestamp not UTC+2"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 08:51:01",
+        "broker_time": "2026.10.26 10:51:01",
+        "balance": "994.04000000",
+        "equity": "994.04000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "994.04000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 10:50:21"
+      },
+      "reasons": [
+        "disconnected account sample"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 10:33:01",
+        "broker_time": "2026.10.26 12:33:01",
+        "balance": "994.04000000",
+        "equity": "996.40000000",
+        "margin": "4.48000000",
+        "open_positions": "1",
+        "running_peak": "997.80000000",
+        "drawdown_pct": "0.14030868",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 12:30:52"
+      },
+      "reasons": [
+        "disconnected account sample"
+      ]
+    },
+    {
+      "row": {
+        "utc_time": "2026.10.26 12:36:57",
+        "broker_time": "2026.10.26 14:36:57",
+        "balance": "1002.24000000",
+        "equity": "1002.24000000",
+        "margin": "0.00000000",
+        "open_positions": "0",
+        "running_peak": "1002.24000000",
+        "drawdown_pct": "0.00000000",
+        "account": "5636781",
+        "server": "Headway-Demo",
+        "currency": "USD",
+        "connected": "0",
+        "last_quote_broker": "2026.10.26 14:36:39"
+      },
+      "reasons": [
+        "disconnected account sample"
+      ]
+    }
+  ],
+  "true_start_of_day_equity": "NOT OBSERVED: overnight gap",
+  "today_first_sampled_equity": "994.04000000",
+  "today_latest_sampled_equity": "1002.24000000",
+  "today_high_sampled_equity": 1002.24,
+  "today_low_sampled_equity": 992.88,
+  "phase_sampled_peak": "1002.24000000",
+  "maximum_sampled_drawdown_percent": "0.1478639651520601047036726212",
+  "current_sampled_drawdown_percent": "0",
+  "startup_samples_with_wrong_broker_offset": 1,
+  "coverage": "INCOMPLETE: missing session start; no whole-day equity or no-brief-excursion claim"
+}

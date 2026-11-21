@@ -1,0 +1,10 @@
+{
+  "url": "https://www.ons.gov.uk/releasecalendar?after-day=21&after-month=7&after-year=2026&before-day=21&before-month=10&before-year=2026&release-type=type-published&limit=100&sort=date-oldest",
+  "retrieved_utc": "2026-11-18T10:25:03.721566+00:00",
+  "status": 200,
+  "response_url": "https://www.ons.gov.uk/releasecalendar?after-day=21&after-month=7&after-year=2026&before-day=21&before-month=10&before-year=2026&release-type=type-published&limit=100&sort=date-oldest",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 143695,
+  "sha256": "c4773ea8452bbc6b3739161ceaedeb0e56228d134723ca4ea51ee2f30fd5b97f",
+  "snapshot": "ons_window.body"
+}

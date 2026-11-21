@@ -1,0 +1,10 @@
+{
+  "url": "https://www.ecb.europa.eu/press/press_conference/html/index.en.html?date=2026-07-23",
+  "retrieved_utc": "2026-11-18T10:32:29.422733+00:00",
+  "status": 200,
+  "response_url": "https://www.ecb.europa.eu/press/press_conference/html/index.en.html?date=2026-07-23",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 117306,
+  "sha256": "1cdbbabc987f27adcea696fe896c3e8f5aedd95bddd6dda261d041cbb0e31bb7",
+  "snapshot": "ecb_conference_july.body"
+}

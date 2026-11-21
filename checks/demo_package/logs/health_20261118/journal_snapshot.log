@@ -1,0 +1,58 @@
+EM	0	03:04:00.684	Terminal	shutdown with 0
+KO	0	03:04:00.137	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+LH	0	03:04:00.138	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 15 / 19 Gb memory, 8 / 237 Gb disk, UAC, GMT+1
+FG	0	03:04:00.138	Terminal	C:\Users\HP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075
+HK	0	03:04:00.139	MCP	started on 127.0.0.1:22346
+NP	0	03:04:02.023	Experts	expert ORB_EA (EURUSD,M5) loaded successfully
+FJ	0	03:04:02.059	Experts	expert ORB_EA (GBPUSD,M5) loaded successfully
+LR	0	03:04:02.079	Experts	expert ORB_EA (USDJPY,M5) loaded successfully
+FI	0	03:04:02.108	Experts	expert Equity_Logger (USDCAD,M5) loaded successfully
+FN	2	03:04:11.255	Network	'5636781': no connection to Headway-Demo
+MH	2	03:05:49.341	MQL5.community	authorization failed
+QM	0	03:05:55.070	Network	'5636781': authorized on Headway-Demo through UK-2101 (ping: 148.93 ms, build 6230)
+LM	0	03:05:55.070	Network	'5636781': previous successful authorization performed from 102.90.103.228 on 2026.11.16 23:12:54
+RM	0	03:05:55.648	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+HR	0	03:05:55.648	Network	'5636781': trading has been enabled, demo account - hedging mode
+RF	0	03:05:55.648	Network	'5636781': balance management has been disabled - demo account
+GK	0	03:05:55.723	Trades	use MetaTrader VPS Hosting Service to speed up the execution: 0.51 ms via 'VPS London LD6 12' instead of 148.93 ms
+JJ	0	03:05:56.444	Network	'5636781': scanning network for access points
+IL	0	03:06:26.995	Network	'5636781': scanning network finished
+NE	1	09:19:04.312	Network	'5636781': connection to Headway-Demo lost
+QM	0	09:19:04.977	Network	'5636781': authorized on Headway-Demo through UK-2101 (ping: 159.07 ms, build 6230)
+PN	0	09:19:04.977	Network	'5636781': previous successful authorization performed from 197.210.54.60 on 2026.11.18 10:18:25
+KM	0	09:19:07.065	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+MR	0	09:19:07.065	Network	'5636781': trading has been enabled, demo account - hedging mode
+CF	0	09:19:07.065	Network	'5636781': balance management has been disabled - demo account
+ED	0	09:19:08.832	Network	'5636781': scanning network for access points
+HR	0	09:19:36.528	Network	'5636781': scanning network finished
+NJ	0	09:19:36.528	Network	'5636781': auto connecting to a better access point with 74 % quality (previous: 71 %)
+GI	1	09:19:36.530	Network	'5636781': connection to Headway-Demo lost
+PQ	0	09:19:37.591	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 151.67 ms, build 6230)
+EM	0	09:19:37.591	Network	'5636781': previous successful authorization performed from 197.210.54.60 on 2026.11.18 10:19:05
+QI	0	09:19:37.934	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+OQ	0	09:19:37.934	Network	'5636781': trading has been enabled, demo account - hedging mode
+IJ	0	09:19:37.934	Network	'5636781': balance management has been disabled - demo account
+PN	1	09:20:47.724	Network	'5636781': connection to Headway-Demo lost
+KD	0	09:20:48.282	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 151.67 ms, build 6230)
+MH	0	09:20:48.282	Network	'5636781': previous successful authorization performed from 197.210.54.60 on 2026.11.18 10:19:37
+LK	0	09:20:48.656	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+FD	0	09:20:48.656	Network	'5636781': trading has been enabled, demo account - hedging mode
+LI	0	09:20:48.656	Network	'5636781': balance management has been disabled - demo account
+ML	1	09:20:59.667	Network	'5636781': connection to Headway-Demo lost
+GG	0	09:21:00.438	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 151.67 ms, build 6230)
+CG	0	09:21:00.438	Network	'5636781': previous successful authorization performed from 197.210.54.60 on 2026.11.18 10:20:48
+HD	0	09:21:00.767	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+RK	0	09:21:00.767	Network	'5636781': trading has been enabled, demo account - hedging mode
+HL	0	09:21:00.767	Network	'5636781': balance management has been disabled - demo account
+EQ	1	09:23:28.091	Network	'5636781': connection to Headway-Demo lost
+IJ	0	09:23:35.759	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 151.67 ms, build 6230)
+NR	0	09:23:35.759	Network	'5636781': previous successful authorization performed from 197.210.54.60 on 2026.11.18 10:21:00
+JQ	0	09:23:36.140	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+HN	0	09:23:36.140	Network	'5636781': trading has been enabled, demo account - hedging mode
+RR	0	09:23:36.140	Network	'5636781': balance management has been disabled - demo account
+HF	1	09:24:57.677	Network	'5636781': connection to Headway-Demo lost
+DL	0	09:25:00.112	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 151.67 ms, build 6230)
+IQ	0	09:25:00.113	Network	'5636781': previous successful authorization performed from 197.210.54.60 on 2026.11.18 10:23:36
+JR	0	09:25:01.234	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+HM	0	09:25:01.234	Network	'5636781': trading has been enabled, demo account - hedging mode
+RQ	0	09:25:01.234	Network	'5636781': balance management has been disabled - demo account

@@ -1,0 +1,1 @@
+The native history preload failed before a completed test. No HTML/Orders/Deals result exists for this attempt. The Backtest tab still displayed the previous successful symbol, so it was not exported. Closing the idle terminal flushed the native tester log. No EA/source/input change was made.

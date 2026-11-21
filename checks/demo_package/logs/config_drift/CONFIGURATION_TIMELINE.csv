@@ -1,0 +1,10 @@
+time_Lagos,event,result,evidence
+"2026-10-24/25","Frozen presets","0.5% risk; 2% daily guard; 1 entry per session","frozen presets; activation evidence"
+"2026-11-05 10:12:24.413","EURUSD GUI risk override","5.0% risk","native reinitialization; verification image 10:14:48"
+"2026-11-05 10:15:57.809","GBPUSD GUI risk override","5.0% risk","native reinitialization; verification image 10:16:00"
+"2026-11-05 10:16:04.837","USDJPY GUI risk override","5.0% risk","native reinitialization; verification image 10:16:07"
+"2026-11-10 07:35","First booked 5% entry","USDJPY 0.60; budget 49.6140","matching SIZING and native entry"
+"2026-11-10 evening","v1.01","hold losing trades enabled; risk 5% retained","prior build manifest and native presets"
+"2026-11-11 07:54:31–39","v1.02","daily equity guard disabled; risk 5% retained","native init and presets"
+"2026-11-11 08:43:59–08:44:06","v1.03","entry-count cap disabled; risk 5% retained","native init and presets"
+"2026-11-11 fresh readback","All three charts","5% risk / daily limit 0 / entry cap 0 / extra hold input true","77-field native evidence copies"

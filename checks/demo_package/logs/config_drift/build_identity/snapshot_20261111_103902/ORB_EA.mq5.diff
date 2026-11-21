@@ -1,0 +1,236 @@
+--- C:\Users\HP\OneDrive\Desktop\trb1\checks\logging_build\attempt_2\verified_build\ORB_EA.mq5
++++ C:\Users\HP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Experts\ORB_EA.mq5
+@@ -1,5 +1,5 @@
+ #property strict
+-#property version "1.00"
++#property version "1.03"
+ #property description "Opening Range Breakout; closed-bar signals, bounded risk and restart recovery."
+ #include <Trade/Trade.mqh>
+ #include <ORB_Common.mqh>
+@@ -18,7 +18,7 @@
+ input ENUM_TIMEFRAMES InpSignalTF=PERIOD_M5;    // Closed-candle confirmation timeframe
+ input bool InpTouchEntry=false;                // Optional intrabar crossing (Bid chart price)
+ input int InpRangeMinutes=30;                  // [5..120, step 5] exact closed M1 bars
+-input int InpMaxTrades=1;                      // [1..2, step 1] per session and local date
++input int InpMaxTrades=0;                      // 0=unlimited; positive=cap per session/local date
+ input ORB_BUFFER InpBufferMode=BUFFER_POINTS;
+ input double InpBufferPoints=10;               // [0..100, step 5] broker points, not pips
+ input int InpATRPeriod=14;                     // [7..28, step 7] signal and daily ATR
+@@ -58,12 +58,13 @@
+ input double InpTrailRange=0.5;                // [.25..1, step .25]
+ input bool InpHardExit=true;
+ input string InpExitTime="";                  // Empty=session end; else HH:MM in each session zone
++input bool InpHoldLosingToSL=true;             // Defer EA closes of protected losing positions
+ 
+ input group "06 Risk and execution"
+ input ORB_SIZE InpSizing=SIZE_EQUITY;
+ input double InpRiskPercent=0.5;               // [.1..1, step .1] equity at hard SL (before costs)
+ input double InpFixedLots=0.01;
+-input double InpMaxDailyLoss=2.0;              // [.5..3, step .5] account equity drawdown; >0 mandatory
++input double InpMaxDailyLoss=0.0;              // 0=disabled; otherwise account equity drawdown percent
+ input int InpMaxConsecutiveLosses=3;           // [1..5, step 1] completed trades, reset next broker day
+ input ulong InpDeviationPoints=20;
+ input int InpRetries=2;                        // [0..3, step 1] additional transient attempts
+@@ -283,6 +284,15 @@
+    g_history_ok=true; g_dirty=false; return true;
+ }
+ 
++void ClearDisabledDailyHalt()
++{
++   if(InpMaxDailyLoss>0 || !g_halt || g_halt_cause!=HALT_DAILY_LOSS) return;
++   g_halt=false; g_halt_cause=HALT_UNKNOWN;
++   string date=ORB_DateKey(g_day);
++   Save("H"+date,0); Save("HC"+date,HALT_UNKNOWN); GlobalVariablesFlush();
++   Log(0,"Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained");
++}
++
+ void DailyReset(const datetime now)
+ {
+    datetime day=ORB_Midnight(now);
+@@ -293,6 +303,7 @@
+    if(g_baseline<=0)
+    { g_baseline=AccountInfoDouble(ACCOUNT_EQUITY); Save("E"+date,g_baseline); GlobalVariablesFlush(); }
+    g_halt=(Saved("H"+date)>0); g_halt_cause=(int)Saved("HC"+date,HALT_UNKNOWN);
++   ClearDisabledDailyHalt();
+    g_streak=0; g_dirty=true;
+    Log(1,StringFormat("Broker day %s equity baseline %.2f",date,g_baseline));
+ }
+@@ -303,7 +314,7 @@
+ datetime EntryDeadline(const Session &s)
+ { return InpHardExit ? (datetime)MathMin(s.w.cutoff,s.w.exit_time) : s.w.cutoff; }
+ 
+-int SessionTrades(const Session &s)
++int ConfirmedSessionTrades(const Session &s)
+ {
+    int count=0;
+    for(int i=0;i<ArraySize(g_records);i++)
+@@ -313,7 +324,19 @@
+                      g_records[i].opened>=s.w.range_end && g_records[i].opened<s.w.cutoff);
+       if(tag || fallback) count++;
+    }
+-   return MathMax(count,(int)Saved("C"+s.tag));
++   return count;
++}
++
++int SessionTrades(const Session &s)
++{ return MathMax(ConfirmedSessionTrades(s),(int)Saved("C"+s.tag)); }
++
++bool SessionEntryBlocked(const Session &s)
++{
++   if(InpMaxTrades>0 && s.trades>=InpMaxTrades) return true;
++   if(Saved("U"+s.tag)>0) return true;
++   // A crash may leave a reservation before any fill is present in history.
++   // Do not bypass that protection when a finite count cap is removed.
++   return Saved("C"+s.tag)>ConfirmedSessionTrades(s);
+ }
+ 
+ int SessionIndex(const string tag,const datetime opened)
+@@ -365,7 +388,7 @@
+             if(PositionGetTicket(p)>0 && ManagedSelected() &&
+                SessionIndex(PositionGetString(POSITION_COMMENT),(datetime)PositionGetInteger(POSITION_TIME))==i) in_trade=true;
+          if(in_trade) g_sessions[i].state=IN_TRADE;
+-         else if(now>=EntryDeadline(g_sessions[i]) || g_sessions[i].trades>=InpMaxTrades || g_halt) g_sessions[i].state=DONE;
++         else if(now>=EntryDeadline(g_sessions[i]) || SessionEntryBlocked(g_sessions[i]) || g_halt) g_sessions[i].state=DONE;
+          else if(now<g_sessions[i].w.start) g_sessions[i].state=WAITING;
+          else if(now<g_sessions[i].w.range_end || !g_sessions[i].ready) g_sessions[i].state=BUILDING;
+          else g_sessions[i].state=ARMED;
+@@ -705,13 +728,14 @@
+ 
+ void ReserveTrade(Session &s,const bool uncertain)
+ {
+-   s.trades=(uncertain ? InpMaxTrades : s.trades+1);
++   s.trades=(uncertain && InpMaxTrades>0 ? InpMaxTrades : s.trades+1);
++   if(uncertain) Save("U"+s.tag,1);
+    Save("C"+s.tag,s.trades); GlobalVariablesFlush(); g_dirty=true;
+ }
+ 
+ void OpenTrade(Session &s,const int direction,const datetime now)
+ {
+-   if(g_halt || !g_history_ok || SymbolBusy() || now>=EntryDeadline(s))
++   if(g_halt || !g_history_ok || SymbolBusy() || SessionEntryBlocked(s) || now>=EntryDeadline(s))
+    { DiagnosticEntry("open",now,EntryDeadline(s)); return; }
+    if(!MQLInfoInteger(MQL_TRADE_ALLOWED) || !TerminalInfoInteger(TERMINAL_TRADE_ALLOWED) ||
+       !AccountInfoInteger(ACCOUNT_TRADE_ALLOWED) || !AccountInfoInteger(ACCOUNT_TRADE_EXPERT))
+@@ -719,7 +743,7 @@
+    for(int attempt=0;attempt<=InpRetries && !IsStopped();attempt++)
+    {
+       // Re-read market, sizing and margin after each confirmed transient rejection.
+-      if(SymbolBusy() || TimeCurrent()>=EntryDeadline(s) || g_halt)
++      if(SymbolBusy() || SessionEntryBlocked(s) || TimeCurrent()>=EntryDeadline(s) || g_halt)
+       { DiagnosticEntry("retry",TimeCurrent(),EntryDeadline(s)); return; }
+       double entry=0,sl=0,tp=0,lots=0;
+       if(!CalculateOrder(s,direction,entry,sl,tp,lots)) return;
+@@ -776,7 +800,7 @@
+    for(int i=0;i<4;i++)
+    {
+       if(!g_sessions[i].valid || !g_sessions[i].ready || now<g_sessions[i].w.range_end ||
+-         now>=EntryDeadline(g_sessions[i]) || g_sessions[i].trades>=InpMaxTrades) continue;
++         now>=EntryDeadline(g_sessions[i]) || SessionEntryBlocked(g_sessions[i])) continue;
+       int direction=0;
+       double price=(touch ? tick.bid : bars[1].close);
+       if(touch)
+@@ -823,9 +847,32 @@
+    return reason;
+ }
+ 
++// The selected position belongs to this instance. A broker SL remains mandatory.
++// Keep a protected loser through risk/time exits; those exits may run once it
++// recovers to a non-losing quote. Recheck before every close attempt below.
++bool HoldLosingSelected(const string reason)
++{
++   if(!InpHoldLosingToSL || PositionGetDouble(POSITION_SL)<=0) return false;
++   MqlTick tick={};
++   bool quoted=SymbolInfoTick(_Symbol,tick) && tick.bid>0 && tick.ask>0 && tick.ask>=tick.bid;
++   int direction=(PositionGetInteger(POSITION_TYPE)==POSITION_TYPE_BUY ? 1 : -1);
++   double entry=PositionGetDouble(POSITION_PRICE_OPEN),market=(direction>0 ? tick.bid : tick.ask);
++   double floating=PositionGetDouble(POSITION_PROFIT)+PositionGetDouble(POSITION_SWAP);
++   if(quoted && direction*(market-entry)>=0 && floating>=0) return false;
++   Diagnostic("EXIT_HOLD",reason+(quoted ? " losing protected position" : " quote unavailable"),
++       StringFormat("position=%I64u ticket=%I64u entry=%s bid=%s ask=%s SL=%s TP=%s floating=%.2f; broker SL/TP retained",
++          (ulong)PositionGetInteger(POSITION_IDENTIFIER),(ulong)PositionGetInteger(POSITION_TICKET),
++          DoubleToString(entry,_Digits),DoubleToString(tick.bid,_Digits),DoubleToString(tick.ask,_Digits),
++          DoubleToString(PositionGetDouble(POSITION_SL),_Digits),DoubleToString(PositionGetDouble(POSITION_TP),_Digits),floating),
++       (ulong)PositionGetInteger(POSITION_IDENTIFIER));
++   return true;
++}
++
+ bool CloseManaged(const ulong ticket,const string reason)
+ {
++   if(reason=="daily halt" && InpMaxDailyLoss==0) return false;
+    if(!PositionSelectByTicket(ticket) || !ManagedSelected()) return false;
++   if(HoldLosingSelected(reason)) return false;
+    ulong id=(ulong)PositionGetInteger(POSITION_IDENTIFIER);
+    if((datetime)Saved(PositionKey(id,"X"))==TimeCurrent()) return false;
+    Save(PositionKey(id,"X"),(double)TimeCurrent());
+@@ -833,6 +880,7 @@
+    {
+       if(!PositionSelectByTicket(ticket)) return true;
+       if(!ManagedSelected()) return false;
++      if(HoldLosingSelected(reason)) return false;
+       double entry=PositionGetDouble(POSITION_PRICE_OPEN),volume=PositionGetDouble(POSITION_VOLUME);
+       string comment=CloseComment(reason),threshold=CloseThreshold(reason,id);
+       bool sent=g_trade.CloseTagged(ticket,InpDeviationPoints,comment);
+@@ -955,12 +1003,15 @@
+ 
+ void ManagePositions(const datetime now)
+ {
+-   if(g_baseline>0 && AccountInfoDouble(ACCOUNT_EQUITY)<=g_baseline*(1.0-InpMaxDailyLoss/100.0) && !g_halt)
++   ClearDisabledDailyHalt();
++   if(InpMaxDailyLoss>0 && g_baseline>0 && AccountInfoDouble(ACCOUNT_EQUITY)<=g_baseline*(1.0-InpMaxDailyLoss/100.0) && !g_halt)
+    {
+       g_halt=true; g_halt_cause=HALT_DAILY_LOSS;
+       Save("H"+ORB_DateKey(g_day),1); Save("HC"+ORB_DateKey(g_day),g_halt_cause); GlobalVariablesFlush();
+-      Log(0,StringFormat("DAILY EQUITY LOSS LIMIT: equity=%.2f baseline=%.2f threshold=%.2f loss_limit_pct=%.2f; close owned exposure and halt until next broker day",
+-          AccountInfoDouble(ACCOUNT_EQUITY),g_baseline,g_baseline*(1.0-InpMaxDailyLoss/100.0),InpMaxDailyLoss));
++      Log(0,StringFormat("DAILY EQUITY LOSS LIMIT: equity=%.2f baseline=%.2f threshold=%.2f loss_limit_pct=%.2f; %s",
++          AccountInfoDouble(ACCOUNT_EQUITY),g_baseline,g_baseline*(1.0-InpMaxDailyLoss/100.0),InpMaxDailyLoss,
++          InpHoldLosingToSL ? "halt new entries until next broker day; keep protected losing positions under management" :
++                             "close owned exposure and halt until next broker day"));
+    }
+    for(int i=PositionsTotal()-1;i>=0;i--)
+    {
+@@ -968,16 +1019,16 @@
+       if(ticket==0 || !ManagedSelected()) continue;
+       if(g_halt)
+       {
+-         CloseManaged(ticket,g_halt_cause==HALT_DAILY_LOSS ? "daily halt" :
+-                      (g_halt_cause==HALT_CONSECUTIVE ? "consecutive-loss halt" : "persisted risk halt"));
+-         continue;
++         string reason=(g_halt_cause==HALT_DAILY_LOSS ? "daily halt" :
++                        (g_halt_cause==HALT_CONSECUTIVE ? "consecutive-loss halt" : "persisted risk halt"));
++         if(!HoldLosingSelected(reason)) { CloseManaged(ticket,reason); continue; }
+       }
+       if(PositionGetDouble(POSITION_SL)<=0) { CloseManaged(ticket,"missing mandatory hard SL"); continue; }
+       if(!RecoverPosition(ticket)) { CloseManaged(ticket,"original risk/session cannot be recovered safely"); continue; }
+       if(!PositionSelectByTicket(ticket)) continue;
+       ulong id=(ulong)PositionGetInteger(POSITION_IDENTIFIER);
+       datetime end=(datetime)Saved(PositionKey(id,"E"));
+-      if((InpHardExit || InpTargetMode==TARGET_SESSION) && now>=end)
++      if((InpHardExit || InpTargetMode==TARGET_SESSION) && now>=end && !HoldLosingSelected("session hard time exit"))
+       { CloseManaged(ticket,"session hard time exit"); continue; }
+       int direction=(PositionGetInteger(POSITION_TYPE)==POSITION_TYPE_BUY ? 1 : -1);
+       double entry=PositionGetDouble(POSITION_PRICE_OPEN),sl=PositionGetDouble(POSITION_SL);
+@@ -1062,9 +1113,9 @@
+ bool ValidateInputs()
+ {
+    if((!InpSessionA && !InpSessionB) || InpMagic==0 || InpRangeMinutes<1 || InpRangeMinutes>720 ||
+-      InpMaxTrades<1 || InpMaxTrades>2 || PeriodSeconds(InpSignalTF)<60 || PeriodSeconds(InpSignalTF)>3600 ||
++      InpMaxTrades<0 || PeriodSeconds(InpSignalTF)<60 || PeriodSeconds(InpSignalTF)>3600 ||
+       InpBrokerUTCMinutes < -720 || InpBrokerUTCMinutes>840 || InpATRPeriod<2 || InpEMAPeriod<2 ||
+-      InpRiskPercent<=0 || InpRiskPercent>5 || InpFixedLots<=0 || InpMaxDailyLoss<=0 || InpMaxDailyLoss>100 ||
++      InpRiskPercent<=0 || InpRiskPercent>5 || InpFixedLots<=0 || InpMaxDailyLoss<0 || InpMaxDailyLoss>100 ||
+       InpMaxConsecutiveLosses<1 || InpRetries<0 || InpRetries>3 || InpRetryDelayMs<0 || InpRetryDelayMs>500 ||
+       InpStopATR<=0 || InpTargetR<=0 || InpTargetRange<=0 || InpBreakEvenR<=0 || InpPartialR<=0 ||
+       InpPartialPercent<=0 || InpPartialPercent>=100 || InpTrailATR<=0 || InpTrailRange<=0 ||
+@@ -1131,6 +1182,11 @@
+    g_bar=iTime(_Symbol,InpSignalTF,0); // Never act on a confirmation that pre-dates attachment.
+    g_minute=now/60; DrawPanel();
+    Log(1,"Initialized: explicit broker offset "+IntegerToString(InpBrokerUTCMinutes)+" minutes, "+EnumToString(InpBrokerDST));
++   Log(1,"Protected losing positions held through EA exits: "+(string)InpHoldLosingToSL);
++   Log(1,InpMaxDailyLoss==0 ? "Daily equity loss limit: DISABLED" :
++         StringFormat("Daily equity loss limit: %.2f%%",InpMaxDailyLoss));
++   Log(1,InpMaxTrades==0 ? "Session entry count: UNLIMITED; fresh signals and one position per symbol still required" :
++         StringFormat("Session entry count limit: %d",InpMaxTrades));
+    if(!InpNewsFilter) Log(1,"News filter disabled by input");
+    return INIT_SUCCEEDED;
+ }

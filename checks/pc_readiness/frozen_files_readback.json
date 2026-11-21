@@ -1,0 +1,35 @@
+{
+  "ORB_EA.mq5": {
+    "sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+    "unchanged": true
+  },
+  "ORB_EA.ex5": {
+    "sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+    "unchanged": true
+  },
+  "ORB_Common.mqh": {
+    "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+    "unchanged": true
+  },
+  "ORB_Sizing.mqh": {
+    "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+    "unchanged": true
+  },
+  "ORB_Range_Check.mq5": {
+    "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+    "unchanged": true
+  },
+  "ORB_Range_Check.ex5": {
+    "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+    "unchanged": true
+  },
+  "ORB_EURUSD_DEMO.set": {
+    "sha256": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8"
+  },
+  "ORB_GBPUSD_DEMO.set": {
+    "sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256"
+  },
+  "ORB_USDJPY_DEMO.set": {
+    "sha256": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f"
+  }
+}

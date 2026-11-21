@@ -1,0 +1,465 @@
+{
+  "all_requested_off": {
+    "tester_input_changes_from_source_defaults": {
+      "InpHardExit": "false",
+      "InpEMAFilter": "false",
+      "InpSpreadFilter": "false",
+      "InpWeekdayFilter": "false",
+      "InpVerbosity": "2"
+    },
+    "all_76_inputs_match_preset": true,
+    "pass_counts": {},
+    "block_counts": {
+      "risk-sized volume below broker minimum; never round risk upward": 11
+    },
+    "ranges": [
+      [
+        "20261012",
+        "4195.72",
+        "4183.15"
+      ],
+      [
+        "20261013",
+        "4200.60",
+        "4194.15"
+      ],
+      [
+        "20261014",
+        "4165.95",
+        "4156.89"
+      ],
+      [
+        "20261015",
+        "4147.37",
+        "4140.48"
+      ],
+      [
+        "20261016",
+        "4175.78",
+        "4169.69"
+      ]
+    ],
+    "accepted_entries": [],
+    "execution_issues": [],
+    "completion_lines": [
+      "CS\t0\t18:17:48.168\tTester\tfinal balance 994.00 USD",
+      "CS\t0\t18:17:48.306\tTester\tXAUUSD,M5: 2691984 ticks, 1375 bars generated. Environment synchronized in 0:00:00.990. Test passed in 0:00:20.067."
+    ],
+    "native_report_fields": {
+      "Expert": "ORB_EA",
+      "Symbol": "XAUUSD",
+      "Period": "M5 (2026.10.12 - 2026.10.17)",
+      "Inputs": "01 Identity and signal=",
+      "Company": "Jarocel (Pty) Ltd",
+      "Currency": "USD",
+      "Initial Deposit": "994.00",
+      "Leverage": "1:1000",
+      "History Quality": "100% real ticks",
+      "Bars": "1375",
+      "Ticks": "2691984",
+      "Symbols": "0",
+      "Total Net Profit": "0.00",
+      "Balance Drawdown Absolute": "0.00",
+      "Equity Drawdown Absolute": "0.00",
+      "Gross Profit": "0.00",
+      "Balance Drawdown Maximal": "0.00 (0.00%)",
+      "Equity Drawdown Maximal": "0.00 (0.00%)",
+      "Gross Loss": "0.00",
+      "Balance Drawdown Relative": "0.00% (0.00)",
+      "Equity Drawdown Relative": "0.00% (0.00)",
+      "Profit Factor": "0.00",
+      "Expected Payoff": "0.00",
+      "Margin Level": "",
+      "Recovery Factor": "0.00",
+      "Sharpe Ratio": "0.00",
+      "Z-Score": "0.00 (0.00%)",
+      "AHPR": "0.0000 (0.00%)",
+      "LR Correlation": "0.00",
+      "OnTester result": "0",
+      "GHPR": "0.0000 (0.00%)",
+      "LR Standard Error": "0.00",
+      "Total Trades": "0",
+      "Short Trades (won %)": "0 (0.00%)",
+      "Long Trades (won %)": "0 (0.00%)",
+      "Total Deals": "0",
+      "Profit Trades (% of total)": "0 (0.00%)",
+      "Loss Trades (% of total)": "0 (0.00%)",
+      "Largest profit trade": "0.00",
+      "Largest loss trade": "0.00",
+      "Average profit trade": "0.00",
+      "Average loss trade": "0.00",
+      "Maximum consecutive wins ($)": "0 (0.00)",
+      "Maximum consecutive losses ($)": "0 (0.00)",
+      "Maximal consecutive profit (count)": "0.00 (0)",
+      "Maximal consecutive loss (count)": "0.00 (0)",
+      "Average consecutive wins": "0",
+      "Average consecutive losses": "0",
+      "Correlation (Profits,MFE)": "0.00",
+      "Correlation (Profits,MAE)": "0.00",
+      "Correlation (MFE,MAE)": "0.0000",
+      "Minimal position holding time": "0:00:00",
+      "Maximal position holding time": "0:00:00",
+      "Average position holding time": "0:00:00"
+    }
+  },
+  "baseline_verbose": {
+    "tester_input_changes_from_source_defaults": {
+      "InpVerbosity": "2"
+    },
+    "all_76_inputs_match_preset": true,
+    "pass_counts": {
+      "session weekday": 11,
+      "spread points": 11,
+      "closed higher-timeframe EMA": 5
+    },
+    "block_counts": {
+      "closed higher-timeframe EMA": 6,
+      "risk-sized volume below broker minimum; never round risk upward": 5
+    },
+    "ranges": [
+      [
+        "20261012",
+        "4195.72",
+        "4183.15"
+      ],
+      [
+        "20261013",
+        "4200.60",
+        "4194.15"
+      ],
+      [
+        "20261014",
+        "4165.95",
+        "4156.89"
+      ],
+      [
+        "20261015",
+        "4147.37",
+        "4140.48"
+      ],
+      [
+        "20261016",
+        "4175.78",
+        "4169.69"
+      ]
+    ],
+    "accepted_entries": [],
+    "execution_issues": [],
+    "completion_lines": [
+      "CS\t0\t18:11:00.828\tTester\tfinal balance 994.00 USD",
+      "CS\t0\t18:11:00.859\tTester\tXAUUSD,M5: 2691984 ticks, 1375 bars generated. Environment synchronized in 0:00:00.564. Test passed in 0:03:44.539 (including ticks preprocessing 0:00:00.656)."
+    ],
+    "native_report_fields": {}
+  },
+  "ema_off": {
+    "tester_input_changes_from_source_defaults": {
+      "InpEMAFilter": "false",
+      "InpVerbosity": "2"
+    },
+    "all_76_inputs_match_preset": true,
+    "pass_counts": {
+      "session weekday": 11,
+      "spread points": 11
+    },
+    "block_counts": {
+      "risk-sized volume below broker minimum; never round risk upward": 11
+    },
+    "ranges": [
+      [
+        "20261012",
+        "4195.72",
+        "4183.15"
+      ],
+      [
+        "20261013",
+        "4200.60",
+        "4194.15"
+      ],
+      [
+        "20261014",
+        "4165.95",
+        "4156.89"
+      ],
+      [
+        "20261015",
+        "4147.37",
+        "4140.48"
+      ],
+      [
+        "20261016",
+        "4175.78",
+        "4169.69"
+      ]
+    ],
+    "accepted_entries": [],
+    "execution_issues": [],
+    "completion_lines": [
+      "CS\t0\t18:14:57.263\tTester\tfinal balance 994.00 USD",
+      "CS\t0\t18:14:57.408\tTester\tXAUUSD,M5: 2691984 ticks, 1375 bars generated. Environment synchronized in 0:00:00.727. Test passed in 0:00:54.438."
+    ],
+    "native_report_fields": {
+      "Expert": "ORB_EA",
+      "Symbol": "XAUUSD",
+      "Period": "M5 (2026.10.12 - 2026.10.17)",
+      "Inputs": "01 Identity and signal=",
+      "Company": "Jarocel (Pty) Ltd",
+      "Currency": "USD",
+      "Initial Deposit": "994.00",
+      "Leverage": "1:1000",
+      "History Quality": "100% real ticks",
+      "Bars": "1375",
+      "Ticks": "2691984",
+      "Symbols": "0",
+      "Total Net Profit": "0.00",
+      "Balance Drawdown Absolute": "0.00",
+      "Equity Drawdown Absolute": "0.00",
+      "Gross Profit": "0.00",
+      "Balance Drawdown Maximal": "0.00 (0.00%)",
+      "Equity Drawdown Maximal": "0.00 (0.00%)",
+      "Gross Loss": "0.00",
+      "Balance Drawdown Relative": "0.00% (0.00)",
+      "Equity Drawdown Relative": "0.00% (0.00)",
+      "Profit Factor": "0.00",
+      "Expected Payoff": "0.00",
+      "Margin Level": "",
+      "Recovery Factor": "0.00",
+      "Sharpe Ratio": "0.00",
+      "Z-Score": "0.00 (0.00%)",
+      "AHPR": "0.0000 (0.00%)",
+      "LR Correlation": "0.00",
+      "OnTester result": "0",
+      "GHPR": "0.0000 (0.00%)",
+      "LR Standard Error": "0.00",
+      "Total Trades": "0",
+      "Short Trades (won %)": "0 (0.00%)",
+      "Long Trades (won %)": "0 (0.00%)",
+      "Total Deals": "0",
+      "Profit Trades (% of total)": "0 (0.00%)",
+      "Loss Trades (% of total)": "0 (0.00%)",
+      "Largest profit trade": "0.00",
+      "Largest loss trade": "0.00",
+      "Average profit trade": "0.00",
+      "Average loss trade": "0.00",
+      "Maximum consecutive wins ($)": "0 (0.00)",
+      "Maximum consecutive losses ($)": "0 (0.00)",
+      "Maximal consecutive profit (count)": "0.00 (0)",
+      "Maximal consecutive loss (count)": "0.00 (0)",
+      "Average consecutive wins": "0",
+      "Average consecutive losses": "0",
+      "Correlation (Profits,MFE)": "0.00",
+      "Correlation (Profits,MAE)": "0.00",
+      "Correlation (MFE,MAE)": "0.0000",
+      "Minimal position holding time": "0:00:00",
+      "Maximal position holding time": "0:00:00",
+      "Average position holding time": "0:00:00"
+    }
+  },
+  "spread_off": {
+    "tester_input_changes_from_source_defaults": {
+      "InpSpreadFilter": "false",
+      "InpVerbosity": "2"
+    },
+    "all_76_inputs_match_preset": true,
+    "pass_counts": {
+      "session weekday": 11,
+      "closed higher-timeframe EMA": 5
+    },
+    "block_counts": {
+      "closed higher-timeframe EMA": 6,
+      "risk-sized volume below broker minimum; never round risk upward": 5
+    },
+    "ranges": [
+      [
+        "20261012",
+        "4195.72",
+        "4183.15"
+      ],
+      [
+        "20261013",
+        "4200.60",
+        "4194.15"
+      ],
+      [
+        "20261014",
+        "4165.95",
+        "4156.89"
+      ],
+      [
+        "20261015",
+        "4147.37",
+        "4140.48"
+      ],
+      [
+        "20261016",
+        "4175.78",
+        "4169.69"
+      ]
+    ],
+    "accepted_entries": [],
+    "execution_issues": [],
+    "completion_lines": [
+      "CS\t0\t18:12:55.599\tTester\tfinal balance 994.00 USD",
+      "CS\t0\t18:12:55.828\tTester\tXAUUSD,M5: 2691984 ticks, 1375 bars generated. Environment synchronized in 0:00:00.911. Test passed in 0:00:41.838 (including ticks preprocessing 0:00:11.985)."
+    ],
+    "native_report_fields": {
+      "Expert": "ORB_EA",
+      "Symbol": "XAUUSD",
+      "Period": "M5 (2026.10.12 - 2026.10.17)",
+      "Inputs": "01 Identity and signal=",
+      "Company": "Jarocel (Pty) Ltd",
+      "Currency": "USD",
+      "Initial Deposit": "994.00",
+      "Leverage": "1:1000",
+      "History Quality": "100% real ticks",
+      "Bars": "1375",
+      "Ticks": "2691984",
+      "Symbols": "0",
+      "Total Net Profit": "0.00",
+      "Balance Drawdown Absolute": "0.00",
+      "Equity Drawdown Absolute": "0.00",
+      "Gross Profit": "0.00",
+      "Balance Drawdown Maximal": "0.00 (0.00%)",
+      "Equity Drawdown Maximal": "0.00 (0.00%)",
+      "Gross Loss": "0.00",
+      "Balance Drawdown Relative": "0.00% (0.00)",
+      "Equity Drawdown Relative": "0.00% (0.00)",
+      "Profit Factor": "0.00",
+      "Expected Payoff": "0.00",
+      "Margin Level": "",
+      "Recovery Factor": "0.00",
+      "Sharpe Ratio": "0.00",
+      "Z-Score": "0.00 (0.00%)",
+      "AHPR": "0.0000 (0.00%)",
+      "LR Correlation": "0.00",
+      "OnTester result": "0",
+      "GHPR": "0.0000 (0.00%)",
+      "LR Standard Error": "0.00",
+      "Total Trades": "0",
+      "Short Trades (won %)": "0 (0.00%)",
+      "Long Trades (won %)": "0 (0.00%)",
+      "Total Deals": "0",
+      "Profit Trades (% of total)": "0 (0.00%)",
+      "Loss Trades (% of total)": "0 (0.00%)",
+      "Largest profit trade": "0.00",
+      "Largest loss trade": "0.00",
+      "Average profit trade": "0.00",
+      "Average loss trade": "0.00",
+      "Maximum consecutive wins ($)": "0 (0.00)",
+      "Maximum consecutive losses ($)": "0 (0.00)",
+      "Maximal consecutive profit (count)": "0.00 (0)",
+      "Maximal consecutive loss (count)": "0.00 (0)",
+      "Average consecutive wins": "0",
+      "Average consecutive losses": "0",
+      "Correlation (Profits,MFE)": "0.00",
+      "Correlation (Profits,MAE)": "0.00",
+      "Correlation (MFE,MAE)": "0.0000",
+      "Minimal position holding time": "0:00:00",
+      "Maximal position holding time": "0:00:00",
+      "Average position holding time": "0:00:00"
+    }
+  },
+  "weekday_off": {
+    "tester_input_changes_from_source_defaults": {
+      "InpWeekdayFilter": "false",
+      "InpVerbosity": "2"
+    },
+    "all_76_inputs_match_preset": true,
+    "pass_counts": {
+      "spread points": 11,
+      "closed higher-timeframe EMA": 5
+    },
+    "block_counts": {
+      "closed higher-timeframe EMA": 6,
+      "risk-sized volume below broker minimum; never round risk upward": 5
+    },
+    "ranges": [
+      [
+        "20261012",
+        "4195.72",
+        "4183.15"
+      ],
+      [
+        "20261013",
+        "4200.60",
+        "4194.15"
+      ],
+      [
+        "20261014",
+        "4165.95",
+        "4156.89"
+      ],
+      [
+        "20261015",
+        "4147.37",
+        "4140.48"
+      ],
+      [
+        "20261016",
+        "4175.78",
+        "4169.69"
+      ]
+    ],
+    "accepted_entries": [],
+    "execution_issues": [],
+    "completion_lines": [
+      "CS\t0\t18:16:50.401\tTester\tfinal balance 994.00 USD",
+      "CS\t0\t18:16:51.284\tTester\tXAUUSD,M5: 2691984 ticks, 1375 bars generated. Environment synchronized in 0:00:01.827. Test passed in 0:00:24.844."
+    ],
+    "native_report_fields": {
+      "Expert": "ORB_EA",
+      "Symbol": "XAUUSD",
+      "Period": "M5 (2026.10.12 - 2026.10.17)",
+      "Inputs": "01 Identity and signal=",
+      "Company": "Jarocel (Pty) Ltd",
+      "Currency": "USD",
+      "Initial Deposit": "994.00",
+      "Leverage": "1:1000",
+      "History Quality": "100% real ticks",
+      "Bars": "1375",
+      "Ticks": "2691984",
+      "Symbols": "0",
+      "Total Net Profit": "0.00",
+      "Balance Drawdown Absolute": "0.00",
+      "Equity Drawdown Absolute": "0.00",
+      "Gross Profit": "0.00",
+      "Balance Drawdown Maximal": "0.00 (0.00%)",
+      "Equity Drawdown Maximal": "0.00 (0.00%)",
+      "Gross Loss": "0.00",
+      "Balance Drawdown Relative": "0.00% (0.00)",
+      "Equity Drawdown Relative": "0.00% (0.00)",
+      "Profit Factor": "0.00",
+      "Expected Payoff": "0.00",
+      "Margin Level": "",
+      "Recovery Factor": "0.00",
+      "Sharpe Ratio": "0.00",
+      "Z-Score": "0.00 (0.00%)",
+      "AHPR": "0.0000 (0.00%)",
+      "LR Correlation": "0.00",
+      "OnTester result": "0",
+      "GHPR": "0.0000 (0.00%)",
+      "LR Standard Error": "0.00",
+      "Total Trades": "0",
+      "Short Trades (won %)": "0 (0.00%)",
+      "Long Trades (won %)": "0 (0.00%)",
+      "Total Deals": "0",
+      "Profit Trades (% of total)": "0 (0.00%)",
+      "Loss Trades (% of total)": "0 (0.00%)",
+      "Largest profit trade": "0.00",
+      "Largest loss trade": "0.00",
+      "Average profit trade": "0.00",
+      "Average loss trade": "0.00",
+      "Maximum consecutive wins ($)": "0 (0.00)",
+      "Maximum consecutive losses ($)": "0 (0.00)",
+      "Maximal consecutive profit (count)": "0.00 (0)",
+      "Maximal consecutive loss (count)": "0.00 (0)",
+      "Average consecutive wins": "0",
+      "Average consecutive losses": "0",
+      "Correlation (Profits,MFE)": "0.00",
+      "Correlation (Profits,MAE)": "0.00",
+      "Correlation (MFE,MAE)": "0.0000",
+      "Minimal position holding time": "0:00:00",
+      "Maximal position holding time": "0:00:00",
+      "Average position holding time": "0:00:00"
+    }
+  }
+}

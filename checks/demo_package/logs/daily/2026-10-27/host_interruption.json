@@ -1,0 +1,126 @@
+{
+  "recorded_UTC": "2026-10-27T09:31:21.453103+00:00",
+  "stage": "INTERIM: final Prompt B after 16:00 Lagos",
+  "verdict": "INVESTIGATE",
+  "host_clean_status": "NOT CLEAN",
+  "sampling_gap_Lagos": {
+    "from": "2026-10-27 06:38:26",
+    "to": "2026-10-27 10:26:12",
+    "seconds": 13666,
+    "duration": "03:47:46"
+  },
+  "session_coverage_missing": "07:00-10:26:12 Lagos; session window 07:00-16:00",
+  "Windows_evidence": {
+    "standby_entry_Lagos": "06:38:53 Screen Off Request; 06:38:57 Lid",
+    "network_standby_disconnected_Lagos": "06:39:16 Adaptive Connected Standby; 07:00:48 Policy Setting",
+    "hibernate_Lagos": "09:03:30 Hibernate from Sleep - Standby Battery Budget Exceeded",
+    "resume_Lagos": "10:26:05 Modern Standby exit Reason: Lid",
+    "MT5_PID_unchanged": 14020,
+    "reboot_observed_today": false,
+    "human_intent": "User confirmed closing the lid and unplugging the PC while travelling"
+  },
+  "native_network_loss_lines": [
+    {
+      "Lagos": "2026-10-27T07:00:39.094000+01:00",
+      "line": "CR\t1\t07:00:39.094\tNetwork\t'5636781': connection to Headway-Demo lost",
+      "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261027.log",
+      "line_number": 39
+    },
+    {
+      "Lagos": "2026-10-27T10:26:49.904000+01:00",
+      "line": "RG\t1\t10:26:49.904\tNetwork\t'5636781': connection to Headway-Demo lost",
+      "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261027.log",
+      "line_number": 48
+    }
+  ],
+  "logged_disconnected_samples_so_far": 1,
+  "ranges": {
+    "EURUSD": {
+      "logged_high_low": [
+        1.11679,
+        1.11643
+      ],
+      "native_M1_and_M5_match": true,
+      "differences_points": {
+        "M1": [
+          0.0,
+          0.0
+        ],
+        "M5": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "GBPUSD": {
+      "logged_high_low": [
+        1.33347,
+        1.33295
+      ],
+      "native_M1_and_M5_match": true,
+      "differences_points": {
+        "M1": [
+          0.0,
+          0.0
+        ],
+        "M5": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "USDJPY": {
+      "logged_high_low": [
+        157.833,
+        157.699
+      ],
+      "native_M1_and_M5_match": true,
+      "differences_points": {
+        "M1": [
+          0.0,
+          0.0
+        ],
+        "M5": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "account_at_review": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "balance": 1002.24,
+    "equity": 1002.24,
+    "margin": 0.0
+  },
+  "positions_at_review": [],
+  "orders_at_review": [],
+  "installed_hashes_match": true,
+  "time_sync_at_1027_Lagos": "Leap 0, stratum 5, time.windows.com, last successful synchronization 10:26:28; no resync command run by agent",
+  "PC_power_at_1027_Lagos": "Battery, discharging, 89%; physical cause not established",
+  "phone_status": "User confirmed charging and hotspot auto-off disabled before session",
+  "baseline_26Oct": "All six 08:48/09:00 lines 994.04; none zero",
+  "Sunday_and_Monday_morning_actions": "User confirmed both intentional",
+  "Monday_1631_restart_intent": "Still unconfirmed; outside today session",
+  "official_start_status": "NOT QUALIFIED for 2 November under required all-four-days-clean gate. Delay or VPS/new clean qualification needed; no new start date or migration selected.",
+  "comparison_eligible": false,
+  "no_mechanics_halt_identified_so_far": true,
+  "no_trading_or_setting_changes": true,
+  "recorder": "Continues read-only to 16:05 Lagos; no protective or trading actions",
+  "travel_interruption_confirmation": {
+    "recorded_UTC": "2026-10-27T09:52:16.960725+00:00",
+    "user_reply": "yes i did\ni was travelling",
+    "confirmed_actions": [
+      "closed the lid",
+      "unplugged the PC"
+    ],
+    "context": "travelling",
+    "scope": "27 October lid/power question; does not answer Monday 16:31 restart intent",
+    "interpretation": "Travel-related operator interruption explains the lid and power context. Windows standby/hibernate events remain system observations; no unexplained reboot or charger fault inferred.",
+    "host_clean_status": "NOT CLEAN: missing session coverage and disconnect remain disqualifying regardless of intent"
+  },
+  "charger_fault_inferred": false,
+  "unexplained_reboot_inferred": false
+}

@@ -1,0 +1,8 @@
+{
+  "ObserverPID": 25136,
+  "DeadlineLagos": "2026-10-28 16:05",
+  "Reason": "Resume approved read-only evidence collection after Windows query timeout",
+  "MT5NotRestarted": true,
+  "NoTradingOrSettingsChanges": true,
+  "NoScheduledTask": true
+}

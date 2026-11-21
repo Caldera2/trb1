@@ -1,0 +1,55 @@
+2026.10.12 00:00:00   ORB [XAUUSD / 26021001] Broker day 20261012 equity baseline 994.00
+2026.10.12 00:00:00   ORB [XAUUSD / 26021001] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+2026.10.12 00:00:00   ORB [XAUUSD / 26021001] News filter disabled by input
+2026.10.12 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261012 range high=4195.72 low=4183.15 server [2026.10.12 08:00,2026.10.12 08:30)
+2026.10.12 09:20:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.12 09:20:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.12 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+2026.10.12 10:45:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.12 10:45:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.12 10:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+2026.10.12 10:55:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.12 10:55:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.12 10:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+2026.10.13 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261013 equity baseline 994.00
+2026.10.13 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261013 range high=4200.60 low=4194.15 server [2026.10.13 08:00,2026.10.13 08:30)
+2026.10.13 08:40:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.13 08:40:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.13 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+2026.10.14 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261014 equity baseline 994.00
+2026.10.14 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261014 range high=4165.95 low=4156.89 server [2026.10.14 08:00,2026.10.14 08:30)
+2026.10.14 08:50:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.14 08:50:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.14 08:50:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+2026.10.14 08:50:00   ORB [XAUUSD / 26021001] ORB|0|20261014 confirmed close crossing SHORT
+2026.10.14 08:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+2026.10.14 09:25:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.14 09:25:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.14 09:25:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+2026.10.14 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20261014 confirmed close crossing SHORT
+2026.10.14 09:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+2026.10.15 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261015 equity baseline 994.00
+2026.10.15 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261015 range high=4147.37 low=4140.48 server [2026.10.15 08:00,2026.10.15 08:30)
+2026.10.15 08:55:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.15 08:55:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.15 08:55:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+2026.10.15 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing SHORT
+2026.10.15 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+2026.10.15 10:20:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.15 10:20:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.15 10:20:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+2026.10.15 10:20:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing SHORT
+2026.10.15 10:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+2026.10.15 11:05:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.15 11:05:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.15 11:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+2026.10.16 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261016 equity baseline 994.00
+2026.10.16 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 range high=4175.78 low=4169.69 server [2026.10.16 08:00,2026.10.16 08:30)
+2026.10.16 09:15:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.16 09:15:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.16 09:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+2026.10.16 09:30:00   ORB [XAUUSD / 26021001] PASS session weekday
+2026.10.16 09:30:00   ORB [XAUUSD / 26021001] PASS spread points
+2026.10.16 09:30:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+2026.10.16 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 confirmed close crossing LONG
+2026.10.16 09:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward

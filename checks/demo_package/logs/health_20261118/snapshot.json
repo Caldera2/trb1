@@ -1,0 +1,86 @@
+{
+  "ObservedLagos": "2026-11-18T09:51:23.5013419+01:00",
+  "PID": 13000,
+  "Title": "5636781 - Headway-Demo: Demo Account - Hedge - Jarocel (Pty) Ltd - [GBPUSD,H1]",
+  "AlgoTrading": "On",
+  "BinarySHA256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "BinaryBytes": 140802,
+  "StartupProfile": "ORB_Forward_Frozen_20261116_active",
+  "ConfigurationEvidence": "Saved startup profile plus today's uninterrupted EA initialization log; no current Inputs dialog enumeration is claimed.",
+  "Instances": [
+    {
+      "Symbol": "EURUSD",
+      "ChartFile": "chart28.chr",
+      "SavedChartTimeframe": "5",
+      "InputCount": 76,
+      "Magic": "26021201",
+      "RiskPercent": "0.5",
+      "EMAFilter": "true",
+      "MaxTrades": "1",
+      "Differences": [],
+      "TodayLog": [
+        "IM\t0\t03:04:08.550\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261116 equity baseline 1108.90",
+        "HE\t0\t03:04:08.666\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+        "FG\t0\t03:04:08.666\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input",
+        "GI\t0\t03:05:55.860\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261118 equity baseline 1105.54",
+        "KJ\t0\t03:05:56.715\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261118 range high=1.09828 low=1.09777 server [2026.11.18 08:00,2026.11.18 08:30)"
+      ]
+    },
+    {
+      "Symbol": "GBPUSD",
+      "ChartFile": "chart29.chr",
+      "SavedChartTimeframe": "5",
+      "InputCount": 76,
+      "Magic": "26021202",
+      "RiskPercent": "0.5",
+      "EMAFilter": "true",
+      "MaxTrades": "1",
+      "Differences": [],
+      "TodayLog": [
+        "MG\t0\t03:04:08.601\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261116 equity baseline 1108.90",
+        "QN\t0\t03:04:08.714\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+        "CR\t0\t03:04:08.714\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input",
+        "IG\t0\t03:05:56.044\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261118 equity baseline 1105.54",
+        "MO\t0\t03:05:56.065\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261118 range high=1.31939 low=1.31881 server [2026.11.18 08:00,2026.11.18 08:30)"
+      ]
+    },
+    {
+      "Symbol": "USDJPY",
+      "ChartFile": "chart30.chr",
+      "SavedChartTimeframe": "5",
+      "InputCount": 76,
+      "Magic": "26021203",
+      "RiskPercent": "0.5",
+      "EMAFilter": "true",
+      "MaxTrades": "1",
+      "Differences": [],
+      "TodayLog": [
+        "IH\t0\t03:04:08.600\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261116 equity baseline 1108.90",
+        "NS\t0\t03:04:08.714\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+        "PM\t0\t03:04:08.714\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input",
+        "CH\t0\t03:05:59.383\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261118 equity baseline 1105.54",
+        "FJ\t0\t03:05:59.819\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261118 range high=159.365 low=159.240 server [2026.11.18 08:00,2026.11.18 08:30)",
+        "LD\t0\t09:34:59.541\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS session weekday",
+        "OP\t0\t09:34:59.541\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00",
+        "ES\t0\t09:34:59.541\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA"
+      ]
+    }
+  ],
+  "RecentEquityRows": [
+    "2026.11.18 08:48:39,2026.11.18 10:48:39,1105.54000000,1105.54000000,0.00000000,0,1116.26000000,0.96034974,5636781,Headway-Demo,USD,1,2026.11.18 10:48:39",
+    "2026.11.18 08:49:39,2026.11.18 10:49:39,1105.54000000,1105.54000000,0.00000000,0,1116.26000000,0.96034974,5636781,Headway-Demo,USD,1,2026.11.18 10:49:40",
+    "2026.11.18 08:50:39,2026.11.18 10:50:39,1105.54000000,1105.54000000,0.00000000,0,1116.26000000,0.96034974,5636781,Headway-Demo,USD,1,2026.11.18 10:50:40"
+  ],
+  "ConnectionLosses": [
+    "NE\t1\t09:19:04.312\tNetwork\t'5636781': connection to Headway-Demo lost",
+    "GI\t1\t09:19:36.530\tNetwork\t'5636781': connection to Headway-Demo lost",
+    "PN\t1\t09:20:47.724\tNetwork\t'5636781': connection to Headway-Demo lost",
+    "ML\t1\t09:20:59.667\tNetwork\t'5636781': connection to Headway-Demo lost",
+    "EQ\t1\t09:23:28.091\tNetwork\t'5636781': connection to Headway-Demo lost",
+    "HF\t1\t09:24:57.677\tNetwork\t'5636781': connection to Headway-Demo lost"
+  ],
+  "OrderMessages": [],
+  "Changes": [
+    "Restored the MT5 main window from minimized to maximized for a visible permission check. No trading settings, orders, binaries or MT5 data files changed."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "description": "Previously completed exact v1.04-as-deployed native runs; evidence remains in its original folder.",
+  "source_folder": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\margin_entry_100\\2026-11-12\\backtests",
+  "symbols": {
+    "EURUSD": {
+      "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\margin_entry_100\\2026-11-12\\backtests\\EURUSD\\report.htm",
+      "report_sha256": "145d31c4b5666f56ed3ece17ff5b35940d6262ffc98ef316600f032828751da3",
+      "preset": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\margin_entry_100\\2026-11-12\\backtests\\EURUSD\\margin100_EURUSD.set",
+      "preset_sha256": "ca8769f366fbdd84e7861760214fe28fef01d849c55eddf6cc369c7dd76cc54d",
+      "completion": {
+        "finished_UTC": "2026-11-12T19:32:48.421999+00:00",
+        "state": "exited",
+        "elapsed_seconds": 64.625,
+        "report_exists": true,
+        "free_bytes": 5374951424,
+        "test_passed_in_research_logs": true,
+        "returncode": 0
+      },
+      "history_quality": "100% real ticks",
+      "native_input_count": 78
+    },
+    "GBPUSD": {
+      "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\margin_entry_100\\2026-11-12\\backtests\\GBPUSD\\report.htm",
+      "report_sha256": "e817312e3ebb54799e343992d24a22fdfe540dfee1681d3f48241b65be0dcccd",
+      "preset": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\margin_entry_100\\2026-11-12\\backtests\\GBPUSD\\margin100_GBPUSD.set",
+      "preset_sha256": "d7de881f3f606c4e607387da38c04dc3f8c1dd855be3fb9ceaec4076f1c9b3de",
+      "completion": {
+        "finished_UTC": "2026-11-12T19:34:13.361781+00:00",
+        "state": "exited",
+        "elapsed_seconds": 84.57800000003772,
+        "report_exists": true,
+        "free_bytes": 5368647680,
+        "test_passed_in_research_logs": true,
+        "returncode": 0
+      },
+      "history_quality": "100% real ticks",
+      "native_input_count": 78
+    },
+    "USDJPY": {
+      "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\margin_entry_100\\2026-11-12\\backtests\\USDJPY\\report.htm",
+      "report_sha256": "14d150a23f3ec45000c10cd569889f105b09deff7603288516f2339307462de3",
+      "preset": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\margin_entry_100\\2026-11-12\\backtests\\USDJPY\\margin100_USDJPY.set",
+      "preset_sha256": "3318bb506cc563baa0df06331ec1f7b1efcbd022574feb58a999331e9faf2cdf",
+      "completion": {
+        "finished_UTC": "2026-11-12T19:41:18.435917+00:00",
+        "state": "exited",
+        "elapsed_seconds": 424.625,
+        "report_exists": true,
+        "free_bytes": 5345677312,
+        "test_passed_in_research_logs": true,
+        "returncode": 0
+      },
+      "history_quality": "100% real ticks",
+      "native_input_count": 78
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "USDJPY": {
+    "chart": "USDJPY,H1",
+    "file": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\config_drift\\state_now\\live_USDJPY_inputs_2026-11-12.set",
+    "input_count": 77,
+    "magic": "26021203",
+    "risk": "0.45",
+    "ema_filter": "false",
+    "daily_limit": "0.0",
+    "entry_cap": "0",
+    "signal_tf": "5",
+    "hold_to_sl": "true"
+  },
+  "GBPUSD": {
+    "chart": "GBPUSD,M5",
+    "file": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\config_drift\\state_now\\live_GBPUSD_inputs_2026-11-12.set",
+    "input_count": 77,
+    "magic": "26021202",
+    "risk": "0.45",
+    "ema_filter": "false",
+    "daily_limit": "0.0",
+    "entry_cap": "0",
+    "signal_tf": "5",
+    "hold_to_sl": "true"
+  },
+  "EURUSD": {
+    "chart": "EURUSD,M5",
+    "file": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\config_drift\\state_now\\live_EURUSD_inputs_2026-11-12.set",
+    "input_count": 77,
+    "magic": "26021201",
+    "risk": "0.45",
+    "ema_filter": "false",
+    "daily_limit": "0.0",
+    "entry_cap": "0",
+    "signal_tf": "5",
+    "hold_to_sl": "true"
+  }
+}

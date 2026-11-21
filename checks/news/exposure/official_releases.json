@@ -1,0 +1,310 @@
+{
+  "recorded_utc": "2026-11-18T10:04:56.709053+00:00",
+  "retrieval_method": "Official pages via web tool; direct workstation BLS HTTP returned 403. Snapshots retained with URLs and line labels.",
+  "scope": "BLS, BEA, Federal Reserve Board statistical releases at 08:30 New York; excludes other agencies, regional Fed surveys and speeches.",
+  "as_of_caveat": "Retrieved retrospectively in November 2026, not an archived point-in-time schedule available before each trade.",
+  "events": [
+    {
+      "agency": "BEA",
+      "date": "2026-07-30",
+      "time_NewYork": "08:30",
+      "release": "GDP (Advance Estimate), 2nd Quarter 2026",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BEA",
+      "date": "2026-07-30",
+      "time_NewYork": "08:30",
+      "release": "Personal Income and Outlays, June 2026",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-07-31",
+      "time_NewYork": "08:30",
+      "release": "Employment Cost Index for Second Quarter 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/07_sched_list.htm",
+      "snapshot": "official_web_snapshot_2.txt"
+    },
+    {
+      "agency": "BEA",
+      "date": "2026-08-04",
+      "time_NewYork": "08:30",
+      "release": "U.S. International Trade in Goods and Services, June 2026",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-08-06",
+      "time_NewYork": "08:30",
+      "release": "Productivity and Costs (P) for Second Quarter 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/08_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-08-07",
+      "time_NewYork": "08:30",
+      "release": "Employment Situation for July 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/08_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-08-12",
+      "time_NewYork": "08:30",
+      "release": "Consumer Price Index for July 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/08_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-08-12",
+      "time_NewYork": "08:30",
+      "release": "Real Earnings for July 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/08_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-08-13",
+      "time_NewYork": "08:30",
+      "release": "Producer Price Index for July 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/08_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-08-18",
+      "time_NewYork": "08:30",
+      "release": "U.S. Import and Export Price Indexes for July 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/08_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BEA",
+      "date": "2026-08-26",
+      "time_NewYork": "08:30",
+      "release": "GDP (Second Estimate) and Corporate Profits, 2nd Quarter 2026",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BEA",
+      "date": "2026-08-26",
+      "time_NewYork": "08:30",
+      "release": "Personal Income and Outlays, July 2026",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BEA",
+      "date": "2026-09-03",
+      "time_NewYork": "08:30",
+      "release": "U.S. International Trade in Goods and Services, July 2026",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-09-03",
+      "time_NewYork": "08:30",
+      "release": "Productivity and Costs (R) for Second Quarter 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/09_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-09-04",
+      "time_NewYork": "08:30",
+      "release": "Employment Situation for August 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/09_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-09-10",
+      "time_NewYork": "08:30",
+      "release": "Producer Price Index for August 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/09_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-09-11",
+      "time_NewYork": "08:30",
+      "release": "Consumer Price Index for August 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/09_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-09-11",
+      "time_NewYork": "08:30",
+      "release": "Real Earnings for August 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/09_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-09-16",
+      "time_NewYork": "08:30",
+      "release": "U.S. Import and Export Price Indexes for August 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/09_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BEA",
+      "date": "2026-09-24",
+      "time_NewYork": "08:30",
+      "release": "U.S. International Transactions and Investment Position, 2nd Quarter 2026",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BEA",
+      "date": "2026-09-30",
+      "time_NewYork": "08:30",
+      "release": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 2nd Quarter 2026; State PCE, 2025",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BEA",
+      "date": "2026-09-30",
+      "time_NewYork": "08:30",
+      "release": "Personal Income and Outlays, August 2026",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-10-02",
+      "time_NewYork": "08:30",
+      "release": "Employment Situation for September 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/10_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BEA",
+      "date": "2026-10-06",
+      "time_NewYork": "08:30",
+      "release": "U.S. International Trade in Goods and Services, August 2026",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-10-14",
+      "time_NewYork": "08:30",
+      "release": "Consumer Price Index for September 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/10_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-10-14",
+      "time_NewYork": "08:30",
+      "release": "Real Earnings for September 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/10_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-10-15",
+      "time_NewYork": "08:30",
+      "release": "Producer Price Index for September 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/10_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    },
+    {
+      "agency": "BLS",
+      "date": "2026-10-16",
+      "time_NewYork": "08:30",
+      "release": "U.S. Import and Export Price Indexes for September 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/10_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt"
+    }
+  ],
+  "coverage": [
+    {
+      "agency": "BLS",
+      "month": "2026-08",
+      "source_url": "https://www.bls.gov/schedule/2026/08_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt",
+      "status": "PARSED_OFFICIAL_LIST_VIEW",
+      "selected_releases": 6
+    },
+    {
+      "agency": "BLS",
+      "month": "2026-09",
+      "source_url": "https://www.bls.gov/schedule/2026/09_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt",
+      "status": "PARSED_OFFICIAL_LIST_VIEW",
+      "selected_releases": 6
+    },
+    {
+      "agency": "BLS",
+      "month": "2026-10",
+      "source_url": "https://www.bls.gov/schedule/2026/10_sched_list.htm",
+      "snapshot": "official_web_snapshot_1.txt",
+      "status": "PARSED_OFFICIAL_LIST_VIEW",
+      "selected_releases": 5
+    },
+    {
+      "agency": "BEA",
+      "month": "2026-07 through 2026-10",
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "snapshot": "official_web_snapshot_1.txt",
+      "status": "PARSED_OFFICIAL_FULL_SCHEDULE",
+      "selected_releases": 10
+    },
+    {
+      "agency": "BLS",
+      "month": "2026-07",
+      "source_url": "https://www.bls.gov/schedule/2026/07_sched_list.htm",
+      "snapshot": "official_web_snapshot_2.txt",
+      "status": "PARSED_OFFICIAL_LIST_VIEW",
+      "selected_releases": 1
+    },
+    {
+      "agency": "Federal Reserve Board",
+      "month": "2026-july",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-july.htm",
+      "snapshot": "official_web_snapshot_2.txt",
+      "status": "STATISTICAL_SECTION_CHECKED",
+      "selected_releases": 0
+    },
+    {
+      "agency": "Federal Reserve Board",
+      "month": "2026-august",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-august.htm",
+      "snapshot": "official_web_snapshot_2.txt",
+      "status": "STATISTICAL_SECTION_CHECKED",
+      "selected_releases": 0
+    },
+    {
+      "agency": "Federal Reserve Board",
+      "month": "2026-september",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-september.htm",
+      "snapshot": "official_web_snapshot_2.txt",
+      "status": "STATISTICAL_SECTION_CHECKED",
+      "selected_releases": 0
+    },
+    {
+      "agency": "Federal Reserve Board",
+      "month": "2026-october",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-october.htm",
+      "snapshot": "official_web_snapshot_2.txt",
+      "status": "STATISTICAL_SECTION_CHECKED",
+      "selected_releases": 0
+    }
+  ],
+  "snapshot_sha256": {
+    "official_web_snapshot_1.txt": "921690eb8a07fff5078c46ff303d9131bb813cb1629af2d9336353bee0fcb384",
+    "official_web_snapshot_2.txt": "c838c92ac32179af9a8898cf2ba95f90db45495b0bc74f0b6bd03c9d00127aaa"
+  }
+}

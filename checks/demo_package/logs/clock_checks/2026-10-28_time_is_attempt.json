@@ -1,0 +1,11 @@
+{
+  "date_Lagos": "2026-10-28",
+  "site": "https://time.is/",
+  "status": "NOT MEASURED",
+  "reason": "Browser navigation timed out; no verified offset result was obtained",
+  "offset_seconds": null,
+  "resync_threshold_evidence": "Unknown: no measured offset",
+  "resync_attempted": false,
+  "clock_source_service_or_network_changed": false,
+  "browser_session_finalized": true
+}

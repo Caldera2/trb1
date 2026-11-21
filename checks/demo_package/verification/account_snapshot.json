@@ -1,0 +1,27 @@
+{
+  "captured_UTC": "2026-10-22T13:15:53.775220+00:00",
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "trade_mode": 0,
+    "margin_mode": 2,
+    "balance": 994.04,
+    "equity": 994.04
+  },
+  "positions": 0,
+  "orders": 0,
+  "version": [
+    500,
+    6230,
+    "25 Sep 2026"
+  ],
+  "terminal": {
+    "connected": true,
+    "trade_allowed": true,
+    "path": "C:\\Program Files\\MetaTrader 5",
+    "data_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075"
+  },
+  "operations": "read-only account/terminal/positions/orders; no order_send; no chart attachment; no terminal input change",
+  "commission_schedule": "NOT VERIFIED; setup prerequisite"
+}

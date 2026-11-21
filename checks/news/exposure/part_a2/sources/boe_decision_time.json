@@ -1,0 +1,10 @@
+{
+  "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+  "retrieved_utc": "2026-11-18T10:32:19.661792+00:00",
+  "status": 200,
+  "response_url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 86651,
+  "sha256": "e0c3082eaae7a5ce933704a6131d59b292d1ae085f5cefbe32ce68f64fc3c8a1",
+  "snapshot": "boe_decision_time.body"
+}

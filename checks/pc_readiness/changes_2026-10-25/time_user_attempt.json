@@ -1,0 +1,12 @@
+[
+  {
+    "success": false,
+    "error": "Service 'Windows Time (W32Time)' cannot be configured due to the following error: Access is denied.",
+    "action": "Set automatic"
+  },
+  {
+    "success": false,
+    "error": "Service 'Windows Time (W32Time)' cannot be started due to the following error: Cannot open 'W32Time' service on computer '.'.",
+    "action": "Start service"
+  }
+]

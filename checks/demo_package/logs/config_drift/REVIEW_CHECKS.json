@@ -1,0 +1,21 @@
+{
+  "verdict": "STOP RULE TRIGGERED — CONFIGURATION DRIFT FROM FROZEN BASELINE",
+  "all_entries_have_sizing_and_baseline": true,
+  "all_entry_volumes_match_sizing": true,
+  "comparison_fields": 228,
+  "differences": 9,
+  "extra_inputs": 3,
+  "frozen_preset_files_modified": false,
+  "MT5_controls_or_settings_changed": false,
+  "no_execution_API_calls": true,
+  "derived_equity_is_not_independent_fill_equity": true,
+  "peak_and_maximum_drawdown_complete_period": "UNKNOWN because of gaps",
+  "recorded_peak": 1022.41,
+  "current_equity": 999,
+  "current_sampled_drawdown_pct": 2.289688089905221,
+  "maximum_sampled_drawdown_pct": 9.534607167331803,
+  "headroom_to_12pct_using_observed_peak": 99.27920000000006,
+  "weekday_gap_overlaps": 11,
+  "asof_lagos": "2026-11-11 10:00:28.872",
+  "verification": "Recorded assertions passed; frozen preset hashes also verified unchanged."
+}

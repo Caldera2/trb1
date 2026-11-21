@@ -1,0 +1,699 @@
+{
+  "symbol": "EURUSD",
+  "report_fields": {
+    "Expert": "ORB_EA",
+    "Symbol": "EURUSD",
+    "Period": "M5 (2026.07.22 - 2026.10.21)",
+    "Inputs": "01 Identity and signal=",
+    "Company": "Jarocel (Pty) Ltd",
+    "Currency": "USD",
+    "Initial Deposit": "993.00",
+    "Leverage": "1:1000",
+    "History Quality": "100% real ticks",
+    "Bars": "18706",
+    "Ticks": "6803321",
+    "Symbols": "1",
+    "Total Net Profit": "50.15",
+    "Balance Drawdown Absolute": "13.09",
+    "Equity Drawdown Absolute": "15.73",
+    "Gross Profit": "164.82",
+    "Balance Drawdown Maximal": "42.50 (4.11%)",
+    "Equity Drawdown Maximal": "46.58 (4.50%)",
+    "Gross Loss": "-114.67",
+    "Balance Drawdown Relative": "4.11% (42.50)",
+    "Equity Drawdown Relative": "4.50% (46.58)",
+    "Profit Factor": "1.44",
+    "Expected Payoff": "1.07",
+    "Margin Level": "6595.79%",
+    "Recovery Factor": "1.08",
+    "Sharpe Ratio": "9.97",
+    "Z-Score": "-1.11 (73.30%)",
+    "AHPR": "1.0011 (0.11%)",
+    "LR Correlation": "0.66",
+    "OnTester result": "0",
+    "GHPR": "1.0010 (0.10%)",
+    "LR Standard Error": "12.00",
+    "Total Trades": "47",
+    "Short Trades (won %)": "26 (53.85%)",
+    "Long Trades (won %)": "21 (33.33%)",
+    "Total Deals": "94",
+    "Profit Trades (% of total)": "21 (44.68%)",
+    "Loss Trades (% of total)": "26 (55.32%)",
+    "Largest profit trade": "12.18",
+    "Largest loss trade": "-5.06",
+    "Average profit trade": "7.85",
+    "Average loss trade": "-4.41",
+    "Maximum consecutive wins ($)": "5 (36.30)",
+    "Maximum consecutive losses ($)": "5 (-24.90)",
+    "Maximal consecutive profit (count)": "39.38 (4)",
+    "Maximal consecutive loss (count)": "-24.90 (5)",
+    "Average consecutive wins": "2",
+    "Average consecutive losses": "3",
+    "Correlation (Profits,MFE)": "0.94",
+    "Correlation (Profits,MAE)": "0.65",
+    "Correlation (MFE,MAE)": "0.6580",
+    "Minimal position holding time": "0:04:01",
+    "Maximal position holding time": "7:30:00",
+    "Average position holding time": "1:43:01"
+  },
+  "trading_days": 65,
+  "eligible_weekdays": 65,
+  "trades": 47,
+  "completed_ranges": 64,
+  "ranges": {
+    "20260722": [
+      1.14095,
+      1.14069
+    ],
+    "20260723": [
+      1.14355,
+      1.14292
+    ],
+    "20260724": [
+      1.13819,
+      1.13776
+    ],
+    "20260727": [
+      1.14063,
+      1.14011
+    ],
+    "20260728": [
+      1.13669,
+      1.13598
+    ],
+    "20260729": [
+      1.1401,
+      1.13976
+    ],
+    "20260730": [
+      1.14548,
+      1.14486
+    ],
+    "20260731": [
+      1.15079,
+      1.15034
+    ],
+    "20260803": [
+      1.15337,
+      1.15297
+    ],
+    "20260804": [
+      1.15084,
+      1.15047
+    ],
+    "20260805": [
+      1.15341,
+      1.15296
+    ],
+    "20260806": [
+      1.15471,
+      1.15425
+    ],
+    "20260807": [
+      1.15233,
+      1.15193
+    ],
+    "20260810": [
+      1.15511,
+      1.1548
+    ],
+    "20260811": [
+      1.15409,
+      1.15378
+    ],
+    "20260812": [
+      1.15338,
+      1.15301
+    ],
+    "20260813": [
+      1.15252,
+      1.15227
+    ],
+    "20260814": [
+      1.15431,
+      1.15402
+    ],
+    "20260817": [
+      1.15884,
+      1.1584
+    ],
+    "20260818": [
+      1.1573,
+      1.15697
+    ],
+    "20260819": [
+      1.15887,
+      1.15855
+    ],
+    "20260820": [
+      1.16775,
+      1.16731
+    ],
+    "20260821": [
+      1.16943,
+      1.16915
+    ],
+    "20260824": [
+      1.16842,
+      1.16793
+    ],
+    "20260825": [
+      1.16581,
+      1.16559
+    ],
+    "20260826": [
+      1.16654,
+      1.16611
+    ],
+    "20260827": [
+      1.16579,
+      1.16545
+    ],
+    "20260828": [
+      1.1646,
+      1.16435
+    ],
+    "20260831": [
+      1.15901,
+      1.15872
+    ],
+    "20260901": [
+      1.16091,
+      1.16055
+    ],
+    "20260902": [
+      1.15793,
+      1.15735
+    ],
+    "20260903": [
+      1.15981,
+      1.15927
+    ],
+    "20260904": [
+      1.16274,
+      1.16244
+    ],
+    "20260907": [
+      1.16118,
+      1.16092
+    ],
+    "20260909": [
+      1.16367,
+      1.16319
+    ],
+    "20260910": [
+      1.16389,
+      1.16367
+    ],
+    "20260911": [
+      1.16107,
+      1.16045
+    ],
+    "20260914": [
+      1.15672,
+      1.15625
+    ],
+    "20260915": [
+      1.15375,
+      1.1534
+    ],
+    "20260916": [
+      1.15466,
+      1.15419
+    ],
+    "20260917": [
+      1.14665,
+      1.14619
+    ],
+    "20260918": [
+      1.14861,
+      1.14804
+    ],
+    "20260921": [
+      1.14761,
+      1.1473
+    ],
+    "20260922": [
+      1.14771,
+      1.1474
+    ],
+    "20260923": [
+      1.14292,
+      1.14262
+    ],
+    "20260924": [
+      1.13845,
+      1.13804
+    ],
+    "20260925": [
+      1.13727,
+      1.13677
+    ],
+    "20260928": [
+      1.13851,
+      1.13826
+    ],
+    "20260929": [
+      1.13597,
+      1.13571
+    ],
+    "20260930": [
+      1.13358,
+      1.13315
+    ],
+    "20261001": [
+      1.13174,
+      1.13134
+    ],
+    "20261002": [
+      1.12514,
+      1.12472
+    ],
+    "20261005": [
+      1.11871,
+      1.11768
+    ],
+    "20261006": [
+      1.12187,
+      1.12129
+    ],
+    "20261007": [
+      1.12327,
+      1.12265
+    ],
+    "20261008": [
+      1.12059,
+      1.12026
+    ],
+    "20261009": [
+      1.12329,
+      1.12283
+    ],
+    "20261012": [
+      1.12066,
+      1.11984
+    ],
+    "20261013": [
+      1.11735,
+      1.11692
+    ],
+    "20261014": [
+      1.12085,
+      1.12049
+    ],
+    "20261015": [
+      1.12189,
+      1.12128
+    ],
+    "20261016": [
+      1.12287,
+      1.12224
+    ],
+    "20261019": [
+      1.1232,
+      1.12262
+    ],
+    "20261020": [
+      1.12344,
+      1.12317
+    ]
+  },
+  "block_counts": {
+    "EMA": 72,
+    "spread": 0,
+    "minimum_lot": 0,
+    "weekday": 0,
+    "other_filter": 0
+  },
+  "block_details": {
+    "closed higher-timeframe EMA": 72
+  },
+  "incomplete_ranges": [
+    "2026.09.08 08:30:00   ORB [EURUSD / 26021101] ORB|0|20260908 M1 coverage 29/30 (history unavailable or missing minutes)"
+  ],
+  "BE_changes": 23,
+  "wins": 18,
+  "losses": 26,
+  "zero_net": 3,
+  "BE_stop_exits": 5,
+  "time_exits": 2,
+  "daily_guard_closes": 0,
+  "lot_distribution": {
+    "0.05": 7,
+    "0.08": 10,
+    "0.07": 9,
+    "0.13": 1,
+    "0.09": 5,
+    "0.1": 3,
+    "0.11": 5,
+    "0.12": 1,
+    "0.06": 3,
+    "0.04": 3
+  },
+  "all_76_inputs_match": true,
+  "execution_issues": [],
+  "median_range_price": 0.000415,
+  "spread_cap_price": 0.0004,
+  "spread_cap_percent_of_median_range": 96.3855421686747,
+  "checked_spread_points": {
+    "count": 119,
+    "min": 7.0,
+    "median": 8.0,
+    "max": 13.0
+  },
+  "risk_anomalies": [],
+  "audited_position_ticks": 394216,
+  "sample_trades": [
+    {
+      "symbol": "EURUSD",
+      "date": "2026-07-27",
+      "entry_time": "2026.07.27 09:05:00",
+      "entry_order": "2",
+      "side": "buy",
+      "entry": 1.14098,
+      "SL": 1.14011,
+      "TP": 1.14272,
+      "lots": 0.05,
+      "SL_distance": 8.7,
+      "distance_unit": "pips",
+      "entry_equity_USD": 993.0,
+      "intended_budget_USD": 4.965,
+      "actual_initial_SL_risk_USD": 4.35,
+      "native_initial_SL_loss_USD": 4.35,
+      "native_risk_budget_ratio": 0.8761329305135952,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 0.87,
+      "unrounded_formula_lots": 0.05,
+      "API_rounded_loss_lots": 0.05,
+      "entry_bid": 1.1409,
+      "entry_ask": 1.1409799999999999,
+      "exit_time": "2026.07.27 10:43:54",
+      "exit_order": "3",
+      "exit_fill": 1.14011,
+      "exit_reason": "Initial SL",
+      "net_profit_USD": -4.35,
+      "BE_time": null,
+      "BE_change_count": 0,
+      "audited_ticks": 8526,
+      "first_1R_time": null
+    },
+    {
+      "symbol": "EURUSD",
+      "date": "2026-07-29",
+      "entry_time": "2026.07.29 09:10:01",
+      "entry_order": "4",
+      "side": "sell",
+      "entry": 1.13949,
+      "SL": 1.1401,
+      "TP": 1.13827,
+      "lots": 0.08,
+      "SL_distance": 6.1,
+      "distance_unit": "pips",
+      "entry_equity_USD": 988.65,
+      "intended_budget_USD": 4.94325,
+      "actual_initial_SL_risk_USD": 4.88,
+      "native_initial_SL_loss_USD": 4.88,
+      "native_risk_budget_ratio": 0.9872047741870227,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 0.61,
+      "unrounded_formula_lots": 0.08,
+      "API_rounded_loss_lots": 0.08,
+      "entry_bid": 1.13949,
+      "entry_ask": 1.13959,
+      "exit_time": "2026.07.29 14:43:21",
+      "exit_order": "5",
+      "exit_fill": 1.13826,
+      "exit_reason": "TP",
+      "net_profit_USD": 9.84,
+      "BE_time": "2026.07.29 13:17:53",
+      "BE_change_count": 1,
+      "audited_ticks": 20640,
+      "first_1R_time": "2026-07-29T13:17:53.275000+00:00"
+    },
+    {
+      "symbol": "EURUSD",
+      "date": "2026-07-31",
+      "entry_time": "2026.07.31 09:05:04",
+      "entry_order": "6",
+      "side": "buy",
+      "entry": 1.15101,
+      "SL": 1.15034,
+      "TP": 1.15235,
+      "lots": 0.07,
+      "SL_distance": 6.7,
+      "distance_unit": "pips",
+      "entry_equity_USD": 998.49,
+      "intended_budget_USD": 4.99245,
+      "actual_initial_SL_risk_USD": 4.69,
+      "native_initial_SL_loss_USD": 4.6899999999999995,
+      "native_risk_budget_ratio": 0.9394185219681719,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 0.67,
+      "unrounded_formula_lots": 0.07,
+      "API_rounded_loss_lots": 0.07,
+      "entry_bid": 1.15094,
+      "entry_ask": 1.15101,
+      "exit_time": "2026.07.31 09:38:57",
+      "exit_order": "7",
+      "exit_fill": 1.15101,
+      "exit_reason": "BE stop",
+      "net_profit_USD": 0.0,
+      "BE_time": "2026.07.31 09:26:02",
+      "BE_change_count": 1,
+      "audited_ticks": 3105,
+      "first_1R_time": "2026-07-31T09:26:02.320000+00:00"
+    },
+    {
+      "symbol": "EURUSD",
+      "date": "2026-08-03",
+      "entry_time": "2026.08.03 09:00:00",
+      "entry_order": "8",
+      "side": "buy",
+      "entry": 1.15362,
+      "SL": 1.15297,
+      "TP": 1.15492,
+      "lots": 0.07,
+      "SL_distance": 6.5,
+      "distance_unit": "pips",
+      "entry_equity_USD": 998.49,
+      "intended_budget_USD": 4.99245,
+      "actual_initial_SL_risk_USD": 4.55,
+      "native_initial_SL_loss_USD": 4.55,
+      "native_risk_budget_ratio": 0.9113761780288235,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 0.65,
+      "unrounded_formula_lots": 0.07,
+      "API_rounded_loss_lots": 0.07,
+      "entry_bid": 1.15351,
+      "entry_ask": 1.15362,
+      "exit_time": "2026.08.03 09:22:21",
+      "exit_order": "9",
+      "exit_fill": 1.15295,
+      "exit_reason": "Initial SL",
+      "net_profit_USD": -4.69,
+      "BE_time": null,
+      "BE_change_count": 0,
+      "audited_ticks": 1922,
+      "first_1R_time": null
+    },
+    {
+      "symbol": "EURUSD",
+      "date": "2026-08-04",
+      "entry_time": "2026.08.04 10:20:01",
+      "entry_order": "10",
+      "side": "buy",
+      "entry": 1.15112,
+      "SL": 1.15047,
+      "TP": 1.15242,
+      "lots": 0.07,
+      "SL_distance": 6.5,
+      "distance_unit": "pips",
+      "entry_equity_USD": 993.8,
+      "intended_budget_USD": 4.969,
+      "actual_initial_SL_risk_USD": 4.55,
+      "native_initial_SL_loss_USD": 4.55,
+      "native_risk_budget_ratio": 0.9156771986315154,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 0.65,
+      "unrounded_formula_lots": 0.07,
+      "API_rounded_loss_lots": 0.07,
+      "entry_bid": 1.15105,
+      "entry_ask": 1.15112,
+      "exit_time": "2026.08.04 11:33:02",
+      "exit_order": "11",
+      "exit_fill": 1.15046,
+      "exit_reason": "Initial SL",
+      "net_profit_USD": -4.62,
+      "BE_time": null,
+      "BE_change_count": 0,
+      "audited_ticks": 5707,
+      "first_1R_time": null
+    },
+    {
+      "symbol": "EURUSD",
+      "date": "2026-08-05",
+      "entry_time": "2026.08.05 09:40:00",
+      "entry_order": "12",
+      "side": "buy",
+      "entry": 1.15386,
+      "SL": 1.15296,
+      "TP": 1.15566,
+      "lots": 0.05,
+      "SL_distance": 9.0,
+      "distance_unit": "pips",
+      "entry_equity_USD": 989.18,
+      "intended_budget_USD": 4.9459,
+      "actual_initial_SL_risk_USD": 4.5,
+      "native_initial_SL_loss_USD": 4.5,
+      "native_risk_budget_ratio": 0.9098445176813118,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 0.9,
+      "unrounded_formula_lots": 0.05,
+      "API_rounded_loss_lots": 0.05,
+      "entry_bid": 1.15379,
+      "entry_ask": 1.1538599999999999,
+      "exit_time": "2026.08.05 11:45:25",
+      "exit_order": "13",
+      "exit_fill": 1.15296,
+      "exit_reason": "Initial SL",
+      "net_profit_USD": -4.5,
+      "BE_time": null,
+      "BE_change_count": 0,
+      "audited_ticks": 11097,
+      "first_1R_time": null
+    },
+    {
+      "symbol": "EURUSD",
+      "date": "2026-08-06",
+      "entry_time": "2026.08.06 09:05:00",
+      "entry_order": "14",
+      "side": "buy",
+      "entry": 1.15492,
+      "SL": 1.15425,
+      "TP": 1.15626,
+      "lots": 0.07,
+      "SL_distance": 6.7,
+      "distance_unit": "pips",
+      "entry_equity_USD": 984.68,
+      "intended_budget_USD": 4.9234,
+      "actual_initial_SL_risk_USD": 4.69,
+      "native_initial_SL_loss_USD": 4.6899999999999995,
+      "native_risk_budget_ratio": 0.9525937360360726,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 0.67,
+      "unrounded_formula_lots": 0.07,
+      "API_rounded_loss_lots": 0.07,
+      "entry_bid": 1.15483,
+      "entry_ask": 1.15492,
+      "exit_time": "2026.08.06 09:35:02",
+      "exit_order": "15",
+      "exit_fill": 1.15425,
+      "exit_reason": "Initial SL",
+      "net_profit_USD": -4.69,
+      "BE_time": null,
+      "BE_change_count": 0,
+      "audited_ticks": 2267,
+      "first_1R_time": null
+    },
+    {
+      "symbol": "EURUSD",
+      "date": "2026-08-10",
+      "entry_time": "2026.08.10 08:55:00",
+      "entry_order": "16",
+      "side": "buy",
+      "entry": 1.15535,
+      "SL": 1.1548,
+      "TP": 1.15645,
+      "lots": 0.08,
+      "SL_distance": 5.5,
+      "distance_unit": "pips",
+      "entry_equity_USD": 979.99,
+      "intended_budget_USD": 4.89995,
+      "actual_initial_SL_risk_USD": 4.4,
+      "native_initial_SL_loss_USD": 4.4,
+      "native_risk_budget_ratio": 0.8979683466157818,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 0.55,
+      "unrounded_formula_lots": 0.08,
+      "API_rounded_loss_lots": 0.08,
+      "entry_bid": 1.15528,
+      "entry_ask": 1.1553499999999999,
+      "exit_time": "2026.08.10 13:03:34",
+      "exit_order": "17",
+      "exit_fill": 1.15534,
+      "exit_reason": "BE stop",
+      "net_profit_USD": -0.08,
+      "BE_time": "2026.08.10 10:39:09",
+      "BE_change_count": 1,
+      "audited_ticks": 17805,
+      "first_1R_time": "2026-08-10T10:39:09.440000+00:00"
+    },
+    {
+      "symbol": "EURUSD",
+      "date": "2026-08-12",
+      "entry_time": "2026.08.12 10:00:00",
+      "entry_order": "18",
+      "side": "buy",
+      "entry": 1.15359,
+      "SL": 1.15301,
+      "TP": 1.15475,
+      "lots": 0.08,
+      "SL_distance": 5.8,
+      "distance_unit": "pips",
+      "entry_equity_USD": 979.91,
+      "intended_budget_USD": 4.89955,
+      "actual_initial_SL_risk_USD": 4.64,
+      "native_initial_SL_loss_USD": 4.64,
+      "native_risk_budget_ratio": 0.9470257472625037,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 0.58,
+      "unrounded_formula_lots": 0.08,
+      "API_rounded_loss_lots": 0.08,
+      "entry_bid": 1.15351,
+      "entry_ask": 1.15359,
+      "exit_time": "2026.08.12 12:24:25",
+      "exit_order": "19",
+      "exit_fill": 1.15477,
+      "exit_reason": "TP",
+      "net_profit_USD": 9.44,
+      "BE_time": "2026.08.12 12:23:03",
+      "BE_change_count": 1,
+      "audited_ticks": 8906,
+      "first_1R_time": "2026-08-12T12:23:03.477000+00:00"
+    },
+    {
+      "symbol": "EURUSD",
+      "date": "2026-10-12",
+      "entry_time": "2026.10.12 11:10:01",
+      "entry_order": "88",
+      "side": "sell",
+      "entry": 1.11945,
+      "SL": 1.12066,
+      "TP": 1.11703,
+      "lots": 0.04,
+      "SL_distance": 12.1,
+      "distance_unit": "pips",
+      "entry_equity_USD": 1031.05,
+      "intended_budget_USD": 5.15525,
+      "actual_initial_SL_risk_USD": 4.84,
+      "native_initial_SL_loss_USD": 4.84,
+      "native_risk_budget_ratio": 0.9388487464235488,
+      "conversion_JPY_per_USD": null,
+      "API_minimum_lot_SL_loss_USD": 1.21,
+      "unrounded_formula_lots": 0.04,
+      "API_rounded_loss_lots": 0.04,
+      "entry_bid": 1.11945,
+      "entry_ask": 1.11952,
+      "exit_time": "2026.10.12 17:00:00",
+      "exit_order": "89",
+      "exit_fill": 1.11756,
+      "exit_reason": "ORB|TIMEEXIT",
+      "net_profit_USD": 7.56,
+      "BE_time": "2026.10.12 12:53:31",
+      "BE_change_count": 1,
+      "audited_ticks": 24723,
+      "first_1R_time": "2026-10-12T12:53:31.540000+00:00"
+    }
+  ],
+  "mechanics_status": "PASS"
+}

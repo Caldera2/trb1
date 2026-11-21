@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/joukyou/13.html",
+  "retrieved_utc": "2026-11-18T10:32:25.159709+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/joukyou/13.html",
+  "content_type": "text/html",
+  "bytes": 11260,
+  "sha256": "e4d39d4d3eff383c0073dafc73dad3ad7c05472916f48472316f3954d6b2b904",
+  "snapshot": "jp_household.body"
+}

@@ -1,0 +1,15 @@
+{
+  "previous_stage": "step0_v104_as_deployed",
+  "changes": {
+    "InpRiskPercent": {
+      "before": "0.45",
+      "after": "0.5"
+    },
+    "InpSizing": {
+      "before": "2",
+      "after": "0"
+    }
+  },
+  "input_count": 78,
+  "preset_sha256": "1265be58e93485b429609d1400aedeeb00a7e730582b66fc3f5da5f8a3076b8a"
+}

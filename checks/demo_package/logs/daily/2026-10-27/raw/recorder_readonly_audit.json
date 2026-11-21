@@ -1,0 +1,70 @@
+{
+  "allowed_calls_only": true,
+  "calls": [
+    "account_info",
+    "copy_rates_range",
+    "copy_ticks_range",
+    "history_deals_get",
+    "history_orders_get",
+    "initialize",
+    "last_error",
+    "orders_get",
+    "positions_get",
+    "shutdown",
+    "symbol_info",
+    "symbol_info_tick",
+    "terminal_info"
+  ],
+  "no_trade_calls": true,
+  "observer_has_no_automatic_protective_actions": true,
+  "installed_frozen_file_integrity": [
+    {
+      "name": "ORB_EA.mq5",
+      "expected": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+      "actual": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+      "matches": true
+    },
+    {
+      "name": "ORB_EA.ex5",
+      "expected": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+      "actual": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+      "matches": true
+    },
+    {
+      "name": "ORB_Common.mqh",
+      "expected": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "actual": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "matches": true
+    },
+    {
+      "name": "ORB_Sizing.mqh",
+      "expected": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "actual": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "matches": true
+    },
+    {
+      "name": "ORB_Range_Check.mq5",
+      "expected": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "actual": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "matches": true
+    },
+    {
+      "name": "ORB_Range_Check.ex5",
+      "expected": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "actual": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "matches": true
+    },
+    {
+      "name": "Equity_Logger.mq5",
+      "expected": "397c8b742e0e1ccc90274406402e0b5a76508627df29760feba0b92d4503fddf",
+      "actual": "397c8b742e0e1ccc90274406402e0b5a76508627df29760feba0b92d4503fddf",
+      "matches": true
+    },
+    {
+      "name": "Equity_Logger.ex5",
+      "expected": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+      "actual": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+      "matches": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "threshold": 1.3276000000000001,
+  "first_qualifying_tick": {
+    "time": 1793178734,
+    "bid": 1.32748,
+    "ask": 1.3276,
+    "last": 0.0,
+    "volume": 0,
+    "time_msc": 1793178734487,
+    "flags": 102,
+    "volume_real": 0.0
+  },
+  "ticks_read": 2043,
+  "error": null,
+  "status": "TRIGGER OBSERVED"
+}

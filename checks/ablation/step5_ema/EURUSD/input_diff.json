@@ -1,0 +1,11 @@
+{
+  "previous_stage": "step4_time_exit",
+  "changes": {
+    "InpEMAFilter": {
+      "before": "false",
+      "after": "true"
+    }
+  },
+  "input_count": 78,
+  "preset_sha256": "42a726c0931bf87fdeafa94e53b29be00335093766f4f24c441717f28057670f"
+}

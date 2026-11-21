@@ -1,0 +1,50 @@
+GG	0	00:36:44.626	Tester	"ORB_Clock_Range_Check.ex5" X64
+HQ	0	00:36:44.639	Tester	USDJPY: history data begins from 2016.12.23 00:00
+PK	0	00:36:44.639	Tester	USDJPY: history data begins from 2016.12.23 00:00
+RJ	0	00:36:44.639	Core 1	connecting to 127.0.0.1:3000
+JK	0	00:36:44.648	Core 1	connected
+HM	0	00:36:44.652	Core 1	authorized (agent build 6230)
+HH	0	00:36:44.655	Tester	USDJPY,M5 (Headway-Demo): testing of Experts\ORB_Clock_Range_Check.ex5 from 2025.03.10 00:00 to 2025.03.11 00:00
+DF	0	00:36:44.663	Core 1	common synchronization completed
+DR	0	00:36:44.703	Tester	quality of analyzed history is 100%
+MJ	0	00:36:44.761	Core 1	test Experts\ORB_Clock_Range_Check.ex5 on USDJPY,M5 thread finished
+OM	0	00:36:44.761	Core 1	prepare for shutdown
+IE	0	00:36:44.761	Core 1	shutdown finished
+JP	0	00:36:44.761	Core 1	login (build 6230)
+CD	0	00:36:44.761	Core 1	account info found with currency USD
+MO	0	00:36:44.761	Core 1	1478 bytes of tester parameters loaded
+LH	0	00:36:44.761	Core 1	3780 bytes of input parameters loaded
+EN	0	00:36:44.761	Core 1	initial deposit 993.00 USD, leverage 1:1000
+RF	0	00:36:44.761	Core 1	successfully initialized
+CF	0	00:36:44.761	Core 1	836 bytes of total initialization data received
+GK	0	00:36:44.761	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+FS	0	00:36:44.761	Core 1	USDJPY: symbol to be synchronized
+EJ	0	00:36:44.761	Core 1	USDJPY: symbol synchronized already, 18 bytes received
+GN	0	00:36:44.761	Core 1	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.000
+NI	0	00:36:44.761	Core 1	USDJPY: history synchronized from 2024.01.02 to 2026.10.21
+HI	0	00:36:44.761	Core 1	USDJPY,M5: history cache allocated for 88863 bars and contains 88246 bars from 2024.01.02 00:05 to 2025.03.07 23:55
+RF	0	00:36:44.761	Core 1	USDJPY,M5: history begins from 2024.01.02 00:05
+JN	0	00:36:44.761	Core 1	USDJPY,M5 (Headway-Demo): 1 minutes OHLC ticks generating
+EE	0	00:36:44.761	Core 1	USDJPY,M5: testing of Experts\ORB_Clock_Range_Check.ex5 from 2025.03.10 00:00 to 2025.03.11 00:00 started with inputs:
+NN	0	00:36:44.761	Core 1	  InpSymbol=USDJPY
+EQ	0	00:36:44.761	Core 1	  InpDate=1741564800
+MH	0	00:36:44.761	Core 1	  InpZone=0
+EP	0	00:36:44.761	Core 1	  InpStart=08:00
+NR	0	00:36:44.761	Core 1	  InpRangeMinutes=30
+NH	0	00:36:44.761	Core 1	  InpBrokerUTCMinutes=120
+PS	0	00:36:44.761	Core 1	  InpBrokerDST=1
+EG	0	00:36:44.761	Core 1	2025.03.10 00:00:00   CLOCK_WRAPPER_BEGIN TERMINAL_MAXBARS=10000000 date=20250310 symbol=USDJPY
+EK	0	00:36:44.761	Core 1	USDJPY,M1: history cache allocated for 441855 bars and contains 438768 bars from 2024.01.02 00:05 to 2025.03.07 23:58
+PH	0	00:36:44.761	Core 1	USDJPY,M1: 541 bars from 2025.03.10 00:00 to 2025.03.10 09:00 added
+RL	0	00:36:44.761	Core 1	USDJPY,M1: history begins from 2024.01.02 00:05
+KE	0	00:36:44.761	Core 1	2025.03.10 09:00:00   ORB USDJPY local date=20250310 zone=ORB_SERVER broker-standard=120 DST=ORB_DST_EU server [2025.03.10 08:00, 2025.03.10 08:30) bars=30
+MQ	0	00:36:44.761	Core 1	2025.03.10 09:00:00   HIGH=147.696 LOW=147.503 SIZE=0.193 POINTS=193.0 | Complete M1 coverage
+KN	0	00:36:44.761	Core 1	2025.03.10 09:00:00   CLOCK_EXPORT ORB_CLOCK_USDJPY_20250310_M1.csv bars=30
+PR	0	00:36:44.761	Core 1	2025.03.10 09:00:00   CLOCK_EXPORT ORB_CLOCK_USDJPY_20250310_M5.csv bars=6
+FE	0	00:36:44.761	Core 1	2025.03.10 09:00:00   CLOCK_WRAPPER_DONE symbol=USDJPY date=20250310
+KD	3	00:36:44.761	Core 1	TesterStop() called on 37% of testing interval
+JO	0	00:36:44.761	Core 1	final balance 993.00 USD
+PD	0	00:36:44.761	Core 1	USDJPY,M5: 2161 ticks, 109 bars generated. Test passed in 0:00:00.097.
+JM	0	00:36:44.761	Core 1	61 Mb memory used including 30 Mb of history data, 64 Mb of tick data
+IM	0	00:36:44.761	Core 1	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261022.log" written
+FO	0	00:36:44.766	Core 1	connection closed

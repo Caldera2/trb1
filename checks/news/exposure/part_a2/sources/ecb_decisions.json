@@ -1,0 +1,10 @@
+{
+  "url": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
+  "retrieved_utc": "2026-11-18T10:32:29.217913+00:00",
+  "status": 200,
+  "response_url": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 100647,
+  "sha256": "2ba901f1825f94c23d938bf6b02b779a1f2f265cb2424dd6f35ca8fbaa05bca4",
+  "snapshot": "ecb_decisions.body"
+}

@@ -1,0 +1,7 @@
+observed_UTC,phase,symbol,magic,case,status,evidence_ref,notes
+2026-10-25T01:50:30.595152+00:00,PRE_START,EURUSD,26021201,approved_frozen_attachment_restoration,PASS,restore_2026-10-25/EURUSD_input_verification.json; initialization_lines.txt,76 inputs match; baseline/init present. No trade/restart mechanics PASS claimed.
+2026-10-25T01:50:30.595152+00:00,PRE_START,GBPUSD,26021202,approved_frozen_attachment_restoration,PASS,restore_2026-10-25/GBPUSD_input_verification.json; initialization_lines.txt,76 inputs match; baseline/init present. No trade/restart mechanics PASS claimed.
+2026-10-25T01:50:30.595152+00:00,PRE_START,USDJPY,26021203,approved_frozen_attachment_restoration,PASS,restore_2026-10-25/USDJPY_input_verification.json; initialization_lines.txt,76 inputs match; baseline/init present. No trade/restart mechanics PASS claimed.
+2026-10-25T01:50:30.595152+00:00,PRE_START,USDCAD,,logger_reattachment_and_minute_samples,PASS,restore_2026-10-25/logger_runtime.json,6 samples at 60 seconds; peak 994.04 restored. No terminal restart.
+2026-10-25T01:50:30.595152+00:00,PRE_START,ACCOUNT,,prior_recording_gap,INVESTIGATE,restore_2026-10-25/logger_runtime.json,25643 seconds between recorded rows; cause unknown; no backfill or PASS.
+2026-10-25T01:50:30.595152+00:00,PRE_START,ALL,,saved_native_profile,PASS,restore_2026-10-25/profile_verification.json; profile_menu_verified.png,"31 charts, four expected experts, 228 input comparisons. Actual process restart NOT EXERCISED."

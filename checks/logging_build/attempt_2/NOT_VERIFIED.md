@@ -1,0 +1,13 @@
+# Limits and paths not exercised
+
+* Real demo/Windows process restarts, live quote outages, real unsupported broker filling/indicator initialization failures, power loss and concurrent broker updates. Rare failures are tester fault injections; source branches and no-request behavior were verified under those controlled conditions.
+* The retry-stage race preflight was **NOT EXERCISED** as a separate concurrent-exposure/deadline event. It calls the same tested helper immediately before its unchanged return; no deterministic real broker race/requote was forced. The original retry rules and cap are unchanged.
+* Individual invalid-symbol variants for tick size, volume step and minimum volume were **NOT EXERCISED** separately. The common failure/log branch was triggered by a zero point value. Allocation exhaustion and every possible native property/cache race were not stress-tested.
+* Init failure at verbosity zero was not run as a separate fixture; the unchanged input range and diagnostic level-0 call establish the intended visibility in source. Accepted production regressions use verbosity 2.
+* The L3 cause remains deliberately combined: “missing quote or invalid stop.” Tick values describe the supplied structure; the injected missing-quote fixture zeroes it. The log is not claimed to distinguish which predicate in the original combined condition failed.
+* GetLastError may be retained from an earlier operation. No error-state reset or replacement native quote check was added. Treat the explicit cause and key values as the branch evidence, and the error number as additional context.
+* Diagnostic rate-limit memory is local to an EA load. A real reload can emit a fresh diagnostic for the same bar/position. No new durable logging/global-variable keys were added. L1/L2 cadence uses five-minute broker-clock buckets, including when iTime itself is unavailable.
+* This task covers L1–L4 and restore handling; it does not instrument every optional mode or normal waiting/no-crossing/non-improving/duplicate-suppression return. Optional feature combinations retain their existing behavior and logging.
+* Live planned-risk versus fill/cost checks, the 26 October range comparison, pre-start restart records and official forward counting are not performed here. No new demo package or final magic settings were created. The clock changes are still future dates as of 22 October 2026.
+
+The initial pending control runs with unmatched inputs were rejected as control evidence and preserved. Accepted reruns have verified matching input values. UI focus/report export recovery did not alter the EA build or the completed production test results.

@@ -1,0 +1,16 @@
+{
+  "ORB_EA_Margin": {
+    "source_sha256": "f2c85e70e8bcfae1c113f5de5aa23d76103d3386d4baa160c0030b46d74ce1a0",
+    "binary_sha256": "1853beb69c66949c82b734bf3de85beaabbb224b6f4857cbfbf32f574d2e742e",
+    "bytes": 150674,
+    "errors": 0,
+    "warnings": 0
+  },
+  "ORB_Margin_Test": {
+    "source_sha256": "aa707c49ee3f487d7d929009fd257887a1749540246b7b57608c6be382f6298f",
+    "binary_sha256": "5bcc318e27b765d9cbd54609bf48a3e0d3b2e1012f99808cf7fbde57d7e4bcb9",
+    "bytes": 9954,
+    "errors": 0,
+    "warnings": 0
+  }
+}

@@ -1,0 +1,1072 @@
+{
+  "method": "Available fixed single-symbol trades/volumes replayed on shared USD equity with recorded bid/ask quotes; no portfolio re-sizing or guard re-execution. Historical times are broker wall-clock labels.",
+  "completed_symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "excluded_symbols": [],
+  "exclusion_note": "Excluded symbols have unknown exposure/returns, not measured zero returns. This replay does not validate the full six-symbol portfolio.",
+  "trades": 137,
+  "quote_equity_events": 1197269,
+  "initial_equity_USD": 993,
+  "final_reconstructed_equity_USD": 1077.95,
+  "net_reconstructed_profit_USD": 84.95000000000005,
+  "max_equity_drawdown_USD": 88.00999999999954,
+  "drawdown_pct_at_max_dollar_drawdown": 8.269518073421196,
+  "max_equity_drawdown_pct": 8.269518073421196,
+  "max_drawdown_trough_broker_time": "2026-09-11 11:24:33.342000",
+  "peak_initial_SL_risk": {
+    "broker_time": "2026-09-23 08:50:01.518",
+    "event": "entry",
+    "symbol": "EURUSD",
+    "open_symbols": "EURUSD,GBPUSD,USDJPY",
+    "open_positions": 3,
+    "initial_SL_risk_USD": 14.896369982547991,
+    "risk_pct_of_993": 1.500137964002819,
+    "forex_long_USD_symbols": "EURUSD,GBPUSD,USDJPY",
+    "forex_short_USD_symbols": "",
+    "net_USD_leg_notional_at_entry_prices": 34593.54,
+    "positions": [
+      {
+        "symbol": "USDJPY",
+        "side": "buy",
+        "entry_time": "2026.09.23 08:35:00",
+        "lots": 0.11,
+        "actual_initial_SL_risk_USD": 4.956369982547993
+      },
+      {
+        "symbol": "GBPUSD",
+        "side": "sell",
+        "entry_time": "2026.09.23 08:45:00",
+        "lots": 0.1,
+        "actual_initial_SL_risk_USD": 4.9
+      },
+      {
+        "symbol": "EURUSD",
+        "side": "sell",
+        "entry_time": "2026.09.23 08:50:01",
+        "lots": 0.09,
+        "actual_initial_SL_risk_USD": 5.04
+      }
+    ]
+  },
+  "days_with_concurrent_symbols": {
+    "2026-07-23": [
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-07-27": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-07-29": [
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-07-30": [
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-07-31": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ],
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-03": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-08-04": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-08-05": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-06": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ],
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-07": [
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-10": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-08-11": [
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-12": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-08-13": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-14": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-08-17": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ],
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-19": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-08-20": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ],
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-21": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ],
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-25": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ],
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-26": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-08-31": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ],
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-01": [
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ],
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-02": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-09-03": [
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-04": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-09": [
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ],
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-10": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-09-11": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-14": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-09-16": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-09-18": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-21": [
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-22": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ],
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-23": [
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ],
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-24": [
+      [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-09-28": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-09-29": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-10-06": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-10-07": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-10-08": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-10-09": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-10-12": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ],
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-10-14": [
+      [
+        "EURUSD",
+        "USDJPY"
+      ]
+    ],
+    "2026-10-15": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-10-16": [
+      [
+        "EURUSD",
+        "GBPUSD"
+      ]
+    ],
+    "2026-10-20": [
+      [
+        "GBPUSD",
+        "USDJPY"
+      ]
+    ]
+  },
+  "forex_crypto_overlap_dates": [],
+  "all_three_crypto_same_direction_concurrent_dates": [],
+  "crypto_same_direction_concurrent_pairs": {},
+  "crypto_same_calendar_day_positions": {},
+  "worst_realized_day": {
+    "broker_date": "2026-09-10",
+    "baseline_USD": 999.63,
+    "minimum_reconstructed_equity_USD": 984.7199999999979,
+    "realized_net_USD": -14.91,
+    "intraday_loss_from_baseline_USD": 14.910000000002128,
+    "intraday_loss_pct": 1.4915518741936644,
+    "breached_2pct_daily_limit": false
+  },
+  "worst_intraday_day": {
+    "broker_date": "2026-09-10",
+    "baseline_USD": 999.63,
+    "minimum_reconstructed_equity_USD": 984.7199999999979,
+    "realized_net_USD": -14.91,
+    "intraday_loss_from_baseline_USD": 14.910000000002128,
+    "intraday_loss_pct": 1.4915518741936644,
+    "breached_2pct_daily_limit": false
+  },
+  "forex_two_or_more_aligned_USD_direction_dates": {
+    "long USD": [
+      "2026-07-23",
+      "2026-07-29",
+      "2026-07-30",
+      "2026-08-13",
+      "2026-08-31",
+      "2026-09-01",
+      "2026-09-02",
+      "2026-09-14",
+      "2026-09-16",
+      "2026-09-18",
+      "2026-09-21",
+      "2026-09-22",
+      "2026-09-23",
+      "2026-09-24",
+      "2026-09-28",
+      "2026-09-29",
+      "2026-10-06",
+      "2026-10-07",
+      "2026-10-08",
+      "2026-10-09",
+      "2026-10-12",
+      "2026-10-14"
+    ],
+    "short USD": [
+      "2026-07-31",
+      "2026-08-03",
+      "2026-08-04",
+      "2026-08-05",
+      "2026-08-06",
+      "2026-08-07",
+      "2026-08-10",
+      "2026-08-12",
+      "2026-08-14",
+      "2026-08-17",
+      "2026-08-19",
+      "2026-08-20",
+      "2026-08-21",
+      "2026-08-26",
+      "2026-09-04",
+      "2026-09-09",
+      "2026-09-10",
+      "2026-10-16",
+      "2026-10-20"
+    ]
+  },
+  "forex_all_three_aligned_USD_direction_dates": {
+    "long USD": [
+      "2026-07-29",
+      "2026-08-31",
+      "2026-09-01",
+      "2026-09-21",
+      "2026-09-22",
+      "2026-09-23",
+      "2026-09-24"
+    ],
+    "short USD": [
+      "2026-07-31",
+      "2026-08-06",
+      "2026-08-17",
+      "2026-08-20",
+      "2026-08-21",
+      "2026-09-09"
+    ]
+  },
+  "forex_mixed_USD_direction_dates": [
+    "2026-07-27",
+    "2026-08-11",
+    "2026-08-25",
+    "2026-09-03",
+    "2026-09-11",
+    "2026-10-12",
+    "2026-10-15"
+  ],
+  "peak_absolute_net_USD_leg_notional": {
+    "absolute_USD_leg_notional": 34593.54,
+    "signed_USD_leg_notional": 34593.54,
+    "broker_time": "2026-09-23 08:50:01.518",
+    "long_USD": [
+      "EURUSD",
+      "GBPUSD",
+      "USDJPY"
+    ],
+    "short_USD": []
+  },
+  "daily_2pct_breach_dates": [],
+  "hypothetical_cap_snapshot_rejections": {
+    "0.5": [
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.07.27 10:05:00",
+        "existing_remaining_risk_USD": 4.35,
+        "new_initial_risk_USD": 4.36,
+        "equity_USD": 994.8399999999998
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.07.29 09:10:01",
+        "existing_remaining_risk_USD": 4.836181987364709,
+        "new_initial_risk_USD": 4.88,
+        "equity_USD": 1011.8983419549704
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.07.29 09:25:00",
+        "existing_remaining_risk_USD": 9.71618198736471,
+        "new_initial_risk_USD": 4.9,
+        "equity_USD": 1012.3880717203605
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.07.30 09:15:00",
+        "existing_remaining_risk_USD": 5.065397462407165,
+        "new_initial_risk_USD": 3.88,
+        "equity_USD": 1028.85054399648
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.07.31 09:05:04",
+        "existing_remaining_risk_USD": 4.665687909025307,
+        "new_initial_risk_USD": 4.69,
+        "equity_USD": 1031.853584938573
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.07.31 09:10:00",
+        "existing_remaining_risk_USD": 9.355687909025306,
+        "new_initial_risk_USD": 4.4,
+        "equity_USD": 1036.428060896236
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.08.03 09:00:00",
+        "existing_remaining_risk_USD": 4.83,
+        "new_initial_risk_USD": 4.55,
+        "equity_USD": 1027.1200000000003
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.08.04 10:20:01",
+        "existing_remaining_risk_USD": 4.5,
+        "new_initial_risk_USD": 4.55,
+        "equity_USD": 1021.4699999999998
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.08.05 09:40:00",
+        "existing_remaining_risk_USD": 4.5,
+        "new_initial_risk_USD": 5.0597917749851,
+        "equity_USD": 1017.6258657445585
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.06 08:50:01",
+        "existing_remaining_risk_USD": 5.025985549499302,
+        "new_initial_risk_USD": 4.26,
+        "equity_USD": 1006.5669013129097
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.08.06 09:05:00",
+        "existing_remaining_risk_USD": 9.285985549499301,
+        "new_initial_risk_USD": 4.69,
+        "equity_USD": 1007.0329327230888
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.07 09:25:00",
+        "existing_remaining_risk_USD": 4.848637898923577,
+        "new_initial_risk_USD": 4.5,
+        "equity_USD": 995.1895560229665
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.10 08:55:00",
+        "existing_remaining_risk_USD": 4.4,
+        "new_initial_risk_USD": 4.34,
+        "equity_USD": 984.3399999999995
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.08.11 09:20:02",
+        "existing_remaining_risk_USD": 4.38,
+        "new_initial_risk_USD": 4.83713917768634,
+        "equity_USD": 988.8607686993638
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.12 10:00:00",
+        "existing_remaining_risk_USD": 4.64,
+        "new_initial_risk_USD": 4.15,
+        "equity_USD": 983.3100000000002
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.08.13 09:10:00",
+        "existing_remaining_risk_USD": 4.94,
+        "new_initial_risk_USD": 4.521902967498822,
+        "equity_USD": 1002.7762430110629
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.08.14 09:05:02",
+        "existing_remaining_risk_USD": 4.34,
+        "new_initial_risk_USD": 4.95,
+        "equity_USD": 1006.2800000000004
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.17 08:50:00",
+        "existing_remaining_risk_USD": 4.96,
+        "new_initial_risk_USD": 4.55,
+        "equity_USD": 1025.06
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.08.17 09:50:00",
+        "existing_remaining_risk_USD": 9.51,
+        "new_initial_risk_USD": 4.4870666901284535,
+        "equity_USD": 1027.9926771059324
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.19 09:05:00",
+        "existing_remaining_risk_USD": 4.72,
+        "new_initial_risk_USD": 4.25,
+        "equity_USD": 1021.0999999999975
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.08.20 09:20:00",
+        "existing_remaining_risk_USD": 4.55,
+        "new_initial_risk_USD": 4.285354171918327,
+        "equity_USD": 1030.4676659096624
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.20 09:50:00",
+        "existing_remaining_risk_USD": 8.835354171918326,
+        "new_initial_risk_USD": 4.9,
+        "equity_USD": 1034.4539130325024
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.21 08:40:00",
+        "existing_remaining_risk_USD": 4.8,
+        "new_initial_risk_USD": 4.92,
+        "equity_USD": 1052.2702355783713
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.08.25 09:35:00",
+        "existing_remaining_risk_USD": 4.972375690607735,
+        "new_initial_risk_USD": 4.9,
+        "equity_USD": 1041.3759316448513
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.25 10:05:00",
+        "existing_remaining_risk_USD": 4.972375690607735,
+        "new_initial_risk_USD": 4.88,
+        "equity_USD": 1039.932356484471
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.08.26 08:35:01",
+        "existing_remaining_risk_USD": 4.96,
+        "new_initial_risk_USD": 4.841305769327499,
+        "equity_USD": 1038.9181238835615
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.08.31 09:55:00",
+        "existing_remaining_risk_USD": 4.318681112342039,
+        "new_initial_risk_USD": 4.92,
+        "equity_USD": 1014.034146127862
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.31 10:05:00",
+        "existing_remaining_risk_USD": 9.23868111234204,
+        "new_initial_risk_USD": 4.76,
+        "equity_USD": 1010.2568575969561
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.01 09:25:00",
+        "existing_remaining_risk_USD": 4.854672622399059,
+        "new_initial_risk_USD": 4.83,
+        "equity_USD": 1001.2099237209147
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.01 09:30:00",
+        "existing_remaining_risk_USD": 9.68467262239906,
+        "new_initial_risk_USD": 4.97,
+        "equity_USD": 1004.2901469181539
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.02 10:00:00",
+        "existing_remaining_risk_USD": 4.55,
+        "new_initial_risk_USD": 4.85,
+        "equity_USD": 1012.7299999999964
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.03 09:05:00",
+        "existing_remaining_risk_USD": 4.867228594967996,
+        "new_initial_risk_USD": 4.8,
+        "equity_USD": 1005.9690150046683
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.09.04 09:30:00",
+        "existing_remaining_risk_USD": 4.64,
+        "new_initial_risk_USD": 4.507096279248178,
+        "equity_USD": 1006.6479323921997
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.09.09 09:05:00",
+        "existing_remaining_risk_USD": 4.1,
+        "new_initial_risk_USD": 4.521732331689265,
+        "equity_USD": 1007.8794039596688
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.09 09:15:00",
+        "existing_remaining_risk_USD": 8.621732331689264,
+        "new_initial_risk_USD": 4.45,
+        "equity_USD": 1008.4541541476129
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.10 09:00:00",
+        "existing_remaining_risk_USD": 4.62,
+        "new_initial_risk_USD": 4.83,
+        "equity_USD": 992.7699999999967
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.09.11 08:40:00",
+        "existing_remaining_risk_USD": 0,
+        "new_initial_risk_USD": 4.9756078599055416,
+        "equity_USD": 984.5253300628765
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.11 10:50:01",
+        "existing_remaining_risk_USD": 4.9756078599055416,
+        "new_initial_risk_USD": 4.38,
+        "equity_USD": 981.3614626081858
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.14 09:10:00",
+        "existing_remaining_risk_USD": 4.55,
+        "new_initial_risk_USD": 4.5,
+        "equity_USD": 991.0099999999973
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.18 08:35:00",
+        "existing_remaining_risk_USD": 4.92,
+        "new_initial_risk_USD": 4.44,
+        "equity_USD": 1018.2599999999976
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.09.18 10:40:00",
+        "existing_remaining_risk_USD": 4.44,
+        "new_initial_risk_USD": 4.6971066332310745,
+        "equity_USD": 1012.612997326591
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.21 08:45:00",
+        "existing_remaining_risk_USD": 4.726837223524615,
+        "new_initial_risk_USD": 4.84,
+        "equity_USD": 1013.1443445044289
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.21 09:05:00",
+        "existing_remaining_risk_USD": 9.566837223524615,
+        "new_initial_risk_USD": 4.64,
+        "equity_USD": 1012.9540579138021
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.22 08:40:00",
+        "existing_remaining_risk_USD": 4.9,
+        "new_initial_risk_USD": 4.48,
+        "equity_USD": 1014.3999999999957
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.09.22 09:05:00",
+        "existing_remaining_risk_USD": 4.48,
+        "new_initial_risk_USD": 4.840338696665756,
+        "equity_USD": 1022.6991540141145
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.23 08:45:00",
+        "existing_remaining_risk_USD": 4.956369982547993,
+        "new_initial_risk_USD": 4.9,
+        "equity_USD": 1034.3841381103673
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.23 08:50:01",
+        "existing_remaining_risk_USD": 9.856369982547992,
+        "new_initial_risk_USD": 5.04,
+        "equity_USD": 1034.3948707410505
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.24 08:45:00",
+        "existing_remaining_risk_USD": 4.890935930006399,
+        "new_initial_risk_USD": 4.56,
+        "equity_USD": 1051.1866061380088
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.24 09:00:00",
+        "existing_remaining_risk_USD": 4.56,
+        "new_initial_risk_USD": 3.75,
+        "equity_USD": 1056.2685058807895
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.28 08:50:00",
+        "existing_remaining_risk_USD": 4.84,
+        "new_initial_risk_USD": 4.86,
+        "equity_USD": 1049.3899999999949
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.29 08:35:00",
+        "existing_remaining_risk_USD": 4.95,
+        "new_initial_risk_USD": 4.26,
+        "equity_USD": 1057.8999999999996
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.10.06 09:05:00",
+        "existing_remaining_risk_USD": 4.75,
+        "new_initial_risk_USD": 4.05,
+        "equity_USD": 1020.4799999999976
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.10.07 09:25:00",
+        "existing_remaining_risk_USD": 4.74,
+        "new_initial_risk_USD": 4.68,
+        "equity_USD": 1013.3199999999978
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.10.08 08:45:00",
+        "existing_remaining_risk_USD": 4.823954125018177,
+        "new_initial_risk_USD": 4.68,
+        "equity_USD": 1016.3119435265256
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.10.09 09:05:00",
+        "existing_remaining_risk_USD": 4.915730337078652,
+        "new_initial_risk_USD": 4.88,
+        "equity_USD": 1017.523758771094
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.10.12 11:10:01",
+        "existing_remaining_risk_USD": 5.084253341080767,
+        "new_initial_risk_USD": 4.84,
+        "equity_USD": 1037.4926194292607
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.10.14 10:10:00",
+        "existing_remaining_risk_USD": 3.9844921037485848,
+        "new_initial_risk_USD": 4.68,
+        "equity_USD": 1051.3516155284824
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.10.15 10:20:00",
+        "existing_remaining_risk_USD": 4.52,
+        "new_initial_risk_USD": 3.88,
+        "equity_USD": 1053.409999999997
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.10.16 09:20:00",
+        "existing_remaining_risk_USD": 4.5,
+        "new_initial_risk_USD": 4.08,
+        "equity_USD": 1059.0899999999954
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.10.20 09:05:00",
+        "existing_remaining_risk_USD": 4.954092497456604,
+        "new_initial_risk_USD": 3.63,
+        "equity_USD": 1064.057529469015
+      }
+    ],
+    "1.0": [
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.07.29 09:25:00",
+        "existing_remaining_risk_USD": 9.71618198736471,
+        "new_initial_risk_USD": 4.9,
+        "equity_USD": 1012.3880717203605
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.07.31 09:10:00",
+        "existing_remaining_risk_USD": 9.355687909025306,
+        "new_initial_risk_USD": 4.4,
+        "equity_USD": 1036.428060896236
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.08.06 09:05:00",
+        "existing_remaining_risk_USD": 9.285985549499301,
+        "new_initial_risk_USD": 4.69,
+        "equity_USD": 1007.0329327230888
+      },
+      {
+        "symbol": "USDJPY",
+        "entry_time": "2026.08.17 09:50:00",
+        "existing_remaining_risk_USD": 9.51,
+        "new_initial_risk_USD": 4.4870666901284535,
+        "equity_USD": 1027.9926771059324
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.20 09:50:00",
+        "existing_remaining_risk_USD": 8.835354171918326,
+        "new_initial_risk_USD": 4.9,
+        "equity_USD": 1034.4539130325024
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.08.31 10:05:00",
+        "existing_remaining_risk_USD": 9.23868111234204,
+        "new_initial_risk_USD": 4.76,
+        "equity_USD": 1010.2568575969561
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.01 09:30:00",
+        "existing_remaining_risk_USD": 9.68467262239906,
+        "new_initial_risk_USD": 4.97,
+        "equity_USD": 1004.2901469181539
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.09 09:15:00",
+        "existing_remaining_risk_USD": 8.621732331689264,
+        "new_initial_risk_USD": 4.45,
+        "equity_USD": 1008.4541541476129
+      },
+      {
+        "symbol": "GBPUSD",
+        "entry_time": "2026.09.21 09:05:00",
+        "existing_remaining_risk_USD": 9.566837223524615,
+        "new_initial_risk_USD": 4.64,
+        "equity_USD": 1012.9540579138021
+      },
+      {
+        "symbol": "EURUSD",
+        "entry_time": "2026.09.23 08:50:01",
+        "existing_remaining_risk_USD": 9.856369982547992,
+        "new_initial_risk_USD": 5.04,
+        "equity_USD": 1034.3948707410505
+      }
+    ],
+    "1.5": [],
+    "2.0": []
+  },
+  "subsecond_exit_assumptions": [],
+  "limitations": [
+    "Native report entry/exit timestamps have second resolution; entry quote matched, exit first matching fill quote in reported second; documented fallbacks where no match exists.",
+    "Other positions are marked to their last recorded quote; a quote replay is not a simultaneous MT5 multi-symbol execution test.",
+    "Each standalone run sized from its own evolving $993 equity. A real shared account would produce different volumes, margin, daily baselines and possibly different admitted trades.",
+    "Cap counts evaluate the original timeline using entry SL loss and zero remaining entry loss after a recorded BE; they do not resimulate after rejecting a trade. Exact cap ordering can depend on concurrent request timing.",
+    "Actual stop losses can exceed initial SL risk through gaps, slippage and charges. Cap recommendation is a demo test constraint, not a guarantee."
+  ],
+  "analysis_scope": "FOREX_ONLY",
+  "scope_note": "The available saved-trade replay contains forex positions only; baseline crypto orders were zero. BTC absence is not part of the forex universe. The separate spread-off diagnostic is excluded."
+}

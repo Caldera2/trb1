@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/idou/index.html",
+  "retrieved_utc": "2026-11-18T10:32:26.603628+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/idou/index.html",
+  "content_type": "text/html",
+  "bytes": 8077,
+  "sha256": "f258e4e010cc54e72812dd774bf45ce719c975412e9f596aa603db497e96e073",
+  "snapshot": "jp_migration_index.body"
+}

@@ -1,0 +1,65 @@
+{
+  "only_changed_input": "InpSpreadFilter=false",
+  "all_other_75_inputs_unchanged": true,
+  "research_only": true,
+  "native_report_trades": 0,
+  "native_report_deals": 0,
+  "order_requests": 120,
+  "close_only_10044_rejections": 120,
+  "retcode_description_in_EA": "unknown retcode 10044",
+  "native_Trades_message": "Only position closing is allowed",
+  "attempt_indices": {
+    "1": 120
+  },
+  "max_requests_per_signal_bar": 1,
+  "days_with_multiple_requests": 32,
+  "max_requests_per_day": 7,
+  "accepted_log_lines": 0,
+  "ambiguous_log_lines": 0,
+  "filter_blocks": {
+    "closed higher-timeframe EMA": 83,
+    "session weekday": 32,
+    "SL/TP violates broker stops/freeze distance; order skipped": 1
+  },
+  "SL_TP_safety_skip_lines": [
+    "2026.08.12 09:25:03   ORB [ETHUSD / 26021105] BLOCK SL/TP violates broker stops/freeze distance; order skipped"
+  ],
+  "same_session_first_two_requests": [
+    "2026.07.23 08:35:07",
+    "2026.07.23 09:50:07"
+  ],
+  "tester_allowed_entries": false,
+  "explicit_SYMBOL_TRADE_MODE_preflight_in_EA": false,
+  "transient_retry_cap_static": {
+    "additional_retries": 2,
+    "maximum_total_attempts_per_signal": 3,
+    "generic_transient_exhaustion_observed": false
+  },
+  "definite_rejection_slot_consumption": "No in the observed normal path; repeated requests in one session with InpMaxTrades=1 confirm the slot remained available. Source rolls the persisted reservation back after definite rejection.",
+  "uncertain_outcomes_static": "TIMEOUT, PLACED or CONNECTION reserve/disable the session conservatively; not exercised.",
+  "baseline": {
+    "BTCUSD": {
+      "EMA": 0,
+      "spread": 0,
+      "minimum_lot": 0,
+      "weekday": 0,
+      "other_filter": 0
+    },
+    "ETHUSD": {
+      "EMA": 0,
+      "spread": 204,
+      "minimum_lot": 0,
+      "weekday": 32,
+      "other_filter": 0
+    },
+    "SOLUSD": {
+      "EMA": 0,
+      "spread": 167,
+      "minimum_lot": 0,
+      "weekday": 30,
+      "other_filter": 0
+    }
+  },
+  "baseline_BTC_counts_are_unavailable": true,
+  "source_changes": false
+}

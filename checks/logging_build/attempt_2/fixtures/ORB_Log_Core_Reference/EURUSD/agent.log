@@ -1,0 +1,188 @@
+CS	0	13:32:52.842	127.0.0.1	login (build 6230)
+CS	0	13:32:52.854	Tester	account info found with currency USD
+CS	0	13:32:52.861	Network	1478 bytes of tester parameters loaded
+CS	0	13:32:52.861	Network	43716 bytes of input parameters loaded
+CS	0	13:32:52.863	Tester	expert file added: Experts\ORB_Log_Core_Reference.ex5. 117942 bytes loaded
+CS	0	13:32:52.879	Tester	initial deposit 993.00 USD, leverage 1:1000
+CS	0	13:32:52.879	Tester	successfully initialized
+CS	0	13:32:52.879	Network	115 Kb of total initialization data received
+CS	0	13:32:52.879	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	13:32:52.891	Symbols	EURUSD: symbol to be synchronized
+CS	0	13:32:52.892	Symbols	EURUSD: symbol synchronized already, 18 bytes received
+CS	0	13:32:52.897	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+CS	0	13:32:52.897	History	EURUSD: history synchronized from 2024.01.02 to 2026.10.21
+CS	0	13:32:52.898	Ticks	EURUSD: ticks synchronization started
+CS	0	13:32:52.899	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	13:32:52.899	Ticks	EURUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+CS	0	13:32:53.000	History	EURUSD,M5: history cache allocated for 132942 bars and contains 132736 bars from 2025.01.02 00:00 to 2026.10.13 23:55
+CS	0	13:32:53.000	History	EURUSD,M5: history begins from 2025.01.02 00:00
+CS	0	13:32:53.027	Tester	EURUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	13:32:53.027	Tester	EURUSD,M5: testing of Experts\ORB_Log_Core_Reference.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00 started with inputs:
+CS	0	13:32:53.027	Tester	  01 Identity and signal=
+CS	0	13:32:53.027	Tester	  InpMagic=26021101
+CS	0	13:32:53.027	Tester	  InpSignalTF=5
+CS	0	13:32:53.027	Tester	  InpTouchEntry=false
+CS	0	13:32:53.027	Tester	  InpRangeMinutes=30
+CS	0	13:32:53.027	Tester	  InpMaxTrades=1
+CS	0	13:32:53.027	Tester	  InpBufferMode=0
+CS	0	13:32:53.027	Tester	  InpBufferPoints=10
+CS	0	13:32:53.027	Tester	  InpATRPeriod=14
+CS	0	13:32:53.027	Tester	  InpBufferATR=0.10
+CS	0	13:32:53.027	Tester	  02 Broker clock (explicit in live AND tester)=
+CS	0	13:32:53.027	Tester	  InpBrokerUTCMinutes=120
+CS	0	13:32:53.027	Tester	  InpBrokerDST=1
+CS	0	13:32:53.027	Tester	  03 Session A=
+CS	0	13:32:53.027	Tester	  InpSessionA=true
+CS	0	13:32:53.027	Tester	  InpZoneA=0
+CS	0	13:32:53.027	Tester	  InpStartA=08:00
+CS	0	13:32:53.027	Tester	  InpEndA=17:00
+CS	0	13:32:53.027	Tester	  InpCutoffA=12:00
+CS	0	13:32:53.027	Tester	  04 Session B (optional)=
+CS	0	13:32:53.027	Tester	  InpSessionB=false
+CS	0	13:32:53.027	Tester	  InpZoneB=3
+CS	0	13:32:53.027	Tester	  InpStartB=09:30
+CS	0	13:32:53.027	Tester	  InpEndB=16:00
+CS	0	13:32:53.027	Tester	  InpCutoffB=12:00
+CS	0	13:32:53.027	Tester	  05 Stops, targets and management=
+CS	0	13:32:53.027	Tester	  InpStopMode=0
+CS	0	13:32:53.027	Tester	  InpStopATR=1.5
+CS	0	13:32:53.027	Tester	  InpTargetMode=0
+CS	0	13:32:53.027	Tester	  InpTargetR=2.0
+CS	0	13:32:53.027	Tester	  InpTargetRange=2.0
+CS	0	13:32:53.027	Tester	  InpBreakEven=true
+CS	0	13:32:53.027	Tester	  InpBreakEvenR=1.0
+CS	0	13:32:53.027	Tester	  InpPartial=false
+CS	0	13:32:53.027	Tester	  InpPartialR=1.0
+CS	0	13:32:53.027	Tester	  InpPartialPercent=50.0
+CS	0	13:32:53.027	Tester	  InpTrailing=0
+CS	0	13:32:53.027	Tester	  InpTrailATR=1.0
+CS	0	13:32:53.027	Tester	  InpTrailRange=0.5
+CS	0	13:32:53.027	Tester	  InpHardExit=true
+CS	0	13:32:53.027	Tester	  InpExitTime=
+CS	0	13:32:53.027	Tester	  06 Risk and execution=
+CS	0	13:32:53.027	Tester	  InpSizing=0
+CS	0	13:32:53.027	Tester	  InpRiskPercent=0.5
+CS	0	13:32:53.027	Tester	  InpFixedLots=0.01
+CS	0	13:32:53.027	Tester	  InpMaxDailyLoss=2.0
+CS	0	13:32:53.027	Tester	  InpMaxConsecutiveLosses=3
+CS	0	13:32:53.027	Tester	  InpDeviationPoints=20
+CS	0	13:32:53.027	Tester	  InpRetries=2
+CS	0	13:32:53.027	Tester	  InpRetryDelayMs=200
+CS	0	13:32:53.027	Tester	  07 Trend, range and volatility filters=
+CS	0	13:32:53.027	Tester	  InpEMAFilter=true
+CS	0	13:32:53.027	Tester	  InpTrendTF=16385
+CS	0	13:32:53.027	Tester	  InpEMAPeriod=200
+CS	0	13:32:53.027	Tester	  InpVWAPFilter=false
+CS	0	13:32:53.027	Tester	  InpRangeFilter=false
+CS	0	13:32:53.027	Tester	  InpRangeMinATR=0.05
+CS	0	13:32:53.027	Tester	  InpRangeMaxATR=0.80
+CS	0	13:32:53.027	Tester	  InpVolatilityFilter=false
+CS	0	13:32:53.027	Tester	  InpVolatilityDays=60
+CS	0	13:32:53.027	Tester	  InpVolatilityLow=10
+CS	0	13:32:53.027	Tester	  InpVolatilityHigh=90
+CS	0	13:32:53.027	Tester	  08 Spread, news, weekday and gap filters=
+CS	0	13:32:53.027	Tester	  InpSpreadFilter=true
+CS	0	13:32:53.027	Tester	  InpMaxSpreadPoints=40
+CS	0	13:32:53.027	Tester	  InpNewsFilter=false
+CS	0	13:32:53.027	Tester	  InpNewsBeforeMinutes=30
+CS	0	13:32:53.027	Tester	  InpNewsAfterMinutes=30
+CS	0	13:32:53.027	Tester	  InpNewsCurrencies=
+CS	0	13:32:53.027	Tester	  InpManualBlackouts=
+CS	0	13:32:53.027	Tester	  InpWeekdayFilter=true
+CS	0	13:32:53.027	Tester	  InpMonday=true
+CS	0	13:32:53.027	Tester	  InpTuesday=true
+CS	0	13:32:53.027	Tester	  InpWednesday=true
+CS	0	13:32:53.027	Tester	  InpThursday=true
+CS	0	13:32:53.027	Tester	  InpFriday=true
+CS	0	13:32:53.027	Tester	  InpSaturday=false
+CS	0	13:32:53.027	Tester	  InpSunday=false
+CS	0	13:32:53.027	Tester	  InpGapFilter=false
+CS	0	13:32:53.027	Tester	  InpGapMaxATR=0.50
+CS	0	13:32:53.027	Tester	  09 Display and diagnostics=
+CS	0	13:32:53.027	Tester	  InpVerbosity=2
+CS	0	13:32:53.027	Tester	  InpPanel=true
+CS	0	13:32:53.027	Tester	  InpPush=false
+CS	0	13:32:53.027	Tester	  InpAlerts=false
+CS	0	13:32:53.103	History	EURUSD,Daily: history cache allocated for 463 bars and contains 462 bars from 2025.01.02 00:00 to 2026.10.13 00:00
+CS	0	13:32:53.103	History	EURUSD,Daily: history begins from 2025.01.02 00:00
+CS	0	13:32:53.179	History	EURUSD,H1: history cache allocated for 11097 bars and contains 11080 bars from 2025.01.02 00:00 to 2026.10.13 23:00
+CS	0	13:32:53.179	History	EURUSD,H1: history begins from 2025.01.02 00:00
+CS	0	13:32:53.179	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 00:00:00   ORB [EURUSD / 26021101] Broker day 20261014 equity baseline 993.00
+CS	0	13:32:53.181	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 00:00:00   ORB [EURUSD / 26021101] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	13:32:53.181	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 00:00:00   ORB [EURUSD / 26021101] News filter disabled by input
+CS	0	13:32:53.207	Ticks	EURUSD : real ticks begin from 2026.07.22 00:00:00
+CS	0	13:32:53.325	History	EURUSD,M1: history cache allocated for 661170 bars and contains 660141 bars from 2025.01.02 00:00 to 2026.10.13 23:59
+CS	0	13:32:53.334	History	EURUSD,M1: 528 bars from 2026.10.14 00:00 to 2026.10.14 09:00 added
+CS	0	13:32:53.334	History	EURUSD,M1: history begins from 2025.01.02 00:00
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   ORB [EURUSD / 26021101] ORB|0|20261014 range high=1.12085 low=1.12049 server [2026.10.14 08:00,2026.10.14 08:30)
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L4 invalid point: expected init rejection with no request
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   ORB [EURUSD / 26021101] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   ORB [EURUSD / 26021101] News filter disabled by input
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L4 invalid point: normal source init still succeeds
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L4 filling unsupported: expected init rejection with no request
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   ORB [EURUSD / 26021101] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   ORB [EURUSD / 26021101] News filter disabled by input
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L4 filling unsupported: normal source init still succeeds
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L4 indicator handle: expected init rejection with no request
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   ORB [EURUSD / 26021101] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   ORB [EURUSD / 26021101] News filter disabled by input
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L4 indicator handle: normal source init still succeeds
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L1 missing bars: no order request or exposure change
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L1 missing bars requests_before=0 requests_after=0 positions=0 orders=0
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L1 missing current bar: no order request or exposure change
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L1 missing current bar requests_before=0 requests_after=0 positions=0 orders=0
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L2 halt: no order request
+CS	0	13:32:53.338	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L2 history: no order request
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   market buy 0.01 EURUSD sl: 1.10049 tp: 1.14057 (1.12049 / 1.12057)
+CS	0	13:32:53.339	Trades	2026.10.14 09:00:01   deal #2 buy 0.01 EURUSD at 1.12057 done (based on order #2)
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   deal performed [#2 buy 0.01 EURUSD at 1.12057]
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   order performed buy 0.01 at 1.12057 [#2 buy 0.01 EURUSD at 1.12057]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   CTrade::FixtureOrderSend: market buy 0.01 EURUSD sl: 1.10049 tp: 1.14057 [done at 1.12057]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS LOG_FIXTURE_OTHER: explicit protected tester fixture, request counter positive control
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L2 other magic position: no order request or exposure change
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 other magic position requests_before=1 requests_after=1 positions=1 orders=0
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L2 forced position restore failure: no order request or exposure change
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 forced position restore failure requests_before=1 requests_after=1 positions=1 orders=0
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   market sell 0.01 EURUSD, close #2 (1.12049 / 1.12057)
+CS	0	13:32:53.339	Trades	2026.10.14 09:00:01   deal #3 sell 0.01 EURUSD at 1.12049 done (based on order #3)
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   deal performed [#3 sell 0.01 EURUSD at 1.12049]
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   order performed sell 0.01 at 1.12049 [#3 sell 0.01 EURUSD at 1.12049]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   CTrade::FixtureOrderSend: market sell 0.01 position #2 EURUSD [done at 1.12049]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS explicit tester fixture cleanup close
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   market buy 0.01 EURUSD sl: 1.10049 tp: 1.14057 (1.12049 / 1.12057)
+CS	0	13:32:53.339	Trades	2026.10.14 09:00:01   deal #4 buy 0.01 EURUSD at 1.12057 done (based on order #4)
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   deal performed [#4 buy 0.01 EURUSD at 1.12057]
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   order performed buy 0.01 at 1.12057 [#4 buy 0.01 EURUSD at 1.12057]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   CTrade::FixtureOrderSend: market buy 0.01 EURUSD sl: 1.10049 tp: 1.14057 [done at 1.12057]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS LOG_FIXTURE_OWN: explicit protected tester fixture, request counter positive control
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L2 own magic position: no order request or exposure change
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 own magic position requests_before=3 requests_after=3 positions=1 orders=0
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L3 invalid stop: no order request
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   market sell 0.01 EURUSD, close #4 (1.12049 / 1.12057)
+CS	0	13:32:53.339	Trades	2026.10.14 09:00:01   deal #5 sell 0.01 EURUSD at 1.12049 done (based on order #5)
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   deal performed [#5 sell 0.01 EURUSD at 1.12049]
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   order performed sell 0.01 at 1.12049 [#5 sell 0.01 EURUSD at 1.12049]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   CTrade::FixtureOrderSend: market sell 0.01 position #4 EURUSD [done at 1.12049]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS explicit tester fixture cleanup close
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   market buy 0.01 EURUSD sl: 1.10049 tp: 1.14057 (1.12049 / 1.12057)
+CS	0	13:32:53.339	Trades	2026.10.14 09:00:01   deal #6 buy 0.01 EURUSD at 1.12057 done (based on order #6)
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   deal performed [#6 buy 0.01 EURUSD at 1.12057]
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   order performed buy 0.01 at 1.12057 [#6 buy 0.01 EURUSD at 1.12057]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   CTrade::FixtureOrderSend: market buy 0.01 EURUSD sl: 1.10049 tp: 1.14057 [done at 1.12057]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS LOG_FIXTURE_QUOTE: explicit protected tester fixture, request counter positive control
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS L3 missing quote: no order request
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   market sell 0.01 EURUSD, close #6 (1.12049 / 1.12057)
+CS	0	13:32:53.339	Trades	2026.10.14 09:00:01   deal #7 sell 0.01 EURUSD at 1.12049 done (based on order #7)
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   deal performed [#7 sell 0.01 EURUSD at 1.12049]
+CS	0	13:32:53.339	Trade	2026.10.14 09:00:01   order performed sell 0.01 at 1.12049 [#7 sell 0.01 EURUSD at 1.12049]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   CTrade::FixtureOrderSend: market sell 0.01 position #6 EURUSD [done at 1.12049]
+CS	0	13:32:53.339	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 09:00:01   LOG_FIXTURE_PASS explicit tester fixture cleanup close
+CS	0	13:32:53.343	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 12:05:00   LOG_FIXTURE_PASS L2 deadline: no order request
+CS	0	13:32:53.359	Tester	final balance 992.76 USD
+CS	0	13:32:53.359	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 23:59:58   LOG_FIXTURE_PASS all fixture exposure cleaned up
+CS	0	13:32:53.359	ORB_Log_Core_Reference (EURUSD,M5)	2026.10.14 23:59:58   LOG_FIXTURE_RESULT checks=23 failures=0 requests=6
+CS	0	13:32:53.373	Tester	EURUSD,M5: 116031 ticks, 288 bars generated. Environment synchronized in 0:00:00.039. Test passed in 0:00:00.491 (including ticks preprocessing 0:00:00.031).
+CS	0	13:32:53.373	Tester	EURUSD,M5: total time from login to stop testing 0:00:00.530 (including 0:00:00.039 for history data synchronization)
+CS	0	13:32:53.373	Tester	98 Mb memory used including 47 Mb of history data, 64 Mb of tick data
+CS	0	13:32:53.373	Tester	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261022.log" written
+CS	0	13:32:53.374	Tester	test Experts\ORB_Log_Core_Reference.ex5 on EURUSD,M5 thread finished

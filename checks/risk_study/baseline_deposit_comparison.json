@@ -1,0 +1,41 @@
+[
+  {
+    "symbol": "EURUSD",
+    "old_deposit": "993.00",
+    "new_deposit": "1 000.00",
+    "old_net": "50.15",
+    "new_net": "49.56",
+    "deal_identity_sets_equal": true,
+    "changed_fields": [
+      "Profit",
+      "Volume"
+    ],
+    "difference_rows": 5
+  },
+  {
+    "symbol": "GBPUSD",
+    "old_deposit": "993.00",
+    "new_deposit": "1 000.00",
+    "old_net": "-27.16",
+    "new_net": "-26.73",
+    "deal_identity_sets_equal": true,
+    "changed_fields": [
+      "Profit",
+      "Volume"
+    ],
+    "difference_rows": 8
+  },
+  {
+    "symbol": "USDJPY",
+    "old_deposit": "993.00",
+    "new_deposit": "1 000.00",
+    "old_net": "61.24",
+    "new_net": "60.52",
+    "deal_identity_sets_equal": true,
+    "changed_fields": [
+      "Profit",
+      "Volume"
+    ],
+    "difference_rows": 3
+  }
+]

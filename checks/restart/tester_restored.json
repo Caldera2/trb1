@@ -1,0 +1,20 @@
+{
+  "verified_UTC": "2026-10-22T10:59:53.080852+00:00",
+  "method": "Native UI settings restored from the actual validated production preset",
+  "expert": "ORB_EA.ex5",
+  "symbol": "EURUSD",
+  "timeframe": "M5",
+  "model": "Every tick based on real ticks",
+  "deposit_USD": 993,
+  "from_date": "2026-07-22",
+  "to_date_exclusive": "2026-10-21",
+  "InpSizing": 0,
+  "InpRiskPercent": 0.5,
+  "InpVerbosity": 2,
+  "InpMagic": 26021101,
+  "tester_button": "Start",
+  "preset": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\restore\\EURUSD\\basket_EURUSD.set",
+  "test_started": false,
+  "terminal_restarted": false,
+  "demo_chart_activated": false
+}

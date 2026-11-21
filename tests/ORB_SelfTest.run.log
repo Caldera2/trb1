@@ -1,0 +1,39 @@
+PASS: HH:MM parse
+PASS: reject hour 24
+PASS: reject ambiguous time format
+PASS: reject nonnumeric time
+PASS: EU before spring transition
+PASS: EU spring transition
+PASS: EU autumn transition
+PASS: US before spring transition
+PASS: US spring transition
+PASS: US autumn transition
+PASS: US/EU spring mismatch week
+PASS: NY summer -> broker summer
+PASS: US/EU autumn mismatch week
+PASS: NY winter -> broker winter
+PASS: reject nonexistent NY hour
+PASS: reject repeated NY hour
+PASS: reject nonexistent London hour
+PASS: reject repeated London hour
+PASS: overnight session date
+PASS: cutoff must follow range
+PASS: reject session spanning DST jump
+PASS: percentiles and boundaries
+PASS: fresh close above buffered range
+PASS: equality is not breakout
+PASS: intrabar touch ignored
+PASS: no repeated same-side signal
+PASS: fresh short close
+PASS: stale signal rejected
+PASS: gapped confirmation rejected
+PASS: range candle cannot confirm itself
+PASS: cutoff is exclusive
+PASS: custom fixture creation
+PASS: custom fixture selection
+PASS: install synthetic M1 fixture
+PASS: range exact endpoints; next candle excluded
+PASS: delete one opening minute
+PASS: missing opening minute blocks range
+PASS: holiday/no history blocks range
+ORB_SELFTEST_RESULT checks=38 failures=0

@@ -1,0 +1,14 @@
+{
+  "PID": 13080,
+  "running": false,
+  "started_UTC": "2026-10-27T04:19:21.566748+00:00",
+  "deadline_UTC": "2026-10-27T15:05:00+00:00",
+  "deadline_Lagos": "2026-10-27 16:05",
+  "read_only_MT5": true,
+  "automatic_protective_actions": false,
+  "no_scheduled_task_or_startup_entry": true,
+  "detected_not_running_UTC": "2026-10-27T18:28:11.219911+00:00",
+  "stopped_time": "UNKNOWN: finalizer did not run",
+  "automatic_1605_report_written": false,
+  "closure_note": "Recorder process absent at readback; late read-only daily review will be performed separately"
+}

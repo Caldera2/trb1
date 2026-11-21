@@ -1,0 +1,12 @@
+{
+  "terminal64.exe": {
+    "path": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+    "file_version": "5.0.0.6230",
+    "sha256": "800efc58e49079d8969aa8aed24e89eb53f3ee95a4e551373759d45d12d69fd2"
+  },
+  "MetaEditor64.exe": {
+    "path": "C:\\Program Files\\MetaTrader 5\\MetaEditor64.exe",
+    "file_version": "5.0.0.6230",
+    "sha256": "cf2750bde55d98a1f3b4e56bcdd4f59300d0cff5caa6760985f7ef2c2cc12229"
+  }
+}

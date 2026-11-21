@@ -1,0 +1,14 @@
+{
+  "started_UTC": "2026-11-12T22:08:54.392726+00:00",
+  "pid": 21752,
+  "command": [
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+    "/portable",
+    "/skipupdate",
+    "/config:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\ablation\\step2_entry_cap\\EURUSD\\tester.ini"
+  ],
+  "live_terminal_pids_before": [
+    26592
+  ],
+  "tester_only": true
+}

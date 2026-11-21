@@ -1,0 +1,13 @@
+2026.07.23 08:35:07   ORB [ETHUSD / 26021105] PASS session weekday
+2026.07.23 08:35:07   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+2026.07.23 08:35:07   ORB [ETHUSD / 26021105] ORB|0|20260723 confirmed close crossing LONG
+2026.07.23 08:35:07   failed market buy 0.38 ETHUSD sl: 1917.98 tp: 1956.08 [Only position closing is allowed]
+2026.07.23 08:35:07   CTrade::OrderSend: market buy 0.38 ETHUSD sl: 1917.98 tp: 1956.08 [unknown retcode 10044]
+2026.07.23 08:35:07   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+2026.07.23 09:50:07   ORB [ETHUSD / 26021105] PASS session weekday
+2026.07.23 09:50:07   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+2026.07.23 09:50:07   ORB [ETHUSD / 26021105] ORB|0|20260723 confirmed close crossing LONG
+2026.07.23 09:50:07   failed market buy 0.38 ETHUSD sl: 1917.98 tp: 1955.60 [Only position closing is allowed]
+2026.07.23 09:50:07   CTrade::OrderSend: market buy 0.38 ETHUSD sl: 1917.98 tp: 1955.60 [unknown retcode 10044]
+2026.07.23 09:50:07   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+2026.07.23 10:15:10   ORB [ETHUSD / 26021105] PASS session weekday

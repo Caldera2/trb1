@@ -1,0 +1,53 @@
+{
+  "EURUSD": {
+    "chart": "EURUSD,M5",
+    "magic": "26021201",
+    "input_count": 76,
+    "preset_match": true,
+    "ema_filter": "true",
+    "risk_percent": "0.5",
+    "daily_limit": "2.0",
+    "entry_cap": "1",
+    "streak_halt": "3",
+    "signal_tf": "5",
+    "start_server": "08:00",
+    "broker_offset": "120",
+    "broker_dst": "1",
+    "verbosity": "2",
+    "chart_algo_permission": true
+  },
+  "GBPUSD": {
+    "chart": "GBPUSD,M5",
+    "magic": "26021202",
+    "input_count": 76,
+    "preset_match": true,
+    "ema_filter": "true",
+    "risk_percent": "0.5",
+    "daily_limit": "2.0",
+    "entry_cap": "1",
+    "streak_halt": "3",
+    "signal_tf": "5",
+    "start_server": "08:00",
+    "broker_offset": "120",
+    "broker_dst": "1",
+    "verbosity": "2",
+    "chart_algo_permission": true
+  },
+  "USDJPY": {
+    "chart": "USDJPY,M5",
+    "magic": "26021203",
+    "input_count": 76,
+    "preset_match": true,
+    "ema_filter": "true",
+    "risk_percent": "0.5",
+    "daily_limit": "2.0",
+    "entry_cap": "1",
+    "streak_halt": "3",
+    "signal_tf": "5",
+    "start_server": "08:00",
+    "broker_offset": "120",
+    "broker_dst": "1",
+    "verbosity": "2",
+    "chart_algo_permission": true
+  }
+}

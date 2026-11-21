@@ -1,0 +1,4 @@
+date,symbol,magic,session,position_id,side,signal_price,intended_entry_quote,entry_time,entry,SL,TP,lots,intended_risk_USD,native_loss_at_SL_USD,exit_time,exit_price,exit_reason,entry_slippage,exit_slippage,net_profit_USD,BE_count,skip_reasons,evidence_status,evidence_ref
+2026-10-28,EURUSD,26021201,0,1386152028,SELL,,1.1115,2026-10-28 08:40:16,1.1115,1.11204,1.11042,0.09,5.0139,4.86,2026-10-28 09:38:28,1.11204,SL,-0.0,-0.0,-4.86,0,,READ_ONLY_RECONCILIATION_WITH_REVIEW_LIMITS,trade_mechanics.json; raw/
+2026-10-28,GBPUSD,26021202,0,1386131429,SELL,,1.32845,2026-10-28 08:35:09,1.3284,1.3292,1.32695,0.06,5.0112,4.5,2026-10-28 10:19:55,1.32925,SL,4.999999999988347e-05,5.0000000000105516e-05,-5.1,0,,READ_ONLY_RECONCILIATION_WITH_REVIEW_LIMITS,trade_mechanics.json; raw/
+2026-10-28,USDJPY,26021203,0,,NONE,,,,,,,,,,,,,,,,,,AS_OF_EXPORT_NO_ENTRY,review_final.json or review_latest.json

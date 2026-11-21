@@ -1,0 +1,58 @@
+{
+  "profile_name": "ORB_Forward_Frozen_20261025",
+  "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\ORB_Forward_Frozen_20261025",
+  "chart_count": 31,
+  "expert_count": 4,
+  "attachments": [
+    {
+      "file": "chart28.chr",
+      "chart_id": "82284240355065",
+      "symbol": "EURUSD",
+      "period": 5,
+      "expert": "ORB_EA",
+      "expertmode": "1",
+      "magic": "26021201",
+      "input_count": 76,
+      "all_inputs_match_approved": true,
+      "sha256": "2e4eef2042c3c5e25b715c8cf96b2d209e049597bb9c7da129cc0b4d8613560d"
+    },
+    {
+      "file": "chart29.chr",
+      "chart_id": "82284247989037",
+      "symbol": "GBPUSD",
+      "period": 5,
+      "expert": "ORB_EA",
+      "expertmode": "1",
+      "magic": "26021202",
+      "input_count": 76,
+      "all_inputs_match_approved": true,
+      "sha256": "40ffdd5cb4c51774f28315037707ef961bd76932afdb066570e7eda8014c4834"
+    },
+    {
+      "file": "chart30.chr",
+      "chart_id": "82284254418140",
+      "symbol": "USDJPY",
+      "period": 5,
+      "expert": "ORB_EA",
+      "expertmode": "1",
+      "magic": "26021203",
+      "input_count": 76,
+      "all_inputs_match_approved": true,
+      "sha256": "080470d429dbc2994ca58a2bf098360f7dac139280c85968f38beaca4dbe2434"
+    },
+    {
+      "file": "chart31.chr",
+      "chart_id": "82368160752674",
+      "symbol": "USDCAD",
+      "period": 5,
+      "expert": "Equity_Logger",
+      "expertmode": "1",
+      "magic": null,
+      "input_count": 0,
+      "all_inputs_match_approved": true,
+      "sha256": "1379705d8069388305cc5b55ef2fb43490979de9bbec9c7c42d9c36afde0a147"
+    }
+  ],
+  "actual_terminal_restart_test": "NOT EXERCISED",
+  "observed_UTC": "2026-10-25T01:48:35.993029+00:00"
+}

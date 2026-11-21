@@ -1,0 +1,23 @@
+CO	0	18:22:23.198	Tester	"ORB_EA.ex5" X64
+ED	0	18:22:23.242	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+OR	0	18:22:23.243	Tester	XAUUSD: preliminary downloading of history ticks started, it may take quite a long time
+DO	0	18:22:23.243	Tester	XAUUSD: preliminary downloading of history ticks completed
+EG	0	18:22:23.243	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+LP	0	18:22:23.243	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+IE	0	18:22:23.243	Tester	XAUUSD: preliminary downloading of history ticks started, it may take quite a long time
+NK	0	18:22:23.243	Tester	XAUUSD: preliminary downloading of history ticks completed
+OR	0	18:22:23.243	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+QN	0	18:22:23.243	Core 1	non-visual agent started on 127.0.0.1:3000 to be stopped now
+LH	0	18:22:23.243	Core 1	connecting to 127.0.0.1:3000
+CM	0	18:22:23.262	Core 1	connected
+IO	0	18:22:23.283	Core 1	authorized (agent build 6230)
+GD	0	18:22:23.364	Core 1	connection closed
+LQ	0	18:22:25.630	Core 1	visual agent to be started on 127.0.0.1:3000
+GF	0	18:22:25.638	Core 1	agent process started on 127.0.0.1:3000
+JQ	0	18:22:25.638	Core 1	connecting to 127.0.0.1:3000
+DF	0	18:22:35.880	Core 1	connected
+JF	0	18:22:35.942	Core 1	authorized (agent build 6230)
+QS	0	18:22:35.957	Tester	XAUUSD,M5 (Headway-Demo): visual testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00
+ML	0	18:22:37.376	Core 1	common synchronization completed
+LK	0	18:22:37.469	Core 1	XAUUSD: ticks synchronized already [43 bytes]
+ON	0	18:24:18.232	Core 1	connection closed

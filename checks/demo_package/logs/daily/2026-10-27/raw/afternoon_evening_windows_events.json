@@ -1,0 +1,32 @@
+[
+  {
+    "TimeLagos": "2026-10-27T18:54:17.7873679+01:00",
+    "Id": 507,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Resume from Hibernate."
+  },
+  {
+    "TimeLagos": "2026-10-27T18:54:17.7571204+01:00",
+    "Id": 506,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Sleep, Hibernate, or Shutdown."
+  },
+  {
+    "TimeLagos": "2026-10-27T14:06:09.9835564+01:00",
+    "Id": 42,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is entering sleep.\r\n\r\nSleep Reason: Application API"
+  },
+  {
+    "TimeLagos": "2026-10-27T14:06:07.6618293+01:00",
+    "Id": 1074,
+    "ProviderName": "User32",
+    "Message": "The process C:\\WINDOWS\\system32\\winlogon.exe (KALU) has initiated the power off of computer KALU on behalf of user NT AUTHORITY\\SYSTEM for the following reason: No title for this reason could be found\r\n Reason Code: 0x500ff\r\n Shutdown Type: power off\r\n Comment: "
+  },
+  {
+    "TimeLagos": "2026-10-27T14:05:58.7937427+01:00",
+    "Id": 1074,
+    "ProviderName": "User32",
+    "Message": "The process Explorer.EXE has initiated the power off of computer KALU on behalf of user KALU\\HP for the following reason: Other (Unplanned)\r\n Reason Code: 0x0\r\n Shutdown Type: power off\r\n Comment: "
+  }
+]

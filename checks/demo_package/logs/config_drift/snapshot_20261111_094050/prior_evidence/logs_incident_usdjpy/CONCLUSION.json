@@ -1,0 +1,46 @@
+{
+  "classification": "CONFIRMED",
+  "cause": "Runtime equity risk was 5%, not the historical 0.5% reference; executed volume equals logged final volume.",
+  "sizing_line": "DG\t0\t07:40:02.508\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] SIZING budget=48.79250000 final_volume=0.84000000 native_SL_loss=48.66000000 entry=158.895 SL=158.803 currency=USD",
+  "actual_volume": 0.84,
+  "actual_budget": "48.7925",
+  "historical_logged_native_loss": "48.66",
+  "realised_all_in_loss": "47.61",
+  "loss_to_budget_ratio": "0.9757647179382077163498488497",
+  "P5_threshold": "56.111375",
+  "P4_volume_and_planned_loss_arithmetic_pass": true,
+  "P5_arithmetic_pass": true,
+  "full_original_experiment_revalidated": false,
+  "installed_binary_unchanged_sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+  "entry_build": "v1.01 cd642bc3702fd62c1a7585736c19a7896aab8fed511c10b6bdc723509068f506",
+  "original_USDJPY_position_entry_deals": 1,
+  "USDJPY_today_entry_deals_at_0907": 1,
+  "USDJPY_today_entry_deals_at_0915": 2,
+  "later_USDJPY_position": 1452969472,
+  "snapshot": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\incident_usdjpy\\snapshot_20261111_090721",
+  "terminal_changes_by_review": false,
+  "AlgoTrading_disabled_by_review": false,
+  "final_readonly_capture_utc": "2026-11-11T08:15:12.741097+00:00",
+  "open_positions_at_final_capture": [
+    {
+      "ticket": 1452937759,
+      "symbol": "EURUSD",
+      "volume": 0.87,
+      "SL": 1.1153,
+      "TP": 1.11424
+    },
+    {
+      "ticket": 1452969472,
+      "symbol": "USDJPY",
+      "volume": 0.62,
+      "SL": 158.803,
+      "TP": 159.175
+    }
+  ],
+  "logging_recommendation": "Record that generic CLOSE prints original configured TP even for SL/EA closes; no build change.",
+  "limitations": [
+    "Successful request numeric retcodes are not retained in the available history/logs.",
+    "Exact subsecond account equity and exact pre-close EURUSD quote were not logged.",
+    "No terminal halt was applied because the explicit read-only scope prohibited it."
+  ]
+}

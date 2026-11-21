@@ -1,0 +1,17 @@
+{
+  "preset": "checks\\demo_package\\logs\\daily\\2026-10-26\\raw\\range_20261026_SERVER0800_clean.set",
+  "inputs": {
+    "InpSymbol": "EURUSD",
+    "InpDate": "1792972800",
+    "InpZone": "0",
+    "InpStart": "08:00",
+    "InpRangeMinutes": "30",
+    "InpBrokerUTCMinutes": "120",
+    "InpBrokerDST": "1"
+  },
+  "native_inputs_screenshot": "Earlier attempt only; visible fields cannot reveal the rejected CR line-ending character",
+  "separate_chart": true,
+  "existing_EA_inputs_unchanged": true,
+  "line_endings": "UTF-16 CRLF bytes; no extra CR",
+  "final_native_result": "../range_diagnostic_lines.txt: 12:07:02.765, date 20261026, complete 30 M1 bars, HIGH 1.12200 LOW 1.12137"
+}

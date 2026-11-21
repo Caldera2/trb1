@@ -1,0 +1,55 @@
+KN	0	20:31:12.837	Tester	Local network farm switched off
+KS	0	20:31:12.837	Tester	Cloud servers switched off
+DG	0	20:31:17.970	Tester	"ORB_Margin_Test.ex5" X64
+CP	0	20:31:18.268	Tester	EURUSD: history check started
+JG	0	20:31:18.484	Tester	EURUSD: history data begins from 2024.11.08 00:00
+NM	0	20:31:18.490	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+IL	0	20:31:18.490	Tester	EURUSD: preliminary downloading of history ticks completed
+GJ	0	20:31:18.490	Tester	EURUSD: ticks data begins from 2026.07.01 00:00
+DS	0	20:31:18.499	Tester	EURUSD: history data begins from 2024.11.08 00:00
+LP	0	20:31:18.500	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+GH	0	20:31:18.500	Tester	EURUSD: preliminary downloading of history ticks completed
+EE	0	20:31:18.500	Tester	EURUSD: ticks data begins from 2026.07.01 00:00
+FN	0	20:31:18.520	Core 1	agent process started on 127.0.0.1:3000
+CI	0	20:31:18.520	Core 1	connecting to 127.0.0.1:3000
+HN	0	20:31:20.070	Core 1	connected
+OO	0	20:31:20.106	Core 1	authorized (agent build 6230)
+PF	0	20:31:20.116	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_Margin_Test.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00
+RD	0	20:31:20.143	Core 1	common synchronization completed
+FP	0	20:31:22.193	Core 1	EURUSD: ticks synchronization started
+OH	0	20:31:39.307	Core 1	EURUSD: ticks downloading completed
+IP	0	20:31:39.308	Core 1	EURUSD: ticks synchronized already [43 bytes]
+DH	0	20:31:39.308	Core 1	MetaTester 5 started on 127.0.0.1:3000
+PR	0	20:31:39.308	Core 1	cloud network mode is off
+QD	0	20:31:39.308	Core 1	initialization finished
+NQ	0	20:31:39.308	Core 1	login (build 6230)
+NK	0	20:31:39.308	Core 1	22188 bytes of account info loaded
+EO	0	20:31:39.308	Core 1	1478 bytes of tester parameters loaded
+FK	0	20:31:39.308	Core 1	196 bytes of input parameters loaded
+NM	0	20:31:39.308	Core 1	1585 bytes of symbols list loaded (301 symbols)
+RG	0	20:31:39.308	Core 1	expert file added: Experts\ORB_Margin_Test.ex5. 9985 bytes loaded
+JO	0	20:31:39.308	Core 1	5860 Mb available, 72 blocks set for ticks generating
+IJ	0	20:31:39.308	Core 1	initial deposit 1000.00 USD, leverage 1:1000
+NG	0	20:31:39.308	Core 1	successfully initialized
+NI	0	20:31:39.308	Core 1	13 Kb of total initialization data received
+KL	0	20:31:39.308	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+QQ	0	20:31:39.308	Core 1	EURUSD: symbol to be synchronized
+JE	0	20:31:39.308	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+HN	0	20:31:39.308	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+DI	0	20:31:39.308	Core 1	EURUSD: history synchronized from 2025.01.02 to 2026.10.21
+PD	0	20:31:39.308	Core 1	EURUSD: ticks synchronization started
+OS	0	20:31:39.827	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:19.125
+JG	0	20:31:39.827	Core 1	EURUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+KK	0	20:31:39.827	Core 1	EURUSD,M5: history cache allocated for 132942 bars and contains 132736 bars from 2025.01.02 00:00 to 2026.10.13 23:55
+EH	0	20:31:39.827	Core 1	EURUSD,M5: history begins from 2025.01.02 00:00
+CR	0	20:31:39.827	Core 1	EURUSD,M5 (Headway-Demo): generating based on real ticks
+EG	0	20:31:39.827	Core 1	EURUSD,M5: testing of Experts\ORB_Margin_Test.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00 started
+RF	0	20:31:39.827	Core 1	2026.10.14 00:00:00   ORB_MARGIN_TEST_RESULT checks=22 failures=0
+GK	0	20:31:39.827	Core 1	EURUSD : real ticks begin from 2026.07.22 00:00:00
+RL	0	20:31:39.827	Core 1	final balance 1000.00 USD
+HG	0	20:31:39.827	Core 1	EURUSD,M5: 116031 ticks, 288 bars generated. Environment synchronized in 0:00:19.182. Test passed in 0:00:00.548 (including ticks preprocessing 0:00:00.078).
+HR	0	20:31:39.827	Core 1	EURUSD,M5: total time from login to stop testing 0:00:19.730 (including 0:00:19.182 for history data synchronization)
+PR	0	20:31:39.827	Core 1	65 Mb memory used including 7 Mb of history data, 64 Mb of tick data
+JK	0	20:31:39.827	Core 1	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261112.log" written
+QP	0	20:31:39.991	Tester	automatic testing finished
+HH	0	20:31:39.992	Core 1	connection closed

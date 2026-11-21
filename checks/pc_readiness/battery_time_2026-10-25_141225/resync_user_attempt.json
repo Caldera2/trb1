@@ -1,0 +1,6 @@
+{
+  "Command": "w32tm /resync",
+  "ExitCode": -2147024891,
+  "Output": "Sending resync command to local computer\r\nThe following error occurred: Access is denied. (0x80070005)\r\n",
+  "ObservedAt": "2026-10-25T14:13:19.7234986+01:00"
+}

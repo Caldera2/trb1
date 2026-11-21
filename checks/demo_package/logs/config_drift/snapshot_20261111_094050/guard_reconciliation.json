@@ -1,0 +1,123 @@
+{
+  "triggers": [
+    {
+      "time_lagos": "2026-11-10 07:46:52.113",
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "equity": 971.4,
+      "baseline": 992.28,
+      "threshold_printed": 972.43,
+      "threshold_exact": 972.4344,
+      "limit_pct": 2,
+      "source": "raw/current_experts/20261110.log",
+      "line": "MJ\t0\t07:46:52.113\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=971.40 baseline=992.28 threshold=972.43 loss_limit_pct=2.00; close owned exposure and halt until next broker day"
+    },
+    {
+      "time_lagos": "2026-11-10 07:46:52.113",
+      "symbol": "GBPUSD",
+      "magic": 26021202,
+      "equity": 971.4,
+      "baseline": 992.28,
+      "threshold_printed": 972.43,
+      "threshold_exact": 972.4344,
+      "limit_pct": 2,
+      "source": "raw/current_experts/20261110.log",
+      "line": "LL\t0\t07:46:52.113\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DAILY EQUITY LOSS LIMIT: equity=971.40 baseline=992.28 threshold=972.43 loss_limit_pct=2.00; close owned exposure and halt until next broker day"
+    },
+    {
+      "time_lagos": "2026-11-10 07:46:52.114",
+      "symbol": "EURUSD",
+      "magic": 26021201,
+      "equity": 971.4,
+      "baseline": 992.28,
+      "threshold_printed": 972.43,
+      "threshold_exact": 972.4344,
+      "limit_pct": 2,
+      "source": "raw/current_experts/20261110.log",
+      "line": "NF\t0\t07:46:52.114\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DAILY EQUITY LOSS LIMIT: equity=971.40 baseline=992.28 threshold=972.43 loss_limit_pct=2.00; close owned exposure and halt until next broker day"
+    },
+    {
+      "time_lagos": "2026-11-11 07:46:14.735",
+      "symbol": "GBPUSD",
+      "magic": 26021202,
+      "equity": 953.17,
+      "baseline": 972.91,
+      "threshold_printed": 953.45,
+      "threshold_exact": 953.4517999999999,
+      "limit_pct": 2,
+      "source": "raw/current_experts/20261111.log",
+      "line": "EP\t0\t07:46:14.735\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DAILY EQUITY LOSS LIMIT: equity=953.17 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management"
+    },
+    {
+      "time_lagos": "2026-11-11 07:46:14.736",
+      "symbol": "EURUSD",
+      "magic": 26021201,
+      "equity": 953.17,
+      "baseline": 972.91,
+      "threshold_printed": 953.45,
+      "threshold_exact": 953.4517999999999,
+      "limit_pct": 2,
+      "source": "raw/current_experts/20261111.log",
+      "line": "MN\t0\t07:46:14.736\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DAILY EQUITY LOSS LIMIT: equity=953.17 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management"
+    },
+    {
+      "time_lagos": "2026-11-11 07:46:14.757",
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "equity": 952.89,
+      "baseline": 972.91,
+      "threshold_printed": 953.45,
+      "threshold_exact": 953.4517999999999,
+      "limit_pct": 2,
+      "source": "raw/current_experts/20261111.log",
+      "line": "DQ\t0\t07:46:14.757\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=952.89 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management"
+    }
+  ],
+  "closures": [
+    {
+      "position": 1447401992,
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "close_time_lagos": "2026-11-10 07:46:52.998",
+      "comment": "ORB|DAILYLOSS",
+      "exit_price": 158.008,
+      "net_usd": -19.37,
+      "instance_trigger_lagos": "2026-11-10 07:46:52.113",
+      "trigger_equity": 971.4,
+      "baseline": 992.28,
+      "threshold": 972.43,
+      "equity_in_close_context": 971.4,
+      "close_log": "FJ\t0\t07:46:56.105\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Close: daily halt position=1447401992 comment=ORB|DAILYLOSS entry=157.957 exit=158.008 lots=0.60000000 threshold=equity<=972.43 baseline=992.28 loss_limit_pct=2.00 current_equity=971.40"
+    },
+    {
+      "position": 1452631569,
+      "symbol": "EURUSD",
+      "magic": 26021201,
+      "close_time_lagos": "2026-11-11 07:46:15.220",
+      "comment": "ORB|DAILYLOSS",
+      "exit_price": 1.11524,
+      "net_usd": -0.81,
+      "instance_trigger_lagos": "2026-11-11 07:46:14.736",
+      "trigger_equity": 953.17,
+      "baseline": 972.91,
+      "threshold": 953.45,
+      "equity_in_close_context": 953.17,
+      "close_log": "IN\t0\t07:46:15.305\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Close: daily halt position=1452631569 comment=ORB|DAILYLOSS entry=1.11523 exit=1.11524 lots=0.81000000 threshold=equity<=953.45 baseline=972.91 loss_limit_pct=2.00 current_equity=953.17"
+    },
+    {
+      "position": 1452631568,
+      "symbol": "GBPUSD",
+      "magic": 26021202,
+      "close_time_lagos": "2026-11-11 07:49:50.425",
+      "comment": "ORB|DAILYLOSS",
+      "exit_price": 1.33335,
+      "net_usd": 1.02,
+      "instance_trigger_lagos": "2026-11-11 07:46:14.735",
+      "trigger_equity": 953.17,
+      "baseline": 972.91,
+      "threshold": 953.45,
+      "equity_in_close_context": 960.45,
+      "close_log": "ML\t0\t07:49:50.476\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Close: daily halt position=1452631568 comment=ORB|DAILYLOSS entry=1.33337 exit=1.33335 lots=0.51000000 threshold=equity<=953.45 baseline=972.91 loss_limit_pct=2.00 current_equity=960.45"
+    }
+  ]
+}

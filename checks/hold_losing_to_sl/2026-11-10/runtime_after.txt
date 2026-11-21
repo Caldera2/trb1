@@ -1,0 +1,8 @@
+ACCOUNT login=5636781 demo=true connected=1 balance=972.91 equity=972.91 positions=0 orders=0
+STATE symbol=EURUSD magic=26021201 baseline_present=true baseline=992.28 halt_present=true halt=1 cause_present=true cause=1
+STATE symbol=GBPUSD magic=26021202 baseline_present=true baseline=992.28 halt_present=true halt=1 cause_present=true cause=1
+STATE symbol=USDJPY magic=26021203 baseline_present=true baseline=992.28 halt_present=true halt=1 cause_present=true cause=1
+CHART symbol=EURUSD period=5 expert=ORB_EA chart=82284240355065
+CHART symbol=GBPUSD period=5 expert=ORB_EA chart=82284247989037
+CHART symbol=USDJPY period=5 expert=ORB_EA chart=82284254418140
+CHART symbol=USDCAD period=5 expert=Equity_Logger chart=82368160752674

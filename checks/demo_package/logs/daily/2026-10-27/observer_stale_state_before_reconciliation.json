@@ -1,0 +1,23 @@
+{
+  "detected_UTC": "2026-10-27T18:28:11.218928+00:00",
+  "original_state": {
+    "PID": 13080,
+    "running": true,
+    "started_UTC": "2026-10-27T04:19:21.566748+00:00",
+    "deadline_UTC": "2026-10-27T15:05:00+00:00",
+    "deadline_Lagos": "2026-10-27 16:05",
+    "read_only_MT5": true,
+    "automatic_protective_actions": false,
+    "no_scheduled_task_or_startup_entry": true
+  },
+  "last_heartbeat": {
+    "UTC": "2026-10-27T13:05:32.650328+00:00",
+    "PID": 13080,
+    "MT5_PID": 14020,
+    "error": null,
+    "connected": false,
+    "positions": 0,
+    "missing_SL": []
+  },
+  "actual_recorder_process_alive": false
+}

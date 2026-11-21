@@ -1,0 +1,5 @@
+FO	0	23:26:01.557	Tester	"ORB_EA.ex5" X64
+HD	0	23:26:01.795	Tester	BTCUSD: history check started
+EL	0	23:26:12.477	Tester	BTCUSD: history check timeout
+HS	3	23:26:12.477	Tester	BTCUSD: no history data from 2026.07.22 00:00 to 2026.10.21 00:00
+MR	3	23:26:12.477	Tester	no history data, stop testing

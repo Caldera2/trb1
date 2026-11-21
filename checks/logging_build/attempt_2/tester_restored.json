@@ -1,0 +1,18 @@
+{
+  "UTC": "2026-10-22T12:43:35.389146+00:00",
+  "expert": "ORB_EA.ex5",
+  "symbol": "EURUSD",
+  "timeframe": "M5",
+  "model": "Every tick based on real ticks",
+  "deposit_USD": 993,
+  "from": "2026-07-22",
+  "to_exclusive": "2026-10-21",
+  "all_76_restored_native_inputs_match": true,
+  "InpMagic": 26021101,
+  "InpSizing": 0,
+  "InpRiskPercent": 0.5,
+  "InpVerbosity": 2,
+  "tester_button": "Start",
+  "test_started": false,
+  "live_chart_activated": false
+}

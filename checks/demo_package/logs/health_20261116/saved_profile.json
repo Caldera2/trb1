@@ -1,0 +1,46 @@
+{
+  "SavedProfile": "ORB_Forward_Frozen_20261116_active",
+  "VerifiedLagos": "2026-11-16T09:30:25.3607305+01:00",
+  "Instances": [
+    {
+      "Symbol": "EURUSD",
+      "Expert": "ORB_EA",
+      "File": "chart28.chr",
+      "Period": "period_size=5",
+      "Inputs": 76,
+      "Magic": "26021201",
+      "Differences": [],
+      "ExpertPermission": "1"
+    },
+    {
+      "Symbol": "GBPUSD",
+      "Expert": "ORB_EA",
+      "File": "chart29.chr",
+      "Period": "period_size=5",
+      "Inputs": 76,
+      "Magic": "26021202",
+      "Differences": [],
+      "ExpertPermission": "1"
+    },
+    {
+      "Symbol": "USDJPY",
+      "Expert": "ORB_EA",
+      "File": "chart30.chr",
+      "Period": "period_size=5",
+      "Inputs": 76,
+      "Magic": "26021203",
+      "Differences": [],
+      "ExpertPermission": "1"
+    },
+    {
+      "Symbol": "USDCAD",
+      "Expert": "Equity_Logger",
+      "File": "chart31.chr",
+      "Period": "period_size=5",
+      "Inputs": 0,
+      "Magic": null,
+      "Differences": [],
+      "ExpertPermission": "1"
+    }
+  ]
+}

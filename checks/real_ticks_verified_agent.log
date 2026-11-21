@@ -1,0 +1,546 @@
+CS	0	14:15:40.960	127.0.0.1	login (build 6230)
+CS	0	14:15:40.966	Tester	account info found with currency USD
+CS	0	14:15:40.967	Network	1478 bytes of tester parameters loaded
+CS	0	14:15:40.967	Network	43716 bytes of input parameters loaded
+CS	0	14:15:41.072	Tester	initial deposit 994.00 USD, leverage 1:1000
+CS	0	14:15:41.072	Tester	successfully initialized
+CS	0	14:15:41.072	Network	2685 bytes of total initialization data received
+CS	0	14:15:41.073	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	14:15:41.073	Symbols	XAUUSD: symbol to be synchronized
+CS	0	14:15:41.073	Symbols	XAUUSD: symbol synchronized already, 18 bytes received
+CS	0	14:15:41.076	History	XAUUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+CS	0	14:15:41.076	History	XAUUSD: history synchronized from 2025.01.02 to 2026.10.20
+CS	0	14:15:41.076	Ticks	XAUUSD: ticks synchronization started
+CS	0	14:15:41.076	Ticks	XAUUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	14:15:41.076	Ticks	XAUUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+CS	0	14:15:41.124	History	XAUUSD,M5: history cache allocated for 128392 bars and contains 109672 bars from 2025.01.02 01:00 to 2026.07.21 23:55
+CS	0	14:15:41.124	History	XAUUSD,M5: history begins from 2025.01.02 01:00
+CS	0	14:15:41.167	Tester	XAUUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	14:15:41.168	Tester	XAUUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00 started with inputs:
+CS	0	14:15:41.168	Tester	  01 Identity and signal=
+CS	0	14:15:41.168	Tester	  InpMagic=26021001
+CS	0	14:15:41.168	Tester	  InpSignalTF=5
+CS	0	14:15:41.168	Tester	  InpTouchEntry=false
+CS	0	14:15:41.168	Tester	  InpRangeMinutes=30
+CS	0	14:15:41.168	Tester	  InpMaxTrades=1
+CS	0	14:15:41.168	Tester	  InpBufferMode=0
+CS	0	14:15:41.168	Tester	  InpBufferPoints=10
+CS	0	14:15:41.168	Tester	  InpATRPeriod=14
+CS	0	14:15:41.168	Tester	  InpBufferATR=0.10
+CS	0	14:15:41.168	Tester	  02 Broker clock (explicit in live AND tester)=
+CS	0	14:15:41.168	Tester	  InpBrokerUTCMinutes=120
+CS	0	14:15:41.168	Tester	  InpBrokerDST=1
+CS	0	14:15:41.168	Tester	  03 Session A=
+CS	0	14:15:41.168	Tester	  InpSessionA=true
+CS	0	14:15:41.168	Tester	  InpZoneA=0
+CS	0	14:15:41.168	Tester	  InpStartA=08:00
+CS	0	14:15:41.168	Tester	  InpEndA=17:00
+CS	0	14:15:41.168	Tester	  InpCutoffA=12:00
+CS	0	14:15:41.168	Tester	  04 Session B (optional)=
+CS	0	14:15:41.168	Tester	  InpSessionB=false
+CS	0	14:15:41.168	Tester	  InpZoneB=3
+CS	0	14:15:41.168	Tester	  InpStartB=09:30
+CS	0	14:15:41.168	Tester	  InpEndB=16:00
+CS	0	14:15:41.168	Tester	  InpCutoffB=12:00
+CS	0	14:15:41.168	Tester	  05 Stops, targets and management=
+CS	0	14:15:41.168	Tester	  InpStopMode=0
+CS	0	14:15:41.168	Tester	  InpStopATR=1.5
+CS	0	14:15:41.168	Tester	  InpTargetMode=0
+CS	0	14:15:41.168	Tester	  InpTargetR=2.0
+CS	0	14:15:41.168	Tester	  InpTargetRange=2.0
+CS	0	14:15:41.168	Tester	  InpBreakEven=true
+CS	0	14:15:41.168	Tester	  InpBreakEvenR=1.0
+CS	0	14:15:41.168	Tester	  InpPartial=false
+CS	0	14:15:41.168	Tester	  InpPartialR=1.0
+CS	0	14:15:41.168	Tester	  InpPartialPercent=50.0
+CS	0	14:15:41.168	Tester	  InpTrailing=0
+CS	0	14:15:41.168	Tester	  InpTrailATR=1.0
+CS	0	14:15:41.168	Tester	  InpTrailRange=0.5
+CS	0	14:15:41.168	Tester	  InpHardExit=true
+CS	0	14:15:41.168	Tester	  InpExitTime=
+CS	0	14:15:41.168	Tester	  06 Risk and execution=
+CS	0	14:15:41.168	Tester	  InpSizing=0
+CS	0	14:15:41.168	Tester	  InpRiskPercent=0.5
+CS	0	14:15:41.168	Tester	  InpFixedLots=0.01
+CS	0	14:15:41.168	Tester	  InpMaxDailyLoss=2.0
+CS	0	14:15:41.168	Tester	  InpMaxConsecutiveLosses=3
+CS	0	14:15:41.168	Tester	  InpDeviationPoints=20
+CS	0	14:15:41.168	Tester	  InpRetries=2
+CS	0	14:15:41.168	Tester	  InpRetryDelayMs=200
+CS	0	14:15:41.168	Tester	  07 Trend, range and volatility filters=
+CS	0	14:15:41.168	Tester	  InpEMAFilter=true
+CS	0	14:15:41.168	Tester	  InpTrendTF=16385
+CS	0	14:15:41.168	Tester	  InpEMAPeriod=200
+CS	0	14:15:41.168	Tester	  InpVWAPFilter=false
+CS	0	14:15:41.168	Tester	  InpRangeFilter=false
+CS	0	14:15:41.168	Tester	  InpRangeMinATR=0.05
+CS	0	14:15:41.168	Tester	  InpRangeMaxATR=0.80
+CS	0	14:15:41.168	Tester	  InpVolatilityFilter=false
+CS	0	14:15:41.168	Tester	  InpVolatilityDays=60
+CS	0	14:15:41.168	Tester	  InpVolatilityLow=10
+CS	0	14:15:41.168	Tester	  InpVolatilityHigh=90
+CS	0	14:15:41.168	Tester	  08 Spread, news, weekday and gap filters=
+CS	0	14:15:41.168	Tester	  InpSpreadFilter=true
+CS	0	14:15:41.168	Tester	  InpMaxSpreadPoints=40
+CS	0	14:15:41.168	Tester	  InpNewsFilter=false
+CS	0	14:15:41.168	Tester	  InpNewsBeforeMinutes=30
+CS	0	14:15:41.168	Tester	  InpNewsAfterMinutes=30
+CS	0	14:15:41.168	Tester	  InpNewsCurrencies=
+CS	0	14:15:41.168	Tester	  InpManualBlackouts=
+CS	0	14:15:41.168	Tester	  InpWeekdayFilter=true
+CS	0	14:15:41.168	Tester	  InpMonday=true
+CS	0	14:15:41.168	Tester	  InpTuesday=true
+CS	0	14:15:41.168	Tester	  InpWednesday=true
+CS	0	14:15:41.168	Tester	  InpThursday=true
+CS	0	14:15:41.168	Tester	  InpFriday=true
+CS	0	14:15:41.168	Tester	  InpSaturday=false
+CS	0	14:15:41.168	Tester	  InpSunday=false
+CS	0	14:15:41.168	Tester	  InpGapFilter=false
+CS	0	14:15:41.168	Tester	  InpGapMaxATR=0.50
+CS	0	14:15:41.168	Tester	  09 Display and diagnostics=
+CS	0	14:15:41.168	Tester	  InpVerbosity=1
+CS	0	14:15:41.168	Tester	  InpPanel=true
+CS	0	14:15:41.168	Tester	  InpPush=false
+CS	0	14:15:41.168	Tester	  InpAlerts=false
+CS	0	14:15:41.207	History	XAUUSD,Daily: history cache allocated for 465 bars and contains 400 bars from 2025.01.02 00:00 to 2026.07.21 00:00
+CS	0	14:15:41.207	History	XAUUSD,Daily: history begins from 2025.01.02 00:00
+CS	0	14:15:41.250	History	XAUUSD,H1: history cache allocated for 10722 bars and contains 9162 bars from 2025.01.02 01:00 to 2026.07.21 23:00
+CS	0	14:15:41.250	History	XAUUSD,H1: history begins from 2025.01.02 01:00
+CS	0	14:15:41.250	ORB_EA (XAUUSD,M5)	2026.07.22 00:00:00   ORB [XAUUSD / 26021001] Broker day 20260722 equity baseline 994.00
+CS	0	14:15:41.251	ORB_EA (XAUUSD,M5)	2026.07.22 00:00:00   ORB [XAUUSD / 26021001] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	14:15:41.251	ORB_EA (XAUUSD,M5)	2026.07.22 00:00:00   ORB [XAUUSD / 26021001] News filter disabled by input
+CS	0	14:15:44.226	Ticks	XAUUSD : real ticks begin from 2026.07.22 00:00:00
+CS	0	14:15:44.439	History	XAUUSD,M1: history cache allocated for 640763 bars and contains 547161 bars from 2025.01.02 01:01 to 2026.07.21 23:57
+CS	0	14:15:44.507	History	XAUUSD,M1: 446 bars from 2026.07.22 01:05 to 2026.07.22 08:30 added
+CS	0	14:15:44.507	History	XAUUSD,M1: history begins from 2025.01.02 01:01
+CS	0	14:15:44.508	ORB_EA (XAUUSD,M5)	2026.07.22 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260722 range high=4130.23 low=4123.46 server [2026.07.22 08:00,2026.07.22 08:30)
+CS	0	14:15:44.510	ORB_EA (XAUUSD,M5)	2026.07.22 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260722 confirmed close crossing LONG
+CS	0	14:15:44.510	ORB_EA (XAUUSD,M5)	2026.07.22 08:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:44.511	ORB_EA (XAUUSD,M5)	2026.07.22 09:00:00   ORB [XAUUSD / 26021001] ORB|0|20260722 confirmed close crossing LONG
+CS	0	14:15:44.511	ORB_EA (XAUUSD,M5)	2026.07.22 09:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:44.513	ORB_EA (XAUUSD,M5)	2026.07.22 09:20:00   ORB [XAUUSD / 26021001] ORB|0|20260722 confirmed close crossing LONG
+CS	0	14:15:44.513	ORB_EA (XAUUSD,M5)	2026.07.22 09:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:44.514	ORB_EA (XAUUSD,M5)	2026.07.22 09:30:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:44.614	ORB_EA (XAUUSD,M5)	2026.07.23 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260723 equity baseline 994.00
+CS	0	14:15:44.645	ORB_EA (XAUUSD,M5)	2026.07.23 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260723 range high=4125.24 low=4119.30 server [2026.07.23 08:00,2026.07.23 08:30)
+CS	0	14:15:44.646	ORB_EA (XAUUSD,M5)	2026.07.23 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260723 confirmed close crossing LONG
+CS	0	14:15:44.646	ORB_EA (XAUUSD,M5)	2026.07.23 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:44.649	ORB_EA (XAUUSD,M5)	2026.07.23 09:20:00   ORB [XAUUSD / 26021001] ORB|0|20260723 confirmed close crossing LONG
+CS	0	14:15:44.649	ORB_EA (XAUUSD,M5)	2026.07.23 09:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:44.652	ORB_EA (XAUUSD,M5)	2026.07.23 10:00:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:44.737	ORB_EA (XAUUSD,M5)	2026.07.24 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260724 equity baseline 994.00
+CS	0	14:15:44.761	ORB_EA (XAUUSD,M5)	2026.07.24 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260724 range high=4031.89 low=4022.12 server [2026.07.24 08:00,2026.07.24 08:30)
+CS	0	14:15:44.765	ORB_EA (XAUUSD,M5)	2026.07.24 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:44.831	ORB_EA (XAUUSD,M5)	2026.07.27 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260727 equity baseline 994.00
+CS	0	14:15:44.856	ORB_EA (XAUUSD,M5)	2026.07.27 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260727 range high=4094.50 low=4085.96 server [2026.07.27 08:00,2026.07.27 08:30)
+CS	0	14:15:44.859	ORB_EA (XAUUSD,M5)	2026.07.27 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20260727 confirmed close crossing LONG
+CS	0	14:15:44.859	ORB_EA (XAUUSD,M5)	2026.07.27 09:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:44.869	ORB_EA (XAUUSD,M5)	2026.07.27 11:55:00   ORB [XAUUSD / 26021001] ORB|0|20260727 confirmed close crossing LONG
+CS	0	14:15:44.869	ORB_EA (XAUUSD,M5)	2026.07.27 11:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:44.929	ORB_EA (XAUUSD,M5)	2026.07.28 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260728 equity baseline 994.00
+CS	0	14:15:44.959	ORB_EA (XAUUSD,M5)	2026.07.28 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260728 range high=4043.35 low=4039.26 server [2026.07.28 08:00,2026.07.28 08:30)
+CS	0	14:15:44.960	ORB_EA (XAUUSD,M5)	2026.07.28 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260728 confirmed close crossing SHORT
+CS	0	14:15:44.960	ORB_EA (XAUUSD,M5)	2026.07.28 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:44.962	ORB_EA (XAUUSD,M5)	2026.07.28 08:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:44.976	ORB_EA (XAUUSD,M5)	2026.07.28 11:50:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.049	ORB_EA (XAUUSD,M5)	2026.07.29 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260729 equity baseline 994.00
+CS	0	14:15:45.078	ORB_EA (XAUUSD,M5)	2026.07.29 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260729 range high=4031.39 low=4026.23 server [2026.07.29 08:00,2026.07.29 08:30)
+CS	0	14:15:45.078	ORB_EA (XAUUSD,M5)	2026.07.29 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.079	ORB_EA (XAUUSD,M5)	2026.07.29 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.194	ORB_EA (XAUUSD,M5)	2026.07.30 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260730 equity baseline 994.00
+CS	0	14:15:45.229	ORB_EA (XAUUSD,M5)	2026.07.30 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260730 range high=4047.00 low=4037.56 server [2026.07.30 08:00,2026.07.30 08:30)
+CS	0	14:15:45.230	ORB_EA (XAUUSD,M5)	2026.07.30 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.230	ORB_EA (XAUUSD,M5)	2026.07.30 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260730 confirmed close crossing SHORT
+CS	0	14:15:45.230	ORB_EA (XAUUSD,M5)	2026.07.30 08:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.233	ORB_EA (XAUUSD,M5)	2026.07.30 09:10:00   ORB [XAUUSD / 26021001] ORB|0|20260730 confirmed close crossing SHORT
+CS	0	14:15:45.233	ORB_EA (XAUUSD,M5)	2026.07.30 09:10:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.237	ORB_EA (XAUUSD,M5)	2026.07.30 10:00:00   ORB [XAUUSD / 26021001] ORB|0|20260730 confirmed close crossing SHORT
+CS	0	14:15:45.237	ORB_EA (XAUUSD,M5)	2026.07.30 10:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.239	ORB_EA (XAUUSD,M5)	2026.07.30 10:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.242	ORB_EA (XAUUSD,M5)	2026.07.30 11:00:00   ORB [XAUUSD / 26021001] ORB|0|20260730 confirmed close crossing SHORT
+CS	0	14:15:45.242	ORB_EA (XAUUSD,M5)	2026.07.30 11:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.242	ORB_EA (XAUUSD,M5)	2026.07.30 11:10:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.314	ORB_EA (XAUUSD,M5)	2026.07.31 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260731 equity baseline 994.00
+CS	0	14:15:45.336	ORB_EA (XAUUSD,M5)	2026.07.31 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260731 range high=4082.82 low=4079.20 server [2026.07.31 08:00,2026.07.31 08:30)
+CS	0	14:15:45.336	ORB_EA (XAUUSD,M5)	2026.07.31 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.338	ORB_EA (XAUUSD,M5)	2026.07.31 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.339	ORB_EA (XAUUSD,M5)	2026.07.31 09:20:00   ORB [XAUUSD / 26021001] ORB|0|20260731 confirmed close crossing LONG
+CS	0	14:15:45.339	ORB_EA (XAUUSD,M5)	2026.07.31 09:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.340	ORB_EA (XAUUSD,M5)	2026.07.31 09:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.405	ORB_EA (XAUUSD,M5)	2026.08.03 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260803 equity baseline 994.00
+CS	0	14:15:45.429	ORB_EA (XAUUSD,M5)	2026.08.03 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260803 range high=4065.35 low=4054.00 server [2026.08.03 08:00,2026.08.03 08:30)
+CS	0	14:15:45.430	ORB_EA (XAUUSD,M5)	2026.08.03 09:00:00   ORB [XAUUSD / 26021001] ORB|0|20260803 confirmed close crossing LONG
+CS	0	14:15:45.430	ORB_EA (XAUUSD,M5)	2026.08.03 09:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.434	ORB_EA (XAUUSD,M5)	2026.08.03 09:40:00   ORB [XAUUSD / 26021001] ORB|0|20260803 confirmed close crossing LONG
+CS	0	14:15:45.434	ORB_EA (XAUUSD,M5)	2026.08.03 09:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.496	ORB_EA (XAUUSD,M5)	2026.08.04 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260804 equity baseline 994.00
+CS	0	14:15:45.515	ORB_EA (XAUUSD,M5)	2026.08.04 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260804 range high=4064.68 low=4057.28 server [2026.08.04 08:00,2026.08.04 08:30)
+CS	0	14:15:45.518	ORB_EA (XAUUSD,M5)	2026.08.04 09:35:00   ORB [XAUUSD / 26021001] ORB|0|20260804 confirmed close crossing SHORT
+CS	0	14:15:45.518	ORB_EA (XAUUSD,M5)	2026.08.04 09:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.520	ORB_EA (XAUUSD,M5)	2026.08.04 10:25:00   ORB [XAUUSD / 26021001] ORB|0|20260804 confirmed close crossing LONG
+CS	0	14:15:45.520	ORB_EA (XAUUSD,M5)	2026.08.04 10:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.521	ORB_EA (XAUUSD,M5)	2026.08.04 10:35:00   ORB [XAUUSD / 26021001] ORB|0|20260804 confirmed close crossing LONG
+CS	0	14:15:45.521	ORB_EA (XAUUSD,M5)	2026.08.04 10:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.522	ORB_EA (XAUUSD,M5)	2026.08.04 10:55:00   ORB [XAUUSD / 26021001] ORB|0|20260804 confirmed close crossing LONG
+CS	0	14:15:45.522	ORB_EA (XAUUSD,M5)	2026.08.04 10:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.525	ORB_EA (XAUUSD,M5)	2026.08.04 11:50:00   ORB [XAUUSD / 26021001] ORB|0|20260804 confirmed close crossing SHORT
+CS	0	14:15:45.525	ORB_EA (XAUUSD,M5)	2026.08.04 11:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.580	ORB_EA (XAUUSD,M5)	2026.08.05 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260805 equity baseline 994.00
+CS	0	14:15:45.604	ORB_EA (XAUUSD,M5)	2026.08.05 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260805 range high=4142.52 low=4135.17 server [2026.08.05 08:00,2026.08.05 08:30)
+CS	0	14:15:45.604	ORB_EA (XAUUSD,M5)	2026.08.05 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260805 confirmed close crossing LONG
+CS	0	14:15:45.604	ORB_EA (XAUUSD,M5)	2026.08.05 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.680	ORB_EA (XAUUSD,M5)	2026.08.06 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260806 equity baseline 994.00
+CS	0	14:15:45.710	ORB_EA (XAUUSD,M5)	2026.08.06 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260806 range high=4264.98 low=4252.92 server [2026.08.06 08:00,2026.08.06 08:30)
+CS	0	14:15:45.711	ORB_EA (XAUUSD,M5)	2026.08.06 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260806 confirmed close crossing LONG
+CS	0	14:15:45.711	ORB_EA (XAUUSD,M5)	2026.08.06 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.715	ORB_EA (XAUUSD,M5)	2026.08.06 09:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:45.721	ORB_EA (XAUUSD,M5)	2026.08.06 11:15:00   ORB [XAUUSD / 26021001] ORB|0|20260806 confirmed close crossing LONG
+CS	0	14:15:45.721	ORB_EA (XAUUSD,M5)	2026.08.06 11:15:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.781	ORB_EA (XAUUSD,M5)	2026.08.07 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260807 equity baseline 994.00
+CS	0	14:15:45.803	ORB_EA (XAUUSD,M5)	2026.08.07 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260807 range high=4271.18 low=4261.92 server [2026.08.07 08:00,2026.08.07 08:30)
+CS	0	14:15:45.804	ORB_EA (XAUUSD,M5)	2026.08.07 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260807 confirmed close crossing LONG
+CS	0	14:15:45.804	ORB_EA (XAUUSD,M5)	2026.08.07 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.891	ORB_EA (XAUUSD,M5)	2026.08.10 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260810 equity baseline 994.00
+CS	0	14:15:45.915	ORB_EA (XAUUSD,M5)	2026.08.10 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260810 range high=4339.73 low=4332.66 server [2026.08.10 08:00,2026.08.10 08:30)
+CS	0	14:15:45.916	ORB_EA (XAUUSD,M5)	2026.08.10 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260810 confirmed close crossing LONG
+CS	0	14:15:45.916	ORB_EA (XAUUSD,M5)	2026.08.10 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:45.993	ORB_EA (XAUUSD,M5)	2026.08.11 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260811 equity baseline 994.00
+CS	0	14:15:46.016	ORB_EA (XAUUSD,M5)	2026.08.11 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260811 range high=4408.88 low=4390.67 server [2026.08.11 08:00,2026.08.11 08:30)
+CS	0	14:15:46.017	ORB_EA (XAUUSD,M5)	2026.08.11 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:46.097	ORB_EA (XAUUSD,M5)	2026.08.12 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260812 equity baseline 994.00
+CS	0	14:15:46.119	ORB_EA (XAUUSD,M5)	2026.08.12 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260812 range high=4404.37 low=4392.00 server [2026.08.12 08:00,2026.08.12 08:30)
+CS	0	14:15:46.120	ORB_EA (XAUUSD,M5)	2026.08.12 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:46.125	ORB_EA (XAUUSD,M5)	2026.08.12 10:40:00   ORB [XAUUSD / 26021001] ORB|0|20260812 confirmed close crossing LONG
+CS	0	14:15:46.125	ORB_EA (XAUUSD,M5)	2026.08.12 10:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.229	ORB_EA (XAUUSD,M5)	2026.08.13 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260813 equity baseline 994.00
+CS	0	14:15:46.260	ORB_EA (XAUUSD,M5)	2026.08.13 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260813 range high=4406.59 low=4392.53 server [2026.08.13 08:00,2026.08.13 08:30)
+CS	0	14:15:46.262	ORB_EA (XAUUSD,M5)	2026.08.13 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:46.363	ORB_EA (XAUUSD,M5)	2026.08.14 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260814 equity baseline 994.00
+CS	0	14:15:46.399	ORB_EA (XAUUSD,M5)	2026.08.14 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260814 range high=4326.88 low=4317.11 server [2026.08.14 08:00,2026.08.14 08:30)
+CS	0	14:15:46.399	ORB_EA (XAUUSD,M5)	2026.08.14 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:46.401	ORB_EA (XAUUSD,M5)	2026.08.14 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260814 confirmed close crossing LONG
+CS	0	14:15:46.401	ORB_EA (XAUUSD,M5)	2026.08.14 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.483	ORB_EA (XAUUSD,M5)	2026.08.17 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260817 equity baseline 994.00
+CS	0	14:15:46.516	ORB_EA (XAUUSD,M5)	2026.08.17 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260817 range high=4399.18 low=4386.69 server [2026.08.17 08:00,2026.08.17 08:30)
+CS	0	14:15:46.522	ORB_EA (XAUUSD,M5)	2026.08.17 09:50:00   ORB [XAUUSD / 26021001] ORB|0|20260817 confirmed close crossing LONG
+CS	0	14:15:46.522	ORB_EA (XAUUSD,M5)	2026.08.17 09:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.524	ORB_EA (XAUUSD,M5)	2026.08.17 10:30:00   ORB [XAUUSD / 26021001] ORB|0|20260817 confirmed close crossing LONG
+CS	0	14:15:46.524	ORB_EA (XAUUSD,M5)	2026.08.17 10:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.597	ORB_EA (XAUUSD,M5)	2026.08.18 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260818 equity baseline 994.00
+CS	0	14:15:46.632	ORB_EA (XAUUSD,M5)	2026.08.18 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260818 range high=4395.68 low=4390.55 server [2026.08.18 08:00,2026.08.18 08:30)
+CS	0	14:15:46.633	ORB_EA (XAUUSD,M5)	2026.08.18 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:46.637	ORB_EA (XAUUSD,M5)	2026.08.18 09:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:46.639	ORB_EA (XAUUSD,M5)	2026.08.18 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20260818 confirmed close crossing LONG
+CS	0	14:15:46.639	ORB_EA (XAUUSD,M5)	2026.08.18 09:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.640	ORB_EA (XAUUSD,M5)	2026.08.18 09:40:00   ORB [XAUUSD / 26021001] ORB|0|20260818 confirmed close crossing LONG
+CS	0	14:15:46.640	ORB_EA (XAUUSD,M5)	2026.08.18 09:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.647	ORB_EA (XAUUSD,M5)	2026.08.18 11:25:00   ORB [XAUUSD / 26021001] BLOCK spread points
+CS	0	14:15:46.648	ORB_EA (XAUUSD,M5)	2026.08.18 11:40:00   ORB [XAUUSD / 26021001] ORB|0|20260818 confirmed close crossing LONG
+CS	0	14:15:46.648	ORB_EA (XAUUSD,M5)	2026.08.18 11:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.725	ORB_EA (XAUUSD,M5)	2026.08.19 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260819 equity baseline 994.00
+CS	0	14:15:46.758	ORB_EA (XAUUSD,M5)	2026.08.19 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260819 range high=4350.35 low=4336.50 server [2026.08.19 08:00,2026.08.19 08:30)
+CS	0	14:15:46.760	ORB_EA (XAUUSD,M5)	2026.08.19 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260819 confirmed close crossing SHORT
+CS	0	14:15:46.760	ORB_EA (XAUUSD,M5)	2026.08.19 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.768	ORB_EA (XAUUSD,M5)	2026.08.19 10:10:00   ORB [XAUUSD / 26021001] ORB|0|20260819 confirmed close crossing LONG
+CS	0	14:15:46.768	ORB_EA (XAUUSD,M5)	2026.08.19 10:10:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.769	ORB_EA (XAUUSD,M5)	2026.08.19 10:20:00   ORB [XAUUSD / 26021001] ORB|0|20260819 confirmed close crossing LONG
+CS	0	14:15:46.769	ORB_EA (XAUUSD,M5)	2026.08.19 10:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.860	ORB_EA (XAUUSD,M5)	2026.08.20 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260820 equity baseline 994.00
+CS	0	14:15:46.886	ORB_EA (XAUUSD,M5)	2026.08.20 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260820 range high=4494.03 low=4483.00 server [2026.08.20 08:00,2026.08.20 08:30)
+CS	0	14:15:46.887	ORB_EA (XAUUSD,M5)	2026.08.20 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:46.892	ORB_EA (XAUUSD,M5)	2026.08.20 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20260820 confirmed close crossing LONG
+CS	0	14:15:46.892	ORB_EA (XAUUSD,M5)	2026.08.20 09:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:46.907	ORB_EA (XAUUSD,M5)	2026.08.20 11:10:00   ORB [XAUUSD / 26021001] ORB|0|20260820 confirmed close crossing LONG
+CS	0	14:15:46.907	ORB_EA (XAUUSD,M5)	2026.08.20 11:10:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:47.029	ORB_EA (XAUUSD,M5)	2026.08.21 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260821 equity baseline 994.00
+CS	0	14:15:47.058	ORB_EA (XAUUSD,M5)	2026.08.21 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260821 range high=4540.58 low=4530.30 server [2026.08.21 08:00,2026.08.21 08:30)
+CS	0	14:15:47.061	ORB_EA (XAUUSD,M5)	2026.08.21 08:45:00   ORB [XAUUSD / 26021001] ORB|0|20260821 confirmed close crossing LONG
+CS	0	14:15:47.061	ORB_EA (XAUUSD,M5)	2026.08.21 08:45:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:47.167	ORB_EA (XAUUSD,M5)	2026.08.24 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260824 equity baseline 994.00
+CS	0	14:15:47.216	ORB_EA (XAUUSD,M5)	2026.08.24 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260824 range high=4646.27 low=4635.67 server [2026.08.24 08:00,2026.08.24 08:30)
+CS	0	14:15:47.216	ORB_EA (XAUUSD,M5)	2026.08.24 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:47.220	ORB_EA (XAUUSD,M5)	2026.08.24 09:10:00   ORB [XAUUSD / 26021001] ORB|0|20260824 confirmed close crossing LONG
+CS	0	14:15:47.220	ORB_EA (XAUUSD,M5)	2026.08.24 09:10:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:47.223	ORB_EA (XAUUSD,M5)	2026.08.24 09:35:00   ORB [XAUUSD / 26021001] ORB|0|20260824 confirmed close crossing LONG
+CS	0	14:15:47.223	ORB_EA (XAUUSD,M5)	2026.08.24 09:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:47.226	ORB_EA (XAUUSD,M5)	2026.08.24 09:50:00   ORB [XAUUSD / 26021001] ORB|0|20260824 confirmed close crossing LONG
+CS	0	14:15:47.226	ORB_EA (XAUUSD,M5)	2026.08.24 09:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:47.230	ORB_EA (XAUUSD,M5)	2026.08.24 10:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:47.235	ORB_EA (XAUUSD,M5)	2026.08.24 11:30:00   ORB [XAUUSD / 26021001] BLOCK spread points
+CS	0	14:15:47.333	ORB_EA (XAUUSD,M5)	2026.08.25 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260825 equity baseline 994.00
+CS	0	14:15:47.383	ORB_EA (XAUUSD,M5)	2026.08.25 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260825 range high=4647.64 low=4623.56 server [2026.08.25 08:00,2026.08.25 08:30)
+CS	0	14:15:47.387	ORB_EA (XAUUSD,M5)	2026.08.25 09:10:00   ORB [XAUUSD / 26021001] ORB|0|20260825 confirmed close crossing LONG
+CS	0	14:15:47.387	ORB_EA (XAUUSD,M5)	2026.08.25 09:10:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:47.389	ORB_EA (XAUUSD,M5)	2026.08.25 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20260825 confirmed close crossing LONG
+CS	0	14:15:47.389	ORB_EA (XAUUSD,M5)	2026.08.25 09:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:47.403	ORB_EA (XAUUSD,M5)	2026.08.25 11:10:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:47.482	ORB_EA (XAUUSD,M5)	2026.08.26 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260826 equity baseline 994.00
+CS	0	14:15:47.525	ORB_EA (XAUUSD,M5)	2026.08.26 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260826 range high=4645.54 low=4639.83 server [2026.08.26 08:00,2026.08.26 08:30)
+CS	0	14:15:47.528	ORB_EA (XAUUSD,M5)	2026.08.26 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:47.533	ORB_EA (XAUUSD,M5)	2026.08.26 09:10:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:47.632	ORB_EA (XAUUSD,M5)	2026.08.27 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260827 equity baseline 994.00
+CS	0	14:15:47.667	ORB_EA (XAUUSD,M5)	2026.08.27 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260827 range high=4621.33 low=4616.05 server [2026.08.27 08:00,2026.08.27 08:30)
+CS	0	14:15:47.668	ORB_EA (XAUUSD,M5)	2026.08.27 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:47.776	ORB_EA (XAUUSD,M5)	2026.08.28 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260828 equity baseline 994.00
+CS	0	14:15:47.811	ORB_EA (XAUUSD,M5)	2026.08.28 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260828 range high=4586.03 low=4577.92 server [2026.08.28 08:00,2026.08.28 08:30)
+CS	0	14:15:47.812	ORB_EA (XAUUSD,M5)	2026.08.28 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:47.820	ORB_EA (XAUUSD,M5)	2026.08.28 09:40:00   ORB [XAUUSD / 26021001] ORB|0|20260828 confirmed close crossing LONG
+CS	0	14:15:47.820	ORB_EA (XAUUSD,M5)	2026.08.28 09:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:47.953	ORB_EA (XAUUSD,M5)	2026.08.31 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260831 equity baseline 994.00
+CS	0	14:15:48.004	ORB_EA (XAUUSD,M5)	2026.08.31 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260831 range high=4440.64 low=4419.03 server [2026.08.31 08:00,2026.08.31 08:30)
+CS	0	14:15:48.006	ORB_EA (XAUUSD,M5)	2026.08.31 09:00:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:48.012	ORB_EA (XAUUSD,M5)	2026.08.31 09:50:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:48.015	ORB_EA (XAUUSD,M5)	2026.08.31 10:25:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:48.098	ORB_EA (XAUUSD,M5)	2026.09.01 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260901 equity baseline 994.00
+CS	0	14:15:48.137	ORB_EA (XAUUSD,M5)	2026.09.01 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260901 range high=4432.27 low=4425.01 server [2026.09.01 08:00,2026.09.01 08:30)
+CS	0	14:15:48.138	ORB_EA (XAUUSD,M5)	2026.09.01 08:35:00   ORB [XAUUSD / 26021001] BLOCK spread points
+CS	0	14:15:48.148	ORB_EA (XAUUSD,M5)	2026.09.01 09:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:48.151	ORB_EA (XAUUSD,M5)	2026.09.01 10:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:48.152	ORB_EA (XAUUSD,M5)	2026.09.01 10:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:48.154	ORB_EA (XAUUSD,M5)	2026.09.01 10:40:00   ORB [XAUUSD / 26021001] BLOCK spread points
+CS	0	14:15:48.280	ORB_EA (XAUUSD,M5)	2026.09.02 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260902 equity baseline 994.00
+CS	0	14:15:48.310	ORB_EA (XAUUSD,M5)	2026.09.02 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260902 range high=4313.78 low=4303.69 server [2026.09.02 08:00,2026.09.02 08:30)
+CS	0	14:15:48.311	ORB_EA (XAUUSD,M5)	2026.09.02 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:48.403	ORB_EA (XAUUSD,M5)	2026.09.03 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260903 equity baseline 994.00
+CS	0	14:15:48.435	ORB_EA (XAUUSD,M5)	2026.09.03 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260903 range high=4440.04 low=4421.97 server [2026.09.03 08:00,2026.09.03 08:30)
+CS	0	14:15:48.440	ORB_EA (XAUUSD,M5)	2026.09.03 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20260903 confirmed close crossing SHORT
+CS	0	14:15:48.440	ORB_EA (XAUUSD,M5)	2026.09.03 09:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.442	ORB_EA (XAUUSD,M5)	2026.09.03 10:00:00   ORB [XAUUSD / 26021001] ORB|0|20260903 confirmed close crossing SHORT
+CS	0	14:15:48.442	ORB_EA (XAUUSD,M5)	2026.09.03 10:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.443	ORB_EA (XAUUSD,M5)	2026.09.03 10:15:00   ORB [XAUUSD / 26021001] ORB|0|20260903 confirmed close crossing SHORT
+CS	0	14:15:48.443	ORB_EA (XAUUSD,M5)	2026.09.03 10:15:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.544	ORB_EA (XAUUSD,M5)	2026.09.04 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260904 equity baseline 994.00
+CS	0	14:15:48.567	ORB_EA (XAUUSD,M5)	2026.09.04 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260904 range high=4474.87 low=4467.05 server [2026.09.04 08:00,2026.09.04 08:30)
+CS	0	14:15:48.568	ORB_EA (XAUUSD,M5)	2026.09.04 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260904 confirmed close crossing LONG
+CS	0	14:15:48.568	ORB_EA (XAUUSD,M5)	2026.09.04 08:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.573	ORB_EA (XAUUSD,M5)	2026.09.04 09:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:48.584	ORB_EA (XAUUSD,M5)	2026.09.04 10:45:00   ORB [XAUUSD / 26021001] ORB|0|20260904 confirmed close crossing LONG
+CS	0	14:15:48.584	ORB_EA (XAUUSD,M5)	2026.09.04 10:45:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.589	ORB_EA (XAUUSD,M5)	2026.09.04 11:55:00   ORB [XAUUSD / 26021001] ORB|0|20260904 confirmed close crossing LONG
+CS	0	14:15:48.589	ORB_EA (XAUUSD,M5)	2026.09.04 11:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.665	ORB_EA (XAUUSD,M5)	2026.09.07 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260907 equity baseline 994.00
+CS	0	14:15:48.691	ORB_EA (XAUUSD,M5)	2026.09.07 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260907 range high=4410.29 low=4397.37 server [2026.09.07 08:00,2026.09.07 08:30)
+CS	0	14:15:48.695	ORB_EA (XAUUSD,M5)	2026.09.07 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260907 confirmed close crossing SHORT
+CS	0	14:15:48.695	ORB_EA (XAUUSD,M5)	2026.09.07 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.701	ORB_EA (XAUUSD,M5)	2026.09.07 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20260907 confirmed close crossing SHORT
+CS	0	14:15:48.701	ORB_EA (XAUUSD,M5)	2026.09.07 09:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.702	ORB_EA (XAUUSD,M5)	2026.09.07 09:40:00   ORB [XAUUSD / 26021001] ORB|0|20260907 confirmed close crossing SHORT
+CS	0	14:15:48.702	ORB_EA (XAUUSD,M5)	2026.09.07 09:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.710	ORB_EA (XAUUSD,M5)	2026.09.07 10:20:00   ORB [XAUUSD / 26021001] ORB|0|20260907 confirmed close crossing SHORT
+CS	0	14:15:48.710	ORB_EA (XAUUSD,M5)	2026.09.07 10:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.711	ORB_EA (XAUUSD,M5)	2026.09.07 10:30:00   ORB [XAUUSD / 26021001] ORB|0|20260907 confirmed close crossing SHORT
+CS	0	14:15:48.711	ORB_EA (XAUUSD,M5)	2026.09.07 10:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.714	ORB_EA (XAUUSD,M5)	2026.09.07 11:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:48.779	ORB_EA (XAUUSD,M5)	2026.09.08 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260908 equity baseline 994.00
+CS	0	14:15:48.817	ORB_EA (XAUUSD,M5)	2026.09.08 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260908 range high=4437.48 low=4419.87 server [2026.09.08 08:00,2026.09.08 08:30)
+CS	0	14:15:48.819	ORB_EA (XAUUSD,M5)	2026.09.08 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260908 confirmed close crossing SHORT
+CS	0	14:15:48.819	ORB_EA (XAUUSD,M5)	2026.09.08 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:48.934	ORB_EA (XAUUSD,M5)	2026.09.09 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260909 equity baseline 994.00
+CS	0	14:15:48.970	ORB_EA (XAUUSD,M5)	2026.09.09 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260909 range high=4389.88 low=4380.51 server [2026.09.09 08:00,2026.09.09 08:30)
+CS	0	14:15:48.970	ORB_EA (XAUUSD,M5)	2026.09.09 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.085	ORB_EA (XAUUSD,M5)	2026.09.10 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260910 equity baseline 994.00
+CS	0	14:15:49.112	ORB_EA (XAUUSD,M5)	2026.09.10 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260910 range high=4420.58 low=4408.02 server [2026.09.10 08:00,2026.09.10 08:30)
+CS	0	14:15:49.112	ORB_EA (XAUUSD,M5)	2026.09.10 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.121	ORB_EA (XAUUSD,M5)	2026.09.10 09:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.126	ORB_EA (XAUUSD,M5)	2026.09.10 10:35:00   ORB [XAUUSD / 26021001] ORB|0|20260910 confirmed close crossing SHORT
+CS	0	14:15:49.126	ORB_EA (XAUUSD,M5)	2026.09.10 10:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:49.129	ORB_EA (XAUUSD,M5)	2026.09.10 11:05:00   ORB [XAUUSD / 26021001] ORB|0|20260910 confirmed close crossing SHORT
+CS	0	14:15:49.129	ORB_EA (XAUUSD,M5)	2026.09.10 11:05:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:49.131	ORB_EA (XAUUSD,M5)	2026.09.10 11:15:00   ORB [XAUUSD / 26021001] ORB|0|20260910 confirmed close crossing SHORT
+CS	0	14:15:49.131	ORB_EA (XAUUSD,M5)	2026.09.10 11:15:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:49.243	ORB_EA (XAUUSD,M5)	2026.09.11 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260911 equity baseline 994.00
+CS	0	14:15:49.279	ORB_EA (XAUUSD,M5)	2026.09.11 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260911 range high=4338.10 low=4327.78 server [2026.09.11 08:00,2026.09.11 08:30)
+CS	0	14:15:49.282	ORB_EA (XAUUSD,M5)	2026.09.11 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.399	ORB_EA (XAUUSD,M5)	2026.09.14 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260914 equity baseline 994.00
+CS	0	14:15:49.435	ORB_EA (XAUUSD,M5)	2026.09.14 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260914 range high=4332.41 low=4326.07 server [2026.09.14 08:00,2026.09.14 08:30)
+CS	0	14:15:49.435	ORB_EA (XAUUSD,M5)	2026.09.14 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.436	ORB_EA (XAUUSD,M5)	2026.09.14 08:50:00   ORB [XAUUSD / 26021001] ORB|0|20260914 confirmed close crossing SHORT
+CS	0	14:15:49.436	ORB_EA (XAUUSD,M5)	2026.09.14 08:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:49.437	ORB_EA (XAUUSD,M5)	2026.09.14 08:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.440	ORB_EA (XAUUSD,M5)	2026.09.14 09:50:00   ORB [XAUUSD / 26021001] ORB|0|20260914 confirmed close crossing SHORT
+CS	0	14:15:49.440	ORB_EA (XAUUSD,M5)	2026.09.14 09:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:49.545	ORB_EA (XAUUSD,M5)	2026.09.15 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260915 equity baseline 994.00
+CS	0	14:15:49.577	ORB_EA (XAUUSD,M5)	2026.09.15 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260915 range high=4308.33 low=4295.16 server [2026.09.15 08:00,2026.09.15 08:30)
+CS	0	14:15:49.578	ORB_EA (XAUUSD,M5)	2026.09.15 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260915 confirmed close crossing SHORT
+CS	0	14:15:49.578	ORB_EA (XAUUSD,M5)	2026.09.15 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:49.693	ORB_EA (XAUUSD,M5)	2026.09.16 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260916 equity baseline 994.00
+CS	0	14:15:49.715	ORB_EA (XAUUSD,M5)	2026.09.16 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260916 range high=4327.16 low=4320.97 server [2026.09.16 08:00,2026.09.16 08:30)
+CS	0	14:15:49.716	ORB_EA (XAUUSD,M5)	2026.09.16 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.718	ORB_EA (XAUUSD,M5)	2026.09.16 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.720	ORB_EA (XAUUSD,M5)	2026.09.16 09:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.726	ORB_EA (XAUUSD,M5)	2026.09.16 11:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.728	ORB_EA (XAUUSD,M5)	2026.09.16 11:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.810	ORB_EA (XAUUSD,M5)	2026.09.17 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260917 equity baseline 994.00
+CS	0	14:15:49.846	ORB_EA (XAUUSD,M5)	2026.09.17 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260917 range high=4298.24 low=4284.55 server [2026.09.17 08:00,2026.09.17 08:30)
+CS	0	14:15:49.848	ORB_EA (XAUUSD,M5)	2026.09.17 08:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.947	ORB_EA (XAUUSD,M5)	2026.09.18 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260918 equity baseline 994.00
+CS	0	14:15:49.971	ORB_EA (XAUUSD,M5)	2026.09.18 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260918 range high=4369.43 low=4363.80 server [2026.09.18 08:00,2026.09.18 08:30)
+CS	0	14:15:49.972	ORB_EA (XAUUSD,M5)	2026.09.18 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:49.973	ORB_EA (XAUUSD,M5)	2026.09.18 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260918 confirmed close crossing LONG
+CS	0	14:15:49.973	ORB_EA (XAUUSD,M5)	2026.09.18 08:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.067	ORB_EA (XAUUSD,M5)	2026.09.21 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260921 equity baseline 994.00
+CS	0	14:15:50.094	ORB_EA (XAUUSD,M5)	2026.09.21 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260921 range high=4360.78 low=4352.44 server [2026.09.21 08:00,2026.09.21 08:30)
+CS	0	14:15:50.096	ORB_EA (XAUUSD,M5)	2026.09.21 08:50:00   ORB [XAUUSD / 26021001] ORB|0|20260921 confirmed close crossing SHORT
+CS	0	14:15:50.096	ORB_EA (XAUUSD,M5)	2026.09.21 08:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.098	ORB_EA (XAUUSD,M5)	2026.09.21 09:00:00   ORB [XAUUSD / 26021001] ORB|0|20260921 confirmed close crossing SHORT
+CS	0	14:15:50.098	ORB_EA (XAUUSD,M5)	2026.09.21 09:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.100	ORB_EA (XAUUSD,M5)	2026.09.21 09:20:00   ORB [XAUUSD / 26021001] ORB|0|20260921 confirmed close crossing SHORT
+CS	0	14:15:50.100	ORB_EA (XAUUSD,M5)	2026.09.21 09:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.103	ORB_EA (XAUUSD,M5)	2026.09.21 09:55:00   ORB [XAUUSD / 26021001] ORB|0|20260921 confirmed close crossing SHORT
+CS	0	14:15:50.103	ORB_EA (XAUUSD,M5)	2026.09.21 09:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.105	ORB_EA (XAUUSD,M5)	2026.09.21 10:10:00   ORB [XAUUSD / 26021001] ORB|0|20260921 confirmed close crossing SHORT
+CS	0	14:15:50.105	ORB_EA (XAUUSD,M5)	2026.09.21 10:10:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.107	ORB_EA (XAUUSD,M5)	2026.09.21 10:25:00   ORB [XAUUSD / 26021001] ORB|0|20260921 confirmed close crossing SHORT
+CS	0	14:15:50.107	ORB_EA (XAUUSD,M5)	2026.09.21 10:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.114	ORB_EA (XAUUSD,M5)	2026.09.21 11:55:00   ORB [XAUUSD / 26021001] ORB|0|20260921 confirmed close crossing SHORT
+CS	0	14:15:50.114	ORB_EA (XAUUSD,M5)	2026.09.21 11:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.196	ORB_EA (XAUUSD,M5)	2026.09.22 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260922 equity baseline 994.00
+CS	0	14:15:50.243	ORB_EA (XAUUSD,M5)	2026.09.22 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260922 range high=4347.03 low=4322.32 server [2026.09.22 08:00,2026.09.22 08:30)
+CS	0	14:15:50.245	ORB_EA (XAUUSD,M5)	2026.09.22 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260922 confirmed close crossing SHORT
+CS	0	14:15:50.245	ORB_EA (XAUUSD,M5)	2026.09.22 08:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.248	ORB_EA (XAUUSD,M5)	2026.09.22 09:05:00   ORB [XAUUSD / 26021001] ORB|0|20260922 confirmed close crossing SHORT
+CS	0	14:15:50.248	ORB_EA (XAUUSD,M5)	2026.09.22 09:05:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.375	ORB_EA (XAUUSD,M5)	2026.09.23 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260923 equity baseline 994.00
+CS	0	14:15:50.405	ORB_EA (XAUUSD,M5)	2026.09.23 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260923 range high=4346.36 low=4339.93 server [2026.09.23 08:00,2026.09.23 08:30)
+CS	0	14:15:50.405	ORB_EA (XAUUSD,M5)	2026.09.23 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260923 confirmed close crossing SHORT
+CS	0	14:15:50.405	ORB_EA (XAUUSD,M5)	2026.09.23 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.520	ORB_EA (XAUUSD,M5)	2026.09.24 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260924 equity baseline 994.00
+CS	0	14:15:50.555	ORB_EA (XAUUSD,M5)	2026.09.24 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260924 range high=4295.89 low=4287.17 server [2026.09.24 08:00,2026.09.24 08:30)
+CS	0	14:15:50.556	ORB_EA (XAUUSD,M5)	2026.09.24 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260924 confirmed close crossing SHORT
+CS	0	14:15:50.556	ORB_EA (XAUUSD,M5)	2026.09.24 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.563	ORB_EA (XAUUSD,M5)	2026.09.24 09:15:00   ORB [XAUUSD / 26021001] ORB|0|20260924 confirmed close crossing SHORT
+CS	0	14:15:50.563	ORB_EA (XAUUSD,M5)	2026.09.24 09:15:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:50.680	ORB_EA (XAUUSD,M5)	2026.09.25 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260925 equity baseline 994.00
+CS	0	14:15:50.713	ORB_EA (XAUUSD,M5)	2026.09.25 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260925 range high=4264.29 low=4255.70 server [2026.09.25 08:00,2026.09.25 08:30)
+CS	0	14:15:50.713	ORB_EA (XAUUSD,M5)	2026.09.25 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:50.889	ORB_EA (XAUUSD,M5)	2026.09.28 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260928 equity baseline 994.00
+CS	0	14:15:50.933	ORB_EA (XAUUSD,M5)	2026.09.28 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260928 range high=4197.25 low=4184.88 server [2026.09.28 08:00,2026.09.28 08:30)
+CS	0	14:15:50.934	ORB_EA (XAUUSD,M5)	2026.09.28 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260928 confirmed close crossing SHORT
+CS	0	14:15:50.934	ORB_EA (XAUUSD,M5)	2026.09.28 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.069	ORB_EA (XAUUSD,M5)	2026.09.29 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260929 equity baseline 994.00
+CS	0	14:15:51.108	ORB_EA (XAUUSD,M5)	2026.09.29 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260929 range high=4132.67 low=4125.50 server [2026.09.29 08:00,2026.09.29 08:30)
+CS	0	14:15:51.109	ORB_EA (XAUUSD,M5)	2026.09.29 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260929 confirmed close crossing SHORT
+CS	0	14:15:51.109	ORB_EA (XAUUSD,M5)	2026.09.29 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.110	ORB_EA (XAUUSD,M5)	2026.09.29 08:40:00   ORB [XAUUSD / 26021001] BLOCK spread points
+CS	0	14:15:51.237	ORB_EA (XAUUSD,M5)	2026.09.30 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260930 equity baseline 994.00
+CS	0	14:15:51.266	ORB_EA (XAUUSD,M5)	2026.09.30 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260930 range high=4182.24 low=4165.47 server [2026.09.30 08:00,2026.09.30 08:30)
+CS	0	14:15:51.269	ORB_EA (XAUUSD,M5)	2026.09.30 09:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.271	ORB_EA (XAUUSD,M5)	2026.09.30 09:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.271	ORB_EA (XAUUSD,M5)	2026.09.30 09:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.361	ORB_EA (XAUUSD,M5)	2026.10.01 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261001 equity baseline 994.00
+CS	0	14:15:51.386	ORB_EA (XAUUSD,M5)	2026.10.01 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261001 range high=4187.17 low=4179.13 server [2026.10.01 08:00,2026.10.01 08:30)
+CS	0	14:15:51.387	ORB_EA (XAUUSD,M5)	2026.10.01 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.389	ORB_EA (XAUUSD,M5)	2026.10.01 08:50:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.390	ORB_EA (XAUUSD,M5)	2026.10.01 09:00:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.397	ORB_EA (XAUUSD,M5)	2026.10.01 10:15:00   ORB [XAUUSD / 26021001] ORB|0|20261001 confirmed close crossing SHORT
+CS	0	14:15:51.397	ORB_EA (XAUUSD,M5)	2026.10.01 10:15:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.507	ORB_EA (XAUUSD,M5)	2026.10.02 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261002 equity baseline 994.00
+CS	0	14:15:51.535	ORB_EA (XAUUSD,M5)	2026.10.02 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261002 range high=4192.11 low=4183.90 server [2026.10.02 08:00,2026.10.02 08:30)
+CS	0	14:15:51.539	ORB_EA (XAUUSD,M5)	2026.10.02 09:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.543	ORB_EA (XAUUSD,M5)	2026.10.02 09:40:00   ORB [XAUUSD / 26021001] ORB|0|20261002 confirmed close crossing SHORT
+CS	0	14:15:51.543	ORB_EA (XAUUSD,M5)	2026.10.02 09:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.547	ORB_EA (XAUUSD,M5)	2026.10.02 10:20:00   ORB [XAUUSD / 26021001] ORB|0|20261002 confirmed close crossing SHORT
+CS	0	14:15:51.547	ORB_EA (XAUUSD,M5)	2026.10.02 10:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.549	ORB_EA (XAUUSD,M5)	2026.10.02 10:40:00   ORB [XAUUSD / 26021001] ORB|0|20261002 confirmed close crossing SHORT
+CS	0	14:15:51.549	ORB_EA (XAUUSD,M5)	2026.10.02 10:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.552	ORB_EA (XAUUSD,M5)	2026.10.02 11:10:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.554	ORB_EA (XAUUSD,M5)	2026.10.02 11:35:00   ORB [XAUUSD / 26021001] ORB|0|20261002 confirmed close crossing SHORT
+CS	0	14:15:51.554	ORB_EA (XAUUSD,M5)	2026.10.02 11:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.642	ORB_EA (XAUUSD,M5)	2026.10.05 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261005 equity baseline 994.00
+CS	0	14:15:51.670	ORB_EA (XAUUSD,M5)	2026.10.05 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261005 range high=4139.84 low=4130.35 server [2026.10.05 08:00,2026.10.05 08:30)
+CS	0	14:15:51.671	ORB_EA (XAUUSD,M5)	2026.10.05 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.672	ORB_EA (XAUUSD,M5)	2026.10.05 09:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.762	ORB_EA (XAUUSD,M5)	2026.10.06 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261006 equity baseline 994.00
+CS	0	14:15:51.792	ORB_EA (XAUUSD,M5)	2026.10.06 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261006 range high=4125.45 low=4119.88 server [2026.10.06 08:00,2026.10.06 08:30)
+CS	0	14:15:51.794	ORB_EA (XAUUSD,M5)	2026.10.06 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20261006 confirmed close crossing SHORT
+CS	0	14:15:51.794	ORB_EA (XAUUSD,M5)	2026.10.06 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.795	ORB_EA (XAUUSD,M5)	2026.10.06 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.891	ORB_EA (XAUUSD,M5)	2026.10.07 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261007 equity baseline 994.00
+CS	0	14:15:51.925	ORB_EA (XAUUSD,M5)	2026.10.07 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261007 range high=4136.46 low=4131.03 server [2026.10.07 08:00,2026.10.07 08:30)
+CS	0	14:15:51.927	ORB_EA (XAUUSD,M5)	2026.10.07 09:00:00   ORB [XAUUSD / 26021001] ORB|0|20261007 confirmed close crossing SHORT
+CS	0	14:15:51.927	ORB_EA (XAUUSD,M5)	2026.10.07 09:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.928	ORB_EA (XAUUSD,M5)	2026.10.07 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20261007 confirmed close crossing SHORT
+CS	0	14:15:51.928	ORB_EA (XAUUSD,M5)	2026.10.07 09:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.930	ORB_EA (XAUUSD,M5)	2026.10.07 10:00:00   ORB [XAUUSD / 26021001] ORB|0|20261007 confirmed close crossing SHORT
+CS	0	14:15:51.930	ORB_EA (XAUUSD,M5)	2026.10.07 10:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.931	ORB_EA (XAUUSD,M5)	2026.10.07 10:20:00   ORB [XAUUSD / 26021001] ORB|0|20261007 confirmed close crossing SHORT
+CS	0	14:15:51.931	ORB_EA (XAUUSD,M5)	2026.10.07 10:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:51.932	ORB_EA (XAUUSD,M5)	2026.10.07 10:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.932	ORB_EA (XAUUSD,M5)	2026.10.07 10:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:51.935	ORB_EA (XAUUSD,M5)	2026.10.07 11:20:00   ORB [XAUUSD / 26021001] ORB|0|20261007 confirmed close crossing SHORT
+CS	0	14:15:51.935	ORB_EA (XAUUSD,M5)	2026.10.07 11:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.007	ORB_EA (XAUUSD,M5)	2026.10.08 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261008 equity baseline 994.00
+CS	0	14:15:52.038	ORB_EA (XAUUSD,M5)	2026.10.08 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261008 range high=4135.59 low=4127.95 server [2026.10.08 08:00,2026.10.08 08:30)
+CS	0	14:15:52.039	ORB_EA (XAUUSD,M5)	2026.10.08 08:45:00   ORB [XAUUSD / 26021001] ORB|0|20261008 confirmed close crossing SHORT
+CS	0	14:15:52.039	ORB_EA (XAUUSD,M5)	2026.10.08 08:45:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.046	ORB_EA (XAUUSD,M5)	2026.10.08 10:30:00   ORB [XAUUSD / 26021001] ORB|0|20261008 confirmed close crossing SHORT
+CS	0	14:15:52.046	ORB_EA (XAUUSD,M5)	2026.10.08 10:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.052	ORB_EA (XAUUSD,M5)	2026.10.08 11:30:00   ORB [XAUUSD / 26021001] ORB|0|20261008 confirmed close crossing SHORT
+CS	0	14:15:52.052	ORB_EA (XAUUSD,M5)	2026.10.08 11:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.130	ORB_EA (XAUUSD,M5)	2026.10.09 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261009 equity baseline 994.00
+CS	0	14:15:52.153	ORB_EA (XAUUSD,M5)	2026.10.09 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261009 range high=4192.61 low=4182.04 server [2026.10.09 08:00,2026.10.09 08:30)
+CS	0	14:15:52.154	ORB_EA (XAUUSD,M5)	2026.10.09 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20261009 confirmed close crossing LONG
+CS	0	14:15:52.154	ORB_EA (XAUUSD,M5)	2026.10.09 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.155	ORB_EA (XAUUSD,M5)	2026.10.09 09:00:00   ORB [XAUUSD / 26021001] ORB|0|20261009 confirmed close crossing LONG
+CS	0	14:15:52.155	ORB_EA (XAUUSD,M5)	2026.10.09 09:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.157	ORB_EA (XAUUSD,M5)	2026.10.09 09:20:00   ORB [XAUUSD / 26021001] ORB|0|20261009 confirmed close crossing LONG
+CS	0	14:15:52.157	ORB_EA (XAUUSD,M5)	2026.10.09 09:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.159	ORB_EA (XAUUSD,M5)	2026.10.09 09:40:00   ORB [XAUUSD / 26021001] ORB|0|20261009 confirmed close crossing LONG
+CS	0	14:15:52.159	ORB_EA (XAUUSD,M5)	2026.10.09 09:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.163	ORB_EA (XAUUSD,M5)	2026.10.09 10:50:00   ORB [XAUUSD / 26021001] ORB|0|20261009 confirmed close crossing LONG
+CS	0	14:15:52.163	ORB_EA (XAUUSD,M5)	2026.10.09 10:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.247	ORB_EA (XAUUSD,M5)	2026.10.12 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261012 equity baseline 994.00
+CS	0	14:15:52.275	ORB_EA (XAUUSD,M5)	2026.10.12 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261012 range high=4195.72 low=4183.15 server [2026.10.12 08:00,2026.10.12 08:30)
+CS	0	14:15:52.278	ORB_EA (XAUUSD,M5)	2026.10.12 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:52.285	ORB_EA (XAUUSD,M5)	2026.10.12 10:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:52.285	ORB_EA (XAUUSD,M5)	2026.10.12 10:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:52.352	ORB_EA (XAUUSD,M5)	2026.10.13 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261013 equity baseline 994.00
+CS	0	14:15:52.387	ORB_EA (XAUUSD,M5)	2026.10.13 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261013 range high=4200.60 low=4194.15 server [2026.10.13 08:00,2026.10.13 08:30)
+CS	0	14:15:52.387	ORB_EA (XAUUSD,M5)	2026.10.13 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:52.466	ORB_EA (XAUUSD,M5)	2026.10.14 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261014 equity baseline 994.00
+CS	0	14:15:52.492	ORB_EA (XAUUSD,M5)	2026.10.14 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261014 range high=4165.95 low=4156.89 server [2026.10.14 08:00,2026.10.14 08:30)
+CS	0	14:15:52.493	ORB_EA (XAUUSD,M5)	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] ORB|0|20261014 confirmed close crossing SHORT
+CS	0	14:15:52.493	ORB_EA (XAUUSD,M5)	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.496	ORB_EA (XAUUSD,M5)	2026.10.14 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20261014 confirmed close crossing SHORT
+CS	0	14:15:52.496	ORB_EA (XAUUSD,M5)	2026.10.14 09:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.602	ORB_EA (XAUUSD,M5)	2026.10.15 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261015 equity baseline 994.00
+CS	0	14:15:52.632	ORB_EA (XAUUSD,M5)	2026.10.15 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261015 range high=4147.37 low=4140.48 server [2026.10.15 08:00,2026.10.15 08:30)
+CS	0	14:15:52.634	ORB_EA (XAUUSD,M5)	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing SHORT
+CS	0	14:15:52.634	ORB_EA (XAUUSD,M5)	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.640	ORB_EA (XAUUSD,M5)	2026.10.15 10:20:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing SHORT
+CS	0	14:15:52.640	ORB_EA (XAUUSD,M5)	2026.10.15 10:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.642	ORB_EA (XAUUSD,M5)	2026.10.15 11:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:52.751	ORB_EA (XAUUSD,M5)	2026.10.16 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261016 equity baseline 994.00
+CS	0	14:15:52.778	ORB_EA (XAUUSD,M5)	2026.10.16 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 range high=4175.78 low=4169.69 server [2026.10.16 08:00,2026.10.16 08:30)
+CS	0	14:15:52.782	ORB_EA (XAUUSD,M5)	2026.10.16 09:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:52.782	ORB_EA (XAUUSD,M5)	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 confirmed close crossing LONG
+CS	0	14:15:52.782	ORB_EA (XAUUSD,M5)	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.855	ORB_EA (XAUUSD,M5)	2026.10.19 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261019 equity baseline 994.00
+CS	0	14:15:52.889	ORB_EA (XAUUSD,M5)	2026.10.19 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261019 range high=4184.25 low=4173.93 server [2026.10.19 08:00,2026.10.19 08:30)
+CS	0	14:15:52.891	ORB_EA (XAUUSD,M5)	2026.10.19 08:45:00   ORB [XAUUSD / 26021001] ORB|0|20261019 confirmed close crossing LONG
+CS	0	14:15:52.891	ORB_EA (XAUUSD,M5)	2026.10.19 08:45:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.893	ORB_EA (XAUUSD,M5)	2026.10.19 09:00:00   ORB [XAUUSD / 26021001] ORB|0|20261019 confirmed close crossing LONG
+CS	0	14:15:52.893	ORB_EA (XAUUSD,M5)	2026.10.19 09:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.897	ORB_EA (XAUUSD,M5)	2026.10.19 10:05:00   ORB [XAUUSD / 26021001] ORB|0|20261019 confirmed close crossing LONG
+CS	0	14:15:52.897	ORB_EA (XAUUSD,M5)	2026.10.19 10:05:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.898	ORB_EA (XAUUSD,M5)	2026.10.19 10:20:00   ORB [XAUUSD / 26021001] ORB|0|20261019 confirmed close crossing LONG
+CS	0	14:15:52.898	ORB_EA (XAUUSD,M5)	2026.10.19 10:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:52.900	ORB_EA (XAUUSD,M5)	2026.10.19 11:00:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:52.905	ORB_EA (XAUUSD,M5)	2026.10.19 11:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	14:15:52.988	ORB_EA (XAUUSD,M5)	2026.10.20 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261020 equity baseline 994.00
+CS	0	14:15:53.024	ORB_EA (XAUUSD,M5)	2026.10.20 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261020 range high=4144.25 low=4132.16 server [2026.10.20 08:00,2026.10.20 08:30)
+CS	0	14:15:53.024	ORB_EA (XAUUSD,M5)	2026.10.20 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20261020 confirmed close crossing SHORT
+CS	0	14:15:53.024	ORB_EA (XAUUSD,M5)	2026.10.20 08:35:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:53.037	ORB_EA (XAUUSD,M5)	2026.10.20 10:10:00   ORB [XAUUSD / 26021001] ORB|0|20261020 confirmed close crossing SHORT
+CS	0	14:15:53.037	ORB_EA (XAUUSD,M5)	2026.10.20 10:10:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:53.039	ORB_EA (XAUUSD,M5)	2026.10.20 10:30:00   ORB [XAUUSD / 26021001] ORB|0|20261020 confirmed close crossing SHORT
+CS	0	14:15:53.039	ORB_EA (XAUUSD,M5)	2026.10.20 10:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	14:15:53.120	Tester	final balance 994.00 USD
+CS	0	14:15:53.145	Tester	XAUUSD,M5: 37629891 ticks, 17845 bars generated. Environment synchronized in 0:00:00.113. Test passed in 0:00:12.072 (including ticks preprocessing 0:00:02.984).
+CS	0	14:15:53.146	Tester	XAUUSD,M5: total time from login to stop testing 0:00:12.185 (including 0:00:00.113 for history data synchronization)
+CS	0	14:15:53.146	Tester	990 Mb memory used including 45 Mb of history data, 768 Mb of tick data
+CS	0	14:15:53.146	Tester	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261021.log" written
+CS	0	14:15:53.146	Tester	test Experts\ORB_EA.ex5 on XAUUSD,M5 thread finished
+CS	0	14:15:53.171	127.0.0.1	prepare for shutdown
+CS	0	14:15:53.171	127.0.0.1	shutdown finished
+CS	0	14:21:21.140	Server	MetaTester 5 stopped

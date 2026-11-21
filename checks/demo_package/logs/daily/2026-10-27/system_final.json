@@ -1,0 +1,14 @@
+{
+  "At": "2026-10-27T19:28:14.2882905+01:00",
+  "Power": {
+    "PowerOnline": true,
+    "Charging": true,
+    "Discharging": false
+  },
+  "Battery": {
+    "EstimatedChargeRemaining": 76,
+    "BatteryStatus": 2
+  },
+  "TimeStatus": "Leap Indicator: 3(not synchronized)\r\nStratum: 0 (unspecified)\r\nPrecision: -23 (119.209ns per tick)\r\nRoot Delay: 0.1940193s\r\nRoot Dispersion: 9.2531987s\r\nReferenceId: 0x00000000 (unspecified)\r\nLast Successful Sync Time: 10/27/2026 7:11:04 PM\r\nSource: time.windows.com,0x9 \r\nPoll Interval: 10 (1024s)\r\n\r\nPhase Offset: 1.4831258s\r\nClockRate: 0.0156250s\r\nState Machine: 0 (Unset)\r\nTime Source Flags: 0 (None)\r\nServer Role: 0 (None)\r\nLast Sync Error: 1 (The computer did not resync because no time data was available.)\r\nTime since Last Good Sync Time: 1028.7672912s\r\n\r\n",
+  "FreeBytes": 12428898304
+}

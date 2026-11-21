@@ -1,0 +1,25 @@
+﻿{
+    "started_UTC":  "2026-10-25T01:21:29.2682547+00:00",
+    "approved_action":  "A3 Windows Time Automatic + start + resync existing peer",
+    "before":  {
+                   "Name":  "w32time",
+                   "State":  "Stopped",
+                   "StartMode":  "Manual"
+               },
+    "peer_before":  "time.windows.com,0x9",
+    "resync_output":  "Sending resync command to local computer\r\nThe computer did not resync because no time data was available.",
+    "resync_exit":  0,
+    "status_output":  "Leap Indicator: 3(not synchronized)\r\nStratum: 0 (unspecified)\r\nPrecision: -23 (119.209ns per tick)\r\nRoot Delay: 0.1588262s\r\nRoot Dispersion: 8.8073237s\r\nReferenceId: 0x00000000 (unspecified)\r\nLast Successful Sync Time: 10/25/2026 2:21:31 AM\r\nSource: time.windows.com,0x9 \r\nPoll Interval: 10 (1024s)\r\n\r\nPhase Offset: -1.0372054s\r\nClockRate: 0.0156250s\r\nState Machine: 0 (Unset)\r\nTime Source Flags: 0 (None)\r\nServer Role: 0 (None)\r\nLast Sync Error: 1 (The computer did not resync because no time data was available.)\r\nTime since Last Good Sync Time: 0.0414938s",
+    "status_exit":  0,
+    "source_output":  "time.windows.com,0x9",
+    "source_exit":  0,
+    "after":  {
+                  "Name":  "w32time",
+                  "State":  "Running",
+                  "StartMode":  "Auto"
+              },
+    "peer_after":  "time.windows.com,0x9",
+    "peer_unchanged":  true,
+    "success":  true,
+    "finished_UTC":  "2026-10-25T01:21:30.7596370+00:00"
+}

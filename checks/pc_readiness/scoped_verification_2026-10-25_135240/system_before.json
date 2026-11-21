@@ -1,0 +1,46 @@
+{
+  "CheckedAt": "2026-10-25T13:53:54.8062131+01:00",
+  "TimeService": {
+    "Name": "w32time",
+    "State": "Running",
+    "StartMode": "Auto"
+  },
+  "Update": {
+    "ActiveHoursStart": 6,
+    "ActiveHoursEnd": 18,
+    "SmartActiveHoursState": 0,
+    "PauseUpdatesExpiryTime": "2026-11-29T01:17:09Z",
+    "PauseFeatureUpdatesEndTime": "2026-11-29T01:17:09Z",
+    "PauseQualityUpdatesEndTime": "2026-11-29T01:17:09Z"
+  },
+  "PolicyFlags": {
+    "PausedFeatureStatus": 1,
+    "PausedQualityStatus": 1
+  },
+  "PendingWUReboot": false,
+  "PendingCBSReboot": false,
+  "PendingRename": {
+    "PendingFileRenameOperations": [
+      "*1\\??\\C:\\Windows\\System32\\gamingservicesproxy_16.dll.0",
+      "",
+      "*1\\??\\C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\1.3.299.15",
+      "",
+      "*1\\??\\C:\\Program Files (x86)\\Microsoft\\Edge\\Temp\\23392_2017623213\\old_msedge.exe",
+      "",
+      "*1\\??\\C:\\Program Files (x86)\\Microsoft\\Edge\\Temp\\23392_2017623213",
+      "",
+      "*1\\??\\C:\\Program Files (x86)\\Microsoft\\Edge\\Temp",
+      ""
+    ]
+  },
+  "MT5": {
+    "ProcessId": 14720,
+    "CreationDate": "2026-10-24T21:08:20.987142+01:00",
+    "ExecutablePath": "C:\\Program Files\\MetaTrader 5\\terminal64.exe"
+  },
+  "BatteryPower": {
+    "PowerOnline": false,
+    "Charging": false,
+    "Discharging": true
+  }
+}

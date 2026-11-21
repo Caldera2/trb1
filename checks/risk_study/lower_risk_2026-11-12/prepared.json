@@ -1,0 +1,31 @@
+{
+  "prepared_UTC": "2026-11-12T18:34:05.866612+00:00",
+  "cases": [
+    {
+      "risk_pct": "0.1",
+      "symbol": "EURUSD"
+    },
+    {
+      "risk_pct": "0.1",
+      "symbol": "GBPUSD"
+    },
+    {
+      "risk_pct": "0.1",
+      "symbol": "USDJPY"
+    },
+    {
+      "risk_pct": "0.25",
+      "symbol": "EURUSD"
+    },
+    {
+      "risk_pct": "0.25",
+      "symbol": "GBPUSD"
+    },
+    {
+      "risk_pct": "0.25",
+      "symbol": "USDJPY"
+    }
+  ],
+  "baseline": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\risk_scaling\\0p5",
+  "frozen_build": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27"
+}

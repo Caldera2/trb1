@@ -1,0 +1,23 @@
+{
+  "probe_UTC": "2026-10-21T22:25:24.462773+00:00",
+  "read_only_no_orders": true,
+  "symbol": "ETHUSD",
+  "range_date": "2026-10-20",
+  "range_source": "Completed native EA Journal, default SERVER 08:00-08:30",
+  "range_high": "2413.47",
+  "range_low": "2406.09",
+  "hypothetical_entry_high_plus_default_buffer": "2413.57",
+  "hypothetical_SL": "2406.09",
+  "illustration_equity_USD": 993,
+  "budget_USD": "4.965",
+  "minimum_lot": 0.01,
+  "volume_step": 0.01,
+  "API_minimum_lot_profit_USD": -0.08,
+  "raw_lots_from_EA_formula": "0.620625",
+  "downward_rounded_lots_from_EA_formula": "0.62",
+  "API_full_volume_profit_at_SL_USD": -4.63,
+  "unrounded_mathematical_full_volume_SL_loss_USD": "4.63760",
+  "margin_USD_current_environment": 3.74,
+  "trade_mode_current": 3,
+  "note": "Hypothetical sizing arithmetic using a real recorded range. No actual signal, executable historical Ask, accepted filter chain, order or trade is claimed. Default spread filter rejected actual ETH candidates; current permission is CLOSEONLY."
+}

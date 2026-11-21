@@ -1,0 +1,14 @@
+{
+  "build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "from": "2026-11-02",
+  "through": "2026-11-02",
+  "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "broker_dates_verified": false,
+  "all_76_inputs_verified": false,
+  "complete_days": [],
+  "note": "TEMPLATE: populate only after fresh same-date real-tick runs, native report and journal verification; never simply relabel the July baseline."
+}

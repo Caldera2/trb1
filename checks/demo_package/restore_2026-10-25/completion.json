@@ -1,0 +1,56 @@
+{
+  "observed_UTC": "2026-10-25T01:50:30.595152+00:00",
+  "status": "FOUR FROZEN INSTANCES RESTORED AND VERIFIED",
+  "authorization": "User: Verify and restore frozen instances",
+  "instances": [
+    {
+      "chart_id": "82284240355065",
+      "symbol": "EURUSD",
+      "period": "5",
+      "expert": "ORB_EA",
+      "script": "",
+      "window_handle": "133524"
+    },
+    {
+      "chart_id": "82284247989037",
+      "symbol": "GBPUSD",
+      "period": "5",
+      "expert": "ORB_EA",
+      "script": "",
+      "window_handle": "68000"
+    },
+    {
+      "chart_id": "82284254418140",
+      "symbol": "USDJPY",
+      "period": "5",
+      "expert": "ORB_EA",
+      "script": "",
+      "window_handle": "68008"
+    },
+    {
+      "chart_id": "82368160752674",
+      "symbol": "USDCAD",
+      "period": "5",
+      "expert": "Equity_Logger",
+      "script": "ORB_Activation_Audit",
+      "window_handle": "68016"
+    }
+  ],
+  "all_228_loaded_inputs_verified": true,
+  "frozen_ORB_files_verified": 6,
+  "logger_unchanged": true,
+  "algo_trading": true,
+  "positions": 0,
+  "orders": 0,
+  "saved_profile": "ORB_Forward_Frozen_20261025",
+  "profile_chart_count": 31,
+  "profile_inputs_verified": 228,
+  "MT5_restarted_by_restoration": false,
+  "MT5_PID": 14720,
+  "source_binary_preset_changes": false,
+  "logger_runtime": "restore_2026-10-25/logger_runtime.json",
+  "gap_remains_missing_evidence": true,
+  "actual_terminal_restart": "NOT EXERCISED",
+  "natural_trade_restart_cases": "NOT EXERCISED; no open trades during restoration",
+  "Monday_range_and_first_trade_checks": "PENDING"
+}

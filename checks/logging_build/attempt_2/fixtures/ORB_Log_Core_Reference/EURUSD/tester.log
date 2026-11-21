@@ -1,0 +1,9 @@
+ON	0	13:32:52.763	Tester	"ORB_Log_Core_Reference.ex5" X64
+HD	0	13:32:52.817	Tester	EURUSD: history data begins from 2016.12.27 00:00
+PN	0	13:32:52.817	Tester	EURUSD: ticks data begins from 2023.07.03 00:00
+LG	0	13:32:52.817	Tester	EURUSD: history data begins from 2016.12.27 00:00
+DP	0	13:32:52.817	Tester	EURUSD: ticks data begins from 2023.07.03 00:00
+ED	0	13:32:52.817	Core 1	connecting to 127.0.0.1:3000
+QQ	0	13:32:52.833	Core 1	connected
+JH	0	13:32:52.844	Core 1	authorized (agent build 6230)
+HM	0	13:32:52.854	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_Log_Core_Reference.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00

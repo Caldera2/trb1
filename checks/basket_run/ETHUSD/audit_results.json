@@ -1,0 +1,492 @@
+{
+  "symbol": "ETHUSD",
+  "report_fields": {
+    "Expert": "ORB_EA",
+    "Symbol": "ETHUSD",
+    "Period": "M5 (2026.07.22 - 2026.10.21)",
+    "Inputs": "01 Identity and signal=",
+    "Company": "Jarocel (Pty) Ltd",
+    "Currency": "USD",
+    "Initial Deposit": "993.00",
+    "Leverage": "1:1000",
+    "History Quality": "100% real ticks",
+    "Bars": "26202",
+    "Ticks": "7236884",
+    "Symbols": "0",
+    "Total Net Profit": "0.00",
+    "Balance Drawdown Absolute": "0.00",
+    "Equity Drawdown Absolute": "0.00",
+    "Gross Profit": "0.00",
+    "Balance Drawdown Maximal": "0.00 (0.00%)",
+    "Equity Drawdown Maximal": "0.00 (0.00%)",
+    "Gross Loss": "0.00",
+    "Balance Drawdown Relative": "0.00% (0.00)",
+    "Equity Drawdown Relative": "0.00% (0.00)",
+    "Profit Factor": "0.00",
+    "Expected Payoff": "0.00",
+    "Margin Level": "",
+    "Recovery Factor": "0.00",
+    "Sharpe Ratio": "0.00",
+    "Z-Score": "0.00 (0.00%)",
+    "AHPR": "0.0000 (0.00%)",
+    "LR Correlation": "0.00",
+    "OnTester result": "0",
+    "GHPR": "0.0000 (0.00%)",
+    "LR Standard Error": "0.00",
+    "Total Trades": "0",
+    "Short Trades (won %)": "0 (0.00%)",
+    "Long Trades (won %)": "0 (0.00%)",
+    "Total Deals": "0",
+    "Profit Trades (% of total)": "0 (0.00%)",
+    "Loss Trades (% of total)": "0 (0.00%)",
+    "Largest profit trade": "0.00",
+    "Largest loss trade": "0.00",
+    "Average profit trade": "0.00",
+    "Average loss trade": "0.00",
+    "Maximum consecutive wins ($)": "0 (0.00)",
+    "Maximum consecutive losses ($)": "0 (0.00)",
+    "Maximal consecutive profit (count)": "0.00 (0)",
+    "Maximal consecutive loss (count)": "0.00 (0)",
+    "Average consecutive wins": "0",
+    "Average consecutive losses": "0",
+    "Correlation (Profits,MFE)": "0.00",
+    "Correlation (Profits,MAE)": "0.00",
+    "Correlation (MFE,MAE)": "0.0000",
+    "Minimal position holding time": "0:00:00",
+    "Maximal position holding time": "0:00:00",
+    "Average position holding time": "0:00:00"
+  },
+  "trading_days": 91,
+  "eligible_weekdays": 65,
+  "trades": 0,
+  "completed_ranges": 76,
+  "ranges": {
+    "20260722": [
+      1936.63,
+      1921.31
+    ],
+    "20260723": [
+      1925.3,
+      1917.98
+    ],
+    "20260724": [
+      1880.96,
+      1872.8
+    ],
+    "20260727": [
+      1959.7,
+      1951.7
+    ],
+    "20260728": [
+      1888.97,
+      1877.94
+    ],
+    "20260729": [
+      1910.14,
+      1902.85
+    ],
+    "20260730": [
+      1903.76,
+      1899.38
+    ],
+    "20260731": [
+      1908.65,
+      1903.8
+    ],
+    "20260802": [
+      1882.02,
+      1876.18
+    ],
+    "20260803": [
+      1858.11,
+      1852.93
+    ],
+    "20260804": [
+      1870.09,
+      1864.06
+    ],
+    "20260805": [
+      1877.25,
+      1866.6
+    ],
+    "20260806": [
+      1918.24,
+      1906.89
+    ],
+    "20260807": [
+      1898.87,
+      1895.92
+    ],
+    "20260810": [
+      1921.24,
+      1915.8
+    ],
+    "20260812": [
+      1891.64,
+      1887.5
+    ],
+    "20260813": [
+      1900.51,
+      1892.4
+    ],
+    "20260814": [
+      1886.23,
+      1881.16
+    ],
+    "20260817": [
+      1904.23,
+      1900.02
+    ],
+    "20260818": [
+      1898.92,
+      1895.11
+    ],
+    "20260819": [
+      1913.72,
+      1910.1
+    ],
+    "20260820": [
+      2256.48,
+      2249.13
+    ],
+    "20260821": [
+      2361.8,
+      2348.68
+    ],
+    "20260822": [
+      2517.87,
+      2381.51
+    ],
+    "20260823": [
+      2386.37,
+      2355.21
+    ],
+    "20260824": [
+      2459.31,
+      2432.71
+    ],
+    "20260825": [
+      2508.72,
+      2492.62
+    ],
+    "20260826": [
+      2463.69,
+      2451.01
+    ],
+    "20260827": [
+      2490.58,
+      2482.96
+    ],
+    "20260828": [
+      2489.56,
+      2481.58
+    ],
+    "20260829": [
+      2441.74,
+      2438.71
+    ],
+    "20260831": [
+      2441.17,
+      2413.64
+    ],
+    "20260901": [
+      2476.5,
+      2468.6
+    ],
+    "20260902": [
+      2422.37,
+      2409.01
+    ],
+    "20260903": [
+      2410.61,
+      2380.0
+    ],
+    "20260904": [
+      2516.02,
+      2505.94
+    ],
+    "20260905": [
+      2450.78,
+      2444.32
+    ],
+    "20260906": [
+      2506.45,
+      2500.55
+    ],
+    "20260907": [
+      2513.66,
+      2496.84
+    ],
+    "20260908": [
+      2484.27,
+      2475.47
+    ],
+    "20260909": [
+      2511.12,
+      2502.29
+    ],
+    "20260910": [
+      2482.03,
+      2473.9
+    ],
+    "20260911": [
+      2461.91,
+      2457.27
+    ],
+    "20260912": [
+      2512.66,
+      2508.9
+    ],
+    "20260914": [
+      2514.61,
+      2510.12
+    ],
+    "20260915": [
+      2493.55,
+      2477.89
+    ],
+    "20260916": [
+      2404.12,
+      2393.18
+    ],
+    "20260917": [
+      2445.18,
+      2438.08
+    ],
+    "20260918": [
+      2491.84,
+      2476.07
+    ],
+    "20260919": [
+      2631.93,
+      2619.46
+    ],
+    "20260920": [
+      2585.03,
+      2573.72
+    ],
+    "20260921": [
+      2672.77,
+      2658.46
+    ],
+    "20260922": [
+      2731.77,
+      2715.93
+    ],
+    "20260923": [
+      2779.79,
+      2764.24
+    ],
+    "20260924": [
+      2700.23,
+      2681.86
+    ],
+    "20260925": [
+      2682.64,
+      2674.92
+    ],
+    "20260928": [
+      2660.27,
+      2644.86
+    ],
+    "20260929": [
+      2673.51,
+      2664.02
+    ],
+    "20260930": [
+      2674.65,
+      2666.09
+    ],
+    "20261001": [
+      2715.13,
+      2704.65
+    ],
+    "20261002": [
+      2742.32,
+      2724.62
+    ],
+    "20261003": [
+      2676.94,
+      2673.42
+    ],
+    "20261005": [
+      2702.79,
+      2694.46
+    ],
+    "20261006": [
+      2706.0,
+      2700.68
+    ],
+    "20261007": [
+      2616.05,
+      2609.4
+    ],
+    "20261008": [
+      2574.75,
+      2560.08
+    ],
+    "20261009": [
+      2498.01,
+      2485.63
+    ],
+    "20261012": [
+      2571.52,
+      2559.86
+    ],
+    "20261013": [
+      2536.07,
+      2512.52
+    ],
+    "20261014": [
+      2514.59,
+      2502.24
+    ],
+    "20261015": [
+      2384.9,
+      2362.17
+    ],
+    "20261016": [
+      2456.98,
+      2444.22
+    ],
+    "20261017": [
+      2430.09,
+      2425.57
+    ],
+    "20261018": [
+      2417.58,
+      2411.06
+    ],
+    "20261019": [
+      2429.05,
+      2420.71
+    ],
+    "20261020": [
+      2413.47,
+      2406.09
+    ]
+  },
+  "block_counts": {
+    "EMA": 0,
+    "spread": 204,
+    "minimum_lot": 0,
+    "weekday": 32,
+    "other_filter": 0
+  },
+  "block_details": {
+    "spread points actual=485.00 max=40.00": 10,
+    "spread points actual=477.00 max=40.00": 5,
+    "spread points actual=474.00 max=40.00": 6,
+    "spread points actual=465.00 max=40.00": 13,
+    "spread points actual=501.00 max=40.00": 3,
+    "spread points actual=484.00 max=40.00": 6,
+    "spread points actual=475.00 max=40.00": 5,
+    "spread points actual=482.00 max=40.00": 7,
+    "spread points actual=483.00 max=40.00": 9,
+    "spread points actual=479.00 max=40.00": 7,
+    "spread points actual=505.00 max=40.00": 2,
+    "spread points actual=495.00 max=40.00": 4,
+    "spread points actual=491.00 max=40.00": 4,
+    "spread points actual=471.00 max=40.00": 4,
+    "session weekday": 32,
+    "spread points actual=486.00 max=40.00": 7,
+    "spread points actual=511.00 max=40.00": 2,
+    "spread points actual=468.00 max=40.00": 2,
+    "spread points actual=466.00 max=40.00": 2,
+    "spread points actual=493.00 max=40.00": 2,
+    "spread points actual=496.00 max=40.00": 2,
+    "spread points actual=489.00 max=40.00": 2,
+    "spread points actual=487.00 max=40.00": 6,
+    "spread points actual=476.00 max=40.00": 3,
+    "spread points actual=472.00 max=40.00": 5,
+    "spread points actual=481.00 max=40.00": 5,
+    "spread points actual=573.00 max=40.00": 1,
+    "spread points actual=563.00 max=40.00": 1,
+    "spread points actual=599.00 max=40.00": 2,
+    "spread points actual=504.00 max=40.00": 3,
+    "spread points actual=488.00 max=40.00": 2,
+    "spread points actual=499.00 max=40.00": 4,
+    "spread points actual=490.00 max=40.00": 7,
+    "spread points actual=497.00 max=40.00": 5,
+    "spread points actual=591.00 max=40.00": 1,
+    "spread points actual=642.00 max=40.00": 1,
+    "spread points actual=644.00 max=40.00": 2,
+    "spread points actual=542.00 max=40.00": 1,
+    "spread points actual=498.00 max=40.00": 2,
+    "spread points actual=507.00 max=40.00": 1,
+    "spread points actual=594.00 max=40.00": 1,
+    "spread points actual=506.00 max=40.00": 3,
+    "spread points actual=544.00 max=40.00": 1,
+    "spread points actual=503.00 max=40.00": 3,
+    "spread points actual=524.00 max=40.00": 1,
+    "spread points actual=509.00 max=40.00": 1,
+    "spread points actual=514.00 max=40.00": 2,
+    "spread points actual=492.00 max=40.00": 2,
+    "spread points actual=565.00 max=40.00": 1,
+    "spread points actual=678.00 max=40.00": 1,
+    "spread points actual=598.00 max=40.00": 1,
+    "spread points actual=470.00 max=40.00": 5,
+    "spread points actual=660.00 max=40.00": 1,
+    "spread points actual=480.00 max=40.00": 2,
+    "spread points actual=702.00 max=40.00": 1,
+    "spread points actual=522.00 max=40.00": 1,
+    "spread points actual=696.00 max=40.00": 1,
+    "spread points actual=572.00 max=40.00": 1,
+    "spread points actual=650.00 max=40.00": 1,
+    "spread points actual=508.00 max=40.00": 2,
+    "spread points actual=502.00 max=40.00": 1,
+    "spread points actual=530.00 max=40.00": 1,
+    "spread points actual=536.00 max=40.00": 1,
+    "spread points actual=611.00 max=40.00": 1,
+    "spread points actual=513.00 max=40.00": 1,
+    "spread points actual=607.00 max=40.00": 1,
+    "spread points actual=539.00 max=40.00": 2,
+    "spread points actual=519.00 max=40.00": 1,
+    "spread points actual=526.00 max=40.00": 1,
+    "spread points actual=494.00 max=40.00": 1,
+    "spread points actual=580.00 max=40.00": 1,
+    "spread points actual=718.00 max=40.00": 1,
+    "spread points actual=518.00 max=40.00": 2,
+    "spread points actual=534.00 max=40.00": 1
+  },
+  "incomplete_ranges": [
+    "2026.07.25 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260725 M1 coverage 29/30 (history unavailable or missing minutes)",
+    "2026.07.26 08:30:09   ORB [ETHUSD / 26021105] ORB|0|20260726 M1 coverage 29/30 (history unavailable or missing minutes)",
+    "2026.08.01 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260801 M1 coverage 29/30 (history unavailable or missing minutes)",
+    "2026.08.08 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260808 M1 coverage 26/30 (history unavailable or missing minutes)",
+    "2026.08.09 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260809 M1 coverage 26/30 (history unavailable or missing minutes)",
+    "2026.08.11 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260811 M1 coverage 27/30 (history unavailable or missing minutes)",
+    "2026.08.15 08:30:03   ORB [ETHUSD / 26021105] ORB|0|20260815 M1 coverage 26/30 (history unavailable or missing minutes)",
+    "2026.08.16 08:30:20   ORB [ETHUSD / 26021105] ORB|0|20260816 M1 coverage 27/30 (history unavailable or missing minutes)",
+    "2026.08.30 08:30:29   ORB [ETHUSD / 26021105] ORB|0|20260830 M1 coverage 29/30 (history unavailable or missing minutes)",
+    "2026.09.13 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260913 M1 coverage 26/30 (history unavailable or missing minutes)",
+    "2026.09.26 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260926 M1 coverage 29/30 (history unavailable or missing minutes)",
+    "2026.09.27 08:30:43   ORB [ETHUSD / 26021105] ORB|0|20260927 M1 coverage 29/30 (history unavailable or missing minutes)",
+    "2026.10.04 08:30:58   ORB [ETHUSD / 26021105] ORB|0|20261004 M1 coverage 26/30 (history unavailable or missing minutes)",
+    "2026.10.10 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261010 M1 coverage 29/30 (history unavailable or missing minutes)",
+    "2026.10.11 08:30:29   ORB [ETHUSD / 26021105] ORB|0|20261011 M1 coverage 29/30 (history unavailable or missing minutes)"
+  ],
+  "BE_changes": 0,
+  "wins": 0,
+  "losses": 0,
+  "zero_net": 0,
+  "BE_stop_exits": 0,
+  "time_exits": 0,
+  "daily_guard_closes": 0,
+  "lot_distribution": {},
+  "all_76_inputs_match": true,
+  "execution_issues": [],
+  "median_range_price": 8.45,
+  "spread_cap_price": 0.4,
+  "spread_cap_percent_of_median_range": 4.733727810650888,
+  "checked_spread_points": {
+    "count": 204,
+    "min": 465.0,
+    "median": 486.0,
+    "max": 718.0
+  },
+  "risk_anomalies": [],
+  "audited_position_ticks": 0,
+  "sample_trades": [],
+  "mechanics_status": "NOT EXERCISED"
+}

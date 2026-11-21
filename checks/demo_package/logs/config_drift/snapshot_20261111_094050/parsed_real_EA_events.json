@@ -1,0 +1,4322 @@
+[
+  {
+    "date": "2026-10-25",
+    "time": "02:42:43.467",
+    "ms": 1792896163467,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261025 equity baseline 994.04",
+    "source": "raw/archived_experts/003_MQL5_Logs_20261025_110057UTC.log",
+    "line": "DR\t0\t02:42:43.467\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261025 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-25",
+    "time": "02:42:43.629",
+    "ms": 1792896163629,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/003_MQL5_Logs_20261025_110057UTC.log",
+    "line": "GP\t0\t02:42:43.629\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-25",
+    "time": "02:42:43.629",
+    "ms": 1792896163629,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/003_MQL5_Logs_20261025_110057UTC.log",
+    "line": "MM\t0\t02:42:43.629\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-25",
+    "time": "02:43:20.354",
+    "ms": 1792896200354,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261025 equity baseline 994.04",
+    "source": "raw/archived_experts/003_MQL5_Logs_20261025_110057UTC.log",
+    "line": "JJ\t0\t02:43:20.354\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261025 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-25",
+    "time": "02:43:20.467",
+    "ms": 1792896200467,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/003_MQL5_Logs_20261025_110057UTC.log",
+    "line": "LH\t0\t02:43:20.467\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-25",
+    "time": "02:43:20.467",
+    "ms": 1792896200467,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/003_MQL5_Logs_20261025_110057UTC.log",
+    "line": "JE\t0\t02:43:20.467\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-25",
+    "time": "02:44:51.496",
+    "ms": 1792896291496,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261025 equity baseline 994.04",
+    "source": "raw/archived_experts/003_MQL5_Logs_20261025_110057UTC.log",
+    "line": "OR\t0\t02:44:51.496\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261025 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-25",
+    "time": "02:44:51.606",
+    "ms": 1792896291606,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/003_MQL5_Logs_20261025_110057UTC.log",
+    "line": "MP\t0\t02:44:51.606\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-25",
+    "time": "02:44:51.606",
+    "ms": 1792896291606,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/003_MQL5_Logs_20261025_110057UTC.log",
+    "line": "OL\t0\t02:44:51.606\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:51.167",
+    "ms": 1793004531167,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261025 equity baseline 994.04",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "LN\t0\t08:48:51.167\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261025 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:51.222",
+    "ms": 1793004531222,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261025 equity baseline 994.04",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "QK\t0\t08:48:51.222\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261025 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:51.281",
+    "ms": 1793004531281,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "LK\t0\t08:48:51.281\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:51.282",
+    "ms": 1793004531282,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "GE\t0\t08:48:51.282\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:51.331",
+    "ms": 1793004531331,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "GL\t0\t08:48:51.331\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:51.331",
+    "ms": 1793004531331,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "EP\t0\t08:48:51.331\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:51.345",
+    "ms": 1793004531345,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261025 equity baseline 994.04",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "HI\t0\t08:48:51.345\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261025 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:51.450",
+    "ms": 1793004531450,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "JD\t0\t08:48:51.450\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:51.450",
+    "ms": 1793004531450,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "DH\t0\t08:48:51.450\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:57.400",
+    "ms": 1793004537400,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261026 equity baseline 994.04",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "MJ\t0\t08:48:57.400\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261026 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:57.404",
+    "ms": 1793004537404,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261026 equity baseline 994.04",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "MG\t0\t08:48:57.404\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261026 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:57.412",
+    "ms": 1793004537412,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261026 range high=157.137 low=156.986 server [2026.10.26 08:00,2026.10.26 08:30)",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "FN\t0\t08:48:57.412\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261026 range high=157.137 low=156.986 server [2026.10.26 08:00,2026.10.26 08:30)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:57.445",
+    "ms": 1793004537445,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261026 range high=1.12200 low=1.12137 server [2026.10.26 08:00,2026.10.26 08:30)",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "HI\t0\t08:48:57.445\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261026 range high=1.12200 low=1.12137 server [2026.10.26 08:00,2026.10.26 08:30)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:58.478",
+    "ms": 1793004538478,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261026 equity baseline 994.04",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "NJ\t0\t08:48:58.478\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261026 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "08:48:58.494",
+    "ms": 1793004538494,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261026 range high=1.33756 low=1.33677 server [2026.10.26 08:00,2026.10.26 08:30)",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "CI\t0\t08:48:58.494\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261026 range high=1.33756 low=1.33677 server [2026.10.26 08:00,2026.10.26 08:30)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.107",
+    "ms": 1793005201107,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261026 equity baseline 994.04",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "JM\t0\t09:00:01.107\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261026 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.107",
+    "ms": 1793005201107,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261026 equity baseline 994.04",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "EN\t0\t09:00:01.107\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261026 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.182",
+    "ms": 1793005201182,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261026 equity baseline 994.04",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "HD\t0\t09:00:01.182\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261026 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.232",
+    "ms": 1793005201232,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "HN\t0\t09:00:01.232\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.269",
+    "ms": 1793005201269,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "QI\t0\t09:00:01.269\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.269",
+    "ms": 1793005201269,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "CD\t0\t09:00:01.269\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.314",
+    "ms": 1793005201314,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "JR\t0\t09:00:01.314\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.337",
+    "ms": 1793005201337,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "RM\t0\t09:00:01.337\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.337",
+    "ms": 1793005201337,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "DO\t0\t09:00:01.337\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.553",
+    "ms": 1793005201553,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "MF\t0\t09:00:01.553\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.554",
+    "ms": 1793005201554,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "KQ\t0\t09:00:01.554\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:01.554",
+    "ms": 1793005201554,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "QK\t0\t09:00:01.554\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:02.684",
+    "ms": 1793005202684,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261026 range high=1.33756 low=1.33677 server [2026.10.26 08:00,2026.10.26 08:30)",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "LJ\t0\t09:00:02.684\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261026 range high=1.33756 low=1.33677 server [2026.10.26 08:00,2026.10.26 08:30)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:02.702",
+    "ms": 1793005202702,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261026 range high=1.12200 low=1.12137 server [2026.10.26 08:00,2026.10.26 08:30)",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "IE\t0\t09:00:02.702\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261026 range high=1.12200 low=1.12137 server [2026.10.26 08:00,2026.10.26 08:30)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:00:03.250",
+    "ms": 1793005203250,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261026 range high=157.137 low=156.986 server [2026.10.26 08:00,2026.10.26 08:30)",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "DP\t0\t09:00:03.250\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261026 range high=157.137 low=156.986 server [2026.10.26 08:00,2026.10.26 08:30)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:15:04.285",
+    "ms": 1793006104285,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS session weekday",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "LR\t0\t09:15:04.285\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS session weekday"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:15:04.287",
+    "ms": 1793006104287,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS spread points actual=10.00 max=40.00",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "QJ\t0\t09:15:04.287\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:15:04.289",
+    "ms": 1793006104289,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "BLOCK closed higher-timeframe EMA",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "QE\t0\t09:15:04.289\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:30:04.278",
+    "ms": 1793007004278,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS session weekday",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "IO\t0\t09:30:04.278\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS session weekday"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:30:04.278",
+    "ms": 1793007004278,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS spread points actual=11.00 max=40.00",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "IN\t0\t09:30:04.278\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "09:30:04.278",
+    "ms": 1793007004278,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "BLOCK closed higher-timeframe EMA",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "LI\t0\t09:30:04.278\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:35:08.422",
+    "ms": 1793010908422,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS session weekday",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "EK\t0\t10:35:08.422\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS session weekday"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:35:08.424",
+    "ms": 1793010908424,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS spread points actual=10.00 max=40.00",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "DS\t0\t10:35:08.424\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:35:08.424",
+    "ms": 1793010908424,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS closed higher-timeframe EMA",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "JS\t0\t10:35:08.424\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:35:08.424",
+    "ms": 1793010908424,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261026 confirmed close crossing SHORT",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "MF\t0\t10:35:08.424\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261026 confirmed close crossing SHORT"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:35:08.425",
+    "ms": 1793010908425,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "SIZING budget=4.97020000 final_volume=0.04000000 native_SL_loss=4.00000000 entry=1.12100 SL=1.12200 currency=USD",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "QJ\t0\t10:35:08.425\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] SIZING budget=4.97020000 final_volume=0.04000000 native_SL_loss=4.00000000 entry=1.12100 SL=1.12200 currency=USD"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:35:12.494",
+    "ms": 1793010912494,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Accepted ORB|0|20261026 SELL entry=1.12105 SL=1.12200 TP=1.11900 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "RQ\t0\t10:35:12.494\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Accepted ORB|0|20261026 SELL entry=1.12105 SL=1.12200 TP=1.11900 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:35:12.495",
+    "ms": 1793010912495,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Recovered position 1374381188 original risk=0.00095",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "RO\t0\t10:35:12.495\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Recovered position 1374381188 original risk=0.00095"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:35:12.495",
+    "ms": 1793010912495,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB EURUSD OPEN SHORT entry=1.12105 fill=1.12105 SL=1.12200 TP=1.11900 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "GL\t0\t10:35:12.495\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.12105 fill=1.12105 SL=1.12200 TP=1.11900 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:40:05.608",
+    "ms": 1793011205608,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "CS\t0\t10:40:05.608\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:45:29.296",
+    "ms": 1793011529296,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "JN\t0\t10:45:29.296\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:50:05.321",
+    "ms": 1793011805321,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "NH\t0\t10:50:05.321\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "10:55:05.056",
+    "ms": 1793012105056,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "FK\t0\t10:55:05.056\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:00:04.250",
+    "ms": 1793012404250,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "EF\t0\t11:00:04.250\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:05:23.855",
+    "ms": 1793012723855,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "EP\t0\t11:05:23.855\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:10:06.135",
+    "ms": 1793013006135,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:10:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "IS\t0\t11:10:06.135\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:10:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:15:03.888",
+    "ms": 1793013303888,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "GM\t0\t11:15:03.888\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:20:04.019",
+    "ms": 1793013604019,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "HH\t0\t11:20:04.019\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:22:49.520",
+    "ms": 1793013769520,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "SL improved to 1.12105",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "QK\t0\t11:22:49.520\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] SL improved to 1.12105"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:25:05.830",
+    "ms": 1793013905830,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "FM\t0\t11:25:05.830\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:30:37.768",
+    "ms": 1793014237768,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:30:34 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "PH\t0\t11:30:37.768\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:30:34 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:35:06.462",
+    "ms": 1793014506462,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:35:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "IK\t0\t11:35:06.462\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:35:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:40:04.325",
+    "ms": 1793014804325,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "NE\t0\t11:40:04.325\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:45:03.895",
+    "ms": 1793015103895,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "EP\t0\t11:45:03.895\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:50:06.011",
+    "ms": 1793015406011,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "KR\t0\t11:50:06.011\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "11:55:04.115",
+    "ms": 1793015704115,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "KM\t0\t11:55:04.115\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:00:03.687",
+    "ms": 1793016003687,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "NH\t0\t12:00:03.687\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:05:04.519",
+    "ms": 1793016304519,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:05:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "PP\t0\t12:05:04.519\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:05:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:10:05.808",
+    "ms": 1793016605808,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:10:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "ER\t0\t12:10:05.808\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:10:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:15:04.926",
+    "ms": 1793016904926,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:15:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "NM\t0\t12:15:04.926\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:15:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:20:03.975",
+    "ms": 1793017203975,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "DO\t0\t12:20:03.975\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:25:03.961",
+    "ms": 1793017503961,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "MJ\t0\t12:25:03.961\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:30:03.777",
+    "ms": 1793017803777,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "LD\t0\t12:30:03.777\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:35:04.033",
+    "ms": 1793018104033,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "RG\t0\t12:35:04.033\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:40:03.665",
+    "ms": 1793018403665,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "JR\t0\t12:40:03.665\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:45:03.658",
+    "ms": 1793018703658,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "JL\t0\t12:45:03.658\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:50:03.534",
+    "ms": 1793019003534,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "GO\t0\t12:50:03.534\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "12:55:03.556",
+    "ms": 1793019303556,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "IJ\t0\t12:55:03.556\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "13:00:03.249",
+    "ms": 1793019603249,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 14:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "FD\t0\t13:00:03.249\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 14:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "13:05:03.724",
+    "ms": 1793019903724,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.26 14:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "FG\t0\t13:05:03.724\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 14:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1374381188 position=1374381188 exposure_magic=26021201 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "13:07:04.868",
+    "ms": 1793020024868,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB EURUSD CLOSE SHORT entry=1.12105 fill=1.11900 SL=1.12200 TP=1.11900 lots=0.04000000",
+    "source": "raw/archived_experts/000_20261026.log",
+    "line": "FQ\t0\t13:07:04.868\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.12105 fill=1.11900 SL=1.12200 TP=1.11900 lots=0.04000000"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.407",
+    "ms": 1793032463407,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261026 equity baseline 994.04",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "CR\t0\t16:34:23.407\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261026 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.451",
+    "ms": 1793032463451,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261026 equity baseline 994.04",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "IO\t0\t16:34:23.451\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261026 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.578",
+    "ms": 1793032463578,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "HG\t0\t16:34:23.578\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.579",
+    "ms": 1793032463579,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "DF\t0\t16:34:23.579\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.579",
+    "ms": 1793032463579,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "RK\t0\t16:34:23.579\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.593",
+    "ms": 1793032463593,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "HK\t0\t16:34:23.593\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.594",
+    "ms": 1793032463594,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "NJ\t0\t16:34:23.594\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.594",
+    "ms": 1793032463594,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "HF\t0\t16:34:23.594\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.626",
+    "ms": 1793032463626,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261026 equity baseline 994.04",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "NP\t0\t16:34:23.626\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261026 equity baseline 994.04"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.750",
+    "ms": 1793032463750,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "ON\t0\t16:34:23.750\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261026 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.751",
+    "ms": 1793032463751,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "KI\t0\t16:34:23.751\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "16:34:23.751",
+    "ms": 1793032463751,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "ID\t0\t16:34:23.751\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "23:00:00.510",
+    "ms": 1793055600510,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261027 equity baseline 1002.24",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "FN\t0\t23:00:00.510\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261027 equity baseline 1002.24"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "23:00:01.086",
+    "ms": 1793055601086,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261027 equity baseline 1002.24",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "QM\t0\t23:00:01.086\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261027 equity baseline 1002.24"
+  },
+  {
+    "date": "2026-10-26",
+    "time": "23:00:01.087",
+    "ms": 1793055601087,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261027 equity baseline 1002.24",
+    "source": "raw/archived_experts/006_experts_20261026.log",
+    "line": "CK\t0\t23:00:01.087\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261027 equity baseline 1002.24"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "10:26:20.815",
+    "ms": 1793096780815,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261027 range high=157.833 low=157.699 server [2026.10.27 08:00,2026.10.27 08:30)",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "DP\t0\t10:26:20.815\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261027 range high=157.833 low=157.699 server [2026.10.27 08:00,2026.10.27 08:30)"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "10:26:20.991",
+    "ms": 1793096780991,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261027 range high=1.11679 low=1.11643 server [2026.10.27 08:00,2026.10.27 08:30)",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "NS\t0\t10:26:20.991\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261027 range high=1.11679 low=1.11643 server [2026.10.27 08:00,2026.10.27 08:30)"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "10:26:21.190",
+    "ms": 1793096781190,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261027 range high=1.33347 low=1.33295 server [2026.10.27 08:00,2026.10.27 08:30)",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "LM\t0\t10:26:21.190\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261027 range high=1.33347 low=1.33295 server [2026.10.27 08:00,2026.10.27 08:30)"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "10:34:59.357",
+    "ms": 1793097299357,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS session weekday",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "QI\t0\t10:34:59.357\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS session weekday"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "10:34:59.364",
+    "ms": 1793097299364,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS spread points actual=12.00 max=40.00",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "PL\t0\t10:34:59.364\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS spread points actual=12.00 max=40.00"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "10:34:59.364",
+    "ms": 1793097299364,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "BLOCK closed higher-timeframe EMA",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "DO\t0\t10:34:59.364\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:46.751",
+    "ms": 1793127286751,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261027 equity baseline 1002.24",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "JI\t0\t18:54:46.751\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261027 equity baseline 1002.24"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:46.793",
+    "ms": 1793127286793,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261027 equity baseline 1002.24",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "QD\t0\t18:54:46.793\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261027 equity baseline 1002.24"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:46.826",
+    "ms": 1793127286826,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261027 equity baseline 1002.24",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "ES\t0\t18:54:46.826\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261027 equity baseline 1002.24"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:47.451",
+    "ms": 1793127287451,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261027 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "EI\t0\t18:54:47.451\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261027 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:47.451",
+    "ms": 1793127287451,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "MH\t0\t18:54:47.451\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:47.451",
+    "ms": 1793127287451,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "GD\t0\t18:54:47.451\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:47.498",
+    "ms": 1793127287498,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261027 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "OM\t0\t18:54:47.498\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261027 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:47.498",
+    "ms": 1793127287498,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "KL\t0\t18:54:47.498\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:47.498",
+    "ms": 1793127287498,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "QP\t0\t18:54:47.498\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:47.514",
+    "ms": 1793127287514,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261027 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "HF\t0\t18:54:47.514\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261027 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:47.514",
+    "ms": 1793127287514,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "HQ\t0\t18:54:47.514\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "18:54:47.514",
+    "ms": 1793127287514,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/archived_experts/007_experts_20261027.log",
+    "line": "FK\t0\t18:54:47.514\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "23:00:59.998",
+    "ms": 1793142059998,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261028 equity baseline 1002.24",
+    "source": "raw/archived_experts/010_experts_20261027.log",
+    "line": "CF\t0\t23:00:59.998\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261028 equity baseline 1002.24"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "23:00:59.999",
+    "ms": 1793142059999,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261028 equity baseline 1002.24",
+    "source": "raw/archived_experts/010_experts_20261027.log",
+    "line": "QE\t0\t23:00:59.999\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261028 equity baseline 1002.24"
+  },
+  {
+    "date": "2026-10-27",
+    "time": "23:01:00.030",
+    "ms": 1793142060030,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261028 equity baseline 1002.24",
+    "source": "raw/archived_experts/010_experts_20261027.log",
+    "line": "OP\t0\t23:01:00.030\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261028 equity baseline 1002.24"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:29:59.927",
+    "ms": 1793172599927,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261028 range high=157.930 low=157.825 server [2026.10.28 08:00,2026.10.28 08:30)",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "EP\t0\t07:29:59.927\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261028 range high=157.930 low=157.825 server [2026.10.28 08:00,2026.10.28 08:30)"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:30:00.135",
+    "ms": 1793172600135,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261028 range high=1.32920 low=1.32887 server [2026.10.28 08:00,2026.10.28 08:30)",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "JS\t0\t07:30:00.135\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261028 range high=1.32920 low=1.32887 server [2026.10.28 08:00,2026.10.28 08:30)"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:30:00.704",
+    "ms": 1793172600704,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261028 range high=1.11204 low=1.11162 server [2026.10.28 08:00,2026.10.28 08:30)",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "DM\t0\t07:30:00.704\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261028 range high=1.11204 low=1.11162 server [2026.10.28 08:00,2026.10.28 08:30)"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:35:06.866",
+    "ms": 1793172906866,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "PASS session weekday",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "NI\t0\t07:35:06.866\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] PASS session weekday"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:35:06.866",
+    "ms": 1793172906866,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "PASS spread points actual=12.00 max=40.00",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "KL\t0\t07:35:06.866\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] PASS spread points actual=12.00 max=40.00"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:35:06.867",
+    "ms": 1793172906867,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "PASS closed higher-timeframe EMA",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "PR\t0\t07:35:06.867\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:35:06.867",
+    "ms": 1793172906867,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261028 confirmed close crossing SHORT",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "EG\t0\t07:35:06.867\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261028 confirmed close crossing SHORT"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:35:06.868",
+    "ms": 1793172906868,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "SIZING budget=5.01120000 final_volume=0.06000000 native_SL_loss=4.50000000 entry=1.32845 SL=1.32920 currency=USD",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "RI\t0\t07:35:06.868\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] SIZING budget=5.01120000 final_volume=0.06000000 native_SL_loss=4.50000000 entry=1.32845 SL=1.32920 currency=USD"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:35:20.148",
+    "ms": 1793172920148,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Accepted ORB|0|20261028 SELL entry=1.32840 SL=1.32920 TP=1.32695 lots=0.06000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "MF\t0\t07:35:20.148\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Accepted ORB|0|20261028 SELL entry=1.32840 SL=1.32920 TP=1.32695 lots=0.06000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:35:20.150",
+    "ms": 1793172920150,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Recovered position 1386131429 original risk=0.00080",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "JL\t0\t07:35:20.150\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Recovered position 1386131429 original risk=0.00080"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:35:20.150",
+    "ms": 1793172920150,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB GBPUSD OPEN SHORT entry=1.32840 fill=1.32840 SL=1.32920 TP=1.32695 lots=0.06000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "IJ\t0\t07:35:20.150\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB GBPUSD OPEN SHORT entry=1.32840 fill=1.32840 SL=1.32920 TP=1.32695 lots=0.06000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:40:15.329",
+    "ms": 1793173215329,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS session weekday",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "IS\t0\t07:40:15.329\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS session weekday"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:40:15.329",
+    "ms": 1793173215329,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS spread points actual=8.00 max=40.00",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "MH\t0\t07:40:15.329\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:40:15.331",
+    "ms": 1793173215331,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS closed higher-timeframe EMA",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "EK\t0\t07:40:15.331\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:40:15.331",
+    "ms": 1793173215331,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261028 confirmed close crossing SHORT",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "PN\t0\t07:40:15.331\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261028 confirmed close crossing SHORT"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:40:15.331",
+    "ms": 1793173215331,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "SIZING budget=5.01390000 final_volume=0.09000000 native_SL_loss=4.86000000 entry=1.11150 SL=1.11204 currency=USD",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "ER\t0\t07:40:15.331\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] SIZING budget=5.01390000 final_volume=0.09000000 native_SL_loss=4.86000000 entry=1.11150 SL=1.11204 currency=USD"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:40:15.855",
+    "ms": 1793173215855,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Accepted ORB|0|20261028 SELL entry=1.11150 SL=1.11204 TP=1.11042 lots=0.09000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "FI\t0\t07:40:15.855\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Accepted ORB|0|20261028 SELL entry=1.11150 SL=1.11204 TP=1.11042 lots=0.09000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:40:15.857",
+    "ms": 1793173215857,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Recovered position 1386152028 original risk=0.00054",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "NG\t0\t07:40:15.857\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Recovered position 1386152028 original risk=0.00054"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:40:15.857",
+    "ms": 1793173215857,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB EURUSD OPEN SHORT entry=1.11150 fill=1.11150 SL=1.11204 TP=1.11042 lots=0.09000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "ED\t0\t07:40:15.857\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.11150 fill=1.11150 SL=1.11204 TP=1.11042 lots=0.09000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:40:17.467",
+    "ms": 1793173217467,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:40:17 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "EK\t0\t07:40:17.467\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:40:17 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:45:04.953",
+    "ms": 1793173504953,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386152028 position=1386152028 exposure_magic=26021201 lots=0.09000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "HF\t0\t07:45:04.953\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386152028 position=1386152028 exposure_magic=26021201 lots=0.09000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:45:07.255",
+    "ms": 1793173507255,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:45:06 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "KP\t0\t07:45:07.255\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:45:06 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:49:59.940",
+    "ms": 1793173799940,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386152028 position=1386152028 exposure_magic=26021201 lots=0.09000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "FS\t0\t07:49:59.940\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386152028 position=1386152028 exposure_magic=26021201 lots=0.09000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:50:01.392",
+    "ms": 1793173801392,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "JM\t0\t07:50:01.392\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:54:59.691",
+    "ms": 1793174099691,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "MH\t0\t07:54:59.691\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:55:00.264",
+    "ms": 1793174100264,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386152028 position=1386152028 exposure_magic=26021201 lots=0.09000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "OK\t0\t07:55:00.264\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386152028 position=1386152028 exposure_magic=26021201 lots=0.09000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "07:59:59.864",
+    "ms": 1793174399864,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "IE\t0\t07:59:59.864\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386131429 position=1386131429 exposure_magic=26021202 lots=0.06000000"
+  },
+  {
+    "date": "2026-10-28",
+    "time": "08:00:00.074",
+    "ms": 1793174400074,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386152028 position=1386152028 exposure_magic=26021201 lots=0.09000000",
+    "source": "raw/archived_experts/011_experts_20261028.log",
+    "line": "HP\t0\t08:00:00.074\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1386152028 position=1386152028 exposure_magic=26021201 lots=0.09000000"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:54:02.461",
+    "ms": 1793721242461,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261101 equity baseline 0.00",
+    "source": "raw/current_experts/20261103.log",
+    "line": "MN\t0\t15:54:02.461\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261101 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:54:02.566",
+    "ms": 1793721242566,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261101 equity baseline 0.00",
+    "source": "raw/current_experts/20261103.log",
+    "line": "PK\t0\t15:54:02.566\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261101 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:54:02.582",
+    "ms": 1793721242582,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261101 equity baseline 0.00",
+    "source": "raw/current_experts/20261103.log",
+    "line": "KG\t0\t15:54:02.582\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261101 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:54:02.676",
+    "ms": 1793721242676,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261103.log",
+    "line": "ND\t0\t15:54:02.676\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:54:02.676",
+    "ms": 1793721242676,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261103.log",
+    "line": "HI\t0\t15:54:02.676\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:54:02.692",
+    "ms": 1793721242692,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261103.log",
+    "line": "QO\t0\t15:54:02.692\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:54:02.692",
+    "ms": 1793721242692,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261103.log",
+    "line": "KQ\t0\t15:54:02.692\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:54:02.788",
+    "ms": 1793721242788,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261103.log",
+    "line": "MQ\t0\t15:54:02.788\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:54:02.788",
+    "ms": 1793721242788,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261103.log",
+    "line": "GL\t0\t15:54:02.788\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:56:57.816",
+    "ms": 1793721417816,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261104 equity baseline 992.28",
+    "source": "raw/current_experts/20261103.log",
+    "line": "EE\t0\t15:56:57.816\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261104 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:56:57.820",
+    "ms": 1793721417820,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261104 equity baseline 992.28",
+    "source": "raw/current_experts/20261103.log",
+    "line": "CF\t0\t15:56:57.820\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261104 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-03",
+    "time": "15:56:58.039",
+    "ms": 1793721418039,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261104 equity baseline 992.28",
+    "source": "raw/current_experts/20261103.log",
+    "line": "RS\t0\t15:56:58.039\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261104 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:21:18.361",
+    "ms": 1793866878361,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261104 equity baseline 992.28",
+    "source": "raw/current_experts/20261105.log",
+    "line": "HN\t0\t08:21:18.361\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261104 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:21:18.399",
+    "ms": 1793866878399,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261104 equity baseline 992.28",
+    "source": "raw/current_experts/20261105.log",
+    "line": "JK\t0\t08:21:18.399\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261104 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:21:18.443",
+    "ms": 1793866878443,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261104 equity baseline 992.28",
+    "source": "raw/current_experts/20261105.log",
+    "line": "GD\t0\t08:21:18.443\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261104 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:21:18.469",
+    "ms": 1793866878469,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261105.log",
+    "line": "HG\t0\t08:21:18.469\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:21:18.469",
+    "ms": 1793866878469,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261105.log",
+    "line": "FI\t0\t08:21:18.469\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:21:18.500",
+    "ms": 1793866878500,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261105.log",
+    "line": "QO\t0\t08:21:18.500\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:21:18.500",
+    "ms": 1793866878500,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261105.log",
+    "line": "CR\t0\t08:21:18.500\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:21:18.547",
+    "ms": 1793866878547,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261105.log",
+    "line": "KP\t0\t08:21:18.547\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:21:18.547",
+    "ms": 1793866878547,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261105.log",
+    "line": "QL\t0\t08:21:18.547\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:22:21.882",
+    "ms": 1793866941882,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261105 equity baseline 992.28",
+    "source": "raw/current_experts/20261105.log",
+    "line": "PJ\t0\t08:22:21.882\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261105 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:22:22.004",
+    "ms": 1793866942004,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261105 equity baseline 992.28",
+    "source": "raw/current_experts/20261105.log",
+    "line": "JG\t0\t08:22:22.004\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261105 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:22:22.362",
+    "ms": 1793866942362,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261105 range high=1.34944 low=1.34891 server [2026.11.05 08:00,2026.11.05 08:30)",
+    "source": "raw/current_experts/20261105.log",
+    "line": "MN\t0\t08:22:22.362\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261105 range high=1.34944 low=1.34891 server [2026.11.05 08:00,2026.11.05 08:30)"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:22:26.217",
+    "ms": 1793866946217,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261105 range high=157.994 low=157.864 server [2026.11.05 08:00,2026.11.05 08:30)",
+    "source": "raw/current_experts/20261105.log",
+    "line": "LI\t0\t08:22:26.217\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261105 range high=157.994 low=157.864 server [2026.11.05 08:00,2026.11.05 08:30)"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:22:26.590",
+    "ms": 1793866946590,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261105 equity baseline 992.28",
+    "source": "raw/current_experts/20261105.log",
+    "line": "IJ\t0\t08:22:26.590\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261105 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "08:22:27.443",
+    "ms": 1793866947443,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261105 range high=1.12644 low=1.12585 server [2026.11.05 08:00,2026.11.05 08:30)",
+    "source": "raw/current_experts/20261105.log",
+    "line": "PI\t0\t08:22:27.443\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261105 range high=1.12644 low=1.12585 server [2026.11.05 08:00,2026.11.05 08:30)"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "10:12:24.413",
+    "ms": 1793873544413,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261105.log",
+    "line": "CE\t0\t10:12:24.413\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "10:12:24.415",
+    "ms": 1793873544415,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261105.log",
+    "line": "KG\t0\t10:12:24.415\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "10:15:57.809",
+    "ms": 1793873757809,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261105.log",
+    "line": "FN\t0\t10:15:57.809\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "10:15:57.809",
+    "ms": 1793873757809,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261105.log",
+    "line": "HR\t0\t10:15:57.809\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "10:16:04.837",
+    "ms": 1793873764837,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261105.log",
+    "line": "IP\t0\t10:16:04.837\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "10:16:04.837",
+    "ms": 1793873764837,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261105.log",
+    "line": "KM\t0\t10:16:04.837\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:12.915",
+    "ms": 1793912232915,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261105 equity baseline 992.28",
+    "source": "raw/current_experts/20261105.log",
+    "line": "GJ\t0\t20:57:12.915\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261105 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.029",
+    "ms": 1793912233029,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261105 equity baseline 992.28",
+    "source": "raw/current_experts/20261105.log",
+    "line": "IG\t0\t20:57:13.029\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261105 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.147",
+    "ms": 1793912233147,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261105 range high=1.34944 low=1.34891 server [2026.11.05 08:00,2026.11.05 08:30)",
+    "source": "raw/current_experts/20261105.log",
+    "line": "DN\t0\t20:57:13.147\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261105 range high=1.34944 low=1.34891 server [2026.11.05 08:00,2026.11.05 08:30)"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.148",
+    "ms": 1793912233148,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261105.log",
+    "line": "GH\t0\t20:57:13.148\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.148",
+    "ms": 1793912233148,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261105.log",
+    "line": "ME\t0\t20:57:13.148\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.149",
+    "ms": 1793912233149,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261105 equity baseline 992.28",
+    "source": "raw/current_experts/20261105.log",
+    "line": "GR\t0\t20:57:13.149\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261105 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.149",
+    "ms": 1793912233149,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261105 range high=1.12644 low=1.12585 server [2026.11.05 08:00,2026.11.05 08:30)",
+    "source": "raw/current_experts/20261105.log",
+    "line": "RQ\t0\t20:57:13.149\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261105 range high=1.12644 low=1.12585 server [2026.11.05 08:00,2026.11.05 08:30)"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.150",
+    "ms": 1793912233150,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261105.log",
+    "line": "MM\t0\t20:57:13.150\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.150",
+    "ms": 1793912233150,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261105.log",
+    "line": "OO\t0\t20:57:13.150\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.287",
+    "ms": 1793912233287,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261105 range high=157.994 low=157.864 server [2026.11.05 08:00,2026.11.05 08:30)",
+    "source": "raw/current_experts/20261105.log",
+    "line": "KS\t0\t20:57:13.287\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261105 range high=157.994 low=157.864 server [2026.11.05 08:00,2026.11.05 08:30)"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.288",
+    "ms": 1793912233288,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261105.log",
+    "line": "MO\t0\t20:57:13.288\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-05",
+    "time": "20:57:13.288",
+    "ms": 1793912233288,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261105.log",
+    "line": "GR\t0\t20:57:13.288\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.498",
+    "ms": 1794077267498,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261105 equity baseline 992.28",
+    "source": "raw/current_experts/20261107.log",
+    "line": "QN\t0\t18:47:47.498\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261105 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.576",
+    "ms": 1794077267576,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261105 equity baseline 992.28",
+    "source": "raw/current_experts/20261107.log",
+    "line": "MK\t0\t18:47:47.576\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261105 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.700",
+    "ms": 1794077267700,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261105 range high=1.34944 low=1.34891 server [2026.11.05 08:00,2026.11.05 08:30)",
+    "source": "raw/current_experts/20261107.log",
+    "line": "JJ\t0\t18:47:47.700\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261105 range high=1.34944 low=1.34891 server [2026.11.05 08:00,2026.11.05 08:30)"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.704",
+    "ms": 1794077267704,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261107.log",
+    "line": "LD\t0\t18:47:47.704\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.704",
+    "ms": 1794077267704,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261107.log",
+    "line": "JH\t0\t18:47:47.704\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.729",
+    "ms": 1794077267729,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261105 equity baseline 992.28",
+    "source": "raw/current_experts/20261107.log",
+    "line": "JF\t0\t18:47:47.729\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261105 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.773",
+    "ms": 1794077267773,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261105 range high=1.12644 low=1.12585 server [2026.11.05 08:00,2026.11.05 08:30)",
+    "source": "raw/current_experts/20261107.log",
+    "line": "FD\t0\t18:47:47.773\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261105 range high=1.12644 low=1.12585 server [2026.11.05 08:00,2026.11.05 08:30)"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.774",
+    "ms": 1794077267774,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261107.log",
+    "line": "LF\t0\t18:47:47.774\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.774",
+    "ms": 1794077267774,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261107.log",
+    "line": "RJ\t0\t18:47:47.774\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.847",
+    "ms": 1794077267847,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261105 range high=157.994 low=157.864 server [2026.11.05 08:00,2026.11.05 08:30)",
+    "source": "raw/current_experts/20261107.log",
+    "line": "PO\t0\t18:47:47.847\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261105 range high=157.994 low=157.864 server [2026.11.05 08:00,2026.11.05 08:30)"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.848",
+    "ms": 1794077267848,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261107.log",
+    "line": "RK\t0\t18:47:47.848\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "18:47:47.848",
+    "ms": 1794077267848,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261107.log",
+    "line": "DE\t0\t18:47:47.848\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "21:19:18.535",
+    "ms": 1794086358535,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261107 equity baseline 0.00",
+    "source": "raw/current_experts/20261107.log",
+    "line": "NJ\t0\t21:19:18.535\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261107 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "21:19:19.167",
+    "ms": 1794086359167,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261107 equity baseline 0.00",
+    "source": "raw/current_experts/20261107.log",
+    "line": "HF\t0\t21:19:19.167\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261107 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "21:19:19.325",
+    "ms": 1794086359325,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261107 equity baseline 0.00",
+    "source": "raw/current_experts/20261107.log",
+    "line": "ES\t0\t21:19:19.325\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261107 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "21:19:21.569",
+    "ms": 1794086361569,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261107.log",
+    "line": "CQ\t0\t21:19:21.569\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "21:19:21.569",
+    "ms": 1794086361569,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261107.log",
+    "line": "QK\t0\t21:19:21.569\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "21:19:21.569",
+    "ms": 1794086361569,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261107.log",
+    "line": "HJ\t0\t21:19:21.569\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "21:19:21.569",
+    "ms": 1794086361569,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261107.log",
+    "line": "FF\t0\t21:19:21.569\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "21:19:21.581",
+    "ms": 1794086361581,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261107.log",
+    "line": "OL\t0\t21:19:21.581\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "21:19:21.581",
+    "ms": 1794086361581,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261107.log",
+    "line": "EQ\t0\t21:19:21.581\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:14:08.582",
+    "ms": 1794147248582,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261107 equity baseline 0.00",
+    "source": "raw/current_experts/20261108.log",
+    "line": "RQ\t0\t14:14:08.582\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261107 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:14:08.583",
+    "ms": 1794147248583,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261107 equity baseline 0.00",
+    "source": "raw/current_experts/20261108.log",
+    "line": "QR\t0\t14:14:08.583\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261107 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:14:08.597",
+    "ms": 1794147248597,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261107 equity baseline 0.00",
+    "source": "raw/current_experts/20261108.log",
+    "line": "GN\t0\t14:14:08.597\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261107 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:14:10.795",
+    "ms": 1794147250795,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261108.log",
+    "line": "MJ\t0\t14:14:10.795\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:14:10.796",
+    "ms": 1794147250796,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261108.log",
+    "line": "JF\t0\t14:14:10.796\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:14:10.796",
+    "ms": 1794147250796,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261108.log",
+    "line": "OO\t0\t14:14:10.796\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:14:10.796",
+    "ms": 1794147250796,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261108.log",
+    "line": "NL\t0\t14:14:10.796\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:14:10.796",
+    "ms": 1794147250796,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261108.log",
+    "line": "IP\t0\t14:14:10.796\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:14:10.796",
+    "ms": 1794147250796,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261108.log",
+    "line": "PL\t0\t14:14:10.796\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:00.975",
+    "ms": 1794198780975,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261108 equity baseline 992.28",
+    "source": "raw/current_experts/20261109.log",
+    "line": "CN\t0\t04:33:00.975\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261108 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:01.004",
+    "ms": 1794198781004,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261109 equity baseline 992.28",
+    "source": "raw/current_experts/20261109.log",
+    "line": "NR\t0\t04:33:01.004\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261109 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:01.035",
+    "ms": 1794198781035,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261109 equity baseline 992.28",
+    "source": "raw/current_experts/20261109.log",
+    "line": "OI\t0\t04:33:01.035\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261109 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:01.112",
+    "ms": 1794198781112,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261109.log",
+    "line": "FE\t0\t04:33:01.112\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:01.112",
+    "ms": 1794198781112,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261109.log",
+    "line": "HG\t0\t04:33:01.112\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:01.143",
+    "ms": 1794198781143,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261109.log",
+    "line": "MO\t0\t04:33:01.143\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:01.143",
+    "ms": 1794198781143,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261109.log",
+    "line": "GR\t0\t04:33:01.143\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:01.206",
+    "ms": 1794198781206,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261108 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/current_experts/20261109.log",
+    "line": "HP\t0\t04:33:01.206\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261108 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:01.206",
+    "ms": 1794198781206,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261109.log",
+    "line": "PS\t0\t04:33:01.206\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:01.206",
+    "ms": 1794198781206,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261109.log",
+    "line": "NM\t0\t04:33:01.206\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "04:33:30.950",
+    "ms": 1794198810950,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261109 equity baseline 992.28",
+    "source": "raw/current_experts/20261109.log",
+    "line": "FK\t0\t04:33:30.950\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261109 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.229",
+    "ms": 1794242162229,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261108 equity baseline 992.28",
+    "source": "raw/current_experts/20261109.log",
+    "line": "ED\t0\t16:36:02.229\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261108 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.263",
+    "ms": 1794242162263,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261108 equity baseline 0.00",
+    "source": "raw/current_experts/20261109.log",
+    "line": "LQ\t0\t16:36:02.263\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261108 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.296",
+    "ms": 1794242162296,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261108 equity baseline 0.00",
+    "source": "raw/current_experts/20261109.log",
+    "line": "OR\t0\t16:36:02.296\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261108 equity baseline 0.00"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.626",
+    "ms": 1794242162626,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261108 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/current_experts/20261109.log",
+    "line": "DL\t0\t16:36:02.626\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261108 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.626",
+    "ms": 1794242162626,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261109.log",
+    "line": "LO\t0\t16:36:02.626\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.626",
+    "ms": 1794242162626,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261109.log",
+    "line": "JR\t0\t16:36:02.626\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.658",
+    "ms": 1794242162658,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261108 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/current_experts/20261109.log",
+    "line": "RP\t0\t16:36:02.658\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261108 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.658",
+    "ms": 1794242162658,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261109.log",
+    "line": "NS\t0\t16:36:02.658\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.658",
+    "ms": 1794242162658,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261109.log",
+    "line": "HM\t0\t16:36:02.658\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.706",
+    "ms": 1794242162706,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261108 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/current_experts/20261109.log",
+    "line": "PD\t0\t16:36:02.706\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261108 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.708",
+    "ms": 1794242162708,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261109.log",
+    "line": "NG\t0\t16:36:02.708\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:36:02.708",
+    "ms": 1794242162708,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261109.log",
+    "line": "PI\t0\t16:36:02.708\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:39:17.270",
+    "ms": 1794242357270,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261109 equity baseline 992.28",
+    "source": "raw/current_experts/20261109.log",
+    "line": "PF\t0\t16:39:17.270\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261109 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:39:17.348",
+    "ms": 1794242357348,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261109 equity baseline 992.28",
+    "source": "raw/current_experts/20261109.log",
+    "line": "GS\t0\t16:39:17.348\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261109 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-09",
+    "time": "16:39:17.352",
+    "ms": 1794242357352,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261109 equity baseline 992.28",
+    "source": "raw/current_experts/20261109.log",
+    "line": "FM\t0\t16:39:17.352\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261109 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:08.112",
+    "ms": 1794296048112,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261109 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "GN\t0\t07:34:08.112\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261109 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:08.225",
+    "ms": 1794296048225,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "PD\t0\t07:34:08.225\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:08.225",
+    "ms": 1794296048225,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "FH\t0\t07:34:08.225\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:08.328",
+    "ms": 1794296048328,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261109 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "QF\t0\t07:34:08.328\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261109 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:08.424",
+    "ms": 1794296048424,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261109 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "IS\t0\t07:34:08.424\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261109 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:08.430",
+    "ms": 1794296048430,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "OS\t0\t07:34:08.430\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:08.430",
+    "ms": 1794296048430,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "EM\t0\t07:34:08.430\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:08.541",
+    "ms": 1794296048541,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "GP\t0\t07:34:08.541\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:08.541",
+    "ms": 1794296048541,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "EL\t0\t07:34:08.541\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:12.894",
+    "ms": 1794296052894,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "IJ\t0\t07:34:12.894\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:12.903",
+    "ms": 1794296052903,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261110 M1 coverage 0/30 (history unavailable or missing minutes)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "GH\t0\t07:34:12.903\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261110 M1 coverage 0/30 (history unavailable or missing minutes)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:14.702",
+    "ms": 1794296054702,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "DD\t0\t07:34:14.702\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:14.718",
+    "ms": 1794296054718,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261110 range high=1.34537 low=1.34458 server [2026.11.10 08:00,2026.11.10 08:30)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "LO\t0\t07:34:14.718\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261110 range high=1.34537 low=1.34458 server [2026.11.10 08:00,2026.11.10 08:30)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:14.781",
+    "ms": 1794296054781,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "LD\t0\t07:34:14.781\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:14.877",
+    "ms": 1794296054877,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261110 range high=1.12322 low=1.12246 server [2026.11.10 08:00,2026.11.10 08:30)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "JO\t0\t07:34:14.877\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261110 range high=1.12322 low=1.12246 server [2026.11.10 08:00,2026.11.10 08:30)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:58.860",
+    "ms": 1794296098860,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261110 range high=158.090 low=158.002 server [2026.11.10 08:00,2026.11.10 08:30)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "PJ\t0\t07:34:58.860\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261110 range high=158.090 low=158.002 server [2026.11.10 08:00,2026.11.10 08:30)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:58.860",
+    "ms": 1794296098860,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS session weekday",
+    "source": "raw/current_experts/20261110.log",
+    "line": "QD\t0\t07:34:58.860\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS session weekday"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:58.860",
+    "ms": 1794296098860,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS spread points actual=10.00 max=40.00",
+    "source": "raw/current_experts/20261110.log",
+    "line": "RP\t0\t07:34:58.860\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:58.860",
+    "ms": 1794296098860,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS closed higher-timeframe EMA",
+    "source": "raw/current_experts/20261110.log",
+    "line": "LN\t0\t07:34:58.860\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:58.860",
+    "ms": 1794296098860,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261110 confirmed close crossing SHORT",
+    "source": "raw/current_experts/20261110.log",
+    "line": "OS\t0\t07:34:58.860\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261110 confirmed close crossing SHORT"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:34:58.860",
+    "ms": 1794296098860,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "SIZING budget=49.61400000 final_volume=0.60000000 native_SL_loss=48.96000000 entry=157.961 SL=158.090 currency=USD",
+    "source": "raw/current_experts/20261110.log",
+    "line": "HF\t0\t07:34:58.860\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] SIZING budget=49.61400000 final_volume=0.60000000 native_SL_loss=48.96000000 entry=157.961 SL=158.090 currency=USD"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:35:00.133",
+    "ms": 1794296100133,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Accepted ORB|0|20261110 SELL entry=157.957 SL=158.090 TP=157.703 lots=0.60000000",
+    "source": "raw/current_experts/20261110.log",
+    "line": "OM\t0\t07:35:00.133\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Accepted ORB|0|20261110 SELL entry=157.957 SL=158.090 TP=157.703 lots=0.60000000"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:35:00.134",
+    "ms": 1794296100134,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Recovered position 1447401992 original risk=0.133",
+    "source": "raw/current_experts/20261110.log",
+    "line": "MS\t0\t07:35:00.134\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Recovered position 1447401992 original risk=0.133"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:35:00.134",
+    "ms": 1794296100134,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB USDJPY OPEN SHORT entry=157.957 fill=157.957 SL=158.090 TP=157.703 lots=0.60000000",
+    "source": "raw/current_experts/20261110.log",
+    "line": "MP\t0\t07:35:00.134\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=157.957 fill=157.957 SL=158.090 TP=157.703 lots=0.60000000"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:39:59.925",
+    "ms": 1794296399925,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.10 08:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1447401992 position=1447401992 exposure_magic=26021203 lots=0.60000000",
+    "source": "raw/current_experts/20261110.log",
+    "line": "PN\t0\t07:39:59.925\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 08:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1447401992 position=1447401992 exposure_magic=26021203 lots=0.60000000"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:45:00.450",
+    "ms": 1794296700450,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.10 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1447401992 position=1447401992 exposure_magic=26021203 lots=0.60000000",
+    "source": "raw/current_experts/20261110.log",
+    "line": "QI\t0\t07:45:00.450\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1447401992 position=1447401992 exposure_magic=26021203 lots=0.60000000"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:46:52.113",
+    "ms": 1794296812113,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DAILY EQUITY LOSS LIMIT: equity=971.40 baseline=992.28 threshold=972.43 loss_limit_pct=2.00; close owned exposure and halt until next broker day",
+    "source": "raw/current_experts/20261110.log",
+    "line": "MJ\t0\t07:46:52.113\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=971.40 baseline=992.28 threshold=972.43 loss_limit_pct=2.00; close owned exposure and halt until next broker day"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:46:52.113",
+    "ms": 1794296812113,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DAILY EQUITY LOSS LIMIT: equity=971.40 baseline=992.28 threshold=972.43 loss_limit_pct=2.00; close owned exposure and halt until next broker day",
+    "source": "raw/current_experts/20261110.log",
+    "line": "LL\t0\t07:46:52.113\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DAILY EQUITY LOSS LIMIT: equity=971.40 baseline=992.28 threshold=972.43 loss_limit_pct=2.00; close owned exposure and halt until next broker day"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:46:52.114",
+    "ms": 1794296812114,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DAILY EQUITY LOSS LIMIT: equity=971.40 baseline=992.28 threshold=972.43 loss_limit_pct=2.00; close owned exposure and halt until next broker day",
+    "source": "raw/current_experts/20261110.log",
+    "line": "NF\t0\t07:46:52.114\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DAILY EQUITY LOSS LIMIT: equity=971.40 baseline=992.28 threshold=972.43 loss_limit_pct=2.00; close owned exposure and halt until next broker day"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:46:56.105",
+    "ms": 1794296816105,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Close: daily halt position=1447401992 comment=ORB|DAILYLOSS entry=157.957 exit=158.008 lots=0.60000000 threshold=equity<=972.43 baseline=992.28 loss_limit_pct=2.00 current_equity=971.40",
+    "source": "raw/current_experts/20261110.log",
+    "line": "FJ\t0\t07:46:56.105\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Close: daily halt position=1447401992 comment=ORB|DAILYLOSS entry=157.957 exit=158.008 lots=0.60000000 threshold=equity<=972.43 baseline=992.28 loss_limit_pct=2.00 current_equity=971.40"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "07:46:56.105",
+    "ms": 1794296816105,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB USDJPY CLOSE SHORT entry=157.957 fill=158.008 SL=158.090 TP=157.703 lots=0.60000000",
+    "source": "raw/current_experts/20261110.log",
+    "line": "LH\t0\t07:46:56.105\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=157.957 fill=158.008 SL=158.090 TP=157.703 lots=0.60000000"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:04.576",
+    "ms": 1794317464576,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "CE\t0\t13:31:04.576\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:04.717",
+    "ms": 1794317464717,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "GF\t0\t13:31:04.717\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:04.826",
+    "ms": 1794317464826,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "IS\t0\t13:31:04.826\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:04.969",
+    "ms": 1794317464969,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261110 range high=1.12322 low=1.12246 server [2026.11.10 08:00,2026.11.10 08:30)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "MI\t0\t13:31:04.969\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261110 range high=1.12322 low=1.12246 server [2026.11.10 08:00,2026.11.10 08:30)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:04.970",
+    "ms": 1794317464970,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "IE\t0\t13:31:04.970\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:04.970",
+    "ms": 1794317464970,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "CG\t0\t13:31:04.970\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:05.049",
+    "ms": 1794317465049,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261110 range high=1.34537 low=1.34458 server [2026.11.10 08:00,2026.11.10 08:30)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "OL\t0\t13:31:05.049\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261110 range high=1.34537 low=1.34458 server [2026.11.10 08:00,2026.11.10 08:30)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:05.051",
+    "ms": 1794317465051,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "MN\t0\t13:31:05.051\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:05.051",
+    "ms": 1794317465051,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "GS\t0\t13:31:05.051\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:05.157",
+    "ms": 1794317465157,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261110 range high=158.090 low=158.002 server [2026.11.10 08:00,2026.11.10 08:30)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "IR\t0\t13:31:05.157\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261110 range high=158.090 low=158.002 server [2026.11.10 08:00,2026.11.10 08:30)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:05.167",
+    "ms": 1794317465167,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "HL\t0\t13:31:05.167\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "13:31:05.167",
+    "ms": 1794317465167,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "NP\t0\t13:31:05.167\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:05.800",
+    "ms": 1794335165800,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "IN\t0\t18:26:05.800\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:05.911",
+    "ms": 1794335165911,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "EK\t0\t18:26:05.911\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.013",
+    "ms": 1794335166013,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261110 range high=1.12322 low=1.12246 server [2026.11.10 08:00,2026.11.10 08:30)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "PJ\t0\t18:26:06.013\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261110 range high=1.12322 low=1.12246 server [2026.11.10 08:00,2026.11.10 08:30)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.014",
+    "ms": 1794335166014,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "QD\t0\t18:26:06.014\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.014",
+    "ms": 1794335166014,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "CH\t0\t18:26:06.014\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.040",
+    "ms": 1794335166040,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261110 range high=1.34537 low=1.34458 server [2026.11.10 08:00,2026.11.10 08:30)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "HH\t0\t18:26:06.040\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261110 range high=1.34537 low=1.34458 server [2026.11.10 08:00,2026.11.10 08:30)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.041",
+    "ms": 1794335166041,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "JK\t0\t18:26:06.041\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.041",
+    "ms": 1794335166041,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "LF\t0\t18:26:06.041\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.108",
+    "ms": 1794335166108,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "QS\t0\t18:26:06.108\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.225",
+    "ms": 1794335166225,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261110 range high=158.090 low=158.002 server [2026.11.10 08:00,2026.11.10 08:30)",
+    "source": "raw/current_experts/20261110.log",
+    "line": "CO\t0\t18:26:06.225\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261110 range high=158.090 low=158.002 server [2026.11.10 08:00,2026.11.10 08:30)"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.226",
+    "ms": 1794335166226,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "RK\t0\t18:26:06.226\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "18:26:06.226",
+    "ms": 1794335166226,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "DE\t0\t18:26:06.226\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:03:43.602",
+    "ms": 1794337423602,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "IQ\t0\t19:03:43.602\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:03:43.710",
+    "ms": 1794337423710,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "EM\t0\t19:03:43.710\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:03:43.710",
+    "ms": 1794337423710,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Protected losing positions held through EA exits: true",
+    "source": "raw/current_experts/20261110.log",
+    "line": "NN\t0\t19:03:43.710\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Protected losing positions held through EA exits: true"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:03:43.710",
+    "ms": 1794337423710,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "IN\t0\t19:03:43.710\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:03:50.090",
+    "ms": 1794337430090,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "EH\t0\t19:03:50.090\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:03:50.212",
+    "ms": 1794337430212,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "OJ\t0\t19:03:50.212\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:03:50.212",
+    "ms": 1794337430212,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Protected losing positions held through EA exits: true",
+    "source": "raw/current_experts/20261110.log",
+    "line": "HH\t0\t19:03:50.212\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Protected losing positions held through EA exits: true"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:03:50.212",
+    "ms": 1794337430212,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "KE\t0\t19:03:50.212\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:16:18.556",
+    "ms": 1794338178556,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261110 equity baseline 992.28",
+    "source": "raw/current_experts/20261110.log",
+    "line": "OR\t0\t19:16:18.556\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261110 equity baseline 992.28"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:16:18.669",
+    "ms": 1794338178669,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261110.log",
+    "line": "HP\t0\t19:16:18.669\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:16:18.669",
+    "ms": 1794338178669,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Protected losing positions held through EA exits: true",
+    "source": "raw/current_experts/20261110.log",
+    "line": "OS\t0\t19:16:18.669\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Protected losing positions held through EA exits: true"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "19:16:18.669",
+    "ms": 1794338178669,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261110.log",
+    "line": "DK\t0\t19:16:18.669\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "23:05:05.521",
+    "ms": 1794351905521,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261111 equity baseline 972.91",
+    "source": "raw/current_experts/20261110.log",
+    "line": "CG\t0\t23:05:05.521\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261111 equity baseline 972.91"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "23:05:10.530",
+    "ms": 1794351910530,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261111 equity baseline 972.91",
+    "source": "raw/current_experts/20261110.log",
+    "line": "KQ\t0\t23:05:10.530\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261111 equity baseline 972.91"
+  },
+  {
+    "date": "2026-11-10",
+    "time": "23:16:38.812",
+    "ms": 1794352598812,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261111 equity baseline 972.91",
+    "source": "raw/current_experts/20261110.log",
+    "line": "QR\t0\t23:16:38.812\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261111 equity baseline 972.91"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:32:46.998",
+    "ms": 1794382366998,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261111 range high=1.33431 low=1.33365 server [2026.11.11 08:00,2026.11.11 08:30)",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NP\t0\t07:32:46.998\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261111 range high=1.33431 low=1.33365 server [2026.11.11 08:00,2026.11.11 08:30)"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:32:48.982",
+    "ms": 1794382368982,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261111 range high=158.868 low=158.803 server [2026.11.11 08:00,2026.11.11 08:30)",
+    "source": "raw/current_experts/20261111.log",
+    "line": "IS\t0\t07:32:48.982\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261111 range high=158.868 low=158.803 server [2026.11.11 08:00,2026.11.11 08:30)"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:32:58.505",
+    "ms": 1794382378505,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261111 range high=1.11583 low=1.11543 server [2026.11.11 08:00,2026.11.11 08:30)",
+    "source": "raw/current_experts/20261111.log",
+    "line": "LM\t0\t07:32:58.505\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261111 range high=1.11583 low=1.11543 server [2026.11.11 08:00,2026.11.11 08:30)"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.161",
+    "ms": 1794382501161,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "PASS session weekday",
+    "source": "raw/current_experts/20261111.log",
+    "line": "EI\t0\t07:35:01.161\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] PASS session weekday"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.161",
+    "ms": 1794382501161,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "PASS spread points actual=8.00 max=40.00",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MO\t0\t07:35:01.161\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.161",
+    "ms": 1794382501161,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "PASS closed higher-timeframe EMA",
+    "source": "raw/current_experts/20261111.log",
+    "line": "JR\t0\t07:35:01.161\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.161",
+    "ms": 1794382501161,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261111 confirmed close crossing SHORT",
+    "source": "raw/current_experts/20261111.log",
+    "line": "RH\t0\t07:35:01.161\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261111 confirmed close crossing SHORT"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.161",
+    "ms": 1794382501161,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "SIZING budget=48.64550000 final_volume=0.51000000 native_SL_loss=47.94000000 entry=1.33337 SL=1.33431 currency=USD",
+    "source": "raw/current_experts/20261111.log",
+    "line": "DI\t0\t07:35:01.161\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] SIZING budget=48.64550000 final_volume=0.51000000 native_SL_loss=47.94000000 entry=1.33337 SL=1.33431 currency=USD"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.173",
+    "ms": 1794382501173,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS session weekday",
+    "source": "raw/current_experts/20261111.log",
+    "line": "IF\t0\t07:35:01.173\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS session weekday"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.173",
+    "ms": 1794382501173,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS spread points actual=11.00 max=40.00",
+    "source": "raw/current_experts/20261111.log",
+    "line": "QF\t0\t07:35:01.173\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS spread points actual=11.00 max=40.00"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.173",
+    "ms": 1794382501173,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS closed higher-timeframe EMA",
+    "source": "raw/current_experts/20261111.log",
+    "line": "LL\t0\t07:35:01.173\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.173",
+    "ms": 1794382501173,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261111 confirmed close crossing SHORT",
+    "source": "raw/current_experts/20261111.log",
+    "line": "PQ\t0\t07:35:01.173\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261111 confirmed close crossing SHORT"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.173",
+    "ms": 1794382501173,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "SIZING budget=48.64550000 final_volume=0.81000000 native_SL_loss=48.60000000 entry=1.11523 SL=1.11583 currency=USD",
+    "source": "raw/current_experts/20261111.log",
+    "line": "DP\t0\t07:35:01.173\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] SIZING budget=48.64550000 final_volume=0.81000000 native_SL_loss=48.60000000 entry=1.11523 SL=1.11583 currency=USD"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.595",
+    "ms": 1794382501595,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Accepted ORB|0|20261111 SELL entry=1.11523 SL=1.11583 TP=1.11403 lots=0.81000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NO\t0\t07:35:01.595\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Accepted ORB|0|20261111 SELL entry=1.11523 SL=1.11583 TP=1.11403 lots=0.81000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.597",
+    "ms": 1794382501597,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Recovered position 1452631569 original risk=0.00060",
+    "source": "raw/current_experts/20261111.log",
+    "line": "ME\t0\t07:35:01.597\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Recovered position 1452631569 original risk=0.00060"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.598",
+    "ms": 1794382501598,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB EURUSD OPEN SHORT entry=1.11523 fill=1.11523 SL=1.11583 TP=1.11403 lots=0.81000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "IR\t0\t07:35:01.598\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.11523 fill=1.11523 SL=1.11583 TP=1.11403 lots=0.81000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.705",
+    "ms": 1794382501705,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Accepted ORB|0|20261111 SELL entry=1.33337 SL=1.33431 TP=1.33149 lots=0.51000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MH\t0\t07:35:01.705\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Accepted ORB|0|20261111 SELL entry=1.33337 SL=1.33431 TP=1.33149 lots=0.51000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.707",
+    "ms": 1794382501707,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Recovered position 1452631568 original risk=0.00094",
+    "source": "raw/current_experts/20261111.log",
+    "line": "OF\t0\t07:35:01.707\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Recovered position 1452631568 original risk=0.00094"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:35:01.707",
+    "ms": 1794382501707,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB GBPUSD OPEN SHORT entry=1.33337 fill=1.33337 SL=1.33431 TP=1.33149 lots=0.51000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "GD\t0\t07:35:01.707\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB GBPUSD OPEN SHORT entry=1.33337 fill=1.33337 SL=1.33431 TP=1.33149 lots=0.51000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:02.508",
+    "ms": 1794382802508,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS session weekday",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NJ\t0\t07:40:02.508\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS session weekday"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:02.508",
+    "ms": 1794382802508,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS spread points actual=10.00 max=40.00",
+    "source": "raw/current_experts/20261111.log",
+    "line": "QQ\t0\t07:40:02.508\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:02.508",
+    "ms": 1794382802508,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS closed higher-timeframe EMA",
+    "source": "raw/current_experts/20261111.log",
+    "line": "KQ\t0\t07:40:02.508\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:02.508",
+    "ms": 1794382802508,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261111 confirmed close crossing LONG",
+    "source": "raw/current_experts/20261111.log",
+    "line": "CI\t0\t07:40:02.508\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261111 confirmed close crossing LONG"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:02.508",
+    "ms": 1794382802508,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452631569 position=1452631569 exposure_magic=26021201 lots=0.81000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "FD\t0\t07:40:02.508\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452631569 position=1452631569 exposure_magic=26021201 lots=0.81000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:02.508",
+    "ms": 1794382802508,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "SIZING budget=48.79250000 final_volume=0.84000000 native_SL_loss=48.66000000 entry=158.895 SL=158.803 currency=USD",
+    "source": "raw/current_experts/20261111.log",
+    "line": "DG\t0\t07:40:02.508\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] SIZING budget=48.79250000 final_volume=0.84000000 native_SL_loss=48.66000000 entry=158.895 SL=158.803 currency=USD"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:10.181",
+    "ms": 1794382810181,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:40:10 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452631568 position=1452631568 exposure_magic=26021202 lots=0.51000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "GM\t0\t07:40:10.181\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:40:10 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452631568 position=1452631568 exposure_magic=26021202 lots=0.51000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:11.771",
+    "ms": 1794382811771,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Accepted ORB|0|20261111 BUY entry=158.893 SL=158.803 TP=159.079 lots=0.84000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "DS\t0\t07:40:11.771\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Accepted ORB|0|20261111 BUY entry=158.893 SL=158.803 TP=159.079 lots=0.84000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:11.771",
+    "ms": 1794382811771,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Recovered position 1452647900 original risk=0.090",
+    "source": "raw/current_experts/20261111.log",
+    "line": "ED\t0\t07:40:11.771\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Recovered position 1452647900 original risk=0.090"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:40:11.771",
+    "ms": 1794382811771,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB USDJPY OPEN LONG entry=158.893 fill=158.893 SL=158.803 TP=159.079 lots=0.84000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "DN\t0\t07:40:11.771\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.893 fill=158.893 SL=158.803 TP=159.079 lots=0.84000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:45:00.353",
+    "ms": 1794383100353,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452631568 position=1452631568 exposure_magic=26021202 lots=0.51000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "RJ\t0\t07:45:00.353\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452631568 position=1452631568 exposure_magic=26021202 lots=0.51000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:45:00.356",
+    "ms": 1794383100356,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452647900 position=1452647900 exposure_magic=26021203 lots=0.84000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "OD\t0\t07:45:00.356\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452647900 position=1452647900 exposure_magic=26021203 lots=0.84000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:45:00.653",
+    "ms": 1794383100653,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452631569 position=1452631569 exposure_magic=26021201 lots=0.81000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "FG\t0\t07:45:00.653\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452631569 position=1452631569 exposure_magic=26021201 lots=0.81000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:46:14.735",
+    "ms": 1794383174735,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DAILY EQUITY LOSS LIMIT: equity=953.17 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management",
+    "source": "raw/current_experts/20261111.log",
+    "line": "EP\t0\t07:46:14.735\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DAILY EQUITY LOSS LIMIT: equity=953.17 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:46:14.735",
+    "ms": 1794383174735,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "DIAG EXIT_HOLD cause=daily halt losing protected position broker_time=2026.11.11 08:46:14 position=1452631568 ticket=1452631568 entry=1.33337 bid=1.33343 ask=1.33356 SL=1.33431 TP=1.33149 floating=-9.69; broker SL/TP retained",
+    "source": "raw/current_experts/20261111.log",
+    "line": "CR\t0\t07:46:14.735\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] DIAG EXIT_HOLD cause=daily halt losing protected position broker_time=2026.11.11 08:46:14 position=1452631568 ticket=1452631568 entry=1.33337 bid=1.33343 ask=1.33356 SL=1.33431 TP=1.33149 floating=-9.69; broker SL/TP retained"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:46:14.736",
+    "ms": 1794383174736,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DAILY EQUITY LOSS LIMIT: equity=953.17 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MN\t0\t07:46:14.736\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DAILY EQUITY LOSS LIMIT: equity=953.17 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:46:14.757",
+    "ms": 1794383174757,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DAILY EQUITY LOSS LIMIT: equity=952.89 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management",
+    "source": "raw/current_experts/20261111.log",
+    "line": "DQ\t0\t07:46:14.757\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=952.89 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:46:14.757",
+    "ms": 1794383174757,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG EXIT_HOLD cause=daily halt losing protected position broker_time=2026.11.11 08:46:14 position=1452647900 ticket=1452647900 entry=158.893 bid=158.875 ask=158.885 SL=158.803 TP=159.079 floating=-9.52; broker SL/TP retained",
+    "source": "raw/current_experts/20261111.log",
+    "line": "CS\t0\t07:46:14.757\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG EXIT_HOLD cause=daily halt losing protected position broker_time=2026.11.11 08:46:14 position=1452647900 ticket=1452647900 entry=158.893 bid=158.875 ask=158.885 SL=158.803 TP=159.079 floating=-9.52; broker SL/TP retained"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:46:15.305",
+    "ms": 1794383175305,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Close: daily halt position=1452631569 comment=ORB|DAILYLOSS entry=1.11523 exit=1.11524 lots=0.81000000 threshold=equity<=953.45 baseline=972.91 loss_limit_pct=2.00 current_equity=953.17",
+    "source": "raw/current_experts/20261111.log",
+    "line": "IN\t0\t07:46:15.305\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Close: daily halt position=1452631569 comment=ORB|DAILYLOSS entry=1.11523 exit=1.11524 lots=0.81000000 threshold=equity<=953.45 baseline=972.91 loss_limit_pct=2.00 current_equity=953.17"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:46:15.305",
+    "ms": 1794383175305,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB EURUSD CLOSE SHORT entry=1.11523 fill=1.11524 SL=1.11583 TP=1.11403 lots=0.81000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "CL\t0\t07:46:15.305\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.11523 fill=1.11524 SL=1.11583 TP=1.11403 lots=0.81000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:49:50.476",
+    "ms": 1794383390476,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Close: daily halt position=1452631568 comment=ORB|DAILYLOSS entry=1.33337 exit=1.33335 lots=0.51000000 threshold=equity<=953.45 baseline=972.91 loss_limit_pct=2.00 current_equity=960.45",
+    "source": "raw/current_experts/20261111.log",
+    "line": "ML\t0\t07:49:50.476\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Close: daily halt position=1452631568 comment=ORB|DAILYLOSS entry=1.33337 exit=1.33335 lots=0.51000000 threshold=equity<=953.45 baseline=972.91 loss_limit_pct=2.00 current_equity=960.45"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:49:50.476",
+    "ms": 1794383390476,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB GBPUSD CLOSE SHORT entry=1.33337 fill=1.33335 SL=1.33431 TP=1.33149 lots=0.51000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "QO\t0\t07:49:50.476\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB GBPUSD CLOSE SHORT entry=1.33337 fill=1.33335 SL=1.33431 TP=1.33149 lots=0.51000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:31.878",
+    "ms": 1794383671878,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained",
+    "source": "raw/current_experts/20261111.log",
+    "line": "PM\t0\t07:54:31.878\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:31.879",
+    "ms": 1794383671879,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261111 equity baseline 972.91",
+    "source": "raw/current_experts/20261111.log",
+    "line": "LE\t0\t07:54:31.879\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261111 equity baseline 972.91"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:32.037",
+    "ms": 1794383672037,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261111 range high=1.11583 low=1.11543 server [2026.11.11 08:00,2026.11.11 08:30)",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NH\t0\t07:54:32.037\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261111 range high=1.11583 low=1.11543 server [2026.11.11 08:00,2026.11.11 08:30)"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:32.038",
+    "ms": 1794383672038,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MJ\t0\t07:54:32.038\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:32.038",
+    "ms": 1794383672038,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Protected losing positions held through EA exits: true",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NH\t0\t07:54:32.038\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Protected losing positions held through EA exits: true"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:32.038",
+    "ms": 1794383672038,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Daily equity loss limit: DISABLED",
+    "source": "raw/current_experts/20261111.log",
+    "line": "KH\t0\t07:54:32.038\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Daily equity loss limit: DISABLED"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:32.038",
+    "ms": 1794383672038,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MQ\t0\t07:54:32.038\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:35.583",
+    "ms": 1794383675583,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NR\t0\t07:54:35.583\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:35.583",
+    "ms": 1794383675583,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261111 equity baseline 972.91",
+    "source": "raw/current_experts/20261111.log",
+    "line": "QR\t0\t07:54:35.583\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261111 equity baseline 972.91"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:35.715",
+    "ms": 1794383675715,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261111 range high=1.33431 low=1.33365 server [2026.11.11 08:00,2026.11.11 08:30)",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MQ\t0\t07:54:35.715\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261111 range high=1.33431 low=1.33365 server [2026.11.11 08:00,2026.11.11 08:30)"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:35.722",
+    "ms": 1794383675722,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MM\t0\t07:54:35.722\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:35.722",
+    "ms": 1794383675722,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Protected losing positions held through EA exits: true",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NQ\t0\t07:54:35.722\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Protected losing positions held through EA exits: true"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:35.722",
+    "ms": 1794383675722,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Daily equity loss limit: DISABLED",
+    "source": "raw/current_experts/20261111.log",
+    "line": "KS\t0\t07:54:35.722\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Daily equity loss limit: DISABLED"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:35.722",
+    "ms": 1794383675722,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MJ\t0\t07:54:35.722\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:39.615",
+    "ms": 1794383679615,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained",
+    "source": "raw/current_experts/20261111.log",
+    "line": "EH\t0\t07:54:39.615\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:39.615",
+    "ms": 1794383679615,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261111 equity baseline 972.91",
+    "source": "raw/current_experts/20261111.log",
+    "line": "JH\t0\t07:54:39.615\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261111 equity baseline 972.91"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:39.745",
+    "ms": 1794383679745,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261111 range high=158.868 low=158.803 server [2026.11.11 08:00,2026.11.11 08:30)",
+    "source": "raw/current_experts/20261111.log",
+    "line": "DK\t0\t07:54:39.745\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261111 range high=158.868 low=158.803 server [2026.11.11 08:00,2026.11.11 08:30)"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:39.746",
+    "ms": 1794383679746,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261111.log",
+    "line": "PG\t0\t07:54:39.746\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:39.746",
+    "ms": 1794383679746,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Protected losing positions held through EA exits: true",
+    "source": "raw/current_experts/20261111.log",
+    "line": "OG\t0\t07:54:39.746\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Protected losing positions held through EA exits: true"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:39.746",
+    "ms": 1794383679746,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Daily equity loss limit: DISABLED",
+    "source": "raw/current_experts/20261111.log",
+    "line": "RE\t0\t07:54:39.746\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Daily equity loss limit: DISABLED"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:54:39.746",
+    "ms": 1794383679746,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261111.log",
+    "line": "PD\t0\t07:54:39.746\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "07:55:00.771",
+    "ms": 1794383700771,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452647900 position=1452647900 exposure_magic=26021203 lots=0.84000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "PR\t0\t07:55:00.771\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452647900 position=1452647900 exposure_magic=26021203 lots=0.84000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:00:00.036",
+    "ms": 1794384000036,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452647900 position=1452647900 exposure_magic=26021203 lots=0.84000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "PM\t0\t08:00:00.036\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452647900 position=1452647900 exposure_magic=26021203 lots=0.84000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:03:46.729",
+    "ms": 1794384226729,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB USDJPY CLOSE LONG entry=158.893 fill=158.803 SL=158.803 TP=159.079 lots=0.84000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "JE\t0\t08:03:46.729\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=158.893 fill=158.803 SL=158.803 TP=159.079 lots=0.84000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:43:59.056",
+    "ms": 1794386639056,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Broker day 20261111 equity baseline 972.91",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NK\t0\t08:43:59.056\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261111 equity baseline 972.91"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:43:59.225",
+    "ms": 1794386639225,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261111 range high=1.11583 low=1.11543 server [2026.11.11 08:00,2026.11.11 08:30)",
+    "source": "raw/current_experts/20261111.log",
+    "line": "QJ\t0\t08:43:59.225\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261111 range high=1.11583 low=1.11543 server [2026.11.11 08:00,2026.11.11 08:30)"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:43:59.226",
+    "ms": 1794386639226,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261111.log",
+    "line": "FD\t0\t08:43:59.226\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:43:59.226",
+    "ms": 1794386639226,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Protected losing positions held through EA exits: true",
+    "source": "raw/current_experts/20261111.log",
+    "line": "EF\t0\t08:43:59.226\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Protected losing positions held through EA exits: true"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:43:59.226",
+    "ms": 1794386639226,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Daily equity loss limit: DISABLED",
+    "source": "raw/current_experts/20261111.log",
+    "line": "DJ\t0\t08:43:59.226\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Daily equity loss limit: DISABLED"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:43:59.226",
+    "ms": 1794386639226,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Session entry count: UNLIMITED; fresh signals and one position per symbol still required",
+    "source": "raw/current_experts/20261111.log",
+    "line": "DO\t0\t08:43:59.226\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Session entry count: UNLIMITED; fresh signals and one position per symbol still required"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:43:59.226",
+    "ms": 1794386639226,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261111.log",
+    "line": "PE\t0\t08:43:59.226\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:02.809",
+    "ms": 1794386642809,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Broker day 20261111 equity baseline 972.91",
+    "source": "raw/current_experts/20261111.log",
+    "line": "JS\t0\t08:44:02.809\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261111 equity baseline 972.91"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:02.939",
+    "ms": 1794386642939,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "ORB|0|20261111 range high=1.33431 low=1.33365 server [2026.11.11 08:00,2026.11.11 08:30)",
+    "source": "raw/current_experts/20261111.log",
+    "line": "GR\t0\t08:44:02.939\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261111 range high=1.33431 low=1.33365 server [2026.11.11 08:00,2026.11.11 08:30)"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:02.940",
+    "ms": 1794386642940,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261111.log",
+    "line": "IL\t0\t08:44:02.940\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:02.940",
+    "ms": 1794386642940,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Protected losing positions held through EA exits: true",
+    "source": "raw/current_experts/20261111.log",
+    "line": "RN\t0\t08:44:02.940\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Protected losing positions held through EA exits: true"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:02.940",
+    "ms": 1794386642940,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Daily equity loss limit: DISABLED",
+    "source": "raw/current_experts/20261111.log",
+    "line": "GR\t0\t08:44:02.940\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Daily equity loss limit: DISABLED"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:02.940",
+    "ms": 1794386642940,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "Session entry count: UNLIMITED; fresh signals and one position per symbol still required",
+    "source": "raw/current_experts/20261111.log",
+    "line": "GG\t0\t08:44:02.940\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Session entry count: UNLIMITED; fresh signals and one position per symbol still required"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:02.940",
+    "ms": 1794386642940,
+    "symbol": "GBPUSD",
+    "magic": 26021202,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261111.log",
+    "line": "CN\t0\t08:44:02.940\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:06.606",
+    "ms": 1794386646606,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Broker day 20261111 equity baseline 972.91",
+    "source": "raw/current_experts/20261111.log",
+    "line": "RK\t0\t08:44:06.606\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261111 equity baseline 972.91"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:06.722",
+    "ms": 1794386646722,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261111 range high=158.868 low=158.803 server [2026.11.11 08:00,2026.11.11 08:30)",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MJ\t0\t08:44:06.722\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261111 range high=158.868 low=158.803 server [2026.11.11 08:00,2026.11.11 08:30)"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:06.723",
+    "ms": 1794386646723,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "source": "raw/current_experts/20261111.log",
+    "line": "GD\t0\t08:44:06.723\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:06.723",
+    "ms": 1794386646723,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Protected losing positions held through EA exits: true",
+    "source": "raw/current_experts/20261111.log",
+    "line": "HF\t0\t08:44:06.723\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Protected losing positions held through EA exits: true"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:06.723",
+    "ms": 1794386646723,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Daily equity loss limit: DISABLED",
+    "source": "raw/current_experts/20261111.log",
+    "line": "IJ\t0\t08:44:06.723\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Daily equity loss limit: DISABLED"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:06.723",
+    "ms": 1794386646723,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Session entry count: UNLIMITED; fresh signals and one position per symbol still required",
+    "source": "raw/current_experts/20261111.log",
+    "line": "IO\t0\t08:44:06.723\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Session entry count: UNLIMITED; fresh signals and one position per symbol still required"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "08:44:06.723",
+    "ms": 1794386646723,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "News filter disabled by input",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MF\t0\t08:44:06.723\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:05:00.114",
+    "ms": 1794387900114,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS session weekday",
+    "source": "raw/current_experts/20261111.log",
+    "line": "JL\t0\t09:05:00.114\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS session weekday"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:05:00.114",
+    "ms": 1794387900114,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS spread points actual=8.00 max=40.00",
+    "source": "raw/current_experts/20261111.log",
+    "line": "RK\t0\t09:05:00.114\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:05:00.114",
+    "ms": 1794387900114,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "PASS closed higher-timeframe EMA",
+    "source": "raw/current_experts/20261111.log",
+    "line": "EF\t0\t09:05:00.114\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:05:00.114",
+    "ms": 1794387900114,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB|0|20261111 confirmed close crossing SHORT",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MK\t0\t09:05:00.114\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261111 confirmed close crossing SHORT"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:05:00.114",
+    "ms": 1794387900114,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "SIZING budget=46.27550000 final_volume=0.87000000 native_SL_loss=46.11000000 entry=1.11530 SL=1.11583 currency=USD",
+    "source": "raw/current_experts/20261111.log",
+    "line": "FM\t0\t09:05:00.114\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] SIZING budget=46.27550000 final_volume=0.87000000 native_SL_loss=46.11000000 entry=1.11530 SL=1.11583 currency=USD"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:05:00.879",
+    "ms": 1794387900879,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Accepted ORB|0|20261111 SELL entry=1.11530 SL=1.11583 TP=1.11424 lots=0.87000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "RE\t0\t09:05:00.879\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Accepted ORB|0|20261111 SELL entry=1.11530 SL=1.11583 TP=1.11424 lots=0.87000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:05:00.950",
+    "ms": 1794387900950,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "Recovered position 1452937759 original risk=0.00053",
+    "source": "raw/current_experts/20261111.log",
+    "line": "FH\t0\t09:05:00.950\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Recovered position 1452937759 original risk=0.00053"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:05:00.950",
+    "ms": 1794387900950,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB EURUSD OPEN SHORT entry=1.11530 fill=1.11530 SL=1.11583 TP=1.11424 lots=0.87000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NH\t0\t09:05:00.950\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.11530 fill=1.11530 SL=1.11583 TP=1.11424 lots=0.87000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:10:00.838",
+    "ms": 1794388200838,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452937759 position=1452937759 exposure_magic=26021201 lots=0.87000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MF\t0\t09:10:00.838\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452937759 position=1452937759 exposure_magic=26021201 lots=0.87000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:14:18.513",
+    "ms": 1794388458513,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "SL improved to 1.11530",
+    "source": "raw/current_experts/20261111.log",
+    "line": "FQ\t0\t09:14:18.513\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] SL improved to 1.11530"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:15:00.263",
+    "ms": 1794388500263,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452937759 position=1452937759 exposure_magic=26021201 lots=0.87000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "FD\t0\t09:15:00.263\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452937759 position=1452937759 exposure_magic=26021201 lots=0.87000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:15:00.374",
+    "ms": 1794388500374,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS session weekday",
+    "source": "raw/current_experts/20261111.log",
+    "line": "QG\t0\t09:15:00.374\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS session weekday"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:15:00.374",
+    "ms": 1794388500374,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS spread points actual=10.00 max=40.00",
+    "source": "raw/current_experts/20261111.log",
+    "line": "NF\t0\t09:15:00.374\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:15:00.375",
+    "ms": 1794388500375,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "PASS closed higher-timeframe EMA",
+    "source": "raw/current_experts/20261111.log",
+    "line": "OL\t0\t09:15:00.375\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] PASS closed higher-timeframe EMA"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:15:00.375",
+    "ms": 1794388500375,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB|0|20261111 confirmed close crossing LONG",
+    "source": "raw/current_experts/20261111.log",
+    "line": "OO\t0\t09:15:00.375\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261111 confirmed close crossing LONG"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:15:00.375",
+    "ms": 1794388500375,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "SIZING budget=48.79850000 final_volume=0.62000000 native_SL_loss=48.41000000 entry=158.927 SL=158.803 currency=USD",
+    "source": "raw/current_experts/20261111.log",
+    "line": "KG\t0\t09:15:00.375\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] SIZING budget=48.79850000 final_volume=0.62000000 native_SL_loss=48.41000000 entry=158.927 SL=158.803 currency=USD"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:15:00.943",
+    "ms": 1794388500943,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Accepted ORB|0|20261111 BUY entry=158.928 SL=158.803 TP=159.175 lots=0.62000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "OQ\t0\t09:15:00.943\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Accepted ORB|0|20261111 BUY entry=158.928 SL=158.803 TP=159.175 lots=0.62000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:15:00.946",
+    "ms": 1794388500946,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "Recovered position 1452969472 original risk=0.125",
+    "source": "raw/current_experts/20261111.log",
+    "line": "MR\t0\t09:15:00.946\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Recovered position 1452969472 original risk=0.125"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:15:00.946",
+    "ms": 1794388500946,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "ORB USDJPY OPEN LONG entry=158.928 fill=158.928 SL=158.803 TP=159.175 lots=0.62000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "KL\t0\t09:15:00.946\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.928 fill=158.928 SL=158.803 TP=159.175 lots=0.62000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:19:59.801",
+    "ms": 1794388799801,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=order_restore_failed broker_time=2026.11.11 10:20:00 stage=evaluate order=1452937759 last_error=4754",
+    "source": "raw/current_experts/20261111.log",
+    "line": "EQ\t0\t09:19:59.801\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=order_restore_failed broker_time=2026.11.11 10:20:00 stage=evaluate order=1452937759 last_error=4754"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:19:59.804",
+    "ms": 1794388799804,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452937759 position=1452937759 exposure_magic=26021201 lots=0.87000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "EE\t0\t09:19:59.804\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452937759 position=1452937759 exposure_magic=26021201 lots=0.87000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:21:11.921",
+    "ms": 1794388871921,
+    "symbol": "EURUSD",
+    "magic": 26021201,
+    "message": "ORB EURUSD CLOSE SHORT entry=1.11530 fill=1.11424 SL=1.11583 TP=1.11424 lots=0.87000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "LP\t0\t09:21:11.921\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.11530 fill=1.11424 SL=1.11583 TP=1.11424 lots=0.87000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:24:59.808",
+    "ms": 1794389099808,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452969472 position=1452969472 exposure_magic=26021203 lots=0.62000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "CS\t0\t09:24:59.808\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452969472 position=1452969472 exposure_magic=26021203 lots=0.62000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:29:59.727",
+    "ms": 1794389399727,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452969472 position=1452969472 exposure_magic=26021203 lots=0.62000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "HM\t0\t09:29:59.727\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452969472 position=1452969472 exposure_magic=26021203 lots=0.62000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:35:00.396",
+    "ms": 1794389700396,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452969472 position=1452969472 exposure_magic=26021203 lots=0.62000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "HH\t0\t09:35:00.396\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452969472 position=1452969472 exposure_magic=26021203 lots=0.62000000"
+  },
+  {
+    "date": "2026-11-11",
+    "time": "09:39:59.807",
+    "ms": 1794389999807,
+    "symbol": "USDJPY",
+    "magic": 26021203,
+    "message": "DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452969472 position=1452969472 exposure_magic=26021203 lots=0.62000000",
+    "source": "raw/current_experts/20261111.log",
+    "line": "EK\t0\t09:39:59.807\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452969472 position=1452969472 exposure_magic=26021203 lots=0.62000000"
+  }
+]

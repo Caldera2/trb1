@@ -1,0 +1,23 @@
+{
+  "UTC": "2026-10-22T11:33:57.255657+00:00",
+  "task": "Prompt 4 final version",
+  "status": "Stopped at logging audit under explicit user stop-if-missing instruction",
+  "package_complete": false,
+  "reference_hash": "aa42da3f36f8cb328c3a455493b27034045f0b056359ccbac9ef52b056e00a17",
+  "build_identity_pass": true,
+  "all_skips_logged": false,
+  "logging_recommendations": 4,
+  "production_files_unchanged": true,
+  "settings_changed": false,
+  "new_presets_created": false,
+  "source_fix_applied": false,
+  "compiler_run": false,
+  "tester_run": false,
+  "terminal_connected_or_restarted": false,
+  "demo_charts_activated": false,
+  "orders_submitted": false,
+  "daily_export_created": false,
+  "comparison_tool_created": false,
+  "prestart_log_created": false,
+  "official_log_created": false
+}

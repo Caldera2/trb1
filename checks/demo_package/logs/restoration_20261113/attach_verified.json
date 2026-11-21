@@ -1,0 +1,71 @@
+{
+  "completed_utc": "2026-11-12T21:33:07.000695+00:00",
+  "terminal_pid": 26592,
+  "algo_trading_remains_off": true,
+  "account_after_attach": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "equity": 1108.9,
+    "balance": 1108.9,
+    "connected": true,
+    "algo_allowed": false,
+    "positions": 0,
+    "orders": 0
+  },
+  "charts": {
+    "EURUSD": {
+      "chart": "EURUSD,M5",
+      "magic": "26021201",
+      "input_count": 76,
+      "preset_match": true,
+      "ema_filter": "true",
+      "risk_percent": "0.5",
+      "daily_limit": "2.0",
+      "entry_cap": "1",
+      "streak_halt": "3",
+      "signal_tf": "5",
+      "start_server": "08:00",
+      "broker_offset": "120",
+      "broker_dst": "1",
+      "verbosity": "2",
+      "chart_algo_permission": true
+    },
+    "GBPUSD": {
+      "chart": "GBPUSD,M5",
+      "magic": "26021202",
+      "input_count": 76,
+      "preset_match": true,
+      "ema_filter": "true",
+      "risk_percent": "0.5",
+      "daily_limit": "2.0",
+      "entry_cap": "1",
+      "streak_halt": "3",
+      "signal_tf": "5",
+      "start_server": "08:00",
+      "broker_offset": "120",
+      "broker_dst": "1",
+      "verbosity": "2",
+      "chart_algo_permission": true
+    },
+    "USDJPY": {
+      "chart": "USDJPY,M5",
+      "magic": "26021203",
+      "input_count": 76,
+      "preset_match": true,
+      "ema_filter": "true",
+      "risk_percent": "0.5",
+      "daily_limit": "2.0",
+      "entry_cap": "1",
+      "streak_halt": "3",
+      "signal_tf": "5",
+      "start_server": "08:00",
+      "broker_offset": "120",
+      "broker_dst": "1",
+      "verbosity": "2",
+      "chart_algo_permission": true
+    }
+  },
+  "orders_sent": false,
+  "frozen_ex5_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "frozen_mq5_sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837"
+}

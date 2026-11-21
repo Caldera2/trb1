@@ -1,0 +1,13 @@
+{
+  "symbol": "BTCUSD",
+  "attempt": 1,
+  "collected_UTC": "2026-10-21T19:47:07.446721+00:00",
+  "status": "HISTORY_PRELOAD_FAILED",
+  "EA_initialized": false,
+  "native_report_exists": false,
+  "reason_lines": [
+    "PF\t0\t20:33:09.036\tTester\tBTCUSD: preliminary downloading of M1 history stopped due to timeout",
+    "RR\t3\t20:33:09.036\tTester\tBTCUSD: no history data from 2026.07.22 00:00 to 2026.10.21 00:00",
+    "CQ\t3\t20:33:09.036\tTester\tno history data, stop testing"
+  ]
+}

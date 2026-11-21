@@ -1,0 +1,9 @@
+{
+  "command": [
+    "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+    "/config:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\BTCUSD\\tester_BTCUSD_used.ini"
+  ],
+  "pid": 23408,
+  "started_UTC": "2026-10-21T19:23:49.240868+00:00",
+  "shutdown_terminal": false
+}

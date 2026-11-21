@@ -1,0 +1,8 @@
+ORB EURUSD validation build, 21 October 2026.
+MetaEditor/MT5 build 6230, X64 Regular. All 76 EA defaults unchanged.
+Copy the MQL5 subfolders into the intended MT5 data directory.
+Both programs require ORB_Common.mqh in MQL5/Include when recompiling.
+The EURUSD preset uses percentage-risk sizing (0), risk 0.5%, verbosity 2.
+Fixed-lot gold sizing (1) is a separate mechanics-test input setting.
+The archive does not activate the EA on a chart.
+See checks/eurusd/RESULTS.md in the project for full reports, code review and limits.

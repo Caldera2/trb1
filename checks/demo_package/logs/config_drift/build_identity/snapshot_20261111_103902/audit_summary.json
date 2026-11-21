@@ -1,0 +1,35 @@
+{
+  "files_different": [
+    "ORB_EA.ex5",
+    "ORB_EA.mq5"
+  ],
+  "includes_identical": [
+    "ORB_Common.mqh",
+    "ORB_Sizing.mqh"
+  ],
+  "loaded_version": "1.03",
+  "loaded_input_count_each": 77,
+  "legacy_inputs_compared": 228,
+  "legacy_differences": 9,
+  "extra_inputs": 3,
+  "all_four_deviations_attributed": true,
+  "local_session_timestamp_limit": "No matching-project JSONL sessions were available in the inspected local date folders; exact user-turn timestamps cannot be corroborated there.",
+  "nine_entries": 9,
+  "same_session_reentries": [
+    {
+      "position": 1452937759,
+      "symbol": "EURUSD",
+      "entry_lagos": "2026-11-11 09:05:00.912",
+      "entry_number": 2
+    },
+    {
+      "position": 1452969472,
+      "symbol": "USDJPY",
+      "entry_lagos": "2026-11-11 09:15:01.263",
+      "entry_number": 2
+    }
+  ],
+  "Algo_Trading_off_before_readonly_audit": true,
+  "restoration_applied": false,
+  "restoration_gate": "Account still has open USDJPY; requested safe restoration window begins after 17:00 server/16:00 Lagos or before next session."
+}

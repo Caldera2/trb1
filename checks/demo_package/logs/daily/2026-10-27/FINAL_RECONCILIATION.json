@@ -1,0 +1,41 @@
+{
+  "captured_UTC": "2026-10-27T18:28:13.680914+00:00",
+  "captured_Lagos": "2026-10-27T19:28:13.680914+01:00",
+  "verdict": "INVESTIGATE",
+  "host_clean_status": "NOT CLEAN",
+  "trade_count": 0,
+  "current_positions": 0,
+  "current_orders": 0,
+  "MT5_PID": 14572,
+  "connected": true,
+  "algo_trading": true,
+  "session_logger_gaps_UTC": [
+    {
+      "from_UTC": "2026-10-27T05:38:26+00:00",
+      "to_UTC": "2026-10-27T09:26:12+00:00",
+      "seconds": 13666.0
+    },
+    {
+      "from_UTC": "2026-10-27T13:05:08+00:00",
+      "to_UTC": "2026-10-27T17:54:46+00:00",
+      "seconds": 17378.0
+    }
+  ],
+  "session_disconnected_samples": 142,
+  "daily_rule_counts": {
+    "NOT EXERCISED": 21,
+    "PASS": 6,
+    "INVESTIGATE": 9
+  },
+  "rule_rows": 36,
+  "ranges_match_native_M1_M5": true,
+  "installed_frozen_hashes_match": true,
+  "morning_intent": "User confirmed lid closure and unplugging while travelling",
+  "afternoon_event": "Windows Explorer power-off request at 14:05:58 Lagos; subsequent sleep/hibernate; new MT5 PID started 18:54:36. Intent not confirmed.",
+  "recorder": "Recorder process absent; final report not produced automatically at 16:05. This late review was performed read-only at user follow-up.",
+  "baseline_26Oct": "All six 08:48/09:00 lines 994.04; no zero baseline",
+  "commission_today": "NOT EXERCISED: no trades; first closed position on 26 October had zero costs",
+  "official_start": "Not qualified under original four-clean-days gate. No replacement date selected.",
+  "next_prestart_session": "Wednesday 28 October: range 07:00-07:30 Lagos; entries possible 07:35 until before 11:00; hard exit 16:00",
+  "no_terminal_or_PC_setting_changes": true
+}

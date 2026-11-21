@@ -1,0 +1,8 @@
+{
+  "method": "Native Strategy Tester UI",
+  "settings_reference_ini": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\SOLUSD\\tester_SOLUSD_used.ini",
+  "preset": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\SOLUSD\\basket_SOLUSD.set",
+  "started_UTC": "2026-10-21T22:20:04.832432+00:00",
+  "reason": "Keep the existing terminal open after native IPC startup timeout. Config values applied to native controls; actual inputs checked from the completed native report/log.",
+  "no_terminal_restart": true
+}

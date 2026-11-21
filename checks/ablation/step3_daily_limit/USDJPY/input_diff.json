@@ -1,0 +1,11 @@
+{
+  "previous_stage": "step2_entry_cap",
+  "changes": {
+    "InpMaxDailyLoss": {
+      "before": "0.0",
+      "after": "2.0"
+    }
+  },
+  "input_count": 78,
+  "preset_sha256": "c514e1cfe6bba44382a3bb4ff2419e057683312250d8a3bd9a389040817f1905"
+}

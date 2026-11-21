@@ -1,0 +1,8 @@
+{
+  "all_non_diagnostic_tokens_identical": true,
+  "all_original_conditions_return_values_and_call_order_preserved": true,
+  "all_76_input_definitions_identical": true,
+  "other_production_source_files_changed": false,
+  "L3_condition_text_unchanged": true,
+  "proof_method": "Remove only diagnostic helper/calls; normalize redundant single-return braces; compare complete MQL token sequences."
+}

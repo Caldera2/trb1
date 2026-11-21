@@ -1,0 +1,40 @@
+{
+  "broker_date": "2026-10-28",
+  "phase": "PRE_START",
+  "daily_verdict": "INVESTIGATE: interim, session disconnected at start",
+  "host_clean_status": "NOT CLEAN",
+  "session_status": "INTERRUPTED AT START; continue natural mechanics observations",
+  "session_window_Lagos": [
+    "07:00",
+    "16:00"
+  ],
+  "startup_connection": "Native journal reauthorized 07:01:49.349 Lagos after overnight disconnect; logger 07:01:29 connected=0",
+  "phone_power_and_timeout": "USER CONFIRMED: phone charging and hotspot auto-off disabled",
+  "PC_keepawake_plan": "USER CONFIRMED: stay plugged in with lid open until after 16:00 Lagos; future coverage still requires observation",
+  "power_phone_confirmation_evidence": "power_phone_confirmation.json",
+  "PC_power": "07:02 Lagos mains, 99%, not discharging",
+  "latest_PC_power": "13:53 Lagos battery and discharging, 91%; no charger fault or physical cause inferred",
+  "current_MT5_PID": 14572,
+  "tradeable_symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "closed_only_symbols": [
+    "BTCUSD",
+    "ETHUSD",
+    "SOLUSD"
+  ],
+  "no_source_binary_input_global_or_Algo_changes": true,
+  "no_session_reset_or_forced_trade": true,
+  "clock_check_today": "NOT MEASURED: time.is navigation timed out. Windows Time leap 3 reported separately; no resync or setting change.",
+  "comparison_eligibility": "EXCLUDED: later disconnection from 08:01 to 13:47 Lagos covered live position management and entry opportunities; GBPUSD reached 1R while offline.",
+  "comparison_eligible": false,
+  "later_connection_outage": "Native journal loss 08:01:47.566 Lagos; reauthorized 13:47:51.396. GBPUSD reached 1R during that interval; no BE move recorded.",
+  "recorder_PID": 25136,
+  "recorder_recovery": "Previous collector stopped at 11:11 Lagos on Windows readback timeout. Original failure preserved; offline collector now records timeout as unavailable evidence instead of exiting. Resumed 13:53 Lagos without restarting MT5.",
+  "current_position_status": "13:53 Lagos: flat with no pending orders. Both morning positions closed at broker SL; planned risk and 115 percent realised-loss checks reconciled. No forced entry or session reset.",
+  "recorder_deadline_Lagos": "2026-10-28 16:05",
+  "official_start_status": "NOT QUALIFIED under original 27-30 October all-four-days-clean gate, already failed on 27 October. No replacement official start date chosen.",
+  "restart_test": "Wednesday 28 October after 16:00 only when flat/no pending orders; NOT EXERCISED. No reboot scheduled."
+}

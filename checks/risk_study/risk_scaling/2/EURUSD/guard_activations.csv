@@ -1,0 +1,8 @@
+﻿time,message
+2026.08.03 09:22:21,DAILY EQUITY LOSS LIMIT: equity=999.45 baseline=1020.22 threshold=999.82 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+2026.08.21 09:22:25,DAILY EQUITY LOSS LIMIT: equity=1142.89 baseline=1166.45 threshold=1143.12 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+2026.08.25 09:39:01,DAILY EQUITY LOSS LIMIT: equity=1119.89 baseline=1142.89 threshold=1120.03 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+2026.09.10 09:52:30,DAILY EQUITY LOSS LIMIT: equity=976.80 baseline=997.01 threshold=977.07 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+2026.09.24 09:10:02,DAILY EQUITY LOSS LIMIT: equity=1088.36 baseline=1110.78 threshold=1088.56 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+2026.10.05 09:55:01,DAILY EQUITY LOSS LIMIT: equity=1044.57 baseline=1065.99 threshold=1044.67 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+2026.10.06 10:15:38,DAILY EQUITY LOSS LIMIT: equity=1023.57 baseline=1044.57 threshold=1023.68 loss_limit_pct=2.00; close owned exposure and halt until next broker day

@@ -1,0 +1,96 @@
+{
+  "read_only_review": true,
+  "remove_files_clicked": false,
+  "categories": [
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Home"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "System"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Bluetooth & devices"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Network & internet"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Personalization"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Apps"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Accounts"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Time & language"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Gaming"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Accessibility"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Privacy & security"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Windows Update"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Recycle Bin The Recycle Bin contains files you have deleted from your computer. These files are not permanently removed until you empty the Recycle Bin. 1.59 GB"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Downloads Warning: These are files in your personal Downloads folder. Select this if you'd like to delete everything. This does not respect your Storage Sense configuration. 875 MB"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Thumbnails Windows keeps a copy of all of your picture, video, and document thumbnails so they can be displayed quickly when you open a folder. If you delete these thumbnails, they will be automatically recreated as needed. 6.01 MB"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Delivery Optimization Files Delivery Optimization is used to download updates from Microsoft. These files are stored in a dedicated cache to be uploaded to other devices on your local network (if your settings allow such use). You may safely delete these files if you need the space. 3.64 MB"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Temporary Internet Files The Temporary Internet Files folder contains webpages stored on your hard disk for quick viewing. Your personalized settings for webpages will be left intact. 2.01 MB"
+    },
+    {
+      "type": "ListItem",
+      "id": "",
+      "text": "Windows error reports and feedback diagnostics Diagnostics files generated from Windows errors and user feedback. 59.4 KB"
+    }
+  ]
+}

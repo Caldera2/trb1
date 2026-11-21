@@ -1,0 +1,26 @@
+DI	0	07:35:01.161	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] SIZING budget=48.64550000 final_volume=0.51000000 native_SL_loss=47.94000000 entry=1.33337 SL=1.33431 currency=USD
+DP	0	07:35:01.173	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] SIZING budget=48.64550000 final_volume=0.81000000 native_SL_loss=48.60000000 entry=1.11523 SL=1.11583 currency=USD
+NO	0	07:35:01.595	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Accepted ORB|0|20261111 SELL entry=1.11523 SL=1.11583 TP=1.11403 lots=0.81000000
+ME	0	07:35:01.597	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Recovered position 1452631569 original risk=0.00060
+MH	0	07:35:01.705	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Accepted ORB|0|20261111 SELL entry=1.33337 SL=1.33431 TP=1.33149 lots=0.51000000
+OF	0	07:35:01.707	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Recovered position 1452631568 original risk=0.00094
+DG	0	07:40:02.508	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] SIZING budget=48.79250000 final_volume=0.84000000 native_SL_loss=48.66000000 entry=158.895 SL=158.803 currency=USD
+DS	0	07:40:11.771	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Accepted ORB|0|20261111 BUY entry=158.893 SL=158.803 TP=159.079 lots=0.84000000
+ED	0	07:40:11.771	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Recovered position 1452647900 original risk=0.090
+EP	0	07:46:14.735	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] DAILY EQUITY LOSS LIMIT: equity=953.17 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management
+MN	0	07:46:14.736	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] DAILY EQUITY LOSS LIMIT: equity=953.17 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management
+DQ	0	07:46:14.757	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=952.89 baseline=972.91 threshold=953.45 loss_limit_pct=2.00; halt new entries until next broker day; keep protected losing positions under management
+IN	0	07:46:15.305	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Close: daily halt position=1452631569 comment=ORB|DAILYLOSS entry=1.11523 exit=1.11524 lots=0.81000000 threshold=equity<=953.45 baseline=972.91 loss_limit_pct=2.00 current_equity=953.17
+ML	0	07:49:50.476	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Close: daily halt position=1452631568 comment=ORB|DAILYLOSS entry=1.33337 exit=1.33335 lots=0.51000000 threshold=equity<=953.45 baseline=972.91 loss_limit_pct=2.00 current_equity=960.45
+KH	0	07:54:32.038	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Daily equity loss limit: DISABLED
+KS	0	07:54:35.722	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Daily equity loss limit: DISABLED
+RE	0	07:54:39.746	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Daily equity loss limit: DISABLED
+DJ	0	08:43:59.226	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Daily equity loss limit: DISABLED
+DO	0	08:43:59.226	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Session entry count: UNLIMITED; fresh signals and one position per symbol still required
+GR	0	08:44:02.940	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Daily equity loss limit: DISABLED
+GG	0	08:44:02.940	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Session entry count: UNLIMITED; fresh signals and one position per symbol still required
+IJ	0	08:44:06.723	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Daily equity loss limit: DISABLED
+IO	0	08:44:06.723	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Session entry count: UNLIMITED; fresh signals and one position per symbol still required
+FM	0	09:05:00.114	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] SIZING budget=46.27550000 final_volume=0.87000000 native_SL_loss=46.11000000 entry=1.11530 SL=1.11583 currency=USD
+RE	0	09:05:00.879	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Accepted ORB|0|20261111 SELL entry=1.11530 SL=1.11583 TP=1.11424 lots=0.87000000
+FH	0	09:05:00.950	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Recovered position 1452937759 original risk=0.00053

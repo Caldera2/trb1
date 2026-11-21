@@ -1,0 +1,14 @@
+DP	0	02:37:01.653	ORB_Activation_Audit (USDCAD,M1)	ACTIVATION_AUDIT account=5636781 server=Headway-Demo positions=0 orders=0 charts_saved=ORB_Activation_Charts.csv
+DR	0	02:42:43.467	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Broker day 20261025 equity baseline 994.04
+GP	0	02:42:43.629	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+MM	0	02:42:43.629	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] News filter disabled by input
+JJ	0	02:43:20.354	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Broker day 20261025 equity baseline 994.04
+LH	0	02:43:20.467	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+JE	0	02:43:20.467	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] News filter disabled by input
+OR	0	02:44:51.496	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Broker day 20261025 equity baseline 994.04
+MP	0	02:44:51.606	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+OL	0	02:44:51.606	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] News filter disabled by input
+DJ	0	02:44:53.687	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER init account=5636781 server=Headway-Demo currency=USD UTC=2026.10.25 01:44:53 broker=2026.10.25 03:44:53 interval_seconds=60
+MM	0	02:44:53.690	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER file=equity_log_2026-10.csv restored_peak=994.04000000 last_UTC_minute=29881117
+QM	0	02:44:53.690	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER ready path=C:\Users\HP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\equity_log_2026-10.csv peak=994.04000000 monitoring_only=true
+HP	0	02:48:35.144	ORB_Activation_Audit (USDCAD,M5)	ACTIVATION_AUDIT account=5636781 server=Headway-Demo positions=0 orders=0 charts_saved=ORB_Activation_Charts.csv

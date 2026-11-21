@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/data/roudou/pdf/kohyo26.pdf",
+  "retrieved_utc": "2026-11-18T10:32:23.130154+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/data/roudou/pdf/kohyo26.pdf",
+  "content_type": "application/pdf",
+  "bytes": 47524,
+  "sha256": "53da3b18b6e912a2b5a3a7a8a7a52c7120603010e48089090216c4c8e09addd1",
+  "snapshot": "jp_labour_pdf.body"
+}

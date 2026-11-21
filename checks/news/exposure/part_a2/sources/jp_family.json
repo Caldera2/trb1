@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/kakei/1562.htm",
+  "retrieved_utc": "2026-11-18T10:32:23.752958+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/kakei/1562.htm",
+  "content_type": "text/html",
+  "bytes": 12578,
+  "sha256": "d3a1308d6254d76d25b8202173009f1e874b7a2ee5cfabfe44481de4a84df0c7",
+  "snapshot": "jp_family.body"
+}

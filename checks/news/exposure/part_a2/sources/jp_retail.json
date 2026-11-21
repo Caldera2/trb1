@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/kouri/doukou/15i6.htm",
+  "retrieved_utc": "2026-11-18T10:32:25.219688+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/kouri/doukou/15i6.htm",
+  "content_type": "text/html",
+  "bytes": 10751,
+  "sha256": "abd8ee236daa12bf5248e24c11a6a973baf80841a757ada92f39672db682e8dd",
+  "snapshot": "jp_retail.body"
+}

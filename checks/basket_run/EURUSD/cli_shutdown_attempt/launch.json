@@ -1,0 +1,9 @@
+{
+  "command": [
+    "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+    "/config:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\EURUSD\\tester_EURUSD.ini"
+  ],
+  "pid": 18508,
+  "started_UTC": "2026-10-21T18:30:06.188017+00:00",
+  "shutdown_terminal": true
+}

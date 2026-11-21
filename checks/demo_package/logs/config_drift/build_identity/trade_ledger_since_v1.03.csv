@@ -1,0 +1,4 @@
+Build,Symbol,Side,Position ID,Entry time,Exit time,Lots,Entry price,Exit / protection,Exit reason,Net USD,Configuration and notes
+v1.03,EURUSD,SELL,1452937759,2026-11-11 09:05:00 Lagos / 10:05:00 server,2026-11-11 09:21:11.921 Lagos / 10:21:11.921 server,0.87,1.11530,1.11424,TP [tp 1.11424],+92.22,"At entry: risk 5%, EMA on, daily limit 0, max trades 0, hold-to-SL true"
+v1.03,USDJPY,BUY,1452969472,2026-11-11 09:15:00 Lagos / 10:15:00 server,2026-11-11 13:15:05.681 Lagos / 14:15:05.681 server,0.62,158.928,159.175,TP [tp 159.175],+96.21,"At entry: risk 5%, EMA on, daily limit 0, max trades 0, hold-to-SL true"
+v1.03,USDJPY,SELL,1458261814,2026-11-12 09:45:00 Lagos / 10:45:00 server,OPEN at audit capture,0.05,159.673,159.833 / TP 159.356,Open; current floating loss,-2.41 floating at capture,"Current: risk 0.45%, EMA off, daily limit 0, max trades 0, hold-to-SL true; sizing budget 5.01273, native SL loss 4.97"

@@ -1,0 +1,86 @@
+[
+  {
+    "TimeCreated": "2026-10-26T08:57:07.0414828+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 12,
+    "Message": "The operating system started at system time ‎2026‎-‎10‎-‎26T07:57:06.500000000Z."
+  },
+  {
+    "TimeCreated": "2026-10-26T08:56:53.7208034+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 13,
+    "Message": "The operating system is shutting down at system time ‎2026‎-‎10‎-‎26T07:56:53.720801000Z."
+  },
+  {
+    "TimeCreated": "2026-10-26T08:56:50.5968102+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Id": 109,
+    "Message": "The kernel power manager has initiated a shutdown transition.\r\n\r\nAction: Power Action Reboot \r\nEvent Code: 0x0 \r\nReason: Kernel API"
+  },
+  {
+    "TimeCreated": "2026-10-26T08:56:49.104153+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎26T07:56:49.103583200Z from ‎2026‎-‎10‎-‎26T07:56:49.092916400Z.\r\nTime Delta: 10 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 3128).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎26T08:56:49.103583200Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  },
+  {
+    "TimeCreated": "2026-10-26T08:45:25.5167874+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎26T07:45:25.516034100Z from ‎2026‎-‎10‎-‎26T07:45:25.515817900Z.\r\nTime Delta: 0 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 3128).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎26T08:45:25.516034100Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  },
+  {
+    "TimeCreated": "2026-10-26T08:45:25.515395+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎26T07:45:25.514629200Z from ‎2026‎-‎10‎-‎26T07:45:21.192990900Z.\r\nTime Delta: 4321 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 3128).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎26T08:45:25.514629200Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  },
+  {
+    "TimeCreated": "2026-10-26T08:43:05.9775076+01:00",
+    "ProviderName": "Microsoft-Windows-Power-Troubleshooter",
+    "Id": 1,
+    "Message": "The system has returned from a low power state.\r\n\r\nSleep Time: ‎2026‎-‎10‎-‎25T19:24:02.666362800Z\r\nWake Time: ‎2026‎-‎10‎-‎26T07:43:04.745596900Z\r\n\r\nWake Source: Unknown"
+  },
+  {
+    "TimeCreated": "2026-10-26T08:43:04.7805263+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Resume from Hibernate."
+  },
+  {
+    "TimeCreated": "2026-10-26T08:43:04.7653422+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Sleep, Hibernate, or Shutdown."
+  },
+  {
+    "TimeCreated": "2026-10-26T08:43:04.5003209+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎26T07:43:04.500000000Z from ‎2026‎-‎10‎-‎25T19:24:07.299844400Z.\r\nTime Delta: 44337200 ms\r\n\r\nChange Reason: System time synchronized with the hardware clock.\r\nProcess: '' (PID 4).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎26T08:43:04.500000000Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  },
+  {
+    "TimeCreated": "2026-10-25T20:24:07.300717+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Id": 107,
+    "Message": "The system has resumed from sleep."
+  },
+  {
+    "TimeCreated": "2026-10-25T20:24:04.9130253+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Id": 42,
+    "Message": "The system is entering sleep.\r\n\r\nSleep Reason: Application API"
+  },
+  {
+    "TimeCreated": "2026-10-25T19:04:07.9148439+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎25T18:04:07.914009500Z from ‎2026‎-‎10‎-‎25T18:04:07.913406600Z.\r\nTime Delta: 0 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 3128).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎25T19:04:07.914009500Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  },
+  {
+    "TimeCreated": "2026-10-25T19:04:07.9133305+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎25T18:04:07.912135600Z from ‎2026‎-‎10‎-‎25T18:04:04.966249000Z.\r\nTime Delta: 2945 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 3128).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎25T19:04:07.912135600Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  }
+]

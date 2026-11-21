@@ -1,0 +1,4 @@
+﻿symbol,trades,net,profit_factor,max_relative_equity_drawdown_pct,final_balance,minimum_native_margin,maximum_native_margin,smallest_planned_SL_loss,largest_planned_SL_loss,worst_closed_trade
+EURUSD,124,930.54,1.27,59.44,1930.54,98.86,100.0,28.05,113.03,-112.14
+GBPUSD,64,-955.48,0.61,96.31,44.51999999999998,98.66,99.98,29.93,143.56,-144.3
+USDJPY,109,545.42,1.12,50.97,1545.42,100.0,100.0,29.91,337.51,-337.51

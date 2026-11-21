@@ -1,0 +1,9 @@
+{
+  "command": [
+    "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+    "/config:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\GBPUSD\\tester_GBPUSD_used.ini"
+  ],
+  "pid": 23852,
+  "started_UTC": "2026-10-21T18:34:19.647286+00:00",
+  "shutdown_terminal": false
+}

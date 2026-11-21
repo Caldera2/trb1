@@ -1,0 +1,16 @@
+{
+  "CheckedAt": "2026-10-25T06:46:47.5251792+01:00",
+  "Battery": {
+    "EstimatedChargeRemaining": 66,
+    "Status": "OK"
+  },
+  "Power": {
+    "PowerOnline": true,
+    "Charging": true,
+    "Discharging": false,
+    "Critical": false,
+    "RemainingCapacity": 26276,
+    "ChargeRate": 27234,
+    "DischargeRate": 0
+  }
+}

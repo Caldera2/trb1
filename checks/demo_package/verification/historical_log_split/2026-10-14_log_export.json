@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-14",
+  "sources": [
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\baseline\\EURUSD\\EA_Journal.txt",
+      "sha256": "d83e8530faf037e110d9a170508be49be8fec72ac3b8c8b9ddd6febf78380646"
+    },
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\baseline\\GBPUSD\\EA_Journal.txt",
+      "sha256": "277d7609199cd02d3d19b8ba6e9cd89b924b4a9aa0170a23e74c99c5150f59b7"
+    },
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\baseline\\USDJPY\\EA_Journal.txt",
+      "sha256": "4bb37c7bbee0930f11eb23e8f01268cfebfb845732ab204a6e37df1fb8b25312"
+    }
+  ],
+  "matching_lines": 127,
+  "wrong_magic_lines": [],
+  "pc_utc_minutes": null,
+  "broker_standard_minutes": 120,
+  "broker_DST": "EU",
+  "empty_symbol_file": "INVESTIGATE; absence is not proof of normal operation",
+  "warning": "Verify one native broker timestamp against the converted live log clock every day."
+}

@@ -1,0 +1,14 @@
+{
+  "completed_boundary_checks": 6,
+  "result": "PASS",
+  "cases": [
+    "positive monotonic returns",
+    "inclusive 25% drawdown",
+    "inclusive 50% drawdown",
+    "total-loss return",
+    "ruin remains absorbing after a later winning return",
+    "within-block loss then recovery"
+  ],
+  "method": "monte_carlo called on deterministic one-block data; 20 paths per boundary case, horizon one or two trades; observed in preceding tool output",
+  "native_backtests_repeated_for_checks": false
+}

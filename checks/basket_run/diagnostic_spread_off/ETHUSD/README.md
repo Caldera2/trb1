@@ -1,0 +1,1 @@
+RESEARCH ONLY, NOT TRADABLE ON THIS ACCOUNT. Optional ETHUSD diagnostic authorized by the latest addendum: only InpSpreadFilter=false, all other 75 inputs unchanged. Original baseline evidence remains untouched. The known sizing defect remains unfixed, and any virtual entries do not authorize forward deployment.

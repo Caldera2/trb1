@@ -1,0 +1,13 @@
+{
+  "checked_date": "2026-10-24",
+  "account": 5636781,
+  "server": "Headway-Demo",
+  "account_type": "Standard",
+  "portal_evidence": "portal_account_type.png",
+  "portal_path": "https://hw.online/user/dashboard",
+  "published_schedule": "No commission",
+  "commission_USD_per_lot_per_side": 0,
+  "schedule_source": "https://hw.online/accounts/standard/",
+  "actual_first_ORB_deal_costs": "NOT EXERCISED; no trades",
+  "P5_decision": "Retain current all-in loss <=115% of logged budget. No split/threshold amendment made. Reconcile first actual entry/exit commission, fee and swap before 2 November."
+}

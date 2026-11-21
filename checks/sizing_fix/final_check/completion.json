@@ -1,0 +1,21 @@
+{
+  "UTC": "2026-10-22T11:10:59.317559+00:00",
+  "scope": "Two checks before Prompt 4, report and stop",
+  "installed_build_sha256": "aa42da3f36f8cb328c3a455493b27034045f0b056359ccbac9ef52b056e00a17",
+  "production_files_unchanged": true,
+  "inputs_changed": false,
+  "terminal_restarted": false,
+  "compile_performed": false,
+  "USDJPY_original_net_USD": "61.96",
+  "USDJPY_sizing_fix_and_prompt3_net_USD": "61.24",
+  "USDJPY_original_vs_current_identical": false,
+  "USDJPY_sizing_fix_vs_prompt3_identical": true,
+  "sole_economic_difference": "2026-08-19 trade: 0.06 to 0.07 lots, -4.29 to -5.01, net -0.72",
+  "installed_percentage_sizing_has_strict_final_volume_native_loss_check": true,
+  "51_cases_used_same_MQL5_helper": true,
+  "forex_saved_minimum_method_native_checks": 137,
+  "forex_saved_minimum_method_above_budget": 0,
+  "actual_demo_unchanged": true,
+  "prompt_4_started": false,
+  "demo_forward_activated": false
+}

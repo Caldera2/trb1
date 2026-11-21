@@ -1,0 +1,14 @@
+{
+  "UTC": "2026-10-22T12:44:46.591328+00:00",
+  "login": 5636781,
+  "server": "Headway-Demo",
+  "balance": 994.04,
+  "equity": 994.04,
+  "positions": 0,
+  "orders": 0,
+  "terminal_build": [
+    500,
+    6230,
+    "25 Sep 2026"
+  ]
+}

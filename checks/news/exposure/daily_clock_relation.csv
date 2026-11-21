@@ -1,0 +1,92 @@
+date,weekday,broker_UTC_offset_minutes,NewYork_UTC_offset_minutes,broker_minus_NewYork_hours,US_release_NewYork,US_release_UTC,US_release_broker,US_release_Lagos,named_source_0830_release_day,named_source_releases,official_source_urls,baseline_entries,positions_open_15_30
+2026-07-22,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,1,0
+2026-07-23,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-07-24,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-07-25,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-07-26,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-07-27,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-07-28,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,1,0
+2026-07-29,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,1
+2026-07-30,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,True,"BEA: GDP (Advance Estimate), 2nd Quarter 2026; BEA: Personal Income and Outlays, June 2026",https://www.bea.gov/news/schedule/full,2,0
+2026-07-31,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Employment Cost Index for Second Quarter 2026,https://www.bls.gov/schedule/2026/07_sched_list.htm,3,0
+2026-08-01,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-02,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-03,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-08-04,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,True,"BEA: U.S. International Trade in Goods and Services, June 2026",https://www.bea.gov/news/schedule/full,2,0
+2026-08-05,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-08-06,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Productivity and Costs (P) for Second Quarter 2026,https://www.bls.gov/schedule/2026/08_sched_list.htm,3,0
+2026-08-07,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Employment Situation for July 2026,https://www.bls.gov/schedule/2026/08_sched_list.htm,2,0
+2026-08-08,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-09,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-10,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-08-11,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-08-12,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Consumer Price Index for July 2026; BLS: Real Earnings for July 2026,https://www.bls.gov/schedule/2026/08_sched_list.htm,2,0
+2026-08-13,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Producer Price Index for July 2026,https://www.bls.gov/schedule/2026/08_sched_list.htm,2,1
+2026-08-14,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-08-15,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-16,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-17,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-08-18,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: U.S. Import and Export Price Indexes for July 2026,https://www.bls.gov/schedule/2026/08_sched_list.htm,2,0
+2026-08-19,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-08-20,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-08-21,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-08-22,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-23,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-24,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,1,0
+2026-08-25,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-08-26,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,True,"BEA: GDP (Second Estimate) and Corporate Profits, 2nd Quarter 2026; BEA: Personal Income and Outlays, July 2026",https://www.bea.gov/news/schedule/full,3,0
+2026-08-27,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,1,0
+2026-08-28,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,1
+2026-08-29,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-30,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-08-31,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-09-01,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,1
+2026-09-02,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-09-03,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,True,"BEA: U.S. International Trade in Goods and Services, July 2026; BLS: Productivity and Costs (R) for Second Quarter 2026",https://www.bea.gov/news/schedule/full; https://www.bls.gov/schedule/2026/09_sched_list.htm,2,0
+2026-09-04,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Employment Situation for August 2026,https://www.bls.gov/schedule/2026/09_sched_list.htm,2,0
+2026-09-05,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-06,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-07,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,1,0
+2026-09-08,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-09,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-09-10,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Producer Price Index for August 2026,https://www.bls.gov/schedule/2026/09_sched_list.htm,3,0
+2026-09-11,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Consumer Price Index for August 2026; BLS: Real Earnings for August 2026,https://www.bls.gov/schedule/2026/09_sched_list.htm,2,1
+2026-09-12,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-13,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-14,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-09-15,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,1,0
+2026-09-16,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: U.S. Import and Export Price Indexes for August 2026,https://www.bls.gov/schedule/2026/09_sched_list.htm,2,0
+2026-09-17,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-18,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,1
+2026-09-19,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-20,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-21,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-09-22,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-09-23,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-09-24,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,True,"BEA: U.S. International Transactions and Investment Position, 2nd Quarter 2026",https://www.bea.gov/news/schedule/full,3,0
+2026-09-25,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-26,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-27,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-09-28,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-09-29,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-09-30,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,True,"BEA: GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 2nd Quarter 2026; State PCE, 2025; BEA: Personal Income and Outlays, August 2026",https://www.bea.gov/news/schedule/full,1,0
+2026-10-01,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-10-02,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Employment Situation for September 2026,https://www.bls.gov/schedule/2026/10_sched_list.htm,3,0
+2026-10-03,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-10-04,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-10-05,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,1,0
+2026-10-06,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,True,"BEA: U.S. International Trade in Goods and Services, August 2026",https://www.bea.gov/news/schedule/full,2,0
+2026-10-07,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-10-08,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-10-09,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,0
+2026-10-10,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-10-11,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-10-12,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,3,2
+2026-10-13,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-10-14,Wednesday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Consumer Price Index for September 2026; BLS: Real Earnings for September 2026,https://www.bls.gov/schedule/2026/10_sched_list.htm,2,1
+2026-10-15,Thursday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: Producer Price Index for September 2026,https://www.bls.gov/schedule/2026/10_sched_list.htm,3,0
+2026-10-16,Friday,180,-240,7.0,08:30,12:30,15:30,13:30,True,BLS: U.S. Import and Export Price Indexes for September 2026,https://www.bls.gov/schedule/2026/10_sched_list.htm,2,0
+2026-10-17,Saturday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-10-18,Sunday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,0,0
+2026-10-19,Monday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0
+2026-10-20,Tuesday,180,-240,7.0,08:30,12:30,15:30,13:30,False,,,2,0

@@ -1,0 +1,26 @@
+EF	0	23:06:13.706	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\ablation\step1_sizing\USDJPY\tester.ini"
+DK	0	23:06:13.743	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+FN	0	23:06:13.744	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 4 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+JF	0	23:06:13.744	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+MM	0	23:06:13.744	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\ablation\step1_sizing\USDJPY\tester.ini
+HN	3	23:06:13.745	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+DI	2	23:06:25.915	Network	'5636781': no connection to Headway-Demo
+MN	2	23:07:03.552	MQL5.community	authorization failed
+KJ	2	23:07:03.599	Tester	not synchronized with trade server
+LP	2	23:07:03.641	Tester	terminal is not synchronized with the trade server before start automatic testing [2]
+KK	0	23:07:03.652	Tester	automatic testing started
+LS	0	23:07:24.376	Network	'5636781': authorized on Headway-Demo through JK-2103
+MK	0	23:07:24.376	Network	'5636781': previous successful authorization performed from 102.89.32.107 on 2026.11.13 00:04:56
+GH	0	23:07:28.302	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+QG	0	23:07:28.302	Network	'5636781': trading has been enabled, demo account - hedging mode
+GH	0	23:07:28.302	Network	'5636781': balance management has been disabled - demo account
+CS	0	23:07:29.038	Network	'5636781': scanning network for access points
+JE	0	23:07:31.714	AutoTesting	USDJPY: preliminary downloading of M1 history started
+II	0	23:07:31.825	AutoTesting	USDJPY: preliminary downloading of M1 history completed in 0:00:03.312
+GL	0	23:08:17.546	Network	'5636781': scanning network finished
+GE	0	23:08:17.546	Network	'5636781': auto connecting to better point was skipped due tester is working
+GJ	0	23:08:52.434	Tester	last test passed with result "successfully finished" in 0:00:21.201
+ML	0	23:08:52.538	Terminal	exit with code 0
+CG	0	23:08:52.568	Network	'5636781': disconnected from Headway-Demo
+RR	0	23:08:52.641	Terminal	stopped with 0
+DJ	0	23:08:52.644	Terminal	shutdown with 0

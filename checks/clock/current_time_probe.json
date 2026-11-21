@@ -1,0 +1,38 @@
+{
+  "host_UTC": "2026-10-21T23:28:59.824470+00:00",
+  "terminal_build": [
+    500,
+    6230,
+    "25 Sep 2026"
+  ],
+  "ticks": {
+    "EURUSD": {
+      "path": "Forex\\Standard\\EURUSD",
+      "time": 1792636136,
+      "numeric_time_rendered": "2026-10-22T02:28:56+00:00",
+      "bid": 1.12319,
+      "trade_mode": 4
+    },
+    "USDJPY": {
+      "path": "Forex\\Standard\\USDJPY",
+      "time": 1792636127,
+      "numeric_time_rendered": "2026-10-22T02:28:47+00:00",
+      "bid": 158.151,
+      "trade_mode": 4
+    },
+    "XAUUSD": {
+      "path": "Metals\\Standard\\XAUUSD",
+      "time": 1792636139,
+      "numeric_time_rendered": "2026-10-22T02:28:59+00:00",
+      "bid": 4126.63,
+      "trade_mode": 4
+    },
+    "AAPL": {
+      "path": "Stocks\\USA\\AAPL",
+      "time": null,
+      "numeric_time_rendered": null,
+      "bid": null,
+      "trade_mode": 4
+    }
+  }
+}

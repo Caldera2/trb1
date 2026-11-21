@@ -1,0 +1,9 @@
+{
+  "demo": true,
+  "balance": 994.04,
+  "equity": 994.04,
+  "currency": "USD",
+  "leverage": 1000,
+  "positions": 0,
+  "pending_orders": 0
+}

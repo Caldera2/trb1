@@ -1,0 +1,23 @@
+{
+  "UTC": "2026-10-21T23:27:18.630037+00:00",
+  "scope": "replacement Prompt 1 only",
+  "production_files_unchanged": true,
+  "EA_SHA256": "38880671ec039ecaa1827e93dd77fba39b62fe287b1e0c2d2020f25d6fa9d6b2",
+  "EA_bytes": 132550,
+  "EA_mtime_UTC": "2026-10-21T23:07:59.200201+00:00",
+  "EA_compilation": "0 errors, 0 warnings (existing validated build; no source change)",
+  "regressions_reused_from_identical_installed_build": true,
+  "new_crypto_unit_rows": 18,
+  "total_distinct_unit_cases": 51,
+  "unit_allocations": 37,
+  "unit_minimum_blocks": 14,
+  "unit_failures": 0,
+  "all_137_decompositions_reconciled": true,
+  "exact_request_to_fill_slippage_available": false,
+  "no_crypto_backtests": true,
+  "balance": 994.04,
+  "equity": 994.04,
+  "positions": 0,
+  "orders": 0,
+  "prompts_2_3_4_executed_this_review": false
+}

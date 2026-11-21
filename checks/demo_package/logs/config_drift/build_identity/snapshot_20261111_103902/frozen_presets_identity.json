@@ -1,0 +1,20 @@
+{
+  "EURUSD": {
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_EURUSD_DEMO.set",
+    "sha256": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8",
+    "bytes": 2848,
+    "mtime_UTC": "2026-10-22T13:07:16.324439+00:00"
+  },
+  "GBPUSD": {
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_GBPUSD_DEMO.set",
+    "sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256",
+    "bytes": 2848,
+    "mtime_UTC": "2026-10-22T13:07:16.327040+00:00"
+  },
+  "USDJPY": {
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_USDJPY_DEMO.set",
+    "sha256": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f",
+    "bytes": 2848,
+    "mtime_UTC": "2026-10-22T13:07:16.327040+00:00"
+  }
+}

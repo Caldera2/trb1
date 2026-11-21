@@ -1,0 +1,9 @@
+{
+  "ActiveHoursStart": 6,
+  "ActiveHoursEnd": 18,
+  "SmartActiveHoursState": 0,
+  "PauseUpdatesStartTime": "2026-10-25T01:18:15Z",
+  "PauseUpdatesExpiryTime": "2026-11-29T01:17:09Z",
+  "PauseFeatureUpdatesEndTime": "2026-11-29T01:17:09Z",
+  "PauseQualityUpdatesEndTime": "2026-11-29T01:17:09Z"
+}

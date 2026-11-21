@@ -1,0 +1,5 @@
+symbol,requested_post_transition_date,event,status,actual_range_check,projected_SERVER08_UTC,actual_mismatch_minutes
+EURUSD,2026-10-26,after EU change on 25 October,NOT YET AVAILABLE as of 2026-10-22 Africa/Lagos,False,06:00,
+EURUSD,2026-11-02,after US change on 1 November,NOT YET AVAILABLE as of 2026-10-22 Africa/Lagos,False,06:00,
+USDJPY,2026-10-26,after EU change on 25 October,NOT YET AVAILABLE as of 2026-10-22 Africa/Lagos,False,06:00,
+USDJPY,2026-11-02,after US change on 1 November,NOT YET AVAILABLE as of 2026-10-22 Africa/Lagos,False,06:00,

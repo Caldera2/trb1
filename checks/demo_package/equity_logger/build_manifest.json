@@ -1,0 +1,31 @@
+{
+  "files": {
+    "Equity_Logger.mq5": {
+      "package_path": "equity_logger/Equity_Logger.mq5",
+      "sha256": "397c8b742e0e1ccc90274406402e0b5a76508627df29760feba0b92d4503fddf",
+      "bytes": 9080,
+      "mtime_UTC": "2026-10-22T13:50:16.392386+00:00",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.mq5"
+    },
+    "Equity_Logger.ex5": {
+      "package_path": "equity_logger/Equity_Logger.ex5",
+      "sha256": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+      "bytes": 25588,
+      "mtime_UTC": "2026-10-22T13:50:20.039330+00:00",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.ex5"
+    }
+  },
+  "MT5_MetaEditor_build": 6230,
+  "compile_result": "0 errors, 0 warnings",
+  "sampling_interval_seconds": 60,
+  "monthly_output": "MQL5/Files/equity_log_YYYY-MM.csv (UTC month)",
+  "installed": true,
+  "attached": true,
+  "runtime_verified": true,
+  "restart_recovery_verified_live": true,
+  "native_call_allowlist_passed": true,
+  "offline_equity_audit_checks": 8,
+  "offline_equity_audit_failures": 0,
+  "restart_scope": "Native logger reattachment only; no Windows/terminal restart",
+  "activation_date": "2026-10-24"
+}

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "lid_ac",
+        "read":  {
+                     "arguments":  [
+                                       "/qh",
+                                       "SCHEME_CURRENT",
+                                       "SUB_BUTTONS",
+                                       "LIDACTION"
+                                   ],
+                     "exit":  0,
+                     "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 4f971e89-eebd-4455-a8de-9e59040e7347  (Power buttons and lid)\r\n    GUID Alias: SUB_BUTTONS\r\n    Power Setting GUID: 5ca83367-6e45-459f-a27b-476b1d01c936  (Lid close action)\r\n      GUID Alias: LIDACTION\r\n      Possible Setting Index: 000\r\n      Possible Setting Friendly Name: Do nothing\r\n      Possible Setting Index: 001\r\n      Possible Setting Friendly Name: Sleep\r\n      Possible Setting Index: 002\r\n      Possible Setting Friendly Name: Hibernate\r\n      Possible Setting Index: 003\r\n      Possible Setting Friendly Name: Shut down\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000000"
+                 }
+    },
+    {
+        "id":  "lid_dc",
+        "read":  {
+                     "arguments":  [
+                                       "/qh",
+                                       "SCHEME_CURRENT",
+                                       "SUB_BUTTONS",
+                                       "LIDACTION"
+                                   ],
+                     "exit":  0,
+                     "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 4f971e89-eebd-4455-a8de-9e59040e7347  (Power buttons and lid)\r\n    GUID Alias: SUB_BUTTONS\r\n    Power Setting GUID: 5ca83367-6e45-459f-a27b-476b1d01c936  (Lid close action)\r\n      GUID Alias: LIDACTION\r\n      Possible Setting Index: 000\r\n      Possible Setting Friendly Name: Do nothing\r\n      Possible Setting Index: 001\r\n      Possible Setting Friendly Name: Sleep\r\n      Possible Setting Index: 002\r\n      Possible Setting Friendly Name: Hibernate\r\n      Possible Setting Index: 003\r\n      Possible Setting Friendly Name: Shut down\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000000"
+                 }
+    },
+    {
+        "id":  "hibernate_dc",
+        "read":  {
+                     "arguments":  [
+                                       "/qh",
+                                       "SCHEME_CURRENT",
+                                       "SUB_SLEEP",
+                                       "HIBERNATEIDLE"
+                                   ],
+                     "exit":  0,
+                     "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (Sleep)\r\n    GUID Alias: SUB_SLEEP\r\n    Power Setting GUID: 9d7815a6-7ee4-497e-8888-515a05f02364  (Hibernate after)\r\n      GUID Alias: HIBERNATEIDLE\r\n      Minimum Possible Setting: 0x00000000\r\n      Maximum Possible Setting: 0xffffffff\r\n      Possible Settings increment: 0x00000001\r\n      Possible Settings units: Seconds\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000000"
+                 }
+    },
+    {
+        "id":  "disk_idle_ac",
+        "read":  {
+                     "arguments":  [
+                                       "/qh",
+                                       "SCHEME_CURRENT",
+                                       "SUB_DISK",
+                                       "DISKIDLE"
+                                   ],
+                     "exit":  0,
+                     "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 0012ee47-9041-4b5d-9b77-535fba8b1442  (Hard disk)\r\n    GUID Alias: SUB_DISK\r\n    Power Setting GUID: 6738e2c4-e8a5-4a42-b16a-e040e769756e  (Turn off hard disk after)\r\n      GUID Alias: DISKIDLE\r\n      Minimum Possible Setting: 0x00000000\r\n      Maximum Possible Setting: 0xffffffff\r\n      Possible Settings increment: 0x00000001\r\n      Possible Settings units: Seconds\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x0000001e"
+                 }
+    },
+    {
+        "id":  "usb_suspend_ac",
+        "read":  {
+                     "arguments":  [
+                                       "/qh",
+                                       "SCHEME_CURRENT",
+                                       "2a737441-1930-4402-8d77-b2bebba308a3",
+                                       "48e6b7a6-50f5-4782-a5d4-53bb8f07e226"
+                                   ],
+                     "exit":  0,
+                     "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 2a737441-1930-4402-8d77-b2bebba308a3  (USB settings)\r\n    Power Setting GUID: 48e6b7a6-50f5-4782-a5d4-53bb8f07e226  (USB selective suspend setting)\r\n      Possible Setting Index: 000\r\n      Possible Setting Friendly Name: Disabled\r\n      Possible Setting Index: 001\r\n      Possible Setting Friendly Name: Enabled\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000001"
+                 }
+    },
+    {
+        "id":  "wifi_saving_dc",
+        "read":  {
+                     "arguments":  [
+                                       "/qh",
+                                       "SCHEME_CURRENT",
+                                       "19cbb8fa-5279-450e-9fac-8a3d5fedd0c1",
+                                       "12bbebe6-58d6-4636-95bb-3217ef867c1a"
+                                   ],
+                     "exit":  0,
+                     "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 19cbb8fa-5279-450e-9fac-8a3d5fedd0c1  (Wireless Adapter Settings)\r\n    Power Setting GUID: 12bbebe6-58d6-4636-95bb-3217ef867c1a  (Power Saving Mode)\r\n      Possible Setting Index: 000\r\n      Possible Setting Friendly Name: Maximum Performance\r\n      Possible Setting Index: 001\r\n      Possible Setting Friendly Name: Low Power Saving\r\n      Possible Setting Index: 002\r\n      Possible Setting Friendly Name: Medium Power Saving\r\n      Possible Setting Index: 003\r\n      Possible Setting Friendly Name: Maximum Power Saving\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000000"
+                 }
+    }
+]

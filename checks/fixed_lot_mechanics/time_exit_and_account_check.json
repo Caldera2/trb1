@@ -1,0 +1,17 @@
+{
+  "time_exit_first_tick": {
+    "server_label": "2026-09-08 17:00:00",
+    "time_msc": 1788886800002,
+    "bid": 4395.5,
+    "ask": 4395.86,
+    "exit_fill": 4395.86,
+    "matches_first_tick_ask": true
+  },
+  "account_after_test": {
+    "demo": true,
+    "balance": 994.04,
+    "equity": 994.04,
+    "open_positions": 0,
+    "pending_orders": 0
+  }
+}

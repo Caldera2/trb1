@@ -1,0 +1,10 @@
+{
+  "url": "https://ec.europa.eu/eurostat/o/calendars/eventsJson?start=2026-07-21T00%3A00%3A00%2B02%3A00&end=2026-10-22T00%3A00%3A00%2B02%3A00&theme=0&category=0&keywords=&isEuroindicator=&authorInclude=&authorExclude=&timeZone=Europe%2FLuxembourg",
+  "retrieved_utc": "2026-11-18T10:27:17.328134+00:00",
+  "status": 200,
+  "response_url": "https://ec.europa.eu/eurostat/o/calendars/eventsJson?start=2026-07-21T00%3A00%3A00%2B02%3A00&end=2026-10-22T00%3A00%3A00%2B02%3A00&theme=0&category=0&keywords=&isEuroindicator=&authorInclude=&authorExclude=&timeZone=Europe%2FLuxembourg",
+  "content_type": "application/json",
+  "bytes": 94991,
+  "sha256": "0ba33dbca53a656abcf2d3567c93dfb440eda8bc19194f2534e4518ec2d282c3",
+  "snapshot": "eurostat_events_iso.body"
+}

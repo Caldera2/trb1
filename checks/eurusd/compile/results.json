@@ -1,0 +1,5 @@
+{
+  "ORB_EA.mq5": "Result: 0 errors, 0 warnings, 3639 ms elapsed, cpu='X64 Regular'",
+  "ORB_Range_Check.mq5": "Result: 0 errors, 0 warnings, 656 ms elapsed, cpu='X64 Regular'",
+  "tests/ORB_SelfTest.mq5": "Result: 0 errors, 0 warnings, 728 ms elapsed, cpu='X64 Regular'"
+}

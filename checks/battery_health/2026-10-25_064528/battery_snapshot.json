@@ -1,0 +1,44 @@
+{
+  "CheckedAt": "2026-10-25T06:45:28.4571905+01:00",
+  "Model": {
+    "Manufacturer": "HP",
+    "Model": "HP EliteBook 840 G8 Notebook PC"
+  },
+  "Battery": [
+    {
+      "Name": "Primary",
+      "Status": "OK",
+      "BatteryStatus": 2,
+      "EstimatedChargeRemaining": 65,
+      "EstimatedRunTime": 71582788
+    }
+  ],
+  "StaticData": [],
+  "FullChargedCapacity": [
+    {
+      "InstanceName": "ACPI\\PNP0C0A\\1_0",
+      "Active": true,
+      "FullChargedCapacity": 39328
+    }
+  ],
+  "CycleCount": [
+    {
+      "InstanceName": "ACPI\\PNP0C0A\\1_0",
+      "Active": true,
+      "CycleCount": 392
+    }
+  ],
+  "PowerStatus": [
+    {
+      "InstanceName": "ACPI\\PNP0C0A\\1_0",
+      "PowerOnline": true,
+      "Charging": false,
+      "Discharging": false,
+      "Critical": false,
+      "RemainingCapacity": 25895,
+      "ChargeRate": 0,
+      "DischargeRate": 0,
+      "Voltage": 11708
+    }
+  ]
+}

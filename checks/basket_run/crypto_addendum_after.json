@@ -1,0 +1,16 @@
+{
+  "captured_UTC": "2026-10-21T22:56:58.967534+00:00",
+  "account_balance": 994.04,
+  "equity": 994.04,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "trade_modes": {
+    "EURUSD": 4,
+    "GBPUSD": 4,
+    "USDJPY": 4,
+    "BTCUSD": 3,
+    "ETHUSD": 3,
+    "SOLUSD": 3
+  },
+  "note": "Snapshot after research diagnostic, not a future-start permission check or deployment."
+}

@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/mbss/index.html",
+  "retrieved_utc": "2026-11-18T10:32:27.750831+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/mbss/index.html",
+  "content_type": "text/html",
+  "bytes": 8966,
+  "sha256": "7dccaa39968dd77a6552269bd2f52234cd9d8205c240725795d13189a4f1f1d3",
+  "snapshot": "jp_services_index.body"
+}

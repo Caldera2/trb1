@@ -1,0 +1,13 @@
+{
+  "expert": "ORB_EA.ex5",
+  "symbol": "EURUSD",
+  "model": "Every tick based on real ticks",
+  "period": "M5",
+  "deposit_USD": 993,
+  "dates": [
+    "2026.07.22",
+    "2026.10.21"
+  ],
+  "preset": "frozen validated equity-risk 0.5%, verbosity 2, magic 26021101",
+  "test_started": false
+}

@@ -1,0 +1,78 @@
+{
+  "tasks": [
+    {
+      "name": "ForceSynchronizeTime",
+      "state": "Ready",
+      "enabled": true,
+      "last_run": "2026-10-24T21:13:21+01:00",
+      "next_run": null,
+      "last_result": 0,
+      "triggers": [
+        {
+          "StartBoundary": null,
+          "Enabled": true
+        },
+        {
+          "StartBoundary": null,
+          "Enabled": true
+        }
+      ]
+    },
+    {
+      "name": "SynchronizeTime",
+      "state": "Ready",
+      "enabled": true,
+      "last_run": "2026-10-24T19:27:55+01:00",
+      "next_run": null,
+      "last_result": 0,
+      "triggers": [
+        {
+          "StartBoundary": null,
+          "Enabled": true
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "TimeCreated": "2026-10-24T19:28:25.4236595+01:00",
+      "Id": 35,
+      "Message": "The time service is now synchronizing the system time with the time source time.windows.com,0x9 (ntp.m|0x9|0.0.0.0:123->51.145.123.29:123) with reference id 494637363. Current local stratum number is 5."
+    },
+    {
+      "TimeCreated": "2026-10-24T19:28:07.677141+01:00",
+      "Id": 37,
+      "Message": "The time provider NtpClient is currently receiving valid time data from time.windows.com,0x9 (ntp.m|0x9|0.0.0.0:123->51.145.123.29:123)."
+    },
+    {
+      "TimeCreated": "2026-10-24T19:27:56.4186067+01:00",
+      "Id": 158,
+      "Message": "The time provider 'VMICTimeProvider' has indicated that the current hardware and operating environment is not supported and has stopped. This behavior is expected for VMICTimeProvider on non-HyperV-guest environments. This may be the expected behavior for the current provider in the current operating environment as well."
+    },
+    {
+      "TimeCreated": "2026-10-23T19:21:27.2683676+01:00",
+      "Id": 35,
+      "Message": "The time service is now synchronizing the system time with the time source time.windows.com,0x9 (ntp.m|0x9|0.0.0.0:123->51.137.137.111:123) with reference id 1871284531. Current local stratum number is 5."
+    },
+    {
+      "TimeCreated": "2026-10-23T19:21:11.0281317+01:00",
+      "Id": 37,
+      "Message": "The time provider NtpClient is currently receiving valid time data from time.windows.com,0x9 (ntp.m|0x9|0.0.0.0:123->51.137.137.111:123)."
+    },
+    {
+      "TimeCreated": "2026-10-23T19:21:08.6339971+01:00",
+      "Id": 158,
+      "Message": "The time provider 'VMICTimeProvider' has indicated that the current hardware and operating environment is not supported and has stopped. This behavior is expected for VMICTimeProvider on non-HyperV-guest environments. This may be the expected behavior for the current provider in the current operating environment as well."
+    },
+    {
+      "TimeCreated": "2026-10-23T00:02:22.6579411+01:00",
+      "Id": 35,
+      "Message": "The time service is now synchronizing the system time with the time source time.windows.com,0x9 (ntp.m|0x9|0.0.0.0:123->51.145.123.29:123) with reference id 494637363. Current local stratum number is 5."
+    },
+    {
+      "TimeCreated": "2026-10-23T00:02:20.8337003+01:00",
+      "Id": 37,
+      "Message": "The time provider NtpClient is currently receiving valid time data from time.windows.com,0x9 (ntp.m|0x9|0.0.0.0:123->51.145.123.29:123)."
+    }
+  ]
+}

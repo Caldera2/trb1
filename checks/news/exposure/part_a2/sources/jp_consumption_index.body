@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head> 
+  <meta charset="iso-8859-1"> 
+  <meta http-equiv="x-ua-compatible" content="IE=Edge"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1"> 
+  <meta name="format-detection" content="telephone=no"> 
+  <meta name="author" content="Statistics Bureau, Ministry of Internal Affairs and Communications"> 
+  <meta name="description" content="The Statistics Bureau and the Director-General for Policy Planning of Japan play the central role in the official statistical system in producing and disseminating basic official statistics,and coordinating statistical work under the Statistics Act and other legislation."> 
+  <meta name="keywords" content="Ministry of Internal Affairs and Communications,Statistics Bureau,the Director-General for Policy Planning of Japan,statistics,survey"> 
+  <title>Statistics Bureau Home Page / Consumption Trend Index</title> 
+  <link href="/shared2017/css2/free_import.css" rel="stylesheet" type="text/css"> 
+  <link href="/shared2017/css2/color/color0.css" rel="stylesheet" type="text/css"> 
+  <link href="/shared2017/css3/default.css" rel="stylesheet" type="text/css" media="all"> 
+  <link href="/shared2017/css3/shared.css" rel="stylesheet" type="text/css" media="all"> 
+  <link href="/shared2017/css/reset.css" rel="stylesheet" type="text/css" media="all"> 
+  <link href="/shared2017/css/default_en.css" rel="stylesheet" type="text/css" media="screen,print"> 
+  <link href="/shared2017/css/color/color0.css" rel="stylesheet" type="text/css" id="changecss"> 
+  <link href="/english/shared2025/css/style.css" rel="stylesheet" type="text/css" media="screen,print">
+   
+  <script type="text/javascript" src="/shared2025/js/jquery.min.js"></script> 
+  <script type="text/javascript" src="/shared2/js/gd.js"></script> 
+  <script type="text/javascript" src="/shared2017/js/default.js"></script> 
+   
+ </head> 
+ <body> 
+  <noscript> 
+   <p>For full functionality of this site it is necessary to enable JavaScript.</p> 
+  </noscript> 
+  <div id="wrapper" class="cf">
+   <!-- header start --> 
+  <header id="header"> 
+    <div class="header_logo"> 
+     <!-- <p class="jump"><a href="#top_main" class="skip">Skip to main content.</a></p> --> 
+     <h1 style="float: left ; "> <a href="/english/index.html"><img src="/shared2/images/english/logo_en_side.png" alt="Statistics Bureau"></a> </h1> 
+     <span class="menu_btn"> <input type="checkbox" id="mini_menu" class="on-off" title="Mini Menu"> 
+      <ul class="mini_menu"> 
+       <li> 
+        <form id="site_Search2" action="/english/gsearch/result.html" style=" display: inline;"> 
+         <dl> 
+          <dt> 
+           <label id="site_Search_label2" class="speak_only" for="site_Search_textbox">Search the site</label> 
+          </dt> 
+          <dd> 
+           <div class="header_site_Search"> 
+            <input id="site_Search_textbox2" type="text" name="q" size="27" placeholder=" "> 
+            <input title="Search the site" type="image" name="sa" alt="Search" src="/shared2017/images/english/func_sch_btn.jpg"> 
+           </div> 
+           <div id="site_Search_hidden2"> 
+            <input type="hidden" name="cx" value="016486846640492889152:eut7y0j50os">
+            <input type="hidden" name="ie" value="iso-8859-1">
+            <input type="hidden" name="oe" value="utf-8">
+            <input type="hidden" name="cof" value="FORID:9">
+           </div> 
+          </dd> 
+         </dl> 
+        </form> </li> 
+       <li><a href="/english/info/guide/17guide.html">Inquiry</a></li> 
+       <li><a href="/english/info/sitemap.html">Site Map</a></li> 
+       <li><a href="/index.html" lang="ja">Japanese</a></li> 
+      </ul> </span> 
+    </div> 
+    <div class="header_menu"> 
+     <div class="header_mobile"> 
+      <form id="site_Search" action="/english/gsearch/result.html" style=" display: inline;"> 
+       <dl> 
+        <dt> 
+         <label id="site_Search_label" class="speak_only" for="site_Search_textbox">Search the site</label> 
+        </dt> 
+        <dd> 
+         <div class="header_site_Search"> 
+          <input id="site_Search_textbox" type="text" name="q" size="27" placeholder=" " autocomplete="off"> 
+          <input title="Search the site" type="image" name="sa" alt="Search" src="/shared2017/images/english/func_sch_btn.jpg"> 
+         </div> 
+         <div id="site_Search_hidden"> 
+            <input type="hidden" name="cx" value="016486846640492889152:eut7y0j50os">
+            <input type="hidden" name="ie" value="iso-8859-1">
+            <input type="hidden" name="oe" value="utf-8">
+            <input type="hidden" name="cof" value="FORID:9">
+         </div> 
+        </dd> 
+       </dl> 
+      </form> 
+      <ul id="header_nav" class="cf"> 
+       <li><a href="/english/info/guide/17guide.html">Inquiry</a></li> 
+       <li><a href="/english/info/sitemap.html">Site Map</a></li> 
+       <li><a href="/index.html" lang="ja">Japanese</a></li> 
+      </ul> 
+     </div> 
+    </div> 
+   </header>
+   <!-- header end --> 
+   <!-- grobal navigation start --> 
+   <nav id="global_nav">
+    <ul>
+     <li id="global_nav1">
+      <div class="nav_name">
+       <a href="/english/index.html"><span>HOME</span></a>
+      </div></li>
+     <li id="global_nav2">
+      <div class="nav_name">
+       <a href="/english/data/index.html"><span>Statistics</span></a>
+      </div></li>
+     <li id="global_nav3">
+      <div class="nav_name">
+       <a href="/english/info/public_relations.html"><span>Public Relations</span></a>
+      </div></li>
+     <li id="global_nav4">
+      <div class="nav_name">
+       <a href="/training/english/toshokan/faq.html"><span>FAQ</span></a>
+      </div></li>
+     <li id="global_nav5">
+      <div class="nav_name">
+       <a href="/english/info/about_us.html"><span>ABOUT US</span></a>
+      </div></li>
+    </ul>
+    <span id="menu_close">close</span> 
+   </nav>
+   <!-- grobal navigation end --> 
+   <!-- breadcrumbs start --> 
+   <div id="breadcrumbs"> 
+ <ul> 
+  <li><a href="/english/index.html">Home</a></li> 
+  <li><a href="/english/data/index.html">Statistics</a></li> 
+  <li>Consumption Trend Index</li> 
+ </ul> 
+</div> 
+   <!-- breadcrumbs end --> 
+   <!-- contents start --> 
+   <div id="content"> 
+ <main class="main" id="main_contents"> 
+  <div class="prev"> 
+   <section id="section"> 
+    <article> 
+     <p class="skip" id="honbun">Main contents start here</p> 
+    </article> 
+    <article> <!-- main text satrt --> 
+     <h1>Consumption Trend Index</h1> 
+     <p><a href="http://www.e-stat.go.jp/SG1/estat/eStatTopPortalE.do"><img alt="e-Stat" height="24" width="83" src="/english/data/img/headicon.gif"></a> is "Portal Site of Official Statistics of Japan" (external site) where you can browse statistics tables and database.</p> &nbsp; 
+     <h2><strong>Methodology and other information</strong></h2> 
+     <h3><strong>2025-Base</strong></h3> 
+     <ul> 
+      <li><strong><a href="/english/data/cti/pdf/micro_en_25.pdf">Method for Estimating the 2025-base Household Consumption Trend Index (CTI micro) (PDF:120KB)</a></strong></li> 
+      <li><strong><a href="/english/data/cti/pdf/macro_en_25.pdf">Method for Estimating the 2025-base Total Consumption Trend Index (CTI macro) (PDF:143KB)</a></strong></li> 
+     </ul> 
+     <h3><strong>2020-Base</strong></h3> 
+     <ul> 
+      <li><strong><a href="/english/data/cti/pdf/micro_en_20.pdf">Method for Estimating the 2020-base Household Consumption Trend Index (CTI micro) (PDF:122KB)</a></strong></li> 
+      <li><strong><a href="/english/data/cti/pdf/macro_en_20.pdf">Method for Estimating the 2020-base Total Consumption Trend Index (CTI macro) (PDF:140KB)</a></strong></li> 
+     </ul> 
+     <p>Until the revision in January 2024</p> 
+     <ul> 
+      <li><strong><a href="/english/data/cti/pdf/2312micro_en_20.pdf">Method for Estimating the 2020-base Household Consumption Trend Index (CTI micro) From Jan.2020 to Dec.2023 (PDF:94KB)</a></strong></li> 
+     </ul> 
+     <h2><strong>Latest Results</strong></h2> 
+     <h3><strong>Household Consumption Trend Index (CTI micro)</strong><img alt="e-Stat" height="24" width="83" src="/english/data/img/headicon.gif"></h3> 
+     <ul> 
+      <li><a id="table1" name="table1"><strong>Historical Data (Nominal, Real)</strong></a></li> 
+     </ul> 
+     <div style="height: auto; position: relative; z-index: 99;"> 
+      <table align="right" border="1" class="datatable" style="margin-top: -1em; margin-bottom: 2.4em;" width="97%"> 
+       <thead> 
+        <tr> 
+         <th colspan="2" width="40%">&nbsp;</th> 
+         <th colspan="3" width="60%">Type of Household</th> 
+        </tr> 
+       </thead> 
+       <tbody> 
+        <tr> 
+         <th rowspan="2" width="20%">Original Series</th> 
+         <th width="20%">Index</th> 
+         <td style="text-align: center;" width="20%"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499069&amp;fileKind=0">Total</a></td> 
+         <td style="text-align: center;" width="20%"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499070&amp;fileKind=0">Two-or-more-person</a></td> 
+         <td style="text-align: center;" width="20%"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499071&amp;fileKind=0">One-person</a></td> 
+        </tr> 
+        <tr> 
+         <th>Change over the year</th> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499072&amp;fileKind=0">Total</a></td> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499073&amp;fileKind=0">Two-or-more-person</a></td> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499074&amp;fileKind=0">One-person</a></td> 
+        </tr> 
+        <tr> 
+         <th rowspan="2">Seasonally Adjusted Series</th> 
+         <th>Index</th> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499081&amp;fileKind=0">Total</a></td> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499082&amp;fileKind=0">Two-or-more-person</a></td> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499083&amp;fileKind=0">One-person</a></td> 
+        </tr> 
+        <tr> 
+         <th>Change from the previous month (period)</th> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499084&amp;fileKind=0">Total</a></td> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499085&amp;fileKind=0">Two-or-more-person</a></td> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499086&amp;fileKind=0">One-person</a></td> 
+        </tr> 
+       </tbody> 
+      </table> 
+     </div> 
+     <p>&nbsp;</p> &nbsp; 
+     <ul> 
+      <li><a id="table2" name="table2"><strong>Historical Data (Nominal, Real) - Adjusted by the Distribution of Household by Number of Household Members and Age Group of Household Head</strong></a></li> 
+     </ul> 
+     <div style="height: auto; position: relative; z-index: 99;"> 
+      <table align="right" border="1" class="datatable" style="margin-top: -1em; margin-bottom: 2.4em;" width="97%"> 
+       <thead> 
+        <tr> 
+         <th colspan="2" width="40%">&nbsp;</th> 
+         <th colspan="3" width="60%">Type of Household</th> 
+        </tr> 
+       </thead> 
+       <tbody> 
+        <tr> 
+         <th rowspan="2" width="20%">Original Series</th> 
+         <th width="20%">Index</th> 
+         <td style="text-align: center;" width="20%"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499087&amp;fileKind=0">Total</a></td> 
+         <td style="text-align: center;" width="20%"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499088&amp;fileKind=0">Two-or-more-person</a></td> 
+         <td style="background-color: rgb(170, 170, 170);" width="20%">&nbsp;</td> 
+        </tr> 
+        <tr> 
+         <th>Change over the year</th> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499089&amp;fileKind=0">Total</a></td> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499090&amp;fileKind=0">Two-or-more-person</a></td> 
+         <td style="background-color: rgb(170, 170, 170);">&nbsp;</td> 
+        </tr> 
+        <tr> 
+         <th rowspan="2">Seasonally Adjusted Series</th> 
+         <th>Index</th> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499091&amp;fileKind=0">Total</a></td> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499092&amp;fileKind=0">Two-or-more-person</a></td> 
+         <td style="background-color: rgb(170, 170, 170);">&nbsp;</td> 
+        </tr> 
+        <tr> 
+         <th>Change from the previous month (period)</th> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499093&amp;fileKind=0">Total</a></td> 
+         <td style="text-align: center;"><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499094&amp;fileKind=0">Two-or-more-person</a></td> 
+         <td style="background-color: rgb(170, 170, 170);">&nbsp;</td> 
+        </tr> 
+       </tbody> 
+      </table> 
+     </div> &nbsp; 
+     <h3><strong>Total Consumption Trend Index (CTI macro)</strong><img alt="e-Stat" height="24" width="83" src="/english/data/img/headicon.gif"></h3> 
+     <ul> 
+      <li><strong><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040499095&amp;fileKind=0">Historical Data (Nominal, Real)</a></strong></li> 
+     </ul> 
+     <h3><strong>The Tables for Reference</strong><img alt="e-Stat" height="24" width="83" src="/english/data/img/headicon.gif"></h3> 
+     <ul> 
+      <li><strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tclass=000001243536">Total Households, Two-or-more-person Households, One-person Households</a></strong></li> 
+     </ul> <!--&#10;<ul>&#10;	<li><strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tclass=000001100480">The Tables for Reference</a></strong><br />&#10;	&nbsp;&nbsp;&nbsp;&nbsp;<strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tstat=000001112315&amp;cycle=1&amp;tclass1=000001112318">Monthly Results</a></strong><br />&#10;	&nbsp;&nbsp;&nbsp;&nbsp;<strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tstat=000001112315&amp;cycle=7&amp;tclass1=000001112318">Annual Periods Results</a></strong></li>&#10;</ul>&#10;--> 
+     <h2><strong>2020-Base Results</strong></h2> 
+     <h3><a href="https://www.e-stat.go.jp/en/stat-search/files?tstat=000001157746"><strong>Household Consumption Trend Index (CTI micro), Total Consumption Trend Index (CTI macro)</strong></a><img alt="e-Stat" height="24" width="83" src="/english/data/img/headicon.gif"></h3> 
+     <h2><strong>2015-Base Results</strong></h2> 
+     <h3><a href="https://www.e-stat.go.jp/en/stat-search/files?tstat=000001157752"><strong>Household Consumption Trend Index (CTI micro), Total Consumption Trend Index (CTI macro)</strong></a><img alt="e-Stat" height="24" width="83" src="/english/data/img/headicon.gif"></h3> <!--&#10;<ul>&#10;	<li><strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tstat=000001112315&amp;tclass1=000001112316">Historical Data (Nominal, Real)</a></strong></li>&#10;</ul>&#10;--> <!--&#10;<h3><strong>The Tables for Reference</strong><img alt="e-Stat" height="24" src="../img/headicon.gif" width="83" /></h3>&#10;--> <!--&#10;<ul>&#10;	<li><strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tclass=000001100480">Total Households, Two-or-more-person Households, One-person Households</a></strong></li>&#10;</ul>&#10;--> 
+     <h2><strong><a style="color: rgb(255, 255, 255);" href="/english/info/guide/17guide.html">Inquiry</a></strong></h2> 
+     <p>&nbsp;</p> 
+     <p class="backhome"><a href="/english/data/index.html"><img alt="Back" height="40" width="40" src="/img/b_botan.gif"></a> <a href="/english/index.html"><img alt="Home" height="40" width="40" src="/img/h_botan.gif"></a></p> <!--&#10;<ul>&#10;	<li><strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tstat=000001112315&amp;tclass1=000001112316">Historical Data</a></strong></li>&#10;	<li><strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tclass=000001100480">The Tables for Reference</a></strong><br />&#10;	&nbsp;&nbsp;&nbsp;&nbsp;<strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tstat=000001112315&amp;cycle=1&amp;tclass1=000001112318">Monthly Results</a></strong><br />&#10;	&nbsp;&nbsp;&nbsp;&nbsp;<strong><a href="https://www.e-stat.go.jp/en/stat-search/files?tstat=000001112315&amp;cycle=7&amp;tclass1=000001112318">Annual Periods Results</a></strong></li>&#10;</ul>&#10;--><!-- contents area END --> 
+    </article> 
+   </section> 
+   <article> <!-- plugin area BEGIN --><!-- plugin area END --> 
+    <p class="pnavi"><a href="#header">Top of this page</a></p> 
+   </article> <!-- main text end --> 
+  </div> 
+ </main> 
+</div> <!-- contents end --> 
+   <!-- contents end --> 
+  </div> 
+  <!-- footer start --> 
+  <footer> 
+   <div> 
+    <small><span>19-1 Wakamatsu-cho, Shinjuku-ku, Tokyo 162-8668 Japan</span><br><span>&copy;1996 Statistics Bureau, Ministry of Internal Affairs and Communications (JCN2000012020001)</span></small> 
+    <ul id="footer_nav" style="margin-top: 1em;"> 
+     <li><a href="/english/info/guide/18guide.html#p8">Access Map</a></li> 
+     <li><a href="/english/info/riyou.html">Information for use of this Website</a></li> 
+    </ul> 
+   </div> 
+  </footer> 
+  <!-- footer end -->
+  <script type="text/javascript" src="/shared2017/js/setting_body.js"></script>
+  <script type="text/javascript" src="/shared2017/js/ac.js"></script>
+  
+ </body>
+</html>

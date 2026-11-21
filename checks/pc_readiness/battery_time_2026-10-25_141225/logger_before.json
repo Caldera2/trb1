@@ -1,0 +1,20 @@
+{
+  "observed_UTC": "2026-10-25T13:15:54.401056+00:00",
+  "last_sample": {
+    "utc_time": "2026.10.25 13:14:56",
+    "broker_time": "2026.10.25 15:14:56",
+    "balance": "994.04000000",
+    "equity": "994.04000000",
+    "margin": "0.00000000",
+    "open_positions": "0",
+    "running_peak": "994.04000000",
+    "drawdown_pct": "0.00000000",
+    "account": "5636781",
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "connected": "1",
+    "last_quote_broker": "2026.10.25 15:14:57"
+  },
+  "age_seconds": 58.4,
+  "MT5_data_folder_written": false
+}

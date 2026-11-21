@@ -1,0 +1,18 @@
+{
+  "VerifiedLagos": "2026-11-18T11:11:49.2260827+01:00",
+  "Trades": 137,
+  "NetUSD": 84.23,
+  "Held1530": 9,
+  "NamedReleaseRecords": 28,
+  "NamedReleaseDates": 21,
+  "DailyClockRows": 91,
+  "MissingOpenMarks": 0,
+  "UnrealisedMarksAfterClose": 0,
+  "EntryQuoteMatches": 137,
+  "ExitQuoteMatches": 137,
+  "FrozenBinaryAndPresets": "HASH MATCH",
+  "LivePID": 13000,
+  "ResearchPID24120Exited": true,
+  "NewBacktests": 0,
+  "PartB": "NOT STARTED"
+}

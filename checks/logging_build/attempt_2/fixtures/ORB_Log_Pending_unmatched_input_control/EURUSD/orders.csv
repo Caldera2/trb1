@@ -1,0 +1,2 @@
+Open Time,Order,Symbol,Type,Volume,Price,S / L,T / P,Time,State,Comment
+2026.10.14 09:00:01,2,EURUSD,buy limit,0.01 / 0,1.09049,1.07049,1.11049,2026.10.14 09:00:01,canceled,LOG_FIXTURE_PENDING

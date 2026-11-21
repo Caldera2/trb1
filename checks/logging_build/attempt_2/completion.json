@@ -1,0 +1,57 @@
+{
+  "UTC": "2026-10-22T12:49:43.286660+00:00",
+  "task": "Logging-only build warning fix and complete verification",
+  "status": "PASS within stated tester/fixture scope",
+  "source_changed": "ORB_EA.mq5 diagnostics, rate limiting and checked restore handling only",
+  "all_76_input_definitions_unchanged": true,
+  "original_non_diagnostic_tokens_unchanged": true,
+  "compiler_result": "0 errors, 0 warnings",
+  "native_programs_compiled_zero_warnings": 6,
+  "installed_EA": {
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+    "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.ex5",
+    "bytes": 140802,
+    "mtime_UTC": "2026-10-22T12:17:01.251136+00:00",
+    "sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+    "previous_sha256": "aa42da3f36f8cb328c3a455493b27034045f0b056359ccbac9ef52b056e00a17",
+    "content_changed": true
+  },
+  "workspace_equals_installed": true,
+  "regression_trades_identical": 137,
+  "regression_nets_USD": {
+    "EURUSD": "50.15",
+    "GBPUSD": "-27.16",
+    "USDJPY": "61.24"
+  },
+  "restart_checks": 122,
+  "restart_failures": 0,
+  "candidate_fixture_checks": 28,
+  "reference_control_checks": 28,
+  "fixture_failures": 0,
+  "required_diagnostic_causes_exercised": 14,
+  "log_volume": {
+    "EURUSD": {
+      "total": 945,
+      "maximum_per_day": 89
+    },
+    "GBPUSD": {
+      "total": 770,
+      "maximum_per_day": 56
+    },
+    "USDJPY": {
+      "total": 1063,
+      "maximum_per_day": 83
+    }
+  },
+  "other_magic_and_pending_blocks_sent_additional_requests": false,
+  "restore_failures_log_and_return_without_order_request": true,
+  "actual_demo_account_unchanged": true,
+  "tester_restored_to_idle_EURUSD": true,
+  "all_76_native_restored_inputs_match": true,
+  "demo_chart_activated": false,
+  "prompt_4_started": false,
+  "real_terminal_restart_verified": false,
+  "excluded_early_pending_controls": "Preserved unmatched-input runs; accepted paired reruns verified before Start",
+  "document_links_checked": 58,
+  "unverified": "NOT_VERIFIED.md"
+}

@@ -1,0 +1,11 @@
+READ-ONLY PROBE, 24 OCTOBER 2026; LOCAL CLOCK AFRICA/LAGOS UTC+1
+Command: w32tm.exe /stripchart /computer:time.windows.com /period:2 /samples:5 /dataonly
+Tracking time.windows.com [51.145.123.29:123].
+Collecting 5 samples.
+The current time is 10/24/2026 9:42:05 PM.
+21:42:05, -02.4447111s
+21:42:07, -02.4606105s
+21:42:09, error: 0x800705B4
+21:42:12, -02.3665634s
+21:42:14, -02.4411844s
+Exit code: 0. Four replies, one timeout. No /resync, service start or time change was performed.

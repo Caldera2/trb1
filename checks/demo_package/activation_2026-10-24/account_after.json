@@ -1,0 +1,21 @@
+{
+  "captured_UTC": "2026-10-24T18:26:06.640380+00:00",
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "balance": 994.04,
+    "equity": 994.04,
+    "trade_mode": 0,
+    "margin_mode": 2
+  },
+  "connected": true,
+  "algo_trading": true,
+  "version": [
+    500,
+    6230,
+    "25 Sep 2026"
+  ],
+  "positions": [],
+  "orders": []
+}

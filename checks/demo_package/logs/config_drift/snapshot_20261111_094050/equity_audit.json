@@ -1,0 +1,410 @@
+{
+  "from_lagos": "2026-11-02 00:00:00",
+  "asof_utc": "2026-11-11T09:00:28.872575+00:00",
+  "asof_lagos": "2026-11-11 10:00:28.872",
+  "all_matching_samples": 2082,
+  "usable_positive_samples": 2050,
+  "connected_positive_samples": 1434,
+  "duplicate_timestamp_rows": 0,
+  "nonpositive_or_invalid_equity_rows": [
+    {
+      "utc": "2026.11.03 14:54:02",
+      "broker": "2026.11.03 14:54:02",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 28
+    },
+    {
+      "utc": "2026.11.03 14:55:02",
+      "broker": "2026.11.03 14:55:02",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 29
+    },
+    {
+      "utc": "2026.11.03 14:56:02",
+      "broker": "2026.11.03 14:56:02",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 30
+    },
+    {
+      "utc": "2026.11.05 07:21:18",
+      "broker": "2026.11.05 07:21:18",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 104
+    },
+    {
+      "utc": "2026.11.05 07:22:18",
+      "broker": "2026.11.05 07:22:18",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 105
+    },
+    {
+      "utc": "2026.11.05 19:57:13",
+      "broker": "2026.11.05 19:57:13",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 390
+    },
+    {
+      "utc": "2026.11.05 19:58:13",
+      "broker": "2026.11.05 19:58:13",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 391
+    },
+    {
+      "utc": "2026.11.05 19:59:13",
+      "broker": "2026.11.05 19:59:13",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 392
+    },
+    {
+      "utc": "2026.11.05 20:00:13",
+      "broker": "2026.11.05 20:00:13",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 393
+    },
+    {
+      "utc": "2026.11.07 17:47:47",
+      "broker": "2026.11.07 17:47:47",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 421
+    },
+    {
+      "utc": "2026.11.07 20:19:18",
+      "broker": "2026.11.07 20:19:18",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 436
+    },
+    {
+      "utc": "2026.11.08 13:14:08",
+      "broker": "2026.11.08 13:14:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 559
+    },
+    {
+      "utc": "2026.11.08 13:15:08",
+      "broker": "2026.11.08 13:15:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 560
+    },
+    {
+      "utc": "2026.11.08 13:16:08",
+      "broker": "2026.11.08 13:16:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 561
+    },
+    {
+      "utc": "2026.11.08 13:17:08",
+      "broker": "2026.11.08 13:17:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 562
+    },
+    {
+      "utc": "2026.11.08 13:18:08",
+      "broker": "2026.11.08 13:18:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 563
+    },
+    {
+      "utc": "2026.11.08 13:19:08",
+      "broker": "2026.11.08 13:19:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 564
+    },
+    {
+      "utc": "2026.11.08 13:20:08",
+      "broker": "2026.11.08 13:20:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 565
+    },
+    {
+      "utc": "2026.11.08 13:21:08",
+      "broker": "2026.11.08 13:21:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 566
+    },
+    {
+      "utc": "2026.11.08 13:22:08",
+      "broker": "2026.11.08 13:22:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 567
+    },
+    {
+      "utc": "2026.11.08 13:23:08",
+      "broker": "2026.11.08 13:23:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 568
+    },
+    {
+      "utc": "2026.11.08 13:24:08",
+      "broker": "2026.11.08 13:24:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 569
+    },
+    {
+      "utc": "2026.11.08 13:25:08",
+      "broker": "2026.11.08 13:25:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 570
+    },
+    {
+      "utc": "2026.11.08 13:26:08",
+      "broker": "2026.11.08 13:26:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 571
+    },
+    {
+      "utc": "2026.11.08 13:27:08",
+      "broker": "2026.11.08 13:27:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 572
+    },
+    {
+      "utc": "2026.11.09 15:36:02",
+      "broker": "2026.11.09 15:36:02",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 707
+    },
+    {
+      "utc": "2026.11.09 15:37:02",
+      "broker": "2026.11.09 15:37:02",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 708
+    },
+    {
+      "utc": "2026.11.09 15:38:02",
+      "broker": "2026.11.09 15:38:02",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 709
+    },
+    {
+      "utc": "2026.11.09 15:39:02",
+      "broker": "2026.11.09 15:39:02",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 710
+    },
+    {
+      "utc": "2026.11.10 06:34:08",
+      "broker": "2026.11.10 06:34:08",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 961
+    },
+    {
+      "utc": "2026.11.10 12:31:04",
+      "broker": "2026.11.10 12:31:04",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 1046
+    },
+    {
+      "utc": "2026.11.10 17:26:06",
+      "broker": "2026.11.10 17:26:06",
+      "equity": 0,
+      "connected": "0",
+      "source": "raw/equity_final/equity_log_2026-11.csv",
+      "row": 1175
+    }
+  ],
+  "recorded_positive_equity": {
+    "recorded_peak": 1022.41,
+    "recorded_peak_lagos": "2026-11-11 09:22:10.000",
+    "peak_including_current_API": 1022.41,
+    "current_equity": 999,
+    "current_drawdown_pct": 2.289688089905221,
+    "maximum_sampled_drawdown_pct_including_API": 9.534607167331803,
+    "worst_sample_lagos": "2026-11-11 09:06:10.000",
+    "worst_sample_equity": 897.67,
+    "peak_at_worst_sample": 992.28,
+    "stop_equity_12pct": 899.7207999999999,
+    "headroom_usd": 99.27920000000006,
+    "headroom_percentage_points": 9.710311910094779
+  },
+  "connected_positive_equity": {
+    "recorded_peak": 1022.41,
+    "recorded_peak_lagos": "2026-11-11 09:22:10.000",
+    "peak_including_current_API": 1022.41,
+    "current_equity": 999,
+    "current_drawdown_pct": 2.289688089905221,
+    "maximum_sampled_drawdown_pct_including_API": 9.534607167331803,
+    "worst_sample_lagos": "2026-11-11 09:06:10.000",
+    "worst_sample_equity": 897.67,
+    "peak_at_worst_sample": 992.28,
+    "stop_equity_12pct": 899.7207999999999,
+    "headroom_usd": 99.27920000000006,
+    "headroom_percentage_points": 9.710311910094779
+  },
+  "gap_rows_overlapping_0700_1600": 14,
+  "weekday_gap_rows": 11,
+  "daily_coverage": [
+    {
+      "date": "2026-11-02",
+      "weekday": "Mon",
+      "trading_weekday": true,
+      "observed_window_end_lagos": "2026-11-02 16:00:00.000",
+      "samples": 0,
+      "disconnected_samples": 0,
+      "nonpositive_equity_samples": 0,
+      "gaps_over_2_minutes": 1,
+      "overlapping_gap_seconds": 32400
+    },
+    {
+      "date": "2026-11-03",
+      "weekday": "Tue",
+      "trading_weekday": true,
+      "observed_window_end_lagos": "2026-11-03 16:00:00.000",
+      "samples": 4,
+      "disconnected_samples": 3,
+      "nonpositive_equity_samples": 3,
+      "gaps_over_2_minutes": 2,
+      "overlapping_gap_seconds": 32220
+    },
+    {
+      "date": "2026-11-04",
+      "weekday": "Wed",
+      "trading_weekday": true,
+      "observed_window_end_lagos": "2026-11-04 16:00:00.000",
+      "samples": 0,
+      "disconnected_samples": 0,
+      "nonpositive_equity_samples": 0,
+      "gaps_over_2_minutes": 1,
+      "overlapping_gap_seconds": 32400
+    },
+    {
+      "date": "2026-11-05",
+      "weekday": "Thu",
+      "trading_weekday": true,
+      "observed_window_end_lagos": "2026-11-05 16:00:00.000",
+      "samples": 286,
+      "disconnected_samples": 15,
+      "nonpositive_equity_samples": 2,
+      "gaps_over_2_minutes": 2,
+      "overlapping_gap_seconds": 15299
+    },
+    {
+      "date": "2026-11-06",
+      "weekday": "Fri",
+      "trading_weekday": true,
+      "observed_window_end_lagos": "2026-11-06 16:00:00.000",
+      "samples": 0,
+      "disconnected_samples": 0,
+      "nonpositive_equity_samples": 0,
+      "gaps_over_2_minutes": 1,
+      "overlapping_gap_seconds": 32400
+    },
+    {
+      "date": "2026-11-07",
+      "weekday": "Sat",
+      "trading_weekday": false,
+      "observed_window_end_lagos": "2026-11-07 16:00:00.000",
+      "samples": 0,
+      "disconnected_samples": 0,
+      "nonpositive_equity_samples": 0,
+      "gaps_over_2_minutes": 1,
+      "overlapping_gap_seconds": 32400
+    },
+    {
+      "date": "2026-11-08",
+      "weekday": "Sun",
+      "trading_weekday": false,
+      "observed_window_end_lagos": "2026-11-08 16:00:00.000",
+      "samples": 95,
+      "disconnected_samples": 20,
+      "nonpositive_equity_samples": 14,
+      "gaps_over_2_minutes": 2,
+      "overlapping_gap_seconds": 26759
+    },
+    {
+      "date": "2026-11-09",
+      "weekday": "Mon",
+      "trading_weekday": true,
+      "observed_window_end_lagos": "2026-11-09 16:00:00.000",
+      "samples": 0,
+      "disconnected_samples": 0,
+      "nonpositive_equity_samples": 0,
+      "gaps_over_2_minutes": 1,
+      "overlapping_gap_seconds": 32400
+    },
+    {
+      "date": "2026-11-10",
+      "weekday": "Tue",
+      "trading_weekday": true,
+      "observed_window_end_lagos": "2026-11-10 16:00:00.000",
+      "samples": 214,
+      "disconnected_samples": 16,
+      "nonpositive_equity_samples": 2,
+      "gaps_over_2_minutes": 3,
+      "overlapping_gap_seconds": 19677
+    },
+    {
+      "date": "2026-11-11",
+      "weekday": "Wed",
+      "trading_weekday": true,
+      "observed_window_end_lagos": "2026-11-11 10:00:28.872",
+      "samples": 181,
+      "disconnected_samples": 42,
+      "nonpositive_equity_samples": 0,
+      "gaps_over_2_minutes": 0,
+      "overlapping_gap_seconds": 0
+    }
+  ],
+  "limit": "Minute samples are lower-bound observed evidence; missing/disconnected periods and between-sample extremes cannot be certified. Startup zero-equity rows excluded."
+}

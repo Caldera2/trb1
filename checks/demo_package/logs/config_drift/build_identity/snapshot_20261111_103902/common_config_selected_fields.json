@@ -1,0 +1,14 @@
+[
+  {
+    "section": "[Charts]",
+    "line": "ProfileLast=ORB_Forward_Frozen_20261025"
+  },
+  {
+    "section": "[Experts]",
+    "line": "Enabled=0"
+  },
+  {
+    "section": "[Experts]",
+    "line": "Profile=1"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "PID": 25136,
+  "running": true,
+  "started_UTC": "2026-10-28T12:53:53.388363+00:00",
+  "deadline_UTC": "2026-10-28T15:05:00+00:00",
+  "deadline_Lagos": "2026-10-28 16:05",
+  "read_only_MT5": true,
+  "automatic_protective_actions": false,
+  "no_scheduled_task_or_startup_entry": true
+}

@@ -1,0 +1,9 @@
+ACCOUNT broker_time=2026.11.11 08:54:55 login=5636781 demo=true connected=1 balance=973.12 equity=955.14 positions=1 orders=0
+POSITION ticket=1452647900 symbol=USDJPY magic=26021203 side=0 volume=0.84 entry=158.89300000 SL=158.80300000 TP=159.07900000 profit=-17.98
+STATE symbol=EURUSD magic=26021201 baseline_present=true baseline=972.91 halt_present=true halt=0 cause_present=true cause=0
+STATE symbol=GBPUSD magic=26021202 baseline_present=true baseline=972.91 halt_present=true halt=0 cause_present=true cause=0
+STATE symbol=USDJPY magic=26021203 baseline_present=true baseline=972.91 halt_present=true halt=0 cause_present=true cause=0
+CHART symbol=EURUSD expert=ORB_EA
+CHART symbol=GBPUSD expert=ORB_EA
+CHART symbol=USDJPY expert=ORB_EA
+CHART symbol=USDCAD expert=Equity_Logger

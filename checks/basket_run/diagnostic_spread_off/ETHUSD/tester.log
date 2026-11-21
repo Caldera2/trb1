@@ -1,0 +1,1246 @@
+GE	0	23:47:38.249	Tester	"ORB_EA.ex5" X64
+CJ	0	23:47:38.266	Tester	ETHUSD: history data begins from 2024.01.01 00:00
+CI	0	23:47:38.267	Tester	ETHUSD: preliminary downloading of history ticks started, it may take quite a long time
+HP	0	23:47:38.267	Tester	ETHUSD: preliminary downloading of history ticks completed
+ML	0	23:47:38.267	Tester	ETHUSD: ticks data begins from 2026.07.22 00:00
+RG	0	23:47:38.267	Tester	ETHUSD: history data begins from 2024.01.01 00:00
+QM	0	23:47:38.267	Tester	ETHUSD: preliminary downloading of history ticks started, it may take quite a long time
+FL	0	23:47:38.267	Tester	ETHUSD: preliminary downloading of history ticks completed
+CH	0	23:47:38.267	Tester	ETHUSD: ticks data begins from 2026.07.22 00:00
+IS	0	23:47:38.271	Core 1	agent process started on 127.0.0.1:3000
+PD	0	23:47:38.271	Core 1	connecting to 127.0.0.1:3000
+LQ	0	23:47:38.794	Core 1	connected
+DK	0	23:47:38.803	Core 1	authorized (agent build 6230)
+RN	0	23:47:38.810	Tester	ETHUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00
+CR	0	23:47:38.817	Core 1	common synchronization completed
+ES	0	23:47:39.842	Core 1	ETHUSD: ticks synchronized already [43 bytes]
+IN	0	23:47:43.658	Core 1	MetaTester 5 started on 127.0.0.1:3000
+ME	0	23:47:43.658	Core 1	cloud network mode is off
+LF	0	23:47:43.658	Core 1	initialization finished
+OO	0	23:47:43.658	Core 1	login (build 6230)
+OH	0	23:47:43.658	Core 1	22188 bytes of account info loaded
+HL	0	23:47:43.658	Core 1	1478 bytes of tester parameters loaded
+PH	0	23:47:43.658	Core 1	43716 bytes of input parameters loaded
+MN	0	23:47:43.658	Core 1	1579 bytes of symbols list loaded (300 symbols)
+PG	0	23:47:43.658	Core 1	expert file added: Experts\ORB_EA.ex5. 131206 bytes loaded
+QM	0	23:47:43.658	Core 1	6715 Mb available, 83 blocks set for ticks generating
+PO	0	23:47:43.658	Core 1	initial deposit 993.00 USD, leverage 1:1000
+KF	0	23:47:43.658	Core 1	successfully initialized
+LL	0	23:47:43.658	Core 1	131 Kb of total initialization data received
+DJ	0	23:47:43.658	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+OR	0	23:47:43.658	Core 1	ETHUSD: symbol to be synchronized
+CF	0	23:47:43.658	Core 1	ETHUSD: symbol synchronized, 3880 bytes of symbol info received
+PQ	0	23:47:43.658	Core 1	ETHUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+CN	0	23:47:43.658	Core 1	ETHUSD: history synchronized from 2025.01.01 to 2026.10.21
+NG	0	23:47:43.658	Core 1	ETHUSD: ticks synchronization started
+GP	0	23:47:43.658	Core 1	ETHUSD: load 34 bytes of tick data to synchronize in 0:00:01.016
+FD	0	23:47:43.658	Core 1	ETHUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+CH	0	23:47:43.658	Core 1	ETHUSD,M5: history cache allocated for 181942 bars and contains 163222 bars from 2025.01.01 00:00 to 2026.07.21 23:55
+DG	0	23:47:43.658	Core 1	ETHUSD,M5: history begins from 2025.01.01 00:00
+CM	0	23:47:43.658	Core 1	ETHUSD,M5 (Headway-Demo): generating based on real ticks
+ON	0	23:47:43.658	Core 1	ETHUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00 started with inputs:
+MN	0	23:47:43.658	Core 1	  01 Identity and signal=
+HO	0	23:47:43.658	Core 1	  InpMagic=26021105
+MH	0	23:47:43.658	Core 1	  InpSignalTF=5
+NR	0	23:47:43.658	Core 1	  InpTouchEntry=false
+IR	0	23:47:43.658	Core 1	  InpRangeMinutes=30
+HE	0	23:47:43.658	Core 1	  InpMaxTrades=1
+KM	0	23:47:43.658	Core 1	  InpBufferMode=0
+PD	0	23:47:43.658	Core 1	  InpBufferPoints=10
+IE	0	23:47:43.658	Core 1	  InpATRPeriod=14
+DN	0	23:47:43.658	Core 1	  InpBufferATR=0.10
+JK	0	23:47:43.658	Core 1	  02 Broker clock (explicit in live AND tester)=
+GN	0	23:47:43.658	Core 1	  InpBrokerUTCMinutes=120
+EI	0	23:47:43.658	Core 1	  InpBrokerDST=1
+EF	0	23:47:43.658	Core 1	  03 Session A=
+GQ	0	23:47:43.658	Core 1	  InpSessionA=true
+KH	0	23:47:43.658	Core 1	  InpZoneA=0
+IH	0	23:47:43.658	Core 1	  InpStartA=08:00
+RR	0	23:47:43.658	Core 1	  InpEndA=17:00
+GI	0	23:47:43.658	Core 1	  InpCutoffA=12:00
+ND	0	23:47:43.658	Core 1	  04 Session B (optional)=
+GN	0	23:47:43.658	Core 1	  InpSessionB=false
+QJ	0	23:47:43.658	Core 1	  InpZoneB=3
+PN	0	23:47:43.658	Core 1	  InpStartB=09:30
+JS	0	23:47:43.658	Core 1	  InpEndB=16:00
+PK	0	23:47:43.658	Core 1	  InpCutoffB=12:00
+MO	0	23:47:43.658	Core 1	  05 Stops, targets and management=
+MG	0	23:47:43.658	Core 1	  InpStopMode=0
+CE	0	23:47:43.658	Core 1	  InpStopATR=1.5
+LL	0	23:47:43.658	Core 1	  InpTargetMode=0
+OI	0	23:47:43.658	Core 1	  InpTargetR=2.0
+NG	0	23:47:43.658	Core 1	  InpTargetRange=2.0
+IQ	0	23:47:43.658	Core 1	  InpBreakEven=true
+LE	0	23:47:43.658	Core 1	  InpBreakEvenR=1.0
+DH	0	23:47:43.658	Core 1	  InpPartial=false
+JR	0	23:47:43.658	Core 1	  InpPartialR=1.0
+EF	0	23:47:43.658	Core 1	  InpPartialPercent=50.0
+HL	0	23:47:43.658	Core 1	  InpTrailing=0
+DQ	0	23:47:43.658	Core 1	  InpTrailATR=1.0
+HE	0	23:47:43.658	Core 1	  InpTrailRange=0.5
+IL	0	23:47:43.658	Core 1	  InpHardExit=true
+OS	0	23:47:43.658	Core 1	  InpExitTime=
+CE	0	23:47:43.658	Core 1	  06 Risk and execution=
+DN	0	23:47:43.658	Core 1	  InpSizing=0
+EO	0	23:47:43.658	Core 1	  InpRiskPercent=0.5
+EF	0	23:47:43.658	Core 1	  InpFixedLots=0.01
+LN	0	23:47:43.658	Core 1	  InpMaxDailyLoss=2.0
+HE	0	23:47:43.658	Core 1	  InpMaxConsecutiveLosses=3
+LE	0	23:47:43.658	Core 1	  InpDeviationPoints=20
+JL	0	23:47:43.658	Core 1	  InpRetries=2
+OG	0	23:47:43.658	Core 1	  InpRetryDelayMs=200
+QS	0	23:47:43.658	Core 1	  07 Trend, range and volatility filters=
+MK	0	23:47:43.658	Core 1	  InpEMAFilter=true
+FD	0	23:47:43.658	Core 1	  InpTrendTF=16385
+HM	0	23:47:43.658	Core 1	  InpEMAPeriod=200
+KK	0	23:47:43.658	Core 1	  InpVWAPFilter=false
+JM	0	23:47:43.658	Core 1	  InpRangeFilter=false
+QO	0	23:47:43.658	Core 1	  InpRangeMinATR=0.05
+PD	0	23:47:43.658	Core 1	  InpRangeMaxATR=0.80
+NP	0	23:47:43.658	Core 1	  InpVolatilityFilter=false
+ND	0	23:47:43.658	Core 1	  InpVolatilityDays=60
+DE	0	23:47:43.658	Core 1	  InpVolatilityLow=10
+FP	0	23:47:43.658	Core 1	  InpVolatilityHigh=90
+KH	0	23:47:43.658	Core 1	  08 Spread, news, weekday and gap filters=
+RO	0	23:47:43.658	Core 1	  InpSpreadFilter=false
+LJ	0	23:47:43.658	Core 1	  InpMaxSpreadPoints=40
+LS	0	23:47:43.658	Core 1	  InpNewsFilter=false
+FN	0	23:47:43.658	Core 1	  InpNewsBeforeMinutes=30
+IK	0	23:47:43.658	Core 1	  InpNewsAfterMinutes=30
+JQ	0	23:47:43.658	Core 1	  InpNewsCurrencies=
+JJ	0	23:47:43.658	Core 1	  InpManualBlackouts=
+DE	0	23:47:43.658	Core 1	  InpWeekdayFilter=true
+PQ	0	23:47:43.658	Core 1	  InpMonday=true
+OK	0	23:47:43.658	Core 1	  InpTuesday=true
+PP	0	23:47:43.658	Core 1	  InpWednesday=true
+JQ	0	23:47:43.658	Core 1	  InpThursday=true
+KJ	0	23:47:43.658	Core 1	  InpFriday=true
+HP	0	23:47:43.658	Core 1	  InpSaturday=false
+KN	0	23:47:43.658	Core 1	  InpSunday=false
+EH	0	23:47:43.658	Core 1	  InpGapFilter=false
+LR	0	23:47:43.658	Core 1	  InpGapMaxATR=0.50
+KF	0	23:47:43.658	Core 1	  09 Display and diagnostics=
+MD	0	23:47:43.658	Core 1	  InpVerbosity=2
+LL	0	23:47:43.658	Core 1	  InpPanel=true
+QK	0	23:47:43.658	Core 1	  InpPush=false
+DF	0	23:47:43.658	Core 1	  InpAlerts=false
+MM	0	23:47:43.658	Core 1	ETHUSD,Daily: history cache allocated for 632 bars and contains 567 bars from 2025.01.01 00:00 to 2026.07.21 00:00
+EO	0	23:47:43.658	Core 1	ETHUSD,Daily: history begins from 2025.01.01 00:00
+NR	0	23:47:43.658	Core 1	ETHUSD,H1: history cache allocated for 15168 bars and contains 13608 bars from 2025.01.01 00:00 to 2026.07.21 23:00
+KQ	0	23:47:43.658	Core 1	ETHUSD,H1: history begins from 2025.01.01 00:00
+HI	0	23:47:43.658	Core 1	2026.07.22 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260722 equity baseline 993.00
+ID	0	23:47:43.658	Core 1	2026.07.22 00:00:00   ORB [ETHUSD / 26021105] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+OJ	0	23:47:43.658	Core 1	2026.07.22 00:00:00   ORB [ETHUSD / 26021105] News filter disabled by input
+CM	0	23:47:43.658	Core 1	ETHUSD : real ticks begin from 2026.07.22 00:00:00
+DR	0	23:47:43.658	Core 1	ETHUSD,M1: history cache allocated for 908161 bars and contains 814561 bars from 2025.01.01 00:00 to 2026.07.21 23:59
+MQ	0	23:47:43.658	Core 1	ETHUSD,M1: 510 bars from 2026.07.22 00:00 to 2026.07.22 08:30 added
+LE	0	23:47:43.658	Core 1	ETHUSD,M1: history begins from 2025.01.01 00:00
+PS	0	23:47:43.658	Core 1	2026.07.22 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260722 range high=1936.63 low=1921.31 server [2026.07.22 08:00,2026.07.22 08:30)
+HF	0	23:47:43.658	Core 1	2026.07.22 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+ML	0	23:47:43.658	Core 1	2026.07.22 08:40:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+PQ	0	23:47:43.658	Core 1	2026.07.22 11:15:02   ORB [ETHUSD / 26021105] PASS session weekday
+IS	0	23:47:43.658	Core 1	2026.07.22 11:15:02   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+CH	0	23:47:43.658	Core 1	2026.07.22 11:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+JJ	0	23:47:43.658	Core 1	2026.07.22 11:40:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+JL	0	23:47:43.658	Core 1	2026.07.23 00:00:20   ORB [ETHUSD / 26021105] Broker day 20260723 equity baseline 993.00
+PP	0	23:47:43.658	Core 1	2026.07.23 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260723 range high=1925.30 low=1917.98 server [2026.07.23 08:00,2026.07.23 08:30)
+JE	0	23:47:43.658	Core 1	2026.07.23 08:35:07   ORB [ETHUSD / 26021105] PASS session weekday
+GR	0	23:47:43.658	Core 1	2026.07.23 08:35:07   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+ES	0	23:47:43.658	Core 1	2026.07.23 08:35:07   ORB [ETHUSD / 26021105] ORB|0|20260723 confirmed close crossing LONG
+CM	2	23:47:43.658	Core 1	2026.07.23 08:35:07   failed market buy 0.38 ETHUSD sl: 1917.98 tp: 1956.08 [Only position closing is allowed]
+DP	0	23:47:43.658	Core 1	2026.07.23 08:35:07   CTrade::OrderSend: market buy 0.38 ETHUSD sl: 1917.98 tp: 1956.08 [unknown retcode 10044]
+DR	0	23:47:43.658	Core 1	2026.07.23 08:35:07   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LO	0	23:47:43.658	Core 1	2026.07.23 09:50:07   ORB [ETHUSD / 26021105] PASS session weekday
+MK	0	23:47:43.658	Core 1	2026.07.23 09:50:07   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+GH	0	23:47:43.658	Core 1	2026.07.23 09:50:07   ORB [ETHUSD / 26021105] ORB|0|20260723 confirmed close crossing LONG
+ND	2	23:47:43.658	Core 1	2026.07.23 09:50:07   failed market buy 0.38 ETHUSD sl: 1917.98 tp: 1955.60 [Only position closing is allowed]
+EK	0	23:47:43.658	Core 1	2026.07.23 09:50:07   CTrade::OrderSend: market buy 0.38 ETHUSD sl: 1917.98 tp: 1955.60 [unknown retcode 10044]
+JK	0	23:47:43.658	Core 1	2026.07.23 09:50:07   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+EF	0	23:47:43.658	Core 1	2026.07.23 10:15:10   ORB [ETHUSD / 26021105] PASS session weekday
+LM	0	23:47:43.658	Core 1	2026.07.23 10:15:10   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+MN	0	23:47:43.658	Core 1	2026.07.24 00:00:09   ORB [ETHUSD / 26021105] Broker day 20260724 equity baseline 993.00
+JN	0	23:47:43.658	Core 1	2026.07.24 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260724 range high=1880.96 low=1872.80 server [2026.07.24 08:00,2026.07.24 08:30)
+JS	0	23:47:43.658	Core 1	2026.07.24 09:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+KQ	0	23:47:43.658	Core 1	2026.07.24 09:10:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+RE	0	23:47:43.658	Core 1	2026.07.25 00:00:17   ORB [ETHUSD / 26021105] Broker day 20260725 equity baseline 993.00
+HK	0	23:47:43.658	Core 1	2026.07.25 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260725 M1 coverage 29/30 (history unavailable or missing minutes)
+NR	0	23:47:43.658	Core 1	2026.07.26 00:00:08   ORB [ETHUSD / 26021105] Broker day 20260726 equity baseline 993.00
+KH	0	23:47:43.658	Core 1	2026.07.26 08:30:09   ORB [ETHUSD / 26021105] ORB|0|20260726 M1 coverage 29/30 (history unavailable or missing minutes)
+QR	0	23:47:43.658	Core 1	2026.07.27 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260727 equity baseline 993.00
+QK	0	23:47:43.658	Core 1	2026.07.27 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260727 range high=1959.70 low=1951.70 server [2026.07.27 08:00,2026.07.27 08:30)
+LN	0	23:47:43.658	Core 1	2026.07.27 08:55:03   ORB [ETHUSD / 26021105] PASS session weekday
+MH	0	23:47:43.658	Core 1	2026.07.27 08:55:03   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+KF	0	23:47:43.658	Core 1	2026.07.27 08:55:03   ORB [ETHUSD / 26021105] ORB|0|20260727 confirmed close crossing LONG
+HG	2	23:47:43.658	Core 1	2026.07.27 08:55:03   failed market buy 0.38 ETHUSD sl: 1951.70 tp: 1991.48 [Only position closing is allowed]
+GJ	0	23:47:43.658	Core 1	2026.07.27 08:55:03   CTrade::OrderSend: market buy 0.38 ETHUSD sl: 1951.70 tp: 1991.48 [unknown retcode 10044]
+RE	0	23:47:43.658	Core 1	2026.07.27 08:55:03   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KF	0	23:47:43.658	Core 1	2026.07.28 00:00:10   ORB [ETHUSD / 26021105] Broker day 20260728 equity baseline 993.00
+LF	0	23:47:43.658	Core 1	2026.07.28 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260728 range high=1888.97 low=1877.94 server [2026.07.28 08:00,2026.07.28 08:30)
+IE	0	23:47:43.658	Core 1	2026.07.29 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260729 equity baseline 993.00
+LI	0	23:47:43.658	Core 1	2026.07.29 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260729 range high=1910.14 low=1902.85 server [2026.07.29 08:00,2026.07.29 08:30)
+OL	0	23:47:43.658	Core 1	2026.07.29 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+RK	0	23:47:43.658	Core 1	2026.07.29 08:40:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NH	0	23:47:43.658	Core 1	2026.07.29 08:40:00   ORB [ETHUSD / 26021105] ORB|0|20260729 confirmed close crossing LONG
+HE	2	23:47:43.658	Core 1	2026.07.29 08:40:00   failed market buy 0.33 ETHUSD sl: 1902.85 tp: 1947.94 [Only position closing is allowed]
+OK	0	23:47:43.658	Core 1	2026.07.29 08:40:00   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 1902.85 tp: 1947.94 [unknown retcode 10044]
+EK	0	23:47:43.658	Core 1	2026.07.29 08:40:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+MG	0	23:47:43.658	Core 1	2026.07.29 09:15:03   ORB [ETHUSD / 26021105] PASS session weekday
+LP	0	23:47:43.658	Core 1	2026.07.29 09:15:03   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HQ	0	23:47:43.658	Core 1	2026.07.29 09:15:03   ORB [ETHUSD / 26021105] ORB|0|20260729 confirmed close crossing LONG
+DO	2	23:47:43.658	Core 1	2026.07.29 09:15:03   failed market buy 0.35 ETHUSD sl: 1902.85 tp: 1945.30 [Only position closing is allowed]
+CR	0	23:47:43.658	Core 1	2026.07.29 09:15:03   CTrade::OrderSend: market buy 0.35 ETHUSD sl: 1902.85 tp: 1945.30 [unknown retcode 10044]
+OL	0	23:47:43.658	Core 1	2026.07.29 09:15:03   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+EN	0	23:47:43.658	Core 1	2026.07.30 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260730 equity baseline 993.00
+NN	0	23:47:43.658	Core 1	2026.07.30 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260730 range high=1903.76 low=1899.38 server [2026.07.30 08:00,2026.07.30 08:30)
+IS	0	23:47:43.658	Core 1	2026.07.30 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+HL	0	23:47:43.658	Core 1	2026.07.30 08:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LE	0	23:47:43.658	Core 1	2026.07.30 08:35:00   ORB [ETHUSD / 26021105] ORB|0|20260730 confirmed close crossing LONG
+QH	2	23:47:43.658	Core 1	2026.07.30 08:35:00   failed market buy 0.38 ETHUSD sl: 1899.38 tp: 1936.37 [Only position closing is allowed]
+JF	0	23:47:43.658	Core 1	2026.07.30 08:35:00   CTrade::OrderSend: market buy 0.38 ETHUSD sl: 1899.38 tp: 1936.37 [unknown retcode 10044]
+KP	0	23:47:43.658	Core 1	2026.07.30 08:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IJ	0	23:47:43.658	Core 1	2026.07.30 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+HE	0	23:47:43.658	Core 1	2026.07.30 09:30:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+DJ	0	23:47:43.658	Core 1	2026.07.30 09:30:00   ORB [ETHUSD / 26021105] ORB|0|20260730 confirmed close crossing LONG
+IR	2	23:47:43.658	Core 1	2026.07.30 09:30:00   failed market buy 0.45 ETHUSD sl: 1899.38 tp: 1931.18 [Only position closing is allowed]
+JI	0	23:47:43.658	Core 1	2026.07.30 09:30:00   CTrade::OrderSend: market buy 0.45 ETHUSD sl: 1899.38 tp: 1931.18 [unknown retcode 10044]
+CI	0	23:47:43.658	Core 1	2026.07.30 09:30:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+GD	0	23:47:43.658	Core 1	2026.07.30 10:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+JR	0	23:47:43.658	Core 1	2026.07.30 10:05:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NS	0	23:47:43.658	Core 1	2026.07.30 10:05:00   ORB [ETHUSD / 26021105] ORB|0|20260730 confirmed close crossing LONG
+EM	2	23:47:43.658	Core 1	2026.07.30 10:05:00   failed market buy 0.41 ETHUSD sl: 1899.38 tp: 1934.06 [Only position closing is allowed]
+NP	0	23:47:43.658	Core 1	2026.07.30 10:05:00   CTrade::OrderSend: market buy 0.41 ETHUSD sl: 1899.38 tp: 1934.06 [unknown retcode 10044]
+MR	0	23:47:43.658	Core 1	2026.07.30 10:05:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+DO	0	23:47:43.658	Core 1	2026.07.30 10:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+EK	0	23:47:43.658	Core 1	2026.07.30 10:40:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+II	0	23:47:43.658	Core 1	2026.07.30 10:40:00   ORB [ETHUSD / 26021105] ORB|0|20260730 confirmed close crossing LONG
+DD	2	23:47:43.658	Core 1	2026.07.30 10:40:00   failed market buy 0.49 ETHUSD sl: 1899.38 tp: 1929.59 [Only position closing is allowed]
+CK	0	23:47:43.658	Core 1	2026.07.30 10:40:00   CTrade::OrderSend: market buy 0.49 ETHUSD sl: 1899.38 tp: 1929.59 [unknown retcode 10044]
+JD	0	23:47:43.658	Core 1	2026.07.30 10:40:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OF	0	23:47:43.658	Core 1	2026.07.30 11:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+RQ	0	23:47:43.658	Core 1	2026.07.30 11:15:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+FN	0	23:47:43.658	Core 1	2026.07.30 11:15:00   ORB [ETHUSD / 26021105] ORB|0|20260730 confirmed close crossing LONG
+PO	2	23:47:43.658	Core 1	2026.07.30 11:15:00   failed market buy 0.49 ETHUSD sl: 1899.38 tp: 1928.51 [Only position closing is allowed]
+GM	0	23:47:43.658	Core 1	2026.07.30 11:15:00   CTrade::OrderSend: market buy 0.49 ETHUSD sl: 1899.38 tp: 1928.51 [unknown retcode 10044]
+EM	0	23:47:43.658	Core 1	2026.07.30 11:15:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IN	0	23:47:43.658	Core 1	2026.07.31 00:00:29   ORB [ETHUSD / 26021105] Broker day 20260731 equity baseline 993.00
+GO	0	23:47:43.658	Core 1	2026.07.31 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260731 range high=1908.65 low=1903.80 server [2026.07.31 08:00,2026.07.31 08:30)
+LR	0	23:47:43.658	Core 1	2026.07.31 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+EQ	0	23:47:43.658	Core 1	2026.07.31 08:40:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+LM	0	23:47:43.658	Core 1	2026.07.31 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+QE	0	23:47:43.658	Core 1	2026.07.31 09:30:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JJ	0	23:47:43.658	Core 1	2026.07.31 09:30:00   ORB [ETHUSD / 26021105] ORB|0|20260731 confirmed close crossing LONG
+PR	2	23:47:43.658	Core 1	2026.07.31 09:30:00   failed market buy 0.45 ETHUSD sl: 1903.80 tp: 1937.79 [Only position closing is allowed]
+KI	0	23:47:43.658	Core 1	2026.07.31 09:30:00   CTrade::OrderSend: market buy 0.45 ETHUSD sl: 1903.80 tp: 1937.79 [unknown retcode 10044]
+JI	0	23:47:43.658	Core 1	2026.07.31 09:30:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RD	0	23:47:43.658	Core 1	2026.07.31 09:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+CS	0	23:47:43.658	Core 1	2026.07.31 09:45:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+DM	0	23:47:43.658	Core 1	2026.07.31 09:45:00   ORB [ETHUSD / 26021105] ORB|0|20260731 confirmed close crossing SHORT
+KQ	2	23:47:43.658	Core 1	2026.07.31 09:45:00   failed market sell 0.7 ETHUSD sl: 1908.65 tp: 1888.04 [Only position closing is allowed]
+DL	0	23:47:43.658	Core 1	2026.07.31 09:45:00   CTrade::OrderSend: market sell 0.70 ETHUSD sl: 1908.65 tp: 1888.04 [unknown retcode 10044]
+PS	0	23:47:43.658	Core 1	2026.07.31 09:45:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+NP	0	23:47:43.658	Core 1	2026.08.01 00:00:37   ORB [ETHUSD / 26021105] Broker day 20260801 equity baseline 993.00
+PO	0	23:47:43.658	Core 1	2026.08.01 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260801 M1 coverage 29/30 (history unavailable or missing minutes)
+LQ	0	23:47:43.658	Core 1	2026.08.02 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260802 equity baseline 993.00
+NM	0	23:47:43.658	Core 1	2026.08.02 08:31:00   ORB [ETHUSD / 26021105] ORB|0|20260802 range high=1882.02 low=1876.18 server [2026.08.02 08:00,2026.08.02 08:30)
+MN	0	23:47:43.658	Core 1	2026.08.02 08:40:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+CQ	0	23:47:43.658	Core 1	2026.08.02 09:10:13   ORB [ETHUSD / 26021105] BLOCK session weekday
+IE	0	23:47:43.658	Core 1	2026.08.02 10:55:18   ORB [ETHUSD / 26021105] BLOCK session weekday
+JI	0	23:47:43.658	Core 1	2026.08.02 11:25:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+IO	0	23:47:43.658	Core 1	2026.08.03 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260803 equity baseline 993.00
+EO	0	23:47:43.658	Core 1	2026.08.03 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260803 range high=1858.11 low=1852.93 server [2026.08.03 08:00,2026.08.03 08:30)
+KR	0	23:47:43.658	Core 1	2026.08.03 08:50:02   ORB [ETHUSD / 26021105] PASS session weekday
+FP	0	23:47:43.658	Core 1	2026.08.03 08:50:02   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+HM	0	23:47:43.658	Core 1	2026.08.03 09:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+MJ	0	23:47:43.658	Core 1	2026.08.03 09:40:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HF	0	23:47:43.658	Core 1	2026.08.03 09:40:01   ORB [ETHUSD / 26021105] ORB|0|20260803 confirmed close crossing SHORT
+OM	2	23:47:43.658	Core 1	2026.08.03 09:40:01   failed market sell 0.82 ETHUSD sl: 1858.11 tp: 1840.26 [Only position closing is allowed]
+JG	0	23:47:43.658	Core 1	2026.08.03 09:40:01   CTrade::OrderSend: market sell 0.82 ETHUSD sl: 1858.11 tp: 1840.26 [unknown retcode 10044]
+LJ	0	23:47:43.658	Core 1	2026.08.03 09:40:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+CH	0	23:47:43.658	Core 1	2026.08.04 00:00:32   ORB [ETHUSD / 26021105] Broker day 20260804 equity baseline 993.00
+RD	0	23:47:43.658	Core 1	2026.08.04 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260804 range high=1870.09 low=1864.06 server [2026.08.04 08:00,2026.08.04 08:30)
+QI	0	23:47:43.658	Core 1	2026.08.04 09:15:12   ORB [ETHUSD / 26021105] PASS session weekday
+PF	0	23:47:43.658	Core 1	2026.08.04 09:15:12   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+DR	0	23:47:43.658	Core 1	2026.08.04 09:15:12   ORB [ETHUSD / 26021105] ORB|0|20260804 confirmed close crossing SHORT
+QM	2	23:47:43.658	Core 1	2026.08.04 09:15:12   failed market sell 0.7 ETHUSD sl: 1870.09 tp: 1850.02 [Only position closing is allowed]
+NS	0	23:47:43.658	Core 1	2026.08.04 09:15:12   CTrade::OrderSend: market sell 0.70 ETHUSD sl: 1870.09 tp: 1850.02 [unknown retcode 10044]
+ON	0	23:47:43.658	Core 1	2026.08.04 09:15:12   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+ES	0	23:47:43.658	Core 1	2026.08.04 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+DO	0	23:47:43.658	Core 1	2026.08.04 09:30:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+PI	0	23:47:43.658	Core 1	2026.08.04 09:30:00   ORB [ETHUSD / 26021105] ORB|0|20260804 confirmed close crossing SHORT
+JG	2	23:47:43.658	Core 1	2026.08.04 09:30:00   failed market sell 0.62 ETHUSD sl: 1870.09 tp: 1846.12 [Only position closing is allowed]
+GH	0	23:47:43.658	Core 1	2026.08.04 09:30:00   CTrade::OrderSend: market sell 0.62 ETHUSD sl: 1870.09 tp: 1846.12 [unknown retcode 10044]
+EP	0	23:47:43.658	Core 1	2026.08.04 09:30:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+QE	0	23:47:43.658	Core 1	2026.08.05 00:00:27   ORB [ETHUSD / 26021105] Broker day 20260805 equity baseline 993.00
+OJ	0	23:47:43.658	Core 1	2026.08.05 08:30:09   ORB [ETHUSD / 26021105] ORB|0|20260805 range high=1877.25 low=1866.60 server [2026.08.05 08:00,2026.08.05 08:30)
+KO	0	23:47:43.658	Core 1	2026.08.05 10:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+RK	0	23:47:43.658	Core 1	2026.08.05 10:20:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+IE	0	23:47:43.658	Core 1	2026.08.05 10:20:00   ORB [ETHUSD / 26021105] ORB|0|20260805 confirmed close crossing SHORT
+DK	2	23:47:43.658	Core 1	2026.08.05 10:20:00   failed market sell 0.45 ETHUSD sl: 1877.25 tp: 1843.17 [Only position closing is allowed]
+ED	0	23:47:43.658	Core 1	2026.08.05 10:20:00   CTrade::OrderSend: market sell 0.45 ETHUSD sl: 1877.25 tp: 1843.17 [unknown retcode 10044]
+OD	0	23:47:43.658	Core 1	2026.08.05 10:20:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KI	0	23:47:43.658	Core 1	2026.08.06 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260806 equity baseline 993.00
+QF	0	23:47:43.658	Core 1	2026.08.06 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260806 range high=1918.24 low=1906.89 server [2026.08.06 08:00,2026.08.06 08:30)
+FD	0	23:47:43.658	Core 1	2026.08.07 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260807 equity baseline 993.00
+HH	0	23:47:43.658	Core 1	2026.08.07 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260807 range high=1898.87 low=1895.92 server [2026.08.07 08:00,2026.08.07 08:30)
+OM	0	23:47:43.658	Core 1	2026.08.07 08:35:05   ORB [ETHUSD / 26021105] PASS session weekday
+JG	0	23:47:43.658	Core 1	2026.08.07 08:35:05   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+OD	0	23:47:43.658	Core 1	2026.08.07 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+NS	0	23:47:43.658	Core 1	2026.08.07 08:50:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+KP	0	23:47:43.658	Core 1	2026.08.07 08:50:00   ORB [ETHUSD / 26021105] ORB|0|20260807 confirmed close crossing LONG
+OL	2	23:47:43.658	Core 1	2026.08.07 08:50:00   failed market buy 0.62 ETHUSD sl: 1895.92 tp: 1921.27 [Only position closing is allowed]
+LS	0	23:47:43.658	Core 1	2026.08.07 08:50:00   CTrade::OrderSend: market buy 0.62 ETHUSD sl: 1895.92 tp: 1921.27 [unknown retcode 10044]
+ES	0	23:47:43.658	Core 1	2026.08.07 08:50:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RP	0	23:47:43.658	Core 1	2026.08.08 00:00:55   ORB [ETHUSD / 26021105] Broker day 20260808 equity baseline 993.00
+CO	0	23:47:43.658	Core 1	2026.08.08 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260808 M1 coverage 26/30 (history unavailable or missing minutes)
+QQ	0	23:47:43.658	Core 1	2026.08.09 00:01:17   ORB [ETHUSD / 26021105] Broker day 20260809 equity baseline 993.00
+LO	0	23:47:43.658	Core 1	2026.08.09 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260809 M1 coverage 26/30 (history unavailable or missing minutes)
+HN	0	23:47:43.658	Core 1	2026.08.10 00:00:35   ORB [ETHUSD / 26021105] Broker day 20260810 equity baseline 993.00
+HN	0	23:47:43.658	Core 1	2026.08.10 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260810 range high=1921.24 low=1915.80 server [2026.08.10 08:00,2026.08.10 08:30)
+QS	0	23:47:43.658	Core 1	2026.08.10 08:40:05   ORB [ETHUSD / 26021105] PASS session weekday
+LL	0	23:47:43.658	Core 1	2026.08.10 08:40:05   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OE	0	23:47:43.658	Core 1	2026.08.10 08:40:05   ORB [ETHUSD / 26021105] ORB|0|20260810 confirmed close crossing LONG
+DK	2	23:47:43.658	Core 1	2026.08.10 08:40:05   failed market buy 0.49 ETHUSD sl: 1915.80 tp: 1947.18 [Only position closing is allowed]
+GF	0	23:47:43.658	Core 1	2026.08.10 08:40:05   CTrade::OrderSend: market buy 0.49 ETHUSD sl: 1915.80 tp: 1947.18 [unknown retcode 10044]
+CP	0	23:47:43.658	Core 1	2026.08.10 08:40:05   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LE	0	23:47:43.658	Core 1	2026.08.11 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260811 equity baseline 993.00
+DH	0	23:47:43.658	Core 1	2026.08.11 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260811 M1 coverage 27/30 (history unavailable or missing minutes)
+QR	0	23:47:43.658	Core 1	2026.08.12 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260812 equity baseline 993.00
+PJ	0	23:47:43.658	Core 1	2026.08.12 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260812 range high=1891.64 low=1887.50 server [2026.08.12 08:00,2026.08.12 08:30)
+CN	0	23:47:43.658	Core 1	2026.08.12 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+NE	0	23:47:43.658	Core 1	2026.08.12 08:35:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+OF	0	23:47:43.658	Core 1	2026.08.12 09:25:03   ORB [ETHUSD / 26021105] PASS session weekday
+FQ	0	23:47:43.658	Core 1	2026.08.12 09:25:03   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OS	0	23:47:43.658	Core 1	2026.08.12 09:25:03   ORB [ETHUSD / 26021105] ORB|0|20260812 confirmed close crossing SHORT
+FL	0	23:47:43.658	Core 1	2026.08.12 09:25:03   ORB [ETHUSD / 26021105] BLOCK SL/TP violates broker stops/freeze distance; order skipped
+MQ	0	23:47:43.658	Core 1	2026.08.12 09:55:04   ORB [ETHUSD / 26021105] PASS session weekday
+LN	0	23:47:43.658	Core 1	2026.08.12 09:55:04   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+EJ	0	23:47:43.658	Core 1	2026.08.12 09:55:04   ORB [ETHUSD / 26021105] ORB|0|20260812 confirmed close crossing SHORT
+EF	2	23:47:43.658	Core 1	2026.08.12 09:55:04   failed market sell 0.99 ETHUSD sl: 1891.64 tp: 1876.58 [Only position closing is allowed]
+DK	0	23:47:43.658	Core 1	2026.08.12 09:55:04   CTrade::OrderSend: market sell 0.99 ETHUSD sl: 1891.64 tp: 1876.58 [unknown retcode 10044]
+MF	0	23:47:43.658	Core 1	2026.08.12 09:55:04   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OK	0	23:47:43.658	Core 1	2026.08.12 11:00:01   ORB [ETHUSD / 26021105] PASS session weekday
+FJ	0	23:47:43.658	Core 1	2026.08.12 11:00:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+IM	0	23:47:43.658	Core 1	2026.08.13 00:00:16   ORB [ETHUSD / 26021105] Broker day 20260813 equity baseline 993.00
+KQ	0	23:47:43.658	Core 1	2026.08.13 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260813 range high=1900.51 low=1892.40 server [2026.08.13 08:00,2026.08.13 08:30)
+ED	0	23:47:43.658	Core 1	2026.08.13 11:35:02   ORB [ETHUSD / 26021105] PASS session weekday
+DS	0	23:47:43.658	Core 1	2026.08.13 11:35:02   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NM	0	23:47:43.658	Core 1	2026.08.13 11:35:02   ORB [ETHUSD / 26021105] ORB|0|20260813 confirmed close crossing SHORT
+QS	2	23:47:43.658	Core 1	2026.08.13 11:35:02   failed market sell 0.55 ETHUSD sl: 1900.51 tp: 1876.24 [Only position closing is allowed]
+PL	0	23:47:43.658	Core 1	2026.08.13 11:35:02   CTrade::OrderSend: market sell 0.55 ETHUSD sl: 1900.51 tp: 1876.24 [unknown retcode 10044]
+ES	0	23:47:43.658	Core 1	2026.08.13 11:35:02   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LN	0	23:47:43.658	Core 1	2026.08.13 11:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+QH	0	23:47:43.658	Core 1	2026.08.13 11:50:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+CD	0	23:47:43.658	Core 1	2026.08.13 11:50:00   ORB [ETHUSD / 26021105] ORB|0|20260813 confirmed close crossing SHORT
+QH	2	23:47:43.658	Core 1	2026.08.13 11:50:00   failed market sell 0.45 ETHUSD sl: 1900.51 tp: 1869.64 [Only position closing is allowed]
+PE	0	23:47:43.658	Core 1	2026.08.13 11:50:00   CTrade::OrderSend: market sell 0.45 ETHUSD sl: 1900.51 tp: 1869.64 [unknown retcode 10044]
+PE	0	23:47:43.658	Core 1	2026.08.13 11:50:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+MF	0	23:47:43.658	Core 1	2026.08.14 00:00:34   ORB [ETHUSD / 26021105] Broker day 20260814 equity baseline 993.00
+JG	0	23:47:43.658	Core 1	2026.08.14 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260814 range high=1886.23 low=1881.16 server [2026.08.14 08:00,2026.08.14 08:30)
+DJ	0	23:47:43.658	Core 1	2026.08.14 09:15:01   ORB [ETHUSD / 26021105] PASS session weekday
+ED	0	23:47:43.658	Core 1	2026.08.14 09:15:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JG	0	23:47:43.658	Core 1	2026.08.14 09:15:01   ORB [ETHUSD / 26021105] ORB|0|20260814 confirmed close crossing SHORT
+HL	2	23:47:43.658	Core 1	2026.08.14 09:15:01   failed market sell 0.99 ETHUSD sl: 1886.23 tp: 1870.57 [Only position closing is allowed]
+QF	0	23:47:43.658	Core 1	2026.08.14 09:15:01   CTrade::OrderSend: market sell 0.99 ETHUSD sl: 1886.23 tp: 1870.57 [unknown retcode 10044]
+DI	0	23:47:43.658	Core 1	2026.08.14 09:15:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IJ	0	23:47:43.658	Core 1	2026.08.15 00:00:18   ORB [ETHUSD / 26021105] Broker day 20260815 equity baseline 993.00
+DQ	0	23:47:43.658	Core 1	2026.08.15 08:30:03   ORB [ETHUSD / 26021105] ORB|0|20260815 M1 coverage 26/30 (history unavailable or missing minutes)
+MK	0	23:47:43.658	Core 1	2026.08.16 00:02:23   ORB [ETHUSD / 26021105] Broker day 20260816 equity baseline 993.00
+NQ	0	23:47:43.658	Core 1	2026.08.16 08:30:20   ORB [ETHUSD / 26021105] ORB|0|20260816 M1 coverage 27/30 (history unavailable or missing minutes)
+JH	0	23:47:43.658	Core 1	2026.08.17 00:00:04   ORB [ETHUSD / 26021105] Broker day 20260817 equity baseline 993.00
+KD	0	23:47:43.658	Core 1	2026.08.17 08:30:03   ORB [ETHUSD / 26021105] ORB|0|20260817 range high=1904.23 low=1900.02 server [2026.08.17 08:00,2026.08.17 08:30)
+QI	0	23:47:43.658	Core 1	2026.08.17 08:40:02   ORB [ETHUSD / 26021105] PASS session weekday
+DK	0	23:47:43.658	Core 1	2026.08.17 08:40:02   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+RP	0	23:47:43.658	Core 1	2026.08.17 09:00:04   ORB [ETHUSD / 26021105] PASS session weekday
+GR	0	23:47:43.658	Core 1	2026.08.17 09:00:04   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+CK	0	23:47:43.658	Core 1	2026.08.17 09:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+RD	0	23:47:43.658	Core 1	2026.08.17 09:50:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+PM	0	23:47:43.658	Core 1	2026.08.17 09:50:00   ORB [ETHUSD / 26021105] ORB|0|20260817 confirmed close crossing LONG
+CP	2	23:47:43.658	Core 1	2026.08.17 09:50:00   failed market buy 0.35 ETHUSD sl: 1900.02 tp: 1941.27 [Only position closing is allowed]
+HO	0	23:47:43.658	Core 1	2026.08.17 09:50:00   CTrade::OrderSend: market buy 0.35 ETHUSD sl: 1900.02 tp: 1941.27 [unknown retcode 10044]
+IH	0	23:47:43.658	Core 1	2026.08.17 09:50:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+ER	0	23:47:43.658	Core 1	2026.08.17 10:25:04   ORB [ETHUSD / 26021105] PASS session weekday
+HM	0	23:47:43.658	Core 1	2026.08.17 10:25:04   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JR	0	23:47:43.658	Core 1	2026.08.17 10:25:04   ORB [ETHUSD / 26021105] ORB|0|20260817 confirmed close crossing LONG
+IJ	2	23:47:43.658	Core 1	2026.08.17 10:25:04   failed market buy 0.45 ETHUSD sl: 1900.02 tp: 1931.76 [Only position closing is allowed]
+FQ	0	23:47:43.658	Core 1	2026.08.17 10:25:04   CTrade::OrderSend: market buy 0.45 ETHUSD sl: 1900.02 tp: 1931.76 [unknown retcode 10044]
+OQ	0	23:47:43.658	Core 1	2026.08.17 10:25:04   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LM	0	23:47:43.658	Core 1	2026.08.17 11:05:08   ORB [ETHUSD / 26021105] PASS session weekday
+QG	0	23:47:43.658	Core 1	2026.08.17 11:05:08   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+PK	0	23:47:43.658	Core 1	2026.08.18 00:00:11   ORB [ETHUSD / 26021105] Broker day 20260818 equity baseline 993.00
+CD	0	23:47:43.658	Core 1	2026.08.18 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260818 range high=1898.92 low=1895.11 server [2026.08.18 08:00,2026.08.18 08:30)
+QI	0	23:47:43.658	Core 1	2026.08.18 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+HL	0	23:47:43.658	Core 1	2026.08.18 08:35:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+NP	0	23:47:43.658	Core 1	2026.08.18 09:05:11   ORB [ETHUSD / 26021105] PASS session weekday
+GS	0	23:47:43.658	Core 1	2026.08.18 09:05:11   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+LK	0	23:47:43.658	Core 1	2026.08.18 09:25:02   ORB [ETHUSD / 26021105] PASS session weekday
+MG	0	23:47:43.658	Core 1	2026.08.18 09:25:02   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+FL	0	23:47:43.658	Core 1	2026.08.18 09:25:02   ORB [ETHUSD / 26021105] ORB|0|20260818 confirmed close crossing LONG
+DP	2	23:47:43.658	Core 1	2026.08.18 09:25:02   failed market buy 0.49 ETHUSD sl: 1895.11 tp: 1924.42 [Only position closing is allowed]
+KO	0	23:47:43.658	Core 1	2026.08.18 09:25:02   CTrade::OrderSend: market buy 0.49 ETHUSD sl: 1895.11 tp: 1924.42 [unknown retcode 10044]
+JO	0	23:47:43.658	Core 1	2026.08.18 09:25:02   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+FR	0	23:47:43.658	Core 1	2026.08.18 11:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+CL	0	23:47:43.658	Core 1	2026.08.18 11:20:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+DR	0	23:47:43.658	Core 1	2026.08.18 11:20:00   ORB [ETHUSD / 26021105] ORB|0|20260818 confirmed close crossing LONG
+IK	2	23:47:43.658	Core 1	2026.08.18 11:20:00   failed market buy 0.49 ETHUSD sl: 1895.11 tp: 1925.02 [Only position closing is allowed]
+JF	0	23:47:43.658	Core 1	2026.08.18 11:20:00   CTrade::OrderSend: market buy 0.49 ETHUSD sl: 1895.11 tp: 1925.02 [unknown retcode 10044]
+HQ	0	23:47:43.658	Core 1	2026.08.18 11:20:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KM	0	23:47:43.658	Core 1	2026.08.18 11:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+NJ	0	23:47:43.658	Core 1	2026.08.18 11:40:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+EK	0	23:47:43.658	Core 1	2026.08.18 11:40:01   ORB [ETHUSD / 26021105] ORB|0|20260818 confirmed close crossing LONG
+HR	2	23:47:43.658	Core 1	2026.08.18 11:40:01   failed market buy 0.45 ETHUSD sl: 1895.11 tp: 1928.65 [Only position closing is allowed]
+OH	0	23:47:43.658	Core 1	2026.08.18 11:40:01   CTrade::OrderSend: market buy 0.45 ETHUSD sl: 1895.11 tp: 1928.65 [unknown retcode 10044]
+IJ	0	23:47:43.658	Core 1	2026.08.18 11:40:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LD	0	23:47:43.658	Core 1	2026.08.18 11:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+MS	0	23:47:43.658	Core 1	2026.08.18 11:55:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NP	0	23:47:43.658	Core 1	2026.08.18 11:55:00   ORB [ETHUSD / 26021105] ORB|0|20260818 confirmed close crossing LONG
+HL	2	23:47:43.658	Core 1	2026.08.18 11:55:00   failed market buy 0.49 ETHUSD sl: 1895.11 tp: 1923.58 [Only position closing is allowed]
+GS	0	23:47:43.658	Core 1	2026.08.18 11:55:00   CTrade::OrderSend: market buy 0.49 ETHUSD sl: 1895.11 tp: 1923.58 [unknown retcode 10044]
+RS	0	23:47:43.658	Core 1	2026.08.18 11:55:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LQ	0	23:47:43.658	Core 1	2026.08.19 00:00:08   ORB [ETHUSD / 26021105] Broker day 20260819 equity baseline 993.00
+HM	0	23:47:43.658	Core 1	2026.08.19 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260819 range high=1913.72 low=1910.10 server [2026.08.19 08:00,2026.08.19 08:30)
+DP	0	23:47:43.658	Core 1	2026.08.19 09:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+MR	0	23:47:43.658	Core 1	2026.08.19 09:05:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+RK	0	23:47:43.658	Core 1	2026.08.19 09:50:01   ORB [ETHUSD / 26021105] PASS session weekday
+CD	0	23:47:43.658	Core 1	2026.08.19 09:50:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OM	0	23:47:43.658	Core 1	2026.08.19 09:50:01   ORB [ETHUSD / 26021105] ORB|0|20260819 confirmed close crossing LONG
+HP	2	23:47:43.658	Core 1	2026.08.19 09:50:01   failed market buy 0.55 ETHUSD sl: 1910.10 tp: 1936.92 [Only position closing is allowed]
+CO	0	23:47:43.658	Core 1	2026.08.19 09:50:01   CTrade::OrderSend: market buy 0.55 ETHUSD sl: 1910.10 tp: 1936.92 [unknown retcode 10044]
+LH	0	23:47:43.658	Core 1	2026.08.19 09:50:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LM	0	23:47:43.658	Core 1	2026.08.20 00:00:02   ORB [ETHUSD / 26021105] Broker day 20260820 equity baseline 993.00
+GR	0	23:47:43.658	Core 1	2026.08.20 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260820 range high=2256.48 low=2249.13 server [2026.08.20 08:00,2026.08.20 08:30)
+CG	0	23:47:43.658	Core 1	2026.08.20 08:50:01   ORB [ETHUSD / 26021105] PASS session weekday
+RN	0	23:47:43.658	Core 1	2026.08.20 08:50:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+IN	0	23:47:43.658	Core 1	2026.08.20 09:40:05   ORB [ETHUSD / 26021105] PASS session weekday
+HH	0	23:47:43.658	Core 1	2026.08.20 09:40:05   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JI	0	23:47:43.658	Core 1	2026.08.20 09:40:05   ORB [ETHUSD / 26021105] ORB|0|20260820 confirmed close crossing LONG
+MG	2	23:47:43.658	Core 1	2026.08.20 09:40:05   failed market buy 0.35 ETHUSD sl: 2249.13 tp: 2290.62 [Only position closing is allowed]
+FJ	0	23:47:43.658	Core 1	2026.08.20 09:40:05   CTrade::OrderSend: market buy 0.35 ETHUSD sl: 2249.13 tp: 2290.62 [unknown retcode 10044]
+KD	0	23:47:43.658	Core 1	2026.08.20 09:40:05   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RI	0	23:47:43.658	Core 1	2026.08.20 10:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+GL	0	23:47:43.658	Core 1	2026.08.20 10:40:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+PP	0	23:47:43.658	Core 1	2026.08.20 11:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+MN	0	23:47:43.658	Core 1	2026.08.20 11:10:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OG	0	23:47:43.658	Core 1	2026.08.20 11:10:00   ORB [ETHUSD / 26021105] ORB|0|20260820 confirmed close crossing LONG
+HI	2	23:47:43.658	Core 1	2026.08.20 11:10:00   failed market buy 0.23 ETHUSD sl: 2249.13 tp: 2311.74 [Only position closing is allowed]
+CD	0	23:47:43.658	Core 1	2026.08.20 11:10:00   CTrade::OrderSend: market buy 0.23 ETHUSD sl: 2249.13 tp: 2311.74 [unknown retcode 10044]
+FF	0	23:47:43.658	Core 1	2026.08.20 11:10:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+JD	0	23:47:43.658	Core 1	2026.08.21 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260821 equity baseline 993.00
+HH	0	23:47:43.658	Core 1	2026.08.21 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260821 range high=2361.80 low=2348.68 server [2026.08.21 08:00,2026.08.21 08:30)
+LM	0	23:47:43.658	Core 1	2026.08.21 09:00:01   ORB [ETHUSD / 26021105] PASS session weekday
+IJ	0	23:47:43.658	Core 1	2026.08.21 09:00:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+DK	0	23:47:43.658	Core 1	2026.08.21 09:00:01   ORB [ETHUSD / 26021105] ORB|0|20260821 confirmed close crossing LONG
+IF	2	23:47:43.658	Core 1	2026.08.21 09:00:01   failed market buy 0.2 ETHUSD sl: 2348.68 tp: 2420.68 [Only position closing is allowed]
+DH	0	23:47:43.658	Core 1	2026.08.21 09:00:01   CTrade::OrderSend: market buy 0.20 ETHUSD sl: 2348.68 tp: 2420.68 [unknown retcode 10044]
+PJ	0	23:47:43.658	Core 1	2026.08.21 09:00:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+DG	0	23:47:43.658	Core 1	2026.08.21 09:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+ES	0	23:47:43.658	Core 1	2026.08.21 09:35:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+DP	0	23:47:43.658	Core 1	2026.08.21 09:35:01   ORB [ETHUSD / 26021105] ORB|0|20260821 confirmed close crossing LONG
+LL	2	23:47:43.658	Core 1	2026.08.21 09:35:01   failed market buy 0.19 ETHUSD sl: 2348.68 tp: 2427.91 [Only position closing is allowed]
+CS	0	23:47:43.658	Core 1	2026.08.21 09:35:01   CTrade::OrderSend: market buy 0.19 ETHUSD sl: 2348.68 tp: 2427.91 [unknown retcode 10044]
+RS	0	23:47:43.658	Core 1	2026.08.21 09:35:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+PQ	0	23:47:43.658	Core 1	2026.08.22 00:00:08   ORB [ETHUSD / 26021105] Broker day 20260822 equity baseline 993.00
+OM	0	23:47:43.658	Core 1	2026.08.22 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260822 range high=2517.87 low=2381.51 server [2026.08.22 08:00,2026.08.22 08:30)
+PO	0	23:47:43.658	Core 1	2026.08.23 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260823 equity baseline 993.00
+RP	0	23:47:43.658	Core 1	2026.08.23 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260823 range high=2386.37 low=2355.21 server [2026.08.23 08:00,2026.08.23 08:30)
+MH	0	23:47:43.658	Core 1	2026.08.23 09:20:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+JN	0	23:47:43.658	Core 1	2026.08.24 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260824 equity baseline 993.00
+NN	0	23:47:43.658	Core 1	2026.08.24 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260824 range high=2459.31 low=2432.71 server [2026.08.24 08:00,2026.08.24 08:30)
+QS	0	23:47:43.658	Core 1	2026.08.24 09:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+PL	0	23:47:43.658	Core 1	2026.08.24 09:50:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NE	0	23:47:43.658	Core 1	2026.08.24 09:50:00   ORB [ETHUSD / 26021105] ORB|0|20260824 confirmed close crossing LONG
+NH	2	23:47:43.658	Core 1	2026.08.24 09:50:00   failed market buy 0.15 ETHUSD sl: 2432.71 tp: 2530.84 [Only position closing is allowed]
+EF	0	23:47:43.658	Core 1	2026.08.24 09:50:00   CTrade::OrderSend: market buy 0.15 ETHUSD sl: 2432.71 tp: 2530.84 [unknown retcode 10044]
+CP	0	23:47:43.658	Core 1	2026.08.24 09:50:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IJ	0	23:47:43.658	Core 1	2026.08.24 10:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+HE	0	23:47:43.658	Core 1	2026.08.24 10:10:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NJ	0	23:47:43.658	Core 1	2026.08.24 10:10:00   ORB [ETHUSD / 26021105] ORB|0|20260824 confirmed close crossing LONG
+MR	2	23:47:43.658	Core 1	2026.08.24 10:10:00   failed market buy 0.14 ETHUSD sl: 2432.71 tp: 2534.08 [Only position closing is allowed]
+NI	0	23:47:43.658	Core 1	2026.08.24 10:10:00   CTrade::OrderSend: market buy 0.14 ETHUSD sl: 2432.71 tp: 2534.08 [unknown retcode 10044]
+CI	0	23:47:43.658	Core 1	2026.08.24 10:10:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+EK	0	23:47:43.658	Core 1	2026.08.25 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260825 equity baseline 993.00
+FS	0	23:47:43.658	Core 1	2026.08.25 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260825 range high=2508.72 low=2492.62 server [2026.08.25 08:00,2026.08.25 08:30)
+OF	0	23:47:43.658	Core 1	2026.08.25 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+RQ	0	23:47:43.658	Core 1	2026.08.25 08:35:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+KN	0	23:47:43.658	Core 1	2026.08.25 08:35:01   ORB [ETHUSD / 26021105] ORB|0|20260825 confirmed close crossing LONG
+DO	2	23:47:43.658	Core 1	2026.08.25 08:35:01   failed market buy 0.22 ETHUSD sl: 2492.62 tp: 2559.52 [Only position closing is allowed]
+KM	0	23:47:43.658	Core 1	2026.08.25 08:35:01   CTrade::OrderSend: market buy 0.22 ETHUSD sl: 2492.62 tp: 2559.52 [unknown retcode 10044]
+EM	0	23:47:43.658	Core 1	2026.08.25 08:35:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KQ	0	23:47:43.658	Core 1	2026.08.25 09:15:13   ORB [ETHUSD / 26021105] PASS session weekday
+NN	0	23:47:43.658	Core 1	2026.08.25 09:15:13   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+GG	0	23:47:43.658	Core 1	2026.08.25 09:15:13   ORB [ETHUSD / 26021105] ORB|0|20260825 confirmed close crossing LONG
+KI	2	23:47:43.658	Core 1	2026.08.25 09:15:13   failed market buy 0.23 ETHUSD sl: 2492.62 tp: 2558.02 [Only position closing is allowed]
+LD	0	23:47:43.658	Core 1	2026.08.25 09:15:13   CTrade::OrderSend: market buy 0.23 ETHUSD sl: 2492.62 tp: 2558.02 [unknown retcode 10044]
+QF	0	23:47:43.658	Core 1	2026.08.25 09:15:13   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RK	0	23:47:43.658	Core 1	2026.08.25 10:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+OG	0	23:47:43.658	Core 1	2026.08.25 10:05:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NL	0	23:47:43.658	Core 1	2026.08.25 10:05:00   ORB [ETHUSD / 26021105] ORB|0|20260825 confirmed close crossing LONG
+RP	2	23:47:43.658	Core 1	2026.08.25 10:05:00   failed market buy 0.22 ETHUSD sl: 2492.62 tp: 2558.83 [Only position closing is allowed]
+IO	0	23:47:43.658	Core 1	2026.08.25 10:05:00   CTrade::OrderSend: market buy 0.22 ETHUSD sl: 2492.62 tp: 2558.83 [unknown retcode 10044]
+DO	0	23:47:43.658	Core 1	2026.08.25 10:05:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+NR	0	23:47:43.658	Core 1	2026.08.25 10:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+CQ	0	23:47:43.658	Core 1	2026.08.25 10:50:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+RM	0	23:47:43.658	Core 1	2026.08.25 11:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+CH	0	23:47:43.658	Core 1	2026.08.25 11:35:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+GK	0	23:47:43.658	Core 1	2026.08.26 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260826 equity baseline 993.00
+PS	0	23:47:43.658	Core 1	2026.08.26 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260826 range high=2463.69 low=2451.01 server [2026.08.26 08:00,2026.08.26 08:30)
+QF	0	23:47:43.658	Core 1	2026.08.26 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+PQ	0	23:47:43.658	Core 1	2026.08.26 08:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LN	0	23:47:43.658	Core 1	2026.08.26 08:35:00   ORB [ETHUSD / 26021105] ORB|0|20260826 confirmed close crossing LONG
+LO	2	23:47:43.658	Core 1	2026.08.26 08:35:00   failed market buy 0.26 ETHUSD sl: 2451.01 tp: 2508.52 [Only position closing is allowed]
+CM	0	23:47:43.658	Core 1	2026.08.26 08:35:00   CTrade::OrderSend: market buy 0.26 ETHUSD sl: 2451.01 tp: 2508.52 [unknown retcode 10044]
+CM	0	23:47:43.658	Core 1	2026.08.26 08:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+MQ	0	23:47:43.658	Core 1	2026.08.26 08:50:03   ORB [ETHUSD / 26021105] PASS session weekday
+LN	0	23:47:43.658	Core 1	2026.08.26 08:50:03   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HG	0	23:47:43.658	Core 1	2026.08.26 08:50:03   ORB [ETHUSD / 26021105] ORB|0|20260826 confirmed close crossing LONG
+OI	2	23:47:43.658	Core 1	2026.08.26 08:50:03   failed market buy 0.27 ETHUSD sl: 2451.01 tp: 2505.64 [Only position closing is allowed]
+PD	0	23:47:43.658	Core 1	2026.08.26 08:50:03   CTrade::OrderSend: market buy 0.27 ETHUSD sl: 2451.01 tp: 2505.64 [unknown retcode 10044]
+OF	0	23:47:43.658	Core 1	2026.08.26 08:50:03   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+EK	0	23:47:43.658	Core 1	2026.08.26 09:00:03   ORB [ETHUSD / 26021105] PASS session weekday
+DG	0	23:47:43.658	Core 1	2026.08.26 09:00:03   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HL	0	23:47:43.658	Core 1	2026.08.26 09:00:03   ORB [ETHUSD / 26021105] ORB|0|20260826 confirmed close crossing LONG
+MP	2	23:47:43.658	Core 1	2026.08.26 09:00:03   failed market buy 0.27 ETHUSD sl: 2451.01 tp: 2505.37 [Only position closing is allowed]
+FO	0	23:47:43.658	Core 1	2026.08.26 09:00:03   CTrade::OrderSend: market buy 0.27 ETHUSD sl: 2451.01 tp: 2505.37 [unknown retcode 10044]
+OO	0	23:47:43.658	Core 1	2026.08.26 09:00:03   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LR	0	23:47:43.658	Core 1	2026.08.26 10:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+ML	0	23:47:43.658	Core 1	2026.08.26 10:05:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+IR	0	23:47:43.658	Core 1	2026.08.26 10:05:01   ORB [ETHUSD / 26021105] ORB|0|20260826 confirmed close crossing LONG
+RK	2	23:47:43.658	Core 1	2026.08.26 10:05:01   failed market buy 0.26 ETHUSD sl: 2451.01 tp: 2506.99 [Only position closing is allowed]
+QF	0	23:47:43.658	Core 1	2026.08.26 10:05:01   CTrade::OrderSend: market buy 0.26 ETHUSD sl: 2451.01 tp: 2506.99 [unknown retcode 10044]
+RQ	0	23:47:43.658	Core 1	2026.08.26 10:05:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+HM	0	23:47:43.658	Core 1	2026.08.26 10:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+IJ	0	23:47:43.658	Core 1	2026.08.26 10:15:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+EK	0	23:47:43.658	Core 1	2026.08.26 10:15:00   ORB [ETHUSD / 26021105] ORB|0|20260826 confirmed close crossing LONG
+OR	2	23:47:43.658	Core 1	2026.08.26 10:15:00   failed market buy 0.27 ETHUSD sl: 2451.01 tp: 2506.42 [Only position closing is allowed]
+HH	0	23:47:43.658	Core 1	2026.08.26 10:15:00   CTrade::OrderSend: market buy 0.27 ETHUSD sl: 2451.01 tp: 2506.42 [unknown retcode 10044]
+NJ	0	23:47:43.658	Core 1	2026.08.26 10:15:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+DD	0	23:47:43.658	Core 1	2026.08.26 10:35:02   ORB [ETHUSD / 26021105] PASS session weekday
+ES	0	23:47:43.658	Core 1	2026.08.26 10:35:02   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+QP	0	23:47:43.658	Core 1	2026.08.26 10:35:02   ORB [ETHUSD / 26021105] ORB|0|20260826 confirmed close crossing LONG
+DL	2	23:47:43.658	Core 1	2026.08.26 10:35:02   failed market buy 0.27 ETHUSD sl: 2451.01 tp: 2505.40 [Only position closing is allowed]
+CS	0	23:47:43.658	Core 1	2026.08.26 10:35:02   CTrade::OrderSend: market buy 0.27 ETHUSD sl: 2451.01 tp: 2505.40 [unknown retcode 10044]
+JS	0	23:47:43.658	Core 1	2026.08.26 10:35:02   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LN	0	23:47:43.658	Core 1	2026.08.26 11:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+MH	0	23:47:43.658	Core 1	2026.08.26 11:10:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+QI	0	23:47:43.658	Core 1	2026.08.26 11:10:00   ORB [ETHUSD / 26021105] ORB|0|20260826 confirmed close crossing LONG
+DG	2	23:47:43.658	Core 1	2026.08.26 11:10:00   failed market buy 0.24 ETHUSD sl: 2451.01 tp: 2510.65 [Only position closing is allowed]
+KJ	0	23:47:43.658	Core 1	2026.08.26 11:10:00   CTrade::OrderSend: market buy 0.24 ETHUSD sl: 2451.01 tp: 2510.65 [unknown retcode 10044]
+JD	0	23:47:43.658	Core 1	2026.08.26 11:10:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OF	0	23:47:43.658	Core 1	2026.08.27 00:00:18   ORB [ETHUSD / 26021105] Broker day 20260827 equity baseline 993.00
+QF	0	23:47:43.658	Core 1	2026.08.27 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260827 range high=2490.58 low=2482.96 server [2026.08.27 08:00,2026.08.27 08:30)
+KK	0	23:47:43.658	Core 1	2026.08.27 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+ND	0	23:47:43.658	Core 1	2026.08.27 08:50:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+IM	0	23:47:43.658	Core 1	2026.08.27 08:50:00   ORB [ETHUSD / 26021105] ORB|0|20260827 confirmed close crossing LONG
+OS	2	23:47:43.658	Core 1	2026.08.27 08:50:00   failed market buy 0.31 ETHUSD sl: 2482.96 tp: 2531.44 [Only position closing is allowed]
+PN	0	23:47:43.658	Core 1	2026.08.27 08:50:00   CTrade::OrderSend: market buy 0.31 ETHUSD sl: 2482.96 tp: 2531.44 [unknown retcode 10044]
+QH	0	23:47:43.658	Core 1	2026.08.27 08:50:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+DE	0	23:47:43.658	Core 1	2026.08.27 09:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+EM	0	23:47:43.658	Core 1	2026.08.27 09:55:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JR	0	23:47:43.658	Core 1	2026.08.27 09:55:01   ORB [ETHUSD / 26021105] ORB|0|20260827 confirmed close crossing LONG
+OJ	2	23:47:43.658	Core 1	2026.08.27 09:55:01   failed market buy 0.38 ETHUSD sl: 2482.96 tp: 2521.81 [Only position closing is allowed]
+HQ	0	23:47:43.658	Core 1	2026.08.27 09:55:01   CTrade::OrderSend: market buy 0.38 ETHUSD sl: 2482.96 tp: 2521.81 [unknown retcode 10044]
+RQ	0	23:47:43.658	Core 1	2026.08.27 09:55:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LL	0	23:47:43.658	Core 1	2026.08.27 10:15:01   ORB [ETHUSD / 26021105] PASS session weekday
+MJ	0	23:47:43.658	Core 1	2026.08.27 10:15:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JH	0	23:47:43.658	Core 1	2026.08.27 10:15:01   ORB [ETHUSD / 26021105] ORB|0|20260827 confirmed close crossing LONG
+EE	2	23:47:43.658	Core 1	2026.08.27 10:15:01   failed market buy 0.33 ETHUSD sl: 2482.96 tp: 2529.40 [Only position closing is allowed]
+FH	0	23:47:43.658	Core 1	2026.08.27 10:15:01   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 2482.96 tp: 2529.40 [unknown retcode 10044]
+RK	0	23:47:43.658	Core 1	2026.08.27 10:15:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IG	0	23:47:43.658	Core 1	2026.08.27 10:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+HP	0	23:47:43.658	Core 1	2026.08.27 10:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+CQ	0	23:47:43.658	Core 1	2026.08.27 10:35:00   ORB [ETHUSD / 26021105] ORB|0|20260827 confirmed close crossing LONG
+PL	2	23:47:43.658	Core 1	2026.08.27 10:35:00   failed market buy 0.35 ETHUSD sl: 2482.96 tp: 2525.71 [Only position closing is allowed]
+GR	0	23:47:43.658	Core 1	2026.08.27 10:35:00   CTrade::OrderSend: market buy 0.35 ETHUSD sl: 2482.96 tp: 2525.71 [unknown retcode 10044]
+KL	0	23:47:43.658	Core 1	2026.08.27 10:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LQ	0	23:47:43.658	Core 1	2026.08.28 00:00:04   ORB [ETHUSD / 26021105] Broker day 20260828 equity baseline 993.00
+CN	0	23:47:43.658	Core 1	2026.08.28 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260828 range high=2489.56 low=2481.58 server [2026.08.28 08:00,2026.08.28 08:30)
+PS	0	23:47:43.658	Core 1	2026.08.28 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+QO	0	23:47:43.658	Core 1	2026.08.28 08:35:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OE	0	23:47:43.658	Core 1	2026.08.28 08:35:01   ORB [ETHUSD / 26021105] ORB|0|20260828 confirmed close crossing LONG
+KH	2	23:47:43.658	Core 1	2026.08.28 08:35:01   failed market buy 0.33 ETHUSD sl: 2481.58 tp: 2527.63 [Only position closing is allowed]
+LG	0	23:47:43.658	Core 1	2026.08.28 08:35:01   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 2481.58 tp: 2527.63 [unknown retcode 10044]
+NP	0	23:47:43.658	Core 1	2026.08.28 08:35:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+ME	0	23:47:43.658	Core 1	2026.08.29 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260829 equity baseline 993.00
+CI	0	23:47:43.658	Core 1	2026.08.29 08:30:10   ORB [ETHUSD / 26021105] ORB|0|20260829 range high=2441.74 low=2438.71 server [2026.08.29 08:00,2026.08.29 08:30)
+FR	0	23:47:43.658	Core 1	2026.08.29 08:35:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+NE	0	23:47:43.658	Core 1	2026.08.29 08:55:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+PK	0	23:47:43.658	Core 1	2026.08.30 00:00:15   ORB [ETHUSD / 26021105] Broker day 20260830 equity baseline 993.00
+OQ	0	23:47:43.658	Core 1	2026.08.30 08:30:29   ORB [ETHUSD / 26021105] ORB|0|20260830 M1 coverage 29/30 (history unavailable or missing minutes)
+NH	0	23:47:43.658	Core 1	2026.08.31 00:00:08   ORB [ETHUSD / 26021105] Broker day 20260831 equity baseline 993.00
+RD	0	23:47:43.658	Core 1	2026.08.31 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260831 range high=2441.17 low=2413.64 server [2026.08.31 08:00,2026.08.31 08:30)
+KI	0	23:47:43.658	Core 1	2026.08.31 09:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+RF	0	23:47:43.658	Core 1	2026.08.31 09:40:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LO	0	23:47:43.658	Core 1	2026.08.31 09:40:01   ORB [ETHUSD / 26021105] ORB|0|20260831 confirmed close crossing LONG
+EQ	2	23:47:43.658	Core 1	2026.08.31 09:40:01   failed market buy 0.15 ETHUSD sl: 2413.64 tp: 2514.86 [Only position closing is allowed]
+JL	0	23:47:43.658	Core 1	2026.08.31 09:40:01   CTrade::OrderSend: market buy 0.15 ETHUSD sl: 2413.64 tp: 2514.86 [unknown retcode 10044]
+IN	0	23:47:43.658	Core 1	2026.08.31 09:40:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+FP	0	23:47:43.658	Core 1	2026.08.31 10:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+OO	0	23:47:43.658	Core 1	2026.08.31 10:20:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+MD	0	23:47:43.658	Core 1	2026.08.31 10:20:00   ORB [ETHUSD / 26021105] ORB|0|20260831 confirmed close crossing LONG
+JH	2	23:47:43.658	Core 1	2026.08.31 10:20:00   failed market buy 0.15 ETHUSD sl: 2413.64 tp: 2511.50 [Only position closing is allowed]
+EG	0	23:47:43.658	Core 1	2026.08.31 10:20:00   CTrade::OrderSend: market buy 0.15 ETHUSD sl: 2413.64 tp: 2511.50 [unknown retcode 10044]
+HG	0	23:47:43.658	Core 1	2026.08.31 10:20:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KJ	0	23:47:43.658	Core 1	2026.08.31 10:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+RD	0	23:47:43.658	Core 1	2026.08.31 10:40:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LM	0	23:47:43.658	Core 1	2026.08.31 10:40:01   ORB [ETHUSD / 26021105] ORB|0|20260831 confirmed close crossing LONG
+GS	2	23:47:43.658	Core 1	2026.08.31 10:40:01   failed market buy 0.15 ETHUSD sl: 2413.64 tp: 2513.78 [Only position closing is allowed]
+DN	0	23:47:43.658	Core 1	2026.08.31 10:40:01   CTrade::OrderSend: market buy 0.15 ETHUSD sl: 2413.64 tp: 2513.78 [unknown retcode 10044]
+IH	0	23:47:43.658	Core 1	2026.08.31 10:40:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RE	0	23:47:43.658	Core 1	2026.08.31 11:45:06   ORB [ETHUSD / 26021105] PASS session weekday
+CR	0	23:47:43.658	Core 1	2026.08.31 11:45:06   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+IS	0	23:47:43.658	Core 1	2026.08.31 11:45:06   ORB [ETHUSD / 26021105] ORB|0|20260831 confirmed close crossing LONG
+LJ	2	23:47:43.658	Core 1	2026.08.31 11:45:06   failed market buy 0.14 ETHUSD sl: 2413.64 tp: 2515.64 [Only position closing is allowed]
+OQ	0	23:47:43.658	Core 1	2026.08.31 11:45:06   CTrade::OrderSend: market buy 0.14 ETHUSD sl: 2413.64 tp: 2515.64 [unknown retcode 10044]
+LR	0	23:47:43.658	Core 1	2026.08.31 11:45:06   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+QS	0	23:47:43.658	Core 1	2026.09.01 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260901 equity baseline 993.00
+KL	0	23:47:43.658	Core 1	2026.09.01 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260901 range high=2476.50 low=2468.60 server [2026.09.01 08:00,2026.09.01 08:30)
+DQ	0	23:47:43.658	Core 1	2026.09.01 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+II	0	23:47:43.658	Core 1	2026.09.01 08:35:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+EF	0	23:47:43.658	Core 1	2026.09.01 08:35:01   ORB [ETHUSD / 26021105] ORB|0|20260901 confirmed close crossing LONG
+QF	2	23:47:43.658	Core 1	2026.09.01 08:35:01   failed market buy 0.35 ETHUSD sl: 2468.60 tp: 2511.26 [Only position closing is allowed]
+NE	0	23:47:43.658	Core 1	2026.09.01 08:35:01   CTrade::OrderSend: market buy 0.35 ETHUSD sl: 2468.60 tp: 2511.26 [unknown retcode 10044]
+RE	0	23:47:43.658	Core 1	2026.09.01 08:35:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+DH	0	23:47:43.658	Core 1	2026.09.01 09:40:06   ORB [ETHUSD / 26021105] PASS session weekday
+QG	0	23:47:43.658	Core 1	2026.09.01 09:40:06   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+ML	0	23:47:43.658	Core 1	2026.09.01 09:40:06   ORB [ETHUSD / 26021105] ORB|0|20260901 confirmed close crossing LONG
+MQ	2	23:47:43.658	Core 1	2026.09.01 09:40:06   failed market buy 0.38 ETHUSD sl: 2468.60 tp: 2508.05 [Only position closing is allowed]
+RL	0	23:47:43.658	Core 1	2026.09.01 09:40:06   CTrade::OrderSend: market buy 0.38 ETHUSD sl: 2468.60 tp: 2508.05 [unknown retcode 10044]
+JO	0	23:47:43.658	Core 1	2026.09.01 09:40:06   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+ES	0	23:47:43.658	Core 1	2026.09.01 10:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+PQ	0	23:47:43.658	Core 1	2026.09.01 10:40:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+HJ	0	23:47:43.658	Core 1	2026.09.01 11:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+QH	0	23:47:43.658	Core 1	2026.09.01 11:10:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+JJ	0	23:47:43.658	Core 1	2026.09.02 00:00:00   ORB [ETHUSD / 26021105] Broker day 20260902 equity baseline 993.00
+GR	0	23:47:43.658	Core 1	2026.09.02 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260902 range high=2422.37 low=2409.01 server [2026.09.02 08:00,2026.09.02 08:30)
+OG	0	23:47:43.658	Core 1	2026.09.02 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+NM	0	23:47:43.658	Core 1	2026.09.02 08:50:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+IN	0	23:47:43.658	Core 1	2026.09.02 10:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+PD	0	23:47:43.658	Core 1	2026.09.02 10:15:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+HI	0	23:47:43.658	Core 1	2026.09.02 10:40:05   ORB [ETHUSD / 26021105] PASS session weekday
+MK	0	23:47:43.658	Core 1	2026.09.02 10:40:05   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+CP	0	23:47:43.658	Core 1	2026.09.02 11:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+FO	0	23:47:43.658	Core 1	2026.09.02 11:35:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+KI	0	23:47:43.658	Core 1	2026.09.02 11:35:01   ORB [ETHUSD / 26021105] ORB|0|20260902 confirmed close crossing SHORT
+KG	2	23:47:43.658	Core 1	2026.09.02 11:35:01   failed market sell 0.33 ETHUSD sl: 2422.37 tp: 2376.62 [Only position closing is allowed]
+NH	0	23:47:43.658	Core 1	2026.09.02 11:35:01   CTrade::OrderSend: market sell 0.33 ETHUSD sl: 2422.37 tp: 2376.62 [unknown retcode 10044]
+CG	0	23:47:43.658	Core 1	2026.09.02 11:35:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+ME	0	23:47:43.658	Core 1	2026.09.03 00:00:18   ORB [ETHUSD / 26021105] Broker day 20260903 equity baseline 993.00
+HI	0	23:47:43.658	Core 1	2026.09.03 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260903 range high=2410.61 low=2380.00 server [2026.09.03 08:00,2026.09.03 08:30)
+CL	0	23:47:43.658	Core 1	2026.09.03 10:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+RF	0	23:47:43.658	Core 1	2026.09.03 10:05:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+QH	0	23:47:43.658	Core 1	2026.09.04 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260904 equity baseline 993.00
+JD	0	23:47:43.658	Core 1	2026.09.04 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260904 range high=2516.02 low=2505.94 server [2026.09.04 08:00,2026.09.04 08:30)
+DH	0	23:47:43.658	Core 1	2026.09.04 08:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+MK	0	23:47:43.658	Core 1	2026.09.04 08:55:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+PP	0	23:47:43.658	Core 1	2026.09.04 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+MR	0	23:47:43.658	Core 1	2026.09.04 09:30:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+CK	0	23:47:43.658	Core 1	2026.09.04 09:50:09   ORB [ETHUSD / 26021105] PASS session weekday
+NI	0	23:47:43.658	Core 1	2026.09.04 09:50:09   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+JR	0	23:47:43.658	Core 1	2026.09.04 10:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+KP	0	23:47:43.658	Core 1	2026.09.04 10:40:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+DM	0	23:47:43.658	Core 1	2026.09.04 10:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+MG	0	23:47:43.658	Core 1	2026.09.04 10:55:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+OD	0	23:47:43.658	Core 1	2026.09.04 11:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+FS	0	23:47:43.658	Core 1	2026.09.04 11:30:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+EP	0	23:47:43.658	Core 1	2026.09.04 11:30:00   ORB [ETHUSD / 26021105] ORB|0|20260904 confirmed close crossing LONG
+DM	2	23:47:43.658	Core 1	2026.09.04 11:30:00   failed market buy 0.33 ETHUSD sl: 2505.94 tp: 2552.17 [Only position closing is allowed]
+GP	0	23:47:43.658	Core 1	2026.09.04 11:30:00   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 2505.94 tp: 2552.17 [unknown retcode 10044]
+MS	0	23:47:43.658	Core 1	2026.09.04 11:30:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OP	0	23:47:43.658	Core 1	2026.09.05 00:00:16   ORB [ETHUSD / 26021105] Broker day 20260905 equity baseline 993.00
+PM	0	23:47:43.658	Core 1	2026.09.05 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260905 range high=2450.78 low=2444.32 server [2026.09.05 08:00,2026.09.05 08:30)
+LM	0	23:47:43.658	Core 1	2026.09.05 09:05:07   ORB [ETHUSD / 26021105] BLOCK session weekday
+EP	0	23:47:43.658	Core 1	2026.09.05 09:15:10   ORB [ETHUSD / 26021105] BLOCK session weekday
+RF	0	23:47:43.658	Core 1	2026.09.06 00:00:04   ORB [ETHUSD / 26021105] Broker day 20260906 equity baseline 993.00
+EG	0	23:47:43.658	Core 1	2026.09.06 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260906 range high=2506.45 low=2500.55 server [2026.09.06 08:00,2026.09.06 08:30)
+RG	0	23:47:43.658	Core 1	2026.09.06 08:35:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+CJ	0	23:47:43.658	Core 1	2026.09.06 09:40:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+FN	0	23:47:43.658	Core 1	2026.09.06 09:55:03   ORB [ETHUSD / 26021105] BLOCK session weekday
+CR	0	23:47:43.658	Core 1	2026.09.06 10:15:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+CD	0	23:47:43.658	Core 1	2026.09.07 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260907 equity baseline 993.00
+OH	0	23:47:43.658	Core 1	2026.09.07 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260907 range high=2513.66 low=2496.84 server [2026.09.07 08:00,2026.09.07 08:30)
+HM	0	23:47:43.658	Core 1	2026.09.07 10:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+MG	0	23:47:43.658	Core 1	2026.09.07 10:05:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+GD	0	23:47:43.658	Core 1	2026.09.07 10:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+RN	0	23:47:43.658	Core 1	2026.09.07 10:25:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+CP	0	23:47:43.658	Core 1	2026.09.08 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260908 equity baseline 993.00
+CL	0	23:47:43.658	Core 1	2026.09.08 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260908 range high=2484.27 low=2475.47 server [2026.09.08 08:00,2026.09.08 08:30)
+EQ	0	23:47:43.658	Core 1	2026.09.08 08:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+HS	0	23:47:43.658	Core 1	2026.09.08 08:45:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+DH	0	23:47:43.658	Core 1	2026.09.08 08:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+MJ	0	23:47:43.658	Core 1	2026.09.08 08:55:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+NS	0	23:47:43.658	Core 1	2026.09.08 10:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+GQ	0	23:47:43.658	Core 1	2026.09.08 10:50:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+LJ	0	23:47:43.658	Core 1	2026.09.08 11:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+EH	0	23:47:43.658	Core 1	2026.09.08 11:05:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+CJ	0	23:47:43.658	Core 1	2026.09.09 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260909 equity baseline 993.00
+ER	0	23:47:43.658	Core 1	2026.09.09 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260909 range high=2511.12 low=2502.29 server [2026.09.09 08:00,2026.09.09 08:30)
+JG	0	23:47:43.658	Core 1	2026.09.09 08:35:03   ORB [ETHUSD / 26021105] PASS session weekday
+CM	0	23:47:43.658	Core 1	2026.09.09 08:35:03   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+EN	0	23:47:43.658	Core 1	2026.09.09 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+LD	0	23:47:43.658	Core 1	2026.09.09 09:30:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+QI	0	23:47:43.658	Core 1	2026.09.09 10:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+LF	0	23:47:43.658	Core 1	2026.09.09 10:10:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HO	0	23:47:43.658	Core 1	2026.09.09 10:10:00   ORB [ETHUSD / 26021105] ORB|0|20260909 confirmed close crossing LONG
+KQ	2	23:47:43.658	Core 1	2026.09.09 10:10:00   failed market buy 0.29 ETHUSD sl: 2502.29 tp: 2551.40 [Only position closing is allowed]
+PL	0	23:47:43.658	Core 1	2026.09.09 10:10:00   CTrade::OrderSend: market buy 0.29 ETHUSD sl: 2502.29 tp: 2551.40 [unknown retcode 10044]
+CN	0	23:47:43.658	Core 1	2026.09.09 10:10:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RP	0	23:47:43.658	Core 1	2026.09.09 11:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+CO	0	23:47:43.658	Core 1	2026.09.09 11:05:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OD	0	23:47:43.658	Core 1	2026.09.09 11:05:00   ORB [ETHUSD / 26021105] ORB|0|20260909 confirmed close crossing LONG
+PH	2	23:47:43.658	Core 1	2026.09.09 11:05:00   failed market buy 0.26 ETHUSD sl: 2502.29 tp: 2558.60 [Only position closing is allowed]
+KG	0	23:47:43.658	Core 1	2026.09.09 11:05:00   CTrade::OrderSend: market buy 0.26 ETHUSD sl: 2502.29 tp: 2558.60 [unknown retcode 10044]
+LG	0	23:47:43.658	Core 1	2026.09.09 11:05:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+HE	0	23:47:43.658	Core 1	2026.09.10 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260910 equity baseline 993.00
+LI	0	23:47:43.658	Core 1	2026.09.10 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260910 range high=2482.03 low=2473.90 server [2026.09.10 08:00,2026.09.10 08:30)
+RL	0	23:47:43.658	Core 1	2026.09.10 08:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+KK	0	23:47:43.658	Core 1	2026.09.10 08:55:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OH	0	23:47:43.658	Core 1	2026.09.10 08:55:01   ORB [ETHUSD / 26021105] ORB|0|20260910 confirmed close crossing LONG
+CD	2	23:47:43.658	Core 1	2026.09.10 08:55:01   failed market buy 0.35 ETHUSD sl: 2473.90 tp: 2517.43 [Only position closing is allowed]
+HK	0	23:47:43.658	Core 1	2026.09.10 08:55:01   CTrade::OrderSend: market buy 0.35 ETHUSD sl: 2473.90 tp: 2517.43 [unknown retcode 10044]
+DK	0	23:47:43.658	Core 1	2026.09.10 08:55:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OG	0	23:47:43.658	Core 1	2026.09.10 09:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+NM	0	23:47:43.658	Core 1	2026.09.10 09:25:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+GN	0	23:47:43.658	Core 1	2026.09.10 10:25:02   ORB [ETHUSD / 26021105] PASS session weekday
+JI	0	23:47:43.658	Core 1	2026.09.10 10:25:02   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JK	0	23:47:43.658	Core 1	2026.09.10 10:25:02   ORB [ETHUSD / 26021105] ORB|0|20260910 confirmed close crossing SHORT
+QI	2	23:47:43.658	Core 1	2026.09.10 10:25:02   failed market sell 0.38 ETHUSD sl: 2482.03 tp: 2441.65 [Only position closing is allowed]
+HJ	0	23:47:43.658	Core 1	2026.09.10 10:25:02   CTrade::OrderSend: market sell 0.38 ETHUSD sl: 2482.03 tp: 2441.65 [unknown retcode 10044]
+GE	0	23:47:43.658	Core 1	2026.09.10 10:25:02   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OH	0	23:47:43.658	Core 1	2026.09.10 11:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+FG	0	23:47:43.658	Core 1	2026.09.10 11:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+RQ	0	23:47:43.658	Core 1	2026.09.10 11:35:00   ORB [ETHUSD / 26021105] ORB|0|20260910 confirmed close crossing SHORT
+JN	2	23:47:43.658	Core 1	2026.09.10 11:35:00   failed market sell 0.49 ETHUSD sl: 2482.03 tp: 2452.60 [Only position closing is allowed]
+OP	0	23:47:43.658	Core 1	2026.09.10 11:35:00   CTrade::OrderSend: market sell 0.49 ETHUSD sl: 2482.03 tp: 2452.60 [unknown retcode 10044]
+CO	0	23:47:43.658	Core 1	2026.09.10 11:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+GM	0	23:47:43.658	Core 1	2026.09.11 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260911 equity baseline 993.00
+MQ	0	23:47:43.658	Core 1	2026.09.11 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260911 range high=2461.91 low=2457.27 server [2026.09.11 08:00,2026.09.11 08:30)
+LD	0	23:47:43.658	Core 1	2026.09.11 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+EN	0	23:47:43.658	Core 1	2026.09.11 08:40:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+QP	0	23:47:43.658	Core 1	2026.09.12 00:00:09   ORB [ETHUSD / 26021105] Broker day 20260912 equity baseline 993.00
+ML	0	23:47:43.658	Core 1	2026.09.12 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260912 range high=2512.66 low=2508.90 server [2026.09.12 08:00,2026.09.12 08:30)
+HL	0	23:47:43.658	Core 1	2026.09.12 09:35:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+RR	0	23:47:43.658	Core 1	2026.09.13 00:00:04   ORB [ETHUSD / 26021105] Broker day 20260913 equity baseline 993.00
+DI	0	23:47:43.658	Core 1	2026.09.13 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260913 M1 coverage 26/30 (history unavailable or missing minutes)
+GS	0	23:47:43.658	Core 1	2026.09.14 00:00:10   ORB [ETHUSD / 26021105] Broker day 20260914 equity baseline 993.00
+QK	0	23:47:43.658	Core 1	2026.09.14 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260914 range high=2514.61 low=2510.12 server [2026.09.14 08:00,2026.09.14 08:30)
+KN	0	23:47:43.658	Core 1	2026.09.14 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+NI	0	23:47:43.658	Core 1	2026.09.14 08:40:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JF	0	23:47:43.658	Core 1	2026.09.14 08:40:00   ORB [ETHUSD / 26021105] ORB|0|20260914 confirmed close crossing LONG
+LF	2	23:47:43.658	Core 1	2026.09.14 08:40:00   failed market buy 0.49 ETHUSD sl: 2510.12 tp: 2538.41 [Only position closing is allowed]
+KE	0	23:47:43.658	Core 1	2026.09.14 08:40:00   CTrade::OrderSend: market buy 0.49 ETHUSD sl: 2510.12 tp: 2538.41 [unknown retcode 10044]
+QE	0	23:47:43.658	Core 1	2026.09.14 08:40:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+DH	0	23:47:43.658	Core 1	2026.09.14 09:00:00   ORB [ETHUSD / 26021105] PASS session weekday
+EF	0	23:47:43.658	Core 1	2026.09.14 09:00:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+IO	0	23:47:43.658	Core 1	2026.09.14 09:00:00   ORB [ETHUSD / 26021105] ORB|0|20260914 confirmed close crossing LONG
+NQ	2	23:47:43.658	Core 1	2026.09.14 09:00:00   failed market buy 0.45 ETHUSD sl: 2510.12 tp: 2541.62 [Only position closing is allowed]
+EL	0	23:47:43.658	Core 1	2026.09.14 09:00:00   CTrade::OrderSend: market buy 0.45 ETHUSD sl: 2510.12 tp: 2541.62 [unknown retcode 10044]
+RN	0	23:47:43.658	Core 1	2026.09.14 09:00:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+GS	0	23:47:43.658	Core 1	2026.09.14 09:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+JO	0	23:47:43.658	Core 1	2026.09.14 09:45:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NE	0	23:47:43.658	Core 1	2026.09.14 09:45:00   ORB [ETHUSD / 26021105] ORB|0|20260914 confirmed close crossing LONG
+JH	2	23:47:43.658	Core 1	2026.09.14 09:45:00   failed market buy 0.33 ETHUSD sl: 2510.12 tp: 2554.88 [Only position closing is allowed]
+IG	0	23:47:43.658	Core 1	2026.09.14 09:45:00   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 2510.12 tp: 2554.88 [unknown retcode 10044]
+EP	0	23:47:43.658	Core 1	2026.09.14 09:45:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+HJ	0	23:47:43.658	Core 1	2026.09.14 10:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+IE	0	23:47:43.658	Core 1	2026.09.14 10:05:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+EJ	0	23:47:43.658	Core 1	2026.09.14 10:05:01   ORB [ETHUSD / 26021105] ORB|0|20260914 confirmed close crossing LONG
+KS	2	23:47:43.658	Core 1	2026.09.14 10:05:01   failed market buy 0.41 ETHUSD sl: 2510.12 tp: 2546.00 [Only position closing is allowed]
+DI	0	23:47:43.658	Core 1	2026.09.14 10:05:01   CTrade::OrderSend: market buy 0.41 ETHUSD sl: 2510.12 tp: 2546.00 [unknown retcode 10044]
+NI	0	23:47:43.658	Core 1	2026.09.14 10:05:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+NJ	0	23:47:43.658	Core 1	2026.09.15 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260915 equity baseline 993.00
+RS	0	23:47:43.658	Core 1	2026.09.15 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260915 range high=2493.55 low=2477.89 server [2026.09.15 08:00,2026.09.15 08:30)
+GF	0	23:47:43.658	Core 1	2026.09.15 08:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+RM	0	23:47:43.658	Core 1	2026.09.15 08:55:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+OQ	0	23:47:43.658	Core 1	2026.09.15 10:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+NI	0	23:47:43.658	Core 1	2026.09.15 10:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+EK	0	23:47:43.658	Core 1	2026.09.15 10:35:00   ORB [ETHUSD / 26021105] ORB|0|20260915 confirmed close crossing SHORT
+DI	2	23:47:43.658	Core 1	2026.09.15 10:35:00   failed market sell 0.29 ETHUSD sl: 2493.55 tp: 2444.02 [Only position closing is allowed]
+EJ	0	23:47:43.658	Core 1	2026.09.15 10:35:00   CTrade::OrderSend: market sell 0.29 ETHUSD sl: 2493.55 tp: 2444.02 [unknown retcode 10044]
+KF	0	23:47:43.658	Core 1	2026.09.15 10:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KG	0	23:47:43.658	Core 1	2026.09.16 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260916 equity baseline 993.00
+IH	0	23:47:43.658	Core 1	2026.09.16 08:30:03   ORB [ETHUSD / 26021105] ORB|0|20260916 range high=2404.12 low=2393.18 server [2026.09.16 08:00,2026.09.16 08:30)
+FM	0	23:47:43.658	Core 1	2026.09.16 08:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+KH	0	23:47:43.658	Core 1	2026.09.16 08:40:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+DD	0	23:47:43.658	Core 1	2026.09.16 09:00:00   ORB [ETHUSD / 26021105] PASS session weekday
+QO	0	23:47:43.658	Core 1	2026.09.16 09:00:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+DO	0	23:47:43.658	Core 1	2026.09.16 09:10:03   ORB [ETHUSD / 26021105] PASS session weekday
+MF	0	23:47:43.658	Core 1	2026.09.16 09:10:03   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+HG	0	23:47:43.658	Core 1	2026.09.16 10:00:00   ORB [ETHUSD / 26021105] PASS session weekday
+EM	0	23:47:43.658	Core 1	2026.09.16 10:00:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+FN	0	23:47:43.658	Core 1	2026.09.16 11:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+CI	0	23:47:43.658	Core 1	2026.09.16 11:05:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+IK	0	23:47:43.658	Core 1	2026.09.16 11:05:00   ORB [ETHUSD / 26021105] ORB|0|20260916 confirmed close crossing SHORT
+KI	2	23:47:43.658	Core 1	2026.09.16 11:05:00   failed market sell 0.35 ETHUSD sl: 2404.12 tp: 2363.17 [Only position closing is allowed]
+FJ	0	23:47:43.658	Core 1	2026.09.16 11:05:00   CTrade::OrderSend: market sell 0.35 ETHUSD sl: 2404.12 tp: 2363.17 [unknown retcode 10044]
+FE	0	23:47:43.658	Core 1	2026.09.16 11:05:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+EG	0	23:47:43.658	Core 1	2026.09.17 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260917 equity baseline 993.00
+FG	0	23:47:43.658	Core 1	2026.09.17 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260917 range high=2445.18 low=2438.08 server [2026.09.17 08:00,2026.09.17 08:30)
+OJ	0	23:47:43.658	Core 1	2026.09.17 09:00:00   ORB [ETHUSD / 26021105] PASS session weekday
+FE	0	23:47:43.658	Core 1	2026.09.17 09:00:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+KG	0	23:47:43.658	Core 1	2026.09.17 09:00:00   ORB [ETHUSD / 26021105] ORB|0|20260917 confirmed close crossing SHORT
+JM	2	23:47:43.658	Core 1	2026.09.17 09:00:00   failed market sell 0.62 ETHUSD sl: 2445.18 tp: 2419.98 [Only position closing is allowed]
+OF	0	23:47:43.658	Core 1	2026.09.17 09:00:00   CTrade::OrderSend: market sell 0.62 ETHUSD sl: 2445.18 tp: 2419.98 [unknown retcode 10044]
+CJ	0	23:47:43.658	Core 1	2026.09.17 09:00:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+PD	0	23:47:43.658	Core 1	2026.09.17 09:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+QS	0	23:47:43.658	Core 1	2026.09.17 09:25:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+DM	0	23:47:43.658	Core 1	2026.09.17 09:25:00   ORB [ETHUSD / 26021105] ORB|0|20260917 confirmed close crossing SHORT
+KS	2	23:47:43.658	Core 1	2026.09.17 09:25:00   failed market sell 0.55 ETHUSD sl: 2445.18 tp: 2416.62 [Only position closing is allowed]
+NL	0	23:47:43.658	Core 1	2026.09.17 09:25:00   CTrade::OrderSend: market sell 0.55 ETHUSD sl: 2445.18 tp: 2416.62 [unknown retcode 10044]
+PS	0	23:47:43.658	Core 1	2026.09.17 09:25:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LN	0	23:47:43.658	Core 1	2026.09.17 10:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+IE	0	23:47:43.658	Core 1	2026.09.17 10:10:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+RI	0	23:47:43.658	Core 1	2026.09.17 11:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+GL	0	23:47:43.658	Core 1	2026.09.17 11:05:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+EQ	0	23:47:43.658	Core 1	2026.09.17 11:40:03   ORB [ETHUSD / 26021105] PASS session weekday
+HS	0	23:47:43.658	Core 1	2026.09.17 11:40:03   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+JH	0	23:47:43.658	Core 1	2026.09.17 11:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+OJ	0	23:47:43.658	Core 1	2026.09.17 11:55:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+NL	0	23:47:43.658	Core 1	2026.09.18 00:00:11   ORB [ETHUSD / 26021105] Broker day 20260918 equity baseline 993.00
+IQ	0	23:47:43.658	Core 1	2026.09.18 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260918 range high=2491.84 low=2476.07 server [2026.09.18 08:00,2026.09.18 08:30)
+CD	0	23:47:43.658	Core 1	2026.09.18 10:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+JR	0	23:47:43.658	Core 1	2026.09.18 10:25:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NS	0	23:47:43.658	Core 1	2026.09.18 10:25:00   ORB [ETHUSD / 26021105] ORB|0|20260918 confirmed close crossing LONG
+CN	2	23:47:43.658	Core 1	2026.09.18 10:25:00   failed market buy 0.2 ETHUSD sl: 2476.07 tp: 2548.94 [Only position closing is allowed]
+JP	0	23:47:43.658	Core 1	2026.09.18 10:25:00   CTrade::OrderSend: market buy 0.20 ETHUSD sl: 2476.07 tp: 2548.94 [unknown retcode 10044]
+OR	0	23:47:43.658	Core 1	2026.09.18 10:25:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IO	0	23:47:43.658	Core 1	2026.09.18 11:05:03   ORB [ETHUSD / 26021105] PASS session weekday
+HK	0	23:47:43.658	Core 1	2026.09.18 11:05:03   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HI	0	23:47:43.658	Core 1	2026.09.18 11:05:03   ORB [ETHUSD / 26021105] ORB|0|20260918 confirmed close crossing LONG
+DD	2	23:47:43.658	Core 1	2026.09.18 11:05:03   failed market buy 0.21 ETHUSD sl: 2476.07 tp: 2543.51 [Only position closing is allowed]
+CK	0	23:47:43.658	Core 1	2026.09.18 11:05:03   CTrade::OrderSend: market buy 0.21 ETHUSD sl: 2476.07 tp: 2543.51 [unknown retcode 10044]
+CD	0	23:47:43.658	Core 1	2026.09.18 11:05:03   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+MF	0	23:47:43.658	Core 1	2026.09.18 11:25:10   ORB [ETHUSD / 26021105] PASS session weekday
+LQ	0	23:47:43.658	Core 1	2026.09.18 11:25:10   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+DN	0	23:47:43.658	Core 1	2026.09.18 11:25:10   ORB [ETHUSD / 26021105] ORB|0|20260918 confirmed close crossing LONG
+LO	2	23:47:43.658	Core 1	2026.09.18 11:25:10   failed market buy 0.15 ETHUSD sl: 2476.07 tp: 2574.29 [Only position closing is allowed]
+CM	0	23:47:43.658	Core 1	2026.09.18 11:25:10   CTrade::OrderSend: market buy 0.15 ETHUSD sl: 2476.07 tp: 2574.29 [unknown retcode 10044]
+GM	0	23:47:43.658	Core 1	2026.09.18 11:25:10   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+MN	0	23:47:43.658	Core 1	2026.09.19 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260919 equity baseline 993.00
+JO	0	23:47:43.658	Core 1	2026.09.19 08:30:03   ORB [ETHUSD / 26021105] ORB|0|20260919 range high=2631.93 low=2619.46 server [2026.09.19 08:00,2026.09.19 08:30)
+HO	0	23:47:43.658	Core 1	2026.09.19 08:40:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+QS	0	23:47:43.658	Core 1	2026.09.19 10:20:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+HF	0	23:47:43.658	Core 1	2026.09.19 11:15:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+QH	0	23:47:43.658	Core 1	2026.09.20 00:00:16   ORB [ETHUSD / 26021105] Broker day 20260920 equity baseline 993.00
+CD	0	23:47:43.658	Core 1	2026.09.20 08:30:05   ORB [ETHUSD / 26021105] ORB|0|20260920 range high=2585.03 low=2573.72 server [2026.09.20 08:00,2026.09.20 08:30)
+PE	0	23:47:43.658	Core 1	2026.09.20 09:55:03   ORB [ETHUSD / 26021105] BLOCK session weekday
+RH	0	23:47:43.658	Core 1	2026.09.20 10:05:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+QL	0	23:47:43.658	Core 1	2026.09.20 10:20:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+EP	0	23:47:43.658	Core 1	2026.09.20 11:45:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+EF	0	23:47:43.658	Core 1	2026.09.21 00:00:21   ORB [ETHUSD / 26021105] Broker day 20260921 equity baseline 993.00
+KF	0	23:47:43.658	Core 1	2026.09.21 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260921 range high=2672.77 low=2658.46 server [2026.09.21 08:00,2026.09.21 08:30)
+KK	0	23:47:43.658	Core 1	2026.09.21 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+ND	0	23:47:43.658	Core 1	2026.09.21 08:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LM	0	23:47:43.658	Core 1	2026.09.21 08:35:00   ORB [ETHUSD / 26021105] ORB|0|20260921 confirmed close crossing LONG
+QP	2	23:47:43.658	Core 1	2026.09.21 08:35:00   failed market buy 0.22 ETHUSD sl: 2658.46 tp: 2722.99 [Only position closing is allowed]
+JN	0	23:47:43.658	Core 1	2026.09.21 08:35:00   CTrade::OrderSend: market buy 0.22 ETHUSD sl: 2658.46 tp: 2722.99 [unknown retcode 10044]
+IH	0	23:47:43.658	Core 1	2026.09.21 08:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+NR	0	23:47:43.658	Core 1	2026.09.21 09:20:02   ORB [ETHUSD / 26021105] PASS session weekday
+KM	0	23:47:43.658	Core 1	2026.09.21 09:20:02   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+ER	0	23:47:43.658	Core 1	2026.09.21 09:20:02   ORB [ETHUSD / 26021105] ORB|0|20260921 confirmed close crossing LONG
+FJ	2	23:47:43.658	Core 1	2026.09.21 09:20:02   failed market buy 0.23 ETHUSD sl: 2658.46 tp: 2719.78 [Only position closing is allowed]
+EQ	0	23:47:43.658	Core 1	2026.09.21 09:20:02   CTrade::OrderSend: market buy 0.23 ETHUSD sl: 2658.46 tp: 2719.78 [unknown retcode 10044]
+PQ	0	23:47:43.658	Core 1	2026.09.21 09:20:02   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IL	0	23:47:43.658	Core 1	2026.09.21 09:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+PG	0	23:47:43.658	Core 1	2026.09.21 09:45:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+ED	0	23:47:43.658	Core 1	2026.09.21 10:25:04   ORB [ETHUSD / 26021105] PASS session weekday
+HN	0	23:47:43.658	Core 1	2026.09.21 10:25:04   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+HO	0	23:47:43.658	Core 1	2026.09.21 10:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+QE	0	23:47:43.658	Core 1	2026.09.21 10:35:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+FF	0	23:47:43.658	Core 1	2026.09.21 11:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+GQ	0	23:47:43.658	Core 1	2026.09.21 11:25:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+EN	0	23:47:43.658	Core 1	2026.09.21 11:25:00   ORB [ETHUSD / 26021105] ORB|0|20260921 confirmed close crossing LONG
+KN	2	23:47:43.658	Core 1	2026.09.21 11:25:00   failed market buy 0.21 ETHUSD sl: 2658.46 tp: 2725.63 [Only position closing is allowed]
+PM	0	23:47:43.658	Core 1	2026.09.21 11:25:00   CTrade::OrderSend: market buy 0.21 ETHUSD sl: 2658.46 tp: 2725.63 [unknown retcode 10044]
+PM	0	23:47:43.658	Core 1	2026.09.21 11:25:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LN	0	23:47:43.658	Core 1	2026.09.22 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260922 equity baseline 993.00
+OO	0	23:47:43.658	Core 1	2026.09.22 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260922 range high=2731.77 low=2715.93 server [2026.09.22 08:00,2026.09.22 08:30)
+FR	0	23:47:43.658	Core 1	2026.09.22 08:45:01   ORB [ETHUSD / 26021105] PASS session weekday
+OM	0	23:47:43.658	Core 1	2026.09.22 08:45:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LR	0	23:47:43.658	Core 1	2026.09.22 08:45:01   ORB [ETHUSD / 26021105] ORB|0|20260922 confirmed close crossing LONG
+CK	2	23:47:43.658	Core 1	2026.09.22 08:45:01   failed market buy 0.22 ETHUSD sl: 2715.93 tp: 2782.56 [Only position closing is allowed]
+HF	0	23:47:43.658	Core 1	2026.09.22 08:45:01   CTrade::OrderSend: market buy 0.22 ETHUSD sl: 2715.93 tp: 2782.56 [unknown retcode 10044]
+HQ	0	23:47:43.658	Core 1	2026.09.22 08:45:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KM	0	23:47:43.658	Core 1	2026.09.22 09:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+RJ	0	23:47:43.658	Core 1	2026.09.22 09:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+MK	0	23:47:43.658	Core 1	2026.09.22 09:35:00   ORB [ETHUSD / 26021105] ORB|0|20260922 confirmed close crossing LONG
+OE	2	23:47:43.658	Core 1	2026.09.22 09:35:00   failed market buy 0.23 ETHUSD sl: 2715.93 tp: 2778.66 [Only position closing is allowed]
+LH	0	23:47:43.658	Core 1	2026.09.22 09:35:00   CTrade::OrderSend: market buy 0.23 ETHUSD sl: 2715.93 tp: 2778.66 [unknown retcode 10044]
+IJ	0	23:47:43.658	Core 1	2026.09.22 09:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+DD	0	23:47:43.658	Core 1	2026.09.22 10:10:02   ORB [ETHUSD / 26021105] PASS session weekday
+QS	0	23:47:43.658	Core 1	2026.09.22 10:10:02   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NP	0	23:47:43.658	Core 1	2026.09.22 10:10:02   ORB [ETHUSD / 26021105] ORB|0|20260922 confirmed close crossing LONG
+EL	2	23:47:43.658	Core 1	2026.09.22 10:10:02   failed market buy 0.22 ETHUSD sl: 2715.93 tp: 2780.76 [Only position closing is allowed]
+JS	0	23:47:43.658	Core 1	2026.09.22 10:10:02   CTrade::OrderSend: market buy 0.22 ETHUSD sl: 2715.93 tp: 2780.76 [unknown retcode 10044]
+JS	0	23:47:43.658	Core 1	2026.09.22 10:10:02   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+QN	0	23:47:43.658	Core 1	2026.09.22 11:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+LH	0	23:47:43.658	Core 1	2026.09.22 11:10:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OI	0	23:47:43.658	Core 1	2026.09.22 11:10:00   ORB [ETHUSD / 26021105] ORB|0|20260922 confirmed close crossing LONG
+HG	2	23:47:43.658	Core 1	2026.09.22 11:10:00   failed market buy 0.23 ETHUSD sl: 2715.93 tp: 2779.68 [Only position closing is allowed]
+CJ	0	23:47:43.658	Core 1	2026.09.22 11:10:00   CTrade::OrderSend: market buy 0.23 ETHUSD sl: 2715.93 tp: 2779.68 [unknown retcode 10044]
+CD	0	23:47:43.658	Core 1	2026.09.22 11:10:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RI	0	23:47:43.658	Core 1	2026.09.22 11:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+CF	0	23:47:43.658	Core 1	2026.09.22 11:40:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HO	0	23:47:43.658	Core 1	2026.09.22 11:40:00   ORB [ETHUSD / 26021105] ORB|0|20260922 confirmed close crossing LONG
+LN	2	23:47:43.658	Core 1	2026.09.22 11:40:00   failed market buy 0.18 ETHUSD sl: 2715.93 tp: 2798.04 [Only position closing is allowed]
+OM	0	23:47:43.658	Core 1	2026.09.22 11:40:00   CTrade::OrderSend: market buy 0.18 ETHUSD sl: 2715.93 tp: 2798.04 [unknown retcode 10044]
+LN	0	23:47:43.658	Core 1	2026.09.22 11:40:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OO	0	23:47:43.658	Core 1	2026.09.23 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260923 equity baseline 993.00
+CP	0	23:47:43.658	Core 1	2026.09.23 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260923 range high=2779.79 low=2764.24 server [2026.09.23 08:00,2026.09.23 08:30)
+FE	0	23:47:43.658	Core 1	2026.09.23 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+OP	0	23:47:43.658	Core 1	2026.09.23 08:50:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+GS	0	23:47:43.658	Core 1	2026.09.24 00:00:05   ORB [ETHUSD / 26021105] Broker day 20260924 equity baseline 993.00
+JK	0	23:47:43.658	Core 1	2026.09.24 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20260924 range high=2700.23 low=2681.86 server [2026.09.24 08:00,2026.09.24 08:30)
+HN	0	23:47:43.658	Core 1	2026.09.24 11:25:01   ORB [ETHUSD / 26021105] PASS session weekday
+QD	0	23:47:43.658	Core 1	2026.09.24 11:25:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+GF	0	23:47:43.658	Core 1	2026.09.25 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260925 equity baseline 993.00
+LF	0	23:47:43.658	Core 1	2026.09.25 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20260925 range high=2682.64 low=2674.92 server [2026.09.25 08:00,2026.09.25 08:30)
+NK	0	23:47:43.658	Core 1	2026.09.25 08:40:03   ORB [ETHUSD / 26021105] PASS session weekday
+GD	0	23:47:43.658	Core 1	2026.09.25 08:40:03   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+IM	0	23:47:43.658	Core 1	2026.09.25 08:40:03   ORB [ETHUSD / 26021105] ORB|0|20260925 confirmed close crossing LONG
+FS	2	23:47:43.658	Core 1	2026.09.25 08:40:03   failed market buy 0.35 ETHUSD sl: 2674.92 tp: 2718.39 [Only position closing is allowed]
+IN	0	23:47:43.658	Core 1	2026.09.25 08:40:03   CTrade::OrderSend: market buy 0.35 ETHUSD sl: 2674.92 tp: 2718.39 [unknown retcode 10044]
+PH	0	23:47:43.658	Core 1	2026.09.25 08:40:03   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+HE	0	23:47:43.658	Core 1	2026.09.25 09:35:02   ORB [ETHUSD / 26021105] PASS session weekday
+MP	0	23:47:43.658	Core 1	2026.09.25 09:35:02   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+ML	0	23:47:43.658	Core 1	2026.09.25 10:00:01   ORB [ETHUSD / 26021105] PASS session weekday
+DG	0	23:47:43.658	Core 1	2026.09.25 10:00:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+FD	0	23:47:43.658	Core 1	2026.09.25 10:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+GN	0	23:47:43.658	Core 1	2026.09.25 10:35:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+GO	0	23:47:43.658	Core 1	2026.09.25 11:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+JH	0	23:47:43.658	Core 1	2026.09.25 11:20:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LI	0	23:47:43.658	Core 1	2026.09.25 11:20:00   ORB [ETHUSD / 26021105] ORB|0|20260925 confirmed close crossing LONG
+PG	2	23:47:43.658	Core 1	2026.09.25 11:20:00   failed market buy 0.33 ETHUSD sl: 2674.92 tp: 2719.08 [Only position closing is allowed]
+OJ	0	23:47:43.658	Core 1	2026.09.25 11:20:00   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 2674.92 tp: 2719.08 [unknown retcode 10044]
+ED	0	23:47:43.658	Core 1	2026.09.25 11:20:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IF	0	23:47:43.658	Core 1	2026.09.26 00:00:07   ORB [ETHUSD / 26021105] Broker day 20260926 equity baseline 993.00
+KD	0	23:47:43.658	Core 1	2026.09.26 08:30:07   ORB [ETHUSD / 26021105] ORB|0|20260926 M1 coverage 29/30 (history unavailable or missing minutes)
+KF	0	23:47:43.658	Core 1	2026.09.27 00:00:03   ORB [ETHUSD / 26021105] Broker day 20260927 equity baseline 993.00
+QE	0	23:47:43.658	Core 1	2026.09.27 08:30:43   ORB [ETHUSD / 26021105] ORB|0|20260927 M1 coverage 29/30 (history unavailable or missing minutes)
+FG	0	23:47:43.658	Core 1	2026.09.28 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260928 equity baseline 993.00
+FG	0	23:47:43.658	Core 1	2026.09.28 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260928 range high=2660.27 low=2644.86 server [2026.09.28 08:00,2026.09.28 08:30)
+HJ	0	23:47:43.658	Core 1	2026.09.28 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+IE	0	23:47:43.658	Core 1	2026.09.28 08:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+PG	0	23:47:43.658	Core 1	2026.09.28 08:35:00   ORB [ETHUSD / 26021105] ORB|0|20260928 confirmed close crossing SHORT
+OM	2	23:47:43.658	Core 1	2026.09.28 08:35:00   failed market sell 0.24 ETHUSD sl: 2660.27 tp: 2599.67 [Only position closing is allowed]
+JF	0	23:47:43.658	Core 1	2026.09.28 08:35:00   CTrade::OrderSend: market sell 0.24 ETHUSD sl: 2660.27 tp: 2599.67 [unknown retcode 10044]
+HI	0	23:47:43.658	Core 1	2026.09.28 08:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+JD	0	23:47:43.658	Core 1	2026.09.28 10:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+KS	0	23:47:43.658	Core 1	2026.09.28 10:25:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+RM	0	23:47:43.658	Core 1	2026.09.28 10:25:00   ORB [ETHUSD / 26021105] ORB|0|20260928 confirmed close crossing SHORT
+ER	2	23:47:43.658	Core 1	2026.09.28 10:25:00   failed market sell 0.31 ETHUSD sl: 2660.27 tp: 2611.28 [Only position closing is allowed]
+LL	0	23:47:43.658	Core 1	2026.09.28 10:25:00   CTrade::OrderSend: market sell 0.31 ETHUSD sl: 2660.27 tp: 2611.28 [unknown retcode 10044]
+NS	0	23:47:43.658	Core 1	2026.09.28 10:25:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+EN	0	23:47:43.658	Core 1	2026.09.28 10:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+DH	0	23:47:43.658	Core 1	2026.09.28 10:40:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+ED	0	23:47:43.658	Core 1	2026.09.28 10:40:00   ORB [ETHUSD / 26021105] ORB|0|20260928 confirmed close crossing SHORT
+NH	2	23:47:43.658	Core 1	2026.09.28 10:40:00   failed market sell 0.29 ETHUSD sl: 2660.27 tp: 2609.42 [Only position closing is allowed]
+KE	0	23:47:43.658	Core 1	2026.09.28 10:40:00   CTrade::OrderSend: market sell 0.29 ETHUSD sl: 2660.27 tp: 2609.42 [unknown retcode 10044]
+EE	0	23:47:43.658	Core 1	2026.09.28 10:40:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+MI	0	23:47:43.658	Core 1	2026.09.28 11:00:07   ORB [ETHUSD / 26021105] PASS session weekday
+PF	0	23:47:43.658	Core 1	2026.09.28 11:00:07   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+MR	0	23:47:43.658	Core 1	2026.09.28 11:00:07   ORB [ETHUSD / 26021105] ORB|0|20260928 confirmed close crossing SHORT
+EN	2	23:47:43.658	Core 1	2026.09.28 11:00:07   failed market sell 0.31 ETHUSD sl: 2660.27 tp: 2611.43 [Only position closing is allowed]
+DS	0	23:47:43.658	Core 1	2026.09.28 11:00:07   CTrade::OrderSend: market sell 0.31 ETHUSD sl: 2660.27 tp: 2611.43 [unknown retcode 10044]
+QN	0	23:47:43.658	Core 1	2026.09.28 11:00:07   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+HS	0	23:47:43.658	Core 1	2026.09.28 11:25:01   ORB [ETHUSD / 26021105] PASS session weekday
+IO	0	23:47:43.658	Core 1	2026.09.28 11:25:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+PH	0	23:47:43.658	Core 1	2026.09.28 11:25:01   ORB [ETHUSD / 26021105] ORB|0|20260928 confirmed close crossing SHORT
+CG	2	23:47:43.658	Core 1	2026.09.28 11:25:01   failed market sell 0.29 ETHUSD sl: 2660.27 tp: 2609.39 [Only position closing is allowed]
+NI	0	23:47:43.658	Core 1	2026.09.28 11:25:01   CTrade::OrderSend: market sell 0.29 ETHUSD sl: 2660.27 tp: 2609.39 [unknown retcode 10044]
+HP	0	23:47:43.658	Core 1	2026.09.28 11:25:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OJ	0	23:47:43.658	Core 1	2026.09.28 11:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+FE	0	23:47:43.658	Core 1	2026.09.28 11:40:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+GG	0	23:47:43.658	Core 1	2026.09.28 11:40:01   ORB [ETHUSD / 26021105] ORB|0|20260928 confirmed close crossing SHORT
+JM	2	23:47:43.658	Core 1	2026.09.28 11:40:01   failed market sell 0.31 ETHUSD sl: 2660.27 tp: 2610.50 [Only position closing is allowed]
+OF	0	23:47:43.658	Core 1	2026.09.28 11:40:01   CTrade::OrderSend: market sell 0.31 ETHUSD sl: 2660.27 tp: 2610.50 [unknown retcode 10044]
+CJ	0	23:47:43.658	Core 1	2026.09.28 11:40:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RK	0	23:47:43.658	Core 1	2026.09.29 00:00:06   ORB [ETHUSD / 26021105] Broker day 20260929 equity baseline 993.00
+MS	0	23:47:43.658	Core 1	2026.09.29 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260929 range high=2673.51 low=2664.02 server [2026.09.29 08:00,2026.09.29 08:30)
+KI	0	23:47:43.658	Core 1	2026.09.29 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+NQ	0	23:47:43.658	Core 1	2026.09.29 08:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LS	0	23:47:43.658	Core 1	2026.09.29 08:35:00   ORB [ETHUSD / 26021105] ORB|0|20260929 confirmed close crossing SHORT
+KQ	2	23:47:43.658	Core 1	2026.09.29 08:35:00   failed market sell 0.33 ETHUSD sl: 2673.51 tp: 2630.58 [Only position closing is allowed]
+NR	0	23:47:43.658	Core 1	2026.09.29 08:35:00   CTrade::OrderSend: market sell 0.33 ETHUSD sl: 2673.51 tp: 2630.58 [unknown retcode 10044]
+KN	0	23:47:43.658	Core 1	2026.09.29 08:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+HP	0	23:47:43.658	Core 1	2026.09.29 08:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+EO	0	23:47:43.658	Core 1	2026.09.29 08:55:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OD	0	23:47:43.658	Core 1	2026.09.29 08:55:01   ORB [ETHUSD / 26021105] ORB|0|20260929 confirmed close crossing LONG
+JH	2	23:47:43.658	Core 1	2026.09.29 08:55:01   failed market buy 0.31 ETHUSD sl: 2664.02 tp: 2712.35 [Only position closing is allowed]
+EG	0	23:47:43.658	Core 1	2026.09.29 08:55:01   CTrade::OrderSend: market buy 0.31 ETHUSD sl: 2664.02 tp: 2712.35 [unknown retcode 10044]
+NG	0	23:47:43.658	Core 1	2026.09.29 08:55:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KD	0	23:47:43.658	Core 1	2026.09.30 00:00:16   ORB [ETHUSD / 26021105] Broker day 20260930 equity baseline 993.00
+LI	0	23:47:43.658	Core 1	2026.09.30 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20260930 range high=2674.65 low=2666.09 server [2026.09.30 08:00,2026.09.30 08:30)
+IL	0	23:47:43.658	Core 1	2026.09.30 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+LK	0	23:47:43.658	Core 1	2026.09.30 08:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+RH	0	23:47:43.658	Core 1	2026.09.30 08:35:00   ORB [ETHUSD / 26021105] ORB|0|20260930 confirmed close crossing LONG
+ME	2	23:47:43.658	Core 1	2026.09.30 08:35:00   failed market buy 0.33 ETHUSD sl: 2666.09 tp: 2711.99 [Only position closing is allowed]
+RH	0	23:47:43.658	Core 1	2026.09.30 08:35:00   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 2666.09 tp: 2711.99 [unknown retcode 10044]
+CK	0	23:47:43.658	Core 1	2026.09.30 08:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+LG	0	23:47:43.658	Core 1	2026.09.30 09:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+QP	0	23:47:43.658	Core 1	2026.09.30 09:15:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+CL	0	23:47:43.658	Core 1	2026.09.30 09:15:00   ORB [ETHUSD / 26021105] ORB|0|20260930 confirmed close crossing SHORT
+NP	2	23:47:43.658	Core 1	2026.09.30 09:15:00   failed market sell 0.49 ETHUSD sl: 2674.65 tp: 2647.02 [Only position closing is allowed]
+KM	0	23:47:43.658	Core 1	2026.09.30 09:15:00   CTrade::OrderSend: market sell 0.49 ETHUSD sl: 2674.65 tp: 2647.02 [unknown retcode 10044]
+PL	0	23:47:43.658	Core 1	2026.09.30 09:15:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+GQ	0	23:47:43.658	Core 1	2026.09.30 09:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+JI	0	23:47:43.658	Core 1	2026.09.30 09:35:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HJ	0	23:47:43.658	Core 1	2026.09.30 09:35:01   ORB [ETHUSD / 26021105] ORB|0|20260930 confirmed close crossing SHORT
+RI	2	23:47:43.658	Core 1	2026.09.30 09:35:01   failed market sell 0.45 ETHUSD sl: 2674.65 tp: 2641.98 [Only position closing is allowed]
+GK	0	23:47:43.658	Core 1	2026.09.30 09:35:01   CTrade::OrderSend: market sell 0.45 ETHUSD sl: 2674.65 tp: 2641.98 [unknown retcode 10044]
+GF	0	23:47:43.658	Core 1	2026.09.30 09:35:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+DH	0	23:47:43.658	Core 1	2026.09.30 10:45:01   ORB [ETHUSD / 26021105] PASS session weekday
+QG	0	23:47:43.658	Core 1	2026.09.30 10:45:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+KL	0	23:47:43.658	Core 1	2026.09.30 10:45:01   ORB [ETHUSD / 26021105] ORB|0|20260930 confirmed close crossing LONG
+OP	2	23:47:43.658	Core 1	2026.09.30 10:45:01   failed market buy 0.33 ETHUSD sl: 2666.09 tp: 2710.22 [Only position closing is allowed]
+LO	0	23:47:43.658	Core 1	2026.09.30 10:45:01   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 2666.09 tp: 2710.22 [unknown retcode 10044]
+JO	0	23:47:43.658	Core 1	2026.09.30 10:45:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IM	0	23:47:43.658	Core 1	2026.10.01 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261001 equity baseline 993.00
+PQ	0	23:47:43.658	Core 1	2026.10.01 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261001 range high=2715.13 low=2704.65 server [2026.10.01 08:00,2026.10.01 08:30)
+JD	0	23:47:43.658	Core 1	2026.10.01 08:35:07   ORB [ETHUSD / 26021105] PASS session weekday
+CS	0	23:47:43.658	Core 1	2026.10.01 08:35:07   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+OP	0	23:47:43.658	Core 1	2026.10.01 08:35:07   ORB [ETHUSD / 26021105] ORB|0|20261001 confirmed close crossing LONG
+DL	2	23:47:43.658	Core 1	2026.10.01 08:35:07   failed market buy 0.33 ETHUSD sl: 2704.65 tp: 2751.54 [Only position closing is allowed]
+GS	0	23:47:43.658	Core 1	2026.10.01 08:35:07   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 2704.65 tp: 2751.54 [unknown retcode 10044]
+LS	0	23:47:43.658	Core 1	2026.10.01 08:35:07   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+JO	0	23:47:43.658	Core 1	2026.10.01 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+KH	0	23:47:43.658	Core 1	2026.10.01 08:50:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+GI	0	23:47:43.658	Core 1	2026.10.01 08:50:00   ORB [ETHUSD / 26021105] ORB|0|20261001 confirmed close crossing LONG
+OG	2	23:47:43.658	Core 1	2026.10.01 08:50:00   failed market buy 0.29 ETHUSD sl: 2704.65 tp: 2757.54 [Only position closing is allowed]
+LJ	0	23:47:43.658	Core 1	2026.10.01 08:50:00   CTrade::OrderSend: market buy 0.29 ETHUSD sl: 2704.65 tp: 2757.54 [unknown retcode 10044]
+DD	0	23:47:43.658	Core 1	2026.10.01 08:50:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+QI	0	23:47:43.658	Core 1	2026.10.01 09:55:01   ORB [ETHUSD / 26021105] PASS session weekday
+LQ	0	23:47:43.658	Core 1	2026.10.01 09:55:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HN	0	23:47:43.658	Core 1	2026.10.01 09:55:01   ORB [ETHUSD / 26021105] ORB|0|20261001 confirmed close crossing LONG
+EN	2	23:47:43.658	Core 1	2026.10.01 09:55:01   failed market buy 0.31 ETHUSD sl: 2704.65 tp: 2754.48 [Only position closing is allowed]
+JM	0	23:47:43.658	Core 1	2026.10.01 09:55:01   CTrade::OrderSend: market buy 0.31 ETHUSD sl: 2704.65 tp: 2754.48 [unknown retcode 10044]
+CM	0	23:47:43.658	Core 1	2026.10.01 09:55:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+FP	0	23:47:43.658	Core 1	2026.10.01 10:10:01   ORB [ETHUSD / 26021105] PASS session weekday
+OO	0	23:47:43.658	Core 1	2026.10.01 10:10:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+CD	0	23:47:43.658	Core 1	2026.10.01 10:10:01   ORB [ETHUSD / 26021105] ORB|0|20261001 confirmed close crossing LONG
+CI	2	23:47:43.658	Core 1	2026.10.01 10:10:01   failed market buy 0.26 ETHUSD sl: 2704.65 tp: 2762.22 [Only position closing is allowed]
+HD	0	23:47:43.658	Core 1	2026.10.01 10:10:01   CTrade::OrderSend: market buy 0.26 ETHUSD sl: 2704.65 tp: 2762.22 [unknown retcode 10044]
+HG	0	23:47:43.658	Core 1	2026.10.01 10:10:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KK	0	23:47:43.658	Core 1	2026.10.01 10:25:00   ORB [ETHUSD / 26021105] PASS session weekday
+JI	0	23:47:43.658	Core 1	2026.10.01 10:25:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+KM	0	23:47:43.658	Core 1	2026.10.02 00:00:10   ORB [ETHUSD / 26021105] Broker day 20261002 equity baseline 993.00
+RQ	0	23:47:43.658	Core 1	2026.10.02 08:30:11   ORB [ETHUSD / 26021105] ORB|0|20261002 range high=2742.32 low=2724.62 server [2026.10.02 08:00,2026.10.02 08:30)
+NG	0	23:47:43.658	Core 1	2026.10.02 08:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+CN	0	23:47:43.658	Core 1	2026.10.02 08:40:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+PO	0	23:47:43.658	Core 1	2026.10.02 10:40:01   ORB [ETHUSD / 26021105] PASS session weekday
+ME	0	23:47:43.658	Core 1	2026.10.02 10:40:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+LF	0	23:47:43.658	Core 1	2026.10.02 11:20:00   ORB [ETHUSD / 26021105] PASS session weekday
+MQ	0	23:47:43.658	Core 1	2026.10.02 11:20:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LN	0	23:47:43.658	Core 1	2026.10.02 11:20:00   ORB [ETHUSD / 26021105] ORB|0|20261002 confirmed close crossing LONG
+KM	2	23:47:43.658	Core 1	2026.10.02 11:20:00   failed market buy 0.1 ETHUSD sl: 2724.62 tp: 2866.94 [Only position closing is allowed]
+RM	0	23:47:43.658	Core 1	2026.10.02 11:20:00   CTrade::OrderSend: market buy 0.10 ETHUSD sl: 2724.62 tp: 2866.94 [unknown retcode 10044]
+DM	0	23:47:43.658	Core 1	2026.10.02 11:20:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+MN	0	23:47:43.658	Core 1	2026.10.03 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261003 equity baseline 993.00
+MO	0	23:47:43.658	Core 1	2026.10.03 08:30:04   ORB [ETHUSD / 26021105] ORB|0|20261003 range high=2676.94 low=2673.42 server [2026.10.03 08:00,2026.10.03 08:30)
+HO	0	23:47:43.658	Core 1	2026.10.03 08:35:30   ORB [ETHUSD / 26021105] BLOCK session weekday
+QS	0	23:47:43.658	Core 1	2026.10.03 09:00:29   ORB [ETHUSD / 26021105] BLOCK session weekday
+RF	0	23:47:43.658	Core 1	2026.10.03 09:35:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+LJ	0	23:47:43.658	Core 1	2026.10.03 09:55:04   ORB [ETHUSD / 26021105] BLOCK session weekday
+FL	0	23:47:43.658	Core 1	2026.10.04 00:00:37   ORB [ETHUSD / 26021105] Broker day 20261004 equity baseline 993.00
+JR	0	23:47:43.658	Core 1	2026.10.04 08:30:58   ORB [ETHUSD / 26021105] ORB|0|20261004 M1 coverage 26/30 (history unavailable or missing minutes)
+FM	0	23:47:43.658	Core 1	2026.10.05 00:00:02   ORB [ETHUSD / 26021105] Broker day 20261005 equity baseline 993.00
+CQ	0	23:47:43.658	Core 1	2026.10.05 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261005 range high=2702.79 low=2694.46 server [2026.10.05 08:00,2026.10.05 08:30)
+ED	0	23:47:43.658	Core 1	2026.10.05 08:40:06   ORB [ETHUSD / 26021105] PASS session weekday
+DS	0	23:47:43.658	Core 1	2026.10.05 08:40:06   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+PP	0	23:47:43.658	Core 1	2026.10.05 08:40:06   ORB [ETHUSD / 26021105] ORB|0|20261005 confirmed close crossing LONG
+HM	2	23:47:43.658	Core 1	2026.10.05 08:40:06   failed market buy 0.33 ETHUSD sl: 2694.46 tp: 2736.73 [Only position closing is allowed]
+OS	0	23:47:43.658	Core 1	2026.10.05 08:40:06   CTrade::OrderSend: market buy 0.33 ETHUSD sl: 2694.46 tp: 2736.73 [unknown retcode 10044]
+OS	0	23:47:43.658	Core 1	2026.10.05 08:40:06   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KP	0	23:47:43.658	Core 1	2026.10.06 00:00:27   ORB [ETHUSD / 26021105] Broker day 20261006 equity baseline 993.00
+OM	0	23:47:43.658	Core 1	2026.10.06 08:30:13   ORB [ETHUSD / 26021105] ORB|0|20261006 range high=2706.00 low=2700.68 server [2026.10.06 08:00,2026.10.06 08:30)
+OP	0	23:47:43.658	Core 1	2026.10.06 08:55:03   ORB [ETHUSD / 26021105] PASS session weekday
+JS	0	23:47:43.658	Core 1	2026.10.06 08:55:03   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+DK	0	23:47:43.658	Core 1	2026.10.06 10:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+IG	0	23:47:43.658	Core 1	2026.10.06 10:45:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+PL	0	23:47:43.658	Core 1	2026.10.06 10:45:00   ORB [ETHUSD / 26021105] ORB|0|20261006 confirmed close crossing LONG
+LP	2	23:47:43.658	Core 1	2026.10.06 10:45:00   failed market buy 0.45 ETHUSD sl: 2700.68 tp: 2734.04 [Only position closing is allowed]
+OO	0	23:47:43.658	Core 1	2026.10.06 10:45:00   CTrade::OrderSend: market buy 0.45 ETHUSD sl: 2700.68 tp: 2734.04 [unknown retcode 10044]
+RO	0	23:47:43.658	Core 1	2026.10.06 10:45:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IM	0	23:47:43.658	Core 1	2026.10.07 00:00:01   ORB [ETHUSD / 26021105] Broker day 20261007 equity baseline 993.00
+JQ	0	23:47:43.658	Core 1	2026.10.07 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261007 range high=2616.05 low=2609.40 server [2026.10.07 08:00,2026.10.07 08:30)
+CD	0	23:47:43.658	Core 1	2026.10.07 08:35:02   ORB [ETHUSD / 26021105] PASS session weekday
+JN	0	23:47:43.658	Core 1	2026.10.07 08:35:02   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+LO	0	23:47:43.658	Core 1	2026.10.07 09:25:09   ORB [ETHUSD / 26021105] PASS session weekday
+EE	0	23:47:43.658	Core 1	2026.10.07 09:25:09   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+DF	0	23:47:43.658	Core 1	2026.10.07 09:35:06   ORB [ETHUSD / 26021105] PASS session weekday
+QL	0	23:47:43.658	Core 1	2026.10.07 09:35:06   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+RQ	0	23:47:43.658	Core 1	2026.10.07 11:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+GS	0	23:47:43.658	Core 1	2026.10.07 11:05:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+JH	0	23:47:43.658	Core 1	2026.10.07 11:35:41   ORB [ETHUSD / 26021105] PASS session weekday
+CJ	0	23:47:43.658	Core 1	2026.10.07 11:35:41   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+HL	0	23:47:43.658	Core 1	2026.10.08 00:00:11   ORB [ETHUSD / 26021105] Broker day 20261008 equity baseline 993.00
+DP	0	23:47:43.658	Core 1	2026.10.08 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261008 range high=2574.75 low=2560.08 server [2026.10.08 08:00,2026.10.08 08:30)
+RE	0	23:47:43.658	Core 1	2026.10.08 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+GO	0	23:47:43.658	Core 1	2026.10.08 08:35:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+PL	0	23:47:43.658	Core 1	2026.10.08 09:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+MK	0	23:47:43.658	Core 1	2026.10.08 09:30:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JE	0	23:47:43.658	Core 1	2026.10.08 09:30:00   ORB [ETHUSD / 26021105] ORB|0|20261008 confirmed close crossing SHORT
+NK	2	23:47:43.658	Core 1	2026.10.08 09:30:00   failed market sell 0.29 ETHUSD sl: 2574.75 tp: 2524.26 [Only position closing is allowed]
+KD	0	23:47:43.658	Core 1	2026.10.08 09:30:00   CTrade::OrderSend: market sell 0.29 ETHUSD sl: 2574.75 tp: 2524.26 [unknown retcode 10044]
+LK	0	23:47:43.658	Core 1	2026.10.08 09:30:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RF	0	23:47:43.658	Core 1	2026.10.08 11:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+OP	0	23:47:43.658	Core 1	2026.10.08 11:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+PS	0	23:47:43.658	Core 1	2026.10.08 11:35:00   ORB [ETHUSD / 26021105] ORB|0|20261008 confirmed close crossing SHORT
+NP	2	23:47:43.658	Core 1	2026.10.08 11:35:00   failed market sell 0.29 ETHUSD sl: 2574.75 tp: 2525.70 [Only position closing is allowed]
+CR	0	23:47:43.658	Core 1	2026.10.08 11:35:00   CTrade::OrderSend: market sell 0.29 ETHUSD sl: 2574.75 tp: 2525.70 [unknown retcode 10044]
+RM	0	23:47:43.658	Core 1	2026.10.08 11:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+JQ	0	23:47:43.658	Core 1	2026.10.08 11:55:04   ORB [ETHUSD / 26021105] PASS session weekday
+KN	0	23:47:43.658	Core 1	2026.10.08 11:55:04   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HJ	0	23:47:43.658	Core 1	2026.10.08 11:55:04   ORB [ETHUSD / 26021105] ORB|0|20261008 confirmed close crossing SHORT
+IF	2	23:47:43.658	Core 1	2026.10.08 11:55:04   failed market sell 0.29 ETHUSD sl: 2574.75 tp: 2525.46 [Only position closing is allowed]
+PK	0	23:47:43.658	Core 1	2026.10.08 11:55:04   CTrade::OrderSend: market sell 0.29 ETHUSD sl: 2574.75 tp: 2525.46 [unknown retcode 10044]
+NG	0	23:47:43.658	Core 1	2026.10.08 11:55:04   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OD	0	23:47:43.658	Core 1	2026.10.09 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261009 equity baseline 993.00
+EH	0	23:47:43.658	Core 1	2026.10.09 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261009 range high=2498.01 low=2485.63 server [2026.10.09 08:00,2026.10.09 08:30)
+FL	0	23:47:43.658	Core 1	2026.10.09 09:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+KG	0	23:47:43.658	Core 1	2026.10.09 09:35:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+DD	0	23:47:43.658	Core 1	2026.10.09 10:00:02   ORB [ETHUSD / 26021105] PASS session weekday
+IN	0	23:47:43.658	Core 1	2026.10.09 10:00:02   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+HO	0	23:47:43.658	Core 1	2026.10.09 10:20:06   ORB [ETHUSD / 26021105] PASS session weekday
+QE	0	23:47:43.658	Core 1	2026.10.09 10:20:06   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+NF	0	23:47:43.658	Core 1	2026.10.09 11:40:09   ORB [ETHUSD / 26021105] PASS session weekday
+GL	0	23:47:43.658	Core 1	2026.10.09 11:40:09   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+FQ	0	23:47:43.658	Core 1	2026.10.09 11:50:02   ORB [ETHUSD / 26021105] PASS session weekday
+KS	0	23:47:43.658	Core 1	2026.10.09 11:50:02   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+CG	0	23:47:43.658	Core 1	2026.10.10 00:00:07   ORB [ETHUSD / 26021105] Broker day 20261010 equity baseline 993.00
+HE	0	23:47:43.658	Core 1	2026.10.10 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261010 M1 coverage 29/30 (history unavailable or missing minutes)
+LD	0	23:47:43.658	Core 1	2026.10.11 00:00:08   ORB [ETHUSD / 26021105] Broker day 20261011 equity baseline 993.00
+GJ	0	23:47:43.658	Core 1	2026.10.11 08:30:29   ORB [ETHUSD / 26021105] ORB|0|20261011 M1 coverage 29/30 (history unavailable or missing minutes)
+QD	0	23:47:43.658	Core 1	2026.10.12 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261012 equity baseline 993.00
+JI	0	23:47:43.658	Core 1	2026.10.12 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261012 range high=2571.52 low=2559.86 server [2026.10.12 08:00,2026.10.12 08:30)
+ML	0	23:47:43.658	Core 1	2026.10.12 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+PJ	0	23:47:43.658	Core 1	2026.10.12 08:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NF	0	23:47:43.658	Core 1	2026.10.12 08:35:00   ORB [ETHUSD / 26021105] ORB|0|20261012 confirmed close crossing SHORT
+NJ	2	23:47:43.658	Core 1	2026.10.12 08:35:00   failed market sell 0.29 ETHUSD sl: 2571.52 tp: 2523.04 [Only position closing is allowed]
+KG	0	23:47:43.658	Core 1	2026.10.12 08:35:00   CTrade::OrderSend: market sell 0.29 ETHUSD sl: 2571.52 tp: 2523.04 [unknown retcode 10044]
+QK	0	23:47:43.658	Core 1	2026.10.12 08:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+EG	0	23:47:43.658	Core 1	2026.10.12 09:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+DP	0	23:47:43.658	Core 1	2026.10.12 09:10:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+NL	0	23:47:43.658	Core 1	2026.10.12 09:10:00   ORB [ETHUSD / 26021105] ORB|0|20261012 confirmed close crossing SHORT
+PP	2	23:47:43.658	Core 1	2026.10.12 09:10:00   failed market sell 0.35 ETHUSD sl: 2571.52 tp: 2529.49 [Only position closing is allowed]
+IM	0	23:47:43.658	Core 1	2026.10.12 09:10:00   CTrade::OrderSend: market sell 0.35 ETHUSD sl: 2571.52 tp: 2529.49 [unknown retcode 10044]
+EL	0	23:47:43.658	Core 1	2026.10.12 09:10:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+GQ	0	23:47:43.658	Core 1	2026.10.12 10:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+NN	0	23:47:43.658	Core 1	2026.10.12 10:05:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HG	0	23:47:43.658	Core 1	2026.10.12 10:05:00   ORB [ETHUSD / 26021105] ORB|0|20261012 confirmed close crossing LONG
+IF	2	23:47:43.658	Core 1	2026.10.12 10:05:00   failed market buy 0.27 ETHUSD sl: 2559.86 tp: 2614.16 [Only position closing is allowed]
+FE	0	23:47:43.658	Core 1	2026.10.12 10:05:00   CTrade::OrderSend: market buy 0.27 ETHUSD sl: 2559.86 tp: 2614.16 [unknown retcode 10044]
+EF	0	23:47:43.658	Core 1	2026.10.12 10:05:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+IH	0	23:47:43.658	Core 1	2026.10.12 10:30:08   ORB [ETHUSD / 26021105] PASS session weekday
+DG	0	23:47:43.658	Core 1	2026.10.12 10:30:08   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+RL	0	23:47:43.658	Core 1	2026.10.12 10:30:08   ORB [ETHUSD / 26021105] ORB|0|20261012 confirmed close crossing LONG
+LP	2	23:47:43.658	Core 1	2026.10.12 10:30:08   failed market buy 0.29 ETHUSD sl: 2559.86 tp: 2610.44 [Only position closing is allowed]
+OO	0	23:47:43.658	Core 1	2026.10.12 10:30:08   CTrade::OrderSend: market buy 0.29 ETHUSD sl: 2559.86 tp: 2610.44 [unknown retcode 10044]
+KO	0	23:47:43.658	Core 1	2026.10.12 10:30:08   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OS	0	23:47:43.658	Core 1	2026.10.12 11:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+FL	0	23:47:43.658	Core 1	2026.10.12 11:05:01   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HH	0	23:47:43.658	Core 1	2026.10.12 11:05:01   ORB [ETHUSD / 26021105] ORB|0|20261012 confirmed close crossing SHORT
+GD	2	23:47:43.658	Core 1	2026.10.12 11:05:01   failed market sell 0.35 ETHUSD sl: 2571.52 tp: 2531.56 [Only position closing is allowed]
+RI	0	23:47:43.658	Core 1	2026.10.12 11:05:01   CTrade::OrderSend: market sell 0.35 ETHUSD sl: 2571.52 tp: 2531.56 [unknown retcode 10044]
+CQ	0	23:47:43.658	Core 1	2026.10.12 11:05:01   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KM	0	23:47:43.658	Core 1	2026.10.12 11:15:02   ORB [ETHUSD / 26021105] PASS session weekday
+NJ	0	23:47:43.658	Core 1	2026.10.12 11:15:02   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LF	0	23:47:43.658	Core 1	2026.10.12 11:15:02   ORB [ETHUSD / 26021105] ORB|0|20261012 confirmed close crossing SHORT
+HJ	2	23:47:43.658	Core 1	2026.10.12 11:15:02   failed market sell 0.31 ETHUSD sl: 2571.52 tp: 2526.40 [Only position closing is allowed]
+IG	0	23:47:43.658	Core 1	2026.10.12 11:15:02   CTrade::OrderSend: market sell 0.31 ETHUSD sl: 2571.52 tp: 2526.40 [unknown retcode 10044]
+KJ	0	23:47:43.658	Core 1	2026.10.12 11:15:02   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+GG	0	23:47:43.658	Core 1	2026.10.12 11:40:04   ORB [ETHUSD / 26021105] PASS session weekday
+FS	0	23:47:43.658	Core 1	2026.10.12 11:40:04   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HM	0	23:47:43.658	Core 1	2026.10.12 11:40:04   ORB [ETHUSD / 26021105] ORB|0|20261012 confirmed close crossing SHORT
+LS	2	23:47:43.658	Core 1	2026.10.12 11:40:04   failed market sell 0.38 ETHUSD sl: 2571.52 tp: 2533.18 [Only position closing is allowed]
+ML	0	23:47:43.658	Core 1	2026.10.12 11:40:04   CTrade::OrderSend: market sell 0.38 ETHUSD sl: 2571.52 tp: 2533.18 [unknown retcode 10044]
+CL	0	23:47:43.658	Core 1	2026.10.12 11:40:04   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OQ	0	23:47:43.658	Core 1	2026.10.13 00:00:10   ORB [ETHUSD / 26021105] Broker day 20261013 equity baseline 993.00
+CN	0	23:47:43.658	Core 1	2026.10.13 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261013 range high=2536.07 low=2512.52 server [2026.10.13 08:00,2026.10.13 08:30)
+IS	0	23:47:43.658	Core 1	2026.10.13 10:40:00   ORB [ETHUSD / 26021105] PASS session weekday
+PR	0	23:47:43.658	Core 1	2026.10.13 10:40:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+DJ	0	23:47:43.658	Core 1	2026.10.13 11:15:00   ORB [ETHUSD / 26021105] PASS session weekday
+QI	0	23:47:43.658	Core 1	2026.10.13 11:15:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+GJ	0	23:47:43.658	Core 1	2026.10.14 00:00:05   ORB [ETHUSD / 26021105] Broker day 20261014 equity baseline 993.00
+RR	0	23:47:43.658	Core 1	2026.10.14 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261014 range high=2514.59 low=2502.24 server [2026.10.14 08:00,2026.10.14 08:30)
+CG	0	23:47:43.658	Core 1	2026.10.14 08:55:00   ORB [ETHUSD / 26021105] PASS session weekday
+FP	0	23:47:43.658	Core 1	2026.10.14 08:55:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+JL	0	23:47:43.658	Core 1	2026.10.14 08:55:00   ORB [ETHUSD / 26021105] ORB|0|20261014 confirmed close crossing SHORT
+GP	2	23:47:43.658	Core 1	2026.10.14 08:55:00   failed market sell 0.38 ETHUSD sl: 2514.59 tp: 2475.92 [Only position closing is allowed]
+JM	0	23:47:43.658	Core 1	2026.10.14 08:55:00   CTrade::OrderSend: market sell 0.38 ETHUSD sl: 2514.59 tp: 2475.92 [unknown retcode 10044]
+CL	0	23:47:43.658	Core 1	2026.10.14 08:55:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+QQ	0	23:47:43.658	Core 1	2026.10.14 09:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+LI	0	23:47:43.658	Core 1	2026.10.14 09:05:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LK	0	23:47:43.658	Core 1	2026.10.14 09:05:00   ORB [ETHUSD / 26021105] ORB|0|20261014 confirmed close crossing SHORT
+NI	2	23:47:43.658	Core 1	2026.10.14 09:05:00   failed market sell 0.35 ETHUSD sl: 2514.59 tp: 2473.01 [Only position closing is allowed]
+KJ	0	23:47:43.658	Core 1	2026.10.14 09:05:00   CTrade::OrderSend: market sell 0.35 ETHUSD sl: 2514.59 tp: 2473.01 [unknown retcode 10044]
+MF	0	23:47:43.658	Core 1	2026.10.14 09:05:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KH	0	23:47:43.658	Core 1	2026.10.14 11:05:01   ORB [ETHUSD / 26021105] PASS session weekday
+FJ	0	23:47:43.658	Core 1	2026.10.14 11:05:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+LS	0	23:47:43.658	Core 1	2026.10.14 11:30:00   ORB [ETHUSD / 26021105] PASS session weekday
+IQ	0	23:47:43.658	Core 1	2026.10.14 11:30:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+LE	0	23:47:43.658	Core 1	2026.10.15 00:00:00   ORB [ETHUSD / 26021105] Broker day 20261015 equity baseline 993.00
+PI	0	23:47:43.658	Core 1	2026.10.15 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261015 range high=2384.90 low=2362.17 server [2026.10.15 08:00,2026.10.15 08:30)
+RO	0	23:47:43.658	Core 1	2026.10.15 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+OK	0	23:47:43.658	Core 1	2026.10.15 08:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+LE	0	23:47:43.658	Core 1	2026.10.15 08:35:00   ORB [ETHUSD / 26021105] ORB|0|20261015 confirmed close crossing SHORT
+RK	2	23:47:43.658	Core 1	2026.10.15 08:35:00   failed market sell 0.19 ETHUSD sl: 2384.90 tp: 2306.36 [Only position closing is allowed]
+OD	0	23:47:43.658	Core 1	2026.10.15 08:35:00   CTrade::OrderSend: market sell 0.19 ETHUSD sl: 2384.90 tp: 2306.36 [unknown retcode 10044]
+RD	0	23:47:43.658	Core 1	2026.10.15 08:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+EF	0	23:47:43.658	Core 1	2026.10.15 08:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+HQ	0	23:47:43.658	Core 1	2026.10.15 08:45:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+GS	0	23:47:43.658	Core 1	2026.10.15 08:45:00   ORB [ETHUSD / 26021105] ORB|0|20261015 confirmed close crossing SHORT
+LR	2	23:47:43.658	Core 1	2026.10.15 08:45:00   failed market sell 0.2 ETHUSD sl: 2384.90 tp: 2313.44 [Only position closing is allowed]
+KR	0	23:47:43.658	Core 1	2026.10.15 08:45:00   CTrade::OrderSend: market sell 0.20 ETHUSD sl: 2384.90 tp: 2313.44 [unknown retcode 10044]
+CM	0	23:47:43.658	Core 1	2026.10.15 08:45:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+NP	0	23:47:43.658	Core 1	2026.10.15 09:45:00   ORB [ETHUSD / 26021105] PASS session weekday
+ON	0	23:47:43.658	Core 1	2026.10.15 09:45:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+PJ	0	23:47:43.658	Core 1	2026.10.15 09:45:00   ORB [ETHUSD / 26021105] ORB|0|20261015 confirmed close crossing SHORT
+EE	2	23:47:43.658	Core 1	2026.10.15 09:45:00   failed market sell 0.2 ETHUSD sl: 2384.90 tp: 2312.30 [Only position closing is allowed]
+FK	0	23:47:43.658	Core 1	2026.10.15 09:45:00   CTrade::OrderSend: market sell 0.20 ETHUSD sl: 2384.90 tp: 2312.30 [unknown retcode 10044]
+LG	0	23:47:43.658	Core 1	2026.10.15 09:45:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+RD	0	23:47:43.658	Core 1	2026.10.16 00:00:04   ORB [ETHUSD / 26021105] Broker day 20261016 equity baseline 993.00
+II	0	23:47:43.658	Core 1	2026.10.16 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261016 range high=2456.98 low=2444.22 server [2026.10.16 08:00,2026.10.16 08:30)
+KL	0	23:47:43.658	Core 1	2026.10.16 09:10:00   ORB [ETHUSD / 26021105] PASS session weekday
+RJ	0	23:47:43.658	Core 1	2026.10.16 09:10:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+PF	0	23:47:43.658	Core 1	2026.10.16 09:10:00   ORB [ETHUSD / 26021105] ORB|0|20261016 confirmed close crossing SHORT
+FJ	2	23:47:43.658	Core 1	2026.10.16 09:10:00   failed market sell 0.35 ETHUSD sl: 2456.98 tp: 2414.26 [Only position closing is allowed]
+CG	0	23:47:43.658	Core 1	2026.10.16 09:10:00   CTrade::OrderSend: market sell 0.35 ETHUSD sl: 2456.98 tp: 2414.26 [unknown retcode 10044]
+OK	0	23:47:43.658	Core 1	2026.10.16 09:10:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+OG	0	23:47:43.658	Core 1	2026.10.16 10:20:01   ORB [ETHUSD / 26021105] PASS session weekday
+JM	0	23:47:43.658	Core 1	2026.10.16 10:20:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+PN	0	23:47:43.658	Core 1	2026.10.16 11:05:00   ORB [ETHUSD / 26021105] PASS session weekday
+ED	0	23:47:43.658	Core 1	2026.10.16 11:05:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+KI	0	23:47:43.658	Core 1	2026.10.16 11:30:01   ORB [ETHUSD / 26021105] PASS session weekday
+FK	0	23:47:43.658	Core 1	2026.10.16 11:30:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+GO	0	23:47:43.658	Core 1	2026.10.17 00:00:03   ORB [ETHUSD / 26021105] Broker day 20261017 equity baseline 993.00
+FO	0	23:47:43.658	Core 1	2026.10.17 08:30:04   ORB [ETHUSD / 26021105] ORB|0|20261017 range high=2430.09 low=2425.57 server [2026.10.17 08:00,2026.10.17 08:30)
+KO	0	23:47:43.658	Core 1	2026.10.17 09:15:00   ORB [ETHUSD / 26021105] BLOCK session weekday
+LQ	0	23:47:43.658	Core 1	2026.10.18 00:01:03   ORB [ETHUSD / 26021105] Broker day 20261018 equity baseline 993.00
+NN	0	23:47:43.658	Core 1	2026.10.18 08:30:02   ORB [ETHUSD / 26021105] ORB|0|20261018 range high=2417.58 low=2411.06 server [2026.10.18 08:00,2026.10.18 08:30)
+ON	0	23:47:43.658	Core 1	2026.10.18 08:35:15   ORB [ETHUSD / 26021105] BLOCK session weekday
+CQ	0	23:47:43.658	Core 1	2026.10.18 09:20:01   ORB [ETHUSD / 26021105] BLOCK session weekday
+IE	0	23:47:43.658	Core 1	2026.10.18 09:55:10   ORB [ETHUSD / 26021105] BLOCK session weekday
+FI	0	23:47:43.658	Core 1	2026.10.18 10:20:02   ORB [ETHUSD / 26021105] BLOCK session weekday
+GM	0	23:47:43.658	Core 1	2026.10.18 11:30:10   ORB [ETHUSD / 26021105] BLOCK session weekday
+QP	0	23:47:43.658	Core 1	2026.10.18 11:50:01   ORB [ETHUSD / 26021105] BLOCK session weekday
+KF	0	23:47:43.658	Core 1	2026.10.19 00:00:03   ORB [ETHUSD / 26021105] Broker day 20261019 equity baseline 993.00
+QG	0	23:47:43.658	Core 1	2026.10.19 08:30:00   ORB [ETHUSD / 26021105] ORB|0|20261019 range high=2429.05 low=2420.71 server [2026.10.19 08:00,2026.10.19 08:30)
+CJ	0	23:47:43.658	Core 1	2026.10.19 08:35:01   ORB [ETHUSD / 26021105] PASS session weekday
+RI	0	23:47:43.658	Core 1	2026.10.19 08:35:01   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+CE	0	23:47:43.658	Core 1	2026.10.19 08:50:00   ORB [ETHUSD / 26021105] PASS session weekday
+NP	0	23:47:43.658	Core 1	2026.10.19 08:50:00   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+DM	0	23:47:43.658	Core 1	2026.10.19 11:15:06   ORB [ETHUSD / 26021105] PASS session weekday
+IG	0	23:47:43.658	Core 1	2026.10.19 11:15:06   ORB [ETHUSD / 26021105] BLOCK closed higher-timeframe EMA
+QK	0	23:47:43.658	Core 1	2026.10.20 00:00:03   ORB [ETHUSD / 26021105] Broker day 20261020 equity baseline 993.00
+LD	0	23:47:43.658	Core 1	2026.10.20 08:30:01   ORB [ETHUSD / 26021105] ORB|0|20261020 range high=2413.47 low=2406.09 server [2026.10.20 08:00,2026.10.20 08:30)
+PI	0	23:47:43.658	Core 1	2026.10.20 08:35:00   ORB [ETHUSD / 26021105] PASS session weekday
+QQ	0	23:47:43.658	Core 1	2026.10.20 08:35:00   ORB [ETHUSD / 26021105] PASS closed higher-timeframe EMA
+HR	0	23:47:43.658	Core 1	2026.10.20 08:35:00   ORB [ETHUSD / 26021105] ORB|0|20261020 confirmed close crossing SHORT
+EQ	2	23:47:43.658	Core 1	2026.10.20 08:35:00   failed market sell 0.62 ETHUSD sl: 2413.47 tp: 2389.02 [Only position closing is allowed]
+LS	0	23:47:43.658	Core 1	2026.10.20 08:35:00   CTrade::OrderSend: market sell 0.62 ETHUSD sl: 2413.47 tp: 2389.02 [unknown retcode 10044]
+PN	0	23:47:43.658	Core 1	2026.10.20 08:35:00   ORB [ETHUSD / 26021105] Entry attempt 1 retcode=10044 unknown retcode 10044
+KQ	0	23:47:43.658	Core 1	final balance 993.00 USD
+PH	0	23:47:43.658	Core 1	ETHUSD,M5: 7236884 ticks, 26202 bars generated. Environment synchronized in 0:00:01.030. Test passed in 0:00:03.823 (including ticks preprocessing 0:00:00.609).
+CP	0	23:47:43.658	Core 1	ETHUSD,M5: total time from login to stop testing 0:00:04.853 (including 0:00:01.030 for history data synchronization)
+JN	0	23:47:43.658	Core 1	295 Mb memory used including 67 Mb of history data, 192 Mb of tick data
+EN	0	23:47:43.658	Core 1	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261021.log" written
+RO	0	23:47:43.667	Core 1	connection closed

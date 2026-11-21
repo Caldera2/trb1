@@ -1,0 +1,22 @@
+{
+  "finished_UTC": "2026-11-12T22:20:57.612157+00:00",
+  "state": "exited",
+  "recovered": true,
+  "recovery_reason": "native test and report completed; wrapper stopped at research-terminal teardown check",
+  "report_exists": true,
+  "test_passed_in_research_logs": true,
+  "returncode": null,
+  "idle_research_terminal_closed": [
+    {
+      "pid": 15268,
+      "exe": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+        "/portable"
+      ],
+      "action": "terminate idle isolated research terminal after native tester exit",
+      "closed": true
+    }
+  ],
+  "free_bytes": 4012408832
+}

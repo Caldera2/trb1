@@ -1,0 +1,1 @@
+Initial ShutdownTerminal=1 CLI run completed but generated no HTML file. Terminal shutdown discarded visible Backtest results. Preserved logs in cli_shutdown_attempt. Repeated unchanged test with ShutdownTerminal=0 solely to export the native report. All subsequent runs use this collection adaptation.

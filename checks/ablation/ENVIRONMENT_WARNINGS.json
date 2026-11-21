@@ -1,0 +1,150 @@
+{
+  "strategy_ea_error_lines": [],
+  "platform_warning_lines": [
+    {
+      "stage": "step0_v104_as_deployed",
+      "symbol": "EURUSD",
+      "line": "NH\t3\t20:31:49.635\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step0_v104_as_deployed",
+      "symbol": "GBPUSD",
+      "line": "DI\t3\t20:32:54.982\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step0_v104_as_deployed",
+      "symbol": "USDJPY",
+      "line": "MI\t3\t20:34:16.376\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step0_v104_as_deployed",
+      "symbol": "USDJPY",
+      "line": "MH\t2\t20:35:15.146\tMQL5.community\tauthorization failed"
+    },
+    {
+      "stage": "step0_v104_as_deployed",
+      "symbol": "USDJPY",
+      "line": "FN\t2\t20:36:06.640\tVirtual Hosting\tfailed to get list of virtual hosts [1001] (connect to 36.255.79.249 failed, 10060 wsa error)"
+    },
+    {
+      "stage": "step0_v104_as_deployed",
+      "symbol": "USDJPY",
+      "line": "PD\t2\t20:36:55.717\tMQL5.community\tauthorization failed"
+    },
+    {
+      "stage": "step1_sizing",
+      "symbol": "EURUSD",
+      "line": "HJ\t3\t23:01:14.921\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step1_sizing",
+      "symbol": "GBPUSD",
+      "line": "PP\t3\t23:03:03.402\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step1_sizing",
+      "symbol": "GBPUSD",
+      "line": "QR\t2\t23:05:17.913\tMQL5.community\tauthorization failed"
+    },
+    {
+      "stage": "step1_sizing",
+      "symbol": "USDJPY",
+      "line": "HN\t3\t23:06:13.745\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step1_sizing",
+      "symbol": "USDJPY",
+      "line": "MN\t2\t23:07:03.552\tMQL5.community\tauthorization failed"
+    },
+    {
+      "stage": "step2_entry_cap",
+      "symbol": "EURUSD",
+      "line": "LG\t3\t23:08:55.804\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step2_entry_cap",
+      "symbol": "GBPUSD",
+      "line": "OG\t3\t23:09:22.093\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step2_entry_cap",
+      "symbol": "USDJPY",
+      "line": "HH\t3\t23:10:24.333\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step3_daily_limit",
+      "symbol": "EURUSD",
+      "line": "DG\t3\t23:11:26.916\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step3_daily_limit",
+      "symbol": "GBPUSD",
+      "line": "OE\t3\t23:12:16.829\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step3_daily_limit",
+      "symbol": "GBPUSD",
+      "line": "PK\t2\t23:12:39.468\tMQL5.community\tauthorization failed"
+    },
+    {
+      "stage": "step3_daily_limit",
+      "symbol": "GBPUSD",
+      "line": "NN\t2\t23:12:43.645\tVirtual Hosting\tfailed to get list of virtual hosts [1003] (raw - read failed, 10101 wsa error, 1 bytes needed)"
+    },
+    {
+      "stage": "step3_daily_limit",
+      "symbol": "USDJPY",
+      "line": "RN\t3\t23:12:59.054\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step4_time_exit",
+      "symbol": "EURUSD",
+      "line": "HE\t3\t23:14:15.337\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step4_time_exit",
+      "symbol": "GBPUSD",
+      "line": "IE\t3\t23:14:55.475\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step4_time_exit",
+      "symbol": "GBPUSD",
+      "line": "NO\t3\t23:15:25.230\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step4_time_exit",
+      "symbol": "USDJPY",
+      "line": "LO\t3\t23:20:59.055\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step5_ema",
+      "symbol": "EURUSD",
+      "line": "IG\t3\t23:21:17.581\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step5_ema",
+      "symbol": "GBPUSD",
+      "line": "II\t3\t23:21:31.608\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step5_ema",
+      "symbol": "USDJPY",
+      "line": "RK\t3\t23:21:53.955\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step6_frozen_control",
+      "symbol": "EURUSD",
+      "line": "RJ\t3\t23:22:14.029\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step6_frozen_control",
+      "symbol": "GBPUSD",
+      "line": "LO\t3\t23:22:26.426\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    },
+    {
+      "stage": "step6_frozen_control",
+      "symbol": "USDJPY",
+      "line": "HN\t3\t23:22:39.127\tMCP\tbind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "label": "ILLUSTRATION ONLY - NOT A TRADING PLAN",
+  "compiled_UTC": "2026-11-12T17:59:29.008357+00:00",
+  "args": [
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\MetaEditor64.exe",
+    "/portable",
+    "/compile:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\MQL5\\Experts\\ORB_EA_research_100pct.mq5",
+    "/inc:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\MQL5",
+    "/log:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\ILLUSTRATION_ONLY_compile.log"
+  ],
+  "source_sha256": "6a6c1375050c4562459a2d3a622c5eb56d1a88f357148e37e8a98e117bab42d7",
+  "binary_sha256": "1005f800f5e91ee7a9736f8c41fd6277ed6597d2b4493cd218bfd6bf3fc5aa4a",
+  "bytes": 142948
+}

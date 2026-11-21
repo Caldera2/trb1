@@ -1,0 +1,44 @@
+[
+  {
+    "setting": "lid_ac",
+    "values": {
+      "AC": 0,
+      "DC": 0
+    }
+  },
+  {
+    "setting": "lid_dc",
+    "values": {
+      "AC": 0,
+      "DC": 0
+    }
+  },
+  {
+    "setting": "hibernate_dc",
+    "values": {
+      "AC": 0,
+      "DC": 0
+    }
+  },
+  {
+    "setting": "disk_idle_ac",
+    "values": {
+      "AC": 0,
+      "DC": 30
+    }
+  },
+  {
+    "setting": "usb_suspend_ac",
+    "values": {
+      "AC": 0,
+      "DC": 1
+    }
+  },
+  {
+    "setting": "wifi_saving_dc",
+    "values": {
+      "AC": 0,
+      "DC": 0
+    }
+  }
+]

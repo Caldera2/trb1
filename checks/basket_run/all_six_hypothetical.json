@@ -1,0 +1,21 @@
+{
+  "scope": "ALL_SIX_HYPOTHETICAL_INCOMPLETE",
+  "fixed_symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "BTCUSD",
+    "ETHUSD",
+    "SOLUSD"
+  ],
+  "complete_reconstruction_possible": false,
+  "missing": "BTCUSD usable real-tick backtest",
+  "complete_basket_peak_SL_risk_USD": null,
+  "complete_basket_drawdown_USD": null,
+  "complete_basket_2pct_daily_breach_dates": null,
+  "nominal_fixed_993_six_times_half_percent_USD": 29.79,
+  "nominal_percent": 3,
+  "nominal_is_not_observed_or_enforced": true,
+  "research_crypto_not_tradable": true,
+  "diagnostic_excluded_from_baseline": true
+}

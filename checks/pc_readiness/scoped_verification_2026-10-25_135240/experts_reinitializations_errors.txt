@@ -1,0 +1,4 @@
+GP	0	02:42:43.629	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+LH	0	02:43:20.467	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+MP	0	02:44:51.606	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+DJ	0	02:44:53.687	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER init account=5636781 server=Headway-Demo currency=USD UTC=2026.10.25 01:44:53 broker=2026.10.25 03:44:53 interval_seconds=60

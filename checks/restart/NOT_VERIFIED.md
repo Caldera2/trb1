@@ -1,0 +1,10 @@
+# Not verified / existing limits
+
+* Real Windows/terminal process restart, power loss, network outage or native UI timeframe/input-value event with an open demo position. The 122 checks simulate retained-state re-init using actual handlers; passing reason codes does not reproduce an operating-system or UI event. Exact demo steps cover a–g.
+* Natural 2% daily-equity guard activation on the actual demo. The current test starts from a labelled prior daily halt latch and verifies closure/flat restart/reset. Its three streak losses are actual tester deals produced by a labelled fixture, not default strategy signals.
+* Recovery of a deleted/expired whole-account daily equity baseline or halt latch. Closed deals cannot fully reconstruct a transient earlier unrealised account-wide equity breach. The existing first-observed-equity fallback is unchanged; do not treat data loss as a normal retained-state restart.
+* Automatic ownership migration after changing symbol/account/magic. The new identity does not manage the old position; broker SL/TP remain but BE/time management requires the original identity. Arbitrary trading-rule input changes can also change subsequent management; inputs are frozen for the verified cases.
+* All combinations of lost partial/trailing/BE cache flags, netting reversals, external interference, corporate/service operations, missing broker history or long-disconnect recovery. The test explicitly removes original R/E after BE and the session reservation; it does not claim every possible cache-loss combination.
+* Guaranteed execution while offline, exact 17:00 close without a tick/connection, broker retry/network uncertainty and notification delivery. Existing protective closes can themselves be rejected or unavailable.
+* Account-wide atomic guard coordination or a portfolio risk cap. They were not added; each instance retains its own baseline/latch and closes only its owned positions.
+* Prompt 4 and any demo forward deployment. No new demo magic presets or forward-test package were created by this task, and no live-chart instance was activated.

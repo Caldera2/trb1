@@ -1,0 +1,29 @@
+{
+  "symbol": "BTCUSD",
+  "calculation_mode": 5,
+  "current_trade_mode": 3,
+  "current_bid": 84625.31,
+  "current_ask": 84685.31,
+  "current_spread_points": 6000.0,
+  "margin_per_minimum_lot_buy_USD_current": 2.54,
+  "margin_per_minimum_lot_sell_USD_current": 2.54,
+  "margin_snapshot_UTC": "2026-10-21T22:36:20.335503+00:00",
+  "current_minimum_buy_notional_USD": 846.8531,
+  "margin_note": "Read-only estimates in current account environment, not historical margin replay. Headline account leverage is 1:1000; crypto calculation mode 5 ignores headline leverage and can have separate symbol margin rates.",
+  "margin_percent_of_minimum_buy_notional": 0.2999339554876755,
+  "reference_median_range_price": 277.58000000000175,
+  "spread_cap_percent_of_reference_median_range": 0.14410260105194808,
+  "bar_only_hypothetical_example": {
+    "date": "2026-07-22",
+    "range_high": 66365.61,
+    "range_low": 66027.2,
+    "entry": 66365.71,
+    "SL": 66027.2,
+    "TP_2R": 67042.73,
+    "minimum_lot_SL_loss_USD": 3.39,
+    "raw_lots": 0.014646017699115044,
+    "rounded_lots": 0.01,
+    "below_minimum_block": false,
+    "selection": "Complete test-period reference range nearest median width. Hypothetical buy at range high plus the unchanged point buffer; not an actual signal, fill or executable Ask. No historical spread/EMA/permission/margin admission is inferred."
+  }
+}

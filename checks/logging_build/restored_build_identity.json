@@ -1,0 +1,44 @@
+{
+  "ORB_EA.mq5": {
+    "sha256": "342dc6dafa414959d69ac0a3bb38e9de14d204254771cda738307ce2afe1a90b",
+    "workspace_equals_installed": true,
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+    "bytes": 54666,
+    "mtime_UTC": "2026-10-21T23:07:12.407043+00:00"
+  },
+  "ORB_EA.ex5": {
+    "sha256": "aa42da3f36f8cb328c3a455493b27034045f0b056359ccbac9ef52b056e00a17",
+    "workspace_equals_installed": true,
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+    "bytes": 131730,
+    "mtime_UTC": "2026-10-22T10:42:58.275393+00:00"
+  },
+  "ORB_Common.mqh": {
+    "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+    "workspace_equals_installed": true,
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+    "bytes": 6212,
+    "mtime_UTC": "2026-10-21T11:52:24.644959+00:00"
+  },
+  "ORB_Sizing.mqh": {
+    "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+    "workspace_equals_installed": true,
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+    "bytes": 2233,
+    "mtime_UTC": "2026-10-21T23:07:12.404877+00:00"
+  },
+  "ORB_Range_Check.mq5": {
+    "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+    "workspace_equals_installed": true,
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.mq5",
+    "bytes": 2802,
+    "mtime_UTC": "2026-10-21T12:22:05.400958+00:00"
+  },
+  "ORB_Range_Check.ex5": {
+    "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+    "workspace_equals_installed": true,
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.ex5",
+    "bytes": 17756,
+    "mtime_UTC": "2026-10-21T18:02:55.430501+00:00"
+  }
+}

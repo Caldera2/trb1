@@ -1,0 +1,88 @@
+{
+  "legacy_comparisons": 228,
+  "legacy_differences": [
+    {
+      "symbol": "EURUSD",
+      "input": "InpMaxTrades",
+      "frozen": "1",
+      "loaded": "0",
+      "matches": false
+    },
+    {
+      "symbol": "EURUSD",
+      "input": "InpRiskPercent",
+      "frozen": "0.5",
+      "loaded": "5.0",
+      "matches": false
+    },
+    {
+      "symbol": "EURUSD",
+      "input": "InpMaxDailyLoss",
+      "frozen": "2.0",
+      "loaded": "0.0",
+      "matches": false
+    },
+    {
+      "symbol": "GBPUSD",
+      "input": "InpMaxTrades",
+      "frozen": "1",
+      "loaded": "0",
+      "matches": false
+    },
+    {
+      "symbol": "GBPUSD",
+      "input": "InpRiskPercent",
+      "frozen": "0.5",
+      "loaded": "5.0",
+      "matches": false
+    },
+    {
+      "symbol": "GBPUSD",
+      "input": "InpMaxDailyLoss",
+      "frozen": "2.0",
+      "loaded": "0.0",
+      "matches": false
+    },
+    {
+      "symbol": "USDJPY",
+      "input": "InpMaxTrades",
+      "frozen": "1",
+      "loaded": "0",
+      "matches": false
+    },
+    {
+      "symbol": "USDJPY",
+      "input": "InpRiskPercent",
+      "frozen": "0.5",
+      "loaded": "5.0",
+      "matches": false
+    },
+    {
+      "symbol": "USDJPY",
+      "input": "InpMaxDailyLoss",
+      "frozen": "2.0",
+      "loaded": "0.0",
+      "matches": false
+    }
+  ],
+  "extra_live_inputs": [
+    {
+      "symbol": "EURUSD",
+      "input": "InpHoldLosingToSL",
+      "loaded": "true",
+      "frozen": "ABSENT"
+    },
+    {
+      "symbol": "GBPUSD",
+      "input": "InpHoldLosingToSL",
+      "loaded": "true",
+      "frozen": "ABSENT"
+    },
+    {
+      "symbol": "USDJPY",
+      "input": "InpHoldLosingToSL",
+      "loaded": "true",
+      "frozen": "ABSENT"
+    }
+  ]
+}

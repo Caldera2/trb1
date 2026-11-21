@@ -1,0 +1,4 @@
+﻿label,risk_pct,symbol,trades,net,profit_factor,native_max_equity_drawdown_pct,worst_realized_day_net,longest_losing_streak_trades,longest_losing_streak_loss_pct,daily_guard_activations,daily_guard_closed_trades,final_balance
+ILLUSTRATION ONLY - NOT A TRADING PLAN,100.0,EURUSD,4,-278.7,0.00,29.22,-103.74,4,27.869999999999994,4,4,721.3
+ILLUSTRATION ONLY - NOT A TRADING PLAN,100.0,GBPUSD,3,-134.61,0.00,14.06,-48.0,3,13.461,3,3,865.39
+ILLUSTRATION ONLY - NOT A TRADING PLAN,100.0,USDJPY,11,-375.67,0.00,37.57,-67.83,11,37.56699999999999,11,11,624.3299999999999

@@ -1,0 +1,141 @@
+{
+  "tests": [
+    {
+      "case": "Normal minute cadence across boundaries",
+      "PASS": true,
+      "result": {
+        "first_boundary_sample_UTC": "2026-10-27T05:59:30+00:00",
+        "last_boundary_sample_UTC": "2026-10-27T06:03:30+00:00",
+        "boundaries_observed": true,
+        "gaps_over_120s": [],
+        "max_gap_seconds": 60.0,
+        "disconnected_rows": [],
+        "sample_count_in_window": 3
+      }
+    },
+    {
+      "case": "Exactly 120 seconds is allowed",
+      "PASS": true,
+      "result": {
+        "first_boundary_sample_UTC": "2026-10-27T06:00:00+00:00",
+        "last_boundary_sample_UTC": "2026-10-27T06:02:00+00:00",
+        "boundaries_observed": true,
+        "gaps_over_120s": [],
+        "max_gap_seconds": 120.0,
+        "disconnected_rows": [],
+        "sample_count_in_window": 2
+      }
+    },
+    {
+      "case": "121 seconds rejected",
+      "PASS": true,
+      "result": {
+        "first_boundary_sample_UTC": "2026-10-27T06:00:00+00:00",
+        "last_boundary_sample_UTC": "2026-10-27T06:02:01+00:00",
+        "boundaries_observed": true,
+        "gaps_over_120s": [
+          {
+            "from_UTC": "2026-10-27T06:00:00+00:00",
+            "to_UTC": "2026-10-27T06:02:01+00:00",
+            "seconds": 121.0
+          }
+        ],
+        "max_gap_seconds": 121.0,
+        "disconnected_rows": [],
+        "sample_count_in_window": 2
+      }
+    },
+    {
+      "case": "Gap crossing start retained",
+      "PASS": true,
+      "result": {
+        "first_boundary_sample_UTC": "2026-10-27T05:57:00+00:00",
+        "last_boundary_sample_UTC": "2026-10-27T06:02:00+00:00",
+        "boundaries_observed": true,
+        "gaps_over_120s": [
+          {
+            "from_UTC": "2026-10-27T05:57:00+00:00",
+            "to_UTC": "2026-10-27T06:01:00+00:00",
+            "seconds": 240.0
+          }
+        ],
+        "max_gap_seconds": 240.0,
+        "disconnected_rows": [],
+        "sample_count_in_window": 2
+      }
+    },
+    {
+      "case": "Gap crossing end retained",
+      "PASS": true,
+      "result": {
+        "first_boundary_sample_UTC": "2026-10-27T06:00:00+00:00",
+        "last_boundary_sample_UTC": "2026-10-27T06:05:00+00:00",
+        "boundaries_observed": true,
+        "gaps_over_120s": [
+          {
+            "from_UTC": "2026-10-27T06:01:00+00:00",
+            "to_UTC": "2026-10-27T06:05:00+00:00",
+            "seconds": 240.0
+          }
+        ],
+        "max_gap_seconds": 240.0,
+        "disconnected_rows": [],
+        "sample_count_in_window": 2
+      }
+    },
+    {
+      "case": "Ongoing outage counted without next sample",
+      "PASS": true,
+      "result": {
+        "first_boundary_sample_UTC": "2026-10-27T06:00:00+00:00",
+        "last_boundary_sample_UTC": null,
+        "boundaries_observed": false,
+        "gaps_over_120s": [
+          {
+            "from_UTC": "2026-10-27T06:01:00+00:00",
+            "to_UTC": "2026-10-27T06:04:00+00:00",
+            "seconds": 180.0,
+            "open_ended": true
+          }
+        ],
+        "max_gap_seconds": 180.0,
+        "disconnected_rows": [],
+        "sample_count_in_window": 2
+      }
+    },
+    {
+      "case": "No leading boundary cannot pass",
+      "PASS": true,
+      "result": {
+        "first_boundary_sample_UTC": null,
+        "last_boundary_sample_UTC": "2026-10-27T06:02:30+00:00",
+        "boundaries_observed": false,
+        "gaps_over_120s": [],
+        "max_gap_seconds": 60.0,
+        "disconnected_rows": [],
+        "sample_count_in_window": 2
+      }
+    },
+    {
+      "case": "Disconnected sample retained even with normal cadence",
+      "PASS": true
+    }
+  ],
+  "mt5_call_allowlist": [
+    "account_info",
+    "copy_rates_range",
+    "copy_ticks_range",
+    "history_deals_get",
+    "history_orders_get",
+    "initialize",
+    "last_error",
+    "orders_get",
+    "positions_get",
+    "shutdown",
+    "symbol_info",
+    "symbol_info_tick",
+    "terminal_info"
+  ],
+  "all_passed": true,
+  "no_MT5_API_called_by_these_tests": true
+}

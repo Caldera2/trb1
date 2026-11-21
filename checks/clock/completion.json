@@ -1,0 +1,15 @@
+{
+  "completed_UTC": "2026-10-21T23:43:17.287444+00:00",
+  "scope": "Prompt 2 read-only clock/DST verification",
+  "historical_range_cases": 16,
+  "historical_range_mismatch_minutes": 0,
+  "shared_clock_schedule_cases": 39,
+  "schedule_mismatch_minutes": 0,
+  "broker_offset_confirmed_from_real_session_edges": "EU, UTC+2 standard / UTC+3 summer",
+  "actual_clock_bug_found": false,
+  "production_code_or_defaults_changed": false,
+  "conditional_strategy_rerun_needed": false,
+  "future_actual_checks": "NOT YET AVAILABLE on client date 2026-10-22",
+  "stopping_for_anchor_choice_before_prompt_3": true,
+  "account_unchanged": true
+}

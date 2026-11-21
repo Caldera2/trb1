@@ -1,0 +1,10 @@
+{
+  "url": "https://www.destatis.de/EN/Press/_node.html",
+  "retrieved_utc": "2026-11-18T10:25:07.437650+00:00",
+  "status": 200,
+  "response_url": "https://www.destatis.de/EN/Press/_node.html",
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 50941,
+  "sha256": "86ba46847d60f6838430a3c74648f9716ac383683f3e68c5730b6fbf9215f8c3",
+  "snapshot": "destatis_press.body"
+}

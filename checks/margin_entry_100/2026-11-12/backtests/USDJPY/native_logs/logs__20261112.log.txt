@@ -1,0 +1,27 @@
+PE	0	20:34:16.263	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\margin_entry_100\2026-11-12\backtests\USDJPY\tester.ini"
+GH	0	20:34:16.372	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+IK	0	20:34:16.373	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 5 / 19 Gb memory, 4 / 237 Gb disk, UAC, GMT+1
+GK	0	20:34:16.373	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+FK	0	20:34:16.373	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\margin_entry_100\2026-11-12\backtests\USDJPY\tester.ini
+MI	3	20:34:16.376	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+PE	2	20:34:32.595	Network	'5636781': no connection to Headway-Demo
+ML	2	20:35:09.490	Tester	not synchronized with trade server
+IF	0	20:35:09.562	Network	'5636781': authorized on Headway-Demo through UK-2101 (ping: 179.56 ms, build 6230)
+QF	0	20:35:09.562	Network	'5636781': previous successful authorization performed from 102.90.96.219 on 2026.11.12 21:33:03
+JK	2	20:35:09.642	Tester	terminal is not synchronized with the trade server before start automatic testing [3]
+CD	0	20:35:09.702	Tester	automatic testing started
+MH	2	20:35:15.146	MQL5.community	authorization failed
+RP	0	20:35:17.518	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+HO	0	20:35:17.518	Network	'5636781': trading has been enabled, demo account - hedging mode
+RS	0	20:35:17.518	Network	'5636781': balance management has been disabled - demo account
+KK	0	20:35:19.486	Network	'5636781': scanning network for access points
+FN	2	20:36:06.640	Virtual Hosting	failed to get list of virtual hosts [1001] (connect to 36.255.79.249 failed, 10060 wsa error)
+HO	0	20:36:37.680	Network	'5636781': scanning network finished
+HF	0	20:36:37.680	Network	'5636781': auto connecting to better point was skipped due tester is working
+PD	2	20:36:55.717	MQL5.community	authorization failed
+OM	0	20:40:14.344	AutoTesting	processing 0 %
+CH	0	20:41:15.015	Tester	last test passed with result "successfully finished" in 0:01:04.584
+HN	0	20:41:15.806	Terminal	exit with code 0
+GJ	0	20:41:15.826	Network	'5636781': disconnected from Headway-Demo
+DL	0	20:41:16.188	Terminal	stopped with 0
+FO	0	20:41:16.206	Terminal	shutdown with 0

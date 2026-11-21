@@ -1,0 +1,13 @@
+NL	0	20:23:53.977	Tester	Local network farm switched off
+GE	0	20:23:53.978	Tester	Cloud servers switched off
+RL	0	20:24:04.544	Tester	"ORB_EA.ex5" X64
+PP	0	20:24:04.801	Tester	BTCUSD: history check started
+OK	0	20:24:12.820	Tester	BTCUSD: preliminary downloading of M1 history started
+IP	0	20:25:19.930	Tester	BTCUSD: 20% history downloaded
+CK	0	20:27:51.467	Tester	BTCUSD: 30% history downloaded
+LR	0	20:29:10.637	Tester	BTCUSD: 40% history downloaded
+OJ	0	20:31:57.323	Tester	BTCUSD: 50% history downloaded
+KM	0	20:33:00.733	Tester	BTCUSD: 60% history downloaded
+PF	0	20:33:09.036	Tester	BTCUSD: preliminary downloading of M1 history stopped due to timeout
+RR	3	20:33:09.036	Tester	BTCUSD: no history data from 2026.07.22 00:00 to 2026.10.21 00:00
+CQ	3	20:33:09.036	Tester	no history data, stop testing

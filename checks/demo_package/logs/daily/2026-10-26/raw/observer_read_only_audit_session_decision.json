@@ -1,0 +1,20 @@
+{
+  "observer_PID": 28460,
+  "source_sha256": "83959c2a1e018a1331957c178faf9e7ab1b8db4e0ac416f43ad1ebcfbdd6b868",
+  "MT5_calls": [
+    "account_info",
+    "history_deals_get",
+    "history_orders_get",
+    "initialize",
+    "last_error",
+    "orders_get",
+    "positions_get",
+    "shutdown",
+    "symbol_info",
+    "symbol_info_tick",
+    "terminal_info"
+  ],
+  "read_only_calls_only": true,
+  "MT5_restart_or_input_global_changes": false,
+  "deadline_Lagos": "2026-10-26 16:05"
+}

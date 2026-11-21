@@ -1,0 +1,31 @@
+{
+  "symbol": "BTCUSD",
+  "excluded": true,
+  "exclusion_reason": "Native history preparation did not provide usable real-tick data after the recorded attempts; the EA never initialized. This is a data-collection exclusion for this validation attempt, not proof that the broker has no historical data.",
+  "completed_backtest": false,
+  "trades": 0,
+  "mechanics_status": "EXCLUDED: real-tick history unavailable in this attempt",
+  "report_fields": {},
+  "block_counts": {
+    "EMA": 0,
+    "spread": 0,
+    "minimum_lot": 0,
+    "weekday": 0,
+    "other_filter": 0
+  },
+  "lot_distribution": {},
+  "execution_issues": [],
+  "latest_failure": {
+    "symbol": "BTCUSD",
+    "attempt": 3,
+    "collected_UTC": "2026-10-21T22:26:36.001157+00:00",
+    "completed_backtest": false,
+    "EA_initialized": false,
+    "status": "HISTORY_PRELOAD_FAILED",
+    "reason_lines": [
+      "EL\t0\t23:26:12.477\tTester\tBTCUSD: history check timeout",
+      "HS\t3\t23:26:12.477\tTester\tBTCUSD: no history data from 2026.07.22 00:00 to 2026.10.21 00:00",
+      "MR\t3\t23:26:12.477\tTester\tno history data, stop testing"
+    ]
+  }
+}

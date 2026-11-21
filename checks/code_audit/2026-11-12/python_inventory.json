@@ -1,0 +1,582 @@
+{
+  "files": 96,
+  "syntax_errors": [],
+  "items": [
+    {
+      "path": "checks\\amend_demo_equity.py",
+      "lines": 106,
+      "sha256": "c3c405d068d68e1a28a908bdb48658adc5c7b15ee75c5cf1952e27f73f3fff01",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\analyze_tester.py",
+      "lines": 111,
+      "sha256": "3eb9ebd5e5e3b2506230932562af98d88e0f77b4e8db902d71dc2c32d25528c6",
+      "function_definitions": 6
+    },
+    {
+      "path": "checks\\build_demo_package.py",
+      "lines": 244,
+      "sha256": "56993b3dbae485852b3d7d7588bb612d3f9df3ebbedcc5696677e4a03e4fe729",
+      "function_definitions": 7
+    },
+    {
+      "path": "checks\\chart_crosshair_audit.py",
+      "lines": 24,
+      "sha256": "afa3379b35e43236abcf86b062060d13b108943b63d39b27c014068bdeaeb8bf",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\finalize_demo_package.py",
+      "lines": 141,
+      "sha256": "4359f655dbc3b3d5a8a01ee6939cbb6b6b6e639f16ffba47da3229b1a3aea873",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\prepare_tester.py",
+      "lines": 44,
+      "sha256": "de6b7779dcfb58b18bf3ee8199440db14a65c20454094437b520d12117c9ef38",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\probe_ui.py",
+      "lines": 14,
+      "sha256": "522a1fc98230128f140e51f61531bfa5d5469334283d0fad6345c0ac5729b2c3",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\range_risk_context.py",
+      "lines": 22,
+      "sha256": "b3686b78ee9d58710d9c6d273f2873c01d8a3a364ef095e830ac619ebfdf75b9",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\reference_data.py",
+      "lines": 29,
+      "sha256": "cea75c9761aecd59affb8312d60063d35f6c44fa505a80619ee6f09cc5086706",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\run_diagnostic_ui.py",
+      "lines": 37,
+      "sha256": "c5dcd38bfc80ce6a02f63d847d8adeece94bd82be43a142bd8c9e341b05c7c93",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\audit_crypto_size_arithmetic.py",
+      "lines": 45,
+      "sha256": "5bf4a2a7fd8e39feb346145db97954298449c61f5ab8c1f0fb8060ebeea367b1",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\audit_symbol.py",
+      "lines": 204,
+      "sha256": "c5382ec4de692540531ef8969b2c278c4917277038452e88700d3e81a8e8f652",
+      "function_definitions": 5
+    },
+    {
+      "path": "checks\\basket_run\\broker_examples.py",
+      "lines": 85,
+      "sha256": "1501e0ae1ec6fbfea03d0629b01155a5a07fde009e46aab982079ce92efbdf24",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\collect_history_failure.py",
+      "lines": 46,
+      "sha256": "7e3bc6a0696976b36005f936010001232aa702078a6c0bd5df07a168d0676a4e",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\combine.py",
+      "lines": 175,
+      "sha256": "6ec627233a2151e5a17c01ed433517f164733d4f5a5871d9ab5b7a5661f13569",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\basket_run\\continue_runs.py",
+      "lines": 19,
+      "sha256": "551d4e7ef8afada0069953b07e2c48b2d688af8dd61ec6c8c0edb661bc96292b",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\crypto_addendum.py",
+      "lines": 138,
+      "sha256": "620ace53dc99ad7fbbf4e416713cf756f42d5a9fa467a41728327ab9f0e8ddac",
+      "function_definitions": 6
+    },
+    {
+      "path": "checks\\basket_run\\crypto_runs.py",
+      "lines": 96,
+      "sha256": "1d0e69597a2dcc7218593c1cf346e28708ce0e304376806b735ff991d6b1b25a",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\basket_run\\keep_awake.py",
+      "lines": 12,
+      "sha256": "b4b5482dcd8be3f85c92ff98a428c32a772e7a5a44070d95a8cec0a1f8c4d037",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\native_queue.py",
+      "lines": 60,
+      "sha256": "ff6dafad90c3697eac30dfaa61d08777141484dc9adfaaa4c58e7befef3096f2",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\basket_run\\preliminary_forex.py",
+      "lines": 23,
+      "sha256": "4aca528c06f6c99761fb55fdd8901ea1151b9421240006fb6f2f5baec929e769",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\prepare.py",
+      "lines": 87,
+      "sha256": "9daf4bcd71a930d4e095c6ab4db646ee46c9676300c740260e3a254a5e1aa6f8",
+      "function_definitions": 1
+    },
+    {
+      "path": "checks\\basket_run\\range_checks.py",
+      "lines": 128,
+      "sha256": "d3d0ce282417cb4de0c7b66133623696d710e83505c2a12d3dce99117095e9a3",
+      "function_definitions": 5
+    },
+    {
+      "path": "checks\\basket_run\\resume_runs.py",
+      "lines": 20,
+      "sha256": "0940c56bf6c5e34d3eaed760d4ad9e270bf3100885882b90de47f026636f453a",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\run_control.py",
+      "lines": 169,
+      "sha256": "5944160bc870e5c51632dc9e71a87524f4403cc9e739028d0e776529f8084b16",
+      "function_definitions": 9
+    },
+    {
+      "path": "checks\\basket_run\\run_spread_diagnostic.py",
+      "lines": 67,
+      "sha256": "71f658a6cea34f1be9b351451b274f2279c6a26ab43d5ba49c8cbf79275893e3",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\ui_start.py",
+      "lines": 70,
+      "sha256": "26a24dc19006dd52ebd6c6d44a422385c2cd8b6d2735659c716e31874d2575ce",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\verify_artifacts.py",
+      "lines": 57,
+      "sha256": "d3ea8dca4190a6b8228aaf4622da368a93b14754c7de3f2dcc0c5ded35e2acd6",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\basket_run\\write_reports.py",
+      "lines": 202,
+      "sha256": "279ad2955f90a0175a3c68e0ee53bdedd6a1c0a741f747ec595be9a2b9f2ac99",
+      "function_definitions": 8
+    },
+    {
+      "path": "checks\\clock\\run_spring.py",
+      "lines": 52,
+      "sha256": "5ac2d966c75672f7a8c3267b56a8aa7a9cef9abce911a6c906ef7f883db2a8aa",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\clock\\spring_ui_start.py",
+      "lines": 71,
+      "sha256": "b6bc1a1266279cae02ca7a1fac250a4c22260e3c0479739c479701df3be6b6f4",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\clock\\verify_clock.py",
+      "lines": 75,
+      "sha256": "7d1cc0cb46c1b5994e03b3bf1a57386d393ef5dabe64bd1a7337bc38a035923e",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\clock\\write_findings.py",
+      "lines": 139,
+      "sha256": "8222e2753a3f71412e76968617316297b78c067839e8926331b0daebb38472fc",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\daily_limit_disabled\\2026-11-11\\runtime_ui.py",
+      "lines": 147,
+      "sha256": "d8f2f46a61a8e6cb2973979f7c47b2fa9d4b615e830832013716ff2040e4da44",
+      "function_definitions": 10
+    },
+    {
+      "path": "checks\\daily_limit_disabled\\2026-11-11\\verify.py",
+      "lines": 59,
+      "sha256": "fe5bb65d9f3f9d88f356dbeefd948d285da1f586a082482694e1647244b345cb",
+      "function_definitions": 5
+    },
+    {
+      "path": "checks\\demo_package\\activation_2026-10-24\\attach_ui.py",
+      "lines": 101,
+      "sha256": "2cd71affeba43ec8fdc2b9fd74d238293a28b841c6a24f9620795f3616947af7",
+      "function_definitions": 6
+    },
+    {
+      "path": "checks\\demo_package\\activation_2026-10-24\\record_activation.py",
+      "lines": 136,
+      "sha256": "22ba03e6dc50be1a7d0acb79bca5565b45d22c87f812c10cd04e0fb2899a39c8",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\demo_package\\equity_logger\\check_audit.py",
+      "lines": 83,
+      "sha256": "2969b2a7959c7eb27d13d96c17c076993cb8711511babbb4ca153bd603d439d3",
+      "function_definitions": 11
+    },
+    {
+      "path": "checks\\demo_package\\history\\aa42_preflight\\audit_frozen_build.py",
+      "lines": 199,
+      "sha256": "58292b47ec549f93d2b73865a853015781d6956db71505f43cb277c5c24917fc",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\demo_package\\logs\\config_drift\\state_now\\capture_inputs.py",
+      "lines": 94,
+      "sha256": "3b8625da84aa3c9fc4cc6e0cc2274e093f95d4feb2863cdcfb9689f74b36a93a",
+      "function_definitions": 6
+    },
+    {
+      "path": "checks\\demo_package\\logs\\daily\\2026-10-26\\observe_and_review.py",
+      "lines": 450,
+      "sha256": "83959c2a1e018a1331957c178faf9e7ab1b8db4e0ac416f43ad1ebcfbdd6b868",
+      "function_definitions": 11
+    },
+    {
+      "path": "checks\\demo_package\\restore_2026-10-25\\finalize_evidence.py",
+      "lines": 177,
+      "sha256": "58514951cec7dbdefeb7beebf3e2e8e695797be228d34204e819b35807e74888",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\demo_package\\restore_2026-10-25\\restore_ui.py",
+      "lines": 41,
+      "sha256": "1793e64739571ab40bf803267deb41abec7a7706253cd6a23f3dbdc9183f8fee",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\demo_package\\tools\\audit_equity.py",
+      "lines": 103,
+      "sha256": "acc66cb38488e23b2bb77ce8a47439a3548c363f07575ff9d5448f3ffebe0495",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\demo_package\\tools\\check_tools.py",
+      "lines": 115,
+      "sha256": "f98f3185066ab514402c8fca2c20e4818eb62064c998076f79430701e62cd5c5",
+      "function_definitions": 16
+    },
+    {
+      "path": "checks\\demo_package\\tools\\compare_trades.py",
+      "lines": 138,
+      "sha256": "93004cd7bdbd3e5c4bb63758e795e6270cf8ac13b8ab7df6d79b48f6420d0c77",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\demo_package\\tools\\daily_monitor.py",
+      "lines": 601,
+      "sha256": "9ad6be6b74b6bf617027f7cb7ebf677ac1bc7d03fc7b4a53fad1c3f6b87ed369",
+      "function_definitions": 19
+    },
+    {
+      "path": "checks\\demo_package\\tools\\extract_experts.py",
+      "lines": 115,
+      "sha256": "8b38f98c4a1c964a4e903bca7ae4d9853d3264ac1f6b6c3b19f3825ccc3849d0",
+      "function_definitions": 5
+    },
+    {
+      "path": "checks\\demo_package\\tools\\namespace.py",
+      "lines": 23,
+      "sha256": "1b8a73aa7dc8ace8ca029f0c7e684fa8813f00ca8733cba7c30ad66bd454756c",
+      "function_definitions": 1
+    },
+    {
+      "path": "checks\\demo_package\\tools\\refresh_archive.py",
+      "lines": 31,
+      "sha256": "30a9460c14568aacd83bf80e982e296e01ecd26d2843ff8548b223cfc2ed4de8",
+      "function_definitions": 1
+    },
+    {
+      "path": "checks\\demo_package\\tools\\verify_frozen_files.py",
+      "lines": 52,
+      "sha256": "51fa3b52e0afb8f9ef138bd4125147d9f9f557a94e26c2df96de417f7668fa0a",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\dollar_risk_2026-11-11\\runtime_ui.py",
+      "lines": 101,
+      "sha256": "7028519088b9ce22c8e7f0264232324d17cd1575da7bb6b9ed730998908f96e3",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\eurusd\\audit_eurusd.py",
+      "lines": 194,
+      "sha256": "432dd18b060bc1e70864ca1a1855ddbce5eaccd08ccb800c4c4ec27cb66a426f",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\eurusd\\run_range_diagnostics.py",
+      "lines": 60,
+      "sha256": "d654bb653781e039cdc439b03fcd3e5eeff15887dc847cac8652fb0e9938fad9",
+      "function_definitions": 1
+    },
+    {
+      "path": "checks\\exit_review\\2026-11-11\\analyze.py",
+      "lines": 30,
+      "sha256": "2e4b8033721ffd871e9eb7597feb98877c5b5793cfd308376ceeb63d35cbe550",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\fixed_lot_mechanics\\audit_mechanics.py",
+      "lines": 176,
+      "sha256": "cbe82cdcb72ce19977ce13b9887bba004e2aa19b8e5283adf23a66d5d06ce65a",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\hold_losing_to_sl\\2026-11-10\\runtime_ui.py",
+      "lines": 126,
+      "sha256": "93a6b75b5e4133ab66968d10ee21e7aa06d5929a7ddd9b8b52f3d42934838e5a",
+      "function_definitions": 5
+    },
+    {
+      "path": "checks\\hold_losing_to_sl\\2026-11-10\\verify.py",
+      "lines": 79,
+      "sha256": "847ebd7890f27a21a9f0173eca44a0bf35b70f88e7773d40b6358d5ea1be60f9",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\logging_build\\audit_symbol.py",
+      "lines": 208,
+      "sha256": "f79cca6dd478de4a56c6ae8793687dd0be008e5c2c8e3fe79549edc78f81b718",
+      "function_definitions": 5
+    },
+    {
+      "path": "checks\\logging_build\\restore_tester.py",
+      "lines": 39,
+      "sha256": "70a62ee5cb261e61e5ace132afdd4f668e454b88655e2a1520f1268649562ee4",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\logging_build\\run_checks.py",
+      "lines": 76,
+      "sha256": "ac3756125a00868bb3a23c2a3bbb9cded69176683d1d774e2c75fb72a72560f2",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\logging_build\\ui_harness.py",
+      "lines": 70,
+      "sha256": "579ec00f099f03d9c1c9aff25003215ece1ad00bff0965ad3b9909097249d163",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\logging_build\\ui_production.py",
+      "lines": 70,
+      "sha256": "2b1ffb76ef9c52d459f737b076fda36fdc91d9fbc52532f2dc19c8f32254f7e3",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\audit_run.py",
+      "lines": 84,
+      "sha256": "beeda083fc9173de5734c62778aca83db32cc67025e7849a32918674126ac37a",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\final_audit.py",
+      "lines": 95,
+      "sha256": "9c0ea1e2bd7b1c8f0e3f0a630e69174d21c8b504b787368faa7ffe78429cfa51",
+      "function_definitions": 1
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\fixture_runs.py",
+      "lines": 121,
+      "sha256": "18fa91cd9ab2744ce554e0af4a43f4262fa917d876373d8ef136683f46d7b214",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\restore_idle.py",
+      "lines": 57,
+      "sha256": "970d1efe1da1c66940be605460ced891ecc4d115da11f1778361bdfaec954bf6",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\runner.py",
+      "lines": 13,
+      "sha256": "5b31d7a1d7b7095a84e07c61b15d85becd043e775846052c856aa43404032dd6",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\ui_harness.py",
+      "lines": 70,
+      "sha256": "579ec00f099f03d9c1c9aff25003215ece1ad00bff0965ad3b9909097249d163",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\ui_production.py",
+      "lines": 70,
+      "sha256": "2b1ffb76ef9c52d459f737b076fda36fdc91d9fbc52532f2dc19c8f32254f7e3",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\verify_source.py",
+      "lines": 94,
+      "sha256": "34e87d95b674d1bf4a70a9727d889450171d84d68175f809ff6243f5366b6c1e",
+      "function_definitions": 1
+    },
+    {
+      "path": "checks\\more_trades_2026-11-11\\runtime_ui.py",
+      "lines": 125,
+      "sha256": "d471bcc8e318a7c1c0d0439084564b9e89df3a2c885f6d4c257a4d5e5acd19ef",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\pc_readiness\\battery_time_2026-10-25_141225\\finalize_report.py",
+      "lines": 108,
+      "sha256": "83402bfbb23e2c3e0539ee75fb32fc3a251e8a3fd293708b6b44e37b7e124af0",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\restart\\audit_symbol.py",
+      "lines": 208,
+      "sha256": "f79cca6dd478de4a56c6ae8793687dd0be008e5c2c8e3fe79549edc78f81b718",
+      "function_definitions": 5
+    },
+    {
+      "path": "checks\\restart\\compare_results.py",
+      "lines": 60,
+      "sha256": "e6b7a6563508b77f99db5d9883a772a99b769cbca7b2251ca1be8bdc44b5e2b0",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\restart\\finish_checks.py",
+      "lines": 134,
+      "sha256": "978f4a51b3ea1898d612ee06decf61a20e0277fcef9da8b1ceb683e46d0c9168",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\restart\\namespace.py",
+      "lines": 23,
+      "sha256": "1b8a73aa7dc8ace8ca029f0c7e684fa8813f00ca8733cba7c30ad66bd454756c",
+      "function_definitions": 1
+    },
+    {
+      "path": "checks\\restart\\restore_tester.py",
+      "lines": 39,
+      "sha256": "70a62ee5cb261e61e5ace132afdd4f668e454b88655e2a1520f1268649562ee4",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\restart\\run_checks.py",
+      "lines": 76,
+      "sha256": "d82b889fa4ba79169020425b19279d8564794af0bf6fad4ae25b8c0adb8a8688",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\restart\\ui_harness.py",
+      "lines": 70,
+      "sha256": "579ec00f099f03d9c1c9aff25003215ece1ad00bff0965ad3b9909097249d163",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\restart\\ui_production.py",
+      "lines": 70,
+      "sha256": "2b1ffb76ef9c52d459f737b076fda36fdc91d9fbc52532f2dc19c8f32254f7e3",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\restart\\write_reports.py",
+      "lines": 222,
+      "sha256": "bd8e3932109d3485ed5b6c68944aef9ec7a4f891d44818ed909f2a1a371366ca",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\restart\\package\\namespace.py",
+      "lines": 23,
+      "sha256": "1b8a73aa7dc8ace8ca029f0c7e684fa8813f00ca8733cba7c30ad66bd454756c",
+      "function_definitions": 1
+    },
+    {
+      "path": "checks\\sizing_fix\\audit_symbol.py",
+      "lines": 208,
+      "sha256": "f79cca6dd478de4a56c6ae8793687dd0be008e5c2c8e3fe79549edc78f81b718",
+      "function_definitions": 5
+    },
+    {
+      "path": "checks\\sizing_fix\\autumn_ranges.py",
+      "lines": 17,
+      "sha256": "7771777c6d9450a7d12e14edf2dcce111ca14cd5727ceefc67576c7994750403",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\sizing_fix\\impact.py",
+      "lines": 75,
+      "sha256": "f84fd782dc78b910d49b7c5de1f045dd1a8619b0ed2ed94afa39b6a20dec0f8f",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\sizing_fix\\run_regressions.py",
+      "lines": 53,
+      "sha256": "75a47e25cb6485981251755c8d3dd77de825107eccb0d2b1b31d70fd0a66a116",
+      "function_definitions": 2
+    },
+    {
+      "path": "checks\\sizing_fix\\ui_start.py",
+      "lines": 70,
+      "sha256": "2b1ffb76ef9c52d459f737b076fda36fdc91d9fbc52532f2dc19c8f32254f7e3",
+      "function_definitions": 0
+    },
+    {
+      "path": "checks\\sizing_fix\\write_reports.py",
+      "lines": 234,
+      "sha256": "7f770a83caddb32f486c92890228783acc329e1d139070dab38a208c740691ac",
+      "function_definitions": 6
+    },
+    {
+      "path": "checks\\sizing_fix\\final_check\\check.py",
+      "lines": 272,
+      "sha256": "ccf253d125912289afb3752bff39f130cfeff78c9712dbefa48a20d0b758e1ca",
+      "function_definitions": 11
+    },
+    {
+      "path": "checks\\sizing_fix\\final_check\\write_findings.py",
+      "lines": 193,
+      "sha256": "59f6cfa59feba4f11ccda94812528e58e53095581ae17e2ba1fcfdc82a2da7b8",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\sizing_fix\\prompt1_review\\review.py",
+      "lines": 141,
+      "sha256": "0f62c5652dd3bde24903b0aa41e504ebb1408dd8bfc7af54be06810acd83f703",
+      "function_definitions": 6
+    },
+    {
+      "path": "checks\\unlimited_entries\\2026-11-11\\runtime_ui.py",
+      "lines": 62,
+      "sha256": "8a34493f81264c580d6a8e8ba08fdb0ef995eff56f5e94bb7faad8ec838459cf",
+      "function_definitions": 3
+    },
+    {
+      "path": "checks\\unlimited_entries\\2026-11-11\\verify.py",
+      "lines": 60,
+      "sha256": "7d61308e37037bd84911585970888511a89d1318eec4a9b0d5b4138e8d310bd7",
+      "function_definitions": 4
+    },
+    {
+      "path": "checks\\week_diagnosis\\analyze_week.py",
+      "lines": 66,
+      "sha256": "a43003c470e58eedc7a515b124892cc828c518de352cf22a9eeefb18ed153166",
+      "function_definitions": 1
+    },
+    {
+      "path": "checks\\week_diagnosis\\run_variant.py",
+      "lines": 87,
+      "sha256": "5d357dd873b34af449e0f3b7ba8447b29e4e80434cdfbbb98468d31d365527fa",
+      "function_definitions": 1
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "previous_stage": "step3_daily_limit",
+  "changes": {
+    "InpHoldLosingToSL": {
+      "before": "true",
+      "after": "false"
+    }
+  },
+  "input_count": 78,
+  "preset_sha256": "67d0c0f1e6e5b86d11bdbf04e121335da960870e89e0fee2140f5859db08cb76"
+}

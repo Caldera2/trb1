@@ -1,0 +1,166 @@
+[
+  {
+    "date": "2026-03-06",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.1609,
+      "low": 1.16017
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.1609,
+      "low": 1.16017
+    }
+  },
+  {
+    "date": "2026-03-09",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.15686,
+      "low": 1.15512
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15686,
+      "low": 1.15512
+    }
+  },
+  {
+    "date": "2026-07-22",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.14095,
+      "low": 1.14069
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.14095,
+      "low": 1.14069
+    }
+  },
+  {
+    "date": "2026-08-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.16775,
+      "low": 1.16731
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.16775,
+      "low": 1.16731
+    }
+  },
+  {
+    "date": "2026-09-15",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.15375,
+      "low": 1.1534
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15375,
+      "low": 1.1534
+    }
+  },
+  {
+    "date": "2026-10-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.12344,
+      "low": 1.12317
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.12344,
+      "low": 1.12317
+    }
+  },
+  {
+    "date": "2026-09-08",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 29,
+      "high": 1.16263,
+      "low": 1.16232
+    },
+    "missing_M1_minutes": [
+      "08:02"
+    ],
+    "M5": {
+      "bars": 6,
+      "high": 1.16263,
+      "low": 1.16232
+    }
+  },
+  {
+    "date": "2026-03-06",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "16:30",
+    "server_end": "17:00",
+    "M1": {
+      "bars": 30,
+      "high": 1.15737,
+      "low": 1.15531
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15737,
+      "low": 1.15531
+    }
+  },
+  {
+    "date": "2026-03-09",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "15:30",
+    "server_end": "16:00",
+    "M1": {
+      "bars": 30,
+      "high": 1.15871,
+      "low": 1.15698
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15871,
+      "low": 1.15698
+    }
+  }
+]

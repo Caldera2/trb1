@@ -1,0 +1,1 @@
+History preparation failed before EA initialization. No completed native HTML/Orders/Deals result exists. The Backtest tab may retain the prior successful symbol and was deliberately not exported. This folder contains the actual attempted config/preset and complete available native log segment.

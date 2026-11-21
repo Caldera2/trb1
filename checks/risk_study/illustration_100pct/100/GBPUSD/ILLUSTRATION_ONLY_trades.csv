@@ -1,0 +1,4 @@
+﻿symbol,risk_pct,entry_time,side,volume,entry_price,original_SL,original_TP,balance_before,exit_time,exit_price,net,balance_after,return_fraction,exit_comment,daily_guard_close
+GBPUSD,100.0,2026.07.30 09:15:00,sell,5.15,1.3336,1.33554,1.32972,1000.0,2026.07.30 09:15:00,1.33369,-46.35,953.65,-0.04635,ORB|DAILYLOSS,True
+GBPUSD,100.0,2026.10.12 09:15:00,buy,6.71,1.32487,1.32345,1.32771,953.65,2026.10.12 09:15:00,1.32481,-40.26,913.39,-0.042216746185707546,ORB|DAILYLOSS,True
+GBPUSD,100.0,2026.10.15 11:05:00,buy,6.0,1.32542,1.3239,1.32846,913.39,2026.10.15 11:05:01,1.32534,-48.0,865.39,-0.05255148403201261,ORB|DAILYLOSS,True

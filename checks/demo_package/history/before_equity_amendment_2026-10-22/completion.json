@@ -1,0 +1,28 @@
+{
+  "UTC": "2026-10-22T13:18:04.661020+00:00",
+  "status": "REVIEW PACKAGE COMPLETE; NOT ACTIVATED",
+  "reference_EA_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "reference_EA_bytes": 140802,
+  "MT5_MetaEditor_build": 6230,
+  "symbol_magics": {
+    "EURUSD": 26021201,
+    "GBPUSD": 26021202,
+    "USDJPY": 26021203
+  },
+  "inputs_per_symbol": 76,
+  "approved_differences": "InpMagic only",
+  "source_changed": false,
+  "installed_binary_changed": false,
+  "terminal_inputs_changed": false,
+  "chart_attached": false,
+  "EA_started": false,
+  "orders_sent": false,
+  "tester_started": false,
+  "daily_trade_export": "Detailed manual instructions plus offline Experts CSV script",
+  "comparison": "Offline normalized CSV tool; requires same-date verified tester coverage",
+  "pre_start": "2026-10-26 through 2026-11-01",
+  "official_start": "2026-11-02",
+  "manual_restarts": "NOT EXERCISED; c/d tester-only",
+  "commission_schedule": "NOT VERIFIED; exact setup check provided",
+  "not_verified": "Future range/clock checks, live final-magic trades, actual restart behavior, continuous equity DD, future same-date tester runs"
+}

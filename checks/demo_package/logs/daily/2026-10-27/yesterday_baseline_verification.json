@@ -1,0 +1,52 @@
+{
+  "broker_day": "20261026",
+  "rows": [
+    {
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "equity_baseline": 994.04,
+      "Lagos_log_time": "08:48:57.400",
+      "raw_line": "MJ\t0\t08:48:57.400\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261026 equity baseline 994.04"
+    },
+    {
+      "symbol": "EURUSD",
+      "magic": 26021201,
+      "equity_baseline": 994.04,
+      "Lagos_log_time": "08:48:57.404",
+      "raw_line": "MG\t0\t08:48:57.404\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261026 equity baseline 994.04"
+    },
+    {
+      "symbol": "GBPUSD",
+      "magic": 26021202,
+      "equity_baseline": 994.04,
+      "Lagos_log_time": "08:48:58.478",
+      "raw_line": "NJ\t0\t08:48:58.478\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261026 equity baseline 994.04"
+    },
+    {
+      "symbol": "GBPUSD",
+      "magic": 26021202,
+      "equity_baseline": 994.04,
+      "Lagos_log_time": "09:00:01.107",
+      "raw_line": "JM\t0\t09:00:01.107\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261026 equity baseline 994.04"
+    },
+    {
+      "symbol": "EURUSD",
+      "magic": 26021201,
+      "equity_baseline": 994.04,
+      "Lagos_log_time": "09:00:01.107",
+      "raw_line": "EN\t0\t09:00:01.107\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261026 equity baseline 994.04"
+    },
+    {
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "equity_baseline": 994.04,
+      "Lagos_log_time": "09:00:01.182",
+      "raw_line": "HD\t0\t09:00:01.182\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261026 equity baseline 994.04"
+    }
+  ],
+  "zero_baseline_found": false,
+  "global_variables_read_or_changed": false,
+  "positive_baseline_check": "PASS",
+  "daily_loss_guard_halt_test": "NOT EXERCISED",
+  "checked_UTC": "2026-10-26T13:55:23.079949+00:00"
+}

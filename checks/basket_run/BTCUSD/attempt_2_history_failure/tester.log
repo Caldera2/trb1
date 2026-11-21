@@ -1,0 +1,10 @@
+RF	0	20:47:17.553	Tester	Local network farm switched off
+CK	0	20:47:17.554	Tester	Cloud servers switched off
+RR	0	20:54:07.904	Tester	"ORB_EA.ex5" X64
+MF	0	20:54:08.177	Tester	BTCUSD: history check started
+QM	0	20:54:08.918	Tester	BTCUSD: preliminary downloading of M1 history started
+DI	0	20:54:09.018	Tester	BTCUSD: preliminary downloading of M1 history completed in 0:00:01.047
+PH	0	20:54:09.029	Tester	BTCUSD: preliminary downloading of history ticks started, it may take quite a long time
+DO	0	20:54:09.029	Tester	BTCUSD: "bases\Headway-Demo\ticks\BTCUSD\202610.tkc" download
+CR	0	20:54:42.240	Tester	BTCUSD: preliminary downloading of history ticks canceled
+ND	3	20:54:42.240	Tester	no history data, stop testing

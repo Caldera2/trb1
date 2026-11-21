@@ -1,0 +1,20 @@
+[
+  {
+    "stage": "basket_run",
+    "trading_deals": 82,
+    "net_USD": "61.96",
+    "final_balance_USD": "1054.96"
+  },
+  {
+    "stage": "sizing_fix",
+    "trading_deals": 82,
+    "net_USD": "61.24",
+    "final_balance_USD": "1054.24"
+  },
+  {
+    "stage": "restart",
+    "trading_deals": 82,
+    "net_USD": "61.24",
+    "final_balance_USD": "1054.24"
+  }
+]

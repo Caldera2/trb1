@@ -1,0 +1,1108 @@
+{
+  "report_fields": {
+    "Expert": "ORB_EA",
+    "Symbol": "XAUUSD",
+    "Period": "M5 (2026.07.21 - 2026.10.21)",
+    "Inputs": "01 Identity and signal=",
+    "Company": "Jarocel (Pty) Ltd",
+    "Currency": "USD",
+    "Initial Deposit": "994.00",
+    "Leverage": "1:1000",
+    "History Quality": "98% real ticks",
+    "Bars": "18120",
+    "Ticks": "37930364",
+    "Symbols": "0",
+    "Total Net Profit": "0.00",
+    "Balance Drawdown Absolute": "0.00",
+    "Equity Drawdown Absolute": "0.00",
+    "Gross Profit": "0.00",
+    "Balance Drawdown Maximal": "0.00 (0.00%)",
+    "Equity Drawdown Maximal": "0.00 (0.00%)",
+    "Gross Loss": "0.00",
+    "Balance Drawdown Relative": "0.00% (0.00)",
+    "Equity Drawdown Relative": "0.00% (0.00)",
+    "Profit Factor": "0.00",
+    "Expected Payoff": "0.00",
+    "Margin Level": "",
+    "Recovery Factor": "0.00",
+    "Sharpe Ratio": "0.00",
+    "Z-Score": "0.00 (0.00%)",
+    "AHPR": "0.0000 (0.00%)",
+    "LR Correlation": "0.00",
+    "OnTester result": "0",
+    "GHPR": "0.0000 (0.00%)",
+    "LR Standard Error": "0.00",
+    "Total Trades": "0",
+    "Short Trades (won %)": "0 (0.00%)",
+    "Long Trades (won %)": "0 (0.00%)",
+    "Total Deals": "0",
+    "Profit Trades (% of total)": "0 (0.00%)",
+    "Loss Trades (% of total)": "0 (0.00%)",
+    "Largest profit trade": "0.00",
+    "Largest loss trade": "0.00",
+    "Average profit trade": "0.00",
+    "Average loss trade": "0.00",
+    "Maximum consecutive wins ($)": "0 (0.00)",
+    "Maximum consecutive losses ($)": "0 (0.00)",
+    "Maximal consecutive profit (count)": "0.00 (0)",
+    "Maximal consecutive loss (count)": "0.00 (0)",
+    "Average consecutive wins": "0",
+    "Average consecutive losses": "0",
+    "Correlation (Profits,MFE)": "0.00",
+    "Correlation (Profits,MAE)": "0.00",
+    "Correlation (MFE,MAE)": "0.0000",
+    "Minimal position holding time": "0:00:00",
+    "Maximal position holding time": "0:00:00",
+    "Average position holding time": "0:00:00"
+  },
+  "block_counts": {
+    "risk-sized volume below broker minimum; never round risk upward": 109,
+    "closed higher-timeframe EMA": 72,
+    "spread points": 5
+  },
+  "range_days": 66,
+  "ranges": [
+    [
+      "0",
+      "20260721",
+      "4057.33",
+      "4048.22"
+    ],
+    [
+      "0",
+      "20260722",
+      "4130.23",
+      "4123.46"
+    ],
+    [
+      "0",
+      "20260723",
+      "4125.24",
+      "4119.30"
+    ],
+    [
+      "0",
+      "20260724",
+      "4031.89",
+      "4022.12"
+    ],
+    [
+      "0",
+      "20260727",
+      "4094.50",
+      "4085.96"
+    ],
+    [
+      "0",
+      "20260728",
+      "4043.35",
+      "4039.26"
+    ],
+    [
+      "0",
+      "20260729",
+      "4031.39",
+      "4026.23"
+    ],
+    [
+      "0",
+      "20260730",
+      "4047.00",
+      "4037.56"
+    ],
+    [
+      "0",
+      "20260731",
+      "4082.82",
+      "4079.20"
+    ],
+    [
+      "0",
+      "20260803",
+      "4065.35",
+      "4054.00"
+    ],
+    [
+      "0",
+      "20260804",
+      "4064.68",
+      "4057.28"
+    ],
+    [
+      "0",
+      "20260805",
+      "4142.52",
+      "4135.17"
+    ],
+    [
+      "0",
+      "20260806",
+      "4264.98",
+      "4252.92"
+    ],
+    [
+      "0",
+      "20260807",
+      "4271.18",
+      "4261.92"
+    ],
+    [
+      "0",
+      "20260810",
+      "4339.73",
+      "4332.66"
+    ],
+    [
+      "0",
+      "20260811",
+      "4408.88",
+      "4390.67"
+    ],
+    [
+      "0",
+      "20260812",
+      "4404.37",
+      "4392.00"
+    ],
+    [
+      "0",
+      "20260813",
+      "4406.59",
+      "4392.53"
+    ],
+    [
+      "0",
+      "20260814",
+      "4326.88",
+      "4317.11"
+    ],
+    [
+      "0",
+      "20260817",
+      "4399.18",
+      "4386.69"
+    ],
+    [
+      "0",
+      "20260818",
+      "4395.68",
+      "4390.55"
+    ],
+    [
+      "0",
+      "20260819",
+      "4350.35",
+      "4336.50"
+    ],
+    [
+      "0",
+      "20260820",
+      "4494.03",
+      "4483.00"
+    ],
+    [
+      "0",
+      "20260821",
+      "4540.58",
+      "4530.30"
+    ],
+    [
+      "0",
+      "20260824",
+      "4646.27",
+      "4635.67"
+    ],
+    [
+      "0",
+      "20260825",
+      "4647.64",
+      "4623.56"
+    ],
+    [
+      "0",
+      "20260826",
+      "4645.54",
+      "4639.83"
+    ],
+    [
+      "0",
+      "20260827",
+      "4621.33",
+      "4616.05"
+    ],
+    [
+      "0",
+      "20260828",
+      "4586.03",
+      "4577.92"
+    ],
+    [
+      "0",
+      "20260831",
+      "4440.64",
+      "4419.03"
+    ],
+    [
+      "0",
+      "20260901",
+      "4432.27",
+      "4425.01"
+    ],
+    [
+      "0",
+      "20260902",
+      "4313.78",
+      "4303.69"
+    ],
+    [
+      "0",
+      "20260903",
+      "4440.04",
+      "4421.97"
+    ],
+    [
+      "0",
+      "20260904",
+      "4474.87",
+      "4467.05"
+    ],
+    [
+      "0",
+      "20260907",
+      "4410.29",
+      "4397.37"
+    ],
+    [
+      "0",
+      "20260908",
+      "4437.48",
+      "4419.87"
+    ],
+    [
+      "0",
+      "20260909",
+      "4389.88",
+      "4380.51"
+    ],
+    [
+      "0",
+      "20260910",
+      "4420.58",
+      "4408.02"
+    ],
+    [
+      "0",
+      "20260911",
+      "4338.10",
+      "4327.78"
+    ],
+    [
+      "0",
+      "20260914",
+      "4332.41",
+      "4326.07"
+    ],
+    [
+      "0",
+      "20260915",
+      "4308.33",
+      "4295.16"
+    ],
+    [
+      "0",
+      "20260916",
+      "4327.16",
+      "4320.97"
+    ],
+    [
+      "0",
+      "20260917",
+      "4298.24",
+      "4284.55"
+    ],
+    [
+      "0",
+      "20260918",
+      "4369.43",
+      "4363.80"
+    ],
+    [
+      "0",
+      "20260921",
+      "4360.78",
+      "4352.44"
+    ],
+    [
+      "0",
+      "20260922",
+      "4347.03",
+      "4322.32"
+    ],
+    [
+      "0",
+      "20260923",
+      "4346.36",
+      "4339.93"
+    ],
+    [
+      "0",
+      "20260924",
+      "4295.89",
+      "4287.17"
+    ],
+    [
+      "0",
+      "20260925",
+      "4264.29",
+      "4255.70"
+    ],
+    [
+      "0",
+      "20260928",
+      "4197.25",
+      "4184.88"
+    ],
+    [
+      "0",
+      "20260929",
+      "4132.67",
+      "4125.50"
+    ],
+    [
+      "0",
+      "20260930",
+      "4182.24",
+      "4165.47"
+    ],
+    [
+      "0",
+      "20261001",
+      "4187.17",
+      "4179.13"
+    ],
+    [
+      "0",
+      "20261002",
+      "4192.11",
+      "4183.90"
+    ],
+    [
+      "0",
+      "20261005",
+      "4139.84",
+      "4130.35"
+    ],
+    [
+      "0",
+      "20261006",
+      "4125.45",
+      "4119.88"
+    ],
+    [
+      "0",
+      "20261007",
+      "4136.46",
+      "4131.03"
+    ],
+    [
+      "0",
+      "20261008",
+      "4135.59",
+      "4127.95"
+    ],
+    [
+      "0",
+      "20261009",
+      "4192.61",
+      "4182.04"
+    ],
+    [
+      "0",
+      "20261012",
+      "4195.72",
+      "4183.15"
+    ],
+    [
+      "0",
+      "20261013",
+      "4200.60",
+      "4194.15"
+    ],
+    [
+      "0",
+      "20261014",
+      "4165.95",
+      "4156.89"
+    ],
+    [
+      "0",
+      "20261015",
+      "4147.37",
+      "4140.48"
+    ],
+    [
+      "0",
+      "20261016",
+      "4175.78",
+      "4169.69"
+    ],
+    [
+      "0",
+      "20261019",
+      "4184.25",
+      "4173.93"
+    ],
+    [
+      "0",
+      "20261020",
+      "4144.25",
+      "4132.16"
+    ]
+  ],
+  "accepted_entries": [],
+  "stop_modifications": [],
+  "time_exits": [],
+  "issues": [],
+  "data_and_completion_lines": [
+    "CS\t0\t14:10:16.699\tTester\tinitial deposit 994.00 USD, leverage 1:1000",
+    "CS\t0\t14:10:18.740\tTicks\tXAUUSD: history ticks synchronized from 2026.07.22 to 2026.10.20",
+    "CS\t0\t14:10:22.225\tTicks\tXAUUSD : real ticks begin from 2026.07.22 00:00:00",
+    "CS\t0\t14:10:32.555\tTester\tfinal balance 994.00 USD",
+    "CS\t0\t14:10:32.599\tTester\tXAUUSD,M5: 37930364 ticks, 18120 bars generated. Environment synchronized in 0:00:02.048. Test passed in 0:00:13.867 (including ticks preprocessing 0:00:03.375)."
+  ],
+  "input_discrepancies": [],
+  "report_rows": [
+    [
+      "Strategy Tester Report"
+    ],
+    [
+      "Headway-Demo (Build 6230)"
+    ],
+    [
+      ""
+    ],
+    [
+      "Settings"
+    ],
+    [
+      "Expert:",
+      "ORB_EA"
+    ],
+    [
+      "Symbol:",
+      "XAUUSD"
+    ],
+    [
+      "Period:",
+      "M5 (2026.07.21 - 2026.10.21)"
+    ],
+    [
+      "Inputs:",
+      "01 Identity and signal="
+    ],
+    [
+      "",
+      "InpMagic=26021001"
+    ],
+    [
+      "",
+      "InpSignalTF=5"
+    ],
+    [
+      "",
+      "InpTouchEntry=false"
+    ],
+    [
+      "",
+      "InpRangeMinutes=30"
+    ],
+    [
+      "",
+      "InpMaxTrades=1"
+    ],
+    [
+      "",
+      "InpBufferMode=0"
+    ],
+    [
+      "",
+      "InpBufferPoints=10"
+    ],
+    [
+      "",
+      "InpATRPeriod=14"
+    ],
+    [
+      "",
+      "InpBufferATR=0.10"
+    ],
+    [
+      "",
+      "02 Broker clock (explicit in live AND tester)="
+    ],
+    [
+      "",
+      "InpBrokerUTCMinutes=120"
+    ],
+    [
+      "",
+      "InpBrokerDST=1"
+    ],
+    [
+      "",
+      "03 Session A="
+    ],
+    [
+      "",
+      "InpSessionA=true"
+    ],
+    [
+      "",
+      "InpZoneA=0"
+    ],
+    [
+      "",
+      "InpStartA=08:00"
+    ],
+    [
+      "",
+      "InpEndA=17:00"
+    ],
+    [
+      "",
+      "InpCutoffA=12:00"
+    ],
+    [
+      "",
+      "04 Session B (optional)="
+    ],
+    [
+      "",
+      "InpSessionB=false"
+    ],
+    [
+      "",
+      "InpZoneB=3"
+    ],
+    [
+      "",
+      "InpStartB=09:30"
+    ],
+    [
+      "",
+      "InpEndB=16:00"
+    ],
+    [
+      "",
+      "InpCutoffB=12:00"
+    ],
+    [
+      "",
+      "05 Stops, targets and management="
+    ],
+    [
+      "",
+      "InpStopMode=0"
+    ],
+    [
+      "",
+      "InpStopATR=1.5"
+    ],
+    [
+      "",
+      "InpTargetMode=0"
+    ],
+    [
+      "",
+      "InpTargetR=2.0"
+    ],
+    [
+      "",
+      "InpTargetRange=2.0"
+    ],
+    [
+      "",
+      "InpBreakEven=true"
+    ],
+    [
+      "",
+      "InpBreakEvenR=1.0"
+    ],
+    [
+      "",
+      "InpPartial=false"
+    ],
+    [
+      "",
+      "InpPartialR=1.0"
+    ],
+    [
+      "",
+      "InpPartialPercent=50.0"
+    ],
+    [
+      "",
+      "InpTrailing=0"
+    ],
+    [
+      "",
+      "InpTrailATR=1.0"
+    ],
+    [
+      "",
+      "InpTrailRange=0.5"
+    ],
+    [
+      "",
+      "InpHardExit=true"
+    ],
+    [
+      "",
+      "InpExitTime="
+    ],
+    [
+      "",
+      "06 Risk and execution="
+    ],
+    [
+      "",
+      "InpSizing=0"
+    ],
+    [
+      "",
+      "InpRiskPercent=0.5"
+    ],
+    [
+      "",
+      "InpFixedLots=0.01"
+    ],
+    [
+      "",
+      "InpMaxDailyLoss=2.0"
+    ],
+    [
+      "",
+      "InpMaxConsecutiveLosses=3"
+    ],
+    [
+      "",
+      "InpDeviationPoints=20"
+    ],
+    [
+      "",
+      "InpRetries=2"
+    ],
+    [
+      "",
+      "InpRetryDelayMs=200"
+    ],
+    [
+      "",
+      "07 Trend, range and volatility filters="
+    ],
+    [
+      "",
+      "InpEMAFilter=true"
+    ],
+    [
+      "",
+      "InpTrendTF=16385"
+    ],
+    [
+      "",
+      "InpEMAPeriod=200"
+    ],
+    [
+      "",
+      "InpVWAPFilter=false"
+    ],
+    [
+      "",
+      "InpRangeFilter=false"
+    ],
+    [
+      "",
+      "InpRangeMinATR=0.05"
+    ],
+    [
+      "",
+      "InpRangeMaxATR=0.80"
+    ],
+    [
+      "",
+      "InpVolatilityFilter=false"
+    ],
+    [
+      "",
+      "InpVolatilityDays=60"
+    ],
+    [
+      "",
+      "InpVolatilityLow=10"
+    ],
+    [
+      "",
+      "InpVolatilityHigh=90"
+    ],
+    [
+      "",
+      "08 Spread, news, weekday and gap filters="
+    ],
+    [
+      "",
+      "InpSpreadFilter=true"
+    ],
+    [
+      "",
+      "InpMaxSpreadPoints=40"
+    ],
+    [
+      "",
+      "InpNewsFilter=false"
+    ],
+    [
+      "",
+      "InpNewsBeforeMinutes=30"
+    ],
+    [
+      "",
+      "InpNewsAfterMinutes=30"
+    ],
+    [
+      "",
+      "InpNewsCurrencies="
+    ],
+    [
+      "",
+      "InpManualBlackouts="
+    ],
+    [
+      "",
+      "InpWeekdayFilter=true"
+    ],
+    [
+      "",
+      "InpMonday=true"
+    ],
+    [
+      "",
+      "InpTuesday=true"
+    ],
+    [
+      "",
+      "InpWednesday=true"
+    ],
+    [
+      "",
+      "InpThursday=true"
+    ],
+    [
+      "",
+      "InpFriday=true"
+    ],
+    [
+      "",
+      "InpSaturday=false"
+    ],
+    [
+      "",
+      "InpSunday=false"
+    ],
+    [
+      "",
+      "InpGapFilter=false"
+    ],
+    [
+      "",
+      "InpGapMaxATR=0.50"
+    ],
+    [
+      "",
+      "09 Display and diagnostics="
+    ],
+    [
+      "",
+      "InpVerbosity=1"
+    ],
+    [
+      "",
+      "InpPanel=true"
+    ],
+    [
+      "",
+      "InpPush=false"
+    ],
+    [
+      "",
+      "InpAlerts=false"
+    ],
+    [
+      "Company:",
+      "Jarocel (Pty) Ltd"
+    ],
+    [
+      "Currency:",
+      "USD"
+    ],
+    [
+      "Initial Deposit:",
+      "994.00"
+    ],
+    [
+      "Leverage:",
+      "1:1000"
+    ],
+    [
+      ""
+    ],
+    [
+      "Results"
+    ],
+    [
+      "History Quality:",
+      "98% real ticks"
+    ],
+    [
+      "Bars:",
+      "18120",
+      "Ticks:",
+      "37930364",
+      "Symbols:",
+      "0"
+    ],
+    [
+      "Total Net Profit:",
+      "0.00",
+      "Balance Drawdown Absolute:",
+      "0.00",
+      "Equity Drawdown Absolute:",
+      "0.00"
+    ],
+    [
+      "Gross Profit:",
+      "0.00",
+      "Balance Drawdown Maximal:",
+      "0.00 (0.00%)",
+      "Equity Drawdown Maximal:",
+      "0.00 (0.00%)"
+    ],
+    [
+      "Gross Loss:",
+      "0.00",
+      "Balance Drawdown Relative:",
+      "0.00% (0.00)",
+      "Equity Drawdown Relative:",
+      "0.00% (0.00)"
+    ],
+    [
+      ""
+    ],
+    [
+      "Profit Factor:",
+      "0.00",
+      "Expected Payoff:",
+      "0.00",
+      "Margin Level:",
+      ""
+    ],
+    [
+      "Recovery Factor:",
+      "0.00",
+      "Sharpe Ratio:",
+      "0.00",
+      "Z-Score:",
+      "0.00 (0.00%)"
+    ],
+    [
+      "AHPR:",
+      "0.0000 (0.00%)",
+      "LR Correlation:",
+      "0.00",
+      "OnTester result:",
+      "0"
+    ],
+    [
+      "GHPR:",
+      "0.0000 (0.00%)",
+      "LR Standard Error:",
+      "0.00",
+      "",
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      "Total Trades:",
+      "0",
+      "Short Trades (won %):",
+      "0 (0.00%)",
+      "Long Trades (won %):",
+      "0 (0.00%)"
+    ],
+    [
+      "Total Deals:",
+      "0",
+      "Profit Trades (% of total):",
+      "0 (0.00%)",
+      "Loss Trades (% of total):",
+      "0 (0.00%)"
+    ],
+    [
+      "",
+      "Largest profit trade:",
+      "0.00",
+      "Largest loss trade:",
+      "0.00"
+    ],
+    [
+      "",
+      "Average profit trade:",
+      "0.00",
+      "Average loss trade:",
+      "0.00"
+    ],
+    [
+      "",
+      "Maximum consecutive wins ($):",
+      "0 (0.00)",
+      "Maximum consecutive losses ($):",
+      "0 (0.00)"
+    ],
+    [
+      "",
+      "Maximal consecutive profit (count):",
+      "0.00 (0)",
+      "Maximal consecutive loss (count):",
+      "0.00 (0)"
+    ],
+    [
+      "",
+      "Average consecutive wins:",
+      "0",
+      "Average consecutive losses:",
+      "0"
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      "Correlation (Profits,MFE):",
+      "0.00",
+      "Correlation (Profits,MAE):",
+      "0.00",
+      "Correlation (MFE,MAE):",
+      "0.0000"
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      "Minimal position holding time:",
+      "0:00:00",
+      "Maximal position holding time:",
+      "0:00:00",
+      "Average position holding time:",
+      "0:00:00"
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Orders"
+    ],
+    [
+      "Open Time",
+      "Order",
+      "Symbol",
+      "Type",
+      "Volume",
+      "Price",
+      "S / L",
+      "T / P",
+      "Time",
+      "State",
+      "Comment"
+    ],
+    [
+      ""
+    ],
+    [
+      "Deals"
+    ],
+    [
+      "Time",
+      "Deal",
+      "Symbol",
+      "Type",
+      "Direction",
+      "Volume",
+      "Price",
+      "Order",
+      "Commission",
+      "Swap",
+      "Profit",
+      "Balance",
+      "Comment"
+    ],
+    [
+      "2026.07.21 00:00:00",
+      "1",
+      "",
+      "balance",
+      "",
+      "",
+      "",
+      "",
+      "0.00",
+      "0.00",
+      "994.00",
+      "994.00",
+      ""
+    ],
+    [
+      "",
+      "0.00",
+      "0.00",
+      "0.00",
+      "994.00",
+      ""
+    ],
+    [
+      ""
+    ]
+  ]
+}

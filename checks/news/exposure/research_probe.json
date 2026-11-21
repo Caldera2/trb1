@@ -1,0 +1,69 @@
+{
+  "observed_utc": "2026-11-18T09:56:08.171251+00:00",
+  "research_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal",
+  "research_data_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal",
+  "research_connected": true,
+  "research_trade_allowed": false,
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "trade_mode": 0
+  },
+  "current_tick_time_label": "2026-11-18T11:56:06+00:00",
+  "time_convention_probes": [
+    {
+      "interpretation": "report_wall_clock_label",
+      "query": "2026-07-27T09:05:00+00:00",
+      "count": 3,
+      "error": [
+        1,
+        "Success"
+      ],
+      "entry_ask_1_14098_matches": 1,
+      "first_quotes": [
+        {
+          "time": 1785143100,
+          "time_msc": 1785143100773,
+          "bid": 1.1409,
+          "ask": 1.1409799999999999
+        },
+        {
+          "time": 1785143100,
+          "time_msc": 1785143100848,
+          "bid": 1.14091,
+          "ask": 1.14099
+        },
+        {
+          "time": 1785143100,
+          "time_msc": 1785143100927,
+          "bid": 1.14092,
+          "ask": 1.141
+        }
+      ]
+    },
+    {
+      "interpretation": "UTC_subtract_summer_offset",
+      "query": "2026-07-27T06:05:00+00:00",
+      "count": 2,
+      "error": [
+        1,
+        "Success"
+      ],
+      "entry_ask_1_14098_matches": 0,
+      "first_quotes": [
+        {
+          "time": 1785132300,
+          "time_msc": 1785132300310,
+          "bid": 1.14039,
+          "ask": 1.14046
+        },
+        {
+          "time": 1785132300,
+          "time_msc": 1785132300800,
+          "bid": 1.14039,
+          "ask": 1.14047
+        }
+      ]
+    }
+  ]
+}

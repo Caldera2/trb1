@@ -1,0 +1,73 @@
+{
+  "captured_utc": "2026-11-11T08:07:24.632770+00:00",
+  "snapshot": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\incident_usdjpy\\snapshot_20261111_090721",
+  "actual_budget": "48.79250000",
+  "risk_percent": 5,
+  "equity_at_sizing_inferred_from_budget": "975.850000",
+  "baseline": 972.91,
+  "threshold_2pct_exact": "953.4518",
+  "logged_volume": 0.84,
+  "actual_entry_volume": 0.84,
+  "planned_entry_quote": 158.895,
+  "actual_entry_fill": 158.893,
+  "SL": 158.803,
+  "TP": 159.079,
+  "point": 0.001,
+  "digits": 3,
+  "pip_size": 0.01,
+  "planned_stop_pips": "9.2",
+  "actual_stop_pips": "9.0",
+  "signed_entry_slippage_pips": "-0.2",
+  "logged_planned_native_loss": 48.66,
+  "logged_planned_loss_budget_ratio": 0.9972844187118922,
+  "realised_all_in_loss": "47.61",
+  "realised_loss_budget_ratio": "0.9757647179382077163498488497",
+  "P5_max_loss": "56.1113750000",
+  "P5_arithmetic_pass": true,
+  "counterfactual_budget_at_0_5_percent": "4.87925000",
+  "counterfactual_loss_ratio_at_0_5_percent": "9.757647179382077163498488497",
+  "today_USDJPY_entry_deals": 1,
+  "today_USDJPY_position_ids": [
+    1452647900
+  ],
+  "current_native_calculations": [
+    {
+      "label": "logged_final_volume_planned_quote",
+      "volume": 0.84,
+      "entry": 158.895,
+      "SL": 158.803,
+      "native_profit_now": -48.66,
+      "native_loss_now": 48.66,
+      "ratio_to_logged_budget": 0.9972844187118922
+    },
+    {
+      "label": "actual_volume_actual_fill",
+      "volume": 0.84,
+      "entry": 158.893,
+      "SL": 158.803,
+      "native_profit_now": -47.61,
+      "native_loss_now": 47.61,
+      "ratio_to_logged_budget": 0.9757647179382077
+    },
+    {
+      "label": "hypothetical_0_08_lot_at_actual_fill",
+      "volume": 0.08,
+      "entry": 158.893,
+      "SL": 158.803,
+      "native_profit_now": -4.53,
+      "native_loss_now": 4.53,
+      "ratio_to_logged_budget": 0.0928421376236102
+    }
+  ],
+  "tick_at_or_before_client_send_mapped_to_broker_wall": {
+    "time": 1794386402,
+    "bid": 158.882,
+    "ask": 158.892,
+    "last": 0.0,
+    "volume": 0,
+    "time_msc": 1794386402276,
+    "flags": 230,
+    "volume_real": 0.0
+  },
+  "order_times_note": "Raw native seconds are retained. Broker-wall labels are checked against the native MQL export; Lagos is one hour earlier on these dates."
+}

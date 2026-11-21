@@ -1,0 +1,16 @@
+{
+  "equity_USD": 993,
+  "risk_percent": 0.5,
+  "budget_USD": 4.965,
+  "range_high": 1.1015,
+  "range_low_SL": 1.1,
+  "illustrative_entry": 1.1016,
+  "range_pips": 15,
+  "entry_buffer_pips": 1,
+  "entry_to_SL_pips": 16,
+  "loss_at_0_01_lot_USD": 1.6,
+  "raw_lots": 0.03103125,
+  "floor_lots": 0.03,
+  "actual_initial_SL_risk_USD": 4.8,
+  "illustrative_margin_USD": 3.3
+}

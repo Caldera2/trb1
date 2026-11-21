@@ -1,0 +1,188 @@
+{
+  "prepared_UTC": "2026-10-22T13:07:16.320703+00:00",
+  "build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "files": {
+    "ORB_EA.mq5": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.mq5",
+      "sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+      "bytes": 59769,
+      "mtime_UTC": "2026-10-22T12:15:42.475581+00:00"
+    },
+    "ORB_EA.ex5": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.ex5",
+      "sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+      "bytes": 140802,
+      "mtime_UTC": "2026-10-22T12:17:01.251136+00:00"
+    },
+    "ORB_Common.mqh": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Common.mqh",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "bytes": 6212,
+      "mtime_UTC": "2026-10-21T11:52:24.644959+00:00"
+    },
+    "ORB_Sizing.mqh": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Sizing.mqh",
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "bytes": 2233,
+      "mtime_UTC": "2026-10-21T23:07:12.404877+00:00"
+    },
+    "ORB_Range_Check.mq5": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.mq5",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.mq5",
+      "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "bytes": 2802,
+      "mtime_UTC": "2026-10-21T12:22:05.400958+00:00"
+    },
+    "ORB_Range_Check.ex5": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.ex5",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.ex5",
+      "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "bytes": 17756,
+      "mtime_UTC": "2026-10-21T18:02:55.430501+00:00"
+    }
+  },
+  "MT5_build": 6230,
+  "MetaEditor_build": 6230,
+  "baseline_trades": 137,
+  "restart_checks": 122,
+  "restart_failures": 0,
+  "source_evidence": "../logging_build/attempt_2/build_manifest.json",
+  "equity_logger": {
+    "files": {
+      "Equity_Logger.mq5": {
+        "package_path": "equity_logger/Equity_Logger.mq5",
+        "sha256": "397c8b742e0e1ccc90274406402e0b5a76508627df29760feba0b92d4503fddf",
+        "bytes": 9080,
+        "mtime_UTC": "2026-10-22T13:50:16.392386+00:00",
+        "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.mq5"
+      },
+      "Equity_Logger.ex5": {
+        "package_path": "equity_logger/Equity_Logger.ex5",
+        "sha256": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+        "bytes": 25588,
+        "mtime_UTC": "2026-10-22T13:50:20.039330+00:00",
+        "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.ex5"
+      }
+    },
+    "MT5_MetaEditor_build": 6230,
+    "compile_result": "0 errors, 0 warnings",
+    "sampling_interval_seconds": 60,
+    "monthly_output": "MQL5/Files/equity_log_YYYY-MM.csv (UTC month)",
+    "installed": true,
+    "attached": true,
+    "runtime_verified": true,
+    "restart_recovery_verified_live": true,
+    "native_call_allowlist_passed": true,
+    "offline_equity_audit_checks": 8,
+    "offline_equity_audit_failures": 0,
+    "restart_scope": "Native logger reattachment only; no Windows/terminal restart",
+    "activation_date": "2026-10-24"
+  },
+  "amendment_date": "2026-10-22",
+  "ORB_frozen_inventory_unchanged": true,
+  "activation_2026_10_24": {
+    "status": "PASS",
+    "chart_programs": [
+      {
+        "chart_id": "82284240355065",
+        "symbol": "EURUSD",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "3674336"
+      },
+      {
+        "chart_id": "82284247989037",
+        "symbol": "GBPUSD",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "2036172"
+      },
+      {
+        "chart_id": "82284254418140",
+        "symbol": "USDJPY",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "10554628"
+      },
+      {
+        "chart_id": "82284260113454",
+        "symbol": "USDCAD",
+        "period": "5",
+        "expert": "Equity_Logger",
+        "script": "ORB_Activation_Audit",
+        "window_handle": "4067196"
+      }
+    ],
+    "all_228_loaded_inputs_verified": true,
+    "algo_trading": true,
+    "commission_account_type": "Standard",
+    "commission_schedule_per_lot_per_side_USD": 0,
+    "actual_deal_costs": "Pending first closed ORB trade",
+    "no_positions_or_orders": true,
+    "logger_runtime_evidence": "activation_2026-10-24/logger_runtime.json",
+    "ORB_and_presets_unchanged": true
+  },
+  "restoration_2026_10_25": {
+    "observed_UTC": "2026-10-25T01:50:30.595152+00:00",
+    "status": "FOUR FROZEN INSTANCES RESTORED AND VERIFIED",
+    "authorization": "User: Verify and restore frozen instances",
+    "instances": [
+      {
+        "chart_id": "82284240355065",
+        "symbol": "EURUSD",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "133524"
+      },
+      {
+        "chart_id": "82284247989037",
+        "symbol": "GBPUSD",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "68000"
+      },
+      {
+        "chart_id": "82284254418140",
+        "symbol": "USDJPY",
+        "period": "5",
+        "expert": "ORB_EA",
+        "script": "",
+        "window_handle": "68008"
+      },
+      {
+        "chart_id": "82368160752674",
+        "symbol": "USDCAD",
+        "period": "5",
+        "expert": "Equity_Logger",
+        "script": "ORB_Activation_Audit",
+        "window_handle": "68016"
+      }
+    ],
+    "all_228_loaded_inputs_verified": true,
+    "frozen_ORB_files_verified": 6,
+    "logger_unchanged": true,
+    "algo_trading": true,
+    "positions": 0,
+    "orders": 0,
+    "saved_profile": "ORB_Forward_Frozen_20261025",
+    "profile_chart_count": 31,
+    "profile_inputs_verified": 228,
+    "MT5_restarted_by_restoration": false,
+    "MT5_PID": 14720,
+    "source_binary_preset_changes": false,
+    "logger_runtime": "restore_2026-10-25/logger_runtime.json",
+    "gap_remains_missing_evidence": true,
+    "actual_terminal_restart": "NOT EXERCISED",
+    "natural_trade_restart_cases": "NOT EXERCISED; no open trades during restoration",
+    "Monday_range_and_first_trade_checks": "PENDING"
+  }
+}

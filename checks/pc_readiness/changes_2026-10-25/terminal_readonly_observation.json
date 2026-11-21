@@ -1,0 +1,132 @@
+{
+  "read_only": true,
+  "main_window_title": "5636781 - Headway-Demo: Demo Account - Hedge - Jarocel (Pty) Ltd",
+  "chart_windows": [
+    {
+      "handle": 67722,
+      "title": "EURUSD,H1"
+    },
+    {
+      "handle": 67738,
+      "title": "USDCHF,H1"
+    },
+    {
+      "handle": 67750,
+      "title": "GBPUSD,H1"
+    },
+    {
+      "handle": 67782,
+      "title": "USDJPY,H1"
+    },
+    {
+      "handle": 329916,
+      "title": "XAUUSD,M5"
+    },
+    {
+      "handle": 67788,
+      "title": "XAUUSD,M5"
+    },
+    {
+      "handle": 67796,
+      "title": "XAUUSD,M5"
+    },
+    {
+      "handle": 67804,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 67812,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 67820,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 67828,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 67836,
+      "title": "GBPUSD,M5"
+    },
+    {
+      "handle": 67854,
+      "title": "USDJPY,M5"
+    },
+    {
+      "handle": 67876,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 67888,
+      "title": "GBPUSD,M5"
+    },
+    {
+      "handle": 133382,
+      "title": "USDJPY,M5"
+    },
+    {
+      "handle": 133402,
+      "title": "XAUUSD,M5"
+    },
+    {
+      "handle": 67894,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 67902,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 131338,
+      "title": "GBPUSD,M5"
+    },
+    {
+      "handle": 67918,
+      "title": "USDJPY,M5"
+    },
+    {
+      "handle": 67926,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 67936,
+      "title": "GBPUSD,M5"
+    },
+    {
+      "handle": 197290,
+      "title": "USDJPY,M5"
+    },
+    {
+      "handle": 67956,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 133498,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 133526,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 131748,
+      "title": "EURUSD,M5"
+    },
+    {
+      "handle": 67998,
+      "title": "GBPUSD,M5"
+    },
+    {
+      "handle": 68006,
+      "title": "USDJPY,M5"
+    },
+    {
+      "handle": 68014,
+      "title": "USDCAD,M1"
+    }
+  ],
+  "chart_count": 31,
+  "no_UI_actions_sent": true
+}

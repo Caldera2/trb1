@@ -1,0 +1,44 @@
+[
+  {
+    "TimeCreated": "2026-10-25T02:21:30.3510236+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎25T01:21:30.350506000Z from ‎2026‎-‎10‎-‎25T01:21:30.350343700Z.\r\nTime Delta: 0 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 3128).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎25T02:21:30.350506000Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  },
+  {
+    "TimeCreated": "2026-10-25T02:21:30.3495247+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎25T01:21:30.348990200Z from ‎2026‎-‎10‎-‎25T01:21:31.385724400Z.\r\nTime Delta: -1036 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 3128).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎25T02:21:30.348990200Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  },
+  {
+    "TimeCreated": "2026-10-24T21:06:52.3324049+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Id": 41,
+    "Message": "The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexpectedly."
+  },
+  {
+    "TimeCreated": "2026-10-24T21:06:48.4290277+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 12,
+    "Message": "The operating system started at system time ‎2026‎-‎10‎-‎24T20:06:47.500000000Z."
+  },
+  {
+    "TimeCreated": "2026-10-24T19:28:25.4280024+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎24T18:28:25.427273100Z from ‎2026‎-‎10‎-‎24T18:28:25.426830000Z.\r\nTime Delta: 0 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 7532).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎24T19:28:25.427273100Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  },
+  {
+    "TimeCreated": "2026-10-24T19:28:25.424975+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎24T18:28:25.424099800Z from ‎2026‎-‎10‎-‎24T18:28:25.423331800Z.\r\nTime Delta: 0 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 7532).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎24T19:28:25.424099800Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  },
+  {
+    "TimeCreated": "2026-10-24T19:28:25.4226711+01:00",
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Id": 1,
+    "Message": "The system time has changed to ‎2026‎-‎10‎-‎24T18:28:25.421848100Z from ‎2026‎-‎10‎-‎24T18:28:15.037872400Z.\r\nTime Delta: 10383 ms\r\n\r\nChange Reason: An application or system component changed the time.\r\nProcess: '\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe' (PID 7532).\r\n\r\nRTC time: ‎2026‎-‎10‎-‎24T19:28:25.421848100Z\r\nCurrent time zone bias: -60\r\nRTC time is in UTC: false\r\nSystem time was based on RTC time: false"
+  }
+]

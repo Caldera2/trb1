@@ -1,0 +1,38 @@
+[
+  {
+    "server_time_msc": 1791967800076,
+    "server_time_label": "2026-10-14 08:50:00",
+    "bid": 4156.16,
+    "ask": 4156.53,
+    "spread_points": 37.0,
+    "maximum_spread_points": 40,
+    "direction": "SHORT",
+    "range_high_SL": 4165.95,
+    "range_low": 4156.89,
+    "loss_at_minimum_lot_USD": 9.79,
+    "risk_budget_USD": 4.97,
+    "raw_risk_sized_lots": 0.005076608784473953,
+    "minimum_lot": 0.01,
+    "lot_step": 0.01,
+    "rounded_down_lots": 0.0,
+    "tick_count_in_two_second_window": 13
+  },
+  {
+    "server_time_msc": 1791969900229,
+    "server_time_label": "2026-10-14 09:25:00",
+    "bid": 4155.11,
+    "ask": 4155.47,
+    "spread_points": 36.0,
+    "maximum_spread_points": 40,
+    "direction": "SHORT",
+    "range_high_SL": 4165.95,
+    "range_low": 4156.89,
+    "loss_at_minimum_lot_USD": 10.84,
+    "risk_budget_USD": 4.97,
+    "raw_risk_sized_lots": 0.004584870848708488,
+    "minimum_lot": 0.01,
+    "lot_step": 0.01,
+    "rounded_down_lots": 0.0,
+    "tick_count_in_two_second_window": 18
+  }
+]

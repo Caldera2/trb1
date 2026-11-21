@@ -1,0 +1,32 @@
+[
+  {
+    "MQL5_source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\ORB_Sizing_Units.mq5",
+    "source_sha256": "159c58c990ee5982e58b89876cf36832d05cef00817786d219fdeac6f3388433",
+    "native_csv": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\UNIT_table.csv",
+    "csv_sha256": "841ab03d58d26462d7e790c5c7c99984600e1f1578d14851f010f4b1d29da490",
+    "included_rows": 32,
+    "sizing_function": "ORB_RiskVolume from ORB_Sizing.mqh",
+    "shared_helper_sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+    "full_EA_CalculateOrder_called": false
+  },
+  {
+    "MQL5_source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\prompt1_review\\ORB_Prompt1_Crypto_Units.mq5",
+    "source_sha256": "f0a14b1f38ab8a8fae0f617a8bf2832be045aa9f9ee950f28991d685d6592c3f",
+    "native_csv": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\prompt1_review\\crypto_units_native.csv",
+    "csv_sha256": "5f172aa3d73b999eec10e457ee5ec0c785eed378749bbd3e8de1b8518f8eb97a",
+    "included_rows": 18,
+    "sizing_function": "ORB_RiskVolume from ORB_Sizing.mqh",
+    "shared_helper_sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+    "full_EA_CalculateOrder_called": false
+  },
+  {
+    "MQL5_source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\ORB_Sizing_Boundary.mq5",
+    "source_sha256": "32d825de4d14d695878275b0871b3025d0ffaa3c8f97f3d97de45fe26b0de423",
+    "native_csv": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\UNIT_boundary.csv",
+    "csv_sha256": "80427ee1fc54f656140fa79b4a05c86bd6e0f534bafbe7cb82510c524a9fe19f",
+    "included_rows": 1,
+    "sizing_function": "ORB_RiskVolume from ORB_Sizing.mqh",
+    "shared_helper_sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+    "full_EA_CalculateOrder_called": false
+  }
+]

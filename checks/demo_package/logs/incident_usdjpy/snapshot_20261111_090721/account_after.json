@@ -1,0 +1,35 @@
+{
+  "login": 5636781,
+  "demo": true,
+  "balance": 925.51,
+  "equity": 916.81,
+  "margin": 97.03,
+  "currency": "USD",
+  "connected": true,
+  "algo_trading_allowed": true,
+  "data_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075",
+  "positions": [
+    {
+      "ticket": 1452937759,
+      "time": 1794391500,
+      "time_msc": 1794391500912,
+      "time_update": 1794391500,
+      "time_update_msc": 1794391500912,
+      "type": 1,
+      "magic": 26021201,
+      "identifier": 1452937759,
+      "reason": 3,
+      "volume": 0.87,
+      "price_open": 1.1153,
+      "sl": 1.11583,
+      "tp": 1.11424,
+      "price_current": 1.1154,
+      "swap": 0.0,
+      "profit": -8.7,
+      "symbol": "EURUSD",
+      "comment": "ORB|0|20261111",
+      "external_id": ""
+    }
+  ],
+  "orders": []
+}

@@ -1,0 +1,184 @@
+{
+  "observed_UTC": "2026-10-27T09:54:17.590395+00:00",
+  "observed_Lagos": "2026-10-27T10:54:17.590395+01:00",
+  "request": "Continue live-demo testing of fixed six-symbol basket",
+  "MT5_PID": 14020,
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "balance": 1002.24,
+    "equity": 1002.24,
+    "margin": 0.0
+  },
+  "connected": true,
+  "algo_trading_enabled": true,
+  "symbols": {
+    "EURUSD": {
+      "exists": true,
+      "specification": {
+        "trade_mode": 4,
+        "digits": 5,
+        "point": 1e-05,
+        "trade_tick_size": 1e-05,
+        "trade_tick_value": 1.0,
+        "trade_contract_size": 100000.0,
+        "volume_min": 0.01,
+        "volume_step": 0.01,
+        "trade_stops_level": 0,
+        "trade_freeze_level": 0,
+        "visible": true
+      },
+      "trade_mode_label": "SYMBOL_TRADE_MODE_FULL",
+      "last_tick": {
+        "time": 1793102051,
+        "bid": 1.11407,
+        "ask": 1.11414,
+        "last": 0.0,
+        "volume": 0,
+        "time_msc": 1793102051113,
+        "flags": 98,
+        "volume_real": 0.0
+      }
+    },
+    "GBPUSD": {
+      "exists": true,
+      "specification": {
+        "trade_mode": 4,
+        "digits": 5,
+        "point": 1e-05,
+        "trade_tick_size": 1e-05,
+        "trade_tick_value": 1.0,
+        "trade_contract_size": 100000.0,
+        "volume_min": 0.01,
+        "volume_step": 0.01,
+        "trade_stops_level": 0,
+        "trade_freeze_level": 0,
+        "visible": true
+      },
+      "trade_mode_label": "SYMBOL_TRADE_MODE_FULL",
+      "last_tick": {
+        "time": 1793102051,
+        "bid": 1.33159,
+        "ask": 1.33167,
+        "last": 0.0,
+        "volume": 0,
+        "time_msc": 1793102051295,
+        "flags": 98,
+        "volume_real": 0.0
+      }
+    },
+    "USDJPY": {
+      "exists": true,
+      "specification": {
+        "trade_mode": 4,
+        "digits": 3,
+        "point": 0.001,
+        "trade_tick_size": 0.001,
+        "trade_tick_value": 0.6341073670593905,
+        "trade_contract_size": 100000.0,
+        "volume_min": 0.01,
+        "volume_step": 0.01,
+        "trade_stops_level": 0,
+        "trade_freeze_level": 0,
+        "visible": true
+      },
+      "trade_mode_label": "SYMBOL_TRADE_MODE_FULL",
+      "last_tick": {
+        "time": 1793102051,
+        "bid": 157.691,
+        "ask": 157.702,
+        "last": 0.0,
+        "volume": 0,
+        "time_msc": 1793102051447,
+        "flags": 98,
+        "volume_real": 0.0
+      }
+    },
+    "BTCUSD": {
+      "exists": true,
+      "specification": {
+        "trade_mode": 3,
+        "digits": 2,
+        "point": 0.01,
+        "trade_tick_size": 0.01,
+        "trade_tick_value": 0.01,
+        "trade_contract_size": 1.0,
+        "volume_min": 0.01,
+        "volume_step": 0.01,
+        "trade_stops_level": 0,
+        "trade_freeze_level": 0,
+        "visible": true
+      },
+      "trade_mode_label": "SYMBOL_TRADE_MODE_CLOSEONLY",
+      "last_tick": {
+        "time": 1793102046,
+        "bid": 79719.26,
+        "ask": 79779.26,
+        "last": 0.0,
+        "volume": 0,
+        "time_msc": 1793102046709,
+        "flags": 102,
+        "volume_real": 0.0
+      }
+    },
+    "ETHUSD": {
+      "exists": true,
+      "specification": {
+        "trade_mode": 3,
+        "digits": 2,
+        "point": 0.01,
+        "trade_tick_size": 0.01,
+        "trade_tick_value": 0.01,
+        "trade_contract_size": 1.0,
+        "volume_min": 0.01,
+        "volume_step": 0.01,
+        "trade_stops_level": 0,
+        "trade_freeze_level": 0,
+        "visible": true
+      },
+      "trade_mode_label": "SYMBOL_TRADE_MODE_CLOSEONLY",
+      "last_tick": {
+        "time": 1793102050,
+        "bid": 2310.09,
+        "ask": 2314.83,
+        "last": 0.0,
+        "volume": 0,
+        "time_msc": 1793102050727,
+        "flags": 100,
+        "volume_real": 0.0
+      }
+    },
+    "SOLUSD": {
+      "exists": true,
+      "specification": {
+        "trade_mode": 3,
+        "digits": 2,
+        "point": 0.01,
+        "trade_tick_size": 0.01,
+        "trade_tick_value": 0.1,
+        "trade_contract_size": 10.0,
+        "volume_min": 0.01,
+        "volume_step": 0.01,
+        "trade_stops_level": 0,
+        "trade_freeze_level": 0,
+        "visible": true
+      },
+      "trade_mode_label": "SYMBOL_TRADE_MODE_CLOSEONLY",
+      "last_tick": {
+        "time": 1793102043,
+        "bid": 99.72,
+        "ask": 101.04,
+        "last": 0.0,
+        "volume": 0,
+        "time_msc": 1793102043269,
+        "flags": 100,
+        "volume_real": 0.0
+      }
+    }
+  },
+  "positions": [],
+  "orders": [],
+  "no_trades_or_settings_changes": true,
+  "scope": "Read-only availability recheck; existing live ORB instances remain frozen; no tester run launched"
+}

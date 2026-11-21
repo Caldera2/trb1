@@ -1,0 +1,178 @@
+[
+  {
+    "symbol": "EURUSD",
+    "date": "2025-10-24",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.16084,
+      "low": 1.16026
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.16084,
+      "low": 1.16026
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.16084,
+    "printed_low": 1.16026
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2025-10-27",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.16318,
+      "low": 1.16257
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.16318,
+      "low": 1.16257
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.16318,
+    "printed_low": 1.16257
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2025-10-31",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.15738,
+      "low": 1.15669
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15738,
+      "low": 1.15669
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.15738,
+    "printed_low": 1.15669
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2025-11-03",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.15377,
+      "low": 1.15341
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15377,
+      "low": 1.15341
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.15377,
+    "printed_low": 1.15341
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2025-10-24",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 153.034,
+      "low": 152.889
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 153.034,
+      "low": 152.889
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 153.034,
+    "printed_low": 152.889
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2025-10-27",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 153.141,
+      "low": 152.978
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 153.141,
+      "low": 152.978
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 153.141,
+    "printed_low": 152.978
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2025-10-31",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 154.096,
+      "low": 153.886
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 154.096,
+      "low": 153.886
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 154.096,
+    "printed_low": 153.886
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2025-11-03",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 154.23,
+      "low": 154.102
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 154.23,
+      "low": 154.102
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 154.23,
+    "printed_low": 154.102
+  }
+]

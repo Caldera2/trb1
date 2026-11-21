@@ -1,0 +1,41 @@
+{
+  "decision_date": "2026-10-26",
+  "sessions": {
+    "2026-10-26": {
+      "eligible": false,
+      "phase": "PRE_START",
+      "symbols": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      "reason": "Interrupted session: overnight shutdown and session-time restart; range was rebuilt after late startup. Both power actions were confirmed intentional by the user.",
+      "evidence": "logs/daily/2026-10-26/SESSION_STATUS.json",
+      "retain_native_trade_and_mechanics_evidence": true
+    },
+    "2026-10-27": {
+      "eligible": false,
+      "phase": "PRE_START",
+      "symbols": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      "reason": "Interrupted session: sleep/hibernate stopped samples across the opening range, native session-time disconnect, range rebuilt only after 10:26 Lagos reconnection. Not comparable with uninterrupted tester day.",
+      "evidence": "logs/daily/2026-10-27/host_interruption.json",
+      "retain_native_trade_and_mechanics_evidence": true,
+      "basis": "Apply interrupted-session comparability rule; not a change to strategy or inputs",
+      "operator_context": "User confirmed closed lid and unplugged PC while travelling; interrupted-session exclusion remains"
+    },
+    "2026-10-28": {
+      "eligible": false,
+      "phase": "PRE_START",
+      "symbols": ["EURUSD", "GBPUSD", "USDJPY"],
+      "reason": "Interrupted entry/management window: native connection loss 08:01-13:47 Lagos; GBPUSD reached 1R while offline and no BE modification was sent. Not comparable with an uninterrupted tester day.",
+      "evidence": "logs/daily/2026-10-28/AFTERNOON_STATUS.md",
+      "retain_native_trade_and_mechanics_evidence": true,
+      "basis": "Apply interrupted-session comparability rule; no strategy or input change"
+    }
+  },
+  "updated_UTC": "2026-10-28T12:55:23+00:00"
+}

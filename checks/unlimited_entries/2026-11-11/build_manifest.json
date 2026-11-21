@@ -1,0 +1,80 @@
+{
+  "captured_utc": "2026-11-11T07:46:47.257481+00:00",
+  "version": "1.03",
+  "installed_binary": {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+    "sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+    "bytes": 147228
+  },
+  "installed_source": {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+    "sha256": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6",
+    "bytes": 63159
+  },
+  "previous_binary": {
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\unlimited_entries\\2026-11-11\\before\\ORB_EA.ex5",
+    "sha256": "6c12cf12a181f588deab9cd45ce39850cb7877f7591dd23329ebc29a2b381bb0",
+    "bytes": 144816
+  },
+  "input_review": [
+    {
+      "symbol": "EURUSD",
+      "magic": 26021201,
+      "changes": [
+        {
+          "input": "InpMaxTrades",
+          "before": "1",
+          "after": "0"
+        }
+      ],
+      "unchanged_inputs": 76,
+      "risk_percent": 5,
+      "daily_equity_limit": 0,
+      "hold_losing_to_sl": true,
+      "consecutive_loss_limit": 3
+    },
+    {
+      "symbol": "GBPUSD",
+      "magic": 26021202,
+      "changes": [
+        {
+          "input": "InpMaxTrades",
+          "before": "1",
+          "after": "0"
+        }
+      ],
+      "unchanged_inputs": 76,
+      "risk_percent": 5,
+      "daily_equity_limit": 0,
+      "hold_losing_to_sl": true,
+      "consecutive_loss_limit": 3
+    },
+    {
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "changes": [
+        {
+          "input": "InpMaxTrades",
+          "before": "1",
+          "after": "0"
+        }
+      ],
+      "unchanged_inputs": 76,
+      "risk_percent": 5,
+      "daily_equity_limit": 0,
+      "hold_losing_to_sl": true,
+      "consecutive_loss_limit": 3
+    }
+  ],
+  "input_comparisons": 231,
+  "changed_inputs": 3,
+  "unchanged_inputs": 228,
+  "unit_checks": 22,
+  "unit_failures": 0,
+  "unit_native_order_requests": 0,
+  "one_position_per_symbol": true,
+  "fresh_signal_per_bar": true,
+  "uncertain_order_session_latch": "U plus session tag; preserved independently of unlimited count",
+  "legacy_unconfirmed_reservations": "blocked until history reconciles",
+  "historical_profitability_regression": "not run for intentional strategy change"
+}

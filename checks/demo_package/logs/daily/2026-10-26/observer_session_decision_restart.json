@@ -1,0 +1,7 @@
+{
+  "UTC": "2026-10-26T13:55:53.503539+00:00",
+  "stopped_only_read_only_observer_PID": 6812,
+  "reason": "Reload report-only user decisions: intentional power actions, baseline confirmation, comparison exclusion and host qualification",
+  "MT5_restarted": false,
+  "EA_inputs_or_globals_changed": false
+}

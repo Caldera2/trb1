@@ -1,0 +1,172 @@
+CS	0	18:12:12.524	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	18:12:12.529	Startup	Windows 11 build 26200, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 6 / 19 Gb memory, 9 / 237 Gb disk, UAC, GMT+1
+CS	0	18:12:12.540	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	18:12:12.565	Startup	cloud network mode is off
+CS	0	18:12:12.566	Startup	initialization finished
+CS	0	18:12:13.077	127.0.0.1	login (build 6230)
+CS	0	18:12:13.651	Network	22188 bytes of account info loaded
+CS	0	18:12:13.651	Network	1478 bytes of tester parameters loaded
+CS	0	18:12:13.651	Network	43716 bytes of input parameters loaded
+CS	0	18:12:13.653	Network	1579 bytes of symbols list loaded (300 symbols)
+CS	0	18:12:13.654	Tester	expert file added: Experts\ORB_EA.ex5. 125346 bytes loaded
+CS	0	18:12:13.887	Tester	6843 Mb available, 84 blocks set for ticks generating
+CS	0	18:12:13.887	Tester	initial deposit 994.00 USD, leverage 1:1000
+CS	0	18:12:13.889	Tester	successfully initialized
+CS	0	18:12:13.889	Network	126 Kb of total initialization data received
+CS	0	18:12:13.889	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	18:12:14.042	Symbols	XAUUSD: symbol to be synchronized
+CS	0	18:12:14.044	Symbols	XAUUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	18:12:14.051	History	XAUUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+CS	0	18:12:14.051	History	XAUUSD: history synchronized from 2025.01.02 to 2026.10.20
+CS	0	18:12:14.082	Ticks	XAUUSD: ticks synchronization started
+CS	0	18:12:14.084	Ticks	XAUUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	18:12:14.084	Ticks	XAUUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+CS	0	18:12:14.785	History	XAUUSD,M5: history cache allocated for 127032 bars and contains 125592 bars from 2025.01.02 01:00 to 2026.10.09 23:55
+CS	0	18:12:14.786	History	XAUUSD,M5: history begins from 2025.01.02 01:00
+CS	0	18:12:16.385	Tester	XAUUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	18:12:16.391	Tester	XAUUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.10.12 00:00 to 2026.10.17 00:00 started with inputs:
+CS	0	18:12:16.391	Tester	  01 Identity and signal=
+CS	0	18:12:16.391	Tester	  InpMagic=26021001
+CS	0	18:12:16.392	Tester	  InpSignalTF=5
+CS	0	18:12:16.392	Tester	  InpTouchEntry=false
+CS	0	18:12:16.393	Tester	  InpRangeMinutes=30
+CS	0	18:12:16.393	Tester	  InpMaxTrades=1
+CS	0	18:12:16.393	Tester	  InpBufferMode=0
+CS	0	18:12:16.393	Tester	  InpBufferPoints=10
+CS	0	18:12:16.393	Tester	  InpATRPeriod=14
+CS	0	18:12:16.393	Tester	  InpBufferATR=0.10
+CS	0	18:12:16.393	Tester	  02 Broker clock (explicit in live AND tester)=
+CS	0	18:12:16.393	Tester	  InpBrokerUTCMinutes=120
+CS	0	18:12:16.393	Tester	  InpBrokerDST=1
+CS	0	18:12:16.393	Tester	  03 Session A=
+CS	0	18:12:16.393	Tester	  InpSessionA=true
+CS	0	18:12:16.393	Tester	  InpZoneA=0
+CS	0	18:12:16.395	Tester	  InpStartA=08:00
+CS	0	18:12:16.395	Tester	  InpEndA=17:00
+CS	0	18:12:16.395	Tester	  InpCutoffA=12:00
+CS	0	18:12:16.395	Tester	  04 Session B (optional)=
+CS	0	18:12:16.395	Tester	  InpSessionB=false
+CS	0	18:12:16.396	Tester	  InpZoneB=3
+CS	0	18:12:16.396	Tester	  InpStartB=09:30
+CS	0	18:12:16.396	Tester	  InpEndB=16:00
+CS	0	18:12:16.396	Tester	  InpCutoffB=12:00
+CS	0	18:12:16.396	Tester	  05 Stops, targets and management=
+CS	0	18:12:16.397	Tester	  InpStopMode=0
+CS	0	18:12:16.397	Tester	  InpStopATR=1.5
+CS	0	18:12:16.397	Tester	  InpTargetMode=0
+CS	0	18:12:16.397	Tester	  InpTargetR=2.0
+CS	0	18:12:16.397	Tester	  InpTargetRange=2.0
+CS	0	18:12:16.397	Tester	  InpBreakEven=true
+CS	0	18:12:16.397	Tester	  InpBreakEvenR=1.0
+CS	0	18:12:16.397	Tester	  InpPartial=false
+CS	0	18:12:16.397	Tester	  InpPartialR=1.0
+CS	0	18:12:16.397	Tester	  InpPartialPercent=50.0
+CS	0	18:12:16.397	Tester	  InpTrailing=0
+CS	0	18:12:16.397	Tester	  InpTrailATR=1.0
+CS	0	18:12:16.397	Tester	  InpTrailRange=0.5
+CS	0	18:12:16.397	Tester	  InpHardExit=true
+CS	0	18:12:16.397	Tester	  InpExitTime=
+CS	0	18:12:16.397	Tester	  06 Risk and execution=
+CS	0	18:12:16.397	Tester	  InpSizing=0
+CS	0	18:12:16.397	Tester	  InpRiskPercent=0.5
+CS	0	18:12:16.397	Tester	  InpFixedLots=0.01
+CS	0	18:12:16.397	Tester	  InpMaxDailyLoss=2.0
+CS	0	18:12:16.397	Tester	  InpMaxConsecutiveLosses=3
+CS	0	18:12:16.399	Tester	  InpDeviationPoints=20
+CS	0	18:12:16.399	Tester	  InpRetries=2
+CS	0	18:12:16.399	Tester	  InpRetryDelayMs=200
+CS	0	18:12:16.399	Tester	  07 Trend, range and volatility filters=
+CS	0	18:12:16.399	Tester	  InpEMAFilter=true
+CS	0	18:12:16.399	Tester	  InpTrendTF=16385
+CS	0	18:12:16.399	Tester	  InpEMAPeriod=200
+CS	0	18:12:16.399	Tester	  InpVWAPFilter=false
+CS	0	18:12:16.399	Tester	  InpRangeFilter=false
+CS	0	18:12:16.399	Tester	  InpRangeMinATR=0.05
+CS	0	18:12:16.399	Tester	  InpRangeMaxATR=0.80
+CS	0	18:12:16.399	Tester	  InpVolatilityFilter=false
+CS	0	18:12:16.399	Tester	  InpVolatilityDays=60
+CS	0	18:12:16.399	Tester	  InpVolatilityLow=10
+CS	0	18:12:16.399	Tester	  InpVolatilityHigh=90
+CS	0	18:12:16.399	Tester	  08 Spread, news, weekday and gap filters=
+CS	0	18:12:16.399	Tester	  InpSpreadFilter=false
+CS	0	18:12:16.399	Tester	  InpMaxSpreadPoints=40
+CS	0	18:12:16.399	Tester	  InpNewsFilter=false
+CS	0	18:12:16.399	Tester	  InpNewsBeforeMinutes=30
+CS	0	18:12:16.399	Tester	  InpNewsAfterMinutes=30
+CS	0	18:12:16.399	Tester	  InpNewsCurrencies=
+CS	0	18:12:16.399	Tester	  InpManualBlackouts=
+CS	0	18:12:16.399	Tester	  InpWeekdayFilter=true
+CS	0	18:12:16.399	Tester	  InpMonday=true
+CS	0	18:12:16.399	Tester	  InpTuesday=true
+CS	0	18:12:16.399	Tester	  InpWednesday=true
+CS	0	18:12:16.399	Tester	  InpThursday=true
+CS	0	18:12:16.399	Tester	  InpFriday=true
+CS	0	18:12:16.399	Tester	  InpSaturday=false
+CS	0	18:12:16.399	Tester	  InpSunday=false
+CS	0	18:12:16.399	Tester	  InpGapFilter=false
+CS	0	18:12:16.399	Tester	  InpGapMaxATR=0.50
+CS	0	18:12:16.399	Tester	  09 Display and diagnostics=
+CS	0	18:12:16.399	Tester	  InpVerbosity=2
+CS	0	18:12:16.399	Tester	  InpPanel=true
+CS	0	18:12:16.399	Tester	  InpPush=false
+CS	0	18:12:16.399	Tester	  InpAlerts=false
+CS	0	18:12:19.727	History	XAUUSD,Daily: history cache allocated for 463 bars and contains 458 bars from 2025.01.02 00:00 to 2026.10.09 00:00
+CS	0	18:12:19.727	History	XAUUSD,Daily: history begins from 2025.01.02 00:00
+CS	0	18:12:23.073	History	XAUUSD,H1: history cache allocated for 10614 bars and contains 10494 bars from 2025.01.02 01:00 to 2026.10.09 23:00
+CS	0	18:12:23.073	History	XAUUSD,H1: history begins from 2025.01.02 01:00
+CS	0	18:12:23.075	ORB_EA (XAUUSD,M5)	2026.10.12 00:00:00   ORB [XAUUSD / 26021001] Broker day 20261012 equity baseline 994.00
+CS	0	18:12:23.078	ORB_EA (XAUUSD,M5)	2026.10.12 00:00:00   ORB [XAUUSD / 26021001] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	18:12:23.078	ORB_EA (XAUUSD,M5)	2026.10.12 00:00:00   ORB [XAUUSD / 26021001] News filter disabled by input
+CS	0	18:12:35.064	Ticks	XAUUSD : real ticks begin from 2026.07.22 00:00:00
+CS	0	18:12:39.875	History	XAUUSD,M1: history cache allocated for 633848 bars and contains 626646 bars from 2025.01.02 01:01 to 2026.10.09 23:57
+CS	0	18:12:40.791	History	XAUUSD,M1: 446 bars from 2026.10.12 01:05 to 2026.10.12 08:30 added
+CS	0	18:12:40.791	History	XAUUSD,M1: history begins from 2025.01.02 01:01
+CS	0	18:12:40.815	ORB_EA (XAUUSD,M5)	2026.10.12 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261012 range high=4195.72 low=4183.15 server [2026.10.12 08:00,2026.10.12 08:30)
+CS	0	18:12:40.914	ORB_EA (XAUUSD,M5)	2026.10.12 09:20:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:40.914	ORB_EA (XAUUSD,M5)	2026.10.12 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	18:12:41.195	ORB_EA (XAUUSD,M5)	2026.10.12 10:45:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:41.195	ORB_EA (XAUUSD,M5)	2026.10.12 10:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	18:12:41.366	ORB_EA (XAUUSD,M5)	2026.10.12 10:55:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:41.366	ORB_EA (XAUUSD,M5)	2026.10.12 10:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	18:12:42.724	ORB_EA (XAUUSD,M5)	2026.10.13 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261013 equity baseline 994.00
+CS	0	18:12:43.177	ORB_EA (XAUUSD,M5)	2026.10.13 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261013 range high=4200.60 low=4194.15 server [2026.10.13 08:00,2026.10.13 08:30)
+CS	0	18:12:43.225	ORB_EA (XAUUSD,M5)	2026.10.13 08:40:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:43.225	ORB_EA (XAUUSD,M5)	2026.10.13 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	18:12:48.317	ORB_EA (XAUUSD,M5)	2026.10.14 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261014 equity baseline 994.00
+CS	0	18:12:48.755	ORB_EA (XAUUSD,M5)	2026.10.14 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261014 range high=4165.95 low=4156.89 server [2026.10.14 08:00,2026.10.14 08:30)
+CS	0	18:12:48.766	ORB_EA (XAUUSD,M5)	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:48.766	ORB_EA (XAUUSD,M5)	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+CS	0	18:12:48.766	ORB_EA (XAUUSD,M5)	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] ORB|0|20261014 confirmed close crossing SHORT
+CS	0	18:12:48.766	ORB_EA (XAUUSD,M5)	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	18:12:48.781	ORB_EA (XAUUSD,M5)	2026.10.14 09:25:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:48.781	ORB_EA (XAUUSD,M5)	2026.10.14 09:25:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+CS	0	18:12:48.781	ORB_EA (XAUUSD,M5)	2026.10.14 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20261014 confirmed close crossing SHORT
+CS	0	18:12:48.781	ORB_EA (XAUUSD,M5)	2026.10.14 09:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	18:12:51.467	ORB_EA (XAUUSD,M5)	2026.10.15 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261015 equity baseline 994.00
+CS	0	18:12:51.950	ORB_EA (XAUUSD,M5)	2026.10.15 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261015 range high=4147.37 low=4140.48 server [2026.10.15 08:00,2026.10.15 08:30)
+CS	0	18:12:52.020	ORB_EA (XAUUSD,M5)	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:52.020	ORB_EA (XAUUSD,M5)	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+CS	0	18:12:52.020	ORB_EA (XAUUSD,M5)	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing SHORT
+CS	0	18:12:52.020	ORB_EA (XAUUSD,M5)	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	18:12:52.137	ORB_EA (XAUUSD,M5)	2026.10.15 10:20:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:52.137	ORB_EA (XAUUSD,M5)	2026.10.15 10:20:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+CS	0	18:12:52.137	ORB_EA (XAUUSD,M5)	2026.10.15 10:20:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing SHORT
+CS	0	18:12:52.137	ORB_EA (XAUUSD,M5)	2026.10.15 10:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	18:12:52.162	ORB_EA (XAUUSD,M5)	2026.10.15 11:05:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:52.162	ORB_EA (XAUUSD,M5)	2026.10.15 11:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	18:12:52.834	ORB_EA (XAUUSD,M5)	2026.10.16 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261016 equity baseline 994.00
+CS	0	18:12:53.285	ORB_EA (XAUUSD,M5)	2026.10.16 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 range high=4175.78 low=4169.69 server [2026.10.16 08:00,2026.10.16 08:30)
+CS	0	18:12:53.380	ORB_EA (XAUUSD,M5)	2026.10.16 09:15:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:53.380	ORB_EA (XAUUSD,M5)	2026.10.16 09:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	18:12:53.386	ORB_EA (XAUUSD,M5)	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] PASS session weekday
+CS	0	18:12:53.386	ORB_EA (XAUUSD,M5)	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] PASS closed higher-timeframe EMA
+CS	0	18:12:53.386	ORB_EA (XAUUSD,M5)	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 confirmed close crossing LONG
+CS	0	18:12:53.386	ORB_EA (XAUUSD,M5)	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	18:12:55.599	Tester	final balance 994.00 USD
+CS	0	18:12:55.828	Tester	XAUUSD,M5: 2691984 ticks, 1375 bars generated. Environment synchronized in 0:00:00.911. Test passed in 0:00:41.838 (including ticks preprocessing 0:00:11.985).
+CS	0	18:12:55.828	Tester	XAUUSD,M5: total time from login to stop testing 0:00:42.749 (including 0:00:00.911 for history data synchronization)
+CS	0	18:12:55.828	Tester	262 Mb memory used including 45 Mb of history data, 64 Mb of tick data
+CS	0	18:12:55.828	Tester	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261021.log" written
+CS	0	18:12:55.831	Tester	test Experts\ORB_EA.ex5 on XAUUSD,M5 thread finished
+CS	0	18:12:55.847	127.0.0.1	prepare for shutdown
+CS	0	18:12:55.850	127.0.0.1	shutdown finished

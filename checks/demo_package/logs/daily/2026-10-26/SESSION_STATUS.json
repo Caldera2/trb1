@@ -1,0 +1,32 @@
+{
+  "broker_date": "2026-10-26",
+  "phase": "PRE_START",
+  "session_status": "INTERRUPTED",
+  "comparison_eligible": false,
+  "comparison_excluded_symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "comparison_exclusion_reason": "Overnight gap and restart inside the session; range rebuilt after late startup",
+  "power_action_provenance": "User explicitly confirmed both were intentional",
+  "user_confirmation": "Yes, both were intentional",
+  "confirmed_actions_Lagos": [
+    "2026-10-25 20:23 shutdown request",
+    "2026-10-26 08:56 restart request"
+  ],
+  "spontaneous_PC_failure_inferred_from_these_actions": false,
+  "daily_verdict": "INVESTIGATE",
+  "verdict_is_mechanics_halt": false,
+  "baseline_check": "PASS: six lines, each 994.04",
+  "commission_check": "CLOSED: native entry and exit commission 0.00; swap and fee 0.00",
+  "planned_reboot_test": "2026-10-28 after 16:00 Lagos, only when no position or pending order; NOT EXERCISED",
+  "earliest_official_start": "2026-11-02",
+  "official_start_condition": "All four host days 2026-10-27 through 2026-10-30 clean; otherwise delay or move to a VPS and qualify its own clean week",
+  "clock_time_is_check": "NOT MEASURED: site navigation timed out, browser connection ended; no clock or browser setting changed",
+  "no_EA_binary_source_input_global_changes": true,
+  "afternoon_battery_power_cause": "User confirmed intentional unplugging: I unplugged it",
+  "charger_dropout_inferred": false,
+  "charger_hardware_fault_diagnosed": false,
+  "power_confirmation_recorded_UTC": "2026-10-26T14:10:06.343179+00:00"
+}

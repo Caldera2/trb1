@@ -1,0 +1,73 @@
+{
+  "observed_UTC": "2026-11-12T18:23:09.981838+00:00",
+  "native_cases": 15,
+  "native_input_comparisons": 1140,
+  "input_mismatches": 0,
+  "history_quality_values": [
+    "100% real ticks"
+  ],
+  "analysis_boundary_checks": {
+    "completed_boundary_checks": 6,
+    "result": "PASS",
+    "cases": [
+      "positive monotonic returns",
+      "inclusive 25% drawdown",
+      "inclusive 50% drawdown",
+      "total-loss return",
+      "ruin remains absorbing after a later winning return",
+      "within-block loss then recovery"
+    ],
+    "method": "monte_carlo called on deterministic one-block data; 20 paths per boundary case, horizon one or two trades; observed in preceding tool output",
+    "native_backtests_repeated_for_checks": false
+  },
+  "live_EA_hashes_unchanged": true,
+  "preregistration_unchanged": true,
+  "free_disk_GiB": 3.456939697265625,
+  "research_frozen_hashes": {
+    "ORB_EA.ex5": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+    "ORB_EA.mq5": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+    "ORB_Common.mqh": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+    "ORB_Sizing.mqh": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be"
+  },
+  "research_100pct_binary_hash": "1005f800f5e91ee7a9736f8c41fd6277ed6597d2b4493cd218bfd6bf3fc5aa4a",
+  "research_source_only_change_is_ceiling": true,
+  "native_successful_cases": 15,
+  "terminal_processes": [
+    {
+      "exe": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+      "pid": 7136,
+      "create_time": 1794502105.0171108,
+      "name": "terminal64.exe"
+    }
+  ],
+  "no_research_terminal_left_running": true,
+  "live_PID_unchanged": true,
+  "live_observation": {
+    "PID": 7136,
+    "connected": true,
+    "algo_trading": true,
+    "account": 5636781,
+    "server": "Headway-Demo",
+    "balance": 1108.9,
+    "equity": 1108.9,
+    "open_positions": 0,
+    "pending_orders": 0
+  },
+  "100pct_stopout_evidence": {
+    "EURUSD": {
+      "triggered_stopout_log_lines": [],
+      "stopout_deals": 0,
+      "loss_exceeding_entry_balance": 0
+    },
+    "GBPUSD": {
+      "triggered_stopout_log_lines": [],
+      "stopout_deals": 0,
+      "loss_exceeding_entry_balance": 0
+    },
+    "USDJPY": {
+      "triggered_stopout_log_lines": [],
+      "stopout_deals": 0,
+      "loss_exceeding_entry_balance": 0
+    }
+  }
+}

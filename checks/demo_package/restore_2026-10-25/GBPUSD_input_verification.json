@@ -1,0 +1,11 @@
+{
+  "symbol": "GBPUSD",
+  "native_dialog": "ORB_EA 1.00 (GBPUSD,M5)",
+  "all_76_match": true,
+  "magic": "26021202",
+  "sizing": "0",
+  "risk": "0.5",
+  "verbosity": "2",
+  "allow_algo": true,
+  "native_input_export": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\restore_2026-10-25\\GBPUSD_loaded_before_OK.set"
+}

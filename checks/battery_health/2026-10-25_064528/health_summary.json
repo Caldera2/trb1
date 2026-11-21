@@ -1,0 +1,30 @@
+{
+  "observed_UTC": "2026-10-25T05:47:40.074168+00:00",
+  "design_capacity_mWh": 53015,
+  "reported_full_charge_capacity_mWh": 39328,
+  "reported_capacity_percent_of_design": 74.18,
+  "reported_capacity_shortfall_percent": 25.82,
+  "cycle_count": 392,
+  "windows_status": "OK",
+  "HP_hardware_battery_test": "NOT RUN: Windows diagnostic/support app not found; no reboot or software installation performed",
+  "HP_battery_health_manager_setting": "NOT READ: BIOS CIM access unavailable; settings unchanged",
+  "followup": {
+    "CheckedAt": "2026-10-25T06:46:47.5251792+01:00",
+    "Battery": {
+      "EstimatedChargeRemaining": 66,
+      "Status": "OK"
+    },
+    "Power": {
+      "PowerOnline": true,
+      "Charging": true,
+      "Discharging": false,
+      "Critical": false,
+      "RemainingCapacity": 26276,
+      "ChargeRate": 27234,
+      "DischargeRate": 0
+    }
+  },
+  "interpretation": "Reduced reported usable capacity; not a hardware pass/fail diagnosis. HP battery management can reduce reported full charge capacity. Current AC power and charging are detected. The earlier orange blink is not explained conclusively.",
+  "recorded_gauge_anomaly": "Windows recent usage records 85% at 06:44:36 on AC, then 65% at 06:45:28. This is a reporting discrepancy, not proof that 20% of battery energy was consumed in 52 seconds.",
+  "changes": "Read-only Windows/WMI queries and report files only; no power-setting, driver, firmware, calibration or MT5 changes"
+}

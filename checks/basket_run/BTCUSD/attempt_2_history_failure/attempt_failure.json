@@ -1,0 +1,12 @@
+{
+  "symbol": "BTCUSD",
+  "attempt": 2,
+  "collected_UTC": "2026-10-21T20:01:06.832189+00:00",
+  "completed_backtest": false,
+  "EA_initialized": false,
+  "status": "HISTORY_PRELOAD_FAILED",
+  "reason_lines": [
+    "CR\t0\t20:54:42.240\tTester\tBTCUSD: preliminary downloading of history ticks canceled",
+    "ND\t3\t20:54:42.240\tTester\tno history data, stop testing"
+  ]
+}

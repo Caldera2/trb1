@@ -1,0 +1,5 @@
+.validation/
+checks/risk_study/research_terminal/
+*.ex5
+*.compile.log
+__pycache__/

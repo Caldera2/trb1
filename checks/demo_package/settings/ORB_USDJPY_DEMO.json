@@ -1,0 +1,8 @@
+{
+  "symbol": "USDJPY",
+  "magic": 26021203,
+  "inputs": 76,
+  "sha256": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f",
+  "validated_set_sha256": "05e7c0d2c5529a6fdbd7d06101dcf15df9b88c68c046e330791abecce6c1a198",
+  "only_difference": "InpMagic"
+}

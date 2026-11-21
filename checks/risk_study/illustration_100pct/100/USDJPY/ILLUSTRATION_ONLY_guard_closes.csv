@@ -1,0 +1,12 @@
+﻿time,message
+2026.07.31 09:05:00,Close: daily halt position=2 comment=ORB|DAILYLOSS entry=160.498 exit=160.508 lots=6.42000000 threshold=equity<=980.00 baseline=1000.00 loss_limit_pct=2.00 current_equity=960.00
+2026.08.20 09:20:00,Close: daily halt position=4 comment=ORB|DAILYLOSS entry=158.510 exit=158.522 lots=8.96000000 threshold=equity<=940.80 baseline=960.00 loss_limit_pct=2.00 current_equity=892.17
+2026.09.03 08:40:00,Close: daily halt position=6 comment=ORB|DAILYLOSS entry=157.534 exit=157.544 lots=5.49000000 threshold=equity<=874.33 baseline=892.17 loss_limit_pct=2.00 current_equity=857.32
+2026.09.04 09:30:00,Close: daily halt position=8 comment=ORB|DAILYLOSS entry=156.185 exit=156.197 lots=5.70000000 threshold=equity<=840.17 baseline=857.32 loss_limit_pct=2.00 current_equity=813.53
+2026.09.09 09:05:00,Close: daily halt position=10 comment=ORB|DAILYLOSS entry=153.134 exit=153.144 lots=3.59000000 threshold=equity<=797.26 baseline=813.53 loss_limit_pct=2.00 current_equity=790.09
+2026.09.11 08:40:00,Close: daily halt position=12 comment=ORB|DAILYLOSS entry=154.097 exit=154.107 lots=4.76000000 threshold=equity<=774.29 baseline=790.09 loss_limit_pct=2.00 current_equity=759.20
+2026.09.18 10:40:00,Close: daily halt position=14 comment=ORB|DAILYLOSS entry=157.487 exit=157.479 lots=3.23000000 threshold=equity<=744.02 baseline=759.20 loss_limit_pct=2.00 current_equity=742.79
+2026.09.24 08:35:00,Close: daily halt position=16 comment=ORB|DAILYLOSS entry=158.036 exit=158.027 lots=6.07000000 threshold=equity<=727.93 baseline=742.79 loss_limit_pct=2.00 current_equity=708.22
+2026.09.30 08:35:00,Close: daily halt position=18 comment=ORB|DAILYLOSS entry=156.934 exit=156.941 lots=4.90000000 threshold=equity<=694.06 baseline=708.22 loss_limit_pct=2.00 current_equity=686.36
+2026.10.01 11:55:00,Close: daily halt position=20 comment=ORB|DAILYLOSS entry=158.444 exit=158.437 lots=6.24000000 threshold=equity<=672.63 baseline=686.36 loss_limit_pct=2.00 current_equity=658.79
+2026.10.14 08:45:00,Close: daily halt position=22 comment=ORB|DAILYLOSS entry=158.323 exit=158.312 lots=4.96000000 threshold=equity<=645.61 baseline=658.79 loss_limit_pct=2.00 current_equity=624.33

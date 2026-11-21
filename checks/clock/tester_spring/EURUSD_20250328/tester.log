@@ -1,0 +1,50 @@
+OQ	0	00:36:21.214	Tester	"ORB_Clock_Range_Check.ex5" X64
+DS	0	00:36:21.228	Tester	EURUSD: history data begins from 2016.12.27 00:00
+LM	0	00:36:21.228	Tester	EURUSD: history data begins from 2016.12.27 00:00
+QH	0	00:36:21.228	Core 1	connecting to 127.0.0.1:3000
+NM	0	00:36:21.236	Core 1	connected
+JO	0	00:36:21.244	Core 1	authorized (agent build 6230)
+HF	0	00:36:21.251	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_Clock_Range_Check.ex5 from 2025.03.28 00:00 to 2025.03.29 00:00
+CD	0	00:36:21.258	Core 1	common synchronization completed
+KL	0	00:36:21.297	Tester	quality of analyzed history is 100%
+LD	0	00:36:21.355	Core 1	test Experts\ORB_Clock_Range_Check.ex5 on EURUSD,M5 thread finished
+QK	0	00:36:21.355	Core 1	prepare for shutdown
+CG	0	00:36:21.355	Core 1	shutdown finished
+DN	0	00:36:21.355	Core 1	login (build 6230)
+EF	0	00:36:21.355	Core 1	account info found with currency USD
+OM	0	00:36:21.355	Core 1	1478 bytes of tester parameters loaded
+NJ	0	00:36:21.355	Core 1	3780 bytes of input parameters loaded
+CL	0	00:36:21.355	Core 1	initial deposit 993.00 USD, leverage 1:1000
+PD	0	00:36:21.355	Core 1	successfully initialized
+QP	0	00:36:21.355	Core 1	827 bytes of total initialization data received
+EI	0	00:36:21.355	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+GM	0	00:36:21.355	Core 1	EURUSD: symbol to be synchronized
+HH	0	00:36:21.355	Core 1	EURUSD: symbol synchronized already, 18 bytes received
+JP	0	00:36:21.355	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+KO	0	00:36:21.355	Core 1	EURUSD: history synchronized from 2024.01.02 to 2026.10.21
+HG	0	00:36:21.355	Core 1	EURUSD,M5: history cache allocated for 92499 bars and contains 92292 bars from 2024.01.02 00:05 to 2025.03.27 23:50
+CG	0	00:36:21.355	Core 1	EURUSD,M5: history begins from 2024.01.02 00:05
+CL	0	00:36:21.355	Core 1	EURUSD,M5 (Headway-Demo): 1 minutes OHLC ticks generating
+HS	0	00:36:21.355	Core 1	EURUSD,M5: testing of Experts\ORB_Clock_Range_Check.ex5 from 2025.03.28 00:00 to 2025.03.29 00:00 started with inputs:
+KL	0	00:36:21.355	Core 1	  InpSymbol=EURUSD
+EG	0	00:36:21.355	Core 1	  InpDate=1743120000
+KJ	0	00:36:21.355	Core 1	  InpZone=0
+CN	0	00:36:21.355	Core 1	  InpStart=08:00
+HD	0	00:36:21.355	Core 1	  InpRangeMinutes=30
+LJ	0	00:36:21.355	Core 1	  InpBrokerUTCMinutes=120
+RM	0	00:36:21.355	Core 1	  InpBrokerDST=1
+HE	0	00:36:21.355	Core 1	2025.03.28 00:00:00   CLOCK_WRAPPER_BEGIN TERMINAL_MAXBARS=10000000 date=20250328 symbol=EURUSD
+FI	0	00:36:21.355	Core 1	EURUSD,M1: history cache allocated for 460274 bars and contains 459242 bars from 2024.01.02 00:05 to 2025.03.27 23:54
+EF	0	00:36:21.355	Core 1	EURUSD,M1: 541 bars from 2025.03.28 00:00 to 2025.03.28 09:00 added
+KJ	0	00:36:21.355	Core 1	EURUSD,M1: history begins from 2024.01.02 00:05
+JS	0	00:36:21.355	Core 1	2025.03.28 09:00:00   ORB EURUSD local date=20250328 zone=ORB_SERVER broker-standard=120 DST=ORB_DST_EU server [2025.03.28 08:00, 2025.03.28 08:30) bars=30
+MD	0	00:36:21.355	Core 1	2025.03.28 09:00:00   HIGH=1.07922 LOW=1.07856 SIZE=0.00066 POINTS=66.0 | Complete M1 coverage
+LL	0	00:36:21.355	Core 1	2025.03.28 09:00:00   CLOCK_EXPORT ORB_CLOCK_EURUSD_20250328_M1.csv bars=30
+OL	0	00:36:21.355	Core 1	2025.03.28 09:00:00   CLOCK_EXPORT ORB_CLOCK_EURUSD_20250328_M5.csv bars=6
+ES	0	00:36:21.355	Core 1	2025.03.28 09:00:00   CLOCK_WRAPPER_DONE symbol=EURUSD date=20250328
+KJ	3	00:36:21.355	Core 1	TesterStop() called on 37% of testing interval
+JQ	0	00:36:21.355	Core 1	final balance 993.00 USD
+PJ	0	00:36:21.355	Core 1	EURUSD,M5: 2117 ticks, 109 bars generated. Test passed in 0:00:00.097.
+JK	0	00:36:21.355	Core 1	63 Mb memory used including 32 Mb of history data, 64 Mb of tick data
+IS	0	00:36:21.355	Core 1	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261022.log" written
+II	0	00:36:21.364	Core 1	connection closed

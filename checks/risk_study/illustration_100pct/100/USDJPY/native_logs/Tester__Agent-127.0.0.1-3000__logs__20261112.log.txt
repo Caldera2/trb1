@@ -1,0 +1,1189 @@
+CS	0	19:17:54.780	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	19:17:54.780	Startup	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 4 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+CS	0	19:17:54.781	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	19:17:54.782	Startup	cloud network mode is off
+CS	0	19:17:54.782	Startup	initialization finished
+CS	0	19:17:55.067	127.0.0.1	login (build 6230)
+CS	0	19:17:55.082	Network	22188 bytes of account info loaded
+CS	0	19:17:55.082	Network	1478 bytes of tester parameters loaded
+CS	0	19:17:55.082	Network	43716 bytes of input parameters loaded
+CS	0	19:17:55.082	Network	1585 bytes of symbols list loaded (301 symbols)
+CS	0	19:17:55.083	Tester	expert file added: Experts\ORB_EA_research_100pct.ex5. 142986 bytes loaded
+CS	0	19:17:55.090	Tester	4902 Mb available, 60 blocks set for ticks generating
+CS	0	19:17:55.090	Tester	initial deposit 1000.00 USD, leverage 1:1000
+CS	0	19:17:55.090	Tester	successfully initialized
+CS	0	19:17:55.090	Network	143 Kb of total initialization data received
+CS	0	19:17:55.090	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	19:17:55.096	Symbols	USDJPY: symbol to be synchronized
+CS	0	19:17:55.096	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	19:17:55.099	History	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.001
+CS	0	19:17:55.099	History	USDJPY: history synchronized from 2025.01.02 to 2026.10.21
+CS	0	19:17:55.099	Ticks	USDJPY: ticks synchronization started
+CS	0	19:18:29.287	Ticks	USDJPY: load 34 bytes of tick data to synchronize in 0:00:34.188
+CS	0	19:18:29.287	Ticks	USDJPY: history ticks synchronized from 2026.07.22 to 2026.10.20
+CS	0	19:18:29.353	History	USDJPY,M5: history cache allocated for 133610 bars and contains 114890 bars from 2025.01.02 00:00 to 2026.07.21 23:55
+CS	0	19:18:29.353	History	USDJPY,M5: history begins from 2025.01.02 00:00
+CS	0	19:18:29.372	Tester	USDJPY,M5 (Headway-Demo): generating based on real ticks
+CS	0	19:18:29.372	Tester	USDJPY,M5: testing of Experts\ORB_EA_research_100pct.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00 started with inputs:
+CS	0	19:18:29.372	Tester	  01 Identity and signal=
+CS	0	19:18:29.372	Tester	  InpMagic=26021203
+CS	0	19:18:29.372	Tester	  InpSignalTF=5
+CS	0	19:18:29.372	Tester	  InpTouchEntry=false
+CS	0	19:18:29.372	Tester	  InpRangeMinutes=30
+CS	0	19:18:29.372	Tester	  InpMaxTrades=1
+CS	0	19:18:29.372	Tester	  InpBufferMode=0
+CS	0	19:18:29.372	Tester	  InpBufferPoints=10
+CS	0	19:18:29.372	Tester	  InpATRPeriod=14
+CS	0	19:18:29.372	Tester	  InpBufferATR=0.10
+CS	0	19:18:29.372	Tester	  02 Broker clock (explicit in live AND tester)=
+CS	0	19:18:29.372	Tester	  InpBrokerUTCMinutes=120
+CS	0	19:18:29.372	Tester	  InpBrokerDST=1
+CS	0	19:18:29.372	Tester	  03 Session A=
+CS	0	19:18:29.372	Tester	  InpSessionA=true
+CS	0	19:18:29.372	Tester	  InpZoneA=0
+CS	0	19:18:29.372	Tester	  InpStartA=08:00
+CS	0	19:18:29.372	Tester	  InpEndA=17:00
+CS	0	19:18:29.372	Tester	  InpCutoffA=12:00
+CS	0	19:18:29.372	Tester	  04 Session B (optional)=
+CS	0	19:18:29.372	Tester	  InpSessionB=false
+CS	0	19:18:29.372	Tester	  InpZoneB=3
+CS	0	19:18:29.372	Tester	  InpStartB=09:30
+CS	0	19:18:29.372	Tester	  InpEndB=16:00
+CS	0	19:18:29.372	Tester	  InpCutoffB=12:00
+CS	0	19:18:29.372	Tester	  05 Stops, targets and management=
+CS	0	19:18:29.372	Tester	  InpStopMode=0
+CS	0	19:18:29.372	Tester	  InpStopATR=1.5
+CS	0	19:18:29.372	Tester	  InpTargetMode=0
+CS	0	19:18:29.372	Tester	  InpTargetR=2.0
+CS	0	19:18:29.372	Tester	  InpTargetRange=2.0
+CS	0	19:18:29.372	Tester	  InpBreakEven=true
+CS	0	19:18:29.372	Tester	  InpBreakEvenR=1.0
+CS	0	19:18:29.372	Tester	  InpPartial=false
+CS	0	19:18:29.372	Tester	  InpPartialR=1.0
+CS	0	19:18:29.372	Tester	  InpPartialPercent=50.0
+CS	0	19:18:29.372	Tester	  InpTrailing=0
+CS	0	19:18:29.372	Tester	  InpTrailATR=1.0
+CS	0	19:18:29.372	Tester	  InpTrailRange=0.5
+CS	0	19:18:29.372	Tester	  InpHardExit=true
+CS	0	19:18:29.372	Tester	  InpExitTime=
+CS	0	19:18:29.372	Tester	  06 Risk and execution=
+CS	0	19:18:29.372	Tester	  InpSizing=0
+CS	0	19:18:29.372	Tester	  InpRiskPercent=100
+CS	0	19:18:29.372	Tester	  InpFixedLots=0.01
+CS	0	19:18:29.372	Tester	  InpMaxDailyLoss=2.0
+CS	0	19:18:29.372	Tester	  InpMaxConsecutiveLosses=3
+CS	0	19:18:29.372	Tester	  InpDeviationPoints=20
+CS	0	19:18:29.372	Tester	  InpRetries=2
+CS	0	19:18:29.372	Tester	  InpRetryDelayMs=200
+CS	0	19:18:29.372	Tester	  07 Trend, range and volatility filters=
+CS	0	19:18:29.372	Tester	  InpEMAFilter=true
+CS	0	19:18:29.372	Tester	  InpTrendTF=16385
+CS	0	19:18:29.372	Tester	  InpEMAPeriod=200
+CS	0	19:18:29.372	Tester	  InpVWAPFilter=false
+CS	0	19:18:29.372	Tester	  InpRangeFilter=false
+CS	0	19:18:29.372	Tester	  InpRangeMinATR=0.05
+CS	0	19:18:29.372	Tester	  InpRangeMaxATR=0.80
+CS	0	19:18:29.372	Tester	  InpVolatilityFilter=false
+CS	0	19:18:29.372	Tester	  InpVolatilityDays=60
+CS	0	19:18:29.372	Tester	  InpVolatilityLow=10
+CS	0	19:18:29.372	Tester	  InpVolatilityHigh=90
+CS	0	19:18:29.372	Tester	  08 Spread, news, weekday and gap filters=
+CS	0	19:18:29.372	Tester	  InpSpreadFilter=true
+CS	0	19:18:29.372	Tester	  InpMaxSpreadPoints=40
+CS	0	19:18:29.372	Tester	  InpNewsFilter=false
+CS	0	19:18:29.372	Tester	  InpNewsBeforeMinutes=30
+CS	0	19:18:29.372	Tester	  InpNewsAfterMinutes=30
+CS	0	19:18:29.372	Tester	  InpNewsCurrencies=
+CS	0	19:18:29.372	Tester	  InpManualBlackouts=
+CS	0	19:18:29.372	Tester	  InpWeekdayFilter=true
+CS	0	19:18:29.372	Tester	  InpMonday=true
+CS	0	19:18:29.372	Tester	  InpTuesday=true
+CS	0	19:18:29.372	Tester	  InpWednesday=true
+CS	0	19:18:29.372	Tester	  InpThursday=true
+CS	0	19:18:29.372	Tester	  InpFriday=true
+CS	0	19:18:29.372	Tester	  InpSaturday=false
+CS	0	19:18:29.372	Tester	  InpSunday=false
+CS	0	19:18:29.372	Tester	  InpGapFilter=false
+CS	0	19:18:29.372	Tester	  InpGapMaxATR=0.50
+CS	0	19:18:29.372	Tester	  09 Display and diagnostics=
+CS	0	19:18:29.372	Tester	  InpVerbosity=2
+CS	0	19:18:29.372	Tester	  InpPanel=true
+CS	0	19:18:29.372	Tester	  InpPush=false
+CS	0	19:18:29.372	Tester	  InpAlerts=false
+CS	0	19:18:29.435	History	USDJPY,Daily: history cache allocated for 467 bars and contains 402 bars from 2025.01.02 00:00 to 2026.07.21 00:00
+CS	0	19:18:29.435	History	USDJPY,Daily: history begins from 2025.01.02 00:00
+CS	0	19:18:29.481	History	USDJPY,H1: history cache allocated for 11157 bars and contains 9597 bars from 2025.01.02 00:00 to 2026.07.21 23:00
+CS	0	19:18:29.481	History	USDJPY,H1: history begins from 2025.01.02 00:00
+CS	0	19:18:29.482	ORB_EA_research_100pct (USDJPY,M5)	2026.07.22 00:00:00   ORB [USDJPY / 26021203] Broker day 20260722 equity baseline 1000.00
+CS	0	19:18:29.483	ORB_EA_research_100pct (USDJPY,M5)	2026.07.22 00:00:00   ORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	19:18:29.483	ORB_EA_research_100pct (USDJPY,M5)	2026.07.22 00:00:00   ORB [USDJPY / 26021203] News filter disabled by input
+CS	0	19:18:31.443	Ticks	USDJPY : real ticks begin from 2026.07.22 00:00:00
+CS	0	19:18:31.611	History	USDJPY,M1: history cache allocated for 665790 bars and contains 572190 bars from 2025.01.02 00:00 to 2026.07.21 23:59
+CS	0	19:18:31.633	History	USDJPY,M1: 450 bars from 2026.07.22 01:00 to 2026.07.22 08:30 added
+CS	0	19:18:31.633	History	USDJPY,M1: history begins from 2025.01.02 00:00
+CS	0	19:18:31.636	ORB_EA_research_100pct (USDJPY,M5)	2026.07.22 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260722 range high=163.189 low=163.160 server [2026.07.22 08:00,2026.07.22 08:30)
+CS	0	19:18:31.639	ORB_EA_research_100pct (USDJPY,M5)	2026.07.22 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:31.639	ORB_EA_research_100pct (USDJPY,M5)	2026.07.22 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:31.639	ORB_EA_research_100pct (USDJPY,M5)	2026.07.22 09:00:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:31.714	ORB_EA_research_100pct (USDJPY,M5)	2026.07.23 01:00:01   ORB [USDJPY / 26021203] Broker day 20260723 equity baseline 1000.00
+CS	0	19:18:31.731	ORB_EA_research_100pct (USDJPY,M5)	2026.07.23 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260723 range high=163.121 low=163.081 server [2026.07.23 08:00,2026.07.23 08:30)
+CS	0	19:18:31.736	ORB_EA_research_100pct (USDJPY,M5)	2026.07.23 10:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:31.736	ORB_EA_research_100pct (USDJPY,M5)	2026.07.23 10:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:31.736	ORB_EA_research_100pct (USDJPY,M5)	2026.07.23 10:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:31.736	ORB_EA_research_100pct (USDJPY,M5)	2026.07.23 10:05:00   ORB [USDJPY / 26021203] ORB|0|20260723 confirmed close crossing LONG
+CS	0	19:18:31.737	ORB_EA_research_100pct (USDJPY,M5)	2026.07.23 10:05:00   ORB [USDJPY / 26021203] SIZING budget=1000.00000000 final_volume=18.53000000 native_SL_loss=999.90000000 entry=163.169 SL=163.081 currency=USD
+CS	0	19:18:31.737	ORB_EA_research_100pct (USDJPY,M5)	2026.07.23 10:05:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:31.793	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 01:00:01   ORB [USDJPY / 26021203] Broker day 20260724 equity baseline 1000.00
+CS	0	19:18:31.811	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260724 range high=163.842 low=163.811 server [2026.07.24 08:00,2026.07.24 08:30)
+CS	0	19:18:31.816	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 09:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:31.816	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 09:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:31.816	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 09:25:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:31.825	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 11:10:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:31.825	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 11:10:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:31.825	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 11:10:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:31.828	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 11:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:31.828	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 11:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:31.828	ORB_EA_research_100pct (USDJPY,M5)	2026.07.24 11:55:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:31.872	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 01:00:00   ORB [USDJPY / 26021203] Broker day 20260727 equity baseline 1000.00
+CS	0	19:18:31.899	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260727 range high=163.605 low=163.568 server [2026.07.27 08:00,2026.07.27 08:30)
+CS	0	19:18:31.902	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:31.902	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:31.902	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 09:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:31.904	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 09:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:31.904	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 09:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:31.904	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 09:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:31.914	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 11:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:31.914	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 11:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:31.914	ORB_EA_research_100pct (USDJPY,M5)	2026.07.27 11:40:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:31.978	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 01:00:01   ORB [USDJPY / 26021203] Broker day 20260728 equity baseline 1000.00
+CS	0	19:18:32.001	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260728 range high=163.780 low=163.734 server [2026.07.28 08:00,2026.07.28 08:30)
+CS	0	19:18:32.006	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.006	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.006	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 09:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.018	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 10:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.018	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 10:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.018	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 10:50:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.018	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 10:50:00   ORB [USDJPY / 26021203] ORB|0|20260728 confirmed close crossing LONG
+CS	0	19:18:32.018	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 10:50:00   ORB [USDJPY / 26021203] SIZING budget=1000.00000000 final_volume=23.06000000 native_SL_loss=999.95000000 entry=163.805 SL=163.734 currency=USD
+CS	0	19:18:32.018	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 10:50:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.022	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 11:15:01   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.022	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 11:15:01   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.022	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 11:15:01   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.022	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 11:15:01   ORB [USDJPY / 26021203] ORB|0|20260728 confirmed close crossing LONG
+CS	0	19:18:32.022	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 11:15:01   ORB [USDJPY / 26021203] SIZING budget=1000.00000000 final_volume=21.26000000 native_SL_loss=999.80000000 entry=163.811 SL=163.734 currency=USD
+CS	0	19:18:32.022	ORB_EA_research_100pct (USDJPY,M5)	2026.07.28 11:15:01   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.059	ORB_EA_research_100pct (USDJPY,M5)	2026.07.29 01:00:03   ORB [USDJPY / 26021203] Broker day 20260729 equity baseline 1000.00
+CS	0	19:18:32.087	ORB_EA_research_100pct (USDJPY,M5)	2026.07.29 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260729 range high=163.463 low=163.352 server [2026.07.29 08:00,2026.07.29 08:30)
+CS	0	19:18:32.090	ORB_EA_research_100pct (USDJPY,M5)	2026.07.29 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.090	ORB_EA_research_100pct (USDJPY,M5)	2026.07.29 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.090	ORB_EA_research_100pct (USDJPY,M5)	2026.07.29 09:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.090	ORB_EA_research_100pct (USDJPY,M5)	2026.07.29 09:00:00   ORB [USDJPY / 26021203] ORB|0|20260729 confirmed close crossing LONG
+CS	0	19:18:32.090	ORB_EA_research_100pct (USDJPY,M5)	2026.07.29 09:00:00   ORB [USDJPY / 26021203] SIZING budget=1000.00000000 final_volume=10.33000000 native_SL_loss=999.16000000 entry=163.510 SL=163.352 currency=USD
+CS	0	19:18:32.090	ORB_EA_research_100pct (USDJPY,M5)	2026.07.29 09:00:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.204	ORB_EA_research_100pct (USDJPY,M5)	2026.07.30 01:00:01   ORB [USDJPY / 26021203] Broker day 20260730 equity baseline 1000.00
+CS	0	19:18:32.229	ORB_EA_research_100pct (USDJPY,M5)	2026.07.30 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260730 range high=163.516 low=163.462 server [2026.07.30 08:00,2026.07.30 08:30)
+CS	0	19:18:32.229	ORB_EA_research_100pct (USDJPY,M5)	2026.07.30 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.229	ORB_EA_research_100pct (USDJPY,M5)	2026.07.30 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.229	ORB_EA_research_100pct (USDJPY,M5)	2026.07.30 09:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.230	ORB_EA_research_100pct (USDJPY,M5)	2026.07.30 09:00:00   ORB [USDJPY / 26021203] ORB|0|20260730 confirmed close crossing LONG
+CS	0	19:18:32.230	ORB_EA_research_100pct (USDJPY,M5)	2026.07.30 09:00:00   ORB [USDJPY / 26021203] SIZING budget=1000.00000000 final_volume=17.76000000 native_SL_loss=999.57000000 entry=163.554 SL=163.462 currency=USD
+CS	0	19:18:32.230	ORB_EA_research_100pct (USDJPY,M5)	2026.07.30 09:00:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.326	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 01:00:02   ORB [USDJPY / 26021203] Broker day 20260731 equity baseline 1000.00
+CS	0	19:18:32.366	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260731 range high=160.748 low=160.595 server [2026.07.31 08:00,2026.07.31 08:30)
+CS	0	19:18:32.368	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.368	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.368	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.368	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] ORB|0|20260731 confirmed close crossing SHORT
+CS	0	19:18:32.368	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] SIZING budget=1000.00000000 final_volume=6.42000000 native_SL_loss=998.46000000 entry=160.498 SL=160.748 currency=USD
+CS	0	19:18:32.368	Trade	2026.07.31 09:05:00   market sell 6.42 USDJPY sl: 160.748 tp: 159.998 (160.498 / 160.508)
+CS	0	19:18:32.368	Trades	2026.07.31 09:05:00   deal #2 sell 6.42 USDJPY at 160.498 done (based on order #2)
+CS	0	19:18:32.368	Trade	2026.07.31 09:05:00   deal performed [#2 sell 6.42 USDJPY at 160.498]
+CS	0	19:18:32.368	Trade	2026.07.31 09:05:00   order performed sell 6.42 at 160.498 [#2 sell 6.42 USDJPY at 160.498]
+CS	0	19:18:32.369	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] Accepted ORB|0|20260731 SELL entry=160.498 SL=160.748 TP=159.998 lots=6.42000000
+CS	0	19:18:32.369	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] Recovered position 2 original risk=0.250
+CS	0	19:18:32.369	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=160.498 fill=160.498 SL=160.748 TP=159.998 lots=6.42000000
+CS	0	19:18:32.369	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=960.00 baseline=1000.00 threshold=980.00 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:32.369	Trade	2026.07.31 09:05:00   market buy 6.42 USDJPY, close #2 (160.498 / 160.508)
+CS	0	19:18:32.369	Trades	2026.07.31 09:05:00   deal #3 buy 6.42 USDJPY at 160.508 done (based on order #3)
+CS	0	19:18:32.369	Trade	2026.07.31 09:05:00   deal performed [#3 buy 6.42 USDJPY at 160.508]
+CS	0	19:18:32.369	Trade	2026.07.31 09:05:00   order performed buy 6.42 at 160.508 [#3 buy 6.42 USDJPY at 160.508]
+CS	0	19:18:32.369	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] Close: daily halt position=2 comment=ORB|DAILYLOSS entry=160.498 exit=160.508 lots=6.42000000 threshold=equity<=980.00 baseline=1000.00 loss_limit_pct=2.00 current_equity=960.00
+CS	0	19:18:32.369	ORB_EA_research_100pct (USDJPY,M5)	2026.07.31 09:05:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=160.498 fill=160.508 SL=160.748 TP=159.998 lots=6.42000000
+CS	0	19:18:32.459	ORB_EA_research_100pct (USDJPY,M5)	2026.08.03 01:00:01   ORB [USDJPY / 26021203] Broker day 20260803 equity baseline 960.00
+CS	0	19:18:32.489	ORB_EA_research_100pct (USDJPY,M5)	2026.08.03 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260803 range high=156.510 low=156.370 server [2026.08.03 08:00,2026.08.03 08:30)
+CS	0	19:18:32.491	ORB_EA_research_100pct (USDJPY,M5)	2026.08.03 09:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.491	ORB_EA_research_100pct (USDJPY,M5)	2026.08.03 09:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.491	ORB_EA_research_100pct (USDJPY,M5)	2026.08.03 09:25:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.544	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 01:00:03   ORB [USDJPY / 26021203] Broker day 20260804 equity baseline 960.00
+CS	0	19:18:32.560	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260804 range high=157.633 low=157.501 server [2026.08.04 08:00,2026.08.04 08:30)
+CS	0	19:18:32.560	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.560	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.560	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 08:40:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.562	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 09:30:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.562	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 09:30:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:32.562	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 09:30:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.563	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 09:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.563	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 09:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.563	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 09:40:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.565	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 10:30:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.565	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 10:30:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.565	ORB_EA_research_100pct (USDJPY,M5)	2026.08.04 10:30:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.620	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 01:00:01   ORB [USDJPY / 26021203] Broker day 20260805 equity baseline 960.00
+CS	0	19:18:32.639	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260805 range high=157.714 low=157.620 server [2026.08.05 08:00,2026.08.05 08:30)
+CS	0	19:18:32.641	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.641	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.641	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:25:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.641	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.641	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.641	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.641	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:40:00   ORB [USDJPY / 26021203] ORB|0|20260805 confirmed close crossing SHORT
+CS	0	19:18:32.641	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:40:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=13.28000000 native_SL_loss=959.91000000 entry=157.600 SL=157.714 currency=USD
+CS	0	19:18:32.641	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:40:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.642	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.642	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.642	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:50:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.642	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:50:00   ORB [USDJPY / 26021203] ORB|0|20260805 confirmed close crossing SHORT
+CS	0	19:18:32.642	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:50:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=12.72000000 native_SL_loss=959.76000000 entry=157.595 SL=157.714 currency=USD
+CS	0	19:18:32.642	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 09:50:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.645	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 10:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.645	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 10:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.645	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 10:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.646	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 11:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.646	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 11:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.646	ORB_EA_research_100pct (USDJPY,M5)	2026.08.05 11:05:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.698	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 01:00:02   ORB [USDJPY / 26021203] Broker day 20260806 equity baseline 960.00
+CS	0	19:18:32.715	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260806 range high=157.780 low=157.741 server [2026.08.06 08:00,2026.08.06 08:30)
+CS	0	19:18:32.716	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.716	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.716	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 08:45:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.716	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 08:45:00   ORB [USDJPY / 26021203] ORB|0|20260806 confirmed close crossing SHORT
+CS	0	19:18:32.716	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 08:45:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=24.83000000 native_SL_loss=959.96000000 entry=157.719 SL=157.780 currency=USD
+CS	0	19:18:32.716	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 08:45:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.717	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.717	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.717	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 09:20:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.718	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 10:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.718	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 10:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.718	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 10:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.719	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 10:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.719	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 10:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.719	ORB_EA_research_100pct (USDJPY,M5)	2026.08.06 10:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.751	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 01:00:02   ORB [USDJPY / 26021203] Broker day 20260807 equity baseline 960.00
+CS	0	19:18:32.764	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260807 range high=158.395 low=158.348 server [2026.08.07 08:00,2026.08.07 08:30)
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:00:00   ORB [USDJPY / 26021203] ORB|0|20260807 confirmed close crossing SHORT
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:00:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=23.75000000 native_SL_loss=959.63000000 entry=158.331 SL=158.395 currency=USD
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:00:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:15:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:15:00   ORB [USDJPY / 26021203] ORB|0|20260807 confirmed close crossing SHORT
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:15:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=18.54000000 native_SL_loss=959.80000000 entry=158.313 SL=158.395 currency=USD
+CS	0	19:18:32.765	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:15:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.767	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.767	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.767	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:45:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.767	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:45:00   ORB [USDJPY / 26021203] ORB|0|20260807 confirmed close crossing SHORT
+CS	0	19:18:32.767	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:45:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=17.88000000 native_SL_loss=959.50000000 entry=158.310 SL=158.395 currency=USD
+CS	0	19:18:32.767	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:45:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.768	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.768	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.768	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.768	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:55:00   ORB [USDJPY / 26021203] ORB|0|20260807 confirmed close crossing SHORT
+CS	0	19:18:32.768	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:55:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=24.13000000 native_SL_loss=959.75000000 entry=158.332 SL=158.395 currency=USD
+CS	0	19:18:32.768	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 09:55:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.769	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.769	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.769	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:15:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.769	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:15:00   ORB [USDJPY / 26021203] ORB|0|20260807 confirmed close crossing SHORT
+CS	0	19:18:32.769	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:15:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=24.52000000 native_SL_loss=959.78000000 entry=158.333 SL=158.395 currency=USD
+CS	0	19:18:32.769	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:15:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.770	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.770	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.770	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.771	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.771	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.771	ORB_EA_research_100pct (USDJPY,M5)	2026.08.07 10:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.830	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 01:00:01   ORB [USDJPY / 26021203] Broker day 20260810 equity baseline 960.00
+CS	0	19:18:32.850	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260810 range high=158.387 low=158.300 server [2026.08.10 08:00,2026.08.10 08:30)
+CS	0	19:18:32.854	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.854	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.854	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 09:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.856	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 09:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.856	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 09:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.856	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 09:55:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.857	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 10:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.857	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 10:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.857	ORB_EA_research_100pct (USDJPY,M5)	2026.08.10 10:05:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.904	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 01:00:03   ORB [USDJPY / 26021203] Broker day 20260811 equity baseline 960.00
+CS	0	19:18:32.917	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260811 range high=159.214 low=159.185 server [2026.08.11 08:00,2026.08.11 08:30)
+CS	0	19:18:32.918	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.918	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.919	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 08:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:32.921	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:20:02   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.921	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:20:02   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.921	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:20:02   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.921	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:20:02   ORB [USDJPY / 26021203] ORB|0|20260811 confirmed close crossing LONG
+CS	0	19:18:32.921	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:20:02   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=27.78000000 native_SL_loss=959.83000000 entry=159.240 SL=159.185 currency=USD
+CS	0	19:18:32.921	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:20:02   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:35:00   ORB [USDJPY / 26021203] ORB|0|20260811 confirmed close crossing LONG
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:35:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=28.83000000 native_SL_loss=959.88000000 entry=159.238 SL=159.185 currency=USD
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:35:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:45:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:45:00   ORB [USDJPY / 26021203] ORB|0|20260811 confirmed close crossing LONG
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:45:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=31.83000000 native_SL_loss=959.79000000 entry=159.233 SL=159.185 currency=USD
+CS	0	19:18:32.922	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 09:45:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:32.924	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 10:05:01   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:32.924	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 10:05:01   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:32.924	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 10:05:01   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:32.924	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 10:05:01   ORB [USDJPY / 26021203] ORB|0|20260811 confirmed close crossing LONG
+CS	0	19:18:32.924	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 10:05:01   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=15.28000000 native_SL_loss=959.89000000 entry=159.285 SL=159.185 currency=USD
+CS	0	19:18:32.924	ORB_EA_research_100pct (USDJPY,M5)	2026.08.11 10:05:01   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.015	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 01:00:04   ORB [USDJPY / 26021203] Broker day 20260812 equity baseline 960.00
+CS	0	19:18:33.041	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260812 range high=159.436 low=159.397 server [2026.08.12 08:00,2026.08.12 08:30)
+CS	0	19:18:33.041	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 08:40:02   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.041	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 08:40:02   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.041	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 08:40:02   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.042	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.042	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.042	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 09:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.043	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 09:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.043	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 09:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.043	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 09:40:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.044	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 09:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.044	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 09:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.044	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 09:55:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.045	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 10:25:04   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.045	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 10:25:04   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.045	ORB_EA_research_100pct (USDJPY,M5)	2026.08.12 10:25:04   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.086	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 01:00:02   ORB [USDJPY / 26021203] Broker day 20260813 equity baseline 960.00
+CS	0	19:18:33.100	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260813 range high=159.345 low=159.225 server [2026.08.13 08:00,2026.08.13 08:30)
+CS	0	19:18:33.102	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 09:10:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.102	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 09:10:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.102	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 09:10:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.102	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 09:10:00   ORB [USDJPY / 26021203] ORB|0|20260813 confirmed close crossing LONG
+CS	0	19:18:33.102	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 09:10:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=10.61000000 native_SL_loss=959.55000000 entry=159.369 SL=159.225 currency=USD
+CS	0	19:18:33.102	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 09:10:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.108	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 10:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.108	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 10:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.108	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 10:50:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.108	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 10:50:00   ORB [USDJPY / 26021203] ORB|0|20260813 confirmed close crossing LONG
+CS	0	19:18:33.109	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 10:50:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=10.54000000 native_SL_loss=959.84000000 entry=159.370 SL=159.225 currency=USD
+CS	0	19:18:33.109	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 10:50:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.110	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 11:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.110	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 11:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.110	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 11:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.110	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 11:00:00   ORB [USDJPY / 26021203] ORB|0|20260813 confirmed close crossing LONG
+CS	0	19:18:33.110	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 11:00:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=10.12000000 native_SL_loss=959.72000000 entry=159.376 SL=159.225 currency=USD
+CS	0	19:18:33.110	ORB_EA_research_100pct (USDJPY,M5)	2026.08.13 11:00:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.177	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 01:00:02   ORB [USDJPY / 26021203] Broker day 20260814 equity baseline 960.00
+CS	0	19:18:33.211	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260814 range high=159.362 low=159.302 server [2026.08.14 08:00,2026.08.14 08:30)
+CS	0	19:18:33.213	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.213	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.213	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 08:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.214	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 08:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.214	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 08:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.214	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 08:55:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.221	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 10:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.221	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 10:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.221	ORB_EA_research_100pct (USDJPY,M5)	2026.08.14 10:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.272	ORB_EA_research_100pct (USDJPY,M5)	2026.08.17 01:00:00   ORB [USDJPY / 26021203] Broker day 20260817 equity baseline 960.00
+CS	0	19:18:33.293	ORB_EA_research_100pct (USDJPY,M5)	2026.08.17 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260817 range high=159.124 low=159.032 server [2026.08.17 08:00,2026.08.17 08:30)
+CS	0	19:18:33.299	ORB_EA_research_100pct (USDJPY,M5)	2026.08.17 09:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.299	ORB_EA_research_100pct (USDJPY,M5)	2026.08.17 09:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.299	ORB_EA_research_100pct (USDJPY,M5)	2026.08.17 09:50:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.299	ORB_EA_research_100pct (USDJPY,M5)	2026.08.17 09:50:00   ORB [USDJPY / 26021203] ORB|0|20260817 confirmed close crossing SHORT
+CS	0	19:18:33.299	ORB_EA_research_100pct (USDJPY,M5)	2026.08.17 09:50:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=12.83000000 native_SL_loss=959.48000000 entry=159.005 SL=159.124 currency=USD
+CS	0	19:18:33.299	ORB_EA_research_100pct (USDJPY,M5)	2026.08.17 09:50:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.348	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 01:00:01   ORB [USDJPY / 26021203] Broker day 20260818 equity baseline 960.00
+CS	0	19:18:33.377	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260818 range high=159.734 low=159.660 server [2026.08.18 08:00,2026.08.18 08:30)
+CS	0	19:18:33.383	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 09:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.383	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 09:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.383	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 09:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.383	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 09:35:00   ORB [USDJPY / 26021203] ORB|0|20260818 confirmed close crossing LONG
+CS	0	19:18:33.383	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 09:35:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=15.64000000 native_SL_loss=959.99000000 entry=159.758 SL=159.660 currency=USD
+CS	0	19:18:33.383	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 09:35:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:20:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:20:00   ORB [USDJPY / 26021203] ORB|0|20260818 confirmed close crossing LONG
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:20:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=15.80000000 native_SL_loss=959.91000000 entry=159.757 SL=159.660 currency=USD
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:20:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:35:00   ORB [USDJPY / 26021203] ORB|0|20260818 confirmed close crossing LONG
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:35:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=15.17000000 native_SL_loss=959.65000000 entry=159.761 SL=159.660 currency=USD
+CS	0	19:18:33.386	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 10:35:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.390	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 11:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.390	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 11:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.390	ORB_EA_research_100pct (USDJPY,M5)	2026.08.18 11:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.430	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 01:00:02   ORB [USDJPY / 26021203] Broker day 20260819 equity baseline 960.00
+CS	0	19:18:33.443	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 08:30:02   ORB [USDJPY / 26021203] ORB|0|20260819 range high=159.325 low=159.231 server [2026.08.19 08:00,2026.08.19 08:30)
+CS	0	19:18:33.443	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.444	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.444	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 08:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.444	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 08:35:00   ORB [USDJPY / 26021203] ORB|0|20260819 confirmed close crossing SHORT
+CS	0	19:18:33.444	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 08:35:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=13.41000000 native_SL_loss=959.51000000 entry=159.211 SL=159.325 currency=USD
+CS	0	19:18:33.444	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 08:35:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.445	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.445	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.445	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 09:20:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.445	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 09:20:00   ORB [USDJPY / 26021203] ORB|0|20260819 confirmed close crossing SHORT
+CS	0	19:18:33.445	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 09:20:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=12.43000000 native_SL_loss=959.60000000 entry=159.202 SL=159.325 currency=USD
+CS	0	19:18:33.445	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 09:20:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.447	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.447	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.447	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.447	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:05:00   ORB [USDJPY / 26021203] ORB|0|20260819 confirmed close crossing SHORT
+CS	0	19:18:33.447	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:05:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=14.42000000 native_SL_loss=959.37000000 entry=159.219 SL=159.325 currency=USD
+CS	0	19:18:33.447	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:05:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.448	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.448	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.448	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:25:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.448	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:25:00   ORB [USDJPY / 26021203] ORB|0|20260819 confirmed close crossing SHORT
+CS	0	19:18:33.448	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:25:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=11.16000000 native_SL_loss=959.62000000 entry=159.188 SL=159.325 currency=USD
+CS	0	19:18:33.448	ORB_EA_research_100pct (USDJPY,M5)	2026.08.19 10:25:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.506	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 01:00:02   ORB [USDJPY / 26021203] Broker day 20260820 equity baseline 960.00
+CS	0	19:18:33.542	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260820 range high=158.680 low=158.533 server [2026.08.20 08:00,2026.08.20 08:30)
+CS	0	19:18:33.542	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.542	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.542	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 08:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] ORB|0|20260820 confirmed close crossing SHORT
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] SIZING budget=960.00000000 final_volume=8.96000000 native_SL_loss=959.92000000 entry=158.510 SL=158.680 currency=USD
+CS	0	19:18:33.545	Trade	2026.08.20 09:20:00   market sell 8.96 USDJPY sl: 158.680 tp: 158.170 (158.510 / 158.520)
+CS	0	19:18:33.545	Trades	2026.08.20 09:20:00   deal #4 sell 8.96 USDJPY at 158.510 done (based on order #4)
+CS	0	19:18:33.545	Trade	2026.08.20 09:20:00   deal performed [#4 sell 8.96 USDJPY at 158.510]
+CS	0	19:18:33.545	Trade	2026.08.20 09:20:00   order performed sell 8.96 at 158.510 [#4 sell 8.96 USDJPY at 158.510]
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] Accepted ORB|0|20260820 SELL entry=158.510 SL=158.680 TP=158.170 lots=8.96000000
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] Recovered position 4 original risk=0.170
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=158.510 fill=158.510 SL=158.680 TP=158.170 lots=8.96000000
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=892.17 baseline=960.00 threshold=940.80 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:33.545	Trade	2026.08.20 09:20:00   market buy 8.96 USDJPY, close #4 (158.512 / 158.522)
+CS	0	19:18:33.545	Trades	2026.08.20 09:20:00   deal #5 buy 8.96 USDJPY at 158.522 done (based on order #5)
+CS	0	19:18:33.545	Trade	2026.08.20 09:20:00   deal performed [#5 buy 8.96 USDJPY at 158.522]
+CS	0	19:18:33.545	Trade	2026.08.20 09:20:00   order performed buy 8.96 at 158.522 [#5 buy 8.96 USDJPY at 158.522]
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] Close: daily halt position=4 comment=ORB|DAILYLOSS entry=158.510 exit=158.522 lots=8.96000000 threshold=equity<=940.80 baseline=960.00 loss_limit_pct=2.00 current_equity=892.17
+CS	0	19:18:33.545	ORB_EA_research_100pct (USDJPY,M5)	2026.08.20 09:20:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=158.510 fill=158.522 SL=158.680 TP=158.170 lots=8.96000000
+CS	0	19:18:33.618	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 01:00:01   ORB [USDJPY / 26021203] Broker day 20260821 equity baseline 892.17
+CS	0	19:18:33.644	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260821 range high=159.031 low=158.992 server [2026.08.21 08:00,2026.08.21 08:30)
+CS	0	19:18:33.644	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.644	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.644	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 08:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.644	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 08:35:00   ORB [USDJPY / 26021203] ORB|0|20260821 confirmed close crossing SHORT
+CS	0	19:18:33.644	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 08:35:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=22.52000000 native_SL_loss=892.13000000 entry=158.968 SL=159.031 currency=USD
+CS	0	19:18:33.644	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 08:35:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.648	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 09:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.648	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 09:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.648	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 09:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.648	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 09:35:00   ORB [USDJPY / 26021203] ORB|0|20260821 confirmed close crossing SHORT
+CS	0	19:18:33.648	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 09:35:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=12.02000000 native_SL_loss=891.88000000 entry=158.913 SL=159.031 currency=USD
+CS	0	19:18:33.648	ORB_EA_research_100pct (USDJPY,M5)	2026.08.21 09:35:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.728	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 01:00:01   ORB [USDJPY / 26021203] Broker day 20260824 equity baseline 892.17
+CS	0	19:18:33.756	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260824 range high=158.935 low=158.855 server [2026.08.24 08:00,2026.08.24 08:30)
+CS	0	19:18:33.756	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.756	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.756	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 08:40:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.761	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 09:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.761	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 09:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.761	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 09:25:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.762	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 09:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.762	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 09:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.762	ORB_EA_research_100pct (USDJPY,M5)	2026.08.24 09:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.831	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 01:00:02   ORB [USDJPY / 26021203] Broker day 20260825 equity baseline 892.17
+CS	0	19:18:33.847	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260825 range high=159.338 low=159.280 server [2026.08.25 08:00,2026.08.25 08:30)
+CS	0	19:18:33.850	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.850	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.850	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:25:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.850	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:25:00   ORB [USDJPY / 26021203] ORB|0|20260825 confirmed close crossing LONG
+CS	0	19:18:33.850	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:25:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=16.14000000 native_SL_loss=891.71000000 entry=159.368 SL=159.280 currency=USD
+CS	0	19:18:33.850	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:25:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.851	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.851	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.851	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.851	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:40:00   ORB [USDJPY / 26021203] ORB|0|20260825 confirmed close crossing LONG
+CS	0	19:18:33.851	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:40:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=16.52000000 native_SL_loss=891.96000000 entry=159.366 SL=159.280 currency=USD
+CS	0	19:18:33.851	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 09:40:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.854	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 10:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.854	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 10:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.854	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 10:25:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.854	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 10:25:00   ORB [USDJPY / 26021203] ORB|0|20260825 confirmed close crossing LONG
+CS	0	19:18:33.854	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 10:25:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=15.61000000 native_SL_loss=891.83000000 entry=159.371 SL=159.280 currency=USD
+CS	0	19:18:33.854	ORB_EA_research_100pct (USDJPY,M5)	2026.08.25 10:25:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.903	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 01:00:01   ORB [USDJPY / 26021203] Broker day 20260826 equity baseline 892.17
+CS	0	19:18:33.926	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260826 range high=159.048 low=158.997 server [2026.08.26 08:00,2026.08.26 08:30)
+CS	0	19:18:33.926	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 08:35:01   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.926	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 08:35:01   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.926	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 08:35:01   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.926	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 08:35:01   ORB [USDJPY / 26021203] ORB|0|20260826 confirmed close crossing SHORT
+CS	0	19:18:33.926	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 08:35:01   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=20.27000000 native_SL_loss=892.12000000 entry=158.978 SL=159.048 currency=USD
+CS	0	19:18:33.926	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 08:35:01   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.927	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.927	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.927	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 09:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.929	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 09:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.929	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 09:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.929	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 09:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:33.930	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 10:10:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.930	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 10:10:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.930	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 10:10:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.930	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 10:10:00   ORB [USDJPY / 26021203] ORB|0|20260826 confirmed close crossing SHORT
+CS	0	19:18:33.930	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 10:10:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=23.64000000 native_SL_loss=891.81000000 entry=158.988 SL=159.048 currency=USD
+CS	0	19:18:33.930	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 10:10:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.932	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 11:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:33.932	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 11:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:33.932	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 11:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:33.932	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 11:05:00   ORB [USDJPY / 26021203] ORB|0|20260826 confirmed close crossing SHORT
+CS	0	19:18:33.932	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 11:05:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=18.67000000 native_SL_loss=892.13000000 entry=158.972 SL=159.048 currency=USD
+CS	0	19:18:33.932	ORB_EA_research_100pct (USDJPY,M5)	2026.08.26 11:05:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:33.982	ORB_EA_research_100pct (USDJPY,M5)	2026.08.27 01:00:01   ORB [USDJPY / 26021203] Broker day 20260827 equity baseline 892.17
+CS	0	19:18:33.997	ORB_EA_research_100pct (USDJPY,M5)	2026.08.27 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260827 range high=159.387 low=159.293 server [2026.08.27 08:00,2026.08.27 08:30)
+CS	0	19:18:34.000	ORB_EA_research_100pct (USDJPY,M5)	2026.08.27 10:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.000	ORB_EA_research_100pct (USDJPY,M5)	2026.08.27 10:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.000	ORB_EA_research_100pct (USDJPY,M5)	2026.08.27 10:20:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.038	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 01:00:01   ORB [USDJPY / 26021203] Broker day 20260828 equity baseline 892.17
+CS	0	19:18:34.050	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260828 range high=159.561 low=159.499 server [2026.08.28 08:00,2026.08.28 08:30)
+CS	0	19:18:34.052	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 09:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.052	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 09:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.052	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 09:25:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.056	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 10:30:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.056	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 10:30:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.056	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 10:30:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.059	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 11:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.059	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 11:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.059	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 11:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.059	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 11:55:00   ORB [USDJPY / 26021203] ORB|0|20260828 confirmed close crossing LONG
+CS	0	19:18:34.059	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 11:55:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=15.81000000 native_SL_loss=892.11000000 entry=159.589 SL=159.499 currency=USD
+CS	0	19:18:34.059	ORB_EA_research_100pct (USDJPY,M5)	2026.08.28 11:55:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.096	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 01:00:00   ORB [USDJPY / 26021203] Broker day 20260831 equity baseline 892.17
+CS	0	19:18:34.117	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260831 range high=159.837 low=159.771 server [2026.08.31 08:00,2026.08.31 08:30)
+CS	0	19:18:34.118	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 08:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.118	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 08:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.118	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 08:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.118	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 08:55:00   ORB [USDJPY / 26021203] ORB|0|20260831 confirmed close crossing LONG
+CS	0	19:18:34.118	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 08:55:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=12.39000000 native_SL_loss=891.81000000 entry=159.886 SL=159.771 currency=USD
+CS	0	19:18:34.118	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 08:55:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.120	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:10:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.120	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:10:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.120	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:10:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.120	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:10:00   ORB [USDJPY / 26021203] ORB|0|20260831 confirmed close crossing LONG
+CS	0	19:18:34.120	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:10:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=16.19000000 native_SL_loss=891.73000000 entry=159.859 SL=159.771 currency=USD
+CS	0	19:18:34.120	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:10:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.122	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:30:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.122	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:30:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:34.122	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:30:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.122	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:30:00   ORB [USDJPY / 26021203] ORB|0|20260831 confirmed close crossing LONG
+CS	0	19:18:34.122	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:30:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=13.19000000 native_SL_loss=891.60000000 entry=159.879 SL=159.771 currency=USD
+CS	0	19:18:34.122	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 09:30:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.125	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 10:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.125	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 10:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.125	ORB_EA_research_100pct (USDJPY,M5)	2026.08.31 10:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.180	ORB_EA_research_100pct (USDJPY,M5)	2026.09.01 01:00:01   ORB [USDJPY / 26021203] Broker day 20260901 equity baseline 892.17
+CS	0	19:18:34.196	ORB_EA_research_100pct (USDJPY,M5)	2026.09.01 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260901 range high=159.910 low=159.846 server [2026.09.01 08:00,2026.09.01 08:30)
+CS	0	19:18:34.198	ORB_EA_research_100pct (USDJPY,M5)	2026.09.01 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.198	ORB_EA_research_100pct (USDJPY,M5)	2026.09.01 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.198	ORB_EA_research_100pct (USDJPY,M5)	2026.09.01 09:15:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.198	ORB_EA_research_100pct (USDJPY,M5)	2026.09.01 09:15:00   ORB [USDJPY / 26021203] ORB|0|20260901 confirmed close crossing LONG
+CS	0	19:18:34.198	ORB_EA_research_100pct (USDJPY,M5)	2026.09.01 09:15:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=14.70000000 native_SL_loss=892.05000000 entry=159.943 SL=159.846 currency=USD
+CS	0	19:18:34.198	ORB_EA_research_100pct (USDJPY,M5)	2026.09.01 09:15:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.258	ORB_EA_research_100pct (USDJPY,M5)	2026.09.02 01:00:01   ORB [USDJPY / 26021203] Broker day 20260902 equity baseline 892.17
+CS	0	19:18:34.274	ORB_EA_research_100pct (USDJPY,M5)	2026.09.02 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260902 range high=160.133 low=159.952 server [2026.09.02 08:00,2026.09.02 08:30)
+CS	0	19:18:34.275	ORB_EA_research_100pct (USDJPY,M5)	2026.09.02 08:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.275	ORB_EA_research_100pct (USDJPY,M5)	2026.09.02 08:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.275	ORB_EA_research_100pct (USDJPY,M5)	2026.09.02 08:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.364	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 01:00:00   ORB [USDJPY / 26021203] Broker day 20260903 equity baseline 892.17
+CS	0	19:18:34.390	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260903 range high=157.790 low=157.554 server [2026.09.03 08:00,2026.09.03 08:30)
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] ORB|0|20260903 confirmed close crossing SHORT
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] SIZING budget=892.17000000 final_volume=5.49000000 native_SL_loss=890.70000000 entry=157.534 SL=157.790 currency=USD
+CS	0	19:18:34.391	Trade	2026.09.03 08:40:00   market sell 5.49 USDJPY sl: 157.790 tp: 157.022 (157.534 / 157.544)
+CS	0	19:18:34.391	Trades	2026.09.03 08:40:00   deal #6 sell 5.49 USDJPY at 157.534 done (based on order #6)
+CS	0	19:18:34.391	Trade	2026.09.03 08:40:00   deal performed [#6 sell 5.49 USDJPY at 157.534]
+CS	0	19:18:34.391	Trade	2026.09.03 08:40:00   order performed sell 5.49 at 157.534 [#6 sell 5.49 USDJPY at 157.534]
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] Accepted ORB|0|20260903 SELL entry=157.534 SL=157.790 TP=157.022 lots=5.49000000
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] Recovered position 6 original risk=0.256
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=157.534 fill=157.534 SL=157.790 TP=157.022 lots=5.49000000
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=857.32 baseline=892.17 threshold=874.33 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:34.391	Trade	2026.09.03 08:40:00   market buy 5.49 USDJPY, close #6 (157.534 / 157.544)
+CS	0	19:18:34.391	Trades	2026.09.03 08:40:00   deal #7 buy 5.49 USDJPY at 157.544 done (based on order #7)
+CS	0	19:18:34.391	Trade	2026.09.03 08:40:00   deal performed [#7 buy 5.49 USDJPY at 157.544]
+CS	0	19:18:34.391	Trade	2026.09.03 08:40:00   order performed buy 5.49 at 157.544 [#7 buy 5.49 USDJPY at 157.544]
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] Close: daily halt position=6 comment=ORB|DAILYLOSS entry=157.534 exit=157.544 lots=5.49000000 threshold=equity<=874.33 baseline=892.17 loss_limit_pct=2.00 current_equity=857.32
+CS	0	19:18:34.391	ORB_EA_research_100pct (USDJPY,M5)	2026.09.03 08:40:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=157.534 fill=157.544 SL=157.790 TP=157.022 lots=5.49000000
+CS	0	19:18:34.474	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 01:00:00   ORB [USDJPY / 26021203] Broker day 20260904 equity baseline 857.32
+CS	0	19:18:34.505	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260904 range high=156.420 low=156.236 server [2026.09.04 08:00,2026.09.04 08:30)
+CS	0	19:18:34.507	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.507	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.507	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:05:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.509	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.509	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.509	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.509	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] ORB|0|20260904 confirmed close crossing SHORT
+CS	0	19:18:34.510	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] SIZING budget=857.32000000 final_volume=5.70000000 native_SL_loss=856.35000000 entry=156.185 SL=156.420 currency=USD
+CS	0	19:18:34.510	Trade	2026.09.04 09:30:00   market sell 5.7 USDJPY sl: 156.420 tp: 155.715 (156.185 / 156.195)
+CS	0	19:18:34.510	Trades	2026.09.04 09:30:00   deal #8 sell 5.7 USDJPY at 156.185 done (based on order #8)
+CS	0	19:18:34.510	Trade	2026.09.04 09:30:00   deal performed [#8 sell 5.7 USDJPY at 156.185]
+CS	0	19:18:34.510	Trade	2026.09.04 09:30:00   order performed sell 5.7 at 156.185 [#8 sell 5.7 USDJPY at 156.185]
+CS	0	19:18:34.510	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] Accepted ORB|0|20260904 SELL entry=156.185 SL=156.420 TP=155.715 lots=5.70000000
+CS	0	19:18:34.510	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] Recovered position 8 original risk=0.235
+CS	0	19:18:34.510	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=156.185 fill=156.185 SL=156.420 TP=155.715 lots=5.70000000
+CS	0	19:18:34.510	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=813.53 baseline=857.32 threshold=840.17 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:34.510	Trade	2026.09.04 09:30:00   market buy 5.7 USDJPY, close #8 (156.187 / 156.197)
+CS	0	19:18:34.510	Trades	2026.09.04 09:30:00   deal #9 buy 5.7 USDJPY at 156.197 done (based on order #9)
+CS	0	19:18:34.510	Trade	2026.09.04 09:30:00   deal performed [#9 buy 5.7 USDJPY at 156.197]
+CS	0	19:18:34.510	Trade	2026.09.04 09:30:00   order performed buy 5.7 at 156.197 [#9 buy 5.7 USDJPY at 156.197]
+CS	0	19:18:34.510	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] Close: daily halt position=8 comment=ORB|DAILYLOSS entry=156.185 exit=156.197 lots=5.70000000 threshold=equity<=840.17 baseline=857.32 loss_limit_pct=2.00 current_equity=813.53
+CS	0	19:18:34.510	ORB_EA_research_100pct (USDJPY,M5)	2026.09.04 09:30:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=156.185 fill=156.197 SL=156.420 TP=155.715 lots=5.70000000
+CS	0	19:18:34.587	ORB_EA_research_100pct (USDJPY,M5)	2026.09.07 01:00:00   ORB [USDJPY / 26021203] Broker day 20260907 equity baseline 813.53
+CS	0	19:18:34.601	ORB_EA_research_100pct (USDJPY,M5)	2026.09.07 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260907 range high=156.100 low=156.017 server [2026.09.07 08:00,2026.09.07 08:30)
+CS	0	19:18:34.602	ORB_EA_research_100pct (USDJPY,M5)	2026.09.07 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.602	ORB_EA_research_100pct (USDJPY,M5)	2026.09.07 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.602	ORB_EA_research_100pct (USDJPY,M5)	2026.09.07 08:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.602	ORB_EA_research_100pct (USDJPY,M5)	2026.09.07 08:40:00   ORB [USDJPY / 26021203] ORB|0|20260907 confirmed close crossing SHORT
+CS	0	19:18:34.602	ORB_EA_research_100pct (USDJPY,M5)	2026.09.07 08:40:00   ORB [USDJPY / 26021203] SIZING budget=813.53000000 final_volume=11.65000000 native_SL_loss=813.48000000 entry=155.991 SL=156.100 currency=USD
+CS	0	19:18:34.602	ORB_EA_research_100pct (USDJPY,M5)	2026.09.07 08:40:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.685	ORB_EA_research_100pct (USDJPY,M5)	2026.09.08 01:00:00   ORB [USDJPY / 26021203] Broker day 20260908 equity baseline 813.53
+CS	0	19:18:34.710	ORB_EA_research_100pct (USDJPY,M5)	2026.09.08 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260908 range high=153.541 low=153.282 server [2026.09.08 08:00,2026.09.08 08:30)
+CS	0	19:18:34.712	ORB_EA_research_100pct (USDJPY,M5)	2026.09.08 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.712	ORB_EA_research_100pct (USDJPY,M5)	2026.09.08 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:34.712	ORB_EA_research_100pct (USDJPY,M5)	2026.09.08 09:20:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.782	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 01:00:00   ORB [USDJPY / 26021203] Broker day 20260909 equity baseline 813.53
+CS	0	19:18:34.807	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260909 range high=153.481 low=153.293 server [2026.09.09 08:00,2026.09.09 08:30)
+CS	0	19:18:34.809	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.809	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.809	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.809	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] ORB|0|20260909 confirmed close crossing SHORT
+CS	0	19:18:34.809	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] SIZING budget=813.53000000 final_volume=3.59000000 native_SL_loss=811.65000000 entry=153.134 SL=153.481 currency=USD
+CS	0	19:18:34.809	Trade	2026.09.09 09:05:00   market sell 3.59 USDJPY sl: 153.481 tp: 152.440 (153.134 / 153.144)
+CS	0	19:18:34.809	Trades	2026.09.09 09:05:00   deal #10 sell 3.59 USDJPY at 153.134 done (based on order #10)
+CS	0	19:18:34.809	Trade	2026.09.09 09:05:00   deal performed [#10 sell 3.59 USDJPY at 153.134]
+CS	0	19:18:34.809	Trade	2026.09.09 09:05:00   order performed sell 3.59 at 153.134 [#10 sell 3.59 USDJPY at 153.134]
+CS	0	19:18:34.809	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] Accepted ORB|0|20260909 SELL entry=153.134 SL=153.481 TP=152.440 lots=3.59000000
+CS	0	19:18:34.809	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] Recovered position 10 original risk=0.347
+CS	0	19:18:34.809	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=153.134 fill=153.134 SL=153.481 TP=152.440 lots=3.59000000
+CS	0	19:18:34.809	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=790.09 baseline=813.53 threshold=797.26 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:34.810	Trade	2026.09.09 09:05:00   market buy 3.59 USDJPY, close #10 (153.134 / 153.144)
+CS	0	19:18:34.810	Trades	2026.09.09 09:05:00   deal #11 buy 3.59 USDJPY at 153.144 done (based on order #11)
+CS	0	19:18:34.810	Trade	2026.09.09 09:05:00   deal performed [#11 buy 3.59 USDJPY at 153.144]
+CS	0	19:18:34.810	Trade	2026.09.09 09:05:00   order performed buy 3.59 at 153.144 [#11 buy 3.59 USDJPY at 153.144]
+CS	0	19:18:34.810	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] Close: daily halt position=10 comment=ORB|DAILYLOSS entry=153.134 exit=153.144 lots=3.59000000 threshold=equity<=797.26 baseline=813.53 loss_limit_pct=2.00 current_equity=790.09
+CS	0	19:18:34.810	ORB_EA_research_100pct (USDJPY,M5)	2026.09.09 09:05:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=153.134 fill=153.144 SL=153.481 TP=152.440 lots=3.59000000
+CS	0	19:18:34.880	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 01:00:00   ORB [USDJPY / 26021203] Broker day 20260910 equity baseline 790.09
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260910 range high=153.490 low=153.428 server [2026.09.10 08:00,2026.09.10 08:30)
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:35:02   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:35:02   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:35:02   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:35:02   ORB [USDJPY / 26021203] ORB|0|20260910 confirmed close crossing SHORT
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:35:02   ORB [USDJPY / 26021203] SIZING budget=790.09000000 final_volume=16.16000000 native_SL_loss=789.63000000 entry=153.415 SL=153.490 currency=USD
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:35:02   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:40:01   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:40:01   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.901	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 08:40:01   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.903	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.903	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.903	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 09:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.906	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.906	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.906	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.906	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:00:00   ORB [USDJPY / 26021203] ORB|0|20260910 confirmed close crossing SHORT
+CS	0	19:18:34.906	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:00:00   ORB [USDJPY / 26021203] SIZING budget=790.09000000 final_volume=15.95000000 native_SL_loss=789.76000000 entry=153.414 SL=153.490 currency=USD
+CS	0	19:18:34.907	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:00:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.907	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:10:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.907	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:10:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.907	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:10:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.908	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:30:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.908	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:30:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.908	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:30:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.908	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:30:00   ORB [USDJPY / 26021203] ORB|0|20260910 confirmed close crossing SHORT
+CS	0	19:18:34.908	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:30:00   ORB [USDJPY / 26021203] SIZING budget=790.09000000 final_volume=14.97000000 native_SL_loss=790.00000000 entry=153.409 SL=153.490 currency=USD
+CS	0	19:18:34.908	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:30:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.910	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.910	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.910	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:34.910	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:55:00   ORB [USDJPY / 26021203] ORB|0|20260910 confirmed close crossing SHORT
+CS	0	19:18:34.910	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:55:00   ORB [USDJPY / 26021203] SIZING budget=790.09000000 final_volume=9.47000000 native_SL_loss=789.73000000 entry=153.362 SL=153.490 currency=USD
+CS	0	19:18:34.910	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 10:55:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:34.911	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 11:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:34.911	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 11:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:34.911	ORB_EA_research_100pct (USDJPY,M5)	2026.09.10 11:05:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:34.973	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 01:00:00   ORB [USDJPY / 26021203] Broker day 20260911 equity baseline 790.09
+CS	0	19:18:35.000	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260911 range high=154.353 low=154.145 server [2026.09.11 08:00,2026.09.11 08:30)
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] ORB|0|20260911 confirmed close crossing SHORT
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] SIZING budget=790.09000000 final_volume=4.76000000 native_SL_loss=789.46000000 entry=154.097 SL=154.353 currency=USD
+CS	0	19:18:35.001	Trade	2026.09.11 08:40:00   market sell 4.76 USDJPY sl: 154.353 tp: 153.585 (154.097 / 154.107)
+CS	0	19:18:35.001	Trades	2026.09.11 08:40:00   deal #12 sell 4.76 USDJPY at 154.097 done (based on order #12)
+CS	0	19:18:35.001	Trade	2026.09.11 08:40:00   deal performed [#12 sell 4.76 USDJPY at 154.097]
+CS	0	19:18:35.001	Trade	2026.09.11 08:40:00   order performed sell 4.76 at 154.097 [#12 sell 4.76 USDJPY at 154.097]
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] Accepted ORB|0|20260911 SELL entry=154.097 SL=154.353 TP=153.585 lots=4.76000000
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] Recovered position 12 original risk=0.256
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=154.097 fill=154.097 SL=154.353 TP=153.585 lots=4.76000000
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=759.20 baseline=790.09 threshold=774.29 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:35.001	Trade	2026.09.11 08:40:00   market buy 4.76 USDJPY, close #12 (154.097 / 154.107)
+CS	0	19:18:35.001	Trades	2026.09.11 08:40:00   deal #13 buy 4.76 USDJPY at 154.107 done (based on order #13)
+CS	0	19:18:35.001	Trade	2026.09.11 08:40:00   deal performed [#13 buy 4.76 USDJPY at 154.107]
+CS	0	19:18:35.001	Trade	2026.09.11 08:40:00   order performed buy 4.76 at 154.107 [#13 buy 4.76 USDJPY at 154.107]
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] Close: daily halt position=12 comment=ORB|DAILYLOSS entry=154.097 exit=154.107 lots=4.76000000 threshold=equity<=774.29 baseline=790.09 loss_limit_pct=2.00 current_equity=759.20
+CS	0	19:18:35.001	ORB_EA_research_100pct (USDJPY,M5)	2026.09.11 08:40:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=154.097 fill=154.107 SL=154.353 TP=153.585 lots=4.76000000
+CS	0	19:18:35.091	ORB_EA_research_100pct (USDJPY,M5)	2026.09.14 01:00:00   ORB [USDJPY / 26021203] Broker day 20260914 equity baseline 759.20
+CS	0	19:18:35.113	ORB_EA_research_100pct (USDJPY,M5)	2026.09.14 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260914 range high=154.036 low=153.960 server [2026.09.14 08:00,2026.09.14 08:30)
+CS	0	19:18:35.114	ORB_EA_research_100pct (USDJPY,M5)	2026.09.14 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.114	ORB_EA_research_100pct (USDJPY,M5)	2026.09.14 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.114	ORB_EA_research_100pct (USDJPY,M5)	2026.09.14 08:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.115	ORB_EA_research_100pct (USDJPY,M5)	2026.09.14 09:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.115	ORB_EA_research_100pct (USDJPY,M5)	2026.09.14 09:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.115	ORB_EA_research_100pct (USDJPY,M5)	2026.09.14 09:05:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.195	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 01:00:02   ORB [USDJPY / 26021203] Broker day 20260915 equity baseline 759.20
+CS	0	19:18:35.225	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260915 range high=154.910 low=154.671 server [2026.09.15 08:00,2026.09.15 08:30)
+CS	0	19:18:35.230	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 09:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.230	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 09:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.230	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 09:55:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.235	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 10:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.235	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 10:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.235	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 10:25:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.238	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 11:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.238	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 11:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.238	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 11:05:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.241	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 11:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.241	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 11:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.241	ORB_EA_research_100pct (USDJPY,M5)	2026.09.15 11:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.312	ORB_EA_research_100pct (USDJPY,M5)	2026.09.16 01:00:01   ORB [USDJPY / 26021203] Broker day 20260916 equity baseline 759.20
+CS	0	19:18:35.334	ORB_EA_research_100pct (USDJPY,M5)	2026.09.16 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260916 range high=155.338 low=155.260 server [2026.09.16 08:00,2026.09.16 08:30)
+CS	0	19:18:35.335	ORB_EA_research_100pct (USDJPY,M5)	2026.09.16 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.335	ORB_EA_research_100pct (USDJPY,M5)	2026.09.16 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.335	ORB_EA_research_100pct (USDJPY,M5)	2026.09.16 08:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.335	ORB_EA_research_100pct (USDJPY,M5)	2026.09.16 08:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.335	ORB_EA_research_100pct (USDJPY,M5)	2026.09.16 08:55:00   ORB [USDJPY / 26021203] PASS spread points actual=9.00 max=40.00
+CS	0	19:18:35.335	ORB_EA_research_100pct (USDJPY,M5)	2026.09.16 08:55:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.414	ORB_EA_research_100pct (USDJPY,M5)	2026.09.17 01:00:00   ORB [USDJPY / 26021203] Broker day 20260917 equity baseline 759.20
+CS	0	19:18:35.450	ORB_EA_research_100pct (USDJPY,M5)	2026.09.17 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260917 range high=156.029 low=155.942 server [2026.09.17 08:00,2026.09.17 08:30)
+CS	0	19:18:35.452	ORB_EA_research_100pct (USDJPY,M5)	2026.09.17 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.452	ORB_EA_research_100pct (USDJPY,M5)	2026.09.17 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.452	ORB_EA_research_100pct (USDJPY,M5)	2026.09.17 08:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.539	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 01:00:00   ORB [USDJPY / 26021203] Broker day 20260918 equity baseline 759.20
+CS	0	19:18:35.560	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260918 range high=157.327 low=157.118 server [2026.09.18 08:00,2026.09.18 08:30)
+CS	0	19:18:35.566	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 09:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.566	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 09:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.566	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 09:25:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.570	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 09:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.570	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 09:45:00   ORB [USDJPY / 26021203] PASS spread points actual=30.00 max=40.00
+CS	0	19:18:35.570	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 09:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.575	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.575	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.575	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:35.575	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] ORB|0|20260918 confirmed close crossing LONG
+CS	0	19:18:35.575	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] SIZING budget=759.20000000 final_volume=3.23000000 native_SL_loss=758.58000000 entry=157.487 SL=157.118 currency=USD
+CS	0	19:18:35.575	Trade	2026.09.18 10:40:00   market buy 3.23 USDJPY sl: 157.118 tp: 158.225 (157.477 / 157.487)
+CS	0	19:18:35.575	Trades	2026.09.18 10:40:00   deal #14 buy 3.23 USDJPY at 157.487 done (based on order #14)
+CS	0	19:18:35.575	Trade	2026.09.18 10:40:00   deal performed [#14 buy 3.23 USDJPY at 157.487]
+CS	0	19:18:35.575	Trade	2026.09.18 10:40:00   order performed buy 3.23 at 157.487 [#14 buy 3.23 USDJPY at 157.487]
+CS	0	19:18:35.575	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] Accepted ORB|0|20260918 BUY entry=157.487 SL=157.118 TP=158.225 lots=3.23000000
+CS	0	19:18:35.576	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] Recovered position 14 original risk=0.369
+CS	0	19:18:35.576	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=157.487 fill=157.487 SL=157.118 TP=158.225 lots=3.23000000
+CS	0	19:18:35.576	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=742.79 baseline=759.20 threshold=744.02 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:35.576	Trade	2026.09.18 10:40:00   market sell 3.23 USDJPY, close #14 (157.479 / 157.489)
+CS	0	19:18:35.576	Trades	2026.09.18 10:40:00   deal #15 sell 3.23 USDJPY at 157.479 done (based on order #15)
+CS	0	19:18:35.576	Trade	2026.09.18 10:40:00   deal performed [#15 sell 3.23 USDJPY at 157.479]
+CS	0	19:18:35.576	Trade	2026.09.18 10:40:00   order performed sell 3.23 at 157.479 [#15 sell 3.23 USDJPY at 157.479]
+CS	0	19:18:35.576	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] Close: daily halt position=14 comment=ORB|DAILYLOSS entry=157.487 exit=157.479 lots=3.23000000 threshold=equity<=744.02 baseline=759.20 loss_limit_pct=2.00 current_equity=742.79
+CS	0	19:18:35.576	ORB_EA_research_100pct (USDJPY,M5)	2026.09.18 10:40:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=157.487 fill=157.479 SL=157.118 TP=158.225 lots=3.23000000
+CS	0	19:18:35.653	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 01:00:01   ORB [USDJPY / 26021203] Broker day 20260921 equity baseline 742.79
+CS	0	19:18:35.682	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260921 range high=157.046 low=156.976 server [2026.09.21 08:00,2026.09.21 08:30)
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 08:45:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 08:45:00   ORB [USDJPY / 26021203] ORB|0|20260921 confirmed close crossing LONG
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 08:45:00   ORB [USDJPY / 26021203] SIZING budget=742.79000000 final_volume=11.00000000 native_SL_loss=742.79000000 entry=157.082 SL=156.976 currency=USD
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 08:45:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:00:00   ORB [USDJPY / 26021203] ORB|0|20260921 confirmed close crossing LONG
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:00:00   ORB [USDJPY / 26021203] SIZING budget=742.79000000 final_volume=12.81000000 native_SL_loss=742.60000000 entry=157.067 SL=156.976 currency=USD
+CS	0	19:18:35.684	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:00:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:35.687	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.687	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.687	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:35.687	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:55:00   ORB [USDJPY / 26021203] ORB|0|20260921 confirmed close crossing LONG
+CS	0	19:18:35.687	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:55:00   ORB [USDJPY / 26021203] SIZING budget=742.79000000 final_volume=11.54000000 native_SL_loss=742.50000000 entry=157.077 SL=156.976 currency=USD
+CS	0	19:18:35.687	ORB_EA_research_100pct (USDJPY,M5)	2026.09.21 09:55:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:35.745	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 01:00:01   ORB [USDJPY / 26021203] Broker day 20260922 equity baseline 742.79
+CS	0	19:18:35.771	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260922 range high=157.484 low=157.427 server [2026.09.22 08:00,2026.09.22 08:30)
+CS	0	19:18:35.773	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 09:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.773	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 09:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.773	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 09:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:35.773	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 09:05:00   ORB [USDJPY / 26021203] ORB|0|20260922 confirmed close crossing LONG
+CS	0	19:18:35.773	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 09:05:00   ORB [USDJPY / 26021203] SIZING budget=742.79000000 final_volume=9.20000000 native_SL_loss=742.19000000 entry=157.554 SL=157.427 currency=USD
+CS	0	19:18:35.773	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 09:05:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:35.782	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 11:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.782	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 11:45:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:35.782	ORB_EA_research_100pct (USDJPY,M5)	2026.09.22 11:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:35.844	ORB_EA_research_100pct (USDJPY,M5)	2026.09.23 01:00:00   ORB [USDJPY / 26021203] Broker day 20260923 equity baseline 742.79
+CS	0	19:18:35.869	ORB_EA_research_100pct (USDJPY,M5)	2026.09.23 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260923 range high=157.622 low=157.575 server [2026.09.23 08:00,2026.09.23 08:30)
+CS	0	19:18:35.870	ORB_EA_research_100pct (USDJPY,M5)	2026.09.23 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.870	ORB_EA_research_100pct (USDJPY,M5)	2026.09.23 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.870	ORB_EA_research_100pct (USDJPY,M5)	2026.09.23 08:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:35.870	ORB_EA_research_100pct (USDJPY,M5)	2026.09.23 08:35:00   ORB [USDJPY / 26021203] ORB|0|20260923 confirmed close crossing LONG
+CS	0	19:18:35.870	ORB_EA_research_100pct (USDJPY,M5)	2026.09.23 08:35:00   ORB [USDJPY / 26021203] SIZING budget=742.79000000 final_volume=16.48000000 native_SL_loss=742.55000000 entry=157.646 SL=157.575 currency=USD
+CS	0	19:18:35.870	ORB_EA_research_100pct (USDJPY,M5)	2026.09.23 08:35:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:35.940	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 01:00:01   ORB [USDJPY / 26021203] Broker day 20260924 equity baseline 742.79
+CS	0	19:18:35.976	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260924 range high=157.985 low=157.843 server [2026.09.24 08:00,2026.09.24 08:30)
+CS	0	19:18:35.977	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:35.977	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:35.977	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:35.977	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] ORB|0|20260924 confirmed close crossing LONG
+CS	0	19:18:35.977	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] SIZING budget=742.79000000 final_volume=6.07000000 native_SL_loss=742.20000000 entry=158.036 SL=157.843 currency=USD
+CS	0	19:18:35.977	Trade	2026.09.24 08:35:00   market buy 6.07 USDJPY sl: 157.843 tp: 158.422 (158.026 / 158.036)
+CS	0	19:18:35.977	Trades	2026.09.24 08:35:00   deal #16 buy 6.07 USDJPY at 158.036 done (based on order #16)
+CS	0	19:18:35.977	Trade	2026.09.24 08:35:00   deal performed [#16 buy 6.07 USDJPY at 158.036]
+CS	0	19:18:35.977	Trade	2026.09.24 08:35:00   order performed buy 6.07 at 158.036 [#16 buy 6.07 USDJPY at 158.036]
+CS	0	19:18:35.977	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] Accepted ORB|0|20260924 BUY entry=158.036 SL=157.843 TP=158.422 lots=6.07000000
+CS	0	19:18:35.977	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] Recovered position 16 original risk=0.193
+CS	0	19:18:35.977	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.036 fill=158.036 SL=157.843 TP=158.422 lots=6.07000000
+CS	0	19:18:35.978	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=708.22 baseline=742.79 threshold=727.93 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:35.978	Trade	2026.09.24 08:35:00   market sell 6.07 USDJPY, close #16 (158.027 / 158.037)
+CS	0	19:18:35.978	Trades	2026.09.24 08:35:00   deal #17 sell 6.07 USDJPY at 158.027 done (based on order #17)
+CS	0	19:18:35.978	Trade	2026.09.24 08:35:00   deal performed [#17 sell 6.07 USDJPY at 158.027]
+CS	0	19:18:35.978	Trade	2026.09.24 08:35:00   order performed sell 6.07 at 158.027 [#17 sell 6.07 USDJPY at 158.027]
+CS	0	19:18:35.978	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] Close: daily halt position=16 comment=ORB|DAILYLOSS entry=158.036 exit=158.027 lots=6.07000000 threshold=equity<=727.93 baseline=742.79 loss_limit_pct=2.00 current_equity=708.22
+CS	0	19:18:35.978	ORB_EA_research_100pct (USDJPY,M5)	2026.09.24 08:35:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=158.036 fill=158.027 SL=157.843 TP=158.422 lots=6.07000000
+CS	0	19:18:36.073	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 01:00:03   ORB [USDJPY / 26021203] Broker day 20260925 equity baseline 708.22
+CS	0	19:18:36.093	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260925 range high=158.423 low=158.111 server [2026.09.25 08:00,2026.09.25 08:30)
+CS	0	19:18:36.097	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.097	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.097	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 09:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.100	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 09:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.100	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 09:35:00   ORB [USDJPY / 26021203] PASS spread points actual=15.00 max=40.00
+CS	0	19:18:36.100	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 09:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.110	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 10:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.110	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 10:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.110	ORB_EA_research_100pct (USDJPY,M5)	2026.09.25 10:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.170	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 01:00:01   ORB [USDJPY / 26021203] Broker day 20260928 equity baseline 708.22
+CS	0	19:18:36.193	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260928 range high=157.804 low=157.710 server [2026.09.28 08:00,2026.09.28 08:30)
+CS	0	19:18:36.193	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.193	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.193	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 08:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.194	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.194	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.194	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 09:00:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.196	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 09:10:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.196	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 09:10:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.196	ORB_EA_research_100pct (USDJPY,M5)	2026.09.28 09:10:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.290	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 01:00:02   ORB [USDJPY / 26021203] Broker day 20260929 equity baseline 708.22
+CS	0	19:18:36.336	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 08:30:00   ORB [USDJPY / 26021203] ORB|0|20260929 range high=157.549 low=157.431 server [2026.09.29 08:00,2026.09.29 08:30)
+CS	0	19:18:36.336	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.336	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.336	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 08:40:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.341	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 09:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.341	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 09:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.341	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 09:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.342	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 10:10:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.342	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 10:10:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.342	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 10:10:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.347	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 11:20:01   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.347	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 11:20:01   ORB [USDJPY / 26021203] PASS spread points actual=9.00 max=40.00
+CS	0	19:18:36.347	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 11:20:01   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.349	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 11:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.349	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 11:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.349	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 11:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.349	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 11:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.349	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 11:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.349	ORB_EA_research_100pct (USDJPY,M5)	2026.09.29 11:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.427	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 01:00:00   ORB [USDJPY / 26021203] Broker day 20260930 equity baseline 708.22
+CS	0	19:18:36.467	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:30:01   ORB [USDJPY / 26021203] ORB|0|20260930 range high=157.161 low=156.991 server [2026.09.30 08:00,2026.09.30 08:30)
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] ORB|0|20260930 confirmed close crossing SHORT
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] SIZING budget=708.22000000 final_volume=4.90000000 native_SL_loss=707.75000000 entry=156.934 SL=157.161 currency=USD
+CS	0	19:18:36.468	Trade	2026.09.30 08:35:00   market sell 4.9 USDJPY sl: 157.161 tp: 156.480 (156.934 / 156.945)
+CS	0	19:18:36.468	Trades	2026.09.30 08:35:00   deal #18 sell 4.9 USDJPY at 156.934 done (based on order #18)
+CS	0	19:18:36.468	Trade	2026.09.30 08:35:00   deal performed [#18 sell 4.9 USDJPY at 156.934]
+CS	0	19:18:36.468	Trade	2026.09.30 08:35:00   order performed sell 4.9 at 156.934 [#18 sell 4.9 USDJPY at 156.934]
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] Accepted ORB|0|20260930 SELL entry=156.934 SL=157.161 TP=156.480 lots=4.90000000
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] Recovered position 18 original risk=0.227
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=156.934 fill=156.934 SL=157.161 TP=156.480 lots=4.90000000
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=686.36 baseline=708.22 threshold=694.06 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:36.468	Trade	2026.09.30 08:35:00   market buy 4.9 USDJPY, close #18 (156.930 / 156.941)
+CS	0	19:18:36.468	Trades	2026.09.30 08:35:00   deal #19 buy 4.9 USDJPY at 156.941 done (based on order #19)
+CS	0	19:18:36.468	Trade	2026.09.30 08:35:00   deal performed [#19 buy 4.9 USDJPY at 156.941]
+CS	0	19:18:36.468	Trade	2026.09.30 08:35:00   order performed buy 4.9 at 156.941 [#19 buy 4.9 USDJPY at 156.941]
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] Close: daily halt position=18 comment=ORB|DAILYLOSS entry=156.934 exit=156.941 lots=4.90000000 threshold=equity<=694.06 baseline=708.22 loss_limit_pct=2.00 current_equity=686.36
+CS	0	19:18:36.468	ORB_EA_research_100pct (USDJPY,M5)	2026.09.30 08:35:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=156.934 fill=156.941 SL=157.161 TP=156.480 lots=4.90000000
+CS	0	19:18:36.602	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 01:00:01   ORB [USDJPY / 26021203] Broker day 20261001 equity baseline 686.36
+CS	0	19:18:36.635	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261001 range high=158.367 low=158.270 server [2026.10.01 08:00,2026.10.01 08:30)
+CS	0	19:18:36.636	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 08:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.636	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 08:55:00   ORB [USDJPY / 26021203] PASS spread points actual=12.00 max=40.00
+CS	0	19:18:36.636	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 08:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:36.636	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 08:55:00   ORB [USDJPY / 26021203] ORB|0|20261001 confirmed close crossing LONG
+CS	0	19:18:36.636	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 08:55:00   ORB [USDJPY / 26021203] SIZING budget=686.36000000 final_volume=8.04000000 native_SL_loss=685.79000000 entry=158.405 SL=158.270 currency=USD
+CS	0	19:18:36.636	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 08:55:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:36.637	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 09:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.637	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 09:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.637	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 09:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.638	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 09:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.638	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 09:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.638	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 09:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.645	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 10:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.645	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 10:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.645	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 10:25:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:36.645	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 10:25:00   ORB [USDJPY / 26021203] ORB|0|20261001 confirmed close crossing LONG
+CS	0	19:18:36.645	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 10:25:00   ORB [USDJPY / 26021203] SIZING budget=686.36000000 final_volume=8.16000000 native_SL_loss=685.71000000 entry=158.403 SL=158.270 currency=USD
+CS	0	19:18:36.645	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 10:25:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:36.647	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 10:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.647	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 10:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.647	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 10:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.648	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.648	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.648	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:36.648	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:00:00   ORB [USDJPY / 26021203] ORB|0|20261001 confirmed close crossing LONG
+CS	0	19:18:36.648	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:00:00   ORB [USDJPY / 26021203] SIZING budget=686.36000000 final_volume=8.35000000 native_SL_loss=685.85000000 entry=158.400 SL=158.270 currency=USD
+CS	0	19:18:36.648	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:00:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:36.654	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.654	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.654	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:36.654	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] ORB|0|20261001 confirmed close crossing LONG
+CS	0	19:18:36.654	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] SIZING budget=686.36000000 final_volume=6.24000000 native_SL_loss=686.02000000 entry=158.444 SL=158.270 currency=USD
+CS	0	19:18:36.654	Trade	2026.10.01 11:55:00   market buy 6.24 USDJPY sl: 158.270 tp: 158.792 (158.434 / 158.444)
+CS	0	19:18:36.654	Trades	2026.10.01 11:55:00   deal #20 buy 6.24 USDJPY at 158.444 done (based on order #20)
+CS	0	19:18:36.654	Trade	2026.10.01 11:55:00   deal performed [#20 buy 6.24 USDJPY at 158.444]
+CS	0	19:18:36.654	Trade	2026.10.01 11:55:00   order performed buy 6.24 at 158.444 [#20 buy 6.24 USDJPY at 158.444]
+CS	0	19:18:36.654	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261001 BUY entry=158.444 SL=158.270 TP=158.792 lots=6.24000000
+CS	0	19:18:36.654	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] Recovered position 20 original risk=0.174
+CS	0	19:18:36.654	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.444 fill=158.444 SL=158.270 TP=158.792 lots=6.24000000
+CS	0	19:18:36.654	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=658.79 baseline=686.36 threshold=672.63 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:36.654	Trade	2026.10.01 11:55:00   market sell 6.24 USDJPY, close #20 (158.437 / 158.447)
+CS	0	19:18:36.654	Trades	2026.10.01 11:55:00   deal #21 sell 6.24 USDJPY at 158.437 done (based on order #21)
+CS	0	19:18:36.654	Trade	2026.10.01 11:55:00   deal performed [#21 sell 6.24 USDJPY at 158.437]
+CS	0	19:18:36.654	Trade	2026.10.01 11:55:00   order performed sell 6.24 at 158.437 [#21 sell 6.24 USDJPY at 158.437]
+CS	0	19:18:36.655	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] Close: daily halt position=20 comment=ORB|DAILYLOSS entry=158.444 exit=158.437 lots=6.24000000 threshold=equity<=672.63 baseline=686.36 loss_limit_pct=2.00 current_equity=658.79
+CS	0	19:18:36.655	ORB_EA_research_100pct (USDJPY,M5)	2026.10.01 11:55:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=158.444 fill=158.437 SL=158.270 TP=158.792 lots=6.24000000
+CS	0	19:18:36.712	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 01:00:01   ORB [USDJPY / 26021203] Broker day 20261002 equity baseline 658.79
+CS	0	19:18:36.734	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261002 range high=157.894 low=157.798 server [2026.10.02 08:00,2026.10.02 08:30)
+CS	0	19:18:36.735	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 09:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.735	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 09:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.735	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 09:05:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.740	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 10:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.740	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 10:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.740	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 10:25:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:36.740	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 10:25:00   ORB [USDJPY / 26021203] ORB|0|20261002 confirmed close crossing LONG
+CS	0	19:18:36.740	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 10:25:00   ORB [USDJPY / 26021203] SIZING budget=658.79000000 final_volume=8.80000000 native_SL_loss=658.06000000 entry=157.916 SL=157.798 currency=USD
+CS	0	19:18:36.740	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 10:25:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:36.741	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 10:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.741	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 10:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.741	ORB_EA_research_100pct (USDJPY,M5)	2026.10.02 10:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.814	ORB_EA_research_100pct (USDJPY,M5)	2026.10.05 01:00:02   ORB [USDJPY / 26021203] Broker day 20261005 equity baseline 658.79
+CS	0	19:18:36.841	ORB_EA_research_100pct (USDJPY,M5)	2026.10.05 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261005 range high=158.109 low=157.945 server [2026.10.05 08:00,2026.10.05 08:30)
+CS	0	19:18:36.845	ORB_EA_research_100pct (USDJPY,M5)	2026.10.05 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.845	ORB_EA_research_100pct (USDJPY,M5)	2026.10.05 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:36.845	ORB_EA_research_100pct (USDJPY,M5)	2026.10.05 09:00:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.908	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 01:00:01   ORB [USDJPY / 26021203] Broker day 20261006 equity baseline 658.79
+CS	0	19:18:36.929	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261006 range high=158.221 low=158.127 server [2026.10.06 08:00,2026.10.06 08:30)
+CS	0	19:18:36.930	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.930	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.930	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 08:40:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.931	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 08:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.931	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 08:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.931	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 08:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.933	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.933	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.933	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 09:20:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.935	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 09:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.935	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 09:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.935	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 09:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.939	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 10:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.939	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 10:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:36.939	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 10:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:36.940	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 10:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:36.940	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 10:55:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:36.940	ORB_EA_research_100pct (USDJPY,M5)	2026.10.06 10:55:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.003	ORB_EA_research_100pct (USDJPY,M5)	2026.10.07 01:00:01   ORB [USDJPY / 26021203] Broker day 20261007 equity baseline 658.79
+CS	0	19:18:37.020	ORB_EA_research_100pct (USDJPY,M5)	2026.10.07 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261007 range high=158.460 low=158.409 server [2026.10.07 08:00,2026.10.07 08:30)
+CS	0	19:18:37.020	ORB_EA_research_100pct (USDJPY,M5)	2026.10.07 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.020	ORB_EA_research_100pct (USDJPY,M5)	2026.10.07 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.020	ORB_EA_research_100pct (USDJPY,M5)	2026.10.07 08:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.086	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 01:00:00   ORB [USDJPY / 26021203] Broker day 20261008 equity baseline 658.79
+CS	0	19:18:37.109	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261008 range high=158.252 low=158.169 server [2026.10.08 08:00,2026.10.08 08:30)
+CS	0	19:18:37.110	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.110	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:37.110	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 08:45:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.110	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 08:45:00   ORB [USDJPY / 26021203] ORB|0|20261008 confirmed close crossing LONG
+CS	0	19:18:37.110	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 08:45:00   ORB [USDJPY / 26021203] SIZING budget=658.79000000 final_volume=9.55000000 native_SL_loss=658.13000000 entry=158.278 SL=158.169 currency=USD
+CS	0	19:18:37.110	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 08:45:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.111	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.111	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.111	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 09:20:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.114	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 10:15:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.114	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 10:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.114	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 10:15:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.115	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 10:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.115	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 10:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.115	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 10:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.115	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 10:40:00   ORB [USDJPY / 26021203] ORB|0|20261008 confirmed close crossing LONG
+CS	0	19:18:37.115	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 10:40:00   ORB [USDJPY / 26021203] SIZING budget=658.79000000 final_volume=9.30000000 native_SL_loss=658.54000000 entry=158.281 SL=158.169 currency=USD
+CS	0	19:18:37.115	ORB_EA_research_100pct (USDJPY,M5)	2026.10.08 10:40:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.173	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 01:00:01   ORB [USDJPY / 26021203] Broker day 20261009 equity baseline 658.79
+CS	0	19:18:37.190	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261009 range high=158.117 low=158.064 server [2026.10.09 08:00,2026.10.09 08:30)
+CS	0	19:18:37.190	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.190	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.190	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.191	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.191	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.191	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.191	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:55:00   ORB [USDJPY / 26021203] ORB|0|20261009 confirmed close crossing LONG
+CS	0	19:18:37.191	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:55:00   ORB [USDJPY / 26021203] SIZING budget=658.79000000 final_volume=9.38000000 native_SL_loss=658.71000000 entry=158.175 SL=158.064 currency=USD
+CS	0	19:18:37.191	ORB_EA_research_100pct (USDJPY,M5)	2026.10.09 08:55:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.234	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 01:00:00   ORB [USDJPY / 26021203] Broker day 20261012 equity baseline 658.79
+CS	0	19:18:37.246	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261012 range high=158.399 low=158.332 server [2026.10.12 08:00,2026.10.12 08:30)
+CS	0	19:18:37.246	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.246	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.246	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 09:20:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.250	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:05:01   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.250	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:05:01   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:37.250	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:05:01   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.250	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:05:01   ORB [USDJPY / 26021203] ORB|0|20261012 confirmed close crossing LONG
+CS	0	19:18:37.250	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:05:01   ORB [USDJPY / 26021203] SIZING budget=658.79000000 final_volume=9.07000000 native_SL_loss=658.77000000 entry=158.447 SL=158.332 currency=USD
+CS	0	19:18:37.250	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:05:01   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.253	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.253	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.253	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:45:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.253	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:45:00   ORB [USDJPY / 26021203] ORB|0|20261012 confirmed close crossing LONG
+CS	0	19:18:37.253	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:45:00   ORB [USDJPY / 26021203] SIZING budget=658.79000000 final_volume=8.21000000 native_SL_loss=658.53000000 entry=158.459 SL=158.332 currency=USD
+CS	0	19:18:37.253	ORB_EA_research_100pct (USDJPY,M5)	2026.10.12 10:45:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.288	ORB_EA_research_100pct (USDJPY,M5)	2026.10.13 01:00:00   ORB [USDJPY / 26021203] Broker day 20261013 equity baseline 658.79
+CS	0	19:18:37.304	ORB_EA_research_100pct (USDJPY,M5)	2026.10.13 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261013 range high=158.363 low=158.277 server [2026.10.13 08:00,2026.10.13 08:30)
+CS	0	19:18:37.305	ORB_EA_research_100pct (USDJPY,M5)	2026.10.13 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.305	ORB_EA_research_100pct (USDJPY,M5)	2026.10.13 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.305	ORB_EA_research_100pct (USDJPY,M5)	2026.10.13 09:00:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.307	ORB_EA_research_100pct (USDJPY,M5)	2026.10.13 09:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.307	ORB_EA_research_100pct (USDJPY,M5)	2026.10.13 09:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.307	ORB_EA_research_100pct (USDJPY,M5)	2026.10.13 09:45:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.365	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 01:00:00   ORB [USDJPY / 26021203] Broker day 20261014 equity baseline 658.79
+CS	0	19:18:37.393	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261014 range high=158.295 low=158.113 server [2026.10.14 08:00,2026.10.14 08:30)
+CS	0	19:18:37.394	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.394	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.394	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.394	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] ORB|0|20261014 confirmed close crossing LONG
+CS	0	19:18:37.394	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] SIZING budget=658.79000000 final_volume=4.96000000 native_SL_loss=658.77000000 entry=158.323 SL=158.113 currency=USD
+CS	0	19:18:37.394	Trade	2026.10.14 08:45:00   market buy 4.96 USDJPY sl: 158.113 tp: 158.743 (158.313 / 158.323)
+CS	0	19:18:37.394	Trades	2026.10.14 08:45:00   deal #22 buy 4.96 USDJPY at 158.323 done (based on order #22)
+CS	0	19:18:37.394	Trade	2026.10.14 08:45:00   deal performed [#22 buy 4.96 USDJPY at 158.323]
+CS	0	19:18:37.394	Trade	2026.10.14 08:45:00   order performed buy 4.96 at 158.323 [#22 buy 4.96 USDJPY at 158.323]
+CS	0	19:18:37.394	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261014 BUY entry=158.323 SL=158.113 TP=158.743 lots=4.96000000
+CS	0	19:18:37.394	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] Recovered position 22 original risk=0.210
+CS	0	19:18:37.394	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.323 fill=158.323 SL=158.113 TP=158.743 lots=4.96000000
+CS	0	19:18:37.394	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] DAILY EQUITY LOSS LIMIT: equity=624.33 baseline=658.79 threshold=645.61 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+CS	0	19:18:37.394	Trade	2026.10.14 08:45:00   market sell 4.96 USDJPY, close #22 (158.312 / 158.322)
+CS	0	19:18:37.394	Trades	2026.10.14 08:45:00   deal #23 sell 4.96 USDJPY at 158.312 done (based on order #23)
+CS	0	19:18:37.394	Trade	2026.10.14 08:45:00   deal performed [#23 sell 4.96 USDJPY at 158.312]
+CS	0	19:18:37.394	Trade	2026.10.14 08:45:00   order performed sell 4.96 at 158.312 [#23 sell 4.96 USDJPY at 158.312]
+CS	0	19:18:37.395	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] Close: daily halt position=22 comment=ORB|DAILYLOSS entry=158.323 exit=158.312 lots=4.96000000 threshold=equity<=645.61 baseline=658.79 loss_limit_pct=2.00 current_equity=624.33
+CS	0	19:18:37.395	ORB_EA_research_100pct (USDJPY,M5)	2026.10.14 08:45:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=158.323 fill=158.312 SL=158.113 TP=158.743 lots=4.96000000
+CS	0	19:18:37.476	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 01:00:01   ORB [USDJPY / 26021203] Broker day 20261015 equity baseline 624.33
+CS	0	19:18:37.507	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261015 range high=157.995 low=157.901 server [2026.10.15 08:00,2026.10.15 08:30)
+CS	0	19:18:37.508	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 08:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.509	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 08:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.509	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 08:50:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.509	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 08:50:00   ORB [USDJPY / 26021203] ORB|0|20261015 confirmed close crossing SHORT
+CS	0	19:18:37.509	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 08:50:00   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=8.15000000 native_SL_loss=624.17000000 entry=157.874 SL=157.995 currency=USD
+CS	0	19:18:37.509	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 08:50:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.512	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 09:25:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.512	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 09:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.512	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 09:25:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.512	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 09:25:00   ORB [USDJPY / 26021203] ORB|0|20261015 confirmed close crossing SHORT
+CS	0	19:18:37.512	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 09:25:00   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=7.47000000 native_SL_loss=624.10000000 entry=157.863 SL=157.995 currency=USD
+CS	0	19:18:37.512	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 09:25:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.514	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 09:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.514	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 09:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.514	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 09:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.518	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 10:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.518	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 10:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.518	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 10:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.519	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 11:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.519	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 11:00:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+CS	0	19:18:37.519	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 11:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.519	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 11:00:00   ORB [USDJPY / 26021203] ORB|0|20261015 confirmed close crossing SHORT
+CS	0	19:18:37.519	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 11:00:00   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=8.35000000 native_SL_loss=623.63000000 entry=157.877 SL=157.995 currency=USD
+CS	0	19:18:37.519	ORB_EA_research_100pct (USDJPY,M5)	2026.10.15 11:00:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.590	ORB_EA_research_100pct (USDJPY,M5)	2026.10.16 01:00:00   ORB [USDJPY / 26021203] Broker day 20261016 equity baseline 624.33
+CS	0	19:18:37.613	ORB_EA_research_100pct (USDJPY,M5)	2026.10.16 08:30:01   ORB [USDJPY / 26021203] ORB|0|20261016 range high=157.898 low=157.810 server [2026.10.16 08:00,2026.10.16 08:30)
+CS	0	19:18:37.614	ORB_EA_research_100pct (USDJPY,M5)	2026.10.16 09:10:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.614	ORB_EA_research_100pct (USDJPY,M5)	2026.10.16 09:10:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.614	ORB_EA_research_100pct (USDJPY,M5)	2026.10.16 09:10:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.616	ORB_EA_research_100pct (USDJPY,M5)	2026.10.16 09:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.616	ORB_EA_research_100pct (USDJPY,M5)	2026.10.16 09:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.616	ORB_EA_research_100pct (USDJPY,M5)	2026.10.16 09:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.656	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 01:00:01   ORB [USDJPY / 26021203] Broker day 20261019 equity baseline 624.33
+CS	0	19:18:37.672	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261019 range high=158.145 low=158.077 server [2026.10.19 08:00,2026.10.19 08:30)
+CS	0	19:18:37.675	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 09:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.675	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 09:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.675	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 09:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.675	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 09:40:00   ORB [USDJPY / 26021203] ORB|0|20261019 confirmed close crossing SHORT
+CS	0	19:18:37.675	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 09:40:00   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=7.31000000 native_SL_loss=624.02000000 entry=158.010 SL=158.145 currency=USD
+CS	0	19:18:37.675	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 09:40:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.678	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 11:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.678	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 11:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.678	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 11:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.678	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 11:00:00   ORB [USDJPY / 26021203] ORB|0|20261019 confirmed close crossing LONG
+CS	0	19:18:37.678	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 11:00:00   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=9.77000000 native_SL_loss=624.23000000 entry=158.178 SL=158.077 currency=USD
+CS	0	19:18:37.678	ORB_EA_research_100pct (USDJPY,M5)	2026.10.19 11:00:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.732	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 01:00:00   ORB [USDJPY / 26021203] Broker day 20261020 equity baseline 624.33
+CS	0	19:18:37.759	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261020 range high=158.253 low=158.154 server [2026.10.20 08:00,2026.10.20 08:30)
+CS	0	19:18:37.760	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.760	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.760	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.760	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:40:00   ORB [USDJPY / 26021203] ORB|0|20261020 confirmed close crossing SHORT
+CS	0	19:18:37.760	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:40:00   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=8.82000000 native_SL_loss=624.22000000 entry=158.141 SL=158.253 currency=USD
+CS	0	19:18:37.760	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:40:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.761	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:50:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.761	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.761	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 08:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+CS	0	19:18:37.763	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.763	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.763	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 09:20:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.763	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 09:20:00   ORB [USDJPY / 26021203] ORB|0|20261020 confirmed close crossing SHORT
+CS	0	19:18:37.763	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 09:20:00   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=8.03000000 native_SL_loss=624.12000000 entry=158.130 SL=158.253 currency=USD
+CS	0	19:18:37.763	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 09:20:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.765	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:05:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.765	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.765	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.765	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:05:00   ORB [USDJPY / 26021203] ORB|0|20261020 confirmed close crossing SHORT
+CS	0	19:18:37.765	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:05:00   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=6.63000000 native_SL_loss=624.23000000 entry=158.104 SL=158.253 currency=USD
+CS	0	19:18:37.765	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:05:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.767	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:40:01   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.767	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:40:01   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.767	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:40:01   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.767	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:40:01   ORB [USDJPY / 26021203] ORB|0|20261020 confirmed close crossing SHORT
+CS	0	19:18:37.767	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:40:01   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=7.96000000 native_SL_loss=623.71000000 entry=158.129 SL=158.253 currency=USD
+CS	0	19:18:37.767	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 10:40:01   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.770	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 11:55:00   ORB [USDJPY / 26021203] PASS session weekday
+CS	0	19:18:37.770	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 11:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CS	0	19:18:37.770	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 11:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CS	0	19:18:37.770	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 11:55:00   ORB [USDJPY / 26021203] ORB|0|20261020 confirmed close crossing SHORT
+CS	0	19:18:37.770	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 11:55:00   ORB [USDJPY / 26021203] SIZING budget=624.33000000 final_volume=7.54000000 native_SL_loss=624.15000000 entry=158.122 SL=158.253 currency=USD
+CS	0	19:18:37.770	ORB_EA_research_100pct (USDJPY,M5)	2026.10.20 11:55:00   ORB [USDJPY / 26021203] BLOCK insufficient/unavailable free margin
+CS	0	19:18:37.804	Tester	final balance 624.33 USD
+CS	0	19:18:37.825	Tester	USDJPY,M5: 18511959 ticks, 17940 bars generated. Environment synchronized in 0:00:34.210. Test passed in 0:00:08.544 (including ticks preprocessing 0:00:01.953).
+CS	0	19:18:37.825	Tester	USDJPY,M5: total time from login to stop testing 0:00:42.754 (including 0:00:34.210 for history data synchronization)
+CS	0	19:18:37.825	Tester	535 Mb memory used including 47 Mb of history data, 384 Mb of tick data
+CS	0	19:18:37.825	Tester	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261112.log" written
+CS	0	19:18:37.827	Tester	test Experts\ORB_EA_research_100pct.ex5 on USDJPY,M5 thread finished
+CS	0	19:18:37.862	127.0.0.1	tester forced to close
+CS	0	19:18:37.862	127.0.0.1	prepare for shutdown
+CS	0	19:18:37.862	127.0.0.1	stop immediately
+CS	0	19:18:37.862	127.0.0.1	shutdown finished
+CS	0	19:18:38.128	Server	MetaTester 5 stopped

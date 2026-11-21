@@ -1,0 +1,50 @@
+{
+  "relevant_policy": [
+    {
+      "path": "HKLM:\\SOFTWARE\\Microsoft\\WindowsUpdate\\UpdatePolicy\\Settings",
+      "PausedFeatureStatus": 0,
+      "PausedQualityStatus": 0
+    }
+  ],
+  "restart_apps": null,
+  "auto_signin": "0",
+  "network_current": [
+    {
+      "pid": 14720,
+      "links": [
+        {
+          "LocalAddress": "0.0.0.0",
+          "LocalPort": 54784,
+          "RemoteAddress": "0.0.0.0",
+          "RemotePort": 0,
+          "State": 100,
+          "OwningProcess": 14720
+        },
+        {
+          "LocalAddress": "10.187.211.148",
+          "LocalPort": 64733,
+          "RemoteAddress": "83.229.3.239",
+          "RemotePort": 1950,
+          "State": 10,
+          "OwningProcess": 14720
+        },
+        {
+          "LocalAddress": "10.187.211.148",
+          "LocalPort": 54784,
+          "RemoteAddress": "91.98.124.199",
+          "RemotePort": 1950,
+          "State": 5,
+          "OwningProcess": 14720
+        },
+        {
+          "LocalAddress": "127.0.0.1",
+          "LocalPort": 22346,
+          "RemoteAddress": "0.0.0.0",
+          "RemotePort": 0,
+          "State": 2,
+          "OwningProcess": 14720
+        }
+      ]
+    }
+  ]
+}

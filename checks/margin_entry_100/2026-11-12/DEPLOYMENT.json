@@ -1,0 +1,133 @@
+{
+  "completed_UTC": "2026-11-12T21:09:11.810527+00:00",
+  "PID": 26592,
+  "before_account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "trade_mode": 0,
+    "equity": 1108.9,
+    "balance": 1108.9,
+    "connected": true,
+    "algo_trading": true,
+    "positions": 0,
+    "orders": 0
+  },
+  "after_account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "trade_mode": 0,
+    "equity": 1108.9,
+    "balance": 1108.9,
+    "connected": true,
+    "algo_trading": true,
+    "positions": 0,
+    "orders": 0
+  },
+  "charts": {
+    "EURUSD": {
+      "chart": "EURUSD,M5",
+      "input_count": 78,
+      "magic": "26021201",
+      "mode": "2",
+      "entry_margin": "100.0",
+      "other_original_inputs_match": true,
+      "allow_algo_trading": true
+    },
+    "GBPUSD": {
+      "chart": "GBPUSD,M5",
+      "input_count": 78,
+      "magic": "26021202",
+      "mode": "2",
+      "entry_margin": "100.0",
+      "other_original_inputs_match": true,
+      "allow_algo_trading": true
+    },
+    "USDJPY": {
+      "chart": "USDJPY,H1",
+      "input_count": 78,
+      "magic": "26021203",
+      "mode": "2",
+      "entry_margin": "100.0",
+      "other_original_inputs_match": true,
+      "allow_algo_trading": true
+    }
+  },
+  "manual_order_sent": false,
+  "algo_button_toggled": false,
+  "old_program_preserved": true,
+  "source_program": "ORB_EA_Margin",
+  "version": "1.04",
+  "real_money_accounts_blocked": true,
+  "installed_hashes": {
+    "ORB_EA_Margin.ex5": "1853beb69c66949c82b734bf3de85beaabbb224b6f4857cbfbf32f574d2e742e",
+    "ORB_EA_Margin.mq5": "f2c85e70e8bcfae1c113f5de5aa23d76103d3386d4baa160c0030b46d74ce1a0",
+    "ORB_Margin.mqh": "71a47edd033c28b184cb10431615ba772c47c29029f2d0e8bbb243090b05e466",
+    "preserved_ORB_EA.ex5": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+    "preserved_ORB_EA.mq5": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6"
+  },
+  "log_verification": {
+    "file": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261112.log",
+    "initialization_lines": [
+      "HJ\t0\t22:08:55.727\tORB_EA_Margin (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+      "PI\t0\t22:08:55.727\tORB_EA_Margin (EURUSD,M5)\tORB [EURUSD / 26021201] ENTRY MARGIN MODE: 100.00 USD per entry; lot step rounded down; SL risk varies; risk-percent input inactive",
+      "JI\t0\t22:09:02.763\tORB_EA_Margin (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+      "RJ\t0\t22:09:02.763\tORB_EA_Margin (GBPUSD,M5)\tORB [GBPUSD / 26021202] ENTRY MARGIN MODE: 100.00 USD per entry; lot step rounded down; SL risk varies; risk-percent input inactive",
+      "DH\t0\t22:09:09.199\tORB_EA_Margin (USDJPY,H1)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+      "DK\t0\t22:09:09.199\tORB_EA_Margin (USDJPY,H1)\tORB [USDJPY / 26021203] ENTRY MARGIN MODE: 100.00 USD per entry; lot step rounded down; SL risk varies; risk-percent input inactive"
+    ],
+    "matched_errors": [],
+    "equity_logger_file": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\equity_log_2026-11.csv",
+    "equity_logger_last_row": "2026.11.12 21:11:51,2026.11.12 23:11:51,1108.90000000,1108.90000000,0.00000000,0,1116.26000000,0.65934460,5636781,Headway-Demo,USD,1,2026.11.12 23:11:51"
+  },
+  "result_caveat": "100 USD is estimated entry margin/collateral, not a 100 USD maximum stop loss. Stop losses varied by range and volume.",
+  "current_preserved_inputs": {
+    "InpRiskPercent": "0.45 (inactive in margin mode)",
+    "InpEMAFilter": "false",
+    "InpMaxDailyLoss": "0.0 (disabled)",
+    "InpMaxTrades": "0 (unlimited)",
+    "InpMaxConsecutiveLosses": "3",
+    "InpHoldLosingToSL": "true",
+    "InpSignalTF": "5; USDJPY chart remains H1"
+  },
+  "backtest_metrics": [
+    {
+      "symbol": "EURUSD",
+      "trades": 124,
+      "net_usd": 930.54,
+      "profit_factor": 1.27,
+      "max_equity_drawdown_pct": 59.44,
+      "final_balance_usd": 1930.54,
+      "margin_min_usd": 98.86,
+      "margin_max_usd": 100.0,
+      "planned_sl_loss_min_usd": 28.05,
+      "planned_sl_loss_max_usd": 113.03,
+      "worst_closed_trade_usd": -112.14
+    },
+    {
+      "symbol": "GBPUSD",
+      "trades": 64,
+      "net_usd": -955.48,
+      "profit_factor": 0.61,
+      "max_equity_drawdown_pct": 96.31,
+      "final_balance_usd": 44.51999999999998,
+      "margin_min_usd": 98.66,
+      "margin_max_usd": 99.98,
+      "planned_sl_loss_min_usd": 29.93,
+      "planned_sl_loss_max_usd": 143.56,
+      "worst_closed_trade_usd": -144.3
+    },
+    {
+      "symbol": "USDJPY",
+      "trades": 109,
+      "net_usd": 545.42,
+      "profit_factor": 1.12,
+      "max_equity_drawdown_pct": 50.97,
+      "final_balance_usd": 1545.42,
+      "margin_min_usd": 100.0,
+      "margin_max_usd": 100.0,
+      "planned_sl_loss_min_usd": 29.91,
+      "planned_sl_loss_max_usd": 337.51,
+      "worst_closed_trade_usd": -337.51
+    }
+  ]
+}

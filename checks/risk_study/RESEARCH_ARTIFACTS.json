@@ -1,0 +1,1352 @@
+{
+  "scope": "Research evidence only; excludes terminal credentials, runtime caches and all production manifests",
+  "native_cases": 15,
+  "raw_native_reports": 15,
+  "labelled_illustration_views": 3,
+  "files": {
+    "all_results.json": {
+      "bytes": 669982,
+      "sha256": "b516226935cd3b9c1cc759cb88ee7678025cdff72d226a26347ca3692a96b05e"
+    },
+    "analysis_checks.json": {
+      "bytes": 510,
+      "sha256": "31a5193758db88844fcb69a1a58aadd774c1e402c2c0098cc76c53736f1ec2c4"
+    },
+    "analysis_progress.json": {
+      "bytes": 57,
+      "sha256": "de48de7856053cbedb28cf7d083c54d5518bb3d0cd1ca22f26d46f9182106ae5"
+    },
+    "analyze.py": {
+      "bytes": 16157,
+      "sha256": "27e67cf0f35b83f6acdba3cf985fb1ec002f393ea14e0f3af7ab2490625e2f68"
+    },
+    "baseline_deposit_comparison.json": {
+      "bytes": 844,
+      "sha256": "f6fd383e06e4d6e955703a34b64378c4dabc5623ea7a87192adedf54571f219b"
+    },
+    "baseline_deposit_deal_differences.csv": {
+      "bytes": 822,
+      "sha256": "c4e860d8a7795977128a79408acbc3461a40ea2a0bed460fd3fff1c21ac8405f"
+    },
+    "before.json": {
+      "bytes": 692,
+      "sha256": "2fe24ceb2791d8bc98aec24c7b04ddeadf7ebe82b530769e5c4579b7b6730aab"
+    },
+    "execution_log_review.json": {
+      "bytes": 2472,
+      "sha256": "ce1aeab9d33eddb3455cd4e50526af7d633ebd31a489c71145ce1760d82189ff"
+    },
+    "frozen_presets\\ORB_EURUSD_DEMO.set": {
+      "bytes": 2848,
+      "sha256": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8"
+    },
+    "frozen_presets\\ORB_GBPUSD_DEMO.set": {
+      "bytes": 2848,
+      "sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256"
+    },
+    "frozen_presets\\ORB_USDJPY_DEMO.set": {
+      "bytes": 2848,
+      "sha256": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f"
+    },
+    "illustration_100pct\\100\\EURUSD\\completion.json": {
+      "bytes": 239,
+      "sha256": "fd7de058c0fd9b5faf5969b50058a2b27341e552376a8e1133f5820fc2add43c"
+    },
+    "illustration_100pct\\100\\EURUSD\\EA_Journal.txt": {
+      "bytes": 187142,
+      "sha256": "ea745f95499900b0436d2e25c44201e575307e12e322fd030bd75cd5f0f36f6c"
+    },
+    "illustration_100pct\\100\\EURUSD\\ILLUSTRATION_ONLY.txt": {
+      "bytes": 40,
+      "sha256": "2811f482062768e4b7a2d33b2d76a8cd7039a92f3d846cd42d04046c5c5d05b2"
+    },
+    "illustration_100pct\\100\\EURUSD\\ILLUSTRATION_ONLY_deals.csv": {
+      "bytes": 886,
+      "sha256": "8d108b6520c58a602267b4a536a524954991ef41427bbd158d3905e55ae3954d"
+    },
+    "illustration_100pct\\100\\EURUSD\\ILLUSTRATION_ONLY_guard_activations.csv": {
+      "bytes": 682,
+      "sha256": "863bf1a40470853bcb484bba0ff97a7e922b8c57f7503feb8ce5e35553a8637f"
+    },
+    "illustration_100pct\\100\\EURUSD\\ILLUSTRATION_ONLY_guard_closes.csv": {
+      "bytes": 810,
+      "sha256": "f6e854a94bd955dff8d540dab18439bcf14586b73a8ebef71e6469e745aca4a0"
+    },
+    "illustration_100pct\\100\\EURUSD\\ILLUSTRATION_ONLY_metrics.json": {
+      "bytes": 65972,
+      "sha256": "e1139f142121d2c257e929ce9b7ef4ece597838b160902ccddee9451182f37eb"
+    },
+    "illustration_100pct\\100\\EURUSD\\ILLUSTRATION_ONLY_orders.csv": {
+      "bytes": 916,
+      "sha256": "1ded2ba7ece86490ad64a990d70067c450ca812c288e582b948f6cd4b8a04346"
+    },
+    "illustration_100pct\\100\\EURUSD\\ILLUSTRATION_ONLY_REPORT.htm": {
+      "bytes": 56876,
+      "sha256": "2aed256d03182c621793c2c987f9b95f754cc0b9cd052409f66758cb7cf421ed"
+    },
+    "illustration_100pct\\100\\EURUSD\\ILLUSTRATION_ONLY_trades.csv": {
+      "bytes": 803,
+      "sha256": "77d500987b828240878fe51417016af62f5fabd38bde83470a54dff065200c97"
+    },
+    "illustration_100pct\\100\\EURUSD\\input_diff.json": {
+      "bytes": 312,
+      "sha256": "5521a4781a2f6d65960baeabff1f902013790f777d317b4f1e0528831648506f"
+    },
+    "illustration_100pct\\100\\EURUSD\\launch.json": {
+      "bytes": 412,
+      "sha256": "b4c05898a64266d4239f2b3e51a1a1ce58baa6aaeadd3f4f802b0661493f3772"
+    },
+    "illustration_100pct\\100\\EURUSD\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "eb6c9d4f443797f62f81b656675642e158c7dd1d216b4597a6a6df318197ccfb"
+    },
+    "illustration_100pct\\100\\EURUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1669,
+      "sha256": "89daa058504120bd2434235bbdfe36c76b70345ae57489ec7af7a203f2580f8c"
+    },
+    "illustration_100pct\\100\\EURUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 199166,
+      "sha256": "a9c1c44b8b1d896db9d18c9bbcc8764cc6b61daa114d636c2be32801b9ef4a00"
+    },
+    "illustration_100pct\\100\\EURUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 165184,
+      "sha256": "9a1a2e66907a9160b1323e8ec80d0e18d0a6069b0773598d5de4d0ae0e9d0a14"
+    },
+    "illustration_100pct\\100\\EURUSD\\report-holding.png": {
+      "bytes": 11975,
+      "sha256": "888a40c10ab446a4b06168a2e7c4c4f5638dffebc00de91a2826177fdd6af33c"
+    },
+    "illustration_100pct\\100\\EURUSD\\report-hst.png": {
+      "bytes": 27579,
+      "sha256": "d16df7ff4e5c4d8d36d4a5b9795e353c26f48e5cd38c74956b2765e8aded167d"
+    },
+    "illustration_100pct\\100\\EURUSD\\report-mfemae.png": {
+      "bytes": 26316,
+      "sha256": "4a9eddb58edbba6a500a2b6520706f80429820416b719624130973188b959407"
+    },
+    "illustration_100pct\\100\\EURUSD\\report.htm": {
+      "bytes": 55272,
+      "sha256": "b0d40e78e243b3040b0417817594764ab3d5c583928f8f201abe02d1edcb49c0"
+    },
+    "illustration_100pct\\100\\EURUSD\\report.png": {
+      "bytes": 9466,
+      "sha256": "6408cc8c70f78bb3d5fe5fb84cea6d0980b557205ebc55bfb6a3142db523bf16"
+    },
+    "illustration_100pct\\100\\EURUSD\\risk_100_EURUSD.set": {
+      "bytes": 2848,
+      "sha256": "e0aa8ae8852a22a4bcd997839b689fde642ba7d13e5ce031492fae821c20c9ab"
+    },
+    "illustration_100pct\\100\\EURUSD\\tester.ini": {
+      "bytes": 1168,
+      "sha256": "8eed0d41ce7660c4e6abeb3c489a96404f08fffc7db79234e59ae53dfd9c598b"
+    },
+    "illustration_100pct\\100\\GBPUSD\\completion.json": {
+      "bytes": 239,
+      "sha256": "f5d276cd1b950afba65b04d8c54e42319c2c6b6b6c86339923711dfb90462b6f"
+    },
+    "illustration_100pct\\100\\GBPUSD\\EA_Journal.txt": {
+      "bytes": 175036,
+      "sha256": "b3952037472ad04536a6ec6a8629b01ef1589b97d55c832e6db5f72d16936117"
+    },
+    "illustration_100pct\\100\\GBPUSD\\ILLUSTRATION_ONLY.txt": {
+      "bytes": 40,
+      "sha256": "2811f482062768e4b7a2d33b2d76a8cd7039a92f3d846cd42d04046c5c5d05b2"
+    },
+    "illustration_100pct\\100\\GBPUSD\\ILLUSTRATION_ONLY_deals.csv": {
+      "bytes": 698,
+      "sha256": "63d8c90f14b0ac97f21fbebc1c54647f729fa8676ac6b50ad00c129f7b520f84"
+    },
+    "illustration_100pct\\100\\GBPUSD\\ILLUSTRATION_ONLY_guard_activations.csv": {
+      "bytes": 516,
+      "sha256": "6c6622ef13e6350e47a025e467e09c398a7cb3a0a005b0f3881c215226228a7a"
+    },
+    "illustration_100pct\\100\\GBPUSD\\ILLUSTRATION_ONLY_guard_closes.csv": {
+      "bytes": 612,
+      "sha256": "3639b0966d3877443841caa28c541e7d216a7d96e8cbeb6f7bc6f0271058505f"
+    },
+    "illustration_100pct\\100\\GBPUSD\\ILLUSTRATION_ONLY_metrics.json": {
+      "bytes": 56939,
+      "sha256": "a762c17f55867809d25722e5479290cb9a38fc5ce8e3e0a38d25e33c0f705e19"
+    },
+    "illustration_100pct\\100\\GBPUSD\\ILLUSTRATION_ONLY_orders.csv": {
+      "bytes": 694,
+      "sha256": "87942d98bf6aeb06080cc145815736e4a214b64c092e4800d43d0386efddc1ba"
+    },
+    "illustration_100pct\\100\\GBPUSD\\ILLUSTRATION_ONLY_REPORT.htm": {
+      "bytes": 54838,
+      "sha256": "8e9b1c18e7cddb6970e3be26e48db7838007cedbe8763a9c22df0a1946a0b85a"
+    },
+    "illustration_100pct\\100\\GBPUSD\\ILLUSTRATION_ONLY_trades.csv": {
+      "bytes": 634,
+      "sha256": "6e1ba614e9265c8600322b4c327754feef098f5e60c9d6a49d09a8575a1f44f4"
+    },
+    "illustration_100pct\\100\\GBPUSD\\input_diff.json": {
+      "bytes": 312,
+      "sha256": "526b2dc6a3d5903486a03883384f5e7fcc6c24e45706d8b1ba3352868a3664d9"
+    },
+    "illustration_100pct\\100\\GBPUSD\\launch.json": {
+      "bytes": 412,
+      "sha256": "96ee9acbdd75b30e9728603565a4df6d3263a79a3ed6b54fd695e2f4cb3a6e73"
+    },
+    "illustration_100pct\\100\\GBPUSD\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "8347f5c99f812e88eb7b903226f2c4ea0d297cac48f2624f1b9ffddd18941912"
+    },
+    "illustration_100pct\\100\\GBPUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1669,
+      "sha256": "9790ecdefa13b443fd8afc8ba120d616b11f472d7e2c3566497f8d79ad50248c"
+    },
+    "illustration_100pct\\100\\GBPUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 186098,
+      "sha256": "6f83fdba177b64bdb63d57f273af06a637f00e2c98d1570bb852df45b13807b0"
+    },
+    "illustration_100pct\\100\\GBPUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 154098,
+      "sha256": "829a44e4d506bf26ddbeff6d60541eca18dcea8e1cbd25c41ea62e9e04c53b84"
+    },
+    "illustration_100pct\\100\\GBPUSD\\report-holding.png": {
+      "bytes": 11840,
+      "sha256": "1815cb95839f7d42832b386c3a984351d849134c64c67c132c768c09d5cd2403"
+    },
+    "illustration_100pct\\100\\GBPUSD\\report-hst.png": {
+      "bytes": 26050,
+      "sha256": "0a5fa71a292092b23927bd0dcf7bbb89d1183d571e53bc54d8fc7f53cd57e9d5"
+    },
+    "illustration_100pct\\100\\GBPUSD\\report-mfemae.png": {
+      "bytes": 24029,
+      "sha256": "fb03267c11e4aaa2b75ca312ebd311e30c242d5431591511787171ac41d9b1a0"
+    },
+    "illustration_100pct\\100\\GBPUSD\\report.htm": {
+      "bytes": 53242,
+      "sha256": "10a6aecae99c47374720b15c8749a61557e1cbd8f8941752ac7e63b9102737d6"
+    },
+    "illustration_100pct\\100\\GBPUSD\\report.png": {
+      "bytes": 9382,
+      "sha256": "ad41257dbfaf3faa7e140590aeb549d7fcf05ed127922b8d5446e0d776cad8c4"
+    },
+    "illustration_100pct\\100\\GBPUSD\\risk_100_GBPUSD.set": {
+      "bytes": 2848,
+      "sha256": "fd2e5ac5ba5780c9f8b14b4c0928c7ee9f6259b56be36b73c6c85ac0458180ef"
+    },
+    "illustration_100pct\\100\\GBPUSD\\tester.ini": {
+      "bytes": 1168,
+      "sha256": "870db8c6ad413e3e20973c699e648fe73be00911301c908123cf9ff6288a12c6"
+    },
+    "illustration_100pct\\100\\USDJPY\\completion.json": {
+      "bytes": 239,
+      "sha256": "21d3c9d817ca203690f13eb210570161b2539dfa71dc16e2e66b48631e98afa6"
+    },
+    "illustration_100pct\\100\\USDJPY\\EA_Journal.txt": {
+      "bytes": 146882,
+      "sha256": "1a978946bdfba108009603fe122df3d976e328f5f3245198a2c6250ad425c627"
+    },
+    "illustration_100pct\\100\\USDJPY\\ILLUSTRATION_ONLY.txt": {
+      "bytes": 40,
+      "sha256": "2811f482062768e4b7a2d33b2d76a8cd7039a92f3d846cd42d04046c5c5d05b2"
+    },
+    "illustration_100pct\\100\\USDJPY\\ILLUSTRATION_ONLY_deals.csv": {
+      "bytes": 2176,
+      "sha256": "a6f807d985f97dfa8fcca8ef081957cfaba9e5c26ab85ab413a94046777aadca"
+    },
+    "illustration_100pct\\100\\USDJPY\\ILLUSTRATION_ONLY_guard_activations.csv": {
+      "bytes": 1844,
+      "sha256": "b673779432ee1428208913acf1249c92c46be0f1d5e41d52bd2750262b8f2058"
+    },
+    "illustration_100pct\\100\\USDJPY\\ILLUSTRATION_ONLY_guard_closes.csv": {
+      "bytes": 2203,
+      "sha256": "0df1ae1169a76a8868a86c5cae80bb67069236433e3feb17dd827f88c9c77b93"
+    },
+    "illustration_100pct\\100\\USDJPY\\ILLUSTRATION_ONLY_metrics.json": {
+      "bytes": 53134,
+      "sha256": "9ae8348b13989b451d6dcc52cb67ae9d9e02077e2379daa2145091c81fe21347"
+    },
+    "illustration_100pct\\100\\USDJPY\\ILLUSTRATION_ONLY_orders.csv": {
+      "bytes": 2348,
+      "sha256": "696f0aba4f645851e8719345a187cf84ef5559358b087600d0853ca02da02289"
+    },
+    "illustration_100pct\\100\\USDJPY\\ILLUSTRATION_ONLY_REPORT.htm": {
+      "bytes": 70846,
+      "sha256": "405f85de75aebfda3b12c25acde997641bb864f60d95c6740afdaab539d3ccd5"
+    },
+    "illustration_100pct\\100\\USDJPY\\ILLUSTRATION_ONLY_trades.csv": {
+      "bytes": 1868,
+      "sha256": "a355b097773e1026eddbe9597017f1ce7c600c03d3821999b909bba0818c74bb"
+    },
+    "illustration_100pct\\100\\USDJPY\\input_diff.json": {
+      "bytes": 312,
+      "sha256": "153b7b82fb031a352a3e98c29c31d8509754fbaa1f830dbe3a34e75ba51f3cd4"
+    },
+    "illustration_100pct\\100\\USDJPY\\launch.json": {
+      "bytes": 412,
+      "sha256": "6818069a156e7a9c67a7d308dafcec78f3e19608b845d8e7fa5255df5e92e4c0"
+    },
+    "illustration_100pct\\100\\USDJPY\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "31df9b4aa69f9b89c8d11929e31f36c041829e03909e38d7c847d7f5e3b69c09"
+    },
+    "illustration_100pct\\100\\USDJPY\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1669,
+      "sha256": "f2b42450fed63741de19545b4363f313d2488c002ce695ab3f9d30925f57419a"
+    },
+    "illustration_100pct\\100\\USDJPY\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 164694,
+      "sha256": "c7f3c3fc48646c1b3d998d8916dd8780365c9b1d10a84a236b18dce35dbdb7a6"
+    },
+    "illustration_100pct\\100\\USDJPY\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 138678,
+      "sha256": "445b20072c11fca8cce082f41b9bfddd25e349b0c219042a488d64bdb06f0ee0"
+    },
+    "illustration_100pct\\100\\USDJPY\\report-holding.png": {
+      "bytes": 12380,
+      "sha256": "fc870c3d59478ee898130f7bf9d22d93829be0face0e651ea18a8e4219222935"
+    },
+    "illustration_100pct\\100\\USDJPY\\report-hst.png": {
+      "bytes": 30379,
+      "sha256": "7dcde795fa33f095dc915573fc5e7a1638dab5f6a133499c8418dddc6458e25c"
+    },
+    "illustration_100pct\\100\\USDJPY\\report-mfemae.png": {
+      "bytes": 26911,
+      "sha256": "872d412fd9657b8f40228ff1bfa6d87e18d597a59114a762fdb8dc937aa1064e"
+    },
+    "illustration_100pct\\100\\USDJPY\\report.htm": {
+      "bytes": 69186,
+      "sha256": "2b050b08bbbedcb138cfd2140400539ca7a0537c8cfb4ddeec1d11a7ceed6b03"
+    },
+    "illustration_100pct\\100\\USDJPY\\report.png": {
+      "bytes": 9870,
+      "sha256": "ef33792bc9126a2aa16ecbb46f2922010340cb06a5eb2ce471b63f67e7cf9642"
+    },
+    "illustration_100pct\\100\\USDJPY\\risk_100_USDJPY.set": {
+      "bytes": 2848,
+      "sha256": "8a06e6e1f030580e336d4f418e14b0031f4f7caaa32d34acedfb39813cd68073"
+    },
+    "illustration_100pct\\100\\USDJPY\\tester.ini": {
+      "bytes": 1168,
+      "sha256": "56b4349bdc957848420873c53aa3672444f579913edbd10f41b3b398c274c302"
+    },
+    "ILLUSTRATION_ONLY_build.json": {
+      "bytes": 788,
+      "sha256": "d33efb897bed85359f9cc9a8c63f6f8441c956a69cd7ce8df0b61a9c783bf5e3"
+    },
+    "ILLUSTRATION_ONLY_compile.log": {
+      "bytes": 7322,
+      "sha256": "2b0a2b988f8a88384861bd6fe13c09ddb2064dec4bb3107460ab14573c7f3d6d"
+    },
+    "ILLUSTRATION_ONLY_source.diff": {
+      "bytes": 983,
+      "sha256": "2bd9ee4662412d72fde216429fb7cf9976622ab0966989a442c25059ff05ce28"
+    },
+    "ILLUSTRATION_ONLY_summary.csv": {
+      "bytes": 568,
+      "sha256": "a448963edb526c696d69d056e6553c4e1cffc7e5a044e86aa30db63577d77dbb"
+    },
+    "level_aggregates.json": {
+      "bytes": 1858,
+      "sha256": "9113e9d05bf914469c92cf018a424e41bf0fe058a25f14f1cbccd19361c28fa4"
+    },
+    "monte_carlo.json": {
+      "bytes": 10276,
+      "sha256": "323dbf95cab4515a8e1272453010325cf2aa3b2fe4bb734d84a30dd49519204c"
+    },
+    "monte_carlo_summary.csv": {
+      "bytes": 1329,
+      "sha256": "312783feecd7bacd9a4c8683c37fa6f5e7a62aaa4211a23856b8bc3c723e6f40"
+    },
+    "prepared.json": {
+      "bytes": 5735,
+      "sha256": "a0ef6072d4c0b04007bb7ff8f0d027c290cd987ef117afc28dc42992b7bf5436"
+    },
+    "PREREGISTRATION.md": {
+      "bytes": 2427,
+      "sha256": "1c7e728ab7e209a485bb96096946e62ca455798c414e7f007f37011b5ae98952"
+    },
+    "preregistration_hash.json": {
+      "bytes": 143,
+      "sha256": "7c13bf4385546cff3617c6944898e4a65c2f4ae1c87c2692374a5eeac08f6cdb"
+    },
+    "RESULTS.md": {
+      "bytes": 12687,
+      "sha256": "1c24cab56a08c248f1a9974540e056d830c7d218059c3eea9e1ff590d33b3abc"
+    },
+    "risk_scaling\\0p5\\EURUSD\\completion.json": {
+      "bytes": 240,
+      "sha256": "93a2f5853a7b9f58644d58e5a429ed6b66b3f6729dfa777691748d93911fa7fe"
+    },
+    "risk_scaling\\0p5\\EURUSD\\deals.csv": {
+      "bytes": 8788,
+      "sha256": "2ad78e30cbef35cc6b61111d4a36b0b51c89c9baa62ef4c806d2098558068365"
+    },
+    "risk_scaling\\0p5\\EURUSD\\EA_Journal.txt": {
+      "bytes": 377200,
+      "sha256": "98e78f637ee4a1556ae9cfb97aee50c9b7c256dd3c7b1f0e128bd15e4d9d72f6"
+    },
+    "risk_scaling\\0p5\\EURUSD\\input_diff.json": {
+      "bytes": 230,
+      "sha256": "a4ffbf4ec84c79dac323de3f2ff716860d8d3c129e6f1ee3297ee935496c0973"
+    },
+    "risk_scaling\\0p5\\EURUSD\\launch.json": {
+      "bytes": 395,
+      "sha256": "30a600c02541a3c150ed34b934f3f795bbafcbc2d523a7fabb22d56fcc570cd9"
+    },
+    "risk_scaling\\0p5\\EURUSD\\log_offsets.json": {
+      "bytes": 4,
+      "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+    },
+    "risk_scaling\\0p5\\EURUSD\\metrics.json": {
+      "bytes": 34640,
+      "sha256": "c2523d6373139272c58ae0a3606a1bc6deb93d366df2ab1db2f5858a38191c39"
+    },
+    "risk_scaling\\0p5\\EURUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 3061,
+      "sha256": "3ed11126602d0b246a602f007e1f1519d029c76f7d3e82f50f69e411ca8ec415"
+    },
+    "risk_scaling\\0p5\\EURUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 432259,
+      "sha256": "693b35924916616f0cd197f1366a9d2186d6c8630f0ff355009ab41b54491754"
+    },
+    "risk_scaling\\0p5\\EURUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 413351,
+      "sha256": "21a861f8d7d1e44ecb402fc6800113bf5c1e8a785be054ce55c14a739137db56"
+    },
+    "risk_scaling\\0p5\\EURUSD\\orders.csv": {
+      "bytes": 9879,
+      "sha256": "b5eb181685ea1c9732db5de5c037f29ad30f0b7713e27194dab6dfaa02b4a72a"
+    },
+    "risk_scaling\\0p5\\EURUSD\\report-holding.png": {
+      "bytes": 14964,
+      "sha256": "950538055689e1016e7cea7c6cabe0b9ad39099178f0d7ff0ab0f913f3bd76f4"
+    },
+    "risk_scaling\\0p5\\EURUSD\\report-hst.png": {
+      "bytes": 32040,
+      "sha256": "53254f7b22ce9aeedc652e649c91f94e90b6774aa3288373eb381d3329b5ed0f"
+    },
+    "risk_scaling\\0p5\\EURUSD\\report-mfemae.png": {
+      "bytes": 31647,
+      "sha256": "2dab97b15e8b38f1f3c6907da96a0acace630ffd007b13671571b476134de225"
+    },
+    "risk_scaling\\0p5\\EURUSD\\report.htm": {
+      "bytes": 140900,
+      "sha256": "7483d6db18950671bed9e4945c8d7ea3aabf31d915bb359b8409c6faadf38573"
+    },
+    "risk_scaling\\0p5\\EURUSD\\report.png": {
+      "bytes": 12704,
+      "sha256": "6db52222d77d03ebbe878a6f9ec7bd869be7a073afa2a58f208187b2c7d42bc4"
+    },
+    "risk_scaling\\0p5\\EURUSD\\risk_0p5_EURUSD.set": {
+      "bytes": 2848,
+      "sha256": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8"
+    },
+    "risk_scaling\\0p5\\EURUSD\\tester.ini": {
+      "bytes": 1122,
+      "sha256": "33ee2a32c19019530c28989efdf31a0649bacbec820f00e300e1f85d62cdb63e"
+    },
+    "risk_scaling\\0p5\\EURUSD\\trades.csv": {
+      "bytes": 7299,
+      "sha256": "e82fc027e43976c588648548240594d5711b88697c5254e4c9f4f9fde424a463"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\completion.json": {
+      "bytes": 239,
+      "sha256": "2ca41c6a018998abe4dee8a7a1d899ebfed1e2186ad3b2f31e8eceda21c4d63e"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\deals.csv": {
+      "bytes": 9023,
+      "sha256": "f0f4fe4064a74115eeb5b5e6e5c913dd344ca4605e1472620cdc929a7a30ac70"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\EA_Journal.txt": {
+      "bytes": 328117,
+      "sha256": "a6a814d0fd90ed2bf2fc6ce77b46da240a917491975b2d79cceffaded6317fc1"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\input_diff.json": {
+      "bytes": 230,
+      "sha256": "d17129b19302be979dbaadba6e47b89af769f90475b8538d3b7dcbbc9c3e6e69"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\launch.json": {
+      "bytes": 395,
+      "sha256": "eac3efdc71e9c1fcd7371299fc73cfdb9c50d3d90c7c035ed70ca325fc88a33c"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\log_offsets.json": {
+      "bytes": 377,
+      "sha256": "4119af18641b1836e4250bc0903772bf6277ed43a80d7eb521fb6e6f5d7f64a2"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\metrics.json": {
+      "bytes": 35464,
+      "sha256": "cce151dd9f6da5a8d8247c6c6083fb538841273968dcb6a440d8a3e0d13ef77a"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 2436,
+      "sha256": "8688daa32d11b5014f7656a31abb849284803a2ec8d30ee22450bbecf025a600"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 384834,
+      "sha256": "fa82b330f4c17f62054e7b7e7e32becf4fdd2f1b68801ab086510bfdbf4fe340"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 368025,
+      "sha256": "8137d76668b6eef0dfda0b5ccb0c94229de5cda5cb840d995a68ca91ddff8d97"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\orders.csv": {
+      "bytes": 10301,
+      "sha256": "2318b5bb34fe519382e2dd93e5644ab607d6fcd2b2a01956f37e6ce835372b7f"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\report-holding.png": {
+      "bytes": 14992,
+      "sha256": "bcdcfba28b5db73833d2f61382674bb78a2deda4584f65ee39b8b93110aee2e7"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\report-hst.png": {
+      "bytes": 31724,
+      "sha256": "40b43ad669bd4735bf4e458c897792dfc5a46781b478d98860755343cd585fc4"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\report-mfemae.png": {
+      "bytes": 35027,
+      "sha256": "88aab14d7e0795f17161e95db22467735102bb066e7f434553854afac154338a"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\report.htm": {
+      "bytes": 144634,
+      "sha256": "1a02c3c836f8ba36488d028f7fcf87f31a6e865af59d8a9a318fd9cde0d6b70c"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\report.png": {
+      "bytes": 12297,
+      "sha256": "b02caf4c31127f7c5c5efd7d49bc8d5f9bf97d92470f6c237764dd1d186b4b0b"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\risk_0p5_GBPUSD.set": {
+      "bytes": 2848,
+      "sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\tester.ini": {
+      "bytes": 1122,
+      "sha256": "48dc3705c06012b0297abb08ba253a59db6593b941ac7d7f10b4193a86c61a92"
+    },
+    "risk_scaling\\0p5\\GBPUSD\\trades.csv": {
+      "bytes": 7437,
+      "sha256": "4c056cbf80f0dee48082ff912d21143e5471b01f2ff568e43e47784b7c62720a"
+    },
+    "risk_scaling\\0p5\\USDJPY\\completion.json": {
+      "bytes": 240,
+      "sha256": "3304db03ad90d3fc927aeb3f4ea4ac63e65b6086bf64d7b4c2dd727e486cdbe4"
+    },
+    "risk_scaling\\0p5\\USDJPY\\deals.csv": {
+      "bytes": 7711,
+      "sha256": "818e7f3026c19b9bdaf502ad39e16cdd017e465896792ad33e0385828f275bef"
+    },
+    "risk_scaling\\0p5\\USDJPY\\EA_Journal.txt": {
+      "bytes": 403360,
+      "sha256": "e7a0d4a24baee675ee640292b47ccdc9e8e02cd566b36d203136e503f368b477"
+    },
+    "risk_scaling\\0p5\\USDJPY\\input_diff.json": {
+      "bytes": 230,
+      "sha256": "055c89eefe3db430e00efbb31f91638e1dd5500aa678ad6965c8f1401443f307"
+    },
+    "risk_scaling\\0p5\\USDJPY\\launch.json": {
+      "bytes": 395,
+      "sha256": "9da31ddf855e59f8b61321d55648aaaae6b3adf52cf685f7e5181502d347d325"
+    },
+    "risk_scaling\\0p5\\USDJPY\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "802b1bdd9f5ef99caa272fc462f19718b6e8bffa44a9b0b30c1c725a4f8e6c5b"
+    },
+    "risk_scaling\\0p5\\USDJPY\\metrics.json": {
+      "bytes": 31255,
+      "sha256": "b32da545945ab7cd45faf1e0a3070c07eed1a7c07dbb8f4fcd46f0bc93804905"
+    },
+    "risk_scaling\\0p5\\USDJPY\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1844,
+      "sha256": "2d680e99de2918519dba4bffa0b80021d73c6ec775b0af445e3898824d983510"
+    },
+    "risk_scaling\\0p5\\USDJPY\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 452982,
+      "sha256": "2a1ac3c51e86c30db67c0483f2fe73738529f8c3dae4d98c23e2c758c72f82f4"
+    },
+    "risk_scaling\\0p5\\USDJPY\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 433198,
+      "sha256": "5d6be93b7ea15d73a008affa0caa4b8b38320e7fa2877fe6ed251a7db684329e"
+    },
+    "risk_scaling\\0p5\\USDJPY\\orders.csv": {
+      "bytes": 8473,
+      "sha256": "a33b91b0ee0a34c64aca457353ff23fe456d86900ece4f4ab46071fce610472d"
+    },
+    "risk_scaling\\0p5\\USDJPY\\report-holding.png": {
+      "bytes": 14699,
+      "sha256": "d018b35f5d69f84c76a2cf4395581e2e2d4d6a548f4732f926fe9e8473298fba"
+    },
+    "risk_scaling\\0p5\\USDJPY\\report-hst.png": {
+      "bytes": 31713,
+      "sha256": "6ba9a96ddbacf5263322154031de2d61a156006d9cef20a2e7d706a4cb49d887"
+    },
+    "risk_scaling\\0p5\\USDJPY\\report-mfemae.png": {
+      "bytes": 29734,
+      "sha256": "45b532fc8f79defe25105eb1abc8a8bf861e9ac14e56fa2549a8db3853c5c3a6"
+    },
+    "risk_scaling\\0p5\\USDJPY\\report.htm": {
+      "bytes": 128684,
+      "sha256": "66d31199d5eeebda226726e4245d0d2bb4034a02188aac480f20fb10fd5baa4e"
+    },
+    "risk_scaling\\0p5\\USDJPY\\report.png": {
+      "bytes": 12478,
+      "sha256": "9b426563fdb7386c33094cc909ea42027c00926f474b4b1ae282dac9f84ee276"
+    },
+    "risk_scaling\\0p5\\USDJPY\\risk_0p5_USDJPY.set": {
+      "bytes": 2848,
+      "sha256": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f"
+    },
+    "risk_scaling\\0p5\\USDJPY\\tester.ini": {
+      "bytes": 1122,
+      "sha256": "626b6d7364ec3d9bff9685f122aa56d50b67d46bae33cfa0a1fa4b0dfe2a7115"
+    },
+    "risk_scaling\\0p5\\USDJPY\\trades.csv": {
+      "bytes": 6328,
+      "sha256": "0701de36c326b66f4d6bfc1309bbb6fb534ab3d02a5cd95da80cbb61b386c7ed"
+    },
+    "risk_scaling\\1\\EURUSD\\completion.json": {
+      "bytes": 239,
+      "sha256": "f4ca411ca952fb8b67f4dd1c4905f14e441e462c2df5991b3f6c5e644992468a"
+    },
+    "risk_scaling\\1\\EURUSD\\deals.csv": {
+      "bytes": 8816,
+      "sha256": "e71d27683d0ffc9e9f25df7387cfb89c13c26e6e39e2c9532011236897dc0da3"
+    },
+    "risk_scaling\\1\\EURUSD\\EA_Journal.txt": {
+      "bytes": 377260,
+      "sha256": "ebe941e2be2e281645c240a53cd8fa8b9cc1d2b21b2dca11c47f73c8e349b283"
+    },
+    "risk_scaling\\1\\EURUSD\\input_diff.json": {
+      "bytes": 310,
+      "sha256": "c0d3d90c777302973b3864caf84356dbc690cc6a2d21d0588dbe7f7ed51194af"
+    },
+    "risk_scaling\\1\\EURUSD\\launch.json": {
+      "bytes": 393,
+      "sha256": "521f7467e476711ab335c3ed9143c795a209641bfd0cda6fab87025b84f9fb0b"
+    },
+    "risk_scaling\\1\\EURUSD\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "2a8cc5af57d6b06e465a7d4d3263faed3c6261b09e827583b7a81ddfff260279"
+    },
+    "risk_scaling\\1\\EURUSD\\metrics.json": {
+      "bytes": 34683,
+      "sha256": "59396aafd3ac5abcfd1e9ecf305d96ed35fb8137782c0f32199b31cb55e516ea"
+    },
+    "risk_scaling\\1\\EURUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1651,
+      "sha256": "bcfd88511476b563a15ca444e881758cdb167362e0e42507e8451a1115e7480b"
+    },
+    "risk_scaling\\1\\EURUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 432328,
+      "sha256": "382528e6492f5b2c9b3c6b76de40b1a341f45217e9db2a07b0bc3f1e5d76d488"
+    },
+    "risk_scaling\\1\\EURUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 412806,
+      "sha256": "daa5268c769d2ed073f27f391f670ea74f38011ce12a176fb5b34f681872789a"
+    },
+    "risk_scaling\\1\\EURUSD\\orders.csv": {
+      "bytes": 9883,
+      "sha256": "8adfab2c9b45b84a9fb164901405f8a4a8df9078fbd0089f5c01da360b775714"
+    },
+    "risk_scaling\\1\\EURUSD\\report-holding.png": {
+      "bytes": 14951,
+      "sha256": "5cbae702e9e6b012f329256f9bdd8534d1f2f6b0999e5de7a5729fd54261f634"
+    },
+    "risk_scaling\\1\\EURUSD\\report-hst.png": {
+      "bytes": 36028,
+      "sha256": "22623e87727ba54f5d85532cb89d110e128368e8bb7769aeeba0fe964834dbff"
+    },
+    "risk_scaling\\1\\EURUSD\\report-mfemae.png": {
+      "bytes": 32873,
+      "sha256": "5e63e9f58e2ab906fab89a38cb63e011a685d3cf27ffce8465bb142dac2729a6"
+    },
+    "risk_scaling\\1\\EURUSD\\report.htm": {
+      "bytes": 140964,
+      "sha256": "61a1cd5306c147a76d110f99ae0ee6c0118899f0cace65199616619b23551dd1"
+    },
+    "risk_scaling\\1\\EURUSD\\report.png": {
+      "bytes": 12763,
+      "sha256": "60c83e6bd058bd92e35fd403b4f23c4d6ca6f04cfd3c6d3916e2de54faed5033"
+    },
+    "risk_scaling\\1\\EURUSD\\risk_1_EURUSD.set": {
+      "bytes": 2844,
+      "sha256": "a2b3ce23a5c16b7b6308aa67a55f774a7c18f92f3173c96e43ee6b94bf052631"
+    },
+    "risk_scaling\\1\\EURUSD\\tester.ini": {
+      "bytes": 1114,
+      "sha256": "0e720ec0c287d6661e35aead3e71b8d8f9b1bd0c9f66774f62c7e62fcea4bae7"
+    },
+    "risk_scaling\\1\\EURUSD\\trades.csv": {
+      "bytes": 7333,
+      "sha256": "c92506c5f43d822c4357d6907a60dc5dc1d6ce584d08e03925ee6a6becb5bf8f"
+    },
+    "risk_scaling\\1\\GBPUSD\\completion.json": {
+      "bytes": 228,
+      "sha256": "47dc803079467b754099e5e2e04e79350d8507e76fd44b9ee8699c154c523dea"
+    },
+    "risk_scaling\\1\\GBPUSD\\deals.csv": {
+      "bytes": 9028,
+      "sha256": "ae1b5b2f1b4c8b02536a99523eb9c8a305bdfea0e5172980002476f1e3b0c59e"
+    },
+    "risk_scaling\\1\\GBPUSD\\EA_Journal.txt": {
+      "bytes": 328127,
+      "sha256": "4665c5f0231b9c862107ccaeda1e1b1cf57557b38d34e430739625cff2b758b2"
+    },
+    "risk_scaling\\1\\GBPUSD\\input_diff.json": {
+      "bytes": 310,
+      "sha256": "916f3a6e619a21dc4eac05f0d67856341f6805b8547dcec2c88b35916be8922b"
+    },
+    "risk_scaling\\1\\GBPUSD\\launch.json": {
+      "bytes": 392,
+      "sha256": "c84d5f11ee39d04043d0deef9d7a72b891537abfee45a109f3790c1c35669d46"
+    },
+    "risk_scaling\\1\\GBPUSD\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "ece0b92d3201a73f639ccfd94f1352a73e6c18413a290e46cbc54162be1fb3f1"
+    },
+    "risk_scaling\\1\\GBPUSD\\metrics.json": {
+      "bytes": 35474,
+      "sha256": "4837fcb61222bbc847d59956db932f3060dd0daa69e4f1e8ee9aefef37324174"
+    },
+    "risk_scaling\\1\\GBPUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1651,
+      "sha256": "126b3700316cbcfb6a02d2fcc800d9fd83adf2f0c83be406a0f1cf67e0934f30"
+    },
+    "risk_scaling\\1\\GBPUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 384797,
+      "sha256": "4f135b1ee538670019600cada0e19101058c0c70d5addef3633e0c0549725f69"
+    },
+    "risk_scaling\\1\\GBPUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 367371,
+      "sha256": "a4d18604888940b76a407ad6e29c20b52599421a69f9363f9b8eed8ece883532"
+    },
+    "risk_scaling\\1\\GBPUSD\\orders.csv": {
+      "bytes": 10285,
+      "sha256": "382812c801672980539a5b547c738da662e5731cef9189151ccca96d383a9a05"
+    },
+    "risk_scaling\\1\\GBPUSD\\report-holding.png": {
+      "bytes": 14789,
+      "sha256": "6e9306d005ec7c469c1ee001b74b57d49781e02569988852f3f50292191a75ad"
+    },
+    "risk_scaling\\1\\GBPUSD\\report-hst.png": {
+      "bytes": 35260,
+      "sha256": "6b5b3279a41c9ccaa480acc76126e1c947f3838c4d3eb4d40da7a8bd5f52f234"
+    },
+    "risk_scaling\\1\\GBPUSD\\report-mfemae.png": {
+      "bytes": 34359,
+      "sha256": "806d166e876fc011e36d14c8aeadf801b604f5d2976e78ea57c9df9fab9c3f88"
+    },
+    "risk_scaling\\1\\GBPUSD\\report.htm": {
+      "bytes": 144634,
+      "sha256": "6e04715d9ca53e19f3cb4da9a6f981d22a179feab80efd8c4a40e5e820c617c4"
+    },
+    "risk_scaling\\1\\GBPUSD\\report.png": {
+      "bytes": 12534,
+      "sha256": "ec2c0ef051efd8a6762274f19c4af7d1fd48319180a3a191cb17b33c5b6c3dde"
+    },
+    "risk_scaling\\1\\GBPUSD\\risk_1_GBPUSD.set": {
+      "bytes": 2844,
+      "sha256": "fa460de1aea34991e6b76c5450a84015a3a1a0f1f8c3c134737599a549c0bebc"
+    },
+    "risk_scaling\\1\\GBPUSD\\tester.ini": {
+      "bytes": 1114,
+      "sha256": "0e54d4aec80366bd0a0c21b0c81942add61614cbaa298b9fe211b6ce55d9f527"
+    },
+    "risk_scaling\\1\\GBPUSD\\trades.csv": {
+      "bytes": 7436,
+      "sha256": "b5e7a23038af8d64a771ceb5bdcb0970bc1a2a5a9eca2f3a8a3601fac99dc13e"
+    },
+    "risk_scaling\\1\\USDJPY\\completion.json": {
+      "bytes": 239,
+      "sha256": "5f3b912644b3070ce77278fdf52703e4e6ff5a0a9e9eb22f5d78a5ec515baae7"
+    },
+    "risk_scaling\\1\\USDJPY\\deals.csv": {
+      "bytes": 7736,
+      "sha256": "66eb833cfdc7f1c8260e735b116da7766732b0fe088d7f72d2fdcd4b5c23a6a7"
+    },
+    "risk_scaling\\1\\USDJPY\\EA_Journal.txt": {
+      "bytes": 403424,
+      "sha256": "de8bc8a4705c04a555247fd10542995028511ee92562a7945ce435c5d31506d0"
+    },
+    "risk_scaling\\1\\USDJPY\\input_diff.json": {
+      "bytes": 310,
+      "sha256": "01c3cc03462f6b033a730d88e9e1e83e779b7c5d65282d0c85899eafba4076e0"
+    },
+    "risk_scaling\\1\\USDJPY\\launch.json": {
+      "bytes": 393,
+      "sha256": "475822e6d138be9dbbf323d5ed826d1dd18763abef2efc0681c90b710fddaadc"
+    },
+    "risk_scaling\\1\\USDJPY\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "2792e8de55df8edaff47aea2b274defd9dd3420615ee8d1dc8b2ab0d770e1973"
+    },
+    "risk_scaling\\1\\USDJPY\\metrics.json": {
+      "bytes": 31346,
+      "sha256": "e90c052fae3c4536172543fa5ee55a846de0003c3efc152586a9bdd93a152f2d"
+    },
+    "risk_scaling\\1\\USDJPY\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1651,
+      "sha256": "2771117fa045aa14cba050d181bda63a739b69015d906e2bdef5f5813d4ed63d"
+    },
+    "risk_scaling\\1\\USDJPY\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 453033,
+      "sha256": "22186a8e8a04fe1e77e9f22e8baccd7037b4742c82fa929339954ac3185693ea"
+    },
+    "risk_scaling\\1\\USDJPY\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 432632,
+      "sha256": "5eac8c2e9dca2dddddb5f5426d55d02abef8451ebfc27291f473d962831b620c"
+    },
+    "risk_scaling\\1\\USDJPY\\orders.csv": {
+      "bytes": 8469,
+      "sha256": "acd69a599c667e7d9f3f30a826192999941049f6da3877659a53ef1bb6e7c381"
+    },
+    "risk_scaling\\1\\USDJPY\\report-holding.png": {
+      "bytes": 14709,
+      "sha256": "541e0244005de6c03f8895da50223e6285400a1ef6970a32be4d1c2f31caeabd"
+    },
+    "risk_scaling\\1\\USDJPY\\report-hst.png": {
+      "bytes": 35657,
+      "sha256": "be7bcb4ea1fbff7c78d073359b44ccb15fa40da349efb0ba103eb844c4c57ab9"
+    },
+    "risk_scaling\\1\\USDJPY\\report-mfemae.png": {
+      "bytes": 33614,
+      "sha256": "8a129649c0bc48f820772db618e5d29f575d84a897c9e4ae4bdd2f5ccd53ca7a"
+    },
+    "risk_scaling\\1\\USDJPY\\report.htm": {
+      "bytes": 128732,
+      "sha256": "104d331df9cc7a413fe51034c7866cf9411f1c5fc0c37058d951ba1eae3408f9"
+    },
+    "risk_scaling\\1\\USDJPY\\report.png": {
+      "bytes": 12454,
+      "sha256": "b2cc41793bd3e07042e13ff929510c5f60ff40aadb16c83123a523d564a0626a"
+    },
+    "risk_scaling\\1\\USDJPY\\risk_1_USDJPY.set": {
+      "bytes": 2844,
+      "sha256": "41f0317b9715b56d17bf4c3c4e74a7c983f638dcc2e9373133b7bc0e483139c7"
+    },
+    "risk_scaling\\1\\USDJPY\\tester.ini": {
+      "bytes": 1114,
+      "sha256": "10f93f87aa41a0a4d3089a164c7634dcd2c84fd7069c638753c6d743ae7fe179"
+    },
+    "risk_scaling\\1\\USDJPY\\trades.csv": {
+      "bytes": 6372,
+      "sha256": "1e2b5359ca0ecd14b4c6a36fd6e56966fe51356d0d34bf34e15cdc9ad7768187"
+    },
+    "risk_scaling\\2\\EURUSD\\completion.json": {
+      "bytes": 239,
+      "sha256": "06ee94fb9fe21f4f34d4d5bf4a22fdd95de845e0dec02ea52fe54d6b126d409a"
+    },
+    "risk_scaling\\2\\EURUSD\\deals.csv": {
+      "bytes": 8812,
+      "sha256": "2508776c519b8cbf860dcb0a1f4822cee9c6b5182531e98e0ead58439ddc3e9f"
+    },
+    "risk_scaling\\2\\EURUSD\\EA_Journal.txt": {
+      "bytes": 378911,
+      "sha256": "fbd0194e6393093275855dd593426cfe6ba01331a63b917980fefceaaf97e2bb"
+    },
+    "risk_scaling\\2\\EURUSD\\guard_activations.csv": {
+      "bytes": 1195,
+      "sha256": "bf38225f4505d2a580f7057091065bb673d1be7a7f93cc900a262ca7da158999"
+    },
+    "risk_scaling\\2\\EURUSD\\input_diff.json": {
+      "bytes": 310,
+      "sha256": "5c82676c78cd7a2b24c6f6d8128950a606cbce5c52b7ee3e4437b295648ea962"
+    },
+    "risk_scaling\\2\\EURUSD\\launch.json": {
+      "bytes": 393,
+      "sha256": "acadb9e2e282e6580118b0216752bf508b9c82f0e878499553e8ba5669f02345"
+    },
+    "risk_scaling\\2\\EURUSD\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "b4f192866f54bd811d4cb73b2002585d667d20d212d8b465cb7e279ba89c3f9e"
+    },
+    "risk_scaling\\2\\EURUSD\\metrics.json": {
+      "bytes": 36206,
+      "sha256": "8f14c75963f5cc7406d0cdb0aadb4b3dade9f1ccdfa64f770056080599d873cf"
+    },
+    "risk_scaling\\2\\EURUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1651,
+      "sha256": "38c8c832471afbfabd5426f43786fade453fc007ff86002060a2fb444e2a82c8"
+    },
+    "risk_scaling\\2\\EURUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 433944,
+      "sha256": "4540e4c44f1f99f48d1b3fcc693f09679c6cef23f71a138f9a7ef441646dd27b"
+    },
+    "risk_scaling\\2\\EURUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 414335,
+      "sha256": "31f56168c634ff320965c0cc902fbc3f6a4b1e6debf257faa9049c79483cc670"
+    },
+    "risk_scaling\\2\\EURUSD\\orders.csv": {
+      "bytes": 9867,
+      "sha256": "4040d8ee2d396668444ecbd3b5e3ea199c089eb1e982117f57c91ec3ea7d99ec"
+    },
+    "risk_scaling\\2\\EURUSD\\report-holding.png": {
+      "bytes": 15387,
+      "sha256": "27949a979f8c2be7dc3bf275dcebb2a58205b069a21aada5cc9da22d2d84af5b"
+    },
+    "risk_scaling\\2\\EURUSD\\report-hst.png": {
+      "bytes": 34863,
+      "sha256": "6aed3548bfa2c7d467ef88edf1a1b91458fe22691d3194d3362315b8e198fef3"
+    },
+    "risk_scaling\\2\\EURUSD\\report-mfemae.png": {
+      "bytes": 36246,
+      "sha256": "907234ad468cdf879db2b17fd4bbcd8d7d5d1251ab18593fdcf2c14627033647"
+    },
+    "risk_scaling\\2\\EURUSD\\report.htm": {
+      "bytes": 140954,
+      "sha256": "e805703558a6348dafa8a98abee3f70e86eca643eec4b00b15ea625bed15e669"
+    },
+    "risk_scaling\\2\\EURUSD\\report.png": {
+      "bytes": 12905,
+      "sha256": "9572939d1062c1bc4f10f6868747a264c791ff3da8789bace47d5e16f1497db7"
+    },
+    "risk_scaling\\2\\EURUSD\\risk_2_EURUSD.set": {
+      "bytes": 2844,
+      "sha256": "0d3745784369ec17114f16a6c0718740017a0ed03e5f7ccf0ca67dabce781842"
+    },
+    "risk_scaling\\2\\EURUSD\\tester.ini": {
+      "bytes": 1114,
+      "sha256": "62f7a89a746dae8e90e8bbf9e5cb806577fc2876686ed6b972e8d31efd778a6b"
+    },
+    "risk_scaling\\2\\EURUSD\\trades.csv": {
+      "bytes": 7307,
+      "sha256": "093bf1ad8baa92adef380893a12f61a41123e706c6f1a5a3a8aed08056753a26"
+    },
+    "risk_scaling\\2\\GBPUSD\\completion.json": {
+      "bytes": 239,
+      "sha256": "35bd6e757cf4fe87c029926502896b9b251364c0d20ac229c21e1704a13322a1"
+    },
+    "risk_scaling\\2\\GBPUSD\\deals.csv": {
+      "bytes": 9057,
+      "sha256": "63ca2e76a6327d2388d3d409374eeaba463ac531647407b145999c0ace8fd762"
+    },
+    "risk_scaling\\2\\GBPUSD\\EA_Journal.txt": {
+      "bytes": 329132,
+      "sha256": "cda426240d935d377507db9f1bdcf3119134afaf07871c737970c649548f7a02"
+    },
+    "risk_scaling\\2\\GBPUSD\\guard_activations.csv": {
+      "bytes": 682,
+      "sha256": "aa14df787a0620e577c0c8a8510b913caada11717581ec8844c9452e3d338b09"
+    },
+    "risk_scaling\\2\\GBPUSD\\input_diff.json": {
+      "bytes": 310,
+      "sha256": "fbfcecd78c11f133f7d2ab4b79edbe9f07942068cfa43290fa15a17ae6f2567c"
+    },
+    "risk_scaling\\2\\GBPUSD\\launch.json": {
+      "bytes": 393,
+      "sha256": "2017067b227cbbd91cb23e02731832ec6588ad43c4ea2b807a086d08f6a91914"
+    },
+    "risk_scaling\\2\\GBPUSD\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "397a756410ce049513424d8e30cfadba79f70f4ed28f7f70b3db76886cd2f714"
+    },
+    "risk_scaling\\2\\GBPUSD\\metrics.json": {
+      "bytes": 36378,
+      "sha256": "03b6694505670ddc07df3777aff742457e087e231480e19e0e9d5197178a9841"
+    },
+    "risk_scaling\\2\\GBPUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1651,
+      "sha256": "0992257d62e38ba2dc32a1fa54a020588aed9c1fc0be597f075e1bf3b4dfb822"
+    },
+    "risk_scaling\\2\\GBPUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 385829,
+      "sha256": "33338ff4e567231dd73ab23b3724e3ae1aee2502dffbbf67ca5ee80beb971128"
+    },
+    "risk_scaling\\2\\GBPUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 368355,
+      "sha256": "58510e8237dfecee702f4fdcbc17d2184083d443bee6748c40c895f1e9265e25"
+    },
+    "risk_scaling\\2\\GBPUSD\\orders.csv": {
+      "bytes": 10293,
+      "sha256": "cabb9188405eb17758bddab7d6ebea1a55644961eaad4af82d0c33836962acfd"
+    },
+    "risk_scaling\\2\\GBPUSD\\report-holding.png": {
+      "bytes": 15105,
+      "sha256": "dfb88f5220ac581ca9cbc13f5faae0262fa897e3c9fe4067cf81ab1f9639d8a2"
+    },
+    "risk_scaling\\2\\GBPUSD\\report-hst.png": {
+      "bytes": 35721,
+      "sha256": "74e04db848aa802ba563e9247dcf054eae78a0fa25a784f985bb8a5616efe06a"
+    },
+    "risk_scaling\\2\\GBPUSD\\report-mfemae.png": {
+      "bytes": 34130,
+      "sha256": "abdd5703821f2b67569f14d55ba41af43dda7b16cb2ac625c8196c633599cae9"
+    },
+    "risk_scaling\\2\\GBPUSD\\report.htm": {
+      "bytes": 144718,
+      "sha256": "55ea3e33e9ccd31c05948838f96832dc0711d920221b2757ffbfc48ea768a98b"
+    },
+    "risk_scaling\\2\\GBPUSD\\report.png": {
+      "bytes": 12496,
+      "sha256": "87f3020fb40359bb002727b93846ef77c842587cdb54b7b501cf75c48cf1c15c"
+    },
+    "risk_scaling\\2\\GBPUSD\\risk_2_GBPUSD.set": {
+      "bytes": 2844,
+      "sha256": "6a5e6ec93f9d9c7471f5bc305a8a233e5552ef087625d79122a4a813367c6f86"
+    },
+    "risk_scaling\\2\\GBPUSD\\tester.ini": {
+      "bytes": 1114,
+      "sha256": "be447046b4a99df2781453f6e050966892f2b4b93a9c27dca1e55f832cd7f04c"
+    },
+    "risk_scaling\\2\\GBPUSD\\trades.csv": {
+      "bytes": 7446,
+      "sha256": "d05917c5af8373868f56267e02d5db8bf95deb42f863b4b45f50e5f58617b23c"
+    },
+    "risk_scaling\\2\\USDJPY\\completion.json": {
+      "bytes": 239,
+      "sha256": "b8a250d1fcebafdf48e7c981ea4eca011cf6adf49b0db4e2b17938e3c81ed46b"
+    },
+    "risk_scaling\\2\\USDJPY\\deals.csv": {
+      "bytes": 7743,
+      "sha256": "26172c77ee45353d313f00d2eaca85e6a370b9d650164270a9d52c44feba2273"
+    },
+    "risk_scaling\\2\\USDJPY\\EA_Journal.txt": {
+      "bytes": 404138,
+      "sha256": "afc0983f495eab0309e819ae675814d395187bd729d5ed14c8579f382ac98a9d"
+    },
+    "risk_scaling\\2\\USDJPY\\guard_activations.csv": {
+      "bytes": 524,
+      "sha256": "b6d4c09d6c195dcb502cb8fb2235c75c5a57b26dceeb29f2c8c1b6f8026db793"
+    },
+    "risk_scaling\\2\\USDJPY\\input_diff.json": {
+      "bytes": 310,
+      "sha256": "d0b381e6d5fba3d7fc6ed6d7501ebb63ef2292efa80ea63ec452b868b40c334e"
+    },
+    "risk_scaling\\2\\USDJPY\\launch.json": {
+      "bytes": 393,
+      "sha256": "e06ec2449dea2205bb59b4ff91dd66d00e3ff4b9c729dc42d324736b094dbee0"
+    },
+    "risk_scaling\\2\\USDJPY\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "4450746e19ea793a048b445708fb3c0d8c60a469a04706042e07d68ff5fd7138"
+    },
+    "risk_scaling\\2\\USDJPY\\metrics.json": {
+      "bytes": 32000,
+      "sha256": "10f8082986c2c1e8fe4183cc495ebb164275849644e462bedf1978523815b7e5"
+    },
+    "risk_scaling\\2\\USDJPY\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1651,
+      "sha256": "a7f9ea6eef0729c9c4c9f6c76a73ffcc547307b3bace1c7225824f9b6a17e1ce"
+    },
+    "risk_scaling\\2\\USDJPY\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 453761,
+      "sha256": "ba6b1476b120c21bc844e4b29a84ba0c1e816a556197f26c273522df57ebc850"
+    },
+    "risk_scaling\\2\\USDJPY\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 433324,
+      "sha256": "547f07c08de91bccdee9ec1e740998c149214c98c5e77a7fee903a82e5d08568"
+    },
+    "risk_scaling\\2\\USDJPY\\orders.csv": {
+      "bytes": 8473,
+      "sha256": "63791d8a870d294bb01ed49fdb6997867a83a95ebf4a0fa3467190d04e185b45"
+    },
+    "risk_scaling\\2\\USDJPY\\report-holding.png": {
+      "bytes": 14956,
+      "sha256": "2e429d52e67fd32938595e7a461cd3b0e7ca0b0af96e24c6be31b029569ba370"
+    },
+    "risk_scaling\\2\\USDJPY\\report-hst.png": {
+      "bytes": 37111,
+      "sha256": "049fdeae4a8c9711939d0a439fbeab813f52ac2e1ad07a7191727986a067a1b4"
+    },
+    "risk_scaling\\2\\USDJPY\\report-mfemae.png": {
+      "bytes": 35834,
+      "sha256": "d4dabfbbcf42dc7ee69cc95abdcc865a162ff979a52656801b9b447bc115a4e1"
+    },
+    "risk_scaling\\2\\USDJPY\\report.htm": {
+      "bytes": 128780,
+      "sha256": "e0f8b7e43f0ca932b2c29d1e91a968e496408f995eafdcbf5d4673dc97ef92a4"
+    },
+    "risk_scaling\\2\\USDJPY\\report.png": {
+      "bytes": 12523,
+      "sha256": "e6fe91a749cb316109abda18c7cd2f9ce3c81a3e36f0410441c4192d70f0a915"
+    },
+    "risk_scaling\\2\\USDJPY\\risk_2_USDJPY.set": {
+      "bytes": 2844,
+      "sha256": "fe904e1212895b59e0cae94bc96f38ac73535e4bfa0f0a89ae3a79e9ce9e664d"
+    },
+    "risk_scaling\\2\\USDJPY\\tester.ini": {
+      "bytes": 1114,
+      "sha256": "86e8a4ddb6503adaa1ba6f6603c0e98ba7b38e473300e4acc1a9143605851710"
+    },
+    "risk_scaling\\2\\USDJPY\\trades.csv": {
+      "bytes": 6351,
+      "sha256": "f6a26e717984b4806906fa98f33dd2b1f31e8c0cf0c85836df4fcf1597cc3d58"
+    },
+    "risk_scaling\\5\\EURUSD\\completion.json": {
+      "bytes": 239,
+      "sha256": "b78310ade65db9bb6e068b49b4398437c869d60f606444ece07e2a4c565d7ab7"
+    },
+    "risk_scaling\\5\\EURUSD\\deals.csv": {
+      "bytes": 8793,
+      "sha256": "6c50fa018286c10f9ee18c5bda4b54e6c90538f7ccee6015bf057a1f94ceec07"
+    },
+    "risk_scaling\\5\\EURUSD\\EA_Journal.txt": {
+      "bytes": 209242,
+      "sha256": "20cfcda6a5806c75348b3929275756f57bca82540fe02b75242cdb327ffba7c6"
+    },
+    "risk_scaling\\5\\EURUSD\\guard_activations.csv": {
+      "bytes": 6326,
+      "sha256": "6d72fa572e7e0bdc44a02957a0f90864facafefd9d5d8fa25c7db87ecdb11eb6"
+    },
+    "risk_scaling\\5\\EURUSD\\guard_closes.csv": {
+      "bytes": 7577,
+      "sha256": "86f4b3729bd82abdaa5d72c70337ac3644c803529037967078eaa22002cec8a0"
+    },
+    "risk_scaling\\5\\EURUSD\\input_diff.json": {
+      "bytes": 310,
+      "sha256": "bc5f59e66ff25f90e9ff0814c33732ea8235f68da0757547fc2c249150449d7f"
+    },
+    "risk_scaling\\5\\EURUSD\\launch.json": {
+      "bytes": 393,
+      "sha256": "750bcf5256d4510939233b9b8ac8e0c20a35a8c7c816e7b585ad8e42a6931206"
+    },
+    "risk_scaling\\5\\EURUSD\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "82b04c7902d912060a15f53fefe3f90ef6997248569d1941c6356d4cd3ad1237"
+    },
+    "risk_scaling\\5\\EURUSD\\metrics.json": {
+      "bytes": 52591,
+      "sha256": "7ca4c4b8bbf3fc9c6ac6940aa8429e8e9657a9e87fce208315f326bc0ecae551"
+    },
+    "risk_scaling\\5\\EURUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 2243,
+      "sha256": "910e36bab06661e6af49ed0c9ae17e3962b6a03c879706f82913ceb10f69d710"
+    },
+    "risk_scaling\\5\\EURUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 260082,
+      "sha256": "988eab4b78a50591f0bc16ebba5338bb5e97d009b94f962971c30e63b28287e3"
+    },
+    "risk_scaling\\5\\EURUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 247602,
+      "sha256": "b6698c6e3b1c4fdda850986cfd07de6d2c26e4f9ef3a8485dc2156dbb871f4d6"
+    },
+    "risk_scaling\\5\\EURUSD\\orders.csv": {
+      "bytes": 9983,
+      "sha256": "24b4fa2ba2893f354a533abac94a0794649ab5308a2f306cb7254f62d69bfcbb"
+    },
+    "risk_scaling\\5\\EURUSD\\report-holding.png": {
+      "bytes": 14112,
+      "sha256": "6b5991eb6c3188fccdc75d90315af30eed04ce3d492b9c9a0286757757c04856"
+    },
+    "risk_scaling\\5\\EURUSD\\report-hst.png": {
+      "bytes": 34755,
+      "sha256": "bb9160421d19fc2acbd6bba41f723eade63184d15624673b11a99247046382a2"
+    },
+    "risk_scaling\\5\\EURUSD\\report-mfemae.png": {
+      "bytes": 34341,
+      "sha256": "92133204a5e59d73a0d1734c7a437f784b0e431d2af63255bd1d5310a74f9cf5"
+    },
+    "risk_scaling\\5\\EURUSD\\report.htm": {
+      "bytes": 141154,
+      "sha256": "4502f2e7f1e99c1059566816ce69743420114700db58e36ad8c9aea954948d12"
+    },
+    "risk_scaling\\5\\EURUSD\\report.png": {
+      "bytes": 13202,
+      "sha256": "8bed71409fb4eb7a4e1de278dcb9b556b7ebf9292172cb161fed0a58cef43c19"
+    },
+    "risk_scaling\\5\\EURUSD\\risk_5_EURUSD.set": {
+      "bytes": 2844,
+      "sha256": "ca10a3cf5200006d6c4eefa4329b5aee6c27f548966ff3a99e7fea98d9dd9c54"
+    },
+    "risk_scaling\\5\\EURUSD\\tester.ini": {
+      "bytes": 1114,
+      "sha256": "ea89687ca33179e9ef6e3db2c2e4b36eb7b7eddb39b5018f424320a0261fc637"
+    },
+    "risk_scaling\\5\\EURUSD\\trades.csv": {
+      "bytes": 7364,
+      "sha256": "020232621b1f7285d60d51dfe37d4b6119eb3da50dafa6c18074298c5462e8e9"
+    },
+    "risk_scaling\\5\\GBPUSD\\completion.json": {
+      "bytes": 239,
+      "sha256": "ad638a74c36e201dbdf61a070ce8866edd5fbeb6cb2e00cc6b4ebd743d49a839"
+    },
+    "risk_scaling\\5\\GBPUSD\\deals.csv": {
+      "bytes": 9177,
+      "sha256": "8513520177f167020234713e88199c74c3f2bc55741e1eac83389b398f5c6e97"
+    },
+    "risk_scaling\\5\\GBPUSD\\EA_Journal.txt": {
+      "bytes": 208652,
+      "sha256": "f7b707c46cb91addf98324fd105643ea912615e4bfff2a3178e51b9995eb5e05"
+    },
+    "risk_scaling\\5\\GBPUSD\\guard_activations.csv": {
+      "bytes": 6991,
+      "sha256": "25d1e4deec2385da6f47eec6cbf0aee22fddb23de3e436aba8af960968eefb16"
+    },
+    "risk_scaling\\5\\GBPUSD\\guard_closes.csv": {
+      "bytes": 8374,
+      "sha256": "6fac8b7cf86e7f63e8e80abcd4a2ef73be0328b9259918aabf8115f859ef0c63"
+    },
+    "risk_scaling\\5\\GBPUSD\\input_diff.json": {
+      "bytes": 310,
+      "sha256": "4ddde47546363a015d7d42b2b3d62b3ed79177f6014f1c15114743e4f8e8ccd9"
+    },
+    "risk_scaling\\5\\GBPUSD\\launch.json": {
+      "bytes": 393,
+      "sha256": "f5874016a629f0ae1ac353da5ff0bb80b62d663ed92fe838fb8b63b6174610c8"
+    },
+    "risk_scaling\\5\\GBPUSD\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "309e48f2babdca86cbe3db33d6772f729bac667ff812cae1015dd447011c1cf2"
+    },
+    "risk_scaling\\5\\GBPUSD\\metrics.json": {
+      "bytes": 55516,
+      "sha256": "8d84fbfba54c980118dd5945a9996d710d94407175cbb7489eff6aab2bd9f9b8"
+    },
+    "risk_scaling\\5\\GBPUSD\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1651,
+      "sha256": "df453cfc2fc58e02d7f24e998e904d105c4f6cc0bb99039ad71d417cd131c10e"
+    },
+    "risk_scaling\\5\\GBPUSD\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 260956,
+      "sha256": "f0927948603b10f11d08197a5a749c0f98653ab28ffcf14bdded2832e68ef573"
+    },
+    "risk_scaling\\5\\GBPUSD\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 248567,
+      "sha256": "812a2e739fc603a26fbbe569f9623af904c7b6f3e5e202d1fe860ab9ae2534b7"
+    },
+    "risk_scaling\\5\\GBPUSD\\orders.csv": {
+      "bytes": 10423,
+      "sha256": "b26a7e31e3c47c91817e373111cc9904e82163f2bd6045185deb3d0a94739e78"
+    },
+    "risk_scaling\\5\\GBPUSD\\report-holding.png": {
+      "bytes": 14451,
+      "sha256": "ecb254d4e9132129cb9bbc3648fd17c728f03e610616aa7f1c97878a2b8ce853"
+    },
+    "risk_scaling\\5\\GBPUSD\\report-hst.png": {
+      "bytes": 35426,
+      "sha256": "85034bcaf4e315d0b456c623b4d17704fd5bfbb847a4c854e951989359a7b2a9"
+    },
+    "risk_scaling\\5\\GBPUSD\\report-mfemae.png": {
+      "bytes": 32132,
+      "sha256": "fcea470c49b8168815a049e9dfba88b26a79e7425652f02578d87ad2e19be0ed"
+    },
+    "risk_scaling\\5\\GBPUSD\\report.htm": {
+      "bytes": 145220,
+      "sha256": "5ac29b77a720c71f56105925955283a9372dc19b48ae5e1d7f200fd39a8e944b"
+    },
+    "risk_scaling\\5\\GBPUSD\\report.png": {
+      "bytes": 11110,
+      "sha256": "31f7f50942647878a8221f64d8875fc49360693f2abe0c684ce0898f6824662e"
+    },
+    "risk_scaling\\5\\GBPUSD\\risk_5_GBPUSD.set": {
+      "bytes": 2844,
+      "sha256": "b4fd036c9d1bc95c0104e5809a5f38cbf2f3b7104bbd51da36438894da65c66a"
+    },
+    "risk_scaling\\5\\GBPUSD\\tester.ini": {
+      "bytes": 1114,
+      "sha256": "0a13dc435f0550f8afa84bbd7289716595394c7d807355f7d4711c5d9e612b7f"
+    },
+    "risk_scaling\\5\\GBPUSD\\trades.csv": {
+      "bytes": 7631,
+      "sha256": "506b54e45cb3e55de78649fccf04a999a8b6c84ce7a6e72340a08fd5a7dcfd9d"
+    },
+    "risk_scaling\\5\\USDJPY\\completion.json": {
+      "bytes": 239,
+      "sha256": "46600677adbc71087f70cc7c09f542f417fa8c10256e8a2a25d16626f76fcb88"
+    },
+    "risk_scaling\\5\\USDJPY\\deals.csv": {
+      "bytes": 7844,
+      "sha256": "f680df04467e5d2ff533505f657f419b0ab65c4a0db21d2f0930aa7c36d0fabf"
+    },
+    "risk_scaling\\5\\USDJPY\\EA_Journal.txt": {
+      "bytes": 233819,
+      "sha256": "310466e8a5d13b9e6897dcf90548800b11175a3c4a3b83b41386786f62178c6d"
+    },
+    "risk_scaling\\5\\USDJPY\\guard_activations.csv": {
+      "bytes": 4918,
+      "sha256": "f111be228abb2d502c8d956d96e7264f6bf4e3dfdd134fbd455e9aad26bc361f"
+    },
+    "risk_scaling\\5\\USDJPY\\guard_closes.csv": {
+      "bytes": 5874,
+      "sha256": "e32733799344848b1a83470c21fa1e61e5bd50322d7c772396ba6ff7ac6424a6"
+    },
+    "risk_scaling\\5\\USDJPY\\input_diff.json": {
+      "bytes": 310,
+      "sha256": "f1212141ad49aa123f7583ac06a94ae9b9c25ff956b36f899517a96d81d3d159"
+    },
+    "risk_scaling\\5\\USDJPY\\launch.json": {
+      "bytes": 392,
+      "sha256": "75e1d3f5ca340ec0589a007d324373cac2c9407b3a6735de87ad72acb7a1113d"
+    },
+    "risk_scaling\\5\\USDJPY\\log_offsets.json": {
+      "bytes": 380,
+      "sha256": "40cf4ce07df0250c86806f5be9860cb8aa935548a6f6c521b725e78fed90af2e"
+    },
+    "risk_scaling\\5\\USDJPY\\metrics.json": {
+      "bytes": 45276,
+      "sha256": "d4138a97c1e951526826d651de088d4e673e6b29c0e240a29e416264a481b4d0"
+    },
+    "risk_scaling\\5\\USDJPY\\native_logs\\logs__20261112.log.txt": {
+      "bytes": 1651,
+      "sha256": "1c167437fa1196afc5f0ffed8c7a8ad2581fa2e34d0255f042989f7803acbceb"
+    },
+    "risk_scaling\\5\\USDJPY\\native_logs\\Tester__Agent-127.0.0.1-3000__logs__20261112.log.txt": {
+      "bytes": 280026,
+      "sha256": "14c9eb6886c17684a443ce83245484349b3bf85b62f1f4f51cce4a60556f8329"
+    },
+    "risk_scaling\\5\\USDJPY\\native_logs\\Tester__logs__20261112.log.txt": {
+      "bytes": 266894,
+      "sha256": "126b3ba60d60259f8af4a5915750b9bf9aa2156382706677e5eadaf27cc73812"
+    },
+    "risk_scaling\\5\\USDJPY\\orders.csv": {
+      "bytes": 8552,
+      "sha256": "57bf54ff2e831dc85e23b85c7aa5286b5eba39b16b75f2693674bd95b89b791e"
+    },
+    "risk_scaling\\5\\USDJPY\\report-holding.png": {
+      "bytes": 14400,
+      "sha256": "e0e3d41c93f2fa85020f8f3048438d4a8cfda7bf43044b9a45676f94d951dcf2"
+    },
+    "risk_scaling\\5\\USDJPY\\report-hst.png": {
+      "bytes": 35700,
+      "sha256": "6d03b92451a3205004912ba0471d24a06c157f4e67103b14ed6163c78786a453"
+    },
+    "risk_scaling\\5\\USDJPY\\report-mfemae.png": {
+      "bytes": 33242,
+      "sha256": "3190e022451b8b0266fa28d9179b98cf25c6a741cc53b4c550856418bc1a50f5"
+    },
+    "risk_scaling\\5\\USDJPY\\report.htm": {
+      "bytes": 129142,
+      "sha256": "660268b2fbd0e0ea7fe243e26849650240b95068f796d61a4ae79255ecb541bb"
+    },
+    "risk_scaling\\5\\USDJPY\\report.png": {
+      "bytes": 13249,
+      "sha256": "23dbeb3d5709fb4517b21c23b69f6825c2df6f89a165c8244e1d9797454021c5"
+    },
+    "risk_scaling\\5\\USDJPY\\risk_5_USDJPY.set": {
+      "bytes": 2844,
+      "sha256": "934598ff7a5844928d5e6703d9b84b798e6745ba1c9cb35a8e14ec1123d35dfe"
+    },
+    "risk_scaling\\5\\USDJPY\\tester.ini": {
+      "bytes": 1114,
+      "sha256": "f94ee1d9e337ef2f1f7cfe3e2eb7a51ba5163bb8e73ded65417300a4d432a750"
+    },
+    "risk_scaling\\5\\USDJPY\\trades.csv": {
+      "bytes": 6467,
+      "sha256": "5202fb1d25ec8c50bd62d9809acc3cdd46a0efcb9f1962c42f5b9eccfdf2b0bd"
+    },
+    "risk_scaling_summary.csv": {
+      "bytes": 1431,
+      "sha256": "8ec21618bfd211f3d2333280f9273e6e529dd9fd55260359fe3fdcb692bd9419"
+    },
+    "study.py": {
+      "bytes": 20162,
+      "sha256": "4f041e13992e1d7ff05aeb87dd9165dcb329fefc9e8180943d6f1917978babaa"
+    },
+    "VERIFICATION.json": {
+      "bytes": 2445,
+      "sha256": "63dc934ec28d20c60b7d36d3bf49952a8e1c04325f7f3889d3d3f2c5834f26fc"
+    },
+    "verified_inputs\\ORB_Common.mqh": {
+      "bytes": 6212,
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c"
+    },
+    "verified_inputs\\ORB_EA.ex5": {
+      "bytes": 140802,
+      "sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27"
+    },
+    "verified_inputs\\ORB_EA.mq5": {
+      "bytes": 59769,
+      "sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837"
+    },
+    "verified_inputs\\ORB_Sizing.mqh": {
+      "bytes": 2233,
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be"
+    },
+    "write_report.py": {
+      "bytes": 13201,
+      "sha256": "3fc35a90144c27dd697e31182eef66efd42d969578af4344325c3f49303d9e6c"
+    }
+  }
+}

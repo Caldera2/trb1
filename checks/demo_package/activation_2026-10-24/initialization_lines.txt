@@ -1,0 +1,16 @@
+EM	0	18:57:30.819	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Broker day 20261024 equity baseline 994.04
+MQ	0	18:57:31.173	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+OK	0	18:57:31.173	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] News filter disabled by input
+RD	0	19:00:11.189	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Broker day 20261024 equity baseline 994.04
+EI	0	19:00:11.508	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+GS	0	19:00:11.508	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] News filter disabled by input
+KL	0	19:01:11.522	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Broker day 20261024 equity baseline 994.04
+FF	0	19:01:11.626	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+PK	0	19:01:11.626	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] News filter disabled by input
+LD	0	19:06:47.950	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER init account=5636781 server=Headway-Demo currency=USD UTC=2026.10.24 18:06:47 broker=2026.10.24 21:06:47 interval_seconds=60
+GN	0	19:06:47.959	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER file=equity_log_2026-10.csv restored_peak=0.00000000 last_UTC_minute=-1
+DS	0	19:06:47.959	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER ready path=C:\Users\HP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\equity_log_2026-10.csv peak=994.04000000 monitoring_only=true
+JM	0	19:21:17.957	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER deinit reason=1 UTC=2026.10.24 18:21:17 final_recorded_peak=994.04000000
+LM	0	19:21:19.846	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER init account=5636781 server=Headway-Demo currency=USD UTC=2026.10.24 18:21:19 broker=2026.10.24 21:21:19 interval_seconds=60
+ND	0	19:21:19.847	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER file=equity_log_2026-10.csv restored_peak=994.04000000 last_UTC_minute=29881100
+LJ	0	19:21:19.847	Equity_Logger (USDCAD,M5)	EQUITY_LOGGER ready path=C:\Users\HP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\equity_log_2026-10.csv peak=994.04000000 monitoring_only=true

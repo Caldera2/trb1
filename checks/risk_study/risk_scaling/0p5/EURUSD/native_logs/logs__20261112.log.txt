@@ -1,0 +1,32 @@
+CL	0	19:00:15.907	Terminal	updating C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\MQL5 folder
+GG	0	19:00:15.907	Terminal	216 files updated
+QN	0	19:00:15.987	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\risk_scaling\0p5\EURUSD\tester.ini"
+DG	0	19:00:16.048	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+GR	0	19:00:16.049	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 5 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+HR	0	19:00:16.049	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+OL	0	19:00:16.049	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\risk_scaling\0p5\EURUSD\tester.ini
+FQ	3	19:00:16.055	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+KQ	0	19:00:16.056	Compiler	full recompilation has been started
+GG	0	19:00:24.384	Network	'5636781': authorized on Headway-Demo through DE-2103 (ping: 224.97 ms, build 6230)
+LE	0	19:00:24.384	Network	'5636781': previous successful authorization performed from 102.89.22.89 on 2026.11.12 18:59:07
+QD	0	19:00:25.334	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+OJ	0	19:00:25.334	Network	'5636781': trading has been enabled, demo account - hedging mode
+IO	0	19:00:25.334	Network	'5636781': balance management has been disabled - demo account
+RL	0	19:00:25.552	Tester	automatic testing started
+OH	1	19:00:26.194	Network	'5636781': connection to Headway-Demo lost
+FS	0	19:00:27.641	Network	'5636781': authorized on Headway-Demo through DE-2103 (ping: 224.97 ms, build 6230)
+QI	0	19:00:27.641	Network	'5636781': previous successful authorization performed from 102.89.22.89 on 2026.11.12 20:00:22
+HH	0	19:00:28.486	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+JG	0	19:00:28.486	Network	'5636781': trading has been enabled, demo account - hedging mode
+PK	0	19:00:28.486	Network	'5636781': balance management has been disabled - demo account
+IN	0	19:00:30.096	AutoTesting	EURUSD: preliminary downloading of M1 history started
+HN	0	19:00:30.280	Network	'5636781': scanning network for access points
+MH	0	19:01:49.152	AutoTesting	EURUSD: preliminary downloading of M1 history completed in 0:01:23.579
+PL	0	19:02:18.521	Network	'5636781': scanning network finished
+PE	0	19:02:18.521	Network	'5636781': auto connecting to better point was skipped due tester is working
+JG	0	19:02:22.125	Compiler	full recompilation has been finished:  131 file(s) compiled
+EM	0	19:03:23.273	Tester	last test passed with result "successfully finished" in 0:00:07.141
+LS	0	19:03:24.147	Terminal	exit with code 0
+OL	0	19:03:24.154	Network	'5636781': disconnected from Headway-Demo
+GI	0	19:03:24.359	Terminal	stopped with 0
+HM	0	19:03:27.666	Terminal	shutdown with 0

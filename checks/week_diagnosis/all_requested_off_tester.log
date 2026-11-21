@@ -1,0 +1,156 @@
+NG	0	18:17:27.100	Tester	"ORB_EA.ex5" X64
+OM	0	18:17:27.145	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+NF	0	18:17:27.145	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+KP	0	18:17:27.145	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+RI	0	18:17:27.145	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+OL	0	18:17:27.145	Core 1	connecting to 127.0.0.1:3000
+CI	0	18:17:27.165	Core 1	connected
+OS	0	18:17:27.250	Core 1	authorized (agent build 6230)
+GG	0	18:17:27.262	Tester	XAUUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.10.12 00:00 to 2026.10.17 00:00
+GJ	0	18:17:28.235	Core 1	common synchronization completed
+EL	0	18:17:34.410	Core 1	test Experts\ORB_EA.ex5 on XAUUSD,M5 thread finished
+OK	0	18:17:34.410	Core 1	prepare for shutdown
+IG	0	18:17:34.410	Core 1	shutdown finished
+JO	0	18:17:34.410	Core 1	login (build 6230)
+CF	0	18:17:34.410	Core 1	account info found with currency USD
+MM	0	18:17:34.410	Core 1	1478 bytes of tester parameters loaded
+EI	0	18:17:34.410	Core 1	43716 bytes of input parameters loaded
+PQ	0	18:17:34.410	Core 1	7504 Mb available, 93 blocks set for ticks generating
+NK	0	18:17:34.410	Core 1	initial deposit 994.00 USD, leverage 1:1000
+LR	0	18:17:34.410	Core 1	successfully initialized
+EF	0	18:17:34.410	Core 1	2690 bytes of total initialization data received
+KN	0	18:17:34.410	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CF	0	18:17:34.410	Core 1	XAUUSD: symbol to be synchronized
+DM	0	18:17:34.410	Core 1	XAUUSD: symbol synchronized already, 18 bytes received
+NS	0	18:17:34.410	Core 1	XAUUSD,M5: history cached from 2025.01.02 01:00
+GH	0	18:17:34.410	Core 1	XAUUSD,M5 (Headway-Demo): generating based on real ticks
+OS	0	18:17:34.410	Core 1	XAUUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.10.12 00:00 to 2026.10.17 00:00 started with inputs:
+JR	0	18:17:34.410	Core 1	  01 Identity and signal=
+PJ	0	18:17:34.410	Core 1	  InpMagic=26021001
+RL	0	18:17:34.410	Core 1	  InpSignalTF=5
+IM	0	18:17:34.410	Core 1	  InpTouchEntry=false
+NI	0	18:17:34.410	Core 1	  InpRangeMinutes=30
+GQ	0	18:17:34.410	Core 1	  InpMaxTrades=1
+PQ	0	18:17:34.410	Core 1	  InpBufferMode=0
+KH	0	18:17:34.410	Core 1	  InpBufferPoints=10
+JQ	0	18:17:34.410	Core 1	  InpATRPeriod=14
+CJ	0	18:17:34.410	Core 1	  InpBufferATR=0.10
+IG	0	18:17:34.410	Core 1	  02 Broker clock (explicit in live AND tester)=
+DR	0	18:17:34.410	Core 1	  InpBrokerUTCMinutes=120
+JE	0	18:17:34.410	Core 1	  InpBrokerDST=1
+FR	0	18:17:34.410	Core 1	  03 Session A=
+HE	0	18:17:34.410	Core 1	  InpSessionA=true
+HG	0	18:17:34.410	Core 1	  InpZoneA=0
+JL	0	18:17:34.410	Core 1	  InpStartA=08:00
+QF	0	18:17:34.410	Core 1	  InpEndA=17:00
+HE	0	18:17:34.410	Core 1	  InpCutoffA=12:00
+QP	0	18:17:34.410	Core 1	  04 Session B (optional)=
+HJ	0	18:17:34.410	Core 1	  InpSessionB=false
+RF	0	18:17:34.410	Core 1	  InpZoneB=3
+CR	0	18:17:34.410	Core 1	  InpStartB=09:30
+MD	0	18:17:34.410	Core 1	  InpEndB=16:00
+KG	0	18:17:34.410	Core 1	  InpCutoffB=12:00
+NS	0	18:17:34.410	Core 1	  05 Stops, targets and management=
+NK	0	18:17:34.410	Core 1	  InpStopMode=0
+DQ	0	18:17:34.410	Core 1	  InpStopATR=1.5
+OP	0	18:17:34.410	Core 1	  InpTargetMode=0
+LE	0	18:17:34.410	Core 1	  InpTargetR=2.0
+MS	0	18:17:34.410	Core 1	  InpTargetRange=2.0
+NJ	0	18:17:34.410	Core 1	  InpBreakEven=true
+OI	0	18:17:34.410	Core 1	  InpBreakEvenR=1.0
+OL	0	18:17:34.410	Core 1	  InpPartial=false
+IF	0	18:17:34.410	Core 1	  InpPartialR=1.0
+FJ	0	18:17:34.410	Core 1	  InpPartialPercent=50.0
+KQ	0	18:17:34.410	Core 1	  InpTrailing=0
+GE	0	18:17:34.410	Core 1	  InpTrailATR=1.0
+CI	0	18:17:34.410	Core 1	  InpTrailRange=0.5
+CN	0	18:17:34.410	Core 1	  InpHardExit=false
+NG	0	18:17:34.410	Core 1	  InpExitTime=
+JQ	0	18:17:34.410	Core 1	  06 Risk and execution=
+IR	0	18:17:34.410	Core 1	  InpSizing=0
+HK	0	18:17:34.410	Core 1	  InpRiskPercent=0.5
+PR	0	18:17:34.410	Core 1	  InpFixedLots=0.01
+QR	0	18:17:34.410	Core 1	  InpMaxDailyLoss=2.0
+EI	0	18:17:34.410	Core 1	  InpMaxConsecutiveLosses=3
+IN	0	18:17:34.410	Core 1	  InpDeviationPoints=20
+CH	0	18:17:34.410	Core 1	  InpRetries=2
+FK	0	18:17:34.410	Core 1	  InpRetryDelayMs=200
+DO	0	18:17:34.410	Core 1	  07 Trend, range and volatility filters=
+QJ	0	18:17:34.410	Core 1	  InpEMAFilter=false
+IP	0	18:17:34.410	Core 1	  InpTrendTF=16385
+OI	0	18:17:34.410	Core 1	  InpEMAPeriod=200
+HF	0	18:17:34.410	Core 1	  InpVWAPFilter=false
+MP	0	18:17:34.410	Core 1	  InpRangeFilter=false
+JJ	0	18:17:34.410	Core 1	  InpRangeMinATR=0.05
+GQ	0	18:17:34.410	Core 1	  InpRangeMaxATR=0.80
+EM	0	18:17:34.410	Core 1	  InpVolatilityFilter=false
+EK	0	18:17:34.410	Core 1	  InpVolatilityDays=60
+ON	0	18:17:34.410	Core 1	  InpVolatilityLow=10
+QG	0	18:17:34.410	Core 1	  InpVolatilityHigh=90
+DS	0	18:17:34.410	Core 1	  08 Spread, news, weekday and gap filters=
+IJ	0	18:17:34.410	Core 1	  InpSpreadFilter=false
+CG	0	18:17:34.410	Core 1	  InpMaxSpreadPoints=40
+CO	0	18:17:34.410	Core 1	  InpNewsFilter=false
+MJ	0	18:17:34.410	Core 1	  InpNewsBeforeMinutes=30
+RL	0	18:17:34.410	Core 1	  InpNewsAfterMinutes=30
+EE	0	18:17:34.410	Core 1	  InpNewsCurrencies=
+QE	0	18:17:34.410	Core 1	  InpManualBlackouts=
+FP	0	18:17:34.410	Core 1	  InpWeekdayFilter=false
+IE	0	18:17:34.410	Core 1	  InpMonday=true
+JP	0	18:17:34.410	Core 1	  InpTuesday=true
+IL	0	18:17:34.410	Core 1	  InpWednesday=true
+OD	0	18:17:34.410	Core 1	  InpThursday=true
+FN	0	18:17:34.410	Core 1	  InpFriday=true
+QO	0	18:17:34.410	Core 1	  InpSaturday=false
+FE	0	18:17:34.410	Core 1	  InpSunday=false
+LL	0	18:17:34.410	Core 1	  InpGapFilter=false
+EO	0	18:17:34.410	Core 1	  InpGapMaxATR=0.50
+FK	0	18:17:34.410	Core 1	  09 Display and diagnostics=
+DO	0	18:17:34.410	Core 1	  InpVerbosity=2
+EH	0	18:17:34.410	Core 1	  InpPanel=true
+HG	0	18:17:34.410	Core 1	  InpPush=false
+MM	0	18:17:34.410	Core 1	  InpAlerts=false
+LH	0	18:17:34.410	Core 1	XAUUSD,Daily: history cached from 2025.01.02 00:00
+JP	0	18:17:34.410	Core 1	2026.10.12 00:00:00   ORB [XAUUSD / 26021001] Broker day 20261012 equity baseline 994.00
+EM	0	18:17:34.410	Core 1	2026.10.12 00:00:00   ORB [XAUUSD / 26021001] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+KS	0	18:17:34.410	Core 1	2026.10.12 00:00:00   ORB [XAUUSD / 26021001] News filter disabled by input
+GD	0	18:17:34.410	Core 1	XAUUSD : real ticks begin from 2026.07.22 00:00:00
+QK	0	18:17:34.410	Core 1	XAUUSD,M1: history cached from 2025.01.02 01:01 to 2026.10.09 23:57
+CN	0	18:17:34.410	Core 1	XAUUSD,M1: 446 bars from 2026.10.12 01:05 to 2026.10.12 08:30 added
+RJ	0	18:17:34.410	Core 1	2026.10.12 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261012 range high=4195.72 low=4183.15 server [2026.10.12 08:00,2026.10.12 08:30)
+FR	0	18:17:34.410	Core 1	2026.10.12 09:20:00   ORB [XAUUSD / 26021001] ORB|0|20261012 confirmed close crossing SHORT
+CO	0	18:17:34.410	Core 1	2026.10.12 09:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CR	0	18:17:34.410	Core 1	2026.10.12 10:45:00   ORB [XAUUSD / 26021001] ORB|0|20261012 confirmed close crossing SHORT
+FN	0	18:17:34.410	Core 1	2026.10.12 10:45:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+LS	0	18:17:34.410	Core 1	2026.10.12 10:55:00   ORB [XAUUSD / 26021001] ORB|0|20261012 confirmed close crossing SHORT
+MN	0	18:17:34.410	Core 1	2026.10.12 10:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+RN	0	18:17:40.515	Core 1	2026.10.13 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261013 equity baseline 994.00
+EN	0	18:17:40.515	Core 1	2026.10.13 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261013 range high=4200.60 low=4194.15 server [2026.10.13 08:00,2026.10.13 08:30)
+FF	0	18:17:40.515	Core 1	2026.10.13 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20261013 confirmed close crossing SHORT
+DS	0	18:17:40.515	Core 1	2026.10.13 08:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+QK	0	18:17:40.515	Core 1	2026.10.14 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261014 equity baseline 994.00
+FS	0	18:17:40.515	Core 1	2026.10.14 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261014 range high=4165.95 low=4156.89 server [2026.10.14 08:00,2026.10.14 08:30)
+EE	0	18:17:40.515	Core 1	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] ORB|0|20261014 confirmed close crossing SHORT
+JD	0	18:17:40.515	Core 1	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+LE	0	18:17:40.515	Core 1	2026.10.14 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20261014 confirmed close crossing SHORT
+OG	0	18:17:40.515	Core 1	2026.10.14 09:25:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+HG	0	18:17:46.620	Core 1	2026.10.15 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261015 equity baseline 994.00
+MG	0	18:17:46.620	Core 1	2026.10.15 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261015 range high=4147.37 low=4140.48 server [2026.10.15 08:00,2026.10.15 08:30)
+OH	0	18:17:46.620	Core 1	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing SHORT
+KH	0	18:17:46.620	Core 1	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+RI	0	18:17:46.620	Core 1	2026.10.15 10:20:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing SHORT
+NH	0	18:17:46.620	Core 1	2026.10.15 10:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+LD	0	18:17:46.620	Core 1	2026.10.15 11:05:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing LONG
+FK	0	18:17:46.620	Core 1	2026.10.15 11:05:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+ND	0	18:17:46.620	Core 1	2026.10.16 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261016 equity baseline 994.00
+MK	0	18:17:46.620	Core 1	2026.10.16 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 range high=4175.78 low=4169.69 server [2026.10.16 08:00,2026.10.16 08:30)
+JL	0	18:17:46.620	Core 1	2026.10.16 09:15:00   ORB [XAUUSD / 26021001] ORB|0|20261016 confirmed close crossing SHORT
+KL	0	18:17:46.620	Core 1	2026.10.16 09:15:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CQ	0	18:17:46.620	Core 1	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 confirmed close crossing LONG
+HL	0	18:17:46.620	Core 1	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+FO	0	18:17:48.308	Core 1	final balance 994.00 USD
+DJ	0	18:17:48.308	Core 1	XAUUSD,M5: 2691984 ticks, 1375 bars generated. Environment synchronized in 0:00:00.990. Test passed in 0:00:20.067.
+II	0	18:17:48.308	Core 1	XAUUSD,M5: total time from login to stop testing 0:00:21.057 (including 0:00:00.990 for history data synchronization)
+NE	0	18:17:48.308	Core 1	246 Mb memory used including 45 Mb of history data, 64 Mb of tick data
+EF	0	18:17:48.308	Core 1	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261021.log" written
+ED	0	18:17:48.327	Core 1	connection closed

@@ -1,0 +1,33 @@
+{
+  "samples": 20,
+  "first_UTC": "2026-10-24 18:06:47",
+  "last_UTC": "2026-10-24 18:25:19",
+  "interval_seconds": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    32,
+    60,
+    60,
+    60,
+    60
+  ],
+  "maximum_gap_seconds": 60,
+  "duplicate_minutes": 0,
+  "native_reload": "PASS; deinit reason 1 then restored_peak=994.04 and ready",
+  "Windows_terminal_restart": "NOT EXERCISED",
+  "cross_month_rotation": "NOT EXERCISED",
+  "observed_peak_USD": "994.04",
+  "observed_drawdown_pct": "0"
+}

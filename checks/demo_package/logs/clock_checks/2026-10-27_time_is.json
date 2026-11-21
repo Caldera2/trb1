@@ -1,0 +1,11 @@
+{
+  "observed_UTC": "2026-10-27T04:08:59.469Z",
+  "site": "https://time.is/",
+  "method": "visible screenshot",
+  "clock_status": "0.6 seconds behind",
+  "offset_seconds": -0.6,
+  "reported_accuracy_seconds": 0.676,
+  "resync_threshold_met": false,
+  "resync_attempted": false,
+  "windows_service_status": "Not synchronized; recorded separately from measured clock offset"
+}

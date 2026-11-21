@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "candidate_fixture_checks": 28,
+  "reference_control_checks": 28,
+  "failures": 0,
+  "controls": [
+    {
+      "case": "ORB_Log_Core",
+      "candidate_checks": 23,
+      "reference_checks": 23,
+      "failures": 0,
+      "identical_Orders_Deals": true,
+      "identical_request_counts": true,
+      "identical_blocking_snapshots": true,
+      "candidate_total_requests": 6,
+      "all_requests_are_explicit_fixture_setup_cleanup": true,
+      "no_request_snapshots": [
+        {
+          "case": "L1 missing bars",
+          "requests_before": 0,
+          "requests_after": 0,
+          "positions": 0,
+          "orders": 0
+        },
+        {
+          "case": "L1 missing current bar",
+          "requests_before": 0,
+          "requests_after": 0,
+          "positions": 0,
+          "orders": 0
+        },
+        {
+          "case": "L2 other magic position",
+          "requests_before": 1,
+          "requests_after": 1,
+          "positions": 1,
+          "orders": 0
+        },
+        {
+          "case": "L2 forced position restore failure",
+          "requests_before": 1,
+          "requests_after": 1,
+          "positions": 1,
+          "orders": 0
+        },
+        {
+          "case": "L2 own magic position",
+          "requests_before": 3,
+          "requests_after": 3,
+          "positions": 1,
+          "orders": 0
+        }
+      ],
+      "actual_inputs_identical": true,
+      "fixture_magic": "26021101",
+      "fixture_verbosity": "2"
+    },
+    {
+      "case": "ORB_Log_Pending",
+      "candidate_checks": 5,
+      "reference_checks": 5,
+      "failures": 0,
+      "identical_Orders_Deals": true,
+      "identical_request_counts": true,
+      "identical_blocking_snapshots": true,
+      "candidate_total_requests": 2,
+      "all_requests_are_explicit_fixture_setup_cleanup": true,
+      "no_request_snapshots": [
+        {
+          "case": "L2 pending order",
+          "requests_before": 1,
+          "requests_after": 1,
+          "positions": 0,
+          "orders": 1
+        },
+        {
+          "case": "L2 forced order restore failure",
+          "requests_before": 1,
+          "requests_after": 1,
+          "positions": 0,
+          "orders": 1
+        }
+      ],
+      "actual_inputs_identical": true,
+      "fixture_magic": "26021101",
+      "fixture_verbosity": "2"
+    }
+  ],
+  "required_diagnostic_causes_exercised": [
+    "confirmation_bars_unavailable",
+    "current_bar_unavailable",
+    "deadline",
+    "filling_type_unavailable",
+    "halt",
+    "history_unavailable",
+    "invalid_indicator_handle",
+    "invalid_symbol_increments",
+    "missing quote or invalid stop",
+    "order_restore_failed",
+    "other_magic_position",
+    "own_magic_position",
+    "pending_order",
+    "position_restore_failed"
+  ],
+  "max_L1_L2_lines_per_M5_bar_per_cause": 1,
+  "max_L3_lines_per_position_per_cause": 1,
+  "fault_injection_only_in_test_programs": true,
+  "actual_demo_orders_submitted": false,
+  "retry_stage_race_preflight": "NOT EXERCISED; same helper and unchanged branch; no deterministic real concurrent exposure/retry race forced"
+}

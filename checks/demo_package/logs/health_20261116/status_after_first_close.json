@@ -1,0 +1,25 @@
+{
+  "ObservedLagos": "2026-11-16T09:49:22.8653071+01:00",
+  "PID": 17068,
+  "AlgoTrading": "On",
+  "LatestEquityRow": "2026.11.16 08:48:34,2026.11.16 10:48:34,1103.44000000,1103.44000000,0.00000000,0,1116.26000000,1.14847795,5636781,Headway-Demo,USD,1,2026.11.16 10:48:35",
+  "GBPUSDRecent": [
+    "GK\t0\t08:54:59.104\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] PASS session weekday",
+    "FQ\t0\t08:54:59.104\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] PASS spread points actual=7.00 max=40.00",
+    "DP\t0\t08:54:59.104\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA",
+    "QF\t0\t08:54:59.104\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261116 confirmed close crossing SHORT",
+    "MH\t0\t08:54:59.105\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Trading permission unavailable"
+  ],
+  "USDJPYRecent": [
+    "PM\t0\t08:59:59.728\tORB_EA (USDJPY,M15)\tORB [USDJPY / 26021203] PASS session weekday",
+    "NM\t0\t08:59:59.729\tORB_EA (USDJPY,M15)\tORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00",
+    "RG\t0\t08:59:59.729\tORB_EA (USDJPY,M15)\tORB [USDJPY / 26021203] PASS closed higher-timeframe EMA",
+    "IG\t0\t08:59:59.729\tORB_EA (USDJPY,M15)\tORB [USDJPY / 26021203] ORB|0|20261116 confirmed close crossing LONG",
+    "NH\t0\t08:59:59.729\tORB_EA (USDJPY,M15)\tORB [USDJPY / 26021203] Trading permission unavailable",
+    "RE\t0\t09:17:38.812\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "DG\t0\t09:17:38.812\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input"
+  ],
+  "EURUSDClose": [
+    "NG\t0\t09:46:40.620\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.10123 fill=1.10214 SL=1.10214 TP=1.09938 lots=0.06000000"
+  ]
+}

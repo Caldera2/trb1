@@ -1,0 +1,55 @@
+{
+  "captured_UTC": "2026-10-25T01:28:16.0372708+00:00",
+  "timezone": {
+    "Id": "W. Central Africa Standard Time",
+    "BaseUtcOffset": {
+      "Ticks": 36000000000,
+      "Days": 0,
+      "Hours": 1,
+      "Milliseconds": 0,
+      "Microseconds": 0,
+      "Nanoseconds": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "TotalDays": 0.041666666666666664,
+      "TotalHours": 1.0,
+      "TotalMilliseconds": 3600000.0,
+      "TotalMicroseconds": 3600000000.0,
+      "TotalNanoseconds": 3600000000000.0,
+      "TotalMinutes": 60.0,
+      "TotalSeconds": 3600.0
+    }
+  },
+  "time_service": {
+    "Name": "w32time",
+    "State": "Running",
+    "StartMode": "Auto"
+  },
+  "time_peer": "time.windows.com,0x9",
+  "update": {
+    "ActiveHoursStart": 6,
+    "ActiveHoursEnd": 18,
+    "SmartActiveHoursState": 0,
+    "PauseUpdatesExpiryTime": "2026-11-29T01:17:09Z",
+    "PauseFeatureUpdatesEndTime": "2026-11-29T01:17:09Z",
+    "PauseQualityUpdatesEndTime": "2026-11-29T01:17:09Z"
+  },
+  "update_policy_flags": {
+    "PausedFeatureStatus": 1,
+    "PausedQualityStatus": 1
+  },
+  "windows_update_reboot_required": false,
+  "mt5_process": [
+    {
+      "ProcessId": 14720,
+      "ExecutablePath": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+      "CreationDate": "2026-10-24T21:08:20.987142+01:00"
+    }
+  ],
+  "disk": {
+    "DeviceID": "C:",
+    "FreeSpace": 14906265600,
+    "Size": 254841712640
+  },
+  "auto_admin_logon": "0"
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "position": 1452969472,
+    "symbol": "USDJPY",
+    "volume": 0.62,
+    "entry": 158.928,
+    "original_SL": 158.803,
+    "current_SL": 158.803,
+    "TP": 159.175,
+    "native_profit_at_original_SL": -48.8,
+    "native_loss_at_original_SL": 48.8,
+    "native_profit_at_current_SL": -48.8,
+    "native_loss_at_current_SL": 48.8
+  }
+]

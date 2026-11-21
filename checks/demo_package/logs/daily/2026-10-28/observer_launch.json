@@ -1,0 +1,8 @@
+{
+  "ObserverPID": 12992,
+  "DeadlineLagos": "2026-10-28 16:05",
+  "Purpose": "Read-only live-demo evidence and after-session Prompt B",
+  "NoTradingOrMT5Changes": true,
+  "NoStartupOrScheduledTask": true,
+  "RebootNotScheduled": true
+}

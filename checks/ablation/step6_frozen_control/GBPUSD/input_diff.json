@@ -1,0 +1,311 @@
+{
+  "previous_stage": "step5_ema",
+  "changes": {
+    "InpMagic": {
+      "before": null,
+      "after": "26021202"
+    },
+    "InpSignalTF": {
+      "before": null,
+      "after": "5"
+    },
+    "InpTouchEntry": {
+      "before": null,
+      "after": "false"
+    },
+    "InpRangeMinutes": {
+      "before": null,
+      "after": "30"
+    },
+    "InpMaxTrades": {
+      "before": null,
+      "after": "1"
+    },
+    "InpBufferMode": {
+      "before": null,
+      "after": "0"
+    },
+    "InpBufferPoints": {
+      "before": null,
+      "after": "10"
+    },
+    "InpATRPeriod": {
+      "before": null,
+      "after": "14"
+    },
+    "InpBufferATR": {
+      "before": null,
+      "after": "0.10"
+    },
+    "InpBrokerUTCMinutes": {
+      "before": null,
+      "after": "120"
+    },
+    "InpBrokerDST": {
+      "before": null,
+      "after": "1"
+    },
+    "InpSessionA": {
+      "before": null,
+      "after": "true"
+    },
+    "InpZoneA": {
+      "before": null,
+      "after": "0"
+    },
+    "InpStartA": {
+      "before": null,
+      "after": "08:00"
+    },
+    "InpEndA": {
+      "before": null,
+      "after": "17:00"
+    },
+    "InpCutoffA": {
+      "before": null,
+      "after": "12:00"
+    },
+    "InpSessionB": {
+      "before": null,
+      "after": "false"
+    },
+    "InpZoneB": {
+      "before": null,
+      "after": "3"
+    },
+    "InpStartB": {
+      "before": null,
+      "after": "09:30"
+    },
+    "InpEndB": {
+      "before": null,
+      "after": "16:00"
+    },
+    "InpCutoffB": {
+      "before": null,
+      "after": "12:00"
+    },
+    "InpStopMode": {
+      "before": null,
+      "after": "0"
+    },
+    "InpStopATR": {
+      "before": null,
+      "after": "1.5"
+    },
+    "InpTargetMode": {
+      "before": null,
+      "after": "0"
+    },
+    "InpTargetR": {
+      "before": null,
+      "after": "2.0"
+    },
+    "InpTargetRange": {
+      "before": null,
+      "after": "2.0"
+    },
+    "InpBreakEven": {
+      "before": null,
+      "after": "true"
+    },
+    "InpBreakEvenR": {
+      "before": null,
+      "after": "1.0"
+    },
+    "InpPartial": {
+      "before": null,
+      "after": "false"
+    },
+    "InpPartialR": {
+      "before": null,
+      "after": "1.0"
+    },
+    "InpPartialPercent": {
+      "before": null,
+      "after": "50.0"
+    },
+    "InpTrailing": {
+      "before": null,
+      "after": "0"
+    },
+    "InpTrailATR": {
+      "before": null,
+      "after": "1.0"
+    },
+    "InpTrailRange": {
+      "before": null,
+      "after": "0.5"
+    },
+    "InpHardExit": {
+      "before": null,
+      "after": "true"
+    },
+    "InpExitTime": {
+      "before": null,
+      "after": ""
+    },
+    "InpSizing": {
+      "before": null,
+      "after": "0"
+    },
+    "InpRiskPercent": {
+      "before": null,
+      "after": "0.5"
+    },
+    "InpFixedLots": {
+      "before": null,
+      "after": "0.01"
+    },
+    "InpMaxDailyLoss": {
+      "before": null,
+      "after": "2.0"
+    },
+    "InpMaxConsecutiveLosses": {
+      "before": null,
+      "after": "3"
+    },
+    "InpDeviationPoints": {
+      "before": null,
+      "after": "20"
+    },
+    "InpRetries": {
+      "before": null,
+      "after": "2"
+    },
+    "InpRetryDelayMs": {
+      "before": null,
+      "after": "200"
+    },
+    "InpEMAFilter": {
+      "before": null,
+      "after": "true"
+    },
+    "InpTrendTF": {
+      "before": null,
+      "after": "16385"
+    },
+    "InpEMAPeriod": {
+      "before": null,
+      "after": "200"
+    },
+    "InpVWAPFilter": {
+      "before": null,
+      "after": "false"
+    },
+    "InpRangeFilter": {
+      "before": null,
+      "after": "false"
+    },
+    "InpRangeMinATR": {
+      "before": null,
+      "after": "0.05"
+    },
+    "InpRangeMaxATR": {
+      "before": null,
+      "after": "0.80"
+    },
+    "InpVolatilityFilter": {
+      "before": null,
+      "after": "false"
+    },
+    "InpVolatilityDays": {
+      "before": null,
+      "after": "60"
+    },
+    "InpVolatilityLow": {
+      "before": null,
+      "after": "10"
+    },
+    "InpVolatilityHigh": {
+      "before": null,
+      "after": "90"
+    },
+    "InpSpreadFilter": {
+      "before": null,
+      "after": "true"
+    },
+    "InpMaxSpreadPoints": {
+      "before": null,
+      "after": "40"
+    },
+    "InpNewsFilter": {
+      "before": null,
+      "after": "false"
+    },
+    "InpNewsBeforeMinutes": {
+      "before": null,
+      "after": "30"
+    },
+    "InpNewsAfterMinutes": {
+      "before": null,
+      "after": "30"
+    },
+    "InpNewsCurrencies": {
+      "before": null,
+      "after": ""
+    },
+    "InpManualBlackouts": {
+      "before": null,
+      "after": ""
+    },
+    "InpWeekdayFilter": {
+      "before": null,
+      "after": "true"
+    },
+    "InpMonday": {
+      "before": null,
+      "after": "true"
+    },
+    "InpTuesday": {
+      "before": null,
+      "after": "true"
+    },
+    "InpWednesday": {
+      "before": null,
+      "after": "true"
+    },
+    "InpThursday": {
+      "before": null,
+      "after": "true"
+    },
+    "InpFriday": {
+      "before": null,
+      "after": "true"
+    },
+    "InpSaturday": {
+      "before": null,
+      "after": "false"
+    },
+    "InpSunday": {
+      "before": null,
+      "after": "false"
+    },
+    "InpGapFilter": {
+      "before": null,
+      "after": "false"
+    },
+    "InpGapMaxATR": {
+      "before": null,
+      "after": "0.50"
+    },
+    "InpVerbosity": {
+      "before": null,
+      "after": "2"
+    },
+    "InpPanel": {
+      "before": null,
+      "after": "true"
+    },
+    "InpPush": {
+      "before": null,
+      "after": "false"
+    },
+    "InpAlerts": {
+      "before": null,
+      "after": "false"
+    }
+  },
+  "input_count": 76,
+  "preset_sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256"
+}

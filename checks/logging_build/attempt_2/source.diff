@@ -1,0 +1,156 @@
+--- reference/ORB_EA.mq5
++++ logging/ORB_EA.mq5
+@@ -581,6 +581,76 @@
+    return false;
+ }
+ 
++// Diagnostic-only memory: no trading state or terminal global variables.
++struct ORB_DiagnosticRate { string key; datetime bar; };
++ORB_DiagnosticRate g_diagnostics[];
++void Diagnostic(const string code,const string cause,const string values,
++                const ulong position=0,const bool always=false)
++{
++   if(!always && InpVerbosity<1) return;
++   datetime now=TimeCurrent(),bar=(datetime)((long)now/300*300);
++   if(!always)
++   {
++      string key=code+"|"+cause+"|"+(string)position;
++      int index=-1;
++      for(int i=0;i<ArraySize(g_diagnostics);i++)
++         if(g_diagnostics[i].key==key) { index=i; break; }
++      if(index>=0 && (position>0 || g_diagnostics[index].bar==bar)) return;
++      if(index<0)
++      {
++         index=ArraySize(g_diagnostics);
++         if(ArrayResize(g_diagnostics,index+1)!=index+1) return;
++         g_diagnostics[index].key=key;
++      }
++      g_diagnostics[index].bar=bar;
++   }
++   Log(always ? 0 : 1,"DIAG "+code+" cause="+cause+" broker_time="+
++       TimeToString(now,TIME_DATE|TIME_SECONDS)+" "+values);
++}
++
++void DiagnosticEntry(const string stage,const datetime now,const datetime deadline=0)
++{
++   string context="stage="+stage+" halt="+(string)g_halt+" halt_cause="+(string)g_halt_cause+
++                  " history_ok="+(string)g_history_ok;
++   if(g_halt) Diagnostic("L2","halt",context);
++   if(!g_history_ok) Diagnostic("L2","history_unavailable",context);
++   if(g_halt || !g_history_ok) return;
++   // Restore native selection after collecting exposure details for the log.
++   ulong selected_position=(ulong)PositionGetInteger(POSITION_TICKET);
++   ulong selected_order=(ulong)OrderGetInteger(ORDER_TICKET);
++   string cause="",details="";
++   for(int i=0;i<PositionsTotal();i++)
++   {
++      ulong ticket=PositionGetTicket(i);
++      if(ticket>0 && PositionGetString(POSITION_SYMBOL)==_Symbol)
++      {
++         ulong magic=(ulong)PositionGetInteger(POSITION_MAGIC);
++         cause=(magic==InpMagic ? "own_magic_position" : "other_magic_position");
++         details=StringFormat("symbol_busy=true ticket=%I64u position=%I64u exposure_magic=%I64u lots=%.8f",
++                 ticket,(ulong)PositionGetInteger(POSITION_IDENTIFIER),magic,PositionGetDouble(POSITION_VOLUME));
++         break;
++      }
++   }
++   if(cause=="") for(int i=0;i<OrdersTotal();i++)
++   {
++      ulong ticket=OrderGetTicket(i);
++      if(ticket>0 && OrderGetString(ORDER_SYMBOL)==_Symbol)
++      {
++         cause="pending_order";
++         details=StringFormat("symbol_busy=true order=%I64u order_magic=%I64u order_type=%d lots=%.8f",
++                 ticket,(ulong)OrderGetInteger(ORDER_MAGIC),(int)OrderGetInteger(ORDER_TYPE),OrderGetDouble(ORDER_VOLUME_CURRENT));
++         break;
++      }
++   }
++   if(selected_position>0 && !PositionSelectByTicket(selected_position))
++   { Diagnostic("L2","position_restore_failed",StringFormat("stage=%s ticket=%I64u last_error=%d",stage,selected_position,GetLastError())); return; }
++   if(selected_order>0 && !OrderSelect(selected_order))
++   { Diagnostic("L2","order_restore_failed",StringFormat("stage=%s order=%I64u last_error=%d",stage,selected_order,GetLastError())); return; }
++   if(cause!="") Diagnostic("L2",cause,context+" "+details);
++   if(deadline>0 && now>=deadline)
++      Diagnostic("L2","deadline",context+" deadline="+TimeToString(deadline,TIME_DATE|TIME_SECONDS));
++}
++
+ bool CalculateOrder(const Session &s,const int direction,double &entry,double &sl,double &tp,double &lots)
+ {
+    MqlTick tick; if(!SymbolInfoTick(_Symbol,tick) || tick.ask<=0 || tick.bid<=0) return Filter(false,"invalid quotes");
+@@ -641,14 +711,16 @@
+ 
+ void OpenTrade(Session &s,const int direction,const datetime now)
+ {
+-   if(g_halt || !g_history_ok || SymbolBusy() || now>=EntryDeadline(s)) return;
++   if(g_halt || !g_history_ok || SymbolBusy() || now>=EntryDeadline(s))
++   { DiagnosticEntry("open",now,EntryDeadline(s)); return; }
+    if(!MQLInfoInteger(MQL_TRADE_ALLOWED) || !TerminalInfoInteger(TERMINAL_TRADE_ALLOWED) ||
+       !AccountInfoInteger(ACCOUNT_TRADE_ALLOWED) || !AccountInfoInteger(ACCOUNT_TRADE_EXPERT))
+    { Log(1,"Trading permission unavailable"); return; }
+    for(int attempt=0;attempt<=InpRetries && !IsStopped();attempt++)
+    {
+       // Re-read market, sizing and margin after each confirmed transient rejection.
+-      if(SymbolBusy() || TimeCurrent()>=EntryDeadline(s) || g_halt) return;
++      if(SymbolBusy() || TimeCurrent()>=EntryDeadline(s) || g_halt)
++      { DiagnosticEntry("retry",TimeCurrent(),EntryDeadline(s)); return; }
+       double entry=0,sl=0,tp=0,lots=0;
+       if(!CalculateOrder(s,direction,entry,sl,tp,lots)) return;
+       // Crash-safe reservation before the request can reach the server.
+@@ -691,14 +763,16 @@
+ {
+    if(g_halt || !g_history_ok) return;
+    bool busy=SymbolBusy();
+-   if(busy && !touch) return;
++   if(busy && !touch) { DiagnosticEntry("evaluate",now); return; }
+    double buffer=(InpBufferMode==BUFFER_POINTS ? InpBufferPoints*_Point : g_atr*InpBufferATR);
+    if(InpBufferMode==BUFFER_ATR && g_atr<=0) return;
+    MqlRates bars[]; ArraySetAsSeries(bars,true);
+-   if(!touch && CopyRates(_Symbol,InpSignalTF,0,3,bars)!=3) return;
++   if(!touch && CopyRates(_Symbol,InpSignalTF,0,3,bars)!=3)
++   { Diagnostic("L1","confirmation_bars_unavailable",StringFormat("timeframe=%d requested=3 array_size=%d last_error=%d",(int)InpSignalTF,ArraySize(bars),GetLastError())); return; }
+    MqlTick tick; if(touch && !SymbolInfoTick(_Symbol,tick)) return;
+    datetime current_bar=iTime(_Symbol,InpSignalTF,0);
+-   if(current_bar<=0) return;
++   if(current_bar<=0)
++   { Diagnostic("L1","current_bar_unavailable",StringFormat("timeframe=%d current_bar=%I64d last_error=%d",(int)InpSignalTF,(long)current_bar,GetLastError())); return; }
+    for(int i=0;i<4;i++)
+    {
+       if(!g_sessions[i].valid || !g_sessions[i].ready || now<g_sessions[i].w.range_end ||
+@@ -856,7 +930,10 @@
+       double old=PositionGetDouble(POSITION_SL),tp=PositionGetDouble(POSITION_TP);
+       candidate=(direction>0 ? PriceFloor(candidate) : PriceCeil(candidate));
+       if(direction*(candidate-old)<SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE)*0.9) return;
+-      MqlTick tick; if(!SymbolInfoTick(_Symbol,tick) || !StopsValid(direction,candidate,tp,tick)) return;
++      MqlTick tick; if(!SymbolInfoTick(_Symbol,tick) || !StopsValid(direction,candidate,tp,tick))
++      { Diagnostic("L3","missing quote or invalid stop",StringFormat("position=%I64u ticket=%I64u tick_bid=%s tick_ask=%s tick_time=%s candidate_SL=%s TP=%s current_SL=%s stops_level_points=%I64d",
++          (ulong)PositionGetInteger(POSITION_IDENTIFIER),ticket,DoubleToString(tick.bid,_Digits),DoubleToString(tick.ask,_Digits),TimeToString(tick.time,TIME_DATE|TIME_SECONDS),
++          DoubleToString(candidate,_Digits),DoubleToString(tp,_Digits),DoubleToString(old,_Digits),SymbolInfoInteger(_Symbol,SYMBOL_TRADE_STOPS_LEVEL)),(ulong)PositionGetInteger(POSITION_IDENTIFIER)); return; }
+       ulong id=(ulong)PositionGetInteger(POSITION_IDENTIFIER);
+       if(attempt==0 && (datetime)Saved(PositionKey(id,"S"))==TimeCurrent()) return;
+       Save(PositionKey(id,"S"),(double)TimeCurrent());
+@@ -1027,7 +1104,8 @@
+    if(!ValidateInputs()) { Log(0,"Invalid inputs; see README constraints"); return INIT_PARAMETERS_INCORRECT; }
+    if(SymbolInfoDouble(_Symbol,SYMBOL_POINT)<=0 || SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE)<=0 ||
+       SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP)<=0 || SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN)<=0)
+-      return INIT_FAILED;
++   { Diagnostic("L4","invalid_symbol_increments",StringFormat("point=%.12f tick_size=%.12f volume_step=%.8f volume_min=%.8f",
++       SymbolInfoDouble(_Symbol,SYMBOL_POINT),SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE),SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP),SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN)),0,true); return INIT_FAILED; }
+    // Bound the namespace under MT5's 63-character global-variable name limit.
+    string identity=AccountInfoString(ACCOUNT_SERVER)+"|"+_Symbol+"|"+
+                    (string)AccountInfoInteger(ACCOUNT_LOGIN)+"|"+(string)InpMagic;
+@@ -1039,11 +1117,13 @@
+    if(MQLInfoInteger(MQL_TESTER)) { g_prefix="T"+g_prefix; GlobalVariablesDeleteAll(g_prefix); }
+    g_trade.SetExpertMagicNumber(InpMagic); g_trade.SetDeviationInPoints(InpDeviationPoints);
+    g_trade.SetAsyncMode(false); g_trade.SetMarginMode(); g_trade.LogLevel(LOG_LEVEL_ERRORS);
+-   if(!g_trade.SetTypeFillingBySymbol(_Symbol)) return INIT_FAILED;
++   if(!g_trade.SetTypeFillingBySymbol(_Symbol))
++   { Diagnostic("L4","filling_type_unavailable",StringFormat("filling_mode=%I64d last_error=%d",SymbolInfoInteger(_Symbol,SYMBOL_FILLING_MODE),GetLastError()),0,true); return INIT_FAILED; }
+    g_atr_handle=iATR(_Symbol,InpSignalTF,InpATRPeriod);
+    g_daily_handle=iATR(_Symbol,PERIOD_D1,InpATRPeriod);
+    if(InpEMAFilter) g_ema_handle=iMA(_Symbol,InpTrendTF,InpEMAPeriod,0,MODE_EMA,PRICE_CLOSE);
+-   if(g_atr_handle==INVALID_HANDLE || g_daily_handle==INVALID_HANDLE || (InpEMAFilter && g_ema_handle==INVALID_HANDLE)) return INIT_FAILED;
++   if(g_atr_handle==INVALID_HANDLE || g_daily_handle==INVALID_HANDLE || (InpEMAFilter && g_ema_handle==INVALID_HANDLE))
++   { Diagnostic("L4","invalid_indicator_handle",StringFormat("ATR_handle=%d daily_ATR_handle=%d EMA_handle=%d EMA_enabled=%s last_error=%d",g_atr_handle,g_daily_handle,g_ema_handle,(string)InpEMAFilter,GetLastError()),0,true); return INIT_FAILED; }
+    datetime now=TimeCurrent();
+    MqlDateTime date; TimeToStruct(now,date);
+    if(date.year<2007) { Log(0,"Only dates from 2007 onward are supported by DST rules"); return INIT_FAILED; }

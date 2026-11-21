@@ -1,0 +1,43 @@
+{
+  "captured_utc": "2026-11-11T08:07:21.457659+00:00",
+  "conversion_quote": {
+    "time": 1794391641,
+    "bid": 158.88,
+    "ask": 158.891,
+    "last": 0.0,
+    "volume": 0,
+    "time_msc": 1794391641609,
+    "flags": 100,
+    "volume_real": 0.0
+  },
+  "warning": "Native calculations use current conversion quotes, not the historical entry quote.",
+  "calculations": [
+    {
+      "label": "logged_final_volume_planned_quote",
+      "volume": 0.84,
+      "entry": 158.895,
+      "SL": 158.803,
+      "native_profit_now": -48.66,
+      "native_loss_now": 48.66,
+      "ratio_to_logged_budget": 0.9972844187118922
+    },
+    {
+      "label": "actual_volume_actual_fill",
+      "volume": 0.84,
+      "entry": 158.893,
+      "SL": 158.803,
+      "native_profit_now": -47.61,
+      "native_loss_now": 47.61,
+      "ratio_to_logged_budget": 0.9757647179382077
+    },
+    {
+      "label": "hypothetical_0_08_lot_at_actual_fill",
+      "volume": 0.08,
+      "entry": 158.893,
+      "SL": 158.803,
+      "native_profit_now": -4.53,
+      "native_loss_now": 4.53,
+      "ratio_to_logged_budget": 0.0928421376236102
+    }
+  ]
+}

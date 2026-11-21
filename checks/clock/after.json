@@ -1,0 +1,84 @@
+{
+  "captured_UTC": "2026-10-21T23:43:16.617885+00:00",
+  "client_date": "2026-10-22",
+  "client_timezone": "Africa/Lagos",
+  "production_files_verified_unchanged": [
+    "ORB_EA.mq5",
+    "ORB_EA.ex5",
+    "ORB_Common.mqh",
+    "ORB_Sizing.mqh",
+    "ORB_Range_Check.mq5",
+    "ORB_Range_Check.ex5"
+  ],
+  "files": {
+    "ORB_EA.mq5": {
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.mq5",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "bytes": 54666,
+      "mtime_UTC": "2026-10-21T23:07:12.407043+00:00",
+      "sha256": "342dc6dafa414959d69ac0a3bb38e9de14d204254771cda738307ce2afe1a90b",
+      "installed_identical": true
+    },
+    "ORB_EA.ex5": {
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.ex5",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "bytes": 132550,
+      "mtime_UTC": "2026-10-21T23:07:59.200201+00:00",
+      "sha256": "38880671ec039ecaa1827e93dd77fba39b62fe287b1e0c2d2020f25d6fa9d6b2",
+      "installed_identical": true
+    },
+    "ORB_Common.mqh": {
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Common.mqh",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "bytes": 6212,
+      "mtime_UTC": "2026-10-21T11:52:24.644959+00:00",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "installed_identical": true
+    },
+    "ORB_Sizing.mqh": {
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Sizing.mqh",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+      "bytes": 2233,
+      "mtime_UTC": "2026-10-21T23:07:12.404877+00:00",
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "installed_identical": true
+    },
+    "ORB_Range_Check.mq5": {
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.mq5",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.mq5",
+      "bytes": 2802,
+      "mtime_UTC": "2026-10-21T12:22:05.400958+00:00",
+      "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "installed_identical": true
+    },
+    "ORB_Range_Check.ex5": {
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.ex5",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.ex5",
+      "bytes": 17756,
+      "mtime_UTC": "2026-10-21T18:02:55.430501+00:00",
+      "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "installed_identical": true
+    }
+  },
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "balance": 994.04,
+    "equity": 994.04,
+    "positions": 0,
+    "orders": 0
+  },
+  "terminal_build": [
+    500,
+    6230,
+    "25 Sep 2026"
+  ],
+  "maxbars_before": 500000,
+  "maxbars_after": 500000,
+  "terminal_restarted": false,
+  "strategy_defaults_changed": false,
+  "production_code_changed": false,
+  "prompt_3_started": false,
+  "forward_started": false,
+  "tester_idle_with_production_EA_restored": true
+}

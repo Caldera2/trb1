@@ -1,0 +1,8 @@
+{
+  "symbol": "EURUSD",
+  "magic": 26021201,
+  "inputs": 76,
+  "sha256": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8",
+  "validated_set_sha256": "0120edb8aebff7a4ed6b96b1d431d110cc1317b0f598ee72e1ab50e66d775e52",
+  "only_difference": "InpMagic"
+}

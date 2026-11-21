@@ -1,0 +1,54 @@
+LE	0	00:36:36.583	Tester	"ORB_Clock_Range_Check.ex5" X64
+JP	0	00:36:36.601	Tester	USDJPY: history data begins from 2016.12.23 00:00
+RI	0	00:36:36.601	Tester	USDJPY: history data begins from 2016.12.23 00:00
+PM	0	00:36:36.601	Core 1	connecting to 127.0.0.1:3000
+FI	0	00:36:36.609	Core 1	connected
+JS	0	00:36:36.615	Core 1	authorized (agent build 6230)
+OJ	0	00:36:36.624	Tester	USDJPY,M5 (Headway-Demo): testing of Experts\ORB_Clock_Range_Check.ex5 from 2025.03.07 00:00 to 2025.03.08 00:00
+GH	0	00:36:36.632	Core 1	common synchronization completed
+HQ	0	00:36:36.692	Core 1	USDJPY: history for 2024 year synchronized
+JE	0	00:36:36.692	Core 1	USDJPY: history synchronization completed [2123 Kb]
+MO	0	00:36:36.693	Core 1	USDJPY: 2.07 Mb of history processed in 0:00:00.062
+KG	0	00:36:36.741	Tester	quality of analyzed history is 100%
+FO	0	00:36:36.799	Core 1	test Experts\ORB_Clock_Range_Check.ex5 on EURUSD,M5 thread finished
+GS	0	00:36:36.799	Core 1	prepare for shutdown
+MO	0	00:36:36.799	Core 1	shutdown finished
+NG	0	00:36:36.799	Core 1	login (build 6230)
+KN	0	00:36:36.799	Core 1	account info found with currency USD
+IE	0	00:36:36.799	Core 1	1478 bytes of tester parameters loaded
+DR	0	00:36:36.799	Core 1	3780 bytes of input parameters loaded
+MD	0	00:36:36.799	Core 1	initial deposit 993.00 USD, leverage 1:1000
+JL	0	00:36:36.799	Core 1	successfully initialized
+JH	0	00:36:36.799	Core 1	835 bytes of total initialization data received
+KP	0	00:36:36.799	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+RE	0	00:36:36.799	Core 1	USDJPY: symbol to be synchronized
+IQ	0	00:36:36.799	Core 1	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+IF	0	00:36:36.799	Core 1	USDJPY: load 2.07 Mb of history data to synchronize in 0:00:00.066
+FE	0	00:36:36.799	Core 1	USDJPY: history synchronized from 2024.01.02 to 2026.10.21
+PN	0	00:36:36.799	Core 1	USDJPY,M5: history cache allocated for 88164 bars and contains 87958 bars from 2024.01.02 00:05 to 2025.03.06 23:55
+NM	0	00:36:36.799	Core 1	USDJPY,M5: history begins from 2024.01.02 00:05
+NS	0	00:36:36.799	Core 1	USDJPY,M5 (Headway-Demo): 1 minutes OHLC ticks generating
+CI	0	00:36:36.799	Core 1	USDJPY,M5: testing of Experts\ORB_Clock_Range_Check.ex5 from 2025.03.07 00:00 to 2025.03.08 00:00 started with inputs:
+FJ	0	00:36:36.799	Core 1	  InpSymbol=USDJPY
+LL	0	00:36:36.799	Core 1	  InpDate=1741305600
+EE	0	00:36:36.799	Core 1	  InpZone=0
+MG	0	00:36:36.799	Core 1	  InpStart=08:00
+RO	0	00:36:36.799	Core 1	  InpRangeMinutes=30
+FE	0	00:36:36.799	Core 1	  InpBrokerUTCMinutes=120
+HG	0	00:36:36.799	Core 1	  InpBrokerDST=1
+QR	0	00:36:36.799	Core 1	2025.03.07 00:00:00   CLOCK_WRAPPER_BEGIN TERMINAL_MAXBARS=10000000 date=20250307 symbol=USDJPY
+EP	0	00:36:36.799	Core 1	USDJPY,M1: history cache allocated for 438360 bars and contains 437331 bars from 2024.01.02 00:05 to 2025.03.06 23:59
+LO	0	00:36:36.799	Core 1	USDJPY,M1: 541 bars from 2025.03.07 00:00 to 2025.03.07 09:00 added
+FS	0	00:36:36.799	Core 1	USDJPY,M1: history begins from 2024.01.02 00:05
+OH	0	00:36:36.799	Core 1	2025.03.07 09:00:00   ORB USDJPY local date=20250307 zone=ORB_SERVER broker-standard=120 DST=ORB_DST_EU server [2025.03.07 08:00, 2025.03.07 08:30) bars=30
+PN	0	00:36:36.799	Core 1	2025.03.07 09:00:00   HIGH=147.646 LOW=147.420 SIZE=0.226 POINTS=226.0 | Complete M1 coverage
+GS	0	00:36:36.799	Core 1	2025.03.07 09:00:00   CLOCK_EXPORT ORB_CLOCK_USDJPY_20250307_M1.csv bars=30
+LE	0	00:36:36.799	Core 1	2025.03.07 09:00:00   CLOCK_EXPORT ORB_CLOCK_USDJPY_20250307_M5.csv bars=6
+NI	0	00:36:36.799	Core 1	2025.03.07 09:00:00   CLOCK_WRAPPER_DONE symbol=USDJPY date=20250307
+OS	3	00:36:36.799	Core 1	TesterStop() called on 37% of testing interval
+RK	0	00:36:36.799	Core 1	final balance 993.00 USD
+NN	0	00:36:36.799	Core 1	USDJPY,M5: 2139 ticks, 109 bars generated. Environment synchronized in 0:00:00.085. Test passed in 0:00:00.099.
+NL	0	00:36:36.799	Core 1	USDJPY,M5: total time from login to stop testing 0:00:00.184 (including 0:00:00.085 for history data synchronization)
+PK	0	00:36:36.799	Core 1	61 Mb memory used including 30 Mb of history data, 64 Mb of tick data
+OS	0	00:36:36.799	Core 1	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261022.log" written
+GH	0	00:36:36.805	Core 1	connection closed

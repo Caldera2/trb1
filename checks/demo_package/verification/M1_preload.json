@@ -1,0 +1,33 @@
+{
+  "captured_UTC": "2026-10-22T13:54:14.772487+00:00",
+  "method": "copy_rates_from_pos M1; no chart attachment or trade calls",
+  "symbols": {
+    "EURUSD": {
+      "M1_bars_returned": 7200,
+      "error": [
+        1,
+        "Success"
+      ],
+      "first_epoch": 1792080540,
+      "last_epoch": 1792688040
+    },
+    "GBPUSD": {
+      "M1_bars_returned": 7200,
+      "error": [
+        1,
+        "Success"
+      ],
+      "first_epoch": 1792079280,
+      "last_epoch": 1792688040
+    },
+    "USDJPY": {
+      "M1_bars_returned": 7200,
+      "error": [
+        1,
+        "Success"
+      ],
+      "first_epoch": 1792065240,
+      "last_epoch": 1792688040
+    }
+  }
+}

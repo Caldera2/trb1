@@ -1,0 +1,141 @@
+{
+  "completed_utc": "2026-11-12T21:44:38.851679+00:00",
+  "local_time": "2026-11-12T22:44:38.848654+01:00",
+  "terminal_pid": 26592,
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "balance": 1108.9,
+    "equity": 1108.9,
+    "connected": true,
+    "global_algo_trading": true,
+    "positions": [],
+    "pending_orders": []
+  },
+  "installed_orb_ea_files": [
+    {
+      "name": "ORB_EA.ex5",
+      "bytes": 140802,
+      "sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27"
+    },
+    {
+      "name": "ORB_EA.mq5",
+      "bytes": 59769,
+      "sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837"
+    }
+  ],
+  "archived_prior_files": [
+    {
+      "name": "ORB_EA.ex5",
+      "bytes": 147228,
+      "sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+      "archive_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\archive\\v103_v104_20261113\\ORB_EA.ex5"
+    },
+    {
+      "name": "ORB_EA.mq5",
+      "bytes": 63159,
+      "sha256": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6",
+      "archive_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\archive\\v103_v104_20261113\\ORB_EA.mq5"
+    },
+    {
+      "name": "ORB_EA_Margin.ex5",
+      "bytes": 150674,
+      "sha256": "1853beb69c66949c82b734bf3de85beaabbb224b6f4857cbfbf32f574d2e742e",
+      "archive_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\archive\\v103_v104_20261113\\ORB_EA_Margin.ex5"
+    },
+    {
+      "name": "ORB_EA_Margin.mq5",
+      "bytes": 66734,
+      "sha256": "f2c85e70e8bcfae1c113f5de5aa23d76103d3386d4baa160c0030b46d74ce1a0",
+      "archive_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\archive\\v103_v104_20261113\\ORB_EA_Margin.mq5"
+    }
+  ],
+  "charts": {
+    "EURUSD": {
+      "chart": "EURUSD,M5",
+      "magic": "26021201",
+      "input_count": 76,
+      "preset_match": true,
+      "ema_filter": "true",
+      "risk_percent": "0.5",
+      "daily_limit": "2.0",
+      "entry_cap": "1",
+      "streak_halt": "3",
+      "signal_tf": "5",
+      "start_server": "08:00",
+      "broker_offset": "120",
+      "broker_dst": "1",
+      "verbosity": "2",
+      "chart_algo_permission": true
+    },
+    "GBPUSD": {
+      "chart": "GBPUSD,M5",
+      "magic": "26021202",
+      "input_count": 76,
+      "preset_match": true,
+      "ema_filter": "true",
+      "risk_percent": "0.5",
+      "daily_limit": "2.0",
+      "entry_cap": "1",
+      "streak_halt": "3",
+      "signal_tf": "5",
+      "start_server": "08:00",
+      "broker_offset": "120",
+      "broker_dst": "1",
+      "verbosity": "2",
+      "chart_algo_permission": true
+    },
+    "USDJPY": {
+      "chart": "USDJPY,M5",
+      "magic": "26021203",
+      "input_count": 76,
+      "preset_match": true,
+      "ema_filter": "true",
+      "risk_percent": "0.5",
+      "daily_limit": "2.0",
+      "entry_cap": "1",
+      "streak_halt": "3",
+      "signal_tf": "5",
+      "start_server": "08:00",
+      "broker_offset": "120",
+      "broker_dst": "1",
+      "verbosity": "2",
+      "chart_algo_permission": true
+    }
+  },
+  "initialization_log_lines": [
+    "RD\t0\t22:32:51.593\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261112 equity baseline 1113.94",
+    "RO\t0\t22:32:51.701\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "IL\t0\t22:32:58.059\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261112 equity baseline 1113.94",
+    "HG\t0\t22:32:58.170\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "FD\t0\t22:33:04.101\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261112 equity baseline 1113.94",
+    "LO\t0\t22:33:04.210\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  ],
+  "initialization_failures": [],
+  "broker_day_equity_baseline": 1113.94,
+  "current_equity": 1108.9,
+  "baseline_difference": 5.04,
+  "equity_logger": {
+    "file": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\equity_log_2026-11.csv",
+    "last_row": "2026.11.12 21:43:51,2026.11.12 23:43:51,1108.90000000,1108.90000000,0.00000000,0,1116.26000000,0.65934460,5636781,Headway-Demo,USD,1,2026.11.12 23:43:52",
+    "age_seconds": 47.85
+  },
+  "profile_saved": {
+    "name": "ORB_Forward_Frozen_20261113_restored",
+    "directory": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\ORB_Forward_Frozen_20261113_restored",
+    "chart_file_count": 46,
+    "target_charts": {
+      "EURUSD": "chart28.chr",
+      "GBPUSD": "chart29.chr",
+      "USDJPY": "chart30.chr",
+      "logger": "chart31.chr"
+    },
+    "old_profile_preserved": true,
+    "ProfileLast_after_save": "ORB_Forward_Frozen_20261025"
+  },
+  "orders_sent": false,
+  "recompiled": false,
+  "includes_modified": false,
+  "prompts_2_and_3_status": "Not started; the staged prompt says Prompt 2 this weekend and Prompt 3 after the frozen forward test is running cleanly."
+}

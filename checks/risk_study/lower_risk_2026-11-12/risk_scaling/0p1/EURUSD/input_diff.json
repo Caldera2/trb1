@@ -1,0 +1,10 @@
+{
+  "input_count": 76,
+  "changes": {
+    "InpRiskPercent": {
+      "before": "0.5",
+      "after": "0.1"
+    }
+  },
+  "preset_sha256": "0c70a757cf47bbbfea042edff57ac07d428c889d5f6a663f1b8c435f0bff487a"
+}

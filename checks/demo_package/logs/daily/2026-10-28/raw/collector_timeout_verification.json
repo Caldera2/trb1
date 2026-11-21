@@ -1,0 +1,14 @@
+{
+  "actual_timeout_result": {
+    "error": "Windows readback timed out; evidence unavailable",
+    "timeout_seconds": 0.001
+  },
+  "normal_readback_result": {
+    "probe": "read_only"
+  },
+  "passed": true,
+  "test_commands": "Get-Date with 1ms timeout; JSON output of a constant",
+  "EA_or_PC_settings_changed": false,
+  "effect": "Windows readback timeout becomes missing evidence instead of terminating the recorder",
+  "collector_SHA256": "9ad6be6b74b6bf617027f7cb7ebf677ac1bc7d03fc7b4a53fad1c3f6b87ed369"
+}

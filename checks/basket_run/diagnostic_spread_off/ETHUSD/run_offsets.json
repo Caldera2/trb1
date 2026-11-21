@@ -1,0 +1,10 @@
+{
+  "agent": {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Tester\\D0E8209F77C8CF37AD8BF550E51FF075\\Agent-127.0.0.1-3000\\logs\\20261021.log",
+    "offset": 3327720
+  },
+  "tester": {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Tester\\logs\\20261021.log",
+    "offset": 2856092
+  }
+}

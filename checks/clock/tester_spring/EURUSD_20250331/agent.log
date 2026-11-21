@@ -1,0 +1,42 @@
+CS	0	00:36:28.888	127.0.0.1	login (build 6230)
+CS	0	00:36:28.899	Tester	account info found with currency USD
+CS	0	00:36:28.899	Network	1478 bytes of tester parameters loaded
+CS	0	00:36:28.899	Network	3780 bytes of input parameters loaded
+CS	0	00:36:28.906	Tester	7713 Mb available, 96 blocks set for ticks generating
+CS	0	00:36:28.906	Tester	initial deposit 993.00 USD, leverage 1:1000
+CS	0	00:36:28.906	Tester	successfully initialized
+CS	0	00:36:28.906	Network	834 bytes of total initialization data received
+CS	0	00:36:28.906	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	00:36:28.906	Symbols	EURUSD: symbol to be synchronized
+CS	0	00:36:28.907	Symbols	EURUSD: symbol synchronized already, 18 bytes received
+CS	0	00:36:28.908	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+CS	0	00:36:28.908	History	EURUSD: history synchronized from 2024.01.02 to 2026.10.21
+CS	0	00:36:28.945	History	EURUSD,M5: history cache allocated for 93194 bars and contains 92568 bars from 2024.01.02 00:05 to 2025.03.28 22:55
+CS	0	00:36:28.945	History	EURUSD,M5: history begins from 2024.01.02 00:05
+CS	0	00:36:28.945	Tester	EURUSD,M5 (Headway-Demo): 1 minutes OHLC ticks generating
+CS	0	00:36:28.946	Tester	EURUSD,M5: testing of Experts\ORB_Clock_Range_Check.ex5 from 2025.03.31 00:00 to 2025.04.01 00:00 started with inputs:
+CS	0	00:36:28.946	Tester	  InpSymbol=EURUSD
+CS	0	00:36:28.946	Tester	  InpDate=1743379200
+CS	0	00:36:28.946	Tester	  InpZone=0
+CS	0	00:36:28.946	Tester	  InpStart=08:00
+CS	0	00:36:28.946	Tester	  InpRangeMinutes=30
+CS	0	00:36:28.946	Tester	  InpBrokerUTCMinutes=120
+CS	0	00:36:28.946	Tester	  InpBrokerDST=1
+CS	0	00:36:28.946	ORB_Clock_Range_Check (EURUSD,M5)	2025.03.31 00:00:00   CLOCK_WRAPPER_BEGIN TERMINAL_MAXBARS=10000000 date=20250331 symbol=EURUSD
+CS	0	00:36:28.994	History	EURUSD,M1: history cache allocated for 463751 bars and contains 460621 bars from 2024.01.02 00:05 to 2025.03.28 22:58
+CS	0	00:36:28.994	History	EURUSD,M1: 539 bars from 2025.03.31 00:00 to 2025.03.31 09:00 added
+CS	0	00:36:28.994	History	EURUSD,M1: history begins from 2024.01.02 00:05
+CS	0	00:36:28.995	ORB_Clock_Range_Check (EURUSD,M5)	2025.03.31 09:00:00   ORB EURUSD local date=20250331 zone=ORB_SERVER broker-standard=120 DST=ORB_DST_EU server [2025.03.31 08:00, 2025.03.31 08:30) bars=30
+CS	0	00:36:28.995	ORB_Clock_Range_Check (EURUSD,M5)	2025.03.31 09:00:00   HIGH=1.08411 LOW=1.08315 SIZE=0.00096 POINTS=96.0 | Complete M1 coverage
+CS	0	00:36:28.997	ORB_Clock_Range_Check (EURUSD,M5)	2025.03.31 09:00:00   CLOCK_EXPORT ORB_CLOCK_EURUSD_20250331_M1.csv bars=30
+CS	0	00:36:28.997	ORB_Clock_Range_Check (EURUSD,M5)	2025.03.31 09:00:00   CLOCK_EXPORT ORB_CLOCK_EURUSD_20250331_M5.csv bars=6
+CS	0	00:36:28.997	ORB_Clock_Range_Check (EURUSD,M5)	2025.03.31 09:00:00   CLOCK_WRAPPER_DONE symbol=EURUSD date=20250331
+CS	3	00:36:28.997	Tester	TesterStop() called on 37% of testing interval
+CS	0	00:36:28.997	Tester	final balance 993.00 USD
+CS	0	00:36:29.002	Tester	EURUSD,M5: 2090 ticks, 109 bars generated. Environment synchronized in 0:00:00.019. Test passed in 0:00:00.095.
+CS	0	00:36:29.002	Tester	EURUSD,M5: total time from login to stop testing 0:00:00.114 (including 0:00:00.019 for history data synchronization)
+CS	0	00:36:29.002	Tester	63 Mb memory used including 32 Mb of history data, 64 Mb of tick data
+CS	0	00:36:29.002	Tester	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261022.log" written
+CS	0	00:36:29.002	Tester	test Experts\ORB_Clock_Range_Check.ex5 on EURUSD,M5 thread finished
+CS	0	00:36:29.010	127.0.0.1	prepare for shutdown
+CS	0	00:36:29.010	127.0.0.1	shutdown finished

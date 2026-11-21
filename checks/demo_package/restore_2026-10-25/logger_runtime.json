@@ -1,0 +1,13 @@
+{
+  "observed_UTC": "2026-10-25T01:50:30.595152+00:00",
+  "last_previous_sample_UTC": "2026.10.24 18:37:30",
+  "first_restored_sample_UTC": "2026.10.25 01:44:53",
+  "last_verified_sample_UTC": "2026.10.25 01:49:53",
+  "consecutive_restored_samples": 6,
+  "interval_seconds": 60,
+  "restored_peak_USD": 994.04,
+  "gap_seconds": 25643,
+  "gap_status": "INVESTIGATE / missing evidence retained",
+  "cause_of_prior_detachment": "Not established",
+  "weekend_quote_note": "Last quote is stale across clock rollback; connected=1 does not prove fresh forex quotes. Monday clock/range check remains pending."
+}

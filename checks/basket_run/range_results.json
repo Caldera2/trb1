@@ -1,0 +1,530 @@
+[
+  {
+    "symbol": "EURUSD",
+    "date": "2026-07-22",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.14095,
+      "low": 1.14069
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.14095,
+      "low": 1.14069
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.14095,
+    "printed_low": 1.14069
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2026-08-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.16775,
+      "low": 1.16731
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.16775,
+      "low": 1.16731
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.16775,
+    "printed_low": 1.16731
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2026-09-15",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.15375,
+      "low": 1.1534
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15375,
+      "low": 1.1534
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.15375,
+    "printed_low": 1.1534
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2026-10-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.12344,
+      "low": 1.12317
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.12344,
+      "low": 1.12317
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.12344,
+    "printed_low": 1.12317
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.1609,
+      "low": 1.16017
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.1609,
+      "low": 1.16017
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.1609,
+    "printed_low": 1.16017
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.15686,
+      "low": 1.15512
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15686,
+      "low": 1.15512
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.15686,
+    "printed_low": 1.15512
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "16:30",
+    "server_end": "17:00",
+    "M1": {
+      "bars": 30,
+      "high": 1.15737,
+      "low": 1.15531
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15737,
+      "low": 1.15531
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.15737,
+    "printed_low": 1.15531
+  },
+  {
+    "symbol": "EURUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "15:30",
+    "server_end": "16:00",
+    "M1": {
+      "bars": 30,
+      "high": 1.15871,
+      "low": 1.15698
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.15871,
+      "low": 1.15698
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.15871,
+    "printed_low": 1.15698
+  },
+  {
+    "symbol": "GBPUSD",
+    "date": "2026-07-22",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.3385099999999999,
+      "low": 1.33816
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.3385099999999999,
+      "low": 1.33816
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.33851,
+    "printed_low": 1.33816
+  },
+  {
+    "symbol": "GBPUSD",
+    "date": "2026-08-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.36112,
+      "low": 1.36049
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.36112,
+      "low": 1.36049
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.36112,
+    "printed_low": 1.36049
+  },
+  {
+    "symbol": "GBPUSD",
+    "date": "2026-09-15",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.34856,
+      "low": 1.34823
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.34856,
+      "low": 1.34823
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.34856,
+    "printed_low": 1.34823
+  },
+  {
+    "symbol": "GBPUSD",
+    "date": "2026-10-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.33357,
+      "low": 1.33321
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.33357,
+      "low": 1.33321
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.33357,
+    "printed_low": 1.33321
+  },
+  {
+    "symbol": "GBPUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.33596,
+      "low": 1.33523
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.33596,
+      "low": 1.33523
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.33596,
+    "printed_low": 1.33523
+  },
+  {
+    "symbol": "GBPUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1.33403,
+      "low": 1.33198
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.33403,
+      "low": 1.33198
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.33403,
+    "printed_low": 1.33198
+  },
+  {
+    "symbol": "GBPUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "16:30",
+    "server_end": "17:00",
+    "M1": {
+      "bars": 30,
+      "high": 1.3351600000000001,
+      "low": 1.33285
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.3351600000000001,
+      "low": 1.33285
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.33516,
+    "printed_low": 1.33285
+  },
+  {
+    "symbol": "GBPUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "15:30",
+    "server_end": "16:00",
+    "M1": {
+      "bars": 30,
+      "high": 1.33825,
+      "low": 1.3363399999999999
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1.33825,
+      "low": 1.3363399999999999
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 1.33825,
+    "printed_low": 1.33634
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2026-07-22",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 163.189,
+      "low": 163.16
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 163.189,
+      "low": 163.16
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 163.189,
+    "printed_low": 163.16
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2026-08-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 158.68,
+      "low": 158.533
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 158.68,
+      "low": 158.533
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 158.68,
+    "printed_low": 158.533
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2026-09-15",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 154.91,
+      "low": 154.671
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 154.91,
+      "low": 154.671
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 154.91,
+    "printed_low": 154.671
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2026-10-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 158.253,
+      "low": 158.154
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 158.253,
+      "low": 158.154
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 158.253,
+    "printed_low": 158.154
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2026-03-06",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 157.906,
+      "low": 157.774
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 157.906,
+      "low": 157.774
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 157.906,
+    "printed_low": 157.774
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2026-03-09",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 158.646,
+      "low": 158.365
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 158.646,
+      "low": 158.365
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 158.646,
+    "printed_low": 158.365
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2026-03-06",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "16:30",
+    "server_end": "17:00",
+    "M1": {
+      "bars": 30,
+      "high": 158.016,
+      "low": 157.642
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 158.016,
+      "low": 157.642
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 158.016,
+    "printed_low": 157.642
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2026-03-09",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "15:30",
+    "server_end": "16:00",
+    "M1": {
+      "bars": 30,
+      "high": 158.455,
+      "low": 158.194
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 158.455,
+      "low": 158.194
+    },
+    "diagnostic_status": "MATCH",
+    "printed_high": 158.455,
+    "printed_low": 158.194
+  }
+]

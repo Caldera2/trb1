@@ -1,0 +1,812 @@
+[
+  {
+    "Path": "analyze_part_a.py",
+    "Bytes": 16916,
+    "SHA256": "85eeb05bc851c2dd717466c03fbedc27d657cdb14976e8b439f7ea8bfe717423"
+  },
+  {
+    "Path": "CHECKS.json",
+    "Bytes": 467,
+    "SHA256": "7cdbe52756d0bc1e2b2f4cdceb602de24064f6e6759d2c6e50a4779c164c966d"
+  },
+  {
+    "Path": "daily_clock_relation.csv",
+    "Bytes": 9050,
+    "SHA256": "590485f8d85c485297d697415928998981feda59a55a4a06efa9080e62bb7873"
+  },
+  {
+    "Path": "input_manifest.json",
+    "Bytes": 960,
+    "SHA256": "681ebb68395dca9bffd5314e44fd6a1bbea37de6322a1584191399b0deeb0043"
+  },
+  {
+    "Path": "official_0830_releases.csv",
+    "Bytes": 4132,
+    "SHA256": "c7b0b6ba43ee34819f58333dc62f5d073314d7d00218b3a296eee187dfed70b5"
+  },
+  {
+    "Path": "official_releases.json",
+    "Bytes": 11397,
+    "SHA256": "6e010dc5493700a319b0a482934ca68d7057c55f49d481ccc3590ce17cc8abe5"
+  },
+  {
+    "Path": "parse_official_snapshots.py",
+    "Bytes": 5536,
+    "SHA256": "e2fb7af6772203c854d69b6f0b8e934f7801e88610ac650194ea4c51f8292f52"
+  },
+  {
+    "Path": "part_a_all_137_trades.csv",
+    "Bytes": 69027,
+    "SHA256": "2795f8af287a4feaa6747f7a2b19f00a9db851c8c3beaa5ce471572a39640936"
+  },
+  {
+    "Path": "PART_A_METHOD.md",
+    "Bytes": 3528,
+    "SHA256": "4fe9a45cb9696574402b49e0ac3e69d9fa29a69de1ca933322ff06b74e8fbff0"
+  },
+  {
+    "Path": "part_a_metrics.json",
+    "Bytes": 2484,
+    "SHA256": "be959db51e90835085dc7cc51e3735a8b391406bd1ca3c7c6a20f7002777a160"
+  },
+  {
+    "Path": "PART_A_REPORT.md",
+    "Bytes": 12532,
+    "SHA256": "300504649e2247fa39bda3b312d798981a958e039b88a013ebf16774e709df40"
+  },
+  {
+    "Path": "PART_A_RESULTS.json",
+    "Bytes": 2427,
+    "SHA256": "5484158fd7b814b30c17b5d7048ed7f5e28bd0f7b206d585826ce7118e29cc6b"
+  },
+  {
+    "Path": "part_a_summary.csv",
+    "Bytes": 517,
+    "SHA256": "f99abdd44fff1a48ef4055d2d16056c0ab22140c0d8a69b77b135316546da4a0"
+  },
+  {
+    "Path": "part_a_trades.json",
+    "Bytes": 282979,
+    "SHA256": "5434bbebcc602893251b4d231d6e7195597ca9998117a75f8f9b39741f04f254"
+  },
+  {
+    "Path": "positions_open_15_30.csv",
+    "Bytes": 7667,
+    "SHA256": "0a9e2cf0c092aee008ab1a9f06d93dd13b380dd09432d7c0041556e3b7319575"
+  },
+  {
+    "Path": "probe_research.py",
+    "Bytes": 3006,
+    "SHA256": "b2b7bdfac35b481b2ac41d6aaed6ec1ccf93cc6bca38db709035e3d740c7b5d6"
+  },
+  {
+    "Path": "research_cleanup.json",
+    "Bytes": 227,
+    "SHA256": "566b8e30149c3866e1a23dd540677821be534e54693b6708e25b41f4e1e6df4f"
+  },
+  {
+    "Path": "research_launch.json",
+    "Bytes": 366,
+    "SHA256": "b0fc34ecef712014fe6911576307e30e52a943072305f8d3be906c2a00506aa3"
+  },
+  {
+    "Path": "research_probe.json",
+    "Bytes": 1786,
+    "SHA256": "81385fda314b1fd79789ef307b257d2ff641304ca63d4d52ef18bc9efec122c9"
+  },
+  {
+    "Path": "research_readonly.ini",
+    "Bytes": 392,
+    "SHA256": "fbcec56dfe60ef562d5107c401536c41f0289ce916dad971ee43088eb0439416"
+  },
+  {
+    "Path": "symbol_specifications.json",
+    "Bytes": 638,
+    "SHA256": "fc520e3cce52b4c76709aa059aa51f52f244d1aea83008718120b6f217c5a5d7"
+  },
+  {
+    "Path": "ten_largest_adverse_5min.csv",
+    "Bytes": 5803,
+    "SHA256": "d21e915c2b680852d4cb66c2d101ef89de126ad38a680b0ec4911a44a3834812"
+  },
+  {
+    "Path": "write_part_a_report.py",
+    "Bytes": 17661,
+    "SHA256": "6cb9a9e6eb025f15a50737bd28fcfe43bda60e388b845131dc64ab0c1c846487"
+  },
+  {
+    "Path": "release_sources\\official_web_snapshot_1.txt",
+    "Bytes": 25136,
+    "SHA256": "921690eb8a07fff5078c46ff303d9131bb813cb1629af2d9336353bee0fcb384"
+  },
+  {
+    "Path": "release_sources\\official_web_snapshot_2.txt",
+    "Bytes": 22223,
+    "SHA256": "c838c92ac32179af9a8898cf2ba95f90db45495b0bc74f0b6bd03c9d00127aaa"
+  },
+  {
+    "Path": "ticks\\EURUSD_10.npz",
+    "Bytes": 41786,
+    "SHA256": "29631e2a330175495cefe78dfdeaa94976df68f68676b043bb70af2785cbcb2d"
+  },
+  {
+    "Path": "ticks\\EURUSD_12.npz",
+    "Bytes": 79943,
+    "SHA256": "5a81fa358ea3961474490a3c8eb17c1c318c43a0460d1dcde1a55df4c155348d"
+  },
+  {
+    "Path": "ticks\\EURUSD_14.npz",
+    "Bytes": 16625,
+    "SHA256": "4aa002e6de54d1d9274b8032c7cab36470ec8731b4218de4fe00df7a865d064a"
+  },
+  {
+    "Path": "ticks\\EURUSD_16.npz",
+    "Bytes": 126618,
+    "SHA256": "fa9c478dd5598e00371460e07d16ed1ae8a82f03cab21a718eda3d2c062dfd47"
+  },
+  {
+    "Path": "ticks\\EURUSD_18.npz",
+    "Bytes": 63929,
+    "SHA256": "ad2cb33fd32c0cce4ac529f3ac8c1dd7d1d64b9fb00e3edef04e7402da924961"
+  },
+  {
+    "Path": "ticks\\EURUSD_2.npz",
+    "Bytes": 60584,
+    "SHA256": "9c2c609a0468aeae20986b5ac35d05df4f7fb27aa886a039409487d6b1c7b706"
+  },
+  {
+    "Path": "ticks\\EURUSD_20.npz",
+    "Bytes": 14334,
+    "SHA256": "370200897571d2847d8db0c222dc2894ab7f0197c0f03f263a5573b3ae6a0394"
+  },
+  {
+    "Path": "ticks\\EURUSD_22.npz",
+    "Bytes": 63180,
+    "SHA256": "662c416c03d135b948d877cd18a6bf04be74834078e78bb5f05594ce04e8ac3d"
+  },
+  {
+    "Path": "ticks\\EURUSD_24.npz",
+    "Bytes": 53740,
+    "SHA256": "6aef76c14c93266ad59e1af8cc5d053f3f3e81e71801f94f3c4e5640a18eab45"
+  },
+  {
+    "Path": "ticks\\EURUSD_26.npz",
+    "Bytes": 5843,
+    "SHA256": "c61058365b347b36d81d4fe3e8d6efaee12be9bcfd1a1e397e37c5624945f85e"
+  },
+  {
+    "Path": "ticks\\EURUSD_28.npz",
+    "Bytes": 68531,
+    "SHA256": "e78958aa99d77cc26bff277edba34e4dd67bc5843cf8156264a1844cf803237b"
+  },
+  {
+    "Path": "ticks\\EURUSD_30.npz",
+    "Bytes": 111079,
+    "SHA256": "1ffbbdbd2cd486f2fcc72b05bc2ef8de939b5934cfe2f42fbb10675fdd4d6f5c"
+  },
+  {
+    "Path": "ticks\\EURUSD_32.npz",
+    "Bytes": 26424,
+    "SHA256": "3823cf8a4bf31fbf01efe322b1b2c031fedc716e75cf5c40cf3029554d700a2d"
+  },
+  {
+    "Path": "ticks\\EURUSD_34.npz",
+    "Bytes": 2272,
+    "SHA256": "36ae39b336d4402e6b7ca53088c63c24b31e7143be01cb25370cf871c98c4729"
+  },
+  {
+    "Path": "ticks\\EURUSD_36.npz",
+    "Bytes": 25697,
+    "SHA256": "ff069492f1d2591cade594d9ec798f709dea9f667da37257eea14c16d494296a"
+  },
+  {
+    "Path": "ticks\\EURUSD_38.npz",
+    "Bytes": 22378,
+    "SHA256": "70acc4dc6dfc71468225ba55114bea2acf7b91a65e161c88587213b8116a20a8"
+  },
+  {
+    "Path": "ticks\\EURUSD_4.npz",
+    "Bytes": 146114,
+    "SHA256": "be22a84428713cf73c1a6615d805ef1899050e33f681b12264083c2461a150c1"
+  },
+  {
+    "Path": "ticks\\EURUSD_40.npz",
+    "Bytes": 15087,
+    "SHA256": "51a8d567559c5a03d2cd827fd641401d6e79bd6a06968f020188fb77bf7d4165"
+  },
+  {
+    "Path": "ticks\\EURUSD_42.npz",
+    "Bytes": 289226,
+    "SHA256": "c16ffb19ab112e7ef2ddca28f2f06b34b528c3623d3e1340e67f6103b87da1b1"
+  },
+  {
+    "Path": "ticks\\EURUSD_44.npz",
+    "Bytes": 33764,
+    "SHA256": "16341d9c37f9068914f222efb9ca3c3698617c230293f5da248aaaa0a0752bb3"
+  },
+  {
+    "Path": "ticks\\EURUSD_46.npz",
+    "Bytes": 57575,
+    "SHA256": "897025c8ea41c0086645f77294145ab62d29a450def13bde7f4ef331f3c03c05"
+  },
+  {
+    "Path": "ticks\\EURUSD_48.npz",
+    "Bytes": 105266,
+    "SHA256": "ecf96da49f97dbd02d00df94df9f211726fb1094705a024d62b26c61c02adefb"
+  },
+  {
+    "Path": "ticks\\EURUSD_50.npz",
+    "Bytes": 22099,
+    "SHA256": "d07f095b765ab72353a9dd46fc89aacb84953abbbbdfab61f856eca7ca8409d5"
+  },
+  {
+    "Path": "ticks\\EURUSD_52.npz",
+    "Bytes": 157784,
+    "SHA256": "bc68da6ecd3a2be3bd11404dabf23f5eff69ce3893eb21aa3b2c4df28c5ac73f"
+  },
+  {
+    "Path": "ticks\\EURUSD_54.npz",
+    "Bytes": 74816,
+    "SHA256": "1ba09ba06c262b3c346e028a11124ac3aba0e509332177a15cb0ac584ea2f03c"
+  },
+  {
+    "Path": "ticks\\EURUSD_56.npz",
+    "Bytes": 20679,
+    "SHA256": "599e5fce12c0c7b1f8278eb90a9805fa222577fb0382a6117c8fe6e0536ea1c2"
+  },
+  {
+    "Path": "ticks\\EURUSD_58.npz",
+    "Bytes": 83900,
+    "SHA256": "d8a49ddfa3fe4358dc4f8753025c07c3428778e8ca05a6bfff28c9ee66d16faf"
+  },
+  {
+    "Path": "ticks\\EURUSD_6.npz",
+    "Bytes": 22482,
+    "SHA256": "c42f91af6741627c3e3cc7546e77057fe89c712ae4daafdb2c4a2c763b58b454"
+  },
+  {
+    "Path": "ticks\\EURUSD_60.npz",
+    "Bytes": 86016,
+    "SHA256": "a080abe00576a483a9bc186175d90cf881b48e408965810be0b550c8c528f1ee"
+  },
+  {
+    "Path": "ticks\\EURUSD_62.npz",
+    "Bytes": 25615,
+    "SHA256": "26be905ce1271e5a7fe1ddb19765f0282e4e5aeb9e7af325857ca215f5cfca67"
+  },
+  {
+    "Path": "ticks\\EURUSD_64.npz",
+    "Bytes": 20219,
+    "SHA256": "265a376d0eaa09b5e64196ed9efbc963f48719f9da27f77c72b5580a56d174a1"
+  },
+  {
+    "Path": "ticks\\EURUSD_66.npz",
+    "Bytes": 75659,
+    "SHA256": "6aad16182166123a1ddea732ad2b19f9dcf3a902ae768cf5319f43bd62021569"
+  },
+  {
+    "Path": "ticks\\EURUSD_68.npz",
+    "Bytes": 14268,
+    "SHA256": "21e7d21f4d0a49eefbc17cba93210ce08a490ee8cbffae5677b5acaa83f22517"
+  },
+  {
+    "Path": "ticks\\EURUSD_70.npz",
+    "Bytes": 42387,
+    "SHA256": "577e83272e390f067d6975557c4b84b8adc8a715ed5b31f57f9267e4b70da5f0"
+  },
+  {
+    "Path": "ticks\\EURUSD_72.npz",
+    "Bytes": 15289,
+    "SHA256": "3fb7356fd580362ff738038f37f068c4eb970039d10122803a9d32172f2f2f3e"
+  },
+  {
+    "Path": "ticks\\EURUSD_74.npz",
+    "Bytes": 12129,
+    "SHA256": "6c38b7b337c3c1595d12ec023d3848c3aea4a5b05b488764bc5b988db4bb8d21"
+  },
+  {
+    "Path": "ticks\\EURUSD_76.npz",
+    "Bytes": 6268,
+    "SHA256": "d9f2536901ccf14d0210d7a74076bd05c9bf27f59d95bbfaa72be811bfe04077"
+  },
+  {
+    "Path": "ticks\\EURUSD_78.npz",
+    "Bytes": 23230,
+    "SHA256": "550ce9a8bb1317425c6b2237f60d67cbbddbe733aa0c3c31774ff52bc3407eef"
+  },
+  {
+    "Path": "ticks\\EURUSD_8.npz",
+    "Bytes": 14228,
+    "SHA256": "8fc65784979644312776513669cd7a43bd6a9ad5f96bf50042b0e4c083a7d294"
+  },
+  {
+    "Path": "ticks\\EURUSD_80.npz",
+    "Bytes": 49668,
+    "SHA256": "f7944a47bc53f8246c7deb19a38b4f6accceaea74cb1d1ee3739b712ad954b41"
+  },
+  {
+    "Path": "ticks\\EURUSD_82.npz",
+    "Bytes": 54647,
+    "SHA256": "9101dbf8d704b2487a4c422b1c6c6421288866c0677d5ba98245ca0551429d68"
+  },
+  {
+    "Path": "ticks\\EURUSD_84.npz",
+    "Bytes": 10171,
+    "SHA256": "e4349ec270351dd2dc4fec0af93a4513c549a114815f7d3d43d1f6a4f032abb0"
+  },
+  {
+    "Path": "ticks\\EURUSD_86.npz",
+    "Bytes": 146996,
+    "SHA256": "6073b369b69ca40733f02f18d1fb80b0b8e888a8ccec088a1934c6468b92eacc"
+  },
+  {
+    "Path": "ticks\\EURUSD_88.npz",
+    "Bytes": 173556,
+    "SHA256": "2943fde5c2cadcfaf4ab839a4724dd1e27f6ed44ec0d635416c15147803767de"
+  },
+  {
+    "Path": "ticks\\EURUSD_90.npz",
+    "Bytes": 30540,
+    "SHA256": "271c1f13caa4b9136b27c2874c3c2167d3f0e3b7d98b4019f0f0c45e8e60c9a1"
+  },
+  {
+    "Path": "ticks\\EURUSD_92.npz",
+    "Bytes": 60739,
+    "SHA256": "d0c3c08109f59090be65c9472870d653c354138875400764573277c57821b7ac"
+  },
+  {
+    "Path": "ticks\\EURUSD_94.npz",
+    "Bytes": 114591,
+    "SHA256": "a8e3edc1e68c04a3a8078c3a279a8717086f15fa62f491c72c595cbdddb0718c"
+  },
+  {
+    "Path": "ticks\\GBPUSD_10.npz",
+    "Bytes": 118525,
+    "SHA256": "54540e96daf690f2fe7dad1a9f8e02914a6aa732d04ac2ea8a0f9c4427590881"
+  },
+  {
+    "Path": "ticks\\GBPUSD_12.npz",
+    "Bytes": 105002,
+    "SHA256": "a856f63f4e9eb1545cb64ac5be2675eee75fb186883893c667035bfd93afa331"
+  },
+  {
+    "Path": "ticks\\GBPUSD_14.npz",
+    "Bytes": 23193,
+    "SHA256": "2c86cb5bc37f1d6f24ae11d671d519ee2fd43c29a5b2094de8688956689b668e"
+  },
+  {
+    "Path": "ticks\\GBPUSD_16.npz",
+    "Bytes": 180110,
+    "SHA256": "110a089ecbcb5548ea3b5e85a70c894210938e12e53db2aa5715ef4ecca0be06"
+  },
+  {
+    "Path": "ticks\\GBPUSD_18.npz",
+    "Bytes": 21465,
+    "SHA256": "53c23ea025da60ad8ff6bd31c2f6983a197e5d003d0698e14e7ff7cff14c367b"
+  },
+  {
+    "Path": "ticks\\GBPUSD_2.npz",
+    "Bytes": 7330,
+    "SHA256": "325d132732100aaf6c4ddfad1a66309c95b73d4fbc1af9912eabee23df31ffcd"
+  },
+  {
+    "Path": "ticks\\GBPUSD_20.npz",
+    "Bytes": 38725,
+    "SHA256": "f329e42ede2b2c088102f20281cc9acb42f7448de4714ff01839206354d72dba"
+  },
+  {
+    "Path": "ticks\\GBPUSD_22.npz",
+    "Bytes": 33134,
+    "SHA256": "ac232497f0a152896e36a885d43937aca49b80219ebf5a67a6f6c4e7c06bc3bd"
+  },
+  {
+    "Path": "ticks\\GBPUSD_24.npz",
+    "Bytes": 158004,
+    "SHA256": "86636ee19bbdab15607f030ed9143afa22152c83a7b7a38f5200831361c4b590"
+  },
+  {
+    "Path": "ticks\\GBPUSD_26.npz",
+    "Bytes": 25127,
+    "SHA256": "aa8da300d0b537d8b306be7c95c1536f08b23d67d91db508643324ca1bd1738e"
+  },
+  {
+    "Path": "ticks\\GBPUSD_28.npz",
+    "Bytes": 95000,
+    "SHA256": "40a4f2363085d02841dbaaa99dbb38ce446870378b080d01d814896595c57c4e"
+  },
+  {
+    "Path": "ticks\\GBPUSD_30.npz",
+    "Bytes": 80491,
+    "SHA256": "33bbfa290575b6c512aa1f8497bbfb1992abd1c6e0feea480ae12667af3cce07"
+  },
+  {
+    "Path": "ticks\\GBPUSD_32.npz",
+    "Bytes": 149923,
+    "SHA256": "f16b00faec1274cbfb0c58ccb29db38548ac7ea783b86be14e668cda730fdaa1"
+  },
+  {
+    "Path": "ticks\\GBPUSD_34.npz",
+    "Bytes": 64798,
+    "SHA256": "11dee9541a2749843c3a6fd348641b8ed2bea939ecba4545a31d8f34a4eecc94"
+  },
+  {
+    "Path": "ticks\\GBPUSD_36.npz",
+    "Bytes": 89643,
+    "SHA256": "1bf284dc6dd5265ea0b012d1dcb1e98024cd94523adc7cb282c01c0aca269727"
+  },
+  {
+    "Path": "ticks\\GBPUSD_38.npz",
+    "Bytes": 34420,
+    "SHA256": "edae4653867e2d963776cedd64061b4d36d15211a2d0f4fec55ddd4e34795c41"
+  },
+  {
+    "Path": "ticks\\GBPUSD_4.npz",
+    "Bytes": 32865,
+    "SHA256": "5a84751b4053a122162932e6f911b821479de5c5a3d917b90eb8de9cf01a642c"
+  },
+  {
+    "Path": "ticks\\GBPUSD_40.npz",
+    "Bytes": 6470,
+    "SHA256": "008d83d6920c1200d8a43a74a273fdba9a406bcd0bff16ee58d5c3d62e9814b9"
+  },
+  {
+    "Path": "ticks\\GBPUSD_42.npz",
+    "Bytes": 163501,
+    "SHA256": "8534c2678630f3573a4d5183449cd81b483de53c3314a88e5b89fdf5e2f5c05f"
+  },
+  {
+    "Path": "ticks\\GBPUSD_44.npz",
+    "Bytes": 30903,
+    "SHA256": "84c83a59439098dd6f1f1cc5aa1719b72e267d99ed3b1a4658a096b27902c085"
+  },
+  {
+    "Path": "ticks\\GBPUSD_46.npz",
+    "Bytes": 91147,
+    "SHA256": "5286ff1000aa6a09df53718194d1f68a054e9e7ede02b2b8c1c7b92b9741ef1b"
+  },
+  {
+    "Path": "ticks\\GBPUSD_48.npz",
+    "Bytes": 19797,
+    "SHA256": "84c5c9bf2623048aff2370a1821ec59a8a677a4319c590cb9e5a998aa00078b5"
+  },
+  {
+    "Path": "ticks\\GBPUSD_50.npz",
+    "Bytes": 12743,
+    "SHA256": "007671e2010fe965d5dede58ac896f7e411a5941d64a961f4042fd64e00c66ed"
+  },
+  {
+    "Path": "ticks\\GBPUSD_52.npz",
+    "Bytes": 86282,
+    "SHA256": "036183aea16808cb5141eeddaf1ee524a2b17e3b71ac220933b0139787595b2a"
+  },
+  {
+    "Path": "ticks\\GBPUSD_54.npz",
+    "Bytes": 19027,
+    "SHA256": "5397ee4c0561df9a65f6468a71f3d2c0a71a94b34b370e2be1a72245c05e6693"
+  },
+  {
+    "Path": "ticks\\GBPUSD_56.npz",
+    "Bytes": 51675,
+    "SHA256": "2646327f560b1c58ea0850bbf09004cb36465486e192052710c7fff5c0a49009"
+  },
+  {
+    "Path": "ticks\\GBPUSD_58.npz",
+    "Bytes": 100488,
+    "SHA256": "c271012a63025130b41101849be15f714d0d23a91e3d7653c6b25fc991931858"
+  },
+  {
+    "Path": "ticks\\GBPUSD_6.npz",
+    "Bytes": 170366,
+    "SHA256": "f72fe40d0e1d2ab8100f0a26280271945b7109884a59b065a520aca73aee4601"
+  },
+  {
+    "Path": "ticks\\GBPUSD_60.npz",
+    "Bytes": 48284,
+    "SHA256": "559cb02aaf45cc518c785dcb7d44d40f67369e3807401050ec0ef6f1d53ed9db"
+  },
+  {
+    "Path": "ticks\\GBPUSD_62.npz",
+    "Bytes": 179744,
+    "SHA256": "eb86a757073bf21626d237356c84ff6008acf3cfba71811cd83f640cb35bb934"
+  },
+  {
+    "Path": "ticks\\GBPUSD_64.npz",
+    "Bytes": 200514,
+    "SHA256": "f7b05ed1df2d6fa2f3e7937bcb968828b654b9ab659fc3537848039ab00aabb9"
+  },
+  {
+    "Path": "ticks\\GBPUSD_66.npz",
+    "Bytes": 27892,
+    "SHA256": "dc33aa2cf66bd0de9b929c66eade075fb8539080e6459441ae9307fb990e7370"
+  },
+  {
+    "Path": "ticks\\GBPUSD_68.npz",
+    "Bytes": 15213,
+    "SHA256": "ebb3768e9fdadef60ca22cd7e5962d7741938818851f7530b46a45b6d87738e9"
+  },
+  {
+    "Path": "ticks\\GBPUSD_70.npz",
+    "Bytes": 29516,
+    "SHA256": "b8ec349f66c0b020c8365704a0170c6c0dbbf97161ad983d158b1c8cbdcfaa6b"
+  },
+  {
+    "Path": "ticks\\GBPUSD_72.npz",
+    "Bytes": 36209,
+    "SHA256": "3a7ebec0738dc35753acfb2afda33a06cb6438fed712dad840ffae70b5247787"
+  },
+  {
+    "Path": "ticks\\GBPUSD_74.npz",
+    "Bytes": 9790,
+    "SHA256": "30b860a654c5d08dc156efe2c860db4bb187ab16d3c7dae7d0fb307b9e31e0fc"
+  },
+  {
+    "Path": "ticks\\GBPUSD_76.npz",
+    "Bytes": 40517,
+    "SHA256": "78e64026dff9df2d6f5ce96884ab97cee039c912f23ab19b6b79d80a24f45333"
+  },
+  {
+    "Path": "ticks\\GBPUSD_78.npz",
+    "Bytes": 24035,
+    "SHA256": "3c2871f6567cca074022d4f126c4fcfd5e37f013e2d5a2e5835db2f30be4433b"
+  },
+  {
+    "Path": "ticks\\GBPUSD_8.npz",
+    "Bytes": 27468,
+    "SHA256": "130a74dfd326c297975ea6e8d94cb3ae6738787d70fc07d749ad36c9bea0ced4"
+  },
+  {
+    "Path": "ticks\\GBPUSD_80.npz",
+    "Bytes": 36379,
+    "SHA256": "6c1025dff2420e79153f06fa01ba92b12c6b15d8b3e38c39e8dc7442d558437f"
+  },
+  {
+    "Path": "ticks\\GBPUSD_82.npz",
+    "Bytes": 18737,
+    "SHA256": "a33a8f2d27a8e769cf6910478bdc067add57ad46b18366ecb8df6c1ea90c5402"
+  },
+  {
+    "Path": "ticks\\GBPUSD_84.npz",
+    "Bytes": 52430,
+    "SHA256": "b366646053d64ea136c740a6842382f2de7aadb9225583c2aecfe032a012607b"
+  },
+  {
+    "Path": "ticks\\GBPUSD_86.npz",
+    "Bytes": 7546,
+    "SHA256": "a002902bb64f3b36d8e1c24034af89e503594f0373815b2bea53a55b45c90779"
+  },
+  {
+    "Path": "ticks\\GBPUSD_88.npz",
+    "Bytes": 6536,
+    "SHA256": "5f2af051c9596aea0f857a9d581300fd15038b891d05906fc7f7103d10bb3f12"
+  },
+  {
+    "Path": "ticks\\GBPUSD_90.npz",
+    "Bytes": 37889,
+    "SHA256": "d89ad4f6be466d3d2015720a3554bc151d4879cad19b57889151451e30e4bdf7"
+  },
+  {
+    "Path": "ticks\\GBPUSD_92.npz",
+    "Bytes": 133427,
+    "SHA256": "3bbedc4861b248c36832e479f4404545a62ff859b8adea11e52bea8b09397623"
+  },
+  {
+    "Path": "ticks\\GBPUSD_94.npz",
+    "Bytes": 140990,
+    "SHA256": "cb08a2c62fe7a9a5fa8592c516719b10f08c787ea701e3d87f84326c52d8e711"
+  },
+  {
+    "Path": "ticks\\GBPUSD_96.npz",
+    "Bytes": 20645,
+    "SHA256": "97eecedeaea3030830d034552ce31a84baf342383431266127595b17268295bf"
+  },
+  {
+    "Path": "ticks\\GBPUSD_98.npz",
+    "Bytes": 158872,
+    "SHA256": "13d1089525fb2975f80290b556aa32e42aa1e5c92a2fe473cdf830d363c69f85"
+  },
+  {
+    "Path": "ticks\\USDJPY_10.npz",
+    "Bytes": 68925,
+    "SHA256": "3a206d09aed70995ba450bb01525d8e4465a08d039584a5fb34b20e316f4c11b"
+  },
+  {
+    "Path": "ticks\\USDJPY_12.npz",
+    "Bytes": 53342,
+    "SHA256": "f8f4cd99a00914b89bffcd74ebb46575436f243e1a7a764cc3a6a7690ae7163d"
+  },
+  {
+    "Path": "ticks\\USDJPY_14.npz",
+    "Bytes": 16008,
+    "SHA256": "198a72c131a7a08761ffbd36adf9c6ec8f33d089f849dbe758e514e1cc774f62"
+  },
+  {
+    "Path": "ticks\\USDJPY_16.npz",
+    "Bytes": 65935,
+    "SHA256": "21a63ea50eedbf92fc38a4240a8ad941e75541eac3682e49ec07c8ccfa53ca39"
+  },
+  {
+    "Path": "ticks\\USDJPY_18.npz",
+    "Bytes": 15375,
+    "SHA256": "a7b9f063f1517d3432deb588e02d18993a750581b62fbc7eb4d8bb87dbc4f57c"
+  },
+  {
+    "Path": "ticks\\USDJPY_2.npz",
+    "Bytes": 41107,
+    "SHA256": "30debca4a10a922a06aeabf9c8be079c7b8d2371afd40474e2fc21bed6870462"
+  },
+  {
+    "Path": "ticks\\USDJPY_20.npz",
+    "Bytes": 313623,
+    "SHA256": "3e6198dd1e1d832ce594cdd01d3483f639ff8a931bd690b8700d09211febed13"
+  },
+  {
+    "Path": "ticks\\USDJPY_22.npz",
+    "Bytes": 92887,
+    "SHA256": "45aca60591e1366e63170b91f7acf78004f33401cbe7a7dfb56bb4ad688cb3a0"
+  },
+  {
+    "Path": "ticks\\USDJPY_24.npz",
+    "Bytes": 115285,
+    "SHA256": "e5345f762da8057cfde878d135c4331b75aeb6d54e79633c6c4ddc3534ecb788"
+  },
+  {
+    "Path": "ticks\\USDJPY_26.npz",
+    "Bytes": 23844,
+    "SHA256": "9ddf35161e25898a92deeb33ec02cc8f19e1838da8368180f1e2877a7e01aa06"
+  },
+  {
+    "Path": "ticks\\USDJPY_28.npz",
+    "Bytes": 93367,
+    "SHA256": "afeeef6b9f0ad80ca279e3e7401c7a4763d72cabbda99f43791c648a95ac1e2c"
+  },
+  {
+    "Path": "ticks\\USDJPY_30.npz",
+    "Bytes": 18816,
+    "SHA256": "33e52fe50e237f01d9fcc436b1ffe885b3533ed46255561268122d62dbb79647"
+  },
+  {
+    "Path": "ticks\\USDJPY_32.npz",
+    "Bytes": 148531,
+    "SHA256": "9e990445dd41f76f69978886742c377611b70cad254297b7289d873a21679ab8"
+  },
+  {
+    "Path": "ticks\\USDJPY_34.npz",
+    "Bytes": 21394,
+    "SHA256": "d276855ba4eae64a9ae10715f9d7400ab833ef795609901a4d38637933262dd4"
+  },
+  {
+    "Path": "ticks\\USDJPY_36.npz",
+    "Bytes": 192421,
+    "SHA256": "7b54f7fa0e5f5d5b26cd51103bb75b8959d8bd068a70c533d4070ed4db459394"
+  },
+  {
+    "Path": "ticks\\USDJPY_38.npz",
+    "Bytes": 88836,
+    "SHA256": "17ff433ab373753445601a5c0f58ff958e27d8ad285dfbe7751deec30a9bf486"
+  },
+  {
+    "Path": "ticks\\USDJPY_4.npz",
+    "Bytes": 119719,
+    "SHA256": "863c23e9f6b0741675b05edfbf210a3cf4098fc4694437c957f4f5bc26417c60"
+  },
+  {
+    "Path": "ticks\\USDJPY_40.npz",
+    "Bytes": 287753,
+    "SHA256": "f8b0d72c626c49b4ea7c8374dfc5d44a87cf95db2c0f0656a98dc6bd661b6c18"
+  },
+  {
+    "Path": "ticks\\USDJPY_42.npz",
+    "Bytes": 169438,
+    "SHA256": "4d174dbc674d7172c4ea285e8a47f4c5f1012986f43bbf7a1ec02264424ad6a5"
+  },
+  {
+    "Path": "ticks\\USDJPY_44.npz",
+    "Bytes": 89283,
+    "SHA256": "e04f3556da632e4fcb226d64dc007f74840ba1d5f61fd0cc3f719b4934d4dc47"
+  },
+  {
+    "Path": "ticks\\USDJPY_46.npz",
+    "Bytes": 48579,
+    "SHA256": "0aac27713f64e36b74fb49cd4886a1f36a5a2e1442486e4a1240ebda4f0f9bf8"
+  },
+  {
+    "Path": "ticks\\USDJPY_48.npz",
+    "Bytes": 295204,
+    "SHA256": "dc2951d3e50ce8f2a91f1bf3d15ffdf04f486e5f9ec96551857e0a1fda461f7a"
+  },
+  {
+    "Path": "ticks\\USDJPY_50.npz",
+    "Bytes": 3460,
+    "SHA256": "98be0fce82b42a4d4ff067f1d88abf7647c659b7eac49e6a65868f683aa2ebef"
+  },
+  {
+    "Path": "ticks\\USDJPY_52.npz",
+    "Bytes": 268963,
+    "SHA256": "4ea72d4fc29e3bde48aebd3e3bb64abff204d500aa4c9a6b95b68301d1b3a9cf"
+  },
+  {
+    "Path": "ticks\\USDJPY_54.npz",
+    "Bytes": 647261,
+    "SHA256": "15f9f2b1396890a416774f32e62a4901dac91837480cc296255d90b68d9d6a6f"
+  },
+  {
+    "Path": "ticks\\USDJPY_56.npz",
+    "Bytes": 340714,
+    "SHA256": "1aaf886d20fed6c0fa7ba5149a5f2fbebe8a4d3182b89ab4855ea0a53a152c9b"
+  },
+  {
+    "Path": "ticks\\USDJPY_58.npz",
+    "Bytes": 235723,
+    "SHA256": "4f0f8bd6dbe27636d0ff47b7223ce1f3cea884a3f0b4875f42e17760d6f3a09e"
+  },
+  {
+    "Path": "ticks\\USDJPY_6.npz",
+    "Bytes": 404555,
+    "SHA256": "f6cc0c443b2df01b7cb109ee5771a2a90bfa33f1a62289f5bb8115dfc2375369"
+  },
+  {
+    "Path": "ticks\\USDJPY_60.npz",
+    "Bytes": 96230,
+    "SHA256": "7962837b195675bc9fe97e8f98303fc87d76ab3677f205d4725c6004520c4134"
+  },
+  {
+    "Path": "ticks\\USDJPY_62.npz",
+    "Bytes": 97419,
+    "SHA256": "8411c2a964018f748b70504e23754abc03e07e7e143ebf62e639eb76ed7bb19f"
+  },
+  {
+    "Path": "ticks\\USDJPY_64.npz",
+    "Bytes": 263070,
+    "SHA256": "581b40a7deb16e1d82d0679397f1dc99d5568bc599acdee0231e28ca6bc06dfa"
+  },
+  {
+    "Path": "ticks\\USDJPY_66.npz",
+    "Bytes": 28217,
+    "SHA256": "d3400352128655d59f37231257e18fd913e9af23213e4e00c5788c5656e7435e"
+  },
+  {
+    "Path": "ticks\\USDJPY_68.npz",
+    "Bytes": 17243,
+    "SHA256": "708f6aa624fcdf2347c38710577a038ee6f088c9695cc36c4e3c957ce8875469"
+  },
+  {
+    "Path": "ticks\\USDJPY_70.npz",
+    "Bytes": 32454,
+    "SHA256": "b77571d976383299d426e6c98b80e03abd8b26aa75e857446fde5174fee8dd9c"
+  },
+  {
+    "Path": "ticks\\USDJPY_72.npz",
+    "Bytes": 147968,
+    "SHA256": "884eb39079ef3bf5c56914acc1f28e84b99e087f080b025d317873c0c6a5028c"
+  },
+  {
+    "Path": "ticks\\USDJPY_74.npz",
+    "Bytes": 295701,
+    "SHA256": "250612ab650f463042da0e22d47f9886c76912356f9de0ab0b937345c33146dc"
+  },
+  {
+    "Path": "ticks\\USDJPY_76.npz",
+    "Bytes": 524866,
+    "SHA256": "94292016179b68d758c24a5c26870b6e9ac09936a20fd19f5af53e82f72980e9"
+  },
+  {
+    "Path": "ticks\\USDJPY_78.npz",
+    "Bytes": 35708,
+    "SHA256": "661c278e6ace6a588bc6951645eb8842fd6096ee77855245f59cbe8b1cbed320"
+  },
+  {
+    "Path": "ticks\\USDJPY_8.npz",
+    "Bytes": 131622,
+    "SHA256": "88262a3651d029d363e88fa769fa9c4196bfb4d5a0edd3e4faa685f46c263cb7"
+  },
+  {
+    "Path": "ticks\\USDJPY_80.npz",
+    "Bytes": 100425,
+    "SHA256": "1301ce2e87b16702a12a90ba5f3b59cbf34037e2ce1fd97a0934412fe72a7f40"
+  },
+  {
+    "Path": "ticks\\USDJPY_82.npz",
+    "Bytes": 494731,
+    "SHA256": "cf5dc5b00cdc60278ae6a8949dfe2e5630adc2f0d1a4e94fda66e3bf6bea7a87"
+  }
+]

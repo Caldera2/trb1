@@ -1,0 +1,10 @@
+{
+  "Adapter": {
+    "Name": "Wi-Fi",
+    "InterfaceDescription": "Intel(R) Wi-Fi 6 AX201 160MHz",
+    "PnPDeviceID": "PCI\\VEN_8086&DEV_A0F0&SUBSYS_00748086&REV_20\\3&11583659&0&A3"
+  },
+  "ReadError": "A device attached to the system is not functioning. ",
+  "PowerDeviceInstances": [],
+  "PowerDeviceInstanceCount": 17
+}

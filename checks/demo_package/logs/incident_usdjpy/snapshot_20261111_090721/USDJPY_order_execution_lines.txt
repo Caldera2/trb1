@@ -1,0 +1,5 @@
+EK	0	07:40:11.764	Trades	'5636781': deal #1249141560 buy 0.84 USDJPY at 158.893 done (based on order #1452647900)
+CI	0	07:40:11.771	Trades	'5636781': order #1452647900 buy 0.84 / 0.84 USDJPY at 158.893 done in 9262.376 ms
+CP	0	08:03:46.729	Trades	'5636781': deal #1249208013 sell 0.84 USDJPY at 158.803 done (based on order #1452726815)
+QJ	0	09:15:00.938	Trades	'5636781': deal #1249405526 buy 0.62 USDJPY at 158.928 done (based on order #1452969472)
+OK	0	09:15:00.943	Trades	'5636781': order #1452969472 buy 0.62 / 0.62 USDJPY at 158.928 done in 568.177 ms

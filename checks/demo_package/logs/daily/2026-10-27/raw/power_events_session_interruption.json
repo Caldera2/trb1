@@ -1,0 +1,164 @@
+[
+  {
+    "TimeLagos": "2026-10-27T10:26:05.0052192+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 10 to 12.\r\n\r\nReason PolicyChange \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T10:26:05.0038243+01:00",
+    "Id": 507,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Lid."
+  },
+  {
+    "TimeLagos": "2026-10-27T10:26:04.9647495+01:00",
+    "Id": 506,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Sleep, Hibernate, or Shutdown."
+  },
+  {
+    "TimeLagos": "2026-10-27T10:26:04.9631959+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 9 to 10.\r\n\r\nReason SxTransition \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T09:03:35.1822667+01:00",
+    "Id": 107,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system has resumed from sleep."
+  },
+  {
+    "TimeLagos": "2026-10-27T09:03:30.9663924+01:00",
+    "Id": 42,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is entering sleep.\r\n\r\nSleep Reason: Hibernate from Sleep - Standby Battery Budget Exceeded"
+  },
+  {
+    "TimeLagos": "2026-10-27T09:03:24.1743662+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 8 to 9.\r\n\r\nReason SxTransition \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T09:03:24.1736356+01:00",
+    "Id": 507,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Sleep, Hibernate, or Shutdown."
+  },
+  {
+    "TimeLagos": "2026-10-27T09:03:24.1610149+01:00",
+    "Id": 172,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "Connectivity state in standby: Connected, Reason: None"
+  },
+  {
+    "TimeLagos": "2026-10-27T07:00:48.9906644+01:00",
+    "Id": 172,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "Connectivity state in standby: Disconnected, Reason: Policy Setting"
+  },
+  {
+    "TimeLagos": "2026-10-27T07:00:42.6191181+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 7 to 8.\r\n\r\nReason 55 \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T07:00:37.5450446+01:00",
+    "Id": 506,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Austerity Battery Drain Budget Exceeded."
+  },
+  {
+    "TimeLagos": "2026-10-27T07:00:37.5433525+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 6 to 7.\r\n\r\nReason 55 \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T07:00:37.5427581+01:00",
+    "Id": 507,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Austerity Battery Drain Budget Exceeded."
+  },
+  {
+    "TimeLagos": "2026-10-27T07:00:37.5415646+01:00",
+    "Id": 172,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "Connectivity state in standby: Connected, Reason: None"
+  },
+  {
+    "TimeLagos": "2026-10-27T06:39:16.7154684+01:00",
+    "Id": 172,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "Connectivity state in standby: Disconnected, Reason: Adaptive Connected Standby"
+  },
+  {
+    "TimeLagos": "2026-10-27T06:39:10.3305950+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 5 to 6.\r\n\r\nReason InputMouse \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T06:39:05.2808882+01:00",
+    "Id": 506,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-27T06:39:05.2793130+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 4 to 5.\r\n\r\nReason InputMouse \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T06:39:05.2788034+01:00",
+    "Id": 507,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-27T06:39:02.7632442+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 3 to 4.\r\n\r\nReason PolicyChange \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T06:38:57.7185542+01:00",
+    "Id": 506,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Lid."
+  },
+  {
+    "TimeLagos": "2026-10-27T06:38:57.7171330+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 2 to 3.\r\n\r\nReason PolicyChange \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T06:38:57.7166974+01:00",
+    "Id": 507,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Lid."
+  },
+  {
+    "TimeLagos": "2026-10-27T06:38:53.4959598+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 1 to 2.\r\n\r\nReason FullWake \r\n\r\nBootId: 153"
+  },
+  {
+    "TimeLagos": "2026-10-27T06:38:53.1637062+01:00",
+    "Id": 506,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Screen Off Request."
+  },
+  {
+    "TimeLagos": "2026-10-27T06:38:53.1630226+01:00",
+    "Id": 566,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "The system session has transitioned from 0 to 1.\r\n\r\nReason FullWake \r\n\r\nBootId: 153"
+  }
+]

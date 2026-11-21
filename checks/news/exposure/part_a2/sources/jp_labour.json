@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/roudou/1543.html",
+  "retrieved_utc": "2026-11-18T10:32:22.392469+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/roudou/1543.html",
+  "content_type": "text/html",
+  "bytes": 13046,
+  "sha256": "9fd400024e593ccd6f0838ca0e175d6ea45d2225f8ff8556b69f406d90f85bbf",
+  "snapshot": "jp_labour.body"
+}

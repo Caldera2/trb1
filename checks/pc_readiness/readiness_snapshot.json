@@ -1,0 +1,572 @@
+{
+    "audit_UTC":  "2026-10-24T20:40:35.5055727+00:00",
+    "user_timezone":  "Africa/Lagos",
+    "scope":  "Read-only system/registry/service/task/file/network queries; no configuration, MT5 or account mutation",
+    "computer":  {
+                     "os":  {
+                                "Caption":  "Microsoft Windows 11 Pro",
+                                "Version":  "10.0.26200",
+                                "BuildNumber":  "26200",
+                                "LastBootUpTime":  "\/Date(1792872407500)\/"
+                            },
+                     "hardware":  {
+                                      "Manufacturer":  "HP",
+                                      "Model":  "HP EliteBook 840 G8 Notebook PC",
+                                      "PCSystemType":  2
+                                  },
+                     "timezone":  {
+                                      "Id":  "W. Central Africa Standard Time",
+                                      "DisplayName":  "(UTC+01:00) West Central Africa",
+                                      "BaseUtcOffset":  {
+                                                            "Ticks":  36000000000,
+                                                            "Days":  0,
+                                                            "Hours":  1,
+                                                            "Milliseconds":  0,
+                                                            "Minutes":  0,
+                                                            "Seconds":  0,
+                                                            "TotalDays":  0.041666666666666664,
+                                                            "TotalHours":  1,
+                                                            "TotalMilliseconds":  3600000,
+                                                            "TotalMinutes":  60,
+                                                            "TotalSeconds":  3600
+                                                        }
+                                  },
+                     "audit_is_elevated":  false
+                 },
+    "power":  {
+                  "active_scheme":  {
+                                        "command":  "powercfg.exe /getactivescheme",
+                                        "exit_code":  0,
+                                        "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+                                    },
+                  "available_states":  {
+                                           "command":  "powercfg.exe /a",
+                                           "exit_code":  0,
+                                           "output":  "The following sleep states are available on this system:\r\n    Standby (S0 Low Power Idle) Network Connected\r\n    Hibernate\r\n    Fast Startup\r\n\r\nThe following sleep states are not available on this system:\r\n    Standby (S1)\r\n\tThe system firmware does not support this standby state.\r\n\tThis standby state is disabled when S0 low power idle is supported.\r\n\r\n    Standby (S2)\r\n\tThe system firmware does not support this standby state.\r\n\tThis standby state is disabled when S0 low power idle is supported.\r\n\r\n    Standby (S3)\r\n\tThis standby state is disabled when S0 low power idle is supported.\r\n\r\n    Hybrid Sleep\r\n\tStandby (S3) is not available.\r\n\tThe hypervisor does not support this standby state."
+                                       },
+                  "sleep":  {
+                                "command":  "powercfg.exe /query SCHEME_CURRENT SUB_SLEEP",
+                                "exit_code":  0,
+                                "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (Sleep)\r\n    GUID Alias: SUB_SLEEP\r\n    Power Setting GUID: 29f6c1db-86da-48c5-9fdb-f2b67b1f44da  (Sleep after)\r\n      GUID Alias: STANDBYIDLE\r\n      Minimum Possible Setting: 0x00000000\r\n      Maximum Possible Setting: 0xffffffff\r\n      Possible Settings increment: 0x00000001\r\n      Possible Settings units: Seconds\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000000\r\n\r\n    Power Setting GUID: 94ac6d29-73ce-41a6-809f-6363ba21b47e  (Allow hybrid sleep)\r\n      GUID Alias: HYBRIDSLEEP\r\n      Possible Setting Index: 000\r\n      Possible Setting Friendly Name: Off\r\n      Possible Setting Index: 001\r\n      Possible Setting Friendly Name: On\r\n    Current AC Power Setting Index: 0x00000001\r\n    Current DC Power Setting Index: 0x00000001\r\n\r\n    Power Setting GUID: 9d7815a6-7ee4-497e-8888-515a05f02364  (Hibernate after)\r\n      GUID Alias: HIBERNATEIDLE\r\n      Minimum Possible Setting: 0x00000000\r\n      Maximum Possible Setting: 0xffffffff\r\n      Possible Settings increment: 0x00000001\r\n      Possible Settings units: Seconds\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x7fffffff\r\n\r\n    Power Setting GUID: bd3b718a-0680-4d9d-8ab2-e1d2b4ac806d  (Allow wake timers)\r\n      GUID Alias: RTCWAKE\r\n      Possible Setting Index: 000\r\n      Possible Setting Friendly Name: Disable\r\n      Possible Setting Index: 001\r\n      Possible Setting Friendly Name: Enable\r\n      Possible Setting Index: 002\r\n      Possible Setting Friendly Name: Important Wake Timers Only\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000000"
+                            },
+                  "hibernate_timeout":  {
+                                            "command":  "powercfg.exe /query SCHEME_CURRENT SUB_SLEEP HIBERNATEIDLE",
+                                            "exit_code":  0,
+                                            "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (Sleep)\r\n    GUID Alias: SUB_SLEEP\r\n    Power Setting GUID: 9d7815a6-7ee4-497e-8888-515a05f02364  (Hibernate after)\r\n      GUID Alias: HIBERNATEIDLE\r\n      Minimum Possible Setting: 0x00000000\r\n      Maximum Possible Setting: 0xffffffff\r\n      Possible Settings increment: 0x00000001\r\n      Possible Settings units: Seconds\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x7fffffff"
+                                        },
+                  "display":  {
+                                  "command":  "powercfg.exe /query SCHEME_CURRENT SUB_VIDEO VIDEOIDLE",
+                                  "exit_code":  0,
+                                  "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 7516b95f-f776-4464-8c53-06167f40cc99  (Display)\r\n    GUID Alias: SUB_VIDEO\r\n    Power Setting GUID: 3c0bc021-c8a8-4e07-a973-6b14cbcb2b7e  (Turn off display after)\r\n      GUID Alias: VIDEOIDLE\r\n      Minimum Possible Setting: 0x00000000\r\n      Maximum Possible Setting: 0xffffffff\r\n      Possible Settings increment: 0x00000001\r\n      Possible Settings units: Seconds\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000000"
+                              },
+                  "lid":  {
+                              "command":  "powercfg.exe /query SCHEME_CURRENT SUB_BUTTONS LIDACTION",
+                              "exit_code":  0,
+                              "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED"
+                          },
+                  "disk":  {
+                               "command":  "powercfg.exe /query SCHEME_CURRENT SUB_DISK DISKIDLE",
+                               "exit_code":  0,
+                               "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 0012ee47-9041-4b5d-9b77-535fba8b1442  (Hard disk)\r\n    GUID Alias: SUB_DISK\r\n    Power Setting GUID: 6738e2c4-e8a5-4a42-b16a-e040e769756e  (Turn off hard disk after)\r\n      GUID Alias: DISKIDLE\r\n      Minimum Possible Setting: 0x00000000\r\n      Maximum Possible Setting: 0xffffffff\r\n      Possible Settings increment: 0x00000001\r\n      Possible Settings units: Seconds\r\n    Current AC Power Setting Index: 0x0000001e\r\n    Current DC Power Setting Index: 0x0000001e"
+                           },
+                  "usb_selective_suspend":  {
+                                                "command":  "powercfg.exe /query SCHEME_CURRENT 2a737441-1930-4402-8d77-b2bebba308a3 48e6b7a6-50f5-4782-a5d4-53bb8f07e226",
+                                                "exit_code":  0,
+                                                "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 2a737441-1930-4402-8d77-b2bebba308a3  (USB settings)\r\n    Power Setting GUID: 48e6b7a6-50f5-4782-a5d4-53bb8f07e226  (USB selective suspend setting)\r\n      Possible Setting Index: 000\r\n      Possible Setting Friendly Name: Disabled\r\n      Possible Setting Index: 001\r\n      Possible Setting Friendly Name: Enabled\r\n    Current AC Power Setting Index: 0x00000001\r\n    Current DC Power Setting Index: 0x00000001"
+                                            },
+                  "wireless_saving":  {
+                                          "command":  "powercfg.exe /query SCHEME_CURRENT 19cbb8fa-5279-450e-9fac-8a3d5fedd0c1 12bbebe6-58d6-4636-95bb-3217ef867c1a",
+                                          "exit_code":  0,
+                                          "output":  "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 19cbb8fa-5279-450e-9fac-8a3d5fedd0c1  (Wireless Adapter Settings)\r\n    Power Setting GUID: 12bbebe6-58d6-4636-95bb-3217ef867c1a  (Power Saving Mode)\r\n      Possible Setting Index: 000\r\n      Possible Setting Friendly Name: Maximum Performance\r\n      Possible Setting Index: 001\r\n      Possible Setting Friendly Name: Low Power Saving\r\n      Possible Setting Index: 002\r\n      Possible Setting Friendly Name: Medium Power Saving\r\n      Possible Setting Index: 003\r\n      Possible Setting Friendly Name: Maximum Power Saving\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000002"
+                                      },
+                  "requests":  {
+                                   "command":  "powercfg.exe /requests",
+                                   "exit_code":  1,
+                                   "output":  "powercfg.exe : This command requires administrator privileges and must be executed from an elevated command prompt.\r\nAt C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\pc_readiness\\collect_readiness.ps1:27 char:16\r\n+     $output = (\u0026 $command @arguments 2\u003e\u00261 | Out-String).Trim()\r\n+                ~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (This command re...command prompt.:String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError"
+                               },
+                  "hibernate_registry":  {
+                                             "path":  "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Power",
+                                             "exists":  true,
+                                             "Class1InitialUnparkCount":  64,
+                                             "CustomizeDuringSetup":  1,
+                                             "EnergyEstimationEnabled":  1,
+                                             "HiberFileSizePercent":  0,
+                                             "MfBufferingThreshold":  0,
+                                             "PerfCalculateActualUtilization":  1,
+                                             "SourceSettingsVersion":  4,
+                                             "TimerRebaseThresholdOnDripsExit":  60,
+                                             "EnableInputSuppression":  1,
+                                             "IgnoreCsComplianceCheck":  1,
+                                             "HibernateEnabledDefault":  1,
+                                             "EventProcessorEnabled":  1,
+                                             "LidReliabilityState":  1,
+                                             "EnergySaverState":  2
+                                         },
+                  "battery":  {
+                                  "BatteryStatus":  2,
+                                  "EstimatedChargeRemaining":  98,
+                                  "EstimatedRunTime":  71582788
+                              }
+              },
+    "adapter_power":  {
+                          "name":  "Wi-Fi",
+                          "description":  "Intel(R) Wi-Fi 6 AX201 160MHz",
+                          "status":  "Up",
+                          "power":  null,
+                          "advanced":  [
+                                           {
+                                               "DisplayName":  "Sleep on WoWLAN Disconnect",
+                                               "DisplayValue":  "Disabled",
+                                               "RegistryKeyword":  "*DeviceSleepOnDisconnect",
+                                               "RegistryValue":  [
+                                                                     "0"
+                                                                 ]
+                                           },
+                                           {
+                                               "DisplayName":  "Transmit Power",
+                                               "DisplayValue":  "5. Highest",
+                                               "RegistryKeyword":  "IbssTxPower",
+                                               "RegistryValue":  [
+                                                                     "100"
+                                                                 ]
+                                           },
+                                           {
+                                               "DisplayName":  "MIMO Power Save Mode",
+                                               "DisplayValue":  "Auto SMPS",
+                                               "RegistryKeyword":  "MIMOPowerSaveMode",
+                                               "RegistryValue":  [
+                                                                     "0"
+                                                                 ]
+                                           }
+                                       ]
+                      },
+    "wmi_adapter_power":  {
+                              "name":  "Intel(R) Wi-Fi 6 AX201 160MHz",
+                              "connection":  "Wi-Fi",
+                              "instance":  "PCI\\VEN_8086\u0026DEV_A0F0\u0026SUBSYS_00748086\u0026REV_20\\3\u002611583659\u00260\u0026A3",
+                              "settings":  [
+
+                                           ]
+                          },
+    "updates":  {
+                    "registry":  [
+                                     {
+                                         "path":  "HKLM:\\SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+                                         "exists":  true,
+                                         "ActiveHoursEnd":  1,
+                                         "ActiveHoursStart":  8,
+                                         "AllowMUUpdateService":  1,
+                                         "CIOptinModified":  1782683753263,
+                                         "IsContinuousInnovationOptedIn":  1,
+                                         "IsExpedited":  0,
+                                         "AllowAutoWindowsUpdateDownloadOverMeteredNetwork":  1
+                                     },
+                                     {
+                                         "exists":  false,
+                                         "path":  "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate"
+                                     },
+                                     {
+                                         "exists":  false,
+                                         "path":  "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU"
+                                     },
+                                     {
+                                         "exists":  false,
+                                         "path":  "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WindowsUpdate\\Auto Update\\RebootRequired"
+                                     },
+                                     {
+                                         "exists":  false,
+                                         "path":  "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Component Based Servicing\\RebootPending"
+                                     },
+                                     {
+                                         "exists":  false,
+                                         "path":  "HKLM:\\SOFTWARE\\Microsoft\\WindowsUpdate\\Orchestrator\\RebootRequired"
+                                     }
+                                 ],
+                    "pending_file_rename":  [
+                                                "*1\\??\\C:\\Windows\\System32\\gamingservicesproxy_16.dll.0",
+                                                ""
+                                            ],
+                    "windows_update_reboot_required":  false,
+                    "services":  [
+                                     {
+                                         "Name":  "BITS",
+                                         "Status":  4,
+                                         "StartType":  2
+                                     },
+                                     {
+                                         "Name":  "UsoSvc",
+                                         "Status":  4,
+                                         "StartType":  2
+                                     },
+                                     {
+                                         "Name":  "WaaSMedicSvc",
+                                         "Status":  4,
+                                         "StartType":  3
+                                     },
+                                     {
+                                         "Name":  "wuauserv",
+                                         "Status":  4,
+                                         "StartType":  3
+                                     }
+                                 ]
+                },
+    "update_tasks":  [
+                         {
+                             "path":  "\\Microsoft\\Windows\\WindowsUpdate\\",
+                             "name":  "Scheduled Start",
+                             "state":  "Ready",
+                             "enabled":  true,
+                             "last_run":  "\/Date(943916400000)\/",
+                             "next_run":  null,
+                             "last_result":  267011,
+                             "triggers":  [
+                                              {
+                                                  "StartBoundary":  "2010-10-15T01:00:00+01:00",
+                                                  "EndBoundary":  null,
+                                                  "Enabled":  true,
+                                                  "DaysOfWeek":  null,
+                                                  "WeeksInterval":  null,
+                                                  "RandomDelay":  "PT1M"
+                                              },
+                                              {
+                                                  "StartBoundary":  null,
+                                                  "EndBoundary":  null,
+                                                  "Enabled":  false,
+                                                  "DaysOfWeek":  null,
+                                                  "WeeksInterval":  null,
+                                                  "RandomDelay":  null
+                                              },
+                                              {
+                                                  "StartBoundary":  null,
+                                                  "EndBoundary":  null,
+                                                  "Enabled":  false,
+                                                  "DaysOfWeek":  null,
+                                                  "WeeksInterval":  null,
+                                                  "RandomDelay":  null
+                                              },
+                                              {
+                                                  "StartBoundary":  null,
+                                                  "EndBoundary":  null,
+                                                  "Enabled":  false,
+                                                  "DaysOfWeek":  null,
+                                                  "WeeksInterval":  null,
+                                                  "RandomDelay":  null
+                                              }
+                                          ],
+                             "wake_to_run":  false,
+                             "start_when_available":  true
+                         }
+                     ],
+    "update_events":  [
+                          {
+                              "TimeCreated":  "\/Date(1792873848920)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 55 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792873515923)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 52 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792873490786)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 55 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792873459263)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 55 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792872682831)\/",
+                              "Id":  25,
+                              "LevelDisplayName":  "Error",
+                              "Message":  "Windows Update failed to check for updates with error 0x80240438."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792866056014)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 52 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792866033389)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 55 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792866011328)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 55 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792795821312)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 2 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792765804155)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 4 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792760843482)\/",
+                              "Id":  41,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "An update was downloaded."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792760574871)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 56 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792760093594)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 52 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792760073572)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 56 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792760053347)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 56 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792757564941)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 4 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792735525575)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 1 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792710536297)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 1 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792709264609)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 2 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792708725719)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 1 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792706031945)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 1 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792702464011)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 1 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792698904195)\/",
+                              "Id":  26,
+                              "LevelDisplayName":  "Information",
+                              "Message":  "Windows Update successfully found 1 updates."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792697345224)\/",
+                              "Id":  31,
+                              "LevelDisplayName":  "Error",
+                              "Message":  "Windows Update failed to download an update."
+                          },
+                          {
+                              "TimeCreated":  "\/Date(1792696554507)\/",
+                              "Id":  31,
+                              "LevelDisplayName":  "Error",
+                              "Message":  "Windows Update failed to download an update."
+                          }
+                      ],
+    "time_sync":  {
+                      "service":  {
+                                      "Name":  "w32time",
+                                      "State":  "Stopped",
+                                      "StartMode":  "Manual"
+                                  },
+                      "status":  {
+                                     "command":  "w32tm.exe /query /status /verbose",
+                                     "exit_code":  -2147023834,
+                                     "output":  "The following error occurred: The service has not been started. (0x80070426)"
+                                 },
+                      "source":  {
+                                     "command":  "w32tm.exe /query /source",
+                                     "exit_code":  -2147023834,
+                                     "output":  "The following error occurred: The service has not been started. (0x80070426)"
+                                 },
+                      "peers":  {
+                                    "command":  "w32tm.exe /query /peers",
+                                    "exit_code":  -2147023834,
+                                    "output":  "The following error occurred: The service has not been started. (0x80070426)"
+                                },
+                      "configuration":  {
+                                            "command":  "w32tm.exe /query /configuration",
+                                            "exit_code":  -2147023834,
+                                            "output":  "The following error occurred: The service has not been started. (0x80070426)"
+                                        },
+                      "registry":  {
+                                       "path":  "HKLM:\\SYSTEM\\CurrentControlSet\\Services\\W32Time\\Parameters",
+                                       "exists":  true,
+                                       "ServiceDllUnloadOnStop":  1,
+                                       "ServiceMain":  "SvchostEntry_W32Time",
+                                       "ServiceDll":  "C:\\WINDOWS\\SYSTEM32\\w32time.DLL",
+                                       "NtpServer":  "time.windows.com,0x9",
+                                       "Type":  "NTP"
+                                   }
+                  },
+    "mt5":  {
+                "processes":  [
+                                  {
+                                      "pid":  14720,
+                                      "executable":  "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+                                      "command":  "\"C:\\Program Files\\MetaTrader 5\\terminal64.exe\"",
+                                      "creation":  "\/Date(1792872500987)\/"
+                                  }
+                              ],
+                "startup_commands":  [
+
+                                     ],
+                "run_entries":  [
+
+                                ],
+                "startup_directories":  [
+                                            "C:\\Users\\HP\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup",
+                                            "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup"
+                                        ],
+                "startup_shortcuts":  [
+
+                                      ],
+                "startup_tasks":  [
+
+                                  ],
+                "data_directory":  "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075",
+                "data_bytes":  3359790714,
+                "data_file_count":  1947,
+                "disk":  {
+                             "DeviceID":  "C:",
+                             "Size":  254841712640,
+                             "FreeSpace":  14778335232,
+                             "FileSystem":  "NTFS"
+                         }
+            },
+    "network":  {
+                    "profiles":  {
+                                     "Name":  "Galaxy A07 1931 2",
+                                     "InterfaceAlias":  "Wi-Fi",
+                                     "NetworkCategory":  0,
+                                     "IPv4Connectivity":  4,
+                                     "IPv6Connectivity":  1
+                                 },
+                    "adapters":  {
+                                     "Name":  "Wi-Fi",
+                                     "InterfaceDescription":  "Intel(R) Wi-Fi 6 AX201 160MHz",
+                                     "Status":  "Up",
+                                     "MediaType":  "Native 802.11",
+                                     "PhysicalMediaType":  "Native 802.11",
+                                     "LinkSpeed":  "72.2 Mbps"
+                                 },
+                    "ip_config":  [
+                                      {
+                                          "interface":  "Wi-Fi",
+                                          "index":  11,
+                                          "IPv4":  [
+                                                       "10.187.211.148"
+                                                   ],
+                                          "gateway":  [
+                                                          "10.187.211.183"
+                                                      ],
+                                          "dns":  [
+                                                      "10.187.211.183"
+                                                  ]
+                                      }
+                                  ],
+                    "dns_servers":  [
+                                        {
+                                            "InterfaceAlias":  "Local Area Connection* 1",
+                                            "AddressFamily":  23,
+                                            "ServerAddresses":  [
+                                                                    "fec0:0:0:ffff::1",
+                                                                    "fec0:0:0:ffff::2",
+                                                                    "fec0:0:0:ffff::3"
+                                                                ]
+                                        },
+                                        {
+                                            "InterfaceAlias":  "Local Area Connection* 10",
+                                            "AddressFamily":  23,
+                                            "ServerAddresses":  [
+                                                                    "fec0:0:0:ffff::1",
+                                                                    "fec0:0:0:ffff::2",
+                                                                    "fec0:0:0:ffff::3"
+                                                                ]
+                                        },
+                                        {
+                                            "InterfaceAlias":  "Wi-Fi",
+                                            "AddressFamily":  2,
+                                            "ServerAddresses":  [
+                                                                    "10.187.211.183"
+                                                                ]
+                                        },
+                                        {
+                                            "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+                                            "AddressFamily":  23,
+                                            "ServerAddresses":  [
+                                                                    "fec0:0:0:ffff::1",
+                                                                    "fec0:0:0:ffff::2",
+                                                                    "fec0:0:0:ffff::3"
+                                                                ]
+                                        }
+                                    ],
+                    "wireless":  {
+                                     "command":  "netsh.exe wlan show interfaces",
+                                     "exit_code":  0,
+                                     "output":  "There is 1 interface on the system: \r\n\r\n    Name                   : Wi-Fi\r\n    Description            : Intel(R) Wi-Fi 6 AX201 160MHz\r\n    GUID                   : 829bb788-d3e6-48b5-8367-fbfa77104583\r\n    Physical address       : 20:c1:9b:42:3e:98\r\n    Interface type         : Primary\r\n    State                  : connected\r\n    SSID                   : Galaxy A07 1931\r\n    AP BSSID               : 96:45:7f:09:da:08\r\n    Band                   : 2.4 GHz\r\n    Channel                : 13\r\n    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]\r\n    Network type           : Infrastructure\r\n    Radio type             : 802.11n\r\n    Authentication         : WPA2-Personal\r\n    Cipher                 : CCMP\r\n    Connection mode        : Auto Connect\r\n    Receive rate (Mbps)    : 78\r\n    Transmit rate (Mbps)   : 72.2\r\n    Signal                 : 94% \r\n    Rssi                   : -39\r\n    Profile                : Galaxy A07 1931 \r\n    QoS MSCS Configured         : 0\r\n    QoS Map Configured          : 0\r\n    QoS Map Allowed by Policy   : 0"
+                                 },
+                    "mt5_sockets":  [
+                                        {
+                                            "LocalAddress":  "10.187.211.148",
+                                            "LocalPort":  54784,
+                                            "RemoteAddress":  "91.98.124.199",
+                                            "RemotePort":  1950,
+                                            "State":  5,
+                                            "OwningProcess":  14720
+                                        }
+                                    ]
+                },
+    "errors":  [
+                   {
+                       "section":  "adapter_power Wi-Fi",
+                       "error":  "A device attached to the system is not functioning. "
+                   }
+               ]
+}

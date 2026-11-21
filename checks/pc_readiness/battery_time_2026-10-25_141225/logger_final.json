@@ -1,0 +1,51 @@
+{
+  "observed_UTC": "2026-10-25T13:20:19.174788+00:00",
+  "last_rows": [
+    {
+      "utc_time": "2026.10.25 13:17:56",
+      "broker_time": "2026.10.25 15:17:56",
+      "balance": "994.04000000",
+      "equity": "994.04000000",
+      "margin": "0.00000000",
+      "open_positions": "0",
+      "running_peak": "994.04000000",
+      "drawdown_pct": "0.00000000",
+      "account": "5636781",
+      "server": "Headway-Demo",
+      "currency": "USD",
+      "connected": "1",
+      "last_quote_broker": "2026.10.25 15:17:53"
+    },
+    {
+      "utc_time": "2026.10.25 13:18:56",
+      "broker_time": "2026.10.25 15:18:56",
+      "balance": "994.04000000",
+      "equity": "994.04000000",
+      "margin": "0.00000000",
+      "open_positions": "0",
+      "running_peak": "994.04000000",
+      "drawdown_pct": "0.00000000",
+      "account": "5636781",
+      "server": "Headway-Demo",
+      "currency": "USD",
+      "connected": "1",
+      "last_quote_broker": "2026.10.25 15:18:50"
+    },
+    {
+      "utc_time": "2026.10.25 13:19:56",
+      "broker_time": "2026.10.25 15:19:56",
+      "balance": "994.04000000",
+      "equity": "994.04000000",
+      "margin": "0.00000000",
+      "open_positions": "0",
+      "running_peak": "994.04000000",
+      "drawdown_pct": "0.00000000",
+      "account": "5636781",
+      "server": "Headway-Demo",
+      "currency": "USD",
+      "connected": "1",
+      "last_quote_broker": "2026.10.25 15:19:53"
+    }
+  ],
+  "age_seconds": 23.2
+}

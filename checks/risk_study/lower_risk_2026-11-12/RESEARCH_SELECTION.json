@@ -1,0 +1,8 @@
+{
+  "selected_research_risk_pct": 0.1,
+  "planned_initial_SL_budget_USD": 1,
+  "reason": "Smallest tested planned exposure and smallest observed dollar drawdown for the requested lower-loss objective; not an entry-edge claim",
+  "strategy_changes": false,
+  "demo_or_live_change_applied": false,
+  "future_loss_guarantee": false
+}

@@ -1,0 +1,44 @@
+﻿[
+    {
+        "At":  "2026-10-25T14:15:46.0237333+01:00",
+        "Command":  "w32tm /query /configuration",
+        "ExitCode":  0,
+        "Output":  "[Configuration]\r\n\r\nEventLogFlags: 2 (Local)\r\nAnnounceFlags: 10 (Local)\r\nTimeJumpAuditOffset: 28800 (Local)\r\nMinPollInterval: 10 (Local)\r\nMaxPollInterval: 15 (Local)\r\nMaxNegPhaseCorrection: 54000 (Local)\r\nMaxPosPhaseCorrection: 54000 (Local)\r\nMaxAllowedPhaseOffset: 1 (Local)\r\n\r\nFrequencyCorrectRate: 4 (Local)\r\nPollAdjustFactor: 5 (Local)\r\nLargePhaseOffset: 50000000 (Local)\r\nSpikeWatchPeriod: 900 (Local)\r\nLocalClockDispersion: 10 (Local)\r\nHoldPeriod: 5 (Local)\r\nPhaseCorrectRate: 1 (Local)\r\nUpdateInterval: 360000 (Local)\r\n\r\n\r\n[TimeProviders]\r\n\r\nNtpClient (Local)\r\nDllName: C:\\WINDOWS\\SYSTEM32\\w32time.DLL (Local)\r\nEnabled: 1 (Local)\r\nInputProvider: 1 (Local)\r\nAllowNonstandardModeCombinations: 1 (Local)\r\nResolvePeerBackoffMinutes: 15 (Local)\r\nResolvePeerBackoffMaxTimes: 7 (Local)\r\nCompatibilityFlags: 2147483648 (Local)\r\nEventLogFlags: 1 (Local)\r\nLargeSampleSkew: 3 (Local)\r\nSpecialPollInterval: 16384 (Local)\r\nType: NTP (Local)\r\nNtpServer: time.windows.com,0x9 (Local)\r\n\r\nNtpServer (Local)\r\nDllName: C:\\WINDOWS\\SYSTEM32\\w32time.DLL (Local)\r\nEnabled: 0 (Local)\r\nInputProvider: 0 (Local)\r\n\r\n\r\n"
+    },
+    {
+        "At":  "2026-10-25T14:15:46.2724144+01:00",
+        "Command":  "w32tm /query /status /verbose",
+        "ExitCode":  0,
+        "Output":  "Leap Indicator: 3(not synchronized)\r\nStratum: 0 (unspecified)\r\nPrecision: -23 (119.209ns per tick)\r\nRoot Delay: 0.1553198s\r\nRoot Dispersion: 9.3626761s\r\nReferenceId: 0x00000000 (unspecified)\r\nLast Successful Sync Time: 10/25/2026 11:30:06 AM\r\nSource: time.windows.com,0x9 \r\nPoll Interval: 10 (1024s)\r\n\r\nPhase Offset: 2.7493744s\r\nClockRate: 0.0156250s\r\nState Machine: 0 (Unset)\r\nTime Source Flags: 0 (None)\r\nServer Role: 0 (None)\r\nLast Sync Error: 1 (The computer did not resync because no time data was available.)\r\nTime since Last Good Sync Time: 9936.4274712s\r\n\r\n"
+    },
+    {
+        "At":  "2026-10-25T14:15:51.6785824+01:00",
+        "Command":  "w32tm /resync",
+        "ExitCode":  0,
+        "Output":  "Sending resync command to local computer\r\nThe command completed successfully.\r\n"
+    },
+    {
+        "At":  "2026-10-25T14:15:51.7758679+01:00",
+        "Command":  "w32tm /query /status /verbose",
+        "ExitCode":  0,
+        "Output":  "Leap Indicator: 0(no warning)\r\nStratum: 5 (secondary reference - syncd by (S)NTP)\r\nPrecision: -23 (119.209ns per tick)\r\nRoot Delay: 3.8056981s\r\nRoot Dispersion: 8.6919653s\r\nReferenceId: 0x33917B1D (source IP:  51.145.123.29)\r\nLast Successful Sync Time: 10/25/2026 2:15:51 PM\r\nSource: time.windows.com,0x9 \r\nPoll Interval: 10 (1024s)\r\n\r\nPhase Offset: -0.9218887s\r\nClockRate: 0.0156250s\r\nState Machine: 1 (Hold)\r\nTime Source Flags: 0 (None)\r\nServer Role: 0 (None)\r\nLast Sync Error: 0 (The command completed successfully.)\r\nTime since Last Good Sync Time: 0.0982893s\r\n\r\n"
+    },
+    {
+        "At":  "2026-10-25T14:15:51.8522971+01:00",
+        "Command":  "w32tm /query /source",
+        "ExitCode":  0,
+        "Output":  "time.windows.com,0x9 \r\n"
+    },
+    {
+        "At":  "2026-10-25T14:15:51.8926972+01:00",
+        "Command":  "w32tm /query /peers",
+        "ExitCode":  0,
+        "Output":  "#Peers: 1\r\n\r\nPeer: time.windows.com,0x9\r\nState: Active\r\nTime Remaining: 16379.9636603s\r\nMode: 3 (Client)\r\nStratum: 4 (secondary reference - syncd by (S)NTP)\r\nPeerPoll Interval: 10 (1024s)\r\nHostPoll Interval: 10 (1024s)\r\n"
+    },
+    {
+        "At":  "2026-10-25T14:15:51.9553566+01:00",
+        "Command":  "w32tm /query /configuration",
+        "ExitCode":  0,
+        "Output":  "[Configuration]\r\n\r\nEventLogFlags: 2 (Local)\r\nAnnounceFlags: 10 (Local)\r\nTimeJumpAuditOffset: 28800 (Local)\r\nMinPollInterval: 10 (Local)\r\nMaxPollInterval: 15 (Local)\r\nMaxNegPhaseCorrection: 54000 (Local)\r\nMaxPosPhaseCorrection: 54000 (Local)\r\nMaxAllowedPhaseOffset: 1 (Local)\r\n\r\nFrequencyCorrectRate: 4 (Local)\r\nPollAdjustFactor: 5 (Local)\r\nLargePhaseOffset: 50000000 (Local)\r\nSpikeWatchPeriod: 900 (Local)\r\nLocalClockDispersion: 10 (Local)\r\nHoldPeriod: 5 (Local)\r\nPhaseCorrectRate: 1 (Local)\r\nUpdateInterval: 360000 (Local)\r\n\r\n\r\n[TimeProviders]\r\n\r\nNtpClient (Local)\r\nDllName: C:\\WINDOWS\\SYSTEM32\\w32time.DLL (Local)\r\nEnabled: 1 (Local)\r\nInputProvider: 1 (Local)\r\nAllowNonstandardModeCombinations: 1 (Local)\r\nResolvePeerBackoffMinutes: 15 (Local)\r\nResolvePeerBackoffMaxTimes: 7 (Local)\r\nCompatibilityFlags: 2147483648 (Local)\r\nEventLogFlags: 1 (Local)\r\nLargeSampleSkew: 3 (Local)\r\nSpecialPollInterval: 16384 (Local)\r\nType: NTP (Local)\r\nNtpServer: time.windows.com,0x9 (Local)\r\n\r\nNtpServer (Local)\r\nDllName: C:\\WINDOWS\\SYSTEM32\\w32time.DLL (Local)\r\nEnabled: 0 (Local)\r\nInputProvider: 0 (Local)\r\n\r\n\r\n"
+    }
+]

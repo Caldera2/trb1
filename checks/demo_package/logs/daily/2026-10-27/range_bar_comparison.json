@@ -1,0 +1,587 @@
+{
+  "EURUSD": {
+    "M1": {
+      "count": 30,
+      "complete": true,
+      "high": 1.11679,
+      "low": 1.11643
+    },
+    "M5": {
+      "count": 6,
+      "complete": true,
+      "high": 1.11679,
+      "low": 1.11643
+    },
+    "EA_range_line": {
+      "Lagos": "2026-10-27T10:26:20.991000+01:00",
+      "line": "NS\t0\t10:26:20.991\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261027 range high=1.11679 low=1.11643 server [2026.10.27 08:00,2026.10.27 08:30)",
+      "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261027.log",
+      "line_number": 2,
+      "symbol": "EURUSD",
+      "magic": 26021201,
+      "message": "ORB|0|20261027 range high=1.11679 low=1.11643 server [2026.10.27 08:00,2026.10.27 08:30)"
+    },
+    "logged_high_low": [
+      1.11679,
+      1.11643
+    ],
+    "differences_points": {
+      "M1": [
+        0.0,
+        0.0
+      ],
+      "M5": [
+        0.0,
+        0.0
+      ]
+    },
+    "matches": true,
+    "crossings": [
+      {
+        "confirmation_broker": "2026-10-27 08:35:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793089800,
+          "open": 1.11651,
+          "high": 1.11651,
+          "low": 1.11624,
+          "close": 1.11628,
+          "tick_volume": 141,
+          "spread": 7,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793089500,
+          "open": 1.11667,
+          "high": 1.11669,
+          "low": 1.11648,
+          "close": 1.11651,
+          "tick_volume": 175,
+          "spread": 7,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 08:45:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793090400,
+          "open": 1.11641,
+          "high": 1.11649,
+          "low": 1.11624,
+          "close": 1.11625,
+          "tick_volume": 82,
+          "spread": 7,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793090100,
+          "open": 1.11628,
+          "high": 1.11644,
+          "low": 1.11627,
+          "close": 1.1164,
+          "tick_volume": 92,
+          "spread": 7,
+          "real_volume": 0
+        }
+      }
+    ],
+    "entry_bars_complete": true,
+    "unexplained_crossings": [
+      {
+        "confirmation_broker": "2026-10-27 08:35:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793089800,
+          "open": 1.11651,
+          "high": 1.11651,
+          "low": 1.11624,
+          "close": 1.11628,
+          "tick_volume": 141,
+          "spread": 7,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793089500,
+          "open": 1.11667,
+          "high": 1.11669,
+          "low": 1.11648,
+          "close": 1.11651,
+          "tick_volume": 175,
+          "spread": 7,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 08:45:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793090400,
+          "open": 1.11641,
+          "high": 1.11649,
+          "low": 1.11624,
+          "close": 1.11625,
+          "tick_volume": 82,
+          "spread": 7,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793090100,
+          "open": 1.11628,
+          "high": 1.11644,
+          "low": 1.11627,
+          "close": 1.1164,
+          "tick_volume": 92,
+          "spread": 7,
+          "real_volume": 0
+        }
+      }
+    ]
+  },
+  "GBPUSD": {
+    "M1": {
+      "count": 30,
+      "complete": true,
+      "high": 1.33347,
+      "low": 1.33295
+    },
+    "M5": {
+      "count": 6,
+      "complete": true,
+      "high": 1.33347,
+      "low": 1.33295
+    },
+    "EA_range_line": {
+      "Lagos": "2026-10-27T10:26:21.190000+01:00",
+      "line": "LM\t0\t10:26:21.190\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] ORB|0|20261027 range high=1.33347 low=1.33295 server [2026.10.27 08:00,2026.10.27 08:30)",
+      "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261027.log",
+      "line_number": 3,
+      "symbol": "GBPUSD",
+      "magic": 26021202,
+      "message": "ORB|0|20261027 range high=1.33347 low=1.33295 server [2026.10.27 08:00,2026.10.27 08:30)"
+    },
+    "logged_high_low": [
+      1.33347,
+      1.33295
+    ],
+    "differences_points": {
+      "M1": [
+        0.0,
+        0.0
+      ],
+      "M5": [
+        0.0,
+        0.0
+      ]
+    },
+    "matches": true,
+    "crossings": [
+      {
+        "confirmation_broker": "2026-10-27 08:50:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793090700,
+          "open": 1.33296,
+          "high": 1.33308,
+          "low": 1.3326,
+          "close": 1.33279,
+          "tick_volume": 271,
+          "spread": 9,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793090400,
+          "open": 1.33308,
+          "high": 1.3332600000000001,
+          "low": 1.33295,
+          "close": 1.33297,
+          "tick_volume": 176,
+          "spread": 7,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 09:00:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793091300,
+          "open": 1.33288,
+          "high": 1.33291,
+          "low": 1.3326799999999999,
+          "close": 1.33269,
+          "tick_volume": 217,
+          "spread": 7,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793091000,
+          "open": 1.3328,
+          "high": 1.333,
+          "low": 1.3327,
+          "close": 1.33289,
+          "tick_volume": 226,
+          "spread": 10,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 09:35:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793093400,
+          "open": 1.33288,
+          "high": 1.33297,
+          "low": 1.33223,
+          "close": 1.33236,
+          "tick_volume": 290,
+          "spread": 11,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793093100,
+          "open": 1.33271,
+          "high": 1.33296,
+          "low": 1.33267,
+          "close": 1.33289,
+          "tick_volume": 323,
+          "spread": 7,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 10:00:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793094900,
+          "open": 1.33289,
+          "high": 1.33289,
+          "low": 1.3323800000000001,
+          "close": 1.33254,
+          "tick_volume": 420,
+          "spread": 7,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793094600,
+          "open": 1.3326500000000001,
+          "high": 1.33292,
+          "low": 1.33258,
+          "close": 1.33287,
+          "tick_volume": 280,
+          "spread": 7,
+          "real_volume": 0
+        }
+      }
+    ],
+    "entry_bars_complete": true,
+    "unexplained_crossings": [
+      {
+        "confirmation_broker": "2026-10-27 08:50:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793090700,
+          "open": 1.33296,
+          "high": 1.33308,
+          "low": 1.3326,
+          "close": 1.33279,
+          "tick_volume": 271,
+          "spread": 9,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793090400,
+          "open": 1.33308,
+          "high": 1.3332600000000001,
+          "low": 1.33295,
+          "close": 1.33297,
+          "tick_volume": 176,
+          "spread": 7,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 09:00:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793091300,
+          "open": 1.33288,
+          "high": 1.33291,
+          "low": 1.3326799999999999,
+          "close": 1.33269,
+          "tick_volume": 217,
+          "spread": 7,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793091000,
+          "open": 1.3328,
+          "high": 1.333,
+          "low": 1.3327,
+          "close": 1.33289,
+          "tick_volume": 226,
+          "spread": 10,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 09:35:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793093400,
+          "open": 1.33288,
+          "high": 1.33297,
+          "low": 1.33223,
+          "close": 1.33236,
+          "tick_volume": 290,
+          "spread": 11,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793093100,
+          "open": 1.33271,
+          "high": 1.33296,
+          "low": 1.33267,
+          "close": 1.33289,
+          "tick_volume": 323,
+          "spread": 7,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 10:00:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793094900,
+          "open": 1.33289,
+          "high": 1.33289,
+          "low": 1.3323800000000001,
+          "close": 1.33254,
+          "tick_volume": 420,
+          "spread": 7,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793094600,
+          "open": 1.3326500000000001,
+          "high": 1.33292,
+          "low": 1.33258,
+          "close": 1.33287,
+          "tick_volume": 280,
+          "spread": 7,
+          "real_volume": 0
+        }
+      }
+    ]
+  },
+  "USDJPY": {
+    "M1": {
+      "count": 30,
+      "complete": true,
+      "high": 157.833,
+      "low": 157.699
+    },
+    "M5": {
+      "count": 6,
+      "complete": true,
+      "high": 157.833,
+      "low": 157.699
+    },
+    "EA_range_line": {
+      "Lagos": "2026-10-27T10:26:20.815000+01:00",
+      "line": "DP\t0\t10:26:20.815\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] ORB|0|20261027 range high=157.833 low=157.699 server [2026.10.27 08:00,2026.10.27 08:30)",
+      "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261027.log",
+      "line_number": 1,
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "message": "ORB|0|20261027 range high=157.833 low=157.699 server [2026.10.27 08:00,2026.10.27 08:30)"
+    },
+    "logged_high_low": [
+      157.833,
+      157.699
+    ],
+    "differences_points": {
+      "M1": [
+        0.0,
+        0.0
+      ],
+      "M5": [
+        0.0,
+        0.0
+      ]
+    },
+    "matches": true,
+    "crossings": [
+      {
+        "confirmation_broker": "2026-10-27 09:05:00",
+        "side": "BUY",
+        "closed": {
+          "time": 1793091600,
+          "open": 157.808,
+          "high": 157.863,
+          "low": 157.795,
+          "close": 157.857,
+          "tick_volume": 598,
+          "spread": 9,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793091300,
+          "open": 157.796,
+          "high": 157.809,
+          "low": 157.774,
+          "close": 157.807,
+          "tick_volume": 349,
+          "spread": 9,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 10:00:00",
+        "side": "BUY",
+        "closed": {
+          "time": 1793094900,
+          "open": 157.796,
+          "high": 157.861,
+          "low": 157.795,
+          "close": 157.86,
+          "tick_volume": 625,
+          "spread": 9,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793094600,
+          "open": 157.782,
+          "high": 157.818,
+          "low": 157.782,
+          "close": 157.796,
+          "tick_volume": 469,
+          "spread": 9,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 11:10:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793099100,
+          "open": 157.724,
+          "high": 157.724,
+          "low": 157.661,
+          "close": 157.661,
+          "tick_volume": 616,
+          "spread": 9,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793098800,
+          "open": 157.72,
+          "high": 157.772,
+          "low": 157.717,
+          "close": 157.723,
+          "tick_volume": 618,
+          "spread": 10,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 11:35:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793100600,
+          "open": 157.755,
+          "high": 157.757,
+          "low": 157.667,
+          "close": 157.687,
+          "tick_volume": 588,
+          "spread": 10,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793100300,
+          "open": 157.746,
+          "high": 157.763,
+          "low": 157.734,
+          "close": 157.754,
+          "tick_volume": 619,
+          "spread": 9,
+          "real_volume": 0
+        }
+      }
+    ],
+    "entry_bars_complete": true,
+    "unexplained_crossings": [
+      {
+        "confirmation_broker": "2026-10-27 09:05:00",
+        "side": "BUY",
+        "closed": {
+          "time": 1793091600,
+          "open": 157.808,
+          "high": 157.863,
+          "low": 157.795,
+          "close": 157.857,
+          "tick_volume": 598,
+          "spread": 9,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793091300,
+          "open": 157.796,
+          "high": 157.809,
+          "low": 157.774,
+          "close": 157.807,
+          "tick_volume": 349,
+          "spread": 9,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 10:00:00",
+        "side": "BUY",
+        "closed": {
+          "time": 1793094900,
+          "open": 157.796,
+          "high": 157.861,
+          "low": 157.795,
+          "close": 157.86,
+          "tick_volume": 625,
+          "spread": 9,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793094600,
+          "open": 157.782,
+          "high": 157.818,
+          "low": 157.782,
+          "close": 157.796,
+          "tick_volume": 469,
+          "spread": 9,
+          "real_volume": 0
+        }
+      },
+      {
+        "confirmation_broker": "2026-10-27 11:10:00",
+        "side": "SELL",
+        "closed": {
+          "time": 1793099100,
+          "open": 157.724,
+          "high": 157.724,
+          "low": 157.661,
+          "close": 157.661,
+          "tick_volume": 616,
+          "spread": 9,
+          "real_volume": 0
+        },
+        "previous": {
+          "time": 1793098800,
+          "open": 157.72,
+          "high": 157.772,
+          "low": 157.717,
+          "close": 157.723,
+          "tick_volume": 618,
+          "spread": 10,
+          "real_volume": 0
+        }
+      }
+    ]
+  }
+}

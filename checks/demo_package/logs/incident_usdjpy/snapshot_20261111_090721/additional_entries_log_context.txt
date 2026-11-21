@@ -1,0 +1,9 @@
+DI	0	07:35:01.161	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] SIZING budget=48.64550000 final_volume=0.51000000 native_SL_loss=47.94000000 entry=1.33337 SL=1.33431 currency=USD
+DP	0	07:35:01.173	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] SIZING budget=48.64550000 final_volume=0.81000000 native_SL_loss=48.60000000 entry=1.11523 SL=1.11583 currency=USD
+DG	0	07:40:02.508	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] SIZING budget=48.79250000 final_volume=0.84000000 native_SL_loss=48.66000000 entry=158.895 SL=158.803 currency=USD
+FM	0	09:05:00.114	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] SIZING budget=46.27550000 final_volume=0.87000000 native_SL_loss=46.11000000 entry=1.11530 SL=1.11583 currency=USD
+FH	0	09:05:00.950	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Recovered position 1452937759 original risk=0.00053
+MF	0	09:10:00.838	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452937759 position=1452937759 exposure_magic=26021201 lots=0.87000000
+FD	0	09:15:00.263	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=1452937759 position=1452937759 exposure_magic=26021201 lots=0.87000000
+KG	0	09:15:00.375	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] SIZING budget=48.79850000 final_volume=0.62000000 native_SL_loss=48.41000000 entry=158.927 SL=158.803 currency=USD
+MR	0	09:15:00.946	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Recovered position 1452969472 original risk=0.125

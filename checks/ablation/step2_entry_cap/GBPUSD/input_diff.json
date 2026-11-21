@@ -1,0 +1,11 @@
+{
+  "previous_stage": "step1_sizing",
+  "changes": {
+    "InpMaxTrades": {
+      "before": "0",
+      "after": "1"
+    }
+  },
+  "input_count": 78,
+  "preset_sha256": "33ed3abd70b2a6bb088c77af3467f9f1ab0382c1514e12e9f6a09af32997486c"
+}

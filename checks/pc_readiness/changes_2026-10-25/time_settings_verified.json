@@ -1,0 +1,30 @@
+{
+  "automatic_time_enabled": true,
+  "visible_sync_status": [
+    {
+      "type": "Group",
+      "id": "",
+      "text": "Sync now"
+    },
+    {
+      "type": "Text",
+      "id": "",
+      "text": "Sync now"
+    },
+    {
+      "type": "Text",
+      "id": "SystemSettings_DateTime_ForceSync_ValueTextBlock",
+      "text": "Last successful time synchronization: \u200e10/\u200e25/\u200e2026 2:23:42 AM"
+    },
+    {
+      "type": "Text",
+      "id": "SystemSettings_DateTime_ForceSync_CheckMark",
+      "text": "\ue0e7"
+    },
+    {
+      "type": "Button",
+      "id": "SystemSettings_DateTime_ForceSync_Button",
+      "text": "Sync now"
+    }
+  ]
+}

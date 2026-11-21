@@ -1,0 +1,8 @@
+{
+  "symbol": "GBPUSD",
+  "magic": 26021202,
+  "inputs": 76,
+  "sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256",
+  "validated_set_sha256": "52d4bc59c53379c5cc77b2d8c5a956a35d049fdeb2580aacf0d4abe7c5ea3765",
+  "only_difference": "InpMagic"
+}

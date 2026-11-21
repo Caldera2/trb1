@@ -1,0 +1,17 @@
+{
+  "program": "ORB_Log_Core_Reference",
+  "checks": 23,
+  "failures": 0,
+  "native_OrderSend_calls": 6,
+  "diagnostic_lines": [],
+  "no_request_snapshots": [
+    "2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L1 missing bars requests_before=0 requests_after=0 positions=0 orders=0",
+    "2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L1 missing current bar requests_before=0 requests_after=0 positions=0 orders=0",
+    "2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 other magic position requests_before=1 requests_after=1 positions=1 orders=0",
+    "2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 forced position restore failure requests_before=1 requests_after=1 positions=1 orders=0",
+    "2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 own magic position requests_before=3 requests_after=3 positions=1 orders=0"
+  ],
+  "history_quality": "100% real ticks",
+  "native_orders": 6,
+  "native_deals": 7
+}

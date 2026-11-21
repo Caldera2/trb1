@@ -1,0 +1,68 @@
+[
+  {
+    "symbol": "EURUSD",
+    "previous_trades": 47,
+    "current_trades": 47,
+    "orders_identical": true,
+    "deals_identical": true,
+    "all_audit_rows_identical": true,
+    "previous_net_USD": "50.15",
+    "current_net_USD": "50.15",
+    "blocks_unchanged": true,
+    "block_counts": {
+      "EMA": 72,
+      "spread": 0,
+      "minimum_lot": 0,
+      "weekday": 0,
+      "other_filter": 0
+    },
+    "BE_changes": 23,
+    "time_exits": 2,
+    "mechanics_status": "PASS",
+    "all_76_inputs_match": true
+  },
+  {
+    "symbol": "GBPUSD",
+    "previous_trades": 49,
+    "current_trades": 49,
+    "orders_identical": true,
+    "deals_identical": true,
+    "all_audit_rows_identical": true,
+    "previous_net_USD": "-27.16",
+    "current_net_USD": "-27.16",
+    "blocks_unchanged": true,
+    "block_counts": {
+      "EMA": 66,
+      "spread": 2,
+      "minimum_lot": 0,
+      "weekday": 0,
+      "other_filter": 0
+    },
+    "BE_changes": 22,
+    "time_exits": 0,
+    "mechanics_status": "PASS",
+    "all_76_inputs_match": true
+  },
+  {
+    "symbol": "USDJPY",
+    "previous_trades": 41,
+    "current_trades": 41,
+    "orders_identical": true,
+    "deals_identical": true,
+    "all_audit_rows_identical": true,
+    "previous_net_USD": "61.24",
+    "current_net_USD": "61.24",
+    "blocks_unchanged": true,
+    "block_counts": {
+      "EMA": 74,
+      "spread": 0,
+      "minimum_lot": 0,
+      "weekday": 0,
+      "other_filter": 0
+    },
+    "BE_changes": 23,
+    "time_exits": 2,
+    "mechanics_status": "PASS",
+    "all_76_inputs_match": true
+  }
+]

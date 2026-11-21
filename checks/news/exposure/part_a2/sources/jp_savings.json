@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/sav/2.html",
+  "retrieved_utc": "2026-11-18T10:32:24.970792+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/sav/2.html",
+  "content_type": "text/html",
+  "bytes": 9819,
+  "sha256": "15802aa43a6189c3b0cdb4ce923e8c0448f3f8f06dd6d59f20d21d131e1e744b",
+  "snapshot": "jp_savings.body"
+}

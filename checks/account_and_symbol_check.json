@@ -1,0 +1,16 @@
+{
+  "demo": true,
+  "currency": "USD",
+  "balance": 994.04,
+  "equity": 994.04,
+  "leverage": 1000,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "symbol": "XAUUSD",
+  "minimum_volume": 0.01,
+  "volume_step": 0.01,
+  "contract_size": 100.0,
+  "tick_size": 0.01,
+  "tick_value_loss": 1.0,
+  "maxbars": 500000
+}

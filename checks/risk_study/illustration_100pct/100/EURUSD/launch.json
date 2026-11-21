@@ -1,0 +1,11 @@
+{
+  "started_UTC": "2026-11-12T18:16:56.516949+00:00",
+  "pid": 10036,
+  "command": [
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+    "/portable",
+    "/skipupdate",
+    "/config:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\illustration_100pct\\100\\EURUSD\\tester.ini"
+  ],
+  "label": "ILLUSTRATION ONLY - NOT A TRADING PLAN"
+}

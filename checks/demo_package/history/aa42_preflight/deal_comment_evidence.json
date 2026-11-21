@@ -1,0 +1,142 @@
+[
+  {
+    "run": "EURUSD",
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\EURUSD\\deals.csv",
+    "line": 44,
+    "deal": {
+      "Time": "2026.09.01 17:00:00",
+      "Deal": "43",
+      "Symbol": "EURUSD",
+      "Type": "buy",
+      "Direction": "out",
+      "Volume": "0.07",
+      "Price": "1.16009",
+      "Order": "43",
+      "Commission": "0.00",
+      "Swap": "0.00",
+      "Profit": "0.77",
+      "Balance": "1 008.80",
+      "Comment": "ORB|TIMEEXIT"
+    }
+  },
+  {
+    "run": "EURUSD",
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\EURUSD\\deals.csv",
+    "line": 90,
+    "deal": {
+      "Time": "2026.10.12 17:00:00",
+      "Deal": "89",
+      "Symbol": "EURUSD",
+      "Type": "buy",
+      "Direction": "out",
+      "Volume": "0.04",
+      "Price": "1.11756",
+      "Order": "89",
+      "Commission": "0.00",
+      "Swap": "0.00",
+      "Profit": "7.56",
+      "Balance": "1 038.61",
+      "Comment": "ORB|TIMEEXIT"
+    }
+  },
+  {
+    "run": "USDJPY",
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\USDJPY\\deals.csv",
+    "line": 56,
+    "deal": {
+      "Time": "2026.09.18 17:00:00",
+      "Deal": "55",
+      "Symbol": "USDJPY",
+      "Type": "sell",
+      "Direction": "out",
+      "Volume": "0.02",
+      "Price": "157.877",
+      "Order": "55",
+      "Commission": "0.00",
+      "Swap": "0.00",
+      "Profit": "4.94",
+      "Balance": "1 012.87",
+      "Comment": "ORB|TIMEEXIT"
+    }
+  },
+  {
+    "run": "USDJPY",
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\USDJPY\\deals.csv",
+    "line": 76,
+    "deal": {
+      "Time": "2026.10.12 17:00:00",
+      "Deal": "75",
+      "Symbol": "USDJPY",
+      "Type": "sell",
+      "Direction": "out",
+      "Volume": "0.07",
+      "Price": "158.640",
+      "Order": "75",
+      "Commission": "0.00",
+      "Swap": "0.00",
+      "Profit": "8.52",
+      "Balance": "1 045.82",
+      "Comment": "ORB|TIMEEXIT"
+    }
+  },
+  {
+    "run": "recovery_harness",
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\harness\\EURUSD\\deals.csv",
+    "line": 44,
+    "deal": {
+      "Time": "2026.09.01 17:00:00",
+      "Deal": "43",
+      "Symbol": "EURUSD",
+      "Type": "buy",
+      "Direction": "out",
+      "Volume": "0.07",
+      "Price": "1.16009",
+      "Order": "43",
+      "Commission": "0.00",
+      "Swap": "0.00",
+      "Profit": "0.77",
+      "Balance": "1 008.80",
+      "Comment": "ORB|TIMEEXIT"
+    }
+  },
+  {
+    "run": "recovery_harness",
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\harness\\EURUSD\\deals.csv",
+    "line": 46,
+    "deal": {
+      "Time": "2026.09.02 09:55:00",
+      "Deal": "45",
+      "Symbol": "EURUSD",
+      "Type": "buy",
+      "Direction": "out",
+      "Volume": "0.05",
+      "Price": "1.15709",
+      "Order": "45",
+      "Commission": "0.00",
+      "Swap": "0.00",
+      "Profit": "-0.35",
+      "Balance": "1 008.45",
+      "Comment": "ORB|DAILYLOSS"
+    }
+  },
+  {
+    "run": "recovery_harness",
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\harness\\EURUSD\\deals.csv",
+    "line": 96,
+    "deal": {
+      "Time": "2026.10.12 17:00:00",
+      "Deal": "95",
+      "Symbol": "EURUSD",
+      "Type": "buy",
+      "Direction": "out",
+      "Volume": "0.04",
+      "Price": "1.11756",
+      "Order": "95",
+      "Commission": "0.00",
+      "Swap": "0.00",
+      "Profit": "7.56",
+      "Balance": "1 042.01",
+      "Comment": "ORB|TIMEEXIT"
+    }
+  }
+]

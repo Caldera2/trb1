@@ -1,0 +1,125 @@
+{
+  "broker_date": "2026-10-27",
+  "phase": "PRE_START",
+  "daily_verdict": "INVESTIGATE: AFTER_SESSION completed late",
+  "host_clean_status": "NOT CLEAN",
+  "session_window_Lagos": [
+    "07:00",
+    "16:00"
+  ],
+  "conditions": [
+    "no logger gap greater than 120 seconds including session boundaries",
+    "no unplanned restart",
+    "no disconnect during session (logger, terminal journal and observer evidence)"
+  ],
+  "Sunday_shutdown_and_Monday_morning_restart": "User confirmed both intentional",
+  "Monday_1631_restart_intent": "Awaiting optional user clarification; outside Tuesday qualification window",
+  "phone_power_and_timeout": "USER CONFIRMED: phone charging; hotspot auto-off disabled",
+  "yesterday_baselines": "Six lines at 08:48/09:00 Lagos all 994.04; no zero baseline",
+  "clock_check": "time.is 0.6 seconds behind, accuracy +/-0.676 seconds; no resync threshold met; Windows Time leap 3 reported separately",
+  "no_MT5_setting_changes": true,
+  "planned_reboot_test": "Wednesday 2026-10-28 after 16:00 Lagos, flat account; NOT EXERCISED",
+  "official_start": "2026-11-02 conditional on all four qualification days clean",
+  "phone_confirmation": {
+    "recorded_UTC": "2026-10-27T04:58:36.790878+00:00",
+    "user_reply": "the phone is charging hotspot is not on auto disable",
+    "phone_charging": true,
+    "hotspot_auto_off_disabled": true,
+    "verification_basis": "User confirmation; not independently inspected from PC",
+    "Monday_1631_restart_intent": "Not answered in this reply; remains unconfirmed"
+  },
+  "session_status": "INTERRUPTED",
+  "comparison_eligible": false,
+  "host_failure_evidence": "host_interruption.json",
+  "host_failure_recorded_UTC": "2026-10-27T09:31:21.453103+00:00",
+  "official_start_status": "NOT QUALIFIED for 2 November under required all-four-days-clean gate. Delay or VPS/new clean qualification needed; no new start date or migration selected.",
+  "today_sleep_intent": "USER CONFIRMED: closed lid and unplugged PC while travelling; resulting session interrupted",
+  "current_time_sync": "Leap 0, stratum 5, time.windows.com, last successful synchronization 10:26:28; no resync command run by agent",
+  "current_PC_power": "19:27 Lagos: on mains and charging, battery 75%",
+  "today_sleep_intent_confirmed": true,
+  "travel_interruption_confirmation": {
+    "recorded_UTC": "2026-10-27T09:52:16.960725+00:00",
+    "user_reply": "yes i did\ni was travelling",
+    "confirmed_actions": [
+      "closed the lid",
+      "unplugged the PC"
+    ],
+    "context": "travelling",
+    "scope": "27 October lid/power question; does not answer Monday 16:31 restart intent",
+    "interpretation": "Travel-related operator interruption explains the lid and power context. Windows standby/hibernate events remain system observations; no unexplained reboot or charger fault inferred.",
+    "host_clean_status": "NOT CLEAN: missing session coverage and disconnect remain disqualifying regardless of intent"
+  },
+  "unexplained_reboot_inferred_today": false,
+  "charger_fault_inferred_today": false,
+  "live_test_continuation": {
+    "recorded_UTC": "2026-10-27T09:55:26.162918+00:00",
+    "user_choice": "Continue live-demo testing",
+    "requested_basket": [
+      "EURUSD",
+      "GBPUSD",
+      "USDJPY",
+      "BTCUSD",
+      "ETHUSD",
+      "SOLUSD"
+    ],
+    "current_new_entry_available": [
+      "EURUSD",
+      "GBPUSD",
+      "USDJPY"
+    ],
+    "currently_close_only": [
+      "BTCUSD",
+      "ETHUSD",
+      "SOLUSD"
+    ],
+    "action": "Continue the existing three frozen forex instances; crypto new-entry verification blocked by broker trade mode",
+    "no_tester_run": true,
+    "no_session_reset_or_replay": true,
+    "host_classification_unchanged": "NOT CLEAN / interrupted PRE_START; no official counting",
+    "inputs_magics_and_trading_controls_unchanged": true
+  },
+  "final_review": {
+    "captured_UTC": "2026-10-27T18:28:13.680914+00:00",
+    "captured_Lagos": "2026-10-27T19:28:13.680914+01:00",
+    "verdict": "INVESTIGATE",
+    "host_clean_status": "NOT CLEAN",
+    "trade_count": 0,
+    "current_positions": 0,
+    "current_orders": 0,
+    "MT5_PID": 14572,
+    "connected": true,
+    "algo_trading": true,
+    "session_logger_gaps_UTC": [
+      {
+        "from_UTC": "2026-10-27T05:38:26+00:00",
+        "to_UTC": "2026-10-27T09:26:12+00:00",
+        "seconds": 13666.0
+      },
+      {
+        "from_UTC": "2026-10-27T13:05:08+00:00",
+        "to_UTC": "2026-10-27T17:54:46+00:00",
+        "seconds": 17378.0
+      }
+    ],
+    "session_disconnected_samples": 142,
+    "daily_rule_counts": {
+      "NOT EXERCISED": 21,
+      "PASS": 6,
+      "INVESTIGATE": 9
+    },
+    "rule_rows": 36,
+    "ranges_match_native_M1_M5": true,
+    "installed_frozen_hashes_match": true,
+    "morning_intent": "User confirmed lid closure and unplugging while travelling",
+    "afternoon_event": "Windows Explorer power-off request at 14:05:58 Lagos; subsequent sleep/hibernate; new MT5 PID started 18:54:36. Intent not confirmed.",
+    "recorder": "Recorder process absent; final report not produced automatically at 16:05. This late review was performed read-only at user follow-up.",
+    "baseline_26Oct": "All six 08:48/09:00 lines 994.04; no zero baseline",
+    "commission_today": "NOT EXERCISED: no trades; first closed position on 26 October had zero costs",
+    "official_start": "Not qualified under original four-clean-days gate. No replacement date selected.",
+    "next_prestart_session": "Wednesday 28 October: range 07:00-07:30 Lagos; entries possible 07:35 until before 11:00; hard exit 16:00",
+    "no_terminal_or_PC_setting_changes": true
+  },
+  "recorder_status": "STOPPED with host interruption; late read-only review completed",
+  "afternoon_poweroff_intent": "UNCONFIRMED: Explorer request 14:05:58 Lagos",
+  "current_MT5": "19:28 Lagos: PID 14572, connected, Algo Trading enabled, no position/order"
+}

@@ -1,0 +1,35 @@
+{
+  "observed_UTC": "2026-11-12T18:44:56.244918+00:00",
+  "native_cases": 6,
+  "native_input_comparisons": 456,
+  "native_input_mismatches": 0,
+  "native_history_quality": [
+    "100% real ticks"
+  ],
+  "execution_error_lines": 0,
+  "live_EA_files_unchanged": true,
+  "new_registration_unchanged": true,
+  "original_registration_unchanged": true,
+  "frozen_binary_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "frozen_source_sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+  "native_successful_cases": 6,
+  "control_metrics_unchanged": {
+    "EURUSD": true,
+    "GBPUSD": true,
+    "USDJPY": true
+  },
+  "live_PID_unchanged": true,
+  "research_terminal_closed": true,
+  "free_disk_GiB": 5.111164093017578,
+  "live_observation": {
+    "PID": 7136,
+    "connected": true,
+    "algo_trading": true,
+    "account": 5636781,
+    "server": "Headway-Demo",
+    "balance": 1108.9,
+    "equity": 1108.9,
+    "open_positions": 0,
+    "pending_orders": 0
+  }
+}

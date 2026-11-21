@@ -1,0 +1,10 @@
+{
+  "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+  "retrieved_utc": "2026-11-18T10:32:28.003424+00:00",
+  "status": 200,
+  "response_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 113251,
+  "sha256": "87f1db2728ac7f69cbe7b62147e273a35d5cfae5aa25d089ab95a8553bcfafdd",
+  "snapshot": "ecb_weekly.body"
+}

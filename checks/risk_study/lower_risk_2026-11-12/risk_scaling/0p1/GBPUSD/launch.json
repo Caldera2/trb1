@@ -1,0 +1,11 @@
+{
+  "started_UTC": "2026-11-12T18:35:30.608043+00:00",
+  "pid": 21748,
+  "command": [
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+    "/portable",
+    "/skipupdate",
+    "/config:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\lower_risk_2026-11-12\\risk_scaling\\0p1\\GBPUSD\\tester.ini"
+  ],
+  "label": "FROZEN RISK-SCALING RESEARCH"
+}

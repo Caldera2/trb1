@@ -1,0 +1,154 @@
+[
+  {
+    "symbol": "BTCUSD",
+    "date": "2026-07-22",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 66365.61,
+      "low": 66027.2
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 66365.61,
+      "low": 66027.2
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2026-08-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 69656.29,
+      "low": 69439.54
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 69656.29,
+      "low": 69439.54
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2026-09-15",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 77635.49,
+      "low": 77288.9
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 77635.49,
+      "low": 77288.9
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2026-10-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 82098.21,
+      "low": 81960.83
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 82098.21,
+      "low": 81960.83
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 70508.52,
+      "low": 70251.51
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 70508.52,
+      "low": 70251.51
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 67923.34,
+      "low": 67467.09
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 67923.34,
+      "low": 67467.09
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "16:30",
+    "server_end": "17:00",
+    "M1": {
+      "bars": 30,
+      "high": 69078.66,
+      "low": 68158.83
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 69078.66,
+      "low": 68158.83
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "15:30",
+    "server_end": "16:00",
+    "M1": {
+      "bars": 30,
+      "high": 69282.58,
+      "low": 68711.31
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 69282.58,
+      "low": 68711.31
+    }
+  }
+]

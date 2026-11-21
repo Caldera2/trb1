@@ -1,0 +1,374 @@
+[
+  {
+    "handle": 68128,
+    "title": "USDCAD,M5"
+  },
+  {
+    "handle": 68130,
+    "title": ""
+  },
+  {
+    "handle": 68134,
+    "title": "0.00"
+  },
+  {
+    "handle": 68120,
+    "title": "USDJPY,M5"
+  },
+  {
+    "handle": 68122,
+    "title": ""
+  },
+  {
+    "handle": 68126,
+    "title": "0.00"
+  },
+  {
+    "handle": 68112,
+    "title": "GBPUSD,M5"
+  },
+  {
+    "handle": 68114,
+    "title": ""
+  },
+  {
+    "handle": 68118,
+    "title": "0.00"
+  },
+  {
+    "handle": 68104,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 68106,
+    "title": ""
+  },
+  {
+    "handle": 68110,
+    "title": "0.00"
+  },
+  {
+    "handle": 67892,
+    "title": "EURUSD,H1"
+  },
+  {
+    "handle": 67894,
+    "title": ""
+  },
+  {
+    "handle": 67898,
+    "title": "0.00"
+  },
+  {
+    "handle": 67900,
+    "title": "USDCHF,H1"
+  },
+  {
+    "handle": 67902,
+    "title": ""
+  },
+  {
+    "handle": 67906,
+    "title": "0.00"
+  },
+  {
+    "handle": 67908,
+    "title": "GBPUSD,H1"
+  },
+  {
+    "handle": 67910,
+    "title": ""
+  },
+  {
+    "handle": 67914,
+    "title": "0.00"
+  },
+  {
+    "handle": 67916,
+    "title": "USDJPY,H1"
+  },
+  {
+    "handle": 67918,
+    "title": ""
+  },
+  {
+    "handle": 67922,
+    "title": "0.00"
+  },
+  {
+    "handle": 67926,
+    "title": "XAUUSD,M5"
+  },
+  {
+    "handle": 67928,
+    "title": ""
+  },
+  {
+    "handle": 67932,
+    "title": "0.00"
+  },
+  {
+    "handle": 133460,
+    "title": "XAUUSD,M5"
+  },
+  {
+    "handle": 198250,
+    "title": ""
+  },
+  {
+    "handle": 67934,
+    "title": "0.00"
+  },
+  {
+    "handle": 67936,
+    "title": "XAUUSD,M5"
+  },
+  {
+    "handle": 67938,
+    "title": ""
+  },
+  {
+    "handle": 67942,
+    "title": "0.00"
+  },
+  {
+    "handle": 67944,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 67946,
+    "title": ""
+  },
+  {
+    "handle": 67950,
+    "title": "0.00"
+  },
+  {
+    "handle": 67952,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 67954,
+    "title": ""
+  },
+  {
+    "handle": 67958,
+    "title": "0.00"
+  },
+  {
+    "handle": 67960,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 67962,
+    "title": ""
+  },
+  {
+    "handle": 67966,
+    "title": "0.00"
+  },
+  {
+    "handle": 67968,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 67970,
+    "title": ""
+  },
+  {
+    "handle": 67974,
+    "title": "0.00"
+  },
+  {
+    "handle": 67976,
+    "title": "GBPUSD,M5"
+  },
+  {
+    "handle": 67978,
+    "title": ""
+  },
+  {
+    "handle": 67982,
+    "title": "0.00"
+  },
+  {
+    "handle": 67984,
+    "title": "USDJPY,M5"
+  },
+  {
+    "handle": 67986,
+    "title": ""
+  },
+  {
+    "handle": 67990,
+    "title": "0.00"
+  },
+  {
+    "handle": 67992,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 67994,
+    "title": ""
+  },
+  {
+    "handle": 67998,
+    "title": "0.00"
+  },
+  {
+    "handle": 68000,
+    "title": "GBPUSD,M5"
+  },
+  {
+    "handle": 68002,
+    "title": ""
+  },
+  {
+    "handle": 68006,
+    "title": "0.00"
+  },
+  {
+    "handle": 68008,
+    "title": "USDJPY,M5"
+  },
+  {
+    "handle": 68010,
+    "title": ""
+  },
+  {
+    "handle": 68014,
+    "title": "0.00"
+  },
+  {
+    "handle": 68016,
+    "title": "XAUUSD,M5"
+  },
+  {
+    "handle": 68018,
+    "title": ""
+  },
+  {
+    "handle": 68022,
+    "title": "0.00"
+  },
+  {
+    "handle": 68024,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 68026,
+    "title": ""
+  },
+  {
+    "handle": 68030,
+    "title": "0.00"
+  },
+  {
+    "handle": 68032,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 68034,
+    "title": ""
+  },
+  {
+    "handle": 68038,
+    "title": "0.00"
+  },
+  {
+    "handle": 68040,
+    "title": "GBPUSD,M5"
+  },
+  {
+    "handle": 68042,
+    "title": ""
+  },
+  {
+    "handle": 68046,
+    "title": "0.00"
+  },
+  {
+    "handle": 68048,
+    "title": "USDJPY,M5"
+  },
+  {
+    "handle": 68050,
+    "title": ""
+  },
+  {
+    "handle": 68054,
+    "title": "0.00"
+  },
+  {
+    "handle": 68056,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 68058,
+    "title": ""
+  },
+  {
+    "handle": 68062,
+    "title": "0.00"
+  },
+  {
+    "handle": 68064,
+    "title": "GBPUSD,M5"
+  },
+  {
+    "handle": 68066,
+    "title": ""
+  },
+  {
+    "handle": 68070,
+    "title": "0.00"
+  },
+  {
+    "handle": 68072,
+    "title": "USDJPY,M5"
+  },
+  {
+    "handle": 68074,
+    "title": ""
+  },
+  {
+    "handle": 68078,
+    "title": "0.00"
+  },
+  {
+    "handle": 68080,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 68082,
+    "title": ""
+  },
+  {
+    "handle": 68086,
+    "title": "0.00"
+  },
+  {
+    "handle": 68088,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 68090,
+    "title": ""
+  },
+  {
+    "handle": 68094,
+    "title": "0.00"
+  },
+  {
+    "handle": 68096,
+    "title": "EURUSD,M5"
+  },
+  {
+    "handle": 68098,
+    "title": ""
+  },
+  {
+    "handle": 68102,
+    "title": "0.00"
+  }
+]

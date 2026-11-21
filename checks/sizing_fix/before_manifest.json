@@ -1,0 +1,50 @@
+{
+  "created_UTC": "2026-10-21T23:06:46.814889+00:00",
+  "files": {
+    "ORB_EA.mq5": {
+      "workspace": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.mq5",
+      "installed": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "sha256": "5e06fe4c2e8d9c5e419139c75837dbf199b9763b68ba48ab54ed57db6803773b",
+      "bytes": 53861,
+      "mtime_UTC": "2026-10-21T18:02:15.908356+00:00"
+    },
+    "ORB_EA.ex5": {
+      "workspace": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.ex5",
+      "installed": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "sha256": "41c2bdc38624f0114dd3f05704bbed2a4291068001df9ca02225dc1bd16a33bf",
+      "bytes": 131184,
+      "mtime_UTC": "2026-10-21T18:02:54.301684+00:00"
+    },
+    "ORB_Common.mqh": {
+      "workspace": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Common.mqh",
+      "installed": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "bytes": 6212,
+      "mtime_UTC": "2026-10-21T11:52:24.644959+00:00"
+    },
+    "ORB_Range_Check.mq5": {
+      "workspace": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.mq5",
+      "installed": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.mq5",
+      "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "bytes": 2802,
+      "mtime_UTC": "2026-10-21T12:22:05.400958+00:00"
+    },
+    "ORB_Range_Check.ex5": {
+      "workspace": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.ex5",
+      "installed": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.ex5",
+      "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "bytes": 17756,
+      "mtime_UTC": "2026-10-21T18:02:55.430501+00:00"
+    }
+  },
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "balance": 994.04,
+    "equity": 994.04,
+    "currency": "USD",
+    "leverage": 1000,
+    "positions": 0,
+    "orders": 0
+  }
+}

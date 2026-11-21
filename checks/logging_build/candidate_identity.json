@@ -1,0 +1,14 @@
+{
+  "ORB_EA.mq5": {
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\failed_compile_candidate\\ORB_EA.mq5",
+    "sha256": "a55108c79dbb96aaf05b0b543ed0e209ca946043ffb09bc03df1315e27580eea",
+    "bytes": 59411,
+    "mtime_UTC": "2026-10-22T11:41:39.259569+00:00"
+  },
+  "ORB_EA.ex5": {
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\failed_compile_candidate\\ORB_EA.ex5",
+    "sha256": "a14bd37570fac0e5e413e6c7f2c06c545480f4690f9fd2c4f5cb1df7929323ab",
+    "bytes": 141886,
+    "mtime_UTC": "2026-10-22T11:42:33.412523+00:00"
+  }
+}

@@ -1,0 +1,34 @@
+HOLD_TEST_RESULT checks=32 failures=0 native_order_requests=0
+LIVE_AUDIT login=5636781 demo=true connected=1 balance=972.91 equity=972.91 positions_before=0 positions_after=0 orders_before=0 orders_after=0
+CHART id=128968168864101562 symbol=EURUSD period=16385 expert=(null) window=68300
+CHART id=128968169024912109 symbol=USDCHF period=16385 expert=(null) window=68310
+CHART id=128968168951083984 symbol=GBPUSD period=16385 expert=(null) window=68316
+CHART id=128968169154443359 symbol=USDJPY period=16385 expert=(null) window=68324
+CHART id=79501039465557 symbol=XAUUSD period=5 expert=(null) window=68332
+CHART id=79677105273817 symbol=XAUUSD period=5 expert=(null) window=68340
+CHART id=79686811061993 symbol=XAUUSD period=5 expert=(null) window=68348
+CHART id=79691422921850 symbol=EURUSD period=5 expert=(null) window=68356
+CHART id=79700624144065 symbol=EURUSD period=5 expert=(null) window=68364
+CHART id=79703438502747 symbol=EURUSD period=5 expert=(null) window=68372
+CHART id=79718124273137 symbol=EURUSD period=5 expert=(null) window=68390
+CHART id=79728205086197 symbol=GBPUSD period=5 expert=(null) window=68404
+CHART id=79748611997890 symbol=USDJPY period=5 expert=(null) window=658210
+CHART id=79884503154513 symbol=EURUSD period=5 expert=(null) window=68414
+CHART id=79884732060045 symbol=GBPUSD period=5 expert=(null) window=68422
+CHART id=79885054067529 symbol=USDJPY period=5 expert=(null) window=68430
+CHART id=79885674334136 symbol=XAUUSD period=5 expert=(null) window=68438
+CHART id=80299924617592 symbol=EURUSD period=5 expert=(null) window=68446
+CHART id=80300984347285 symbol=EURUSD period=5 expert=(null) window=68454
+CHART id=80301406104840 symbol=GBPUSD period=5 expert=(null) window=68462
+CHART id=80302009622756 symbol=USDJPY period=5 expert=(null) window=68470
+CHART id=80357736609008 symbol=EURUSD period=5 expert=(null) window=68478
+CHART id=80358311285997 symbol=GBPUSD period=5 expert=(null) window=68486
+CHART id=80360295606970 symbol=USDJPY period=5 expert=(null) window=68494
+CHART id=80363194362754 symbol=EURUSD period=5 expert=(null) window=68502
+CHART id=80365086886819 symbol=EURUSD period=5 expert=(null) window=68510
+CHART id=80366279050831 symbol=EURUSD period=5 expert=(null) window=68518
+CHART id=82284240355065 symbol=EURUSD period=5 expert=ORB_EA window=68526
+CHART id=82284247989037 symbol=GBPUSD period=5 expert=ORB_EA window=68534
+CHART id=82284254418140 symbol=USDJPY period=5 expert=ORB_EA window=68542
+CHART id=82368160752674 symbol=USDCAD period=5 expert=Equity_Logger window=68550
+CHART id=83768727534863 symbol=EURUSD period=16385 expert=(null) window=68558

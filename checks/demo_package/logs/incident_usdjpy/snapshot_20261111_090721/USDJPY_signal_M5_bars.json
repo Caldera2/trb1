@@ -1,0 +1,38 @@
+{
+  "bars": [
+    {
+      "time": 1794385800,
+      "open": 158.868,
+      "high": 158.871,
+      "low": 158.854,
+      "close": 158.869,
+      "tick_volume": 308,
+      "spread": 9,
+      "real_volume": 0
+    },
+    {
+      "time": 1794386100,
+      "open": 158.87,
+      "high": 158.896,
+      "low": 158.868,
+      "close": 158.887,
+      "tick_volume": 273,
+      "spread": 9,
+      "real_volume": 0
+    },
+    {
+      "time": 1794386400,
+      "open": 158.886,
+      "high": 158.89,
+      "low": 158.874,
+      "close": 158.885,
+      "tick_volume": 257,
+      "spread": 9,
+      "real_volume": 0
+    }
+  ],
+  "error": [
+    1,
+    "Success"
+  ]
+}

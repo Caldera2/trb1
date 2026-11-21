@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/jinsui/3.html",
+  "retrieved_utc": "2026-11-18T10:32:26.361777+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/jinsui/3.html",
+  "content_type": "text/html",
+  "bytes": 11969,
+  "sha256": "452e9701bb26a411e32760fe42cf96bf0ca128374431dfa17aad542b7933e5d5",
+  "snapshot": "jp_population.body"
+}

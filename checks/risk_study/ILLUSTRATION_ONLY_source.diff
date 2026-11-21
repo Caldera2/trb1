@@ -1,0 +1,13 @@
+ILLUSTRATION ONLY - NOT A TRADING PLAN
+
+--- verified/ORB_EA.mq5
++++ research/ORB_EA_research_100pct.mq5
+@@ -1064,7 +1064,7 @@
+    if((!InpSessionA && !InpSessionB) || InpMagic==0 || InpRangeMinutes<1 || InpRangeMinutes>720 ||
+       InpMaxTrades<1 || InpMaxTrades>2 || PeriodSeconds(InpSignalTF)<60 || PeriodSeconds(InpSignalTF)>3600 ||
+       InpBrokerUTCMinutes < -720 || InpBrokerUTCMinutes>840 || InpATRPeriod<2 || InpEMAPeriod<2 ||
+-      InpRiskPercent<=0 || InpRiskPercent>5 || InpFixedLots<=0 || InpMaxDailyLoss<=0 || InpMaxDailyLoss>100 ||
++      InpRiskPercent<=0 || InpRiskPercent>100 || InpFixedLots<=0 || InpMaxDailyLoss<=0 || InpMaxDailyLoss>100 ||
+       InpMaxConsecutiveLosses<1 || InpRetries<0 || InpRetries>3 || InpRetryDelayMs<0 || InpRetryDelayMs>500 ||
+       InpStopATR<=0 || InpTargetR<=0 || InpTargetRange<=0 || InpBreakEvenR<=0 || InpPartialR<=0 ||
+       InpPartialPercent<=0 || InpPartialPercent>=100 || InpTrailATR<=0 || InpTrailRange<=0 ||

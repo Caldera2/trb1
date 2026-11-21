@@ -1,0 +1,205 @@
+{
+  "captured_utc": "2026-11-11T08:16:23.492866+00:00",
+  "installed_EA_sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+  "readonly_calls": [
+    "initialize existing terminal connection",
+    "account_info",
+    "terminal_info",
+    "positions_get",
+    "orders_get",
+    "history_deals_get",
+    "history_orders_get",
+    "symbol_info",
+    "symbol_info_tick",
+    "order_calc_profit",
+    "copy_ticks_range",
+    "copy_rates_range",
+    "shutdown IPC connection"
+  ],
+  "terminal_pid_before": 24016,
+  "terminal_restarted": false,
+  "charts_EAs_inputs_presets_AlgoTrading_changed_by_review": false,
+  "execution_or_modification_API_calls": 0,
+  "evidence": [
+    {
+      "file": "account_after.json",
+      "bytes": 866,
+      "sha256": "df464245ca19ec53e10644f8944e68582c31b4acbd54aadd01449b3cc78bb24d"
+    },
+    {
+      "file": "account_before.json",
+      "bytes": 866,
+      "sha256": "df464245ca19ec53e10644f8944e68582c31b4acbd54aadd01449b3cc78bb24d"
+    },
+    {
+      "file": "additional_entries_log_context.txt",
+      "bytes": 1665,
+      "sha256": "c6bc023d352965dc53d01559106ed663b6765015c13da71e05f4c6b4adbaf9f5"
+    },
+    {
+      "file": "baseline_lines_20261111_from_previous_PC_date.txt",
+      "bytes": 315,
+      "sha256": "98870d3ebe50717e9f049d793bc7b59fde86f181b8776a95678c6dcaaff73fb3"
+    },
+    {
+      "file": "entry_and_exit_equity_samples.json",
+      "bytes": 9589,
+      "sha256": "8a9a9785b00c4d0b776b2f2125e959d2282d3513f74e3f0cd6d37867f3f970a3"
+    },
+    {
+      "file": "equity_log_2026-11.csv",
+      "bytes": 313101,
+      "sha256": "7d2ace19ae6bb8fac4eaac5bc5de47e54378ce521c7de2560b96eb2fe85f9b49"
+    },
+    {
+      "file": "EURUSD_current_native_20261111.set",
+      "bytes": 3496,
+      "sha256": "6188747c9d05f64302f1eb065c8665723e7c95501a037ea6862be1c3815fc424"
+    },
+    {
+      "file": "EURUSD_risk5_native_20261110.set",
+      "bytes": 3496,
+      "sha256": "a82be77cfc8a5faad83d471bcdc9ebef3dc43ca6f5bf22317fc244472efa873c"
+    },
+    {
+      "file": "Experts_20261026_ARCHIVED.log",
+      "bytes": 35252,
+      "sha256": "4c0c4531cbd02959227b8540abe45fc0304984b56198adfa36e2472ad6b96ac1"
+    },
+    {
+      "file": "Experts_20261111.log",
+      "bytes": 50710,
+      "sha256": "a5dc85caa3871f42bcb349a8122dab0d519ce4b05d0706c9a487f0044b2f500f"
+    },
+    {
+      "file": "Experts_20261111_final_copy.log",
+      "bytes": 53370,
+      "sha256": "d1c8070a7770d0385b5a18b1896a62e4cb384274f54f843a6bdd9e6adad4ab3d"
+    },
+    {
+      "file": "final_readonly_check.json",
+      "bytes": 2820,
+      "sha256": "508ef7c19c7b9f4b4dcce3a41ca4d66113a7357ff3dfe5b0bd5222d3d2c644bc"
+    },
+    {
+      "file": "GBPUSD_current_native_20261111.set",
+      "bytes": 3496,
+      "sha256": "8be14b792362c3025db0ba23dbf8d6d3d18c236fc4bcfea83b742eb54d98ff4c"
+    },
+    {
+      "file": "GBPUSD_risk5_native_20261110.set",
+      "bytes": 3496,
+      "sha256": "630fe58aadc1057261710d60f52ff845c04d7da0d5619d2a37d508679901b1d2"
+    },
+    {
+      "file": "Journal_20261026.log",
+      "bytes": 73000,
+      "sha256": "337d4fccf99e9ec2e691091a7ef0c6b233cd72bd75ed946c32a727cf5ed00bcd"
+    },
+    {
+      "file": "Journal_20261111.log",
+      "bytes": 31612,
+      "sha256": "a22a213beb3f210e09e1f642026fc9bef2262a56daa5a88fff09cf4b0c739bd2"
+    },
+    {
+      "file": "Journal_20261111_final_copy.log",
+      "bytes": 33174,
+      "sha256": "400fd52ca8943cb8d2b7c26b2a4ad4f8d841474c560185f7758892c9fdcb2000"
+    },
+    {
+      "file": "later_entries_context.json",
+      "bytes": 2663,
+      "sha256": "bdfe0c42a60d59247bde0b4b46366a759b7717229c5d63ada4a25d7274a79b19"
+    },
+    {
+      "file": "native_deals_export.tsv",
+      "bytes": 7532,
+      "sha256": "388aaacf31586ff61300adf7149ebd03a3a5b044b0dea4f7eab2a4d3335ebc55"
+    },
+    {
+      "file": "order_calc_profit_current.json",
+      "bytes": 1164,
+      "sha256": "7604400526d608306a9a0b036138bac8704f736c223bb95234c1d1a501e1d8fe"
+    },
+    {
+      "file": "original_PASS_FAIL.md",
+      "bytes": 8981,
+      "sha256": "4f43fcda9512d6094bf27fa31a8c7c46ea894eb2c8ad2de8665060f4d4d4a6d9"
+    },
+    {
+      "file": "position_orders_and_deals.json",
+      "bytes": 10345,
+      "sha256": "6d9cd9028b1c3b1c03db526ed3acee060e7a1987d4d8732c2bf0cbd29630ae73"
+    },
+    {
+      "file": "reconciliation_numbers.json",
+      "bytes": 2398,
+      "sha256": "b97be83aeb6ee3264c86eb778f830c535919150e84d0f79976293f4337b2098c"
+    },
+    {
+      "file": "relevant_Experts_20261026.txt",
+      "bytes": 1079,
+      "sha256": "a37df91d72e770846e9be499941b4a7a6f3e58c4e5a37260112dc7f6b299f65d"
+    },
+    {
+      "file": "relevant_Experts_today.txt",
+      "bytes": 3990,
+      "sha256": "f4da15cae4ce723afa8a8093f762e26ef6d5c05c486fceec27df8f5d101c30bf"
+    },
+    {
+      "file": "today_trade_deals.json",
+      "bytes": 3037,
+      "sha256": "3744ca74f069f9c1c4854abd10b4ca837bc2dfe254d36da0d0a56ef90eddac3f"
+    },
+    {
+      "file": "USDJPY_current_native_20261111.set",
+      "bytes": 3496,
+      "sha256": "4488af463083ec4b4334d63affc9ffb1573de822ff9c1e98a5f2b5eeb8546f01"
+    },
+    {
+      "file": "USDJPY_entry_ticks.json",
+      "bytes": 7881,
+      "sha256": "5b03df756e5fcc274089b55fbf51d3689bdb3f9fcf056199b09cfefc39d8fb95"
+    },
+    {
+      "file": "USDJPY_order_execution_lines.txt",
+      "bytes": 563,
+      "sha256": "cdc013f34d897ff5cfd332ce4bea80cd9d9191d4ada3d902b2f500ee62a70861"
+    },
+    {
+      "file": "USDJPY_quote_now.json",
+      "bytes": 167,
+      "sha256": "8c629fbfa83d36500e1da36b8a222c42dc5c1336a108b89b3e2400507ba01798"
+    },
+    {
+      "file": "USDJPY_risk5_native_20261110.set",
+      "bytes": 3496,
+      "sha256": "5e194548777b0f30d131526b7fa2b7eb629b0020b2346db0808f1a7f9d47a60e"
+    },
+    {
+      "file": "USDJPY_signal_M5_bars.json",
+      "bytes": 691,
+      "sha256": "5fc1fc1564f8ff02f7c4574902102915b938907e754959fe7e0fd95e10d9d7cd"
+    },
+    {
+      "file": "USDJPY_symbol.json",
+      "bytes": 2487,
+      "sha256": "fd986f6d9771750bd96a18e5f314bb0a8f966d79a6a3369606473a8bb904db3d"
+    },
+    {
+      "file": "v1_01_manifest.json",
+      "bytes": 3404,
+      "sha256": "d46e2850abd8f0a653141151c9e328867fd2d36a095e18539935a9819b684fbc"
+    },
+    {
+      "file": "v1_02_manifest.json",
+      "bytes": 2258,
+      "sha256": "94110eb898a2c34f0f40743452cddfa95d9cc60dcbf507f29b2b55e74f044300"
+    },
+    {
+      "file": "v1_03_manifest.json",
+      "bytes": 2471,
+      "sha256": "16d52af8207cafd49060431bb21e646666cb6855d3330e670f51ee7577a3f111"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "ObserverPID": 16800,
+  "DeadlineLagos": "2026-10-26 16:05",
+  "Script": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\daily\\2026-10-26\\observe_and_review.py",
+  "Purpose": "Temporary read-only snapshot collection and after-session evidence review",
+  "NoTradingActions": true,
+  "NoStartupEntry": true,
+  "NoScheduledTask": true
+}

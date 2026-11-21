@@ -1,0 +1,20 @@
+{
+  "EURUSD": {
+    "configured_threshold": 3,
+    "completed_loss_streak_reconstructed": 0,
+    "threshold_reached": false,
+    "source": "native closed-position net P&L; live internal latch not directly exposed by Python API"
+  },
+  "GBPUSD": {
+    "configured_threshold": 3,
+    "completed_loss_streak_reconstructed": 0,
+    "threshold_reached": false,
+    "source": "native closed-position net P&L; live internal latch not directly exposed by Python API"
+  },
+  "USDJPY": {
+    "configured_threshold": 3,
+    "completed_loss_streak_reconstructed": 1,
+    "threshold_reached": false,
+    "source": "native closed-position net P&L; live internal latch not directly exposed by Python API"
+  }
+}

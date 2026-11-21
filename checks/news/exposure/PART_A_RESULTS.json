@@ -1,0 +1,70 @@
+{
+  "recorded_utc": "2026-11-18T10:11:49.048511+00:00",
+  "per_pair_and_combined": [
+    {
+      "symbol": "EURUSD",
+      "trades": 47,
+      "baseline_net_USD": 50.15,
+      "held_at_15_30": 3,
+      "held_share_percent": 6.382978723404255,
+      "held_trades_eventual_net_USD": 20.51,
+      "held_and_named_release": 1,
+      "held_release_trades_eventual_net_USD": 12.18,
+      "held_15_25_to_16_00_change_USD": 6.789999999999327,
+      "all_15_25_to_16_00_change_USD": 6.789999999999327
+    },
+    {
+      "symbol": "GBPUSD",
+      "trades": 49,
+      "baseline_net_USD": -27.16,
+      "held_at_15_30": 0,
+      "held_share_percent": 0.0,
+      "held_trades_eventual_net_USD": 0,
+      "held_and_named_release": 0,
+      "held_release_trades_eventual_net_USD": 0,
+      "held_15_25_to_16_00_change_USD": 0,
+      "all_15_25_to_16_00_change_USD": 0.0
+    },
+    {
+      "symbol": "USDJPY",
+      "trades": 41,
+      "baseline_net_USD": 61.24,
+      "held_at_15_30": 6,
+      "held_share_percent": 14.634146341463415,
+      "held_trades_eventual_net_USD": 26.43,
+      "held_and_named_release": 2,
+      "held_release_trades_eventual_net_USD": 3.33,
+      "held_15_25_to_16_00_change_USD": -1.0297235699477074,
+      "all_15_25_to_16_00_change_USD": 1.4154431114908261
+    },
+    {
+      "symbol": "COMBINED",
+      "trades": 137,
+      "baseline_net_USD": 84.23,
+      "held_at_15_30": 9,
+      "held_share_percent": 6.569343065693431,
+      "held_trades_eventual_net_USD": 46.94,
+      "held_and_named_release": 3,
+      "held_release_trades_eventual_net_USD": 15.51,
+      "held_15_25_to_16_00_change_USD": 5.76027643005162,
+      "all_15_25_to_16_00_change_USD": 8.205443111490155
+    }
+  ],
+  "trades": 137,
+  "held_1530": 9,
+  "held_calendar_dates": 8,
+  "held_on_named_release_dates": 3,
+  "named_release_dates": 21,
+  "named_release_records": 28,
+  "held_release_eventual_net_USD": 15.51,
+  "held_release_15_25_to_16_00_change_USD": 7.3076500985567066,
+  "max_snapshot_quote_age_seconds": 3.69,
+  "largest_quote_gap_seconds_while_open": 47.477,
+  "all_entry_quotes_matched": true,
+  "all_exit_quotes_matched": true,
+  "all_costs_zero": true,
+  "calendar_days": 91,
+  "new_backtests": 0,
+  "variant_status": "NOT STARTED \u2014 Part A delivered first",
+  "controls_status": "Saved frozen regression reconciled; no fresh control rerun in Part A"
+}

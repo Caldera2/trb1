@@ -1,0 +1,26 @@
+[
+  {
+    "risk_pct": 0.1,
+    "trades": 117,
+    "net": 6.29,
+    "largest_individual_equity_drawdown_pct": 0.99,
+    "largest_individual_equity_drawdown_cash": 9.92,
+    "worst_closed_trade": -1.04
+  },
+  {
+    "risk_pct": 0.25,
+    "trades": 137,
+    "net": 39.510000000000005,
+    "largest_individual_equity_drawdown_pct": 2.54,
+    "largest_individual_equity_drawdown_cash": 25.59,
+    "worst_closed_trade": -2.61
+  },
+  {
+    "risk_pct": 0.5,
+    "trades": 137,
+    "net": 83.35000000000001,
+    "largest_individual_equity_drawdown_pct": 5.61,
+    "largest_individual_equity_drawdown_cash": 56.99,
+    "worst_closed_trade": -5.31
+  }
+]

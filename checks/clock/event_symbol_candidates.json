@@ -1,0 +1,52 @@
+[
+  {
+    "name": "XAUAUD",
+    "path": "Metals\\Standard\\XAUAUD",
+    "description": "Gold vs Australian Dollar"
+  },
+  {
+    "name": "XAUUSD",
+    "path": "Metals\\Standard\\XAUUSD",
+    "description": "Gold vs US Dollar"
+  },
+  {
+    "name": "AAPL",
+    "path": "Stocks\\USA\\AAPL",
+    "description": "Apple Inc."
+  },
+  {
+    "name": "GS",
+    "path": "Stocks\\USA\\GS",
+    "description": "Goldman Sachs group Inc."
+  },
+  {
+    "name": "AUS200",
+    "path": "Indexes\\Majors\\AUS200",
+    "description": "Australia S&P ASX 200 Index"
+  },
+  {
+    "name": "US500",
+    "path": "Indexes\\Majors\\US500",
+    "description": "E-mini SP 500 index"
+  },
+  {
+    "name": "NASDAQ-100",
+    "path": "Indexes\\Majors\\NASDAQ-100",
+    "description": "US Tech 100 Index"
+  },
+  {
+    "name": "PAXG",
+    "path": "Crypto\\Coins\\PAXG",
+    "description": "PAX Gold"
+  },
+  {
+    "name": "XAUT",
+    "path": "Crypto\\Coins\\XAUT",
+    "description": "Tether Gold"
+  },
+  {
+    "name": "STORM_500",
+    "path": "Synthetics\\STORM_500",
+    "description": "Storm 500 Synthetic Index"
+  }
+]

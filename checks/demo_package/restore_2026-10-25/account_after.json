@@ -1,0 +1,18 @@
+{
+  "observed_UTC": "2026-10-25T01:48:35.941770+00:00",
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "trade_mode": 0,
+    "balance": 994.04,
+    "equity": 994.04
+  },
+  "terminal": {
+    "connected": true,
+    "trade_allowed": true,
+    "data_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075"
+  },
+  "positions": [],
+  "orders": []
+}

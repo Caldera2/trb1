@@ -1,0 +1,31 @@
+{
+  "instances": [
+    {
+      "symbol": "USDCAD",
+      "title": "Equity_Logger 1.00 (USDCAD,M5)",
+      "Allow_Algo_Trading": true,
+      "MDI_handle": 68128
+    },
+    {
+      "symbol": "USDJPY",
+      "title": "ORB_EA 1.00 (USDJPY,M5)",
+      "Allow_Algo_Trading": true,
+      "MDI_handle": 68120
+    },
+    {
+      "symbol": "GBPUSD",
+      "title": "ORB_EA 1.00 (GBPUSD,M5)",
+      "Allow_Algo_Trading": true,
+      "MDI_handle": 68112
+    },
+    {
+      "symbol": "EURUSD",
+      "title": "ORB_EA 1.00 (EURUSD,M5)",
+      "Allow_Algo_Trading": true,
+      "MDI_handle": 68104
+    }
+  ],
+  "properties_read_only_and_cancelled": true,
+  "EA_inputs_changed": false,
+  "EA_reinitialized_by_inspection": false
+}

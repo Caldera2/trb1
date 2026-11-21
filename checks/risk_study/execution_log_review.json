@@ -1,0 +1,89 @@
+{
+  "EA_error_or_retcode_lines": [],
+  "two_percent_guard_exit_reconciliation": [
+    {
+      "symbol": "EURUSD",
+      "guard_time": "2026.08.03 09:22:21",
+      "preceding_exit": "2026.08.03 09:22:21",
+      "exit_comment": "sl 1.15297"
+    },
+    {
+      "symbol": "EURUSD",
+      "guard_time": "2026.08.21 09:22:25",
+      "preceding_exit": "2026.08.21 09:22:25",
+      "exit_comment": "sl 1.16915"
+    },
+    {
+      "symbol": "EURUSD",
+      "guard_time": "2026.08.25 09:39:01",
+      "preceding_exit": "2026.08.25 09:39:01",
+      "exit_comment": "sl 1.16559"
+    },
+    {
+      "symbol": "EURUSD",
+      "guard_time": "2026.09.10 09:52:30",
+      "preceding_exit": "2026.09.10 09:52:30",
+      "exit_comment": "sl 1.16367"
+    },
+    {
+      "symbol": "EURUSD",
+      "guard_time": "2026.09.24 09:10:02",
+      "preceding_exit": "2026.09.24 09:10:02",
+      "exit_comment": "sl 1.13845"
+    },
+    {
+      "symbol": "EURUSD",
+      "guard_time": "2026.10.05 09:55:01",
+      "preceding_exit": "2026.10.05 09:55:01",
+      "exit_comment": "sl 1.11871"
+    },
+    {
+      "symbol": "EURUSD",
+      "guard_time": "2026.10.06 10:15:38",
+      "preceding_exit": "2026.10.06 10:15:38",
+      "exit_comment": "sl 1.12187"
+    },
+    {
+      "symbol": "GBPUSD",
+      "guard_time": "2026.07.22 09:00:00",
+      "preceding_exit": "2026.07.22 09:00:00",
+      "exit_comment": "sl 1.33851"
+    },
+    {
+      "symbol": "GBPUSD",
+      "guard_time": "2026.08.11 09:20:02",
+      "preceding_exit": "2026.08.11 09:20:02",
+      "exit_comment": "sl 1.35078"
+    },
+    {
+      "symbol": "GBPUSD",
+      "guard_time": "2026.09.10 10:04:10",
+      "preceding_exit": "2026.09.10 10:04:10",
+      "exit_comment": "sl 1.35521"
+    },
+    {
+      "symbol": "GBPUSD",
+      "guard_time": "2026.10.19 09:14:43",
+      "preceding_exit": "2026.10.19 09:14:43",
+      "exit_comment": "sl 1.33249"
+    },
+    {
+      "symbol": "USDJPY",
+      "guard_time": "2026.08.07 10:25:49",
+      "preceding_exit": "2026.08.07 10:25:49",
+      "exit_comment": "sl 158.395"
+    },
+    {
+      "symbol": "USDJPY",
+      "guard_time": "2026.08.11 09:41:06",
+      "preceding_exit": "2026.08.11 09:41:06",
+      "exit_comment": "sl 159.185"
+    },
+    {
+      "symbol": "USDJPY",
+      "guard_time": "2026.09.10 08:38:14",
+      "preceding_exit": "2026.09.10 08:38:14",
+      "exit_comment": "sl 153.490"
+    }
+  ]
+}

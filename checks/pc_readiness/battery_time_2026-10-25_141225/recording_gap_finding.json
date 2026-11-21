@@ -1,0 +1,12 @@
+{
+  "last_before_UTC": "2026.10.24 18:37:30",
+  "first_after_UTC": "2026.10.25 01:44:53",
+  "gap_seconds": 25643,
+  "classification": "Setup operational interruption; missing evidence retained",
+  "Windows_evidence": "Kernel-Power 41 at 2026-10-24 21:06:52 Lagos records an unclean reboot; Kernel-General 12 at 21:06:48 records OS start",
+  "sleep_hypothesis": "Not established; event evidence supports at least an unclean reboot within the gap",
+  "reboot_trigger": "Unknown; event 41 does not identify whether crash, power loss or forced reset caused it",
+  "latest_power_readback": "DC standby and hibernate both already zero before this task",
+  "resume_evidence": "Later terminal startup had no four-instance initialization; separate authorized restoration produced new init/ready lines and samples",
+  "no_retroactive_PASS": true
+}

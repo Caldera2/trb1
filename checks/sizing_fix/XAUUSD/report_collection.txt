@@ -1,0 +1,1 @@
+Completed tester run via Native Strategy Tester UI. ShutdownTerminal=0 retained results for native Backtest HTML export. See launch.json for actual launch method. No source change.

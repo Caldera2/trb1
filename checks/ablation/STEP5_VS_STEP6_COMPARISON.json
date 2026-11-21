@@ -1,0 +1,29 @@
+{
+  "summary": [
+    {
+      "symbol": "EURUSD",
+      "step5_trades": 47,
+      "step6_trades": 47,
+      "matching_trade_rows": 47,
+      "differing_rows": 0,
+      "identical_trade_by_trade": true
+    },
+    {
+      "symbol": "GBPUSD",
+      "step5_trades": 49,
+      "step6_trades": 49,
+      "matching_trade_rows": 49,
+      "differing_rows": 0,
+      "identical_trade_by_trade": true
+    },
+    {
+      "symbol": "USDJPY",
+      "step5_trades": 41,
+      "step6_trades": 41,
+      "matching_trade_rows": 41,
+      "differing_rows": 0,
+      "identical_trade_by_trade": true
+    }
+  ],
+  "differences": []
+}

@@ -1,0 +1,1850 @@
+[
+  {
+    "symbol": "EURUSD",
+    "input": "InpMagic",
+    "frozen": "26021201",
+    "loaded": "26021201",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpSignalTF",
+    "frozen": "5",
+    "loaded": "5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpTouchEntry",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpRangeMinutes",
+    "frozen": "30",
+    "loaded": "30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpMaxTrades",
+    "frozen": "1",
+    "loaded": "0",
+    "matches": false,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpBufferMode",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpBufferPoints",
+    "frozen": "10",
+    "loaded": "10.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpATRPeriod",
+    "frozen": "14",
+    "loaded": "14",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpBufferATR",
+    "frozen": "0.10",
+    "loaded": "0.1",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpBrokerUTCMinutes",
+    "frozen": "120",
+    "loaded": "120",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpBrokerDST",
+    "frozen": "1",
+    "loaded": "1",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpSessionA",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpZoneA",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpStartA",
+    "frozen": "08:00",
+    "loaded": "08:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpEndA",
+    "frozen": "17:00",
+    "loaded": "17:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpCutoffA",
+    "frozen": "12:00",
+    "loaded": "12:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpSessionB",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpZoneB",
+    "frozen": "3",
+    "loaded": "3",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpStartB",
+    "frozen": "09:30",
+    "loaded": "09:30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpEndB",
+    "frozen": "16:00",
+    "loaded": "16:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpCutoffB",
+    "frozen": "12:00",
+    "loaded": "12:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpStopMode",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpStopATR",
+    "frozen": "1.5",
+    "loaded": "1.5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpTargetMode",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpTargetR",
+    "frozen": "2.0",
+    "loaded": "2.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpTargetRange",
+    "frozen": "2.0",
+    "loaded": "2.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpBreakEven",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpBreakEvenR",
+    "frozen": "1.0",
+    "loaded": "1.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpPartial",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpPartialR",
+    "frozen": "1.0",
+    "loaded": "1.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpPartialPercent",
+    "frozen": "50.0",
+    "loaded": "50.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpTrailing",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpTrailATR",
+    "frozen": "1.0",
+    "loaded": "1.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpTrailRange",
+    "frozen": "0.5",
+    "loaded": "0.5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpHardExit",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpExitTime",
+    "frozen": "",
+    "loaded": "",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpSizing",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpRiskPercent",
+    "frozen": "0.5",
+    "loaded": "5.0",
+    "matches": false,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpFixedLots",
+    "frozen": "0.01",
+    "loaded": "0.01",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpMaxDailyLoss",
+    "frozen": "2.0",
+    "loaded": "0.0",
+    "matches": false,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpMaxConsecutiveLosses",
+    "frozen": "3",
+    "loaded": "3",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpDeviationPoints",
+    "frozen": "20",
+    "loaded": "20",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpRetries",
+    "frozen": "2",
+    "loaded": "2",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpRetryDelayMs",
+    "frozen": "200",
+    "loaded": "200",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpEMAFilter",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpTrendTF",
+    "frozen": "16385",
+    "loaded": "16385",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpEMAPeriod",
+    "frozen": "200",
+    "loaded": "200",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpVWAPFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpRangeFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpRangeMinATR",
+    "frozen": "0.05",
+    "loaded": "0.05",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpRangeMaxATR",
+    "frozen": "0.80",
+    "loaded": "0.8",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpVolatilityFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpVolatilityDays",
+    "frozen": "60",
+    "loaded": "60",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpVolatilityLow",
+    "frozen": "10",
+    "loaded": "10.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpVolatilityHigh",
+    "frozen": "90",
+    "loaded": "90.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpSpreadFilter",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpMaxSpreadPoints",
+    "frozen": "40",
+    "loaded": "40.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpNewsFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpNewsBeforeMinutes",
+    "frozen": "30",
+    "loaded": "30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpNewsAfterMinutes",
+    "frozen": "30",
+    "loaded": "30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpNewsCurrencies",
+    "frozen": "",
+    "loaded": "",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpManualBlackouts",
+    "frozen": "",
+    "loaded": "",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpWeekdayFilter",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpMonday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpTuesday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpWednesday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpThursday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpFriday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpSaturday",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpSunday",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpGapFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpGapMaxATR",
+    "frozen": "0.50",
+    "loaded": "0.5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpVerbosity",
+    "frozen": "2",
+    "loaded": "2",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpPanel",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpPush",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpAlerts",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "EURUSD",
+    "input": "InpHoldLosingToSL",
+    "frozen": "ABSENT",
+    "loaded": "true",
+    "matches": false,
+    "category": "EXTRA_INPUT"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpMagic",
+    "frozen": "26021202",
+    "loaded": "26021202",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpSignalTF",
+    "frozen": "5",
+    "loaded": "5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpTouchEntry",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpRangeMinutes",
+    "frozen": "30",
+    "loaded": "30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpMaxTrades",
+    "frozen": "1",
+    "loaded": "0",
+    "matches": false,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpBufferMode",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpBufferPoints",
+    "frozen": "10",
+    "loaded": "10.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpATRPeriod",
+    "frozen": "14",
+    "loaded": "14",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpBufferATR",
+    "frozen": "0.10",
+    "loaded": "0.1",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpBrokerUTCMinutes",
+    "frozen": "120",
+    "loaded": "120",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpBrokerDST",
+    "frozen": "1",
+    "loaded": "1",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpSessionA",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpZoneA",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpStartA",
+    "frozen": "08:00",
+    "loaded": "08:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpEndA",
+    "frozen": "17:00",
+    "loaded": "17:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpCutoffA",
+    "frozen": "12:00",
+    "loaded": "12:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpSessionB",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpZoneB",
+    "frozen": "3",
+    "loaded": "3",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpStartB",
+    "frozen": "09:30",
+    "loaded": "09:30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpEndB",
+    "frozen": "16:00",
+    "loaded": "16:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpCutoffB",
+    "frozen": "12:00",
+    "loaded": "12:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpStopMode",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpStopATR",
+    "frozen": "1.5",
+    "loaded": "1.5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpTargetMode",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpTargetR",
+    "frozen": "2.0",
+    "loaded": "2.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpTargetRange",
+    "frozen": "2.0",
+    "loaded": "2.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpBreakEven",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpBreakEvenR",
+    "frozen": "1.0",
+    "loaded": "1.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpPartial",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpPartialR",
+    "frozen": "1.0",
+    "loaded": "1.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpPartialPercent",
+    "frozen": "50.0",
+    "loaded": "50.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpTrailing",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpTrailATR",
+    "frozen": "1.0",
+    "loaded": "1.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpTrailRange",
+    "frozen": "0.5",
+    "loaded": "0.5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpHardExit",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpExitTime",
+    "frozen": "",
+    "loaded": "",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpSizing",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpRiskPercent",
+    "frozen": "0.5",
+    "loaded": "5.0",
+    "matches": false,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpFixedLots",
+    "frozen": "0.01",
+    "loaded": "0.01",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpMaxDailyLoss",
+    "frozen": "2.0",
+    "loaded": "0.0",
+    "matches": false,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpMaxConsecutiveLosses",
+    "frozen": "3",
+    "loaded": "3",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpDeviationPoints",
+    "frozen": "20",
+    "loaded": "20",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpRetries",
+    "frozen": "2",
+    "loaded": "2",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpRetryDelayMs",
+    "frozen": "200",
+    "loaded": "200",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpEMAFilter",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpTrendTF",
+    "frozen": "16385",
+    "loaded": "16385",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpEMAPeriod",
+    "frozen": "200",
+    "loaded": "200",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpVWAPFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpRangeFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpRangeMinATR",
+    "frozen": "0.05",
+    "loaded": "0.05",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpRangeMaxATR",
+    "frozen": "0.80",
+    "loaded": "0.8",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpVolatilityFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpVolatilityDays",
+    "frozen": "60",
+    "loaded": "60",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpVolatilityLow",
+    "frozen": "10",
+    "loaded": "10.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpVolatilityHigh",
+    "frozen": "90",
+    "loaded": "90.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpSpreadFilter",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpMaxSpreadPoints",
+    "frozen": "40",
+    "loaded": "40.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpNewsFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpNewsBeforeMinutes",
+    "frozen": "30",
+    "loaded": "30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpNewsAfterMinutes",
+    "frozen": "30",
+    "loaded": "30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpNewsCurrencies",
+    "frozen": "",
+    "loaded": "",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpManualBlackouts",
+    "frozen": "",
+    "loaded": "",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpWeekdayFilter",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpMonday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpTuesday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpWednesday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpThursday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpFriday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpSaturday",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpSunday",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpGapFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpGapMaxATR",
+    "frozen": "0.50",
+    "loaded": "0.5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpVerbosity",
+    "frozen": "2",
+    "loaded": "2",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpPanel",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpPush",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpAlerts",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "GBPUSD",
+    "input": "InpHoldLosingToSL",
+    "frozen": "ABSENT",
+    "loaded": "true",
+    "matches": false,
+    "category": "EXTRA_INPUT"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpMagic",
+    "frozen": "26021203",
+    "loaded": "26021203",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpSignalTF",
+    "frozen": "5",
+    "loaded": "5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpTouchEntry",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpRangeMinutes",
+    "frozen": "30",
+    "loaded": "30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpMaxTrades",
+    "frozen": "1",
+    "loaded": "0",
+    "matches": false,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpBufferMode",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpBufferPoints",
+    "frozen": "10",
+    "loaded": "10.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpATRPeriod",
+    "frozen": "14",
+    "loaded": "14",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpBufferATR",
+    "frozen": "0.10",
+    "loaded": "0.1",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpBrokerUTCMinutes",
+    "frozen": "120",
+    "loaded": "120",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpBrokerDST",
+    "frozen": "1",
+    "loaded": "1",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpSessionA",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpZoneA",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpStartA",
+    "frozen": "08:00",
+    "loaded": "08:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpEndA",
+    "frozen": "17:00",
+    "loaded": "17:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpCutoffA",
+    "frozen": "12:00",
+    "loaded": "12:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpSessionB",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpZoneB",
+    "frozen": "3",
+    "loaded": "3",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpStartB",
+    "frozen": "09:30",
+    "loaded": "09:30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpEndB",
+    "frozen": "16:00",
+    "loaded": "16:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpCutoffB",
+    "frozen": "12:00",
+    "loaded": "12:00",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpStopMode",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpStopATR",
+    "frozen": "1.5",
+    "loaded": "1.5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpTargetMode",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpTargetR",
+    "frozen": "2.0",
+    "loaded": "2.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpTargetRange",
+    "frozen": "2.0",
+    "loaded": "2.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpBreakEven",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpBreakEvenR",
+    "frozen": "1.0",
+    "loaded": "1.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpPartial",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpPartialR",
+    "frozen": "1.0",
+    "loaded": "1.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpPartialPercent",
+    "frozen": "50.0",
+    "loaded": "50.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpTrailing",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpTrailATR",
+    "frozen": "1.0",
+    "loaded": "1.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpTrailRange",
+    "frozen": "0.5",
+    "loaded": "0.5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpHardExit",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpExitTime",
+    "frozen": "",
+    "loaded": "",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpSizing",
+    "frozen": "0",
+    "loaded": "0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpRiskPercent",
+    "frozen": "0.5",
+    "loaded": "5.0",
+    "matches": false,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpFixedLots",
+    "frozen": "0.01",
+    "loaded": "0.01",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpMaxDailyLoss",
+    "frozen": "2.0",
+    "loaded": "0.0",
+    "matches": false,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpMaxConsecutiveLosses",
+    "frozen": "3",
+    "loaded": "3",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpDeviationPoints",
+    "frozen": "20",
+    "loaded": "20",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpRetries",
+    "frozen": "2",
+    "loaded": "2",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpRetryDelayMs",
+    "frozen": "200",
+    "loaded": "200",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpEMAFilter",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpTrendTF",
+    "frozen": "16385",
+    "loaded": "16385",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpEMAPeriod",
+    "frozen": "200",
+    "loaded": "200",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpVWAPFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpRangeFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpRangeMinATR",
+    "frozen": "0.05",
+    "loaded": "0.05",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpRangeMaxATR",
+    "frozen": "0.80",
+    "loaded": "0.8",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpVolatilityFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpVolatilityDays",
+    "frozen": "60",
+    "loaded": "60",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpVolatilityLow",
+    "frozen": "10",
+    "loaded": "10.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpVolatilityHigh",
+    "frozen": "90",
+    "loaded": "90.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpSpreadFilter",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpMaxSpreadPoints",
+    "frozen": "40",
+    "loaded": "40.0",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpNewsFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpNewsBeforeMinutes",
+    "frozen": "30",
+    "loaded": "30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpNewsAfterMinutes",
+    "frozen": "30",
+    "loaded": "30",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpNewsCurrencies",
+    "frozen": "",
+    "loaded": "",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpManualBlackouts",
+    "frozen": "",
+    "loaded": "",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpWeekdayFilter",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpMonday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpTuesday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpWednesday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpThursday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpFriday",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpSaturday",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpSunday",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpGapFilter",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpGapMaxATR",
+    "frozen": "0.50",
+    "loaded": "0.5",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpVerbosity",
+    "frozen": "2",
+    "loaded": "2",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpPanel",
+    "frozen": "true",
+    "loaded": "true",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpPush",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpAlerts",
+    "frozen": "false",
+    "loaded": "false",
+    "matches": true,
+    "category": "ORIGINAL_76"
+  },
+  {
+    "symbol": "USDJPY",
+    "input": "InpHoldLosingToSL",
+    "frozen": "ABSENT",
+    "loaded": "true",
+    "matches": false,
+    "category": "EXTRA_INPUT"
+  }
+]

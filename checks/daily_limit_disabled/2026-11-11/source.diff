@@ -1,0 +1,78 @@
+--- before/ORB_EA.mq5
++++ ORB_EA.mq5
+@@ -1,5 +1,5 @@
+ #property strict
+-#property version "1.01"
++#property version "1.02"
+ #property description "Opening Range Breakout; closed-bar signals, bounded risk and restart recovery."
+ #include <Trade/Trade.mqh>
+ #include <ORB_Common.mqh>
+@@ -64,7 +64,7 @@
+ input ORB_SIZE InpSizing=SIZE_EQUITY;
+ input double InpRiskPercent=0.5;               // [.1..1, step .1] equity at hard SL (before costs)
+ input double InpFixedLots=0.01;
+-input double InpMaxDailyLoss=2.0;              // [.5..3, step .5] account equity drawdown; >0 mandatory
++input double InpMaxDailyLoss=0.0;              // 0=disabled; otherwise account equity drawdown percent
+ input int InpMaxConsecutiveLosses=3;           // [1..5, step 1] completed trades, reset next broker day
+ input ulong InpDeviationPoints=20;
+ input int InpRetries=2;                        // [0..3, step 1] additional transient attempts
+@@ -284,6 +284,15 @@
+    g_history_ok=true; g_dirty=false; return true;
+ }
+ 
++void ClearDisabledDailyHalt()
++{
++   if(InpMaxDailyLoss>0 || !g_halt || g_halt_cause!=HALT_DAILY_LOSS) return;
++   g_halt=false; g_halt_cause=HALT_UNKNOWN;
++   string date=ORB_DateKey(g_day);
++   Save("H"+date,0); Save("HC"+date,HALT_UNKNOWN); GlobalVariablesFlush();
++   Log(0,"Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained");
++}
++
+ void DailyReset(const datetime now)
+ {
+    datetime day=ORB_Midnight(now);
+@@ -294,6 +303,7 @@
+    if(g_baseline<=0)
+    { g_baseline=AccountInfoDouble(ACCOUNT_EQUITY); Save("E"+date,g_baseline); GlobalVariablesFlush(); }
+    g_halt=(Saved("H"+date)>0); g_halt_cause=(int)Saved("HC"+date,HALT_UNKNOWN);
++   ClearDisabledDailyHalt();
+    g_streak=0; g_dirty=true;
+    Log(1,StringFormat("Broker day %s equity baseline %.2f",date,g_baseline));
+ }
+@@ -847,6 +857,7 @@
+ 
+ bool CloseManaged(const ulong ticket,const string reason)
+ {
++   if(reason=="daily halt" && InpMaxDailyLoss==0) return false;
+    if(!PositionSelectByTicket(ticket) || !ManagedSelected()) return false;
+    if(HoldLosingSelected(reason)) return false;
+    ulong id=(ulong)PositionGetInteger(POSITION_IDENTIFIER);
+@@ -979,7 +990,8 @@
+ 
+ void ManagePositions(const datetime now)
+ {
+-   if(g_baseline>0 && AccountInfoDouble(ACCOUNT_EQUITY)<=g_baseline*(1.0-InpMaxDailyLoss/100.0) && !g_halt)
++   ClearDisabledDailyHalt();
++   if(InpMaxDailyLoss>0 && g_baseline>0 && AccountInfoDouble(ACCOUNT_EQUITY)<=g_baseline*(1.0-InpMaxDailyLoss/100.0) && !g_halt)
+    {
+       g_halt=true; g_halt_cause=HALT_DAILY_LOSS;
+       Save("H"+ORB_DateKey(g_day),1); Save("HC"+ORB_DateKey(g_day),g_halt_cause); GlobalVariablesFlush();
+@@ -1090,7 +1102,7 @@
+    if((!InpSessionA && !InpSessionB) || InpMagic==0 || InpRangeMinutes<1 || InpRangeMinutes>720 ||
+       InpMaxTrades<1 || InpMaxTrades>2 || PeriodSeconds(InpSignalTF)<60 || PeriodSeconds(InpSignalTF)>3600 ||
+       InpBrokerUTCMinutes < -720 || InpBrokerUTCMinutes>840 || InpATRPeriod<2 || InpEMAPeriod<2 ||
+-      InpRiskPercent<=0 || InpRiskPercent>5 || InpFixedLots<=0 || InpMaxDailyLoss<=0 || InpMaxDailyLoss>100 ||
++      InpRiskPercent<=0 || InpRiskPercent>5 || InpFixedLots<=0 || InpMaxDailyLoss<0 || InpMaxDailyLoss>100 ||
+       InpMaxConsecutiveLosses<1 || InpRetries<0 || InpRetries>3 || InpRetryDelayMs<0 || InpRetryDelayMs>500 ||
+       InpStopATR<=0 || InpTargetR<=0 || InpTargetRange<=0 || InpBreakEvenR<=0 || InpPartialR<=0 ||
+       InpPartialPercent<=0 || InpPartialPercent>=100 || InpTrailATR<=0 || InpTrailRange<=0 ||
+@@ -1158,6 +1170,8 @@
+    g_minute=now/60; DrawPanel();
+    Log(1,"Initialized: explicit broker offset "+IntegerToString(InpBrokerUTCMinutes)+" minutes, "+EnumToString(InpBrokerDST));
+    Log(1,"Protected losing positions held through EA exits: "+(string)InpHoldLosingToSL);
++   Log(1,InpMaxDailyLoss==0 ? "Daily equity loss limit: DISABLED" :
++         StringFormat("Daily equity loss limit: %.2f%%",InpMaxDailyLoss));
+    if(!InpNewsFilter) Log(1,"News filter disabled by input");
+    return INIT_SUCCEEDED;
+ }

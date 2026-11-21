@@ -1,0 +1,10 @@
+{
+  "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+  "retrieved_utc": "2026-11-18T10:25:05.448621+00:00",
+  "status": 200,
+  "response_url": "https://ec.europa.eu/eurostat/news/release-calendar",
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 204617,
+  "sha256": "f492cf19eae0847fdb942674bdf421800047b0cbefbaf124f88e27052a25776b",
+  "snapshot": "eurostat_calendar.body"
+}

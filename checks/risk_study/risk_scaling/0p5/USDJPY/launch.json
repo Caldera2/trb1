@@ -1,0 +1,11 @@
+{
+  "started_UTC": "2026-11-12T18:07:32.697594+00:00",
+  "pid": 21128,
+  "command": [
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+    "/portable",
+    "/skipupdate",
+    "/config:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\risk_scaling\\0p5\\USDJPY\\tester.ini"
+  ],
+  "label": "FROZEN RISK-SCALING RESEARCH"
+}

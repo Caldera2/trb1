@@ -1,0 +1,68 @@
+{
+  "production_control_flow": {
+    "source_sha256": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6",
+    "extracted_functions": [
+      "Key",
+      "Saved",
+      "Save",
+      "ClearDisabledDailyHalt",
+      "DailyReset",
+      "RecoverPosition",
+      "PartialClose"
+    ],
+    "function_body_hashes": {
+      "Key": "6094661266a2e9f242b4790b6b8d23907cb88d665a0e4f83e7c440f8f66077fa",
+      "Saved": "ab1c34962be6cc1ba8aa286fc834d677a0eaf894185f230227c6803a4bd612be",
+      "Save": "5701ce1e1b821f9d42359ec6bfca89298d120063459cfaccf77d1856ffbeacfe",
+      "ClearDisabledDailyHalt": "a74b1cd737922c18b27ceaf968f1e791b4e5859b43f502057098f9b4845c0a7f",
+      "DailyReset": "5ae7b1598250eedb99b6f36aa5e2724d792b8711ac475fe0bc210dc9d91c72f7",
+      "RecoverPosition": "92ed0f836b81fb3663c8eeb04791ed9c492dad51c7b2fb5f653f7c947200f927",
+      "PartialClose": "111aaca3fed9badc962aae20f453f268511499509ac602c71225193cbc650e83"
+    },
+    "method": "Verbatim selected MQL function bodies compiled as C++ with in-memory API stand-ins",
+    "limits": "No MQL compilation, EX5 execution, native MT5 API, live terminal access or broker requests",
+    "results": {
+      "zero_equity_startup": {
+        "initial_baseline": 0,
+        "connected_equity": 1000,
+        "baseline_after_next_tick": 0,
+        "guard_has_positive_baseline": false
+      },
+      "failed_partial_state_write": {
+        "close_requests": 2,
+        "initial_volume": 0.1,
+        "remaining_volume": 0.06,
+        "saved_partial_flag": 0
+      },
+      "later_entry_fill": {
+        "recovery_returned_success": true,
+        "final_entry": 1.1006,
+        "original_SL": 1.099,
+        "actual_volume": 0.1,
+        "cached_risk": 0.001,
+        "correct_risk": 0.0016,
+        "cached_original_volume": 0.04
+      }
+    }
+  },
+  "offline_equity_tool": {
+    "scenario": "1439 connected rows at $1000 equity; one disconnected uninitialized row at zero",
+    "actual_connected_equity_drawdown_pct": 0,
+    "result": {
+      "status": "HALT_AND_REVIEW",
+      "samples": 1440,
+      "from_broker": "2026-11-01 00:00:00",
+      "through_broker_exclusive": "2026-11-02 00:00:00",
+      "period_start_equity": "1000",
+      "period_peak": "1000",
+      "max_period_sampled_drawdown_pct": "100",
+      "max_recorded_drawdown_pct_since_logger_start": "100",
+      "drawdown_over_12_pct_in_requested_period": true,
+      "gaps": [],
+      "issues": [
+        "Disconnected/stale account sample: C:\\Users\\HP\\AppData\\Local\\Temp\\orb_equity_audit_ea2mbu8m\\samples.csv:702"
+      ],
+      "limit": "Minute samples cannot detect every between-sample equity excursion; this utility never halts trading."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "captured_UTC": "2026-10-21T23:20:32.431675+00:00",
+  "login": 5636781,
+  "server": "Headway-Demo",
+  "currency": "USD",
+  "balance": 994.04,
+  "equity": 994.04,
+  "positions": 0,
+  "orders": 0,
+  "trade_modes": {
+    "EURUSD": {
+      "value": 4,
+      "meaning": "FULL"
+    },
+    "GBPUSD": {
+      "value": 4,
+      "meaning": "FULL"
+    },
+    "USDJPY": {
+      "value": 4,
+      "meaning": "FULL"
+    },
+    "XAUUSD": {
+      "value": 4,
+      "meaning": "FULL"
+    },
+    "BTCUSD": {
+      "value": 3,
+      "meaning": "CLOSEONLY"
+    },
+    "ETHUSD": {
+      "value": 3,
+      "meaning": "CLOSEONLY"
+    },
+    "SOLUSD": {
+      "value": 3,
+      "meaning": "CLOSEONLY"
+    }
+  },
+  "native_tester_button": "Start",
+  "new_demo_EA_activated": false
+}

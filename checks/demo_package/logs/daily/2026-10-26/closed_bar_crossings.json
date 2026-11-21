@@ -1,0 +1,90 @@
+{
+  "EURUSD": {
+    "buffer_points": 10,
+    "upper_threshold": 1.1220999999999999,
+    "lower_threshold": 1.12127,
+    "crossings_before_cutoff": [
+      {
+        "confirmation_broker": "2026-10-26 09:10:00",
+        "confirmation_Lagos": "2026-10-26 08:10:00",
+        "direction": "SHORT",
+        "previous_close": 1.12142,
+        "close": 1.12108,
+        "before_or_at_current_load": true
+      },
+      {
+        "confirmation_broker": "2026-10-26 11:35:00",
+        "confirmation_Lagos": "2026-10-26 10:35:00",
+        "direction": "SHORT",
+        "previous_close": 1.1213899999999999,
+        "close": 1.12099,
+        "before_or_at_current_load": false
+      }
+    ],
+    "not_proof_of_eligibility": "EMA/spread, range readiness, connection, active-load timing and one-trade state also apply; no replay of pre-attach confirmations"
+  },
+  "GBPUSD": {
+    "buffer_points": 10,
+    "upper_threshold": 1.33766,
+    "lower_threshold": 1.33667,
+    "crossings_before_cutoff": [
+      {
+        "confirmation_broker": "2026-10-26 09:20:00",
+        "confirmation_Lagos": "2026-10-26 08:20:00",
+        "direction": "SHORT",
+        "previous_close": 1.3371,
+        "close": 1.33663,
+        "before_or_at_current_load": true
+      }
+    ],
+    "not_proof_of_eligibility": "EMA/spread, range readiness, connection, active-load timing and one-trade state also apply; no replay of pre-attach confirmations"
+  },
+  "USDJPY": {
+    "buffer_points": 10,
+    "upper_threshold": 157.147,
+    "lower_threshold": 156.976,
+    "crossings_before_cutoff": [
+      {
+        "confirmation_broker": "2026-10-26 08:50:00",
+        "confirmation_Lagos": "2026-10-26 07:50:00",
+        "direction": "SHORT",
+        "previous_close": 156.993,
+        "close": 156.961,
+        "before_or_at_current_load": true
+      },
+      {
+        "confirmation_broker": "2026-10-26 09:05:00",
+        "confirmation_Lagos": "2026-10-26 08:05:00",
+        "direction": "SHORT",
+        "previous_close": 157.002,
+        "close": 156.943,
+        "before_or_at_current_load": true
+      },
+      {
+        "confirmation_broker": "2026-10-26 09:45:00",
+        "confirmation_Lagos": "2026-10-26 08:45:00",
+        "direction": "LONG",
+        "previous_close": 157.133,
+        "close": 157.175,
+        "before_or_at_current_load": true
+      },
+      {
+        "confirmation_broker": "2026-10-26 10:15:00",
+        "confirmation_Lagos": "2026-10-26 09:15:00",
+        "direction": "LONG",
+        "previous_close": 157.132,
+        "close": 157.158,
+        "before_or_at_current_load": false
+      },
+      {
+        "confirmation_broker": "2026-10-26 10:30:00",
+        "confirmation_Lagos": "2026-10-26 09:30:00",
+        "direction": "LONG",
+        "previous_close": 157.122,
+        "close": 157.157,
+        "before_or_at_current_load": false
+      }
+    ],
+    "not_proof_of_eligibility": "EMA/spread, range readiness, connection, active-load timing and one-trade state also apply; no replay of pre-attach confirmations"
+  }
+}

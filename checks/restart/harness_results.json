@@ -1,0 +1,24 @@
+{
+  "checks": 122,
+  "failures": 0,
+  "scenario_flags": {
+    "building": 1,
+    "range": 1,
+    "open": 1,
+    "closed": 1,
+    "BE": 1,
+    "missing_cache": 1,
+    "cutoff": 1,
+    "time_exit": 1,
+    "daily": 1,
+    "daily_flat": 1,
+    "daily_reset": 1,
+    "streak": 1,
+    "streak_flat": 1,
+    "streak_reset": 1
+  },
+  "synthetic_daily_halt": true,
+  "three_streak_deals": "explicit tester fixture trades, not production strategy entries",
+  "real_terminal_restart": false,
+  "real_demo_orders_sent": false
+}

@@ -1,0 +1,7 @@
+{
+  "ObserverPID": 28460,
+  "DeadlineLagos": "2026-10-26 16:05",
+  "Purpose": "Read-only evidence collection and end-of-session report including confirmed baseline/session decisions",
+  "NoMT5Actions": true,
+  "NoScheduledTask": true
+}

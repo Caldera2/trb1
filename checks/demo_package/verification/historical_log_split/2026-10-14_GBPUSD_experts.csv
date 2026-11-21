@@ -1,0 +1,9 @@
+date,broker_time,symbol,magic,cause,message,time_basis,source,line
+2026-10-14,2026-10-14 00:00:02,GBPUSD,26021102,,Broker day 20261014 equity baseline 954.04,tester_broker_time,C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\baseline\GBPUSD\EA_Journal.txt,1395
+2026-10-14,2026-10-14 08:30:02,GBPUSD,26021102,,"ORB|0|20261014 range high=1.32746 low=1.32710 server [2026.10.14 08:00,2026.10.14 08:30)",tester_broker_time,C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\baseline\GBPUSD\EA_Journal.txt,1396
+2026-10-14,2026-10-14 09:00:00,GBPUSD,26021102,,PASS session weekday,tester_broker_time,C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\baseline\GBPUSD\EA_Journal.txt,1397
+2026-10-14,2026-10-14 09:00:00,GBPUSD,26021102,,PASS spread points actual=13.00 max=40.00,tester_broker_time,C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\baseline\GBPUSD\EA_Journal.txt,1398
+2026-10-14,2026-10-14 09:00:00,GBPUSD,26021102,BLOCK:closed higher-timeframe EMA,BLOCK closed higher-timeframe EMA,tester_broker_time,C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\baseline\GBPUSD\EA_Journal.txt,1399
+2026-10-14,2026-10-14 09:50:03,GBPUSD,26021102,,PASS session weekday,tester_broker_time,C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\baseline\GBPUSD\EA_Journal.txt,1400
+2026-10-14,2026-10-14 09:50:03,GBPUSD,26021102,,PASS spread points actual=8.00 max=40.00,tester_broker_time,C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\baseline\GBPUSD\EA_Journal.txt,1401
+2026-10-14,2026-10-14 09:50:03,GBPUSD,26021102,BLOCK:closed higher-timeframe EMA,BLOCK closed higher-timeframe EMA,tester_broker_time,C:\Users\HP\OneDrive\Desktop\trb1\checks\demo_package\baseline\GBPUSD\EA_Journal.txt,1402

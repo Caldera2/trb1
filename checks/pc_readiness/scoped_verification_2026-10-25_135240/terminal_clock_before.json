@@ -1,0 +1,91 @@
+{
+  "observed_UTC": "2026-10-25T12:53:46.171049+00:00",
+  "MT5_PID": 14720,
+  "native_title": "5636781 - Headway-Demo: Demo Account - Hedge - Jarocel (Pty) Ltd - [USDCAD,M5]",
+  "native_statusbar": [
+    "For Help, press F1",
+    "ORB_Forward_Frozen_20261025",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "2299 / 108 Kb"
+  ],
+  "last_equity_sample": {
+    "utc_time": "2026.10.25 12:52:56",
+    "broker_time": "2026.10.25 14:52:56",
+    "balance": "994.04000000",
+    "equity": "994.04000000",
+    "margin": "0.00000000",
+    "open_positions": "0",
+    "running_peak": "994.04000000",
+    "drawdown_pct": "0.00000000",
+    "account": "5636781",
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "connected": "1",
+    "last_quote_broker": "2026.10.25 14:52:49",
+    "_offset_minutes": 120.0
+  },
+  "last_sample_age_seconds": 50.1,
+  "pre_rollover_last": {
+    "utc_time": "2026.10.24 18:37:30",
+    "broker_time": "2026.10.24 21:37:30",
+    "balance": "994.04000000",
+    "equity": "994.04000000",
+    "margin": "0.00000000",
+    "open_positions": "0",
+    "running_peak": "994.04000000",
+    "drawdown_pct": "0.00000000",
+    "account": "5636781",
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "connected": "1",
+    "last_quote_broker": "2026.10.24 21:37:25",
+    "_offset_minutes": 180.0
+  },
+  "post_rollover_first": {
+    "utc_time": "2026.10.25 01:44:53",
+    "broker_time": "2026.10.25 03:44:53",
+    "balance": "994.04000000",
+    "equity": "994.04000000",
+    "margin": "0.00000000",
+    "open_positions": "0",
+    "running_peak": "994.04000000",
+    "drawdown_pct": "0.00000000",
+    "account": "5636781",
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "connected": "1",
+    "last_quote_broker": "2026.10.25 04:04:06",
+    "_offset_minutes": 120.0
+  },
+  "boundary_coverage": "GAP: no samples immediately either side of 01:00 UTC",
+  "saved_profile_bindings": [
+    {
+      "symbol": "EURUSD",
+      "expert": "ORB_EA",
+      "enabled": true
+    },
+    {
+      "symbol": "GBPUSD",
+      "expert": "ORB_EA",
+      "enabled": true
+    },
+    {
+      "symbol": "USDJPY",
+      "expert": "ORB_EA",
+      "enabled": true
+    },
+    {
+      "symbol": "USDCAD",
+      "expert": "Equity_Logger",
+      "enabled": true
+    }
+  ],
+  "runtime_attachment_evidence": "Most recent native F7 inspection 25 Oct 06:54 Lagos verified all four; this check does not open properties or interact with MT5. No later EA reinitialization/deinitialization found unless included in saved scan.",
+  "rollover_window_log_lines": 0,
+  "changes_errors_count": 4
+}

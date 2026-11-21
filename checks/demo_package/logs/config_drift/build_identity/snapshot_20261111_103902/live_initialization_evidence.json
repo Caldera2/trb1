@@ -1,0 +1,182 @@
+[
+  {
+    "PC_date": "20261105",
+    "line": "HG\t0\t08:21:18.469\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261105",
+    "line": "QO\t0\t08:21:18.500\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261105",
+    "line": "KP\t0\t08:21:18.547\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261105",
+    "line": "CE\t0\t10:12:24.413\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261105",
+    "line": "FN\t0\t10:15:57.809\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261105",
+    "line": "IP\t0\t10:16:04.837\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261105",
+    "line": "GH\t0\t20:57:13.148\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261105",
+    "line": "MM\t0\t20:57:13.150\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261105",
+    "line": "MO\t0\t20:57:13.288\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "PD\t0\t07:34:08.225\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "OS\t0\t07:34:08.430\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "GP\t0\t07:34:08.541\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "IE\t0\t13:31:04.970\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "MN\t0\t13:31:05.051\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "HL\t0\t13:31:05.167\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "QD\t0\t18:26:06.014\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "JK\t0\t18:26:06.041\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "RK\t0\t18:26:06.226\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "EM\t0\t19:03:43.710\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "NN\t0\t19:03:43.710\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Protected losing positions held through EA exits: true"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "OJ\t0\t19:03:50.212\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "HH\t0\t19:03:50.212\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Protected losing positions held through EA exits: true"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "HP\t0\t19:16:18.669\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261110",
+    "line": "OS\t0\t19:16:18.669\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Protected losing positions held through EA exits: true"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "MJ\t0\t07:54:32.038\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "NH\t0\t07:54:32.038\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Protected losing positions held through EA exits: true"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "KH\t0\t07:54:32.038\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Daily equity loss limit: DISABLED"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "MM\t0\t07:54:35.722\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "NQ\t0\t07:54:35.722\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Protected losing positions held through EA exits: true"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "KS\t0\t07:54:35.722\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Daily equity loss limit: DISABLED"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "PG\t0\t07:54:39.746\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "OG\t0\t07:54:39.746\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Protected losing positions held through EA exits: true"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "RE\t0\t07:54:39.746\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Daily equity loss limit: DISABLED"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "FD\t0\t08:43:59.226\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "EF\t0\t08:43:59.226\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Protected losing positions held through EA exits: true"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "DJ\t0\t08:43:59.226\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Daily equity loss limit: DISABLED"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "DO\t0\t08:43:59.226\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Session entry count: UNLIMITED; fresh signals and one position per symbol still required"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "IL\t0\t08:44:02.940\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "RN\t0\t08:44:02.940\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Protected losing positions held through EA exits: true"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "GR\t0\t08:44:02.940\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Daily equity loss limit: DISABLED"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "GG\t0\t08:44:02.940\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Session entry count: UNLIMITED; fresh signals and one position per symbol still required"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "GD\t0\t08:44:06.723\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "HF\t0\t08:44:06.723\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Protected losing positions held through EA exits: true"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "IJ\t0\t08:44:06.723\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Daily equity loss limit: DISABLED"
+  },
+  {
+    "PC_date": "20261111",
+    "line": "IO\t0\t08:44:06.723\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Session entry count: UNLIMITED; fresh signals and one position per symbol still required"
+  }
+]

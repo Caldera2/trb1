@@ -1,0 +1,177 @@
+{
+  "account": 5636781,
+  "export_from_broker_date": "2026.10.24",
+  "reviewed_magics": [
+    26021201,
+    26021202,
+    26021203
+  ],
+  "closed_positions": 7,
+  "closing_reasons": {
+    "DEAL_REASON_TP": 1,
+    "DEAL_REASON_SL": 3,
+    "DEAL_REASON_EXPERT": 3
+  },
+  "tp_positions": [
+    {
+      "position": "1374381188",
+      "symbol": "EURUSD",
+      "side": "DEAL_TYPE_SELL",
+      "entry": "1.12105000",
+      "initial_SL": "1.12200000",
+      "initial_TP": "1.11900000",
+      "exit": "1.11900000",
+      "closed_broker_time": "2026.10.26 14:07:01",
+      "exit_deal": "1184658752",
+      "reason": "DEAL_REASON_TP",
+      "comment": "[tp 1.11900]",
+      "net": "8.20000000"
+    }
+  ],
+  "negative_net_tp_positions": [],
+  "today": [
+    {
+      "position": "1452631569",
+      "symbol": "EURUSD",
+      "side": "DEAL_TYPE_SELL",
+      "entry": "1.11523000",
+      "initial_SL": "1.11583000",
+      "initial_TP": "1.11403000",
+      "exit": "1.11524000",
+      "closed_broker_time": "2026.11.11 08:46:15",
+      "exit_deal": "1249154784",
+      "reason": "DEAL_REASON_EXPERT",
+      "comment": "ORB|DAILYLOSS",
+      "net": "-0.81000000"
+    },
+    {
+      "position": "1452631568",
+      "symbol": "GBPUSD",
+      "side": "DEAL_TYPE_SELL",
+      "entry": "1.33337000",
+      "initial_SL": "1.33431000",
+      "initial_TP": "1.33149000",
+      "exit": "1.33335000",
+      "closed_broker_time": "2026.11.11 08:49:50",
+      "exit_deal": "1249163318",
+      "reason": "DEAL_REASON_EXPERT",
+      "comment": "ORB|DAILYLOSS",
+      "net": "1.02000000"
+    },
+    {
+      "position": "1452647900",
+      "symbol": "USDJPY",
+      "side": "DEAL_TYPE_BUY",
+      "entry": "158.89300000",
+      "initial_SL": "158.80300000",
+      "initial_TP": "159.07900000",
+      "exit": "158.80300000",
+      "closed_broker_time": "2026.11.11 09:03:46",
+      "exit_deal": "1249208013",
+      "reason": "DEAL_REASON_SL",
+      "comment": "[sl 158.803]",
+      "net": "-47.61000000"
+    }
+  ],
+  "positions": [
+    {
+      "position": "1374381188",
+      "symbol": "EURUSD",
+      "side": "DEAL_TYPE_SELL",
+      "entry": "1.12105000",
+      "initial_SL": "1.12200000",
+      "initial_TP": "1.11900000",
+      "exit": "1.11900000",
+      "closed_broker_time": "2026.10.26 14:07:01",
+      "exit_deal": "1184658752",
+      "reason": "DEAL_REASON_TP",
+      "comment": "[tp 1.11900]",
+      "net": "8.20000000"
+    },
+    {
+      "position": "1386131429",
+      "symbol": "GBPUSD",
+      "side": "DEAL_TYPE_SELL",
+      "entry": "1.32840000",
+      "initial_SL": "1.32920000",
+      "initial_TP": "1.32695000",
+      "exit": "1.32925000",
+      "closed_broker_time": "2026.10.28 10:19:55",
+      "exit_deal": "1193657005",
+      "reason": "DEAL_REASON_SL",
+      "comment": "[sl 1.32920]",
+      "net": "-5.10000000"
+    },
+    {
+      "position": "1386152028",
+      "symbol": "EURUSD",
+      "side": "DEAL_TYPE_SELL",
+      "entry": "1.11150000",
+      "initial_SL": "1.11204000",
+      "initial_TP": "1.11042000",
+      "exit": "1.11204000",
+      "closed_broker_time": "2026.10.28 09:38:28",
+      "exit_deal": "1193496356",
+      "reason": "DEAL_REASON_SL",
+      "comment": "[sl 1.11204]",
+      "net": "-4.86000000"
+    },
+    {
+      "position": "1447401992",
+      "symbol": "USDJPY",
+      "side": "DEAL_TYPE_SELL",
+      "entry": "157.95700000",
+      "initial_SL": "158.09000000",
+      "initial_TP": "157.70300000",
+      "exit": "158.00800000",
+      "closed_broker_time": "2026.11.10 08:46:52",
+      "exit_deal": "1244670850",
+      "reason": "DEAL_REASON_EXPERT",
+      "comment": "ORB|DAILYLOSS",
+      "net": "-19.37000000"
+    },
+    {
+      "position": "1452631569",
+      "symbol": "EURUSD",
+      "side": "DEAL_TYPE_SELL",
+      "entry": "1.11523000",
+      "initial_SL": "1.11583000",
+      "initial_TP": "1.11403000",
+      "exit": "1.11524000",
+      "closed_broker_time": "2026.11.11 08:46:15",
+      "exit_deal": "1249154784",
+      "reason": "DEAL_REASON_EXPERT",
+      "comment": "ORB|DAILYLOSS",
+      "net": "-0.81000000"
+    },
+    {
+      "position": "1452631568",
+      "symbol": "GBPUSD",
+      "side": "DEAL_TYPE_SELL",
+      "entry": "1.33337000",
+      "initial_SL": "1.33431000",
+      "initial_TP": "1.33149000",
+      "exit": "1.33335000",
+      "closed_broker_time": "2026.11.11 08:49:50",
+      "exit_deal": "1249163318",
+      "reason": "DEAL_REASON_EXPERT",
+      "comment": "ORB|DAILYLOSS",
+      "net": "1.02000000"
+    },
+    {
+      "position": "1452647900",
+      "symbol": "USDJPY",
+      "side": "DEAL_TYPE_BUY",
+      "entry": "158.89300000",
+      "initial_SL": "158.80300000",
+      "initial_TP": "159.07900000",
+      "exit": "158.80300000",
+      "closed_broker_time": "2026.11.11 09:03:46",
+      "exit_deal": "1249208013",
+      "reason": "DEAL_REASON_SL",
+      "comment": "[sl 158.803]",
+      "net": "-47.61000000"
+    }
+  ],
+  "net_includes": "all exported entry and exit profit, commission, swap and fee cash flows"
+}

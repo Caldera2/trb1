@@ -1,0 +1,101 @@
+[
+  {
+    "id": "L1",
+    "kind": "silent entry-data gate",
+    "lines": [
+      698,
+      701
+    ],
+    "finding": "Unavailable confirmation bars or current-bar time returns without an ORB skip reason, including the validated closed-bar mode.",
+    "recommendation": "In a separately approved build, log a bounded per-bar data-unavailable reason with requested/returned bars and error values before returning.",
+    "execution_evidence": "Proven by source; the saved successful regressions do not establish that this branch occurred.",
+    "source": [
+      {
+        "line": 698,
+        "text": "   if(!touch && CopyRates(_Symbol,InpSignalTF,0,3,bars)!=3) return;"
+      },
+      {
+        "line": 701,
+        "text": "   if(current_bar<=0) return;"
+      }
+    ]
+  },
+  {
+    "id": "L2",
+    "kind": "silent exposure/pre-send gate",
+    "lines": [
+      644,
+      651,
+      694
+    ],
+    "finding": "SymbolBusy and combined halt/history/deadline preflight returns have no specific skip reason at that return. A same-symbol manual/other-magic position or order can therefore block a new entry silently.",
+    "recommendation": "In a separately approved build, log the actual blocking predicate once per eligible bar/attempt; retain the existing entry rules and retry cap.",
+    "execution_evidence": "Proven by source; no claim of an unexplained rejected setup in the saved runs. Existing halt/history transition logs provide some context.",
+    "source": [
+      {
+        "line": 644,
+        "text": "   if(g_halt || !g_history_ok || SymbolBusy() || now>=EntryDeadline(s)) return;"
+      },
+      {
+        "line": 651,
+        "text": "      if(SymbolBusy() || TimeCurrent()>=EntryDeadline(s) || g_halt) return;"
+      },
+      {
+        "line": 694,
+        "text": "   if(busy && !touch) return;"
+      }
+    ]
+  },
+  {
+    "id": "L3",
+    "kind": "silent BE/stop validation gate",
+    "lines": [
+      859
+    ],
+    "finding": "Missing quote or invalid proposed SL/TP returns before PositionModify, without the later skipped/rejected reason line.",
+    "recommendation": "In a separately approved build, log the quote/stops-validation reason and candidate/current SL/TP with bounded repetition. Do not change stop placement or timing.",
+    "execution_evidence": "Proven by source; saved successful BE modifications do not exercise every pre-send validation failure.",
+    "source": [
+      {
+        "line": 859,
+        "text": "      MqlTick tick; if(!SymbolInfoTick(_Symbol,tick) || !StopsValid(direction,candidate,tp,tick)) return;"
+      }
+    ]
+  },
+  {
+    "id": "L4",
+    "kind": "initialization diagnostic gap",
+    "lines": [
+      1028,
+      1029,
+      1030,
+      1042,
+      1046
+    ],
+    "finding": "Invalid symbol increments, filling-type setup failure and invalid indicator handles can return INIT_FAILED without an EA-specific cause/value log. MT5/library diagnostics may still appear.",
+    "recommendation": "In a separately approved build, print a specific initialization-failure reason with the relevant values and error code.",
+    "execution_evidence": "Proven by source; all validated baseline initializations succeeded. This is an additional diagnostic gap, not a reproduced trading failure.",
+    "source": [
+      {
+        "line": 1028,
+        "text": "   if(SymbolInfoDouble(_Symbol,SYMBOL_POINT)<=0 || SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE)<=0 ||"
+      },
+      {
+        "line": 1029,
+        "text": "      SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP)<=0 || SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN)<=0)"
+      },
+      {
+        "line": 1030,
+        "text": "      return INIT_FAILED;"
+      },
+      {
+        "line": 1042,
+        "text": "   if(!g_trade.SetTypeFillingBySymbol(_Symbol)) return INIT_FAILED;"
+      },
+      {
+        "line": 1046,
+        "text": "   if(g_atr_handle==INVALID_HANDLE || g_daily_handle==INVALID_HANDLE || (InpEMAFilter && g_ema_handle==INVALID_HANDLE)) return INIT_FAILED;"
+      }
+    ]
+  }
+]

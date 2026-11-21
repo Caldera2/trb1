@@ -1,0 +1,28 @@
+{
+  "MT5_calls": [
+    "account_info",
+    "history_deals_get",
+    "history_orders_get",
+    "initialize",
+    "last_error",
+    "orders_get",
+    "positions_get",
+    "shutdown",
+    "symbol_info",
+    "symbol_info_tick",
+    "terminal_info"
+  ],
+  "source_sha256": "d0c1cd6e600c2094b5daccd3b453f5eba6ba5171c6487c182a5d146b48b4ee5f",
+  "observer_PID": 6812,
+  "heartbeat": {
+    "UTC": "2026-10-26T13:29:49.369335+00:00",
+    "PID": 6812,
+    "MT5_PID": 13216,
+    "error": null,
+    "open_positions": 0
+  },
+  "analysis_only_fix": "Exclude disconnected, uninitialized or wrongly timestamped startup rows from equity calculations; original CSV untouched",
+  "deadline_Lagos": "2026-10-26 16:05",
+  "no_automatic_trade_actions": true,
+  "MT5_current_PID": 13216
+}

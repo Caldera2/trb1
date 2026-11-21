@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "symbol": "EURUSD",
+      "title": "ORB_EA 1.00 (EURUSD,M5)",
+      "Allow_Algo_Trading": true,
+      "observed_UTC": "2026-10-27T04:10:40.589606+00:00",
+      "magic_verified_visually": 26021201,
+      "native_input_text_api": "Owner-drawn cells blank; not used as input evidence. Magic verified from saved screenshot.",
+      "screenshot_evidence": "EURUSD_common_readonly.png ; EURUSD_inputs_readonly.png"
+    },
+    {
+      "symbol": "GBPUSD",
+      "title": "ORB_EA 1.00 (GBPUSD,M5)",
+      "Allow_Algo_Trading": true,
+      "observed_UTC": "2026-10-27T04:10:41.456281+00:00",
+      "magic_verified_visually": 26021202,
+      "native_input_text_api": "Owner-drawn cells blank; not used as input evidence. Magic verified from saved screenshot.",
+      "screenshot_evidence": "GBPUSD_common_readonly.png ; GBPUSD_inputs_readonly.png"
+    },
+    {
+      "symbol": "USDJPY",
+      "title": "ORB_EA 1.00 (USDJPY,M5)",
+      "Allow_Algo_Trading": true,
+      "observed_UTC": "2026-10-27T04:10:42.423617+00:00",
+      "magic_verified_visually": 26021203,
+      "native_input_text_api": "Owner-drawn cells blank; not used as input evidence. Magic verified from saved screenshot.",
+      "screenshot_evidence": "USDJPY_common_readonly.png ; USDJPY_inputs_readonly.png"
+    },
+    {
+      "symbol": "USDCAD",
+      "title": "Equity_Logger 1.00 (USDCAD,M5)",
+      "Allow_Algo_Trading": true,
+      "observed_UTC": "2026-10-27T04:10:43.173460+00:00",
+      "screenshot_evidence": "USDCAD_common_readonly.png"
+    }
+  ],
+  "properties_cancelled": true,
+  "inputs_changed": false,
+  "no_attach_or_reinit": true
+}

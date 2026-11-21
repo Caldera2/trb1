@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-26",
+  "status": "NOT MEASURED",
+  "source": "https://time.is/",
+  "reason": "Navigation timed out and Chrome connection ended; no displayed offset obtained",
+  "clock_changed": false,
+  "browser_tab_cleanup": "Attempted finalize; connection unavailable so tab disposition unconfirmed"
+}

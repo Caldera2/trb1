@@ -1,0 +1,1 @@
+Completed USDJPY report recovered from the same idle Backtest result after export-menu timeout and delayed HTML writing. No tester rerun or source change.

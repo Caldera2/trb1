@@ -1,0 +1,149 @@
+DN	0	13:34:18.384	Tester	"ORB_Log_Pending_Reference.ex5" X64
+RK	0	13:34:18.424	Tester	EURUSD: history data begins from 2016.12.27 00:00
+JD	0	13:34:18.424	Tester	EURUSD: ticks data begins from 2023.07.03 00:00
+MN	0	13:34:18.425	Tester	EURUSD: history data begins from 2016.12.27 00:00
+EG	0	13:34:18.425	Tester	EURUSD: ticks data begins from 2023.07.03 00:00
+LN	0	13:34:18.425	Core 1	connecting to 127.0.0.1:3000
+GG	0	13:34:18.440	Core 1	connected
+QQ	0	13:34:18.452	Core 1	authorized (agent build 6230)
+NL	0	13:34:18.463	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_Log_Pending_Reference.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00
+IK	0	13:34:18.489	Core 1	common synchronization completed
+PM	0	13:34:18.503	Core 1	EURUSD: ticks synchronized already [43 bytes]
+PI	0	13:34:19.007	Core 1	test Experts\ORB_Log_Pending.ex5 on EURUSD,M5 thread finished
+FN	0	13:34:19.007	Core 1	prepare for shutdown
+LJ	0	13:34:19.007	Core 1	shutdown finished
+KE	0	13:34:19.007	Core 1	login (build 6230)
+RQ	0	13:34:19.007	Core 1	account info found with currency USD
+HJ	0	13:34:19.007	Core 1	1478 bytes of tester parameters loaded
+PN	0	13:34:19.007	Core 1	43716 bytes of input parameters loaded
+QK	0	13:34:19.007	Core 1	expert file added: Experts\ORB_Log_Pending_Reference.ex5. 110545 bytes loaded
+FD	0	13:34:19.007	Core 1	initial deposit 993.00 USD, leverage 1:1000
+IL	0	13:34:19.007	Core 1	successfully initialized
+LE	0	13:34:19.007	Core 1	108 Kb of total initialization data received
+RQ	0	13:34:19.007	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+LE	0	13:34:19.007	Core 1	EURUSD: symbol to be synchronized
+KP	0	13:34:19.007	Core 1	EURUSD: symbol synchronized already, 18 bytes received
+RH	0	13:34:19.007	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+LG	0	13:34:19.007	Core 1	EURUSD: history synchronized from 2024.01.02 to 2026.10.21
+KQ	0	13:34:19.007	Core 1	EURUSD: ticks synchronization started
+IF	0	13:34:19.007	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.016
+KM	0	13:34:19.007	Core 1	EURUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+FQ	0	13:34:19.007	Core 1	EURUSD,M5: history cache allocated for 132942 bars and contains 132736 bars from 2025.01.02 00:00 to 2026.10.13 23:55
+LN	0	13:34:19.007	Core 1	EURUSD,M5: history begins from 2025.01.02 00:00
+FG	0	13:34:19.007	Core 1	EURUSD,M5 (Headway-Demo): generating based on real ticks
+JJ	0	13:34:19.007	Core 1	EURUSD,M5: testing of Experts\ORB_Log_Pending_Reference.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00 started with inputs:
+KE	0	13:34:19.007	Core 1	  01 Identity and signal=
+FP	0	13:34:19.007	Core 1	  InpMagic=26021101
+CS	0	13:34:19.007	Core 1	  InpSignalTF=5
+LG	0	13:34:19.007	Core 1	  InpTouchEntry=false
+GO	0	13:34:19.007	Core 1	  InpRangeMinutes=30
+NH	0	13:34:19.007	Core 1	  InpMaxTrades=1
+EK	0	13:34:19.007	Core 1	  InpBufferMode=0
+JO	0	13:34:19.007	Core 1	  InpBufferPoints=10
+KJ	0	13:34:19.007	Core 1	  InpATRPeriod=14
+RD	0	13:34:19.007	Core 1	  InpBufferATR=0.10
+LN	0	13:34:19.007	Core 1	  02 Broker clock (explicit in live AND tester)=
+QH	0	13:34:19.007	Core 1	  InpBrokerUTCMinutes=120
+KL	0	13:34:19.007	Core 1	  InpBrokerDST=1
+OH	0	13:34:19.007	Core 1	  03 Session A=
+MK	0	13:34:19.007	Core 1	  InpSessionA=true
+MM	0	13:34:19.007	Core 1	  InpZoneA=0
+KG	0	13:34:19.007	Core 1	  InpStartA=08:00
+DH	0	13:34:19.007	Core 1	  InpEndA=17:00
+ML	0	13:34:19.007	Core 1	  InpCutoffA=12:00
+DJ	0	13:34:19.007	Core 1	  04 Session B (optional)=
+MS	0	13:34:19.007	Core 1	  InpSessionB=false
+CO	0	13:34:19.007	Core 1	  InpZoneB=3
+RE	0	13:34:19.007	Core 1	  InpStartB=09:30
+HN	0	13:34:19.007	Core 1	  InpEndB=16:00
+JM	0	13:34:19.007	Core 1	  InpCutoffB=12:00
+GD	0	13:34:19.007	Core 1	  05 Stops, targets and management=
+GL	0	13:34:19.007	Core 1	  InpStopMode=0
+QH	0	13:34:19.007	Core 1	  InpStopATR=1.5
+FJ	0	13:34:19.007	Core 1	  InpTargetMode=0
+IR	0	13:34:19.007	Core 1	  InpTargetR=2.0
+HI	0	13:34:19.007	Core 1	  InpTargetRange=2.0
+GD	0	13:34:19.007	Core 1	  InpBreakEven=true
+FP	0	13:34:19.007	Core 1	  InpBreakEvenR=1.0
+FE	0	13:34:19.007	Core 1	  InpPartial=false
+LH	0	13:34:19.007	Core 1	  InpPartialR=1.0
+OQ	0	13:34:19.007	Core 1	  InpPartialPercent=50.0
+JG	0	13:34:19.007	Core 1	  InpTrailing=0
+NO	0	13:34:19.007	Core 1	  InpTrailATR=1.0
+RP	0	13:34:19.007	Core 1	  InpTrailRange=0.5
+GI	0	13:34:19.007	Core 1	  InpHardExit=true
+EM	0	13:34:19.007	Core 1	  InpExitTime=
+MO	0	13:34:19.007	Core 1	  06 Risk and execution=
+RI	0	13:34:19.007	Core 1	  InpSizing=0
+OR	0	13:34:19.007	Core 1	  InpRiskPercent=0.5
+CK	0	13:34:19.007	Core 1	  InpFixedLots=0.01
+FH	0	13:34:19.007	Core 1	  InpMaxDailyLoss=2.0
+RO	0	13:34:19.007	Core 1	  InpMaxConsecutiveLosses=3
+NH	0	13:34:19.007	Core 1	  InpDeviationPoints=20
+PR	0	13:34:19.007	Core 1	  InpRetries=2
+EQ	0	13:34:19.007	Core 1	  InpRetryDelayMs=200
+CI	0	13:34:19.007	Core 1	  07 Trend, range and volatility filters=
+GN	0	13:34:19.007	Core 1	  InpEMAFilter=true
+PI	0	13:34:19.007	Core 1	  InpTrendTF=16385
+RG	0	13:34:19.007	Core 1	  InpEMAPeriod=200
+IL	0	13:34:19.007	Core 1	  InpVWAPFilter=false
+LF	0	13:34:19.007	Core 1	  InpRangeFilter=false
+OP	0	13:34:19.007	Core 1	  InpRangeMinATR=0.05
+RO	0	13:34:19.007	Core 1	  InpRangeMaxATR=0.80
+LG	0	13:34:19.007	Core 1	  InpVolatilityFilter=false
+DQ	0	13:34:19.007	Core 1	  InpVolatilityDays=60
+RH	0	13:34:19.007	Core 1	  InpVolatilityLow=10
+PM	0	13:34:19.007	Core 1	  InpVolatilityHigh=90
+MM	0	13:34:19.007	Core 1	  08 Spread, news, weekday and gap filters=
+QJ	0	13:34:19.007	Core 1	  InpSpreadFilter=true
+HM	0	13:34:19.007	Core 1	  InpMaxSpreadPoints=40
+HI	0	13:34:19.007	Core 1	  InpNewsFilter=false
+RP	0	13:34:19.007	Core 1	  InpNewsBeforeMinutes=30
+MF	0	13:34:19.007	Core 1	  InpNewsAfterMinutes=30
+NK	0	13:34:19.007	Core 1	  InpNewsCurrencies=
+NO	0	13:34:19.007	Core 1	  InpManualBlackouts=
+PH	0	13:34:19.007	Core 1	  InpWeekdayFilter=true
+DO	0	13:34:19.007	Core 1	  InpMonday=true
+CN	0	13:34:19.007	Core 1	  InpTuesday=true
+DJ	0	13:34:19.007	Core 1	  InpWednesday=true
+NN	0	13:34:19.007	Core 1	  InpThursday=true
+GP	0	13:34:19.007	Core 1	  InpFriday=true
+LE	0	13:34:19.007	Core 1	  InpSaturday=false
+GS	0	13:34:19.007	Core 1	  InpSunday=false
+QR	0	13:34:19.007	Core 1	  InpGapFilter=false
+HE	0	13:34:19.007	Core 1	  InpGapMaxATR=0.50
+GM	0	13:34:19.007	Core 1	  09 Display and diagnostics=
+II	0	13:34:19.007	Core 1	  InpVerbosity=2
+HF	0	13:34:19.007	Core 1	  InpPanel=true
+EM	0	13:34:19.007	Core 1	  InpPush=false
+PK	0	13:34:19.007	Core 1	  InpAlerts=false
+NF	0	13:34:19.007	Core 1	EURUSD,Daily: history cache allocated for 463 bars and contains 462 bars from 2025.01.02 00:00 to 2026.10.13 00:00
+IQ	0	13:34:19.007	Core 1	EURUSD,Daily: history begins from 2025.01.02 00:00
+LI	0	13:34:19.007	Core 1	EURUSD,H1: history cache allocated for 11097 bars and contains 11080 bars from 2025.01.02 00:00 to 2026.10.13 23:00
+OF	0	13:34:19.007	Core 1	EURUSD,H1: history begins from 2025.01.02 00:00
+IN	0	13:34:19.007	Core 1	2026.10.14 00:00:00   ORB [EURUSD / 26021101] Broker day 20261014 equity baseline 993.00
+IP	0	13:34:19.007	Core 1	2026.10.14 00:00:00   ORB [EURUSD / 26021101] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+OM	0	13:34:19.007	Core 1	2026.10.14 00:00:00   ORB [EURUSD / 26021101] News filter disabled by input
+JS	0	13:34:19.007	Core 1	EURUSD : real ticks begin from 2026.07.22 00:00:00
+LH	0	13:34:19.007	Core 1	EURUSD,M1: history cache allocated for 661170 bars and contains 660141 bars from 2025.01.02 00:00 to 2026.10.13 23:59
+GG	0	13:34:19.007	Core 1	EURUSD,M1: 528 bars from 2026.10.14 00:00 to 2026.10.14 09:00 added
+PJ	0	13:34:19.007	Core 1	EURUSD,M1: history begins from 2025.01.02 00:00
+OO	0	13:34:19.007	Core 1	2026.10.14 09:00:01   ORB [EURUSD / 26021101] ORB|0|20261014 range high=1.12085 low=1.12049 server [2026.10.14 08:00,2026.10.14 08:30)
+KM	0	13:34:19.007	Core 1	2026.10.14 09:00:01   buy limit 0.01 EURUSD at 1.09049 sl: 1.07049 tp: 1.11049 (1.12049 / 1.12057)
+PN	0	13:34:19.007	Core 1	2026.10.14 09:00:01   CTrade::FixtureOrderSend: buy limit 0.01 EURUSD at 1.09049 sl: 1.07049 tp: 1.11049 [done]
+RM	0	13:34:19.007	Core 1	2026.10.14 09:00:01   LOG_FIXTURE_PASS explicit protected pending tester fixture, request counter positive control
+CD	0	13:34:19.007	Core 1	2026.10.14 09:00:01   LOG_FIXTURE_PASS L2 pending order: no order request or exposure change
+KP	0	13:34:19.007	Core 1	2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 pending order requests_before=1 requests_after=1 positions=0 orders=1
+CK	0	13:34:19.007	Core 1	2026.10.14 09:00:01   LOG_FIXTURE_PASS L2 forced order restore failure: no order request or exposure change
+QK	0	13:34:19.007	Core 1	2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 forced order restore failure requests_before=1 requests_after=1 positions=0 orders=1
+FJ	0	13:34:19.007	Core 1	2026.10.14 09:00:01   order canceled [#2 buy limit 0.01 EURUSD at 1.09049]
+GJ	0	13:34:19.007	Core 1	2026.10.14 09:00:01   CTrade::FixtureOrderSend: cancel #2 [done]
+PR	0	13:34:19.007	Core 1	2026.10.14 09:00:01   LOG_FIXTURE_PASS pending fixture cleanup
+QL	0	13:34:19.007	Core 1	final balance 993.00 USD
+DP	0	13:34:19.007	Core 1	2026.10.14 23:59:58   LOG_FIXTURE_PASS all fixture exposure cleaned up
+FR	0	13:34:19.007	Core 1	2026.10.14 23:59:58   LOG_FIXTURE_RESULT checks=5 failures=0 requests=2
+QI	0	13:34:19.007	Core 1	EURUSD,M5: 116031 ticks, 288 bars generated. Environment synchronized in 0:00:00.040. Test passed in 0:00:00.516 (including ticks preprocessing 0:00:00.016).
+JL	0	13:34:19.007	Core 1	EURUSD,M5: total time from login to stop testing 0:00:00.556 (including 0:00:00.040 for history data synchronization)
+MK	0	13:34:19.007	Core 1	96 Mb memory used including 47 Mb of history data, 64 Mb of tick data
+FS	0	13:34:19.007	Core 1	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261022.log" written
+LI	0	13:34:19.065	Core 1	connection closed

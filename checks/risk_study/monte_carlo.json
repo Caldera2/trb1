@@ -1,0 +1,338 @@
+[
+  {
+    "risk_pct": 0.5,
+    "symbol": "EURUSD",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 12,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.0,
+    "probability_drawdown_ge_50pct": 0.0,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 0,
+      "50pct": 0,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 4.549455863621763,
+    "p95_max_drawdown_pct": 8.763869198409296
+  },
+  {
+    "risk_pct": 0.5,
+    "symbol": "GBPUSD",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.0,
+    "probability_drawdown_ge_50pct": 0.0,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 0,
+      "50pct": 0,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 8.959897126852288,
+    "p95_max_drawdown_pct": 15.413461681824714
+  },
+  {
+    "risk_pct": 0.5,
+    "symbol": "USDJPY",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.0,
+    "probability_drawdown_ge_50pct": 0.0,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 0,
+      "50pct": 0,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 3.7525460914188673,
+    "p95_max_drawdown_pct": 6.856268766787624
+  },
+  {
+    "risk_pct": 0.5,
+    "symbol": "POOLED_HYPOTHETICAL",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.0,
+    "probability_drawdown_ge_50pct": 0.0,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 0,
+      "50pct": 0,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 6.201967928099893,
+    "p95_max_drawdown_pct": 12.875997987740545
+  },
+  {
+    "risk_pct": 1.0,
+    "symbol": "EURUSD",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 12,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.0029,
+    "probability_drawdown_ge_50pct": 0.0,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 29,
+      "50pct": 0,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 9.3437111313891,
+    "p95_max_drawdown_pct": 17.63206418199306
+  },
+  {
+    "risk_pct": 1.0,
+    "symbol": "GBPUSD",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.152,
+    "probability_drawdown_ge_50pct": 0.0,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 1520,
+      "50pct": 0,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 17.5006519206677,
+    "p95_max_drawdown_pct": 29.153286382533867
+  },
+  {
+    "risk_pct": 1.0,
+    "symbol": "USDJPY",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.0001,
+    "probability_drawdown_ge_50pct": 0.0,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 1,
+      "50pct": 0,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 7.5431462843313675,
+    "p95_max_drawdown_pct": 13.564615916689943
+  },
+  {
+    "risk_pct": 1.0,
+    "symbol": "POOLED_HYPOTHETICAL",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.0488,
+    "probability_drawdown_ge_50pct": 0.0,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 488,
+      "50pct": 0,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 12.352959743070963,
+    "p95_max_drawdown_pct": 24.893991523587726
+  },
+  {
+    "risk_pct": 2.0,
+    "symbol": "EURUSD",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 12,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.1835,
+    "probability_drawdown_ge_50pct": 0.0004,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 1835,
+      "50pct": 4,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 18.084754640919407,
+    "p95_max_drawdown_pct": 32.598526559676046
+  },
+  {
+    "risk_pct": 2.0,
+    "symbol": "GBPUSD",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.7707,
+    "probability_drawdown_ge_50pct": 0.0692,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 7707,
+      "50pct": 692,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 33.44296690482239,
+    "p95_max_drawdown_pct": 51.42129050446829
+  },
+  {
+    "risk_pct": 2.0,
+    "symbol": "USDJPY",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.0582,
+    "probability_drawdown_ge_50pct": 0.0,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 582,
+      "50pct": 0,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 14.868662861286069,
+    "p95_max_drawdown_pct": 25.97266852471597
+  },
+  {
+    "risk_pct": 2.0,
+    "symbol": "POOLED_HYPOTHETICAL",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.4596,
+    "probability_drawdown_ge_50pct": 0.0191,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 4596,
+      "50pct": 191,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 23.96972992458637,
+    "p95_max_drawdown_pct": 44.597665743007866
+  },
+  {
+    "risk_pct": 5.0,
+    "symbol": "EURUSD",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 12,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.7804,
+    "probability_drawdown_ge_50pct": 0.0891,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 7804,
+      "50pct": 891,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 33.15622184501532,
+    "p95_max_drawdown_pct": 53.30066604697401
+  },
+  {
+    "risk_pct": 5.0,
+    "symbol": "GBPUSD",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 1.0,
+    "probability_drawdown_ge_50pct": 0.9914,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 10000,
+      "50pct": 9914,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 72.71380381181972,
+    "p95_max_drawdown_pct": 81.29331513048076
+  },
+  {
+    "risk_pct": 5.0,
+    "symbol": "USDJPY",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.8527,
+    "probability_drawdown_ge_50pct": 0.1551,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 8527,
+      "50pct": 1551,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 35.79685118214381,
+    "p95_max_drawdown_pct": 58.777163284564104
+  },
+  {
+    "risk_pct": 5.0,
+    "symbol": "POOLED_HYPOTHETICAL",
+    "status": "EMPIRICAL_BLOCK_BOOTSTRAP",
+    "seed": 20261112,
+    "paths": 10000,
+    "closed_trades_per_path": 100,
+    "source_weeks": 14,
+    "nonempty_source_weeks": 14,
+    "drawdown_basis": "realized equity at trade closes; not intratrade/tick equity",
+    "probability_drawdown_ge_25pct": 0.9635,
+    "probability_drawdown_ge_50pct": 0.4366,
+    "probability_drawdown_100pct": 0.0,
+    "hits": {
+      "25pct": 9635,
+      "50pct": 4366,
+      "100pct": 0
+    },
+    "median_max_drawdown_pct": 47.865171235273095,
+    "p95_max_drawdown_pct": 67.420614390005
+  }
+]

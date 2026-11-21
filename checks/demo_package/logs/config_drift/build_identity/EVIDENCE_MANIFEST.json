@@ -1,0 +1,51 @@
+{
+  "captured_local": "2026-11-11T11:52:56+01:00",
+  "scope": "Read-only MT5 audit; writes restricted to evidence artifacts under build_identity",
+  "files": [
+    {
+      "path": "BUILD_IDENTITY_AUDIT_2026-11-11.md",
+      "bytes": 11313,
+      "sha256": "551CAB9334B61F0E1B2122FF12D2116B5F79EFE802E910FBC72F08BE1818CDA5"
+    },
+    {
+      "path": "terminal_readonly_20261111_latest.json",
+      "bytes": 1056,
+      "sha256": "2F1A4FBE5829F9C32C12C2DD7BC0CF446D247711C728A1E29EBF37C9D96A6C72"
+    },
+    {
+      "path": "profile_state_current_20261111.json",
+      "bytes": 9960,
+      "sha256": "50AA3696DF4810C5F81489C67C6E5EC0FA21936EFD08A72161A664EC0DE2EB55"
+    },
+    {
+      "path": "snapshot_20261111_103902/all_loaded_inputs_vs_frozen.csv",
+      "bytes": 10938,
+      "sha256": "81B45A9F7575A3DC73D27AADD08A33F62EF4EE20B736A60566BDAB396DC0AC3F"
+    },
+    {
+      "path": "snapshot_20261111_103902/nine_entry_ledger.csv",
+      "bytes": 7072,
+      "sha256": "8138CB9FE727534B69B4599A1A03695B3B22B3F222491527F0E7A12FFF9C0B14"
+    },
+    {
+      "path": "snapshot_20261111_103902/ORB_EA.mq5.diff",
+      "bytes": 13721,
+      "sha256": "7A7225CD5E918ED0E1FDC2E7D74566CB41A6DB55363852FBE8B7CECDC72AA371"
+    },
+    {
+      "path": "snapshot_20261111_103902/file_identity.json",
+      "bytes": 3004,
+      "sha256": "2DB24FEB230D7C43EC7BE6541CAB6D91F3A5B68699036EFDA0026CC2639D7D07"
+    },
+    {
+      "path": "snapshot_20261111_103902/frozen_presets_identity.json",
+      "bytes": 860,
+      "sha256": "4AA82191AC49ED7EF7B425C04299348FB7F8297732F6E7CBC98B63B4AA90182B"
+    },
+    {
+      "path": "snapshot_20261111_103902/audit_summary.json",
+      "bytes": 1112,
+      "sha256": "5251161210D64521819400D84A73AE354DBC44E88EC41FB1770D623B2AF6CAD2"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "inspected": true,
+  "power_management_tab_exposed": false,
+  "driver_configuration_changed": false,
+  "tabs": [
+    "General",
+    "Driver",
+    "Details",
+    "Events"
+  ]
+}

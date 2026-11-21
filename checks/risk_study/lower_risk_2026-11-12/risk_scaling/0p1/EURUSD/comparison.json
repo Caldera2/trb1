@@ -1,0 +1,20 @@
+{
+  "minimum_volume_events": [
+    {
+      "time": "2026.10.05 09:35:00",
+      "message": "risk-sized volume below broker minimum; never round risk upward mode=SIZE_EQUITY raw=0.00807661 rounded=0.00000000 min=0.01000000 step=0.01000000 risk_budget=1.00 min_SL_loss=1.24 currency=USD"
+    },
+    {
+      "time": "2026.10.12 11:10:01",
+      "message": "risk-sized volume below broker minimum; never round risk upward mode=SIZE_EQUITY raw=0.00830050 rounded=0.00000000 min=0.01000000 step=0.01000000 risk_budget=1.00 min_SL_loss=1.21 currency=USD"
+    },
+    {
+      "time": "2026.10.15 09:20:00",
+      "message": "risk-sized volume below broker minimum; never round risk upward mode=SIZE_EQUITY raw=0.00888814 rounded=0.00000000 min=0.01000000 step=0.01000000 risk_budget=1.00 min_SL_loss=1.13 currency=USD"
+    }
+  ],
+  "matched_control_entries": 44,
+  "missing_control_entries": 3,
+  "additional_entries": 1,
+  "execution_error_lines": []
+}

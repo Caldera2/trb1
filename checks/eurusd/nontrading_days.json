@@ -1,0 +1,126 @@
+{
+  "20260722": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 6
+    },
+    "missing_minute": false
+  },
+  "20260723": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 3
+    },
+    "missing_minute": false
+  },
+  "20260724": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 2
+    },
+    "missing_minute": false
+  },
+  "20260728": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 6
+    },
+    "missing_minute": false
+  },
+  "20260730": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 4
+    },
+    "missing_minute": false
+  },
+  "20260807": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 4
+    },
+    "missing_minute": false
+  },
+  "20260811": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 1
+    },
+    "missing_minute": false
+  },
+  "20260824": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 4
+    },
+    "missing_minute": false
+  },
+  "20260827": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 4
+    },
+    "missing_minute": false
+  },
+  "20260903": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 2
+    },
+    "missing_minute": false
+  },
+  "20260907": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 2
+    },
+    "missing_minute": false
+  },
+  "20260908": {
+    "range_complete": false,
+    "logged_rejections": {},
+    "missing_minute": true
+  },
+  "20260917": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 3
+    },
+    "missing_minute": false
+  },
+  "20260925": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 1
+    },
+    "missing_minute": false
+  },
+  "20260930": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 1
+    },
+    "missing_minute": false
+  },
+  "20261013": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 2
+    },
+    "missing_minute": false
+  },
+  "20261019": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 2
+    },
+    "missing_minute": false
+  },
+  "20261020": {
+    "range_complete": true,
+    "logged_rejections": {
+      "closed higher-timeframe EMA": 3
+    },
+    "missing_minute": false
+  }
+}

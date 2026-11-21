@@ -1,0 +1,985 @@
+IS	0	00:11:11.783	Tester	"ORB_EA.ex5" X64
+HH	0	00:11:11.805	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+PN	0	00:11:12.238	Tester	XAUUSD: preliminary downloading of history ticks started, it may take quite a long time
+KS	0	00:11:12.238	Tester	XAUUSD: preliminary downloading of history ticks completed
+JK	0	00:11:12.238	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+OD	0	00:11:12.238	Tester	XAUUSD: history data begins from 2013.01.29 00:00
+FQ	0	00:11:12.238	Tester	XAUUSD: preliminary downloading of history ticks started, it may take quite a long time
+QO	0	00:11:12.238	Tester	XAUUSD: preliminary downloading of history ticks completed
+PF	0	00:11:12.238	Tester	XAUUSD: ticks data begins from 2026.07.22 00:00
+RQ	0	00:11:12.239	Core 1	connecting to 127.0.0.1:3000
+FF	0	00:11:12.248	Core 1	connected
+CF	0	00:11:12.253	Core 1	authorized (agent build 6230)
+QP	0	00:11:12.254	Tester	XAUUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00
+IO	0	00:11:12.305	Core 1	common synchronization completed
+HF	0	00:11:12.311	Core 1	XAUUSD: history for 2026 year synchronized
+IR	0	00:11:12.311	Core 1	XAUUSD: history synchronization completed [10 Kb]
+JG	0	00:11:12.311	Core 1	XAUUSD: 10.04 Kb of history processed in 0:00:00.000
+OD	0	00:11:14.340	Core 1	XAUUSD: ticks synchronization started
+GL	0	00:11:34.546	Core 1	XAUUSD: ticks downloading completed
+CE	0	00:11:34.547	Core 1	XAUUSD: ticks synchronized already [43 bytes]
+RM	0	00:11:34.547	Core 1	test Experts\ORB_EA.ex5 on USDJPY,M5 thread finished
+EI	0	00:11:34.547	Core 1	prepare for shutdown
+OQ	0	00:11:34.547	Core 1	shutdown finished
+PM	0	00:11:34.547	Core 1	login (build 6230)
+QH	0	00:11:34.547	Core 1	account info found with currency USD
+CS	0	00:11:34.547	Core 1	1478 bytes of tester parameters loaded
+OG	0	00:11:34.547	Core 1	43716 bytes of input parameters loaded
+LR	0	00:11:34.547	Core 1	initial deposit 994.00 USD, leverage 1:1000
+FJ	0	00:11:34.547	Core 1	successfully initialized
+RN	0	00:11:34.547	Core 1	2693 bytes of total initialization data received
+MF	0	00:11:34.547	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+EO	0	00:11:34.547	Core 1	XAUUSD: symbol to be synchronized
+NK	0	00:11:34.547	Core 1	XAUUSD: symbol synchronized, 3720 bytes of symbol info received
+JI	0	00:11:34.547	Core 1	XAUUSD: load 10 Kb of history data to synchronize in 0:00:00.008
+NS	0	00:11:34.547	Core 1	XAUUSD: history synchronized from 2025.01.02 to 2026.10.21
+JJ	0	00:11:34.547	Core 1	XAUUSD: ticks synchronization started
+FM	0	00:11:40.651	Core 1	XAUUSD: load 34 bytes of tick data to synchronize in 0:00:22.219
+OQ	0	00:11:40.651	Core 1	XAUUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+KE	0	00:11:40.651	Core 1	XAUUSD,M5: history cache allocated for 128392 bars and contains 109672 bars from 2025.01.02 01:00 to 2026.07.21 23:55
+CR	0	00:11:40.651	Core 1	XAUUSD,M5: history begins from 2025.01.02 01:00
+NH	0	00:11:40.651	Core 1	XAUUSD,M5 (Headway-Demo): generating based on real ticks
+FS	0	00:11:40.651	Core 1	XAUUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00 started with inputs:
+CR	0	00:11:40.651	Core 1	  01 Identity and signal=
+MK	0	00:11:40.651	Core 1	  InpMagic=26021001
+CL	0	00:11:40.651	Core 1	  InpSignalTF=5
+DN	0	00:11:40.651	Core 1	  InpTouchEntry=false
+OF	0	00:11:40.651	Core 1	  InpRangeMinutes=30
+NQ	0	00:11:40.651	Core 1	  InpMaxTrades=1
+EQ	0	00:11:40.651	Core 1	  InpBufferMode=0
+JH	0	00:11:40.651	Core 1	  InpBufferPoints=10
+CQ	0	00:11:40.651	Core 1	  InpATRPeriod=14
+JM	0	00:11:40.651	Core 1	  InpBufferATR=0.10
+LG	0	00:11:40.651	Core 1	  02 Broker clock (explicit in live AND tester)=
+QR	0	00:11:40.651	Core 1	  InpBrokerUTCMinutes=120
+KE	0	00:11:40.651	Core 1	  InpBrokerDST=1
+GS	0	00:11:40.651	Core 1	  03 Session A=
+ME	0	00:11:40.651	Core 1	  InpSessionA=true
+ED	0	00:11:40.651	Core 1	  InpZoneA=0
+KL	0	00:11:40.651	Core 1	  InpStartA=08:00
+DF	0	00:11:40.651	Core 1	  InpEndA=17:00
+EE	0	00:11:40.651	Core 1	  InpCutoffA=12:00
+DP	0	00:11:40.651	Core 1	  04 Session B (optional)=
+MJ	0	00:11:40.651	Core 1	  InpSessionB=false
+KF	0	00:11:40.651	Core 1	  InpZoneB=3
+JR	0	00:11:40.651	Core 1	  InpStartB=09:30
+PG	0	00:11:40.651	Core 1	  InpEndB=16:00
+JG	0	00:11:40.651	Core 1	  InpCutoffB=12:00
+GS	0	00:11:40.651	Core 1	  05 Stops, targets and management=
+OK	0	00:11:40.651	Core 1	  InpStopMode=0
+QQ	0	00:11:40.651	Core 1	  InpStopATR=1.5
+FP	0	00:11:40.651	Core 1	  InpTargetMode=0
+IE	0	00:11:40.651	Core 1	  InpTargetR=2.0
+PP	0	00:11:40.651	Core 1	  InpTargetRange=2.0
+OM	0	00:11:40.651	Core 1	  InpBreakEven=true
+FI	0	00:11:40.651	Core 1	  InpBreakEvenR=1.0
+NL	0	00:11:40.651	Core 1	  InpPartial=false
+DG	0	00:11:40.651	Core 1	  InpPartialR=1.0
+GJ	0	00:11:40.651	Core 1	  InpPartialPercent=50.0
+RP	0	00:11:40.651	Core 1	  InpTrailing=0
+NE	0	00:11:40.651	Core 1	  InpTrailATR=1.0
+RI	0	00:11:40.651	Core 1	  InpTrailRange=0.5
+OP	0	00:11:40.651	Core 1	  InpHardExit=true
+MF	0	00:11:40.651	Core 1	  InpExitTime=
+MQ	0	00:11:40.651	Core 1	  06 Risk and execution=
+IR	0	00:11:40.651	Core 1	  InpSizing=1
+GK	0	00:11:40.651	Core 1	  InpRiskPercent=0.5
+KR	0	00:11:40.651	Core 1	  InpFixedLots=0.01
+FR	0	00:11:40.651	Core 1	  InpMaxDailyLoss=2.0
+RI	0	00:11:40.651	Core 1	  InpMaxConsecutiveLosses=3
+FQ	0	00:11:40.651	Core 1	  InpDeviationPoints=20
+PH	0	00:11:40.651	Core 1	  InpRetries=2
+EK	0	00:11:40.651	Core 1	  InpRetryDelayMs=200
+CO	0	00:11:40.651	Core 1	  07 Trend, range and volatility filters=
+GG	0	00:11:40.651	Core 1	  InpEMAFilter=true
+HP	0	00:11:40.651	Core 1	  InpTrendTF=16385
+RI	0	00:11:40.651	Core 1	  InpEMAPeriod=200
+IG	0	00:11:40.651	Core 1	  InpVWAPFilter=false
+LQ	0	00:11:40.651	Core 1	  InpRangeFilter=false
+GK	0	00:11:40.651	Core 1	  InpRangeMinATR=0.05
+JP	0	00:11:40.651	Core 1	  InpRangeMaxATR=0.80
+DL	0	00:11:40.651	Core 1	  InpVolatilityFilter=false
+DH	0	00:11:40.651	Core 1	  InpVolatilityDays=60
+RQ	0	00:11:40.651	Core 1	  InpVolatilityLow=10
+PD	0	00:11:40.651	Core 1	  InpVolatilityHigh=90
+ED	0	00:11:40.651	Core 1	  08 Spread, news, weekday and gap filters=
+QE	0	00:11:40.651	Core 1	  InpSpreadFilter=true
+HF	0	00:11:40.651	Core 1	  InpMaxSpreadPoints=40
+PN	0	00:11:40.651	Core 1	  InpNewsFilter=false
+JK	0	00:11:40.651	Core 1	  InpNewsBeforeMinutes=30
+EO	0	00:11:40.651	Core 1	  InpNewsAfterMinutes=30
+FR	0	00:11:40.651	Core 1	  InpNewsCurrencies=
+NF	0	00:11:40.651	Core 1	  InpManualBlackouts=
+PQ	0	00:11:40.651	Core 1	  InpWeekdayFilter=true
+LF	0	00:11:40.651	Core 1	  InpMonday=true
+KG	0	00:11:40.651	Core 1	  InpTuesday=true
+LM	0	00:11:40.651	Core 1	  InpWednesday=true
+NE	0	00:11:40.651	Core 1	  InpThursday=true
+GN	0	00:11:40.651	Core 1	  InpFriday=true
+LL	0	00:11:40.651	Core 1	  InpSaturday=false
+OJ	0	00:11:40.651	Core 1	  InpSunday=false
+IM	0	00:11:40.651	Core 1	  InpGapFilter=false
+HN	0	00:11:40.651	Core 1	  InpGapMaxATR=0.50
+OJ	0	00:11:40.651	Core 1	  09 Display and diagnostics=
+PP	0	00:11:40.651	Core 1	  InpVerbosity=1
+PI	0	00:11:40.651	Core 1	  InpPanel=true
+EG	0	00:11:40.651	Core 1	  InpPush=false
+HR	0	00:11:40.651	Core 1	  InpAlerts=false
+KI	0	00:11:40.651	Core 1	XAUUSD,Daily: history cache allocated for 465 bars and contains 400 bars from 2025.01.02 00:00 to 2026.07.21 00:00
+CJ	0	00:11:40.651	Core 1	XAUUSD,Daily: history begins from 2025.01.02 00:00
+PL	0	00:11:40.651	Core 1	XAUUSD,H1: history cache allocated for 10722 bars and contains 9162 bars from 2025.01.02 01:00 to 2026.07.21 23:00
+PO	0	00:11:40.651	Core 1	XAUUSD,H1: history begins from 2025.01.02 01:00
+CE	0	00:11:40.651	Core 1	2026.07.22 00:00:00   ORB [XAUUSD / 26021001] Broker day 20260722 equity baseline 994.00
+CI	0	00:11:40.651	Core 1	2026.07.22 00:00:00   ORB [XAUUSD / 26021001] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+MD	0	00:11:40.651	Core 1	2026.07.22 00:00:00   ORB [XAUUSD / 26021001] News filter disabled by input
+NH	0	00:11:40.651	Core 1	XAUUSD : real ticks begin from 2026.07.22 00:00:00
+FO	0	00:11:40.651	Core 1	XAUUSD,M1: history cache allocated for 640763 bars and contains 547161 bars from 2025.01.02 01:01 to 2026.07.21 23:57
+NL	0	00:11:40.651	Core 1	XAUUSD,M1: 446 bars from 2026.07.22 01:05 to 2026.07.22 08:30 added
+PS	0	00:11:40.651	Core 1	XAUUSD,M1: history begins from 2025.01.02 01:01
+RF	0	00:11:40.651	Core 1	2026.07.22 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260722 range high=4130.23 low=4123.46 server [2026.07.22 08:00,2026.07.22 08:30)
+FD	0	00:11:40.651	Core 1	2026.07.22 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260722 confirmed close crossing LONG
+PJ	0	00:11:40.651	Core 1	2026.07.22 08:40:00   market buy 0.01 XAUUSD sl: 4123.46 tp: 4152.32 (4132.70 / 4133.08)
+KH	0	00:11:40.651	Core 1	2026.07.22 08:40:00   deal #2 buy 0.01 XAUUSD at 4133.08 done (based on order #2)
+KJ	0	00:11:40.651	Core 1	2026.07.22 08:40:00   deal performed [#2 buy 0.01 XAUUSD at 4133.08]
+NL	0	00:11:40.651	Core 1	2026.07.22 08:40:00   order performed buy 0.01 at 4133.08 [#2 buy 0.01 XAUUSD at 4133.08]
+LM	0	00:11:40.651	Core 1	2026.07.22 08:40:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260722 BUY entry=4133.08 SL=4123.46 TP=4152.32 lots=0.01000000
+QO	0	00:11:40.651	Core 1	2026.07.22 08:40:00   ORB [XAUUSD / 26021001] Recovered position 2 original risk=9.62
+IQ	0	00:11:40.651	Core 1	2026.07.22 08:40:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4133.08 fill=4133.08 SL=4123.46 TP=4152.32 lots=0.01000000
+EH	0	00:11:40.651	Core 1	2026.07.22 09:25:36   stop loss triggered #2 buy 0.01 XAUUSD 4133.08 sl: 4123.46 tp: 4152.32 [#3 sell 0.01 XAUUSD at 4123.46]
+HH	0	00:11:40.651	Core 1	2026.07.22 09:25:36   deal #3 sell 0.01 XAUUSD at 4123.32 done (based on order #3)
+ME	0	00:11:40.651	Core 1	2026.07.22 09:25:36   deal performed [#3 sell 0.01 XAUUSD at 4123.32]
+OL	0	00:11:40.651	Core 1	2026.07.22 09:25:36   order performed sell 0.01 at 4123.32 [#3 sell 0.01 XAUUSD at 4123.46]
+PL	0	00:11:40.651	Core 1	2026.07.22 09:25:36   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4133.08 fill=4123.32 SL=4123.46 TP=4152.32 lots=0.01000000
+QK	0	00:11:40.651	Core 1	2026.07.23 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260723 equity baseline 984.24
+QS	0	00:11:40.651	Core 1	2026.07.23 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260723 range high=4125.24 low=4119.30 server [2026.07.23 08:00,2026.07.23 08:30)
+RI	0	00:11:40.651	Core 1	2026.07.23 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260723 confirmed close crossing LONG
+DF	0	00:11:40.651	Core 1	2026.07.23 08:35:00   market buy 0.01 XAUUSD sl: 4119.30 tp: 4144.83 (4127.43 / 4127.81)
+DS	0	00:11:40.651	Core 1	2026.07.23 08:35:00   deal #4 buy 0.01 XAUUSD at 4127.81 done (based on order #4)
+JN	0	00:11:40.651	Core 1	2026.07.23 08:35:00   deal performed [#4 buy 0.01 XAUUSD at 4127.81]
+GP	0	00:11:40.651	Core 1	2026.07.23 08:35:00   order performed buy 0.01 at 4127.81 [#4 buy 0.01 XAUUSD at 4127.81]
+CF	0	00:11:40.651	Core 1	2026.07.23 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260723 BUY entry=4127.81 SL=4119.30 TP=4144.83 lots=0.01000000
+CR	0	00:11:40.651	Core 1	2026.07.23 08:35:00   ORB [XAUUSD / 26021001] Recovered position 4 original risk=8.51
+ML	0	00:11:40.651	Core 1	2026.07.23 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4127.81 fill=4127.81 SL=4119.30 TP=4144.83 lots=0.01000000
+EL	0	00:11:40.651	Core 1	2026.07.23 09:40:15   stop loss triggered #4 buy 0.01 XAUUSD 4127.81 sl: 4119.30 tp: 4144.83 [#5 sell 0.01 XAUUSD at 4119.30]
+JL	0	00:11:40.651	Core 1	2026.07.23 09:40:15   deal #5 sell 0.01 XAUUSD at 4119.30 done (based on order #5)
+EP	0	00:11:40.651	Core 1	2026.07.23 09:40:15   deal performed [#5 sell 0.01 XAUUSD at 4119.30]
+OQ	0	00:11:40.651	Core 1	2026.07.23 09:40:15   order performed sell 0.01 at 4119.30 [#5 sell 0.01 XAUUSD at 4119.30]
+MG	0	00:11:40.651	Core 1	2026.07.23 09:40:15   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4127.81 fill=4119.30 SL=4119.30 TP=4144.83 lots=0.01000000
+KP	0	00:11:40.651	Core 1	2026.07.24 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260724 equity baseline 975.73
+EL	0	00:11:40.651	Core 1	2026.07.24 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260724 range high=4031.89 low=4022.12 server [2026.07.24 08:00,2026.07.24 08:30)
+JL	0	00:11:40.651	Core 1	2026.07.24 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+HP	0	00:11:40.651	Core 1	2026.07.27 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260727 equity baseline 975.73
+OL	0	00:11:40.651	Core 1	2026.07.27 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260727 range high=4094.50 low=4085.96 server [2026.07.27 08:00,2026.07.27 08:30)
+PN	0	00:11:40.651	Core 1	2026.07.27 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20260727 confirmed close crossing LONG
+CS	0	00:11:40.651	Core 1	2026.07.27 09:30:00   market buy 0.01 XAUUSD sl: 4085.96 tp: 4116.92 (4095.92 / 4096.28)
+RN	0	00:11:40.651	Core 1	2026.07.27 09:30:00   deal #6 buy 0.01 XAUUSD at 4096.28 done (based on order #6)
+NS	0	00:11:40.651	Core 1	2026.07.27 09:30:00   deal performed [#6 buy 0.01 XAUUSD at 4096.28]
+GE	0	00:11:40.651	Core 1	2026.07.27 09:30:00   order performed buy 0.01 at 4096.28 [#6 buy 0.01 XAUUSD at 4096.28]
+DK	0	00:11:40.651	Core 1	2026.07.27 09:30:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260727 BUY entry=4096.28 SL=4085.96 TP=4116.92 lots=0.01000000
+OF	0	00:11:40.651	Core 1	2026.07.27 09:30:00   ORB [XAUUSD / 26021001] Recovered position 6 original risk=10.32
+DG	0	00:11:40.651	Core 1	2026.07.27 09:30:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4096.28 fill=4096.28 SL=4085.96 TP=4116.92 lots=0.01000000
+GG	0	00:11:40.651	Core 1	2026.07.27 15:18:27   stop loss triggered #6 buy 0.01 XAUUSD 4096.28 sl: 4085.96 tp: 4116.92 [#7 sell 0.01 XAUUSD at 4085.96]
+FQ	0	00:11:40.651	Core 1	2026.07.27 15:18:27   deal #7 sell 0.01 XAUUSD at 4085.82 done (based on order #7)
+GL	0	00:11:40.651	Core 1	2026.07.27 15:18:27   deal performed [#7 sell 0.01 XAUUSD at 4085.82]
+EE	0	00:11:40.651	Core 1	2026.07.27 15:18:27   order performed sell 0.01 at 4085.82 [#7 sell 0.01 XAUUSD at 4085.96]
+DJ	0	00:11:40.651	Core 1	2026.07.27 15:18:27   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4096.28 fill=4085.82 SL=4085.96 TP=4116.92 lots=0.01000000
+OE	0	00:11:40.651	Core 1	2026.07.28 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260728 equity baseline 965.27
+DH	0	00:11:40.651	Core 1	2026.07.28 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260728 range high=4043.35 low=4039.26 server [2026.07.28 08:00,2026.07.28 08:30)
+LO	0	00:11:40.651	Core 1	2026.07.28 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260728 confirmed close crossing SHORT
+HP	0	00:11:40.651	Core 1	2026.07.28 08:35:00   market sell 0.01 XAUUSD sl: 4043.35 tp: 4024.21 (4036.97 / 4037.35)
+IE	0	00:11:40.651	Core 1	2026.07.28 08:35:00   deal #8 sell 0.01 XAUUSD at 4036.97 done (based on order #8)
+QH	0	00:11:40.651	Core 1	2026.07.28 08:35:00   deal performed [#8 sell 0.01 XAUUSD at 4036.97]
+DI	0	00:11:40.651	Core 1	2026.07.28 08:35:00   order performed sell 0.01 at 4036.97 [#8 sell 0.01 XAUUSD at 4036.97]
+OR	0	00:11:40.651	Core 1	2026.07.28 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260728 SELL entry=4036.97 SL=4043.35 TP=4024.21 lots=0.01000000
+QJ	0	00:11:40.651	Core 1	2026.07.28 08:35:00   ORB [XAUUSD / 26021001] Recovered position 8 original risk=6.38
+HI	0	00:11:40.651	Core 1	2026.07.28 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4036.97 fill=4036.97 SL=4043.35 TP=4024.21 lots=0.01000000
+PK	0	00:11:40.651	Core 1	2026.07.28 08:45:43   stop loss triggered #8 sell 0.01 XAUUSD 4036.97 sl: 4043.35 tp: 4024.21 [#9 buy 0.01 XAUUSD at 4043.35]
+KJ	0	00:11:40.651	Core 1	2026.07.28 08:45:43   deal #9 buy 0.01 XAUUSD at 4043.48 done (based on order #9)
+FG	0	00:11:40.651	Core 1	2026.07.28 08:45:43   deal performed [#9 buy 0.01 XAUUSD at 4043.48]
+OI	0	00:11:40.651	Core 1	2026.07.28 08:45:43   order performed buy 0.01 at 4043.48 [#9 buy 0.01 XAUUSD at 4043.35]
+NS	0	00:11:40.651	Core 1	2026.07.28 08:45:43   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4036.97 fill=4043.48 SL=4043.35 TP=4024.21 lots=0.01000000
+II	0	00:11:40.651	Core 1	2026.07.29 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260729 equity baseline 958.76
+FD	0	00:11:40.651	Core 1	2026.07.29 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260729 range high=4031.39 low=4026.23 server [2026.07.29 08:00,2026.07.29 08:30)
+NG	0	00:11:40.651	Core 1	2026.07.29 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CH	0	00:11:40.651	Core 1	2026.07.29 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+IL	0	00:11:40.651	Core 1	2026.07.30 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260730 equity baseline 958.76
+MS	0	00:11:40.651	Core 1	2026.07.30 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260730 range high=4047.00 low=4037.56 server [2026.07.30 08:00,2026.07.30 08:30)
+FH	0	00:11:40.651	Core 1	2026.07.30 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+JQ	0	00:11:40.651	Core 1	2026.07.30 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260730 confirmed close crossing SHORT
+FN	0	00:11:40.651	Core 1	2026.07.30 08:40:00   market sell 0.01 XAUUSD sl: 4047.00 tp: 3999.96 (4031.32 / 4031.70)
+DO	0	00:11:40.651	Core 1	2026.07.30 08:40:00   deal #10 sell 0.01 XAUUSD at 4031.32 done (based on order #10)
+OM	0	00:11:40.651	Core 1	2026.07.30 08:40:00   deal performed [#10 sell 0.01 XAUUSD at 4031.32]
+PD	0	00:11:40.651	Core 1	2026.07.30 08:40:00   order performed sell 0.01 at 4031.32 [#10 sell 0.01 XAUUSD at 4031.32]
+GI	0	00:11:40.651	Core 1	2026.07.30 08:40:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260730 SELL entry=4031.32 SL=4047.00 TP=3999.96 lots=0.01000000
+JP	0	00:11:40.651	Core 1	2026.07.30 08:40:00   ORB [XAUUSD / 26021001] Recovered position 10 original risk=15.68
+KF	0	00:11:40.651	Core 1	2026.07.30 08:40:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4031.32 fill=4031.32 SL=4047.00 TP=3999.96 lots=0.01000000
+ER	0	00:11:40.651	Core 1	2026.07.30 10:03:53   stop loss triggered #10 sell 0.01 XAUUSD 4031.32 sl: 4047.00 tp: 3999.96 [#11 buy 0.01 XAUUSD at 4047.00]
+RR	0	00:11:40.651	Core 1	2026.07.30 10:03:53   deal #11 buy 0.01 XAUUSD at 4047.11 done (based on order #11)
+LS	0	00:11:40.651	Core 1	2026.07.30 10:03:53   deal performed [#11 buy 0.01 XAUUSD at 4047.11]
+IE	0	00:11:40.651	Core 1	2026.07.30 10:03:53   order performed buy 0.01 at 4047.11 [#11 buy 0.01 XAUUSD at 4047.00]
+MK	0	00:11:40.651	Core 1	2026.07.30 10:03:53   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4031.32 fill=4047.11 SL=4047.00 TP=3999.96 lots=0.01000000
+IQ	0	00:11:40.651	Core 1	2026.07.31 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260731 equity baseline 942.97
+QM	0	00:11:40.651	Core 1	2026.07.31 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260731 range high=4082.82 low=4079.20 server [2026.07.31 08:00,2026.07.31 08:30)
+IO	0	00:11:40.651	Core 1	2026.07.31 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+HP	0	00:11:40.651	Core 1	2026.07.31 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+KD	0	00:11:40.651	Core 1	2026.07.31 09:20:00   ORB [XAUUSD / 26021001] ORB|0|20260731 confirmed close crossing LONG
+QI	0	00:11:40.651	Core 1	2026.07.31 09:20:00   market buy 0.01 XAUUSD sl: 4079.20 tp: 4101.49 (4086.27 / 4086.63)
+FH	0	00:11:40.651	Core 1	2026.07.31 09:20:00   deal #12 buy 0.01 XAUUSD at 4086.63 done (based on order #12)
+IJ	0	00:11:40.651	Core 1	2026.07.31 09:20:00   deal performed [#12 buy 0.01 XAUUSD at 4086.63]
+DL	0	00:11:40.651	Core 1	2026.07.31 09:20:00   order performed buy 0.01 at 4086.63 [#12 buy 0.01 XAUUSD at 4086.63]
+GM	0	00:11:40.651	Core 1	2026.07.31 09:20:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260731 BUY entry=4086.63 SL=4079.20 TP=4101.49 lots=0.01000000
+NL	0	00:11:40.651	Core 1	2026.07.31 09:20:00   ORB [XAUUSD / 26021001] Recovered position 12 original risk=7.43
+HR	0	00:11:40.651	Core 1	2026.07.31 09:20:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4086.63 fill=4086.63 SL=4079.20 TP=4101.49 lots=0.01000000
+FI	0	00:11:40.651	Core 1	2026.07.31 09:33:29   stop loss triggered #12 buy 0.01 XAUUSD 4086.63 sl: 4079.20 tp: 4101.49 [#13 sell 0.01 XAUUSD at 4079.20]
+GF	0	00:11:40.651	Core 1	2026.07.31 09:33:29   deal #13 sell 0.01 XAUUSD at 4078.82 done (based on order #13)
+EE	0	00:11:40.651	Core 1	2026.07.31 09:33:29   deal performed [#13 sell 0.01 XAUUSD at 4078.82]
+GM	0	00:11:40.651	Core 1	2026.07.31 09:33:29   order performed sell 0.01 at 4078.82 [#13 sell 0.01 XAUUSD at 4079.20]
+QM	0	00:11:40.651	Core 1	2026.07.31 09:33:29   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4086.63 fill=4078.82 SL=4079.20 TP=4101.49 lots=0.01000000
+NJ	0	00:11:40.651	Core 1	2026.08.03 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260803 equity baseline 935.16
+ME	0	00:11:40.651	Core 1	2026.08.03 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260803 range high=4065.35 low=4054.00 server [2026.08.03 08:00,2026.08.03 08:30)
+IG	0	00:11:40.651	Core 1	2026.08.03 09:00:00   ORB [XAUUSD / 26021001] ORB|0|20260803 confirmed close crossing LONG
+PE	0	00:11:40.651	Core 1	2026.08.03 09:00:00   market buy 0.01 XAUUSD sl: 4054.00 tp: 4099.93 (4068.93 / 4069.31)
+HE	0	00:11:40.651	Core 1	2026.08.03 09:00:00   deal #14 buy 0.01 XAUUSD at 4069.31 done (based on order #14)
+QO	0	00:11:40.651	Core 1	2026.08.03 09:00:00   deal performed [#14 buy 0.01 XAUUSD at 4069.31]
+RQ	0	00:11:40.651	Core 1	2026.08.03 09:00:00   order performed buy 0.01 at 4069.31 [#14 buy 0.01 XAUUSD at 4069.31]
+QP	0	00:11:40.651	Core 1	2026.08.03 09:00:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260803 BUY entry=4069.31 SL=4054.00 TP=4099.93 lots=0.01000000
+FL	0	00:11:40.651	Core 1	2026.08.03 09:00:00   ORB [XAUUSD / 26021001] Recovered position 14 original risk=15.31
+PN	0	00:11:40.651	Core 1	2026.08.03 09:00:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4069.31 fill=4069.31 SL=4054.00 TP=4099.93 lots=0.01000000
+HN	0	00:11:40.651	Core 1	2026.08.03 10:18:27   stop loss triggered #14 buy 0.01 XAUUSD 4069.31 sl: 4054.00 tp: 4099.93 [#15 sell 0.01 XAUUSD at 4054.00]
+HJ	0	00:11:40.651	Core 1	2026.08.03 10:18:27   deal #15 sell 0.01 XAUUSD at 4053.94 done (based on order #15)
+LP	0	00:11:40.651	Core 1	2026.08.03 10:18:27   deal performed [#15 sell 0.01 XAUUSD at 4053.94]
+QQ	0	00:11:40.651	Core 1	2026.08.03 10:18:27   order performed sell 0.01 at 4053.94 [#15 sell 0.01 XAUUSD at 4054.00]
+RR	0	00:11:40.651	Core 1	2026.08.03 10:18:27   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4069.31 fill=4053.94 SL=4054.00 TP=4099.93 lots=0.01000000
+MM	0	00:11:40.651	Core 1	2026.08.04 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260804 equity baseline 919.79
+KP	0	00:11:40.651	Core 1	2026.08.04 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260804 range high=4064.68 low=4057.28 server [2026.08.04 08:00,2026.08.04 08:30)
+QG	0	00:11:40.651	Core 1	2026.08.04 09:35:00   ORB [XAUUSD / 26021001] ORB|0|20260804 confirmed close crossing SHORT
+QO	0	00:11:40.651	Core 1	2026.08.04 09:35:00   market sell 0.01 XAUUSD sl: 4064.68 tp: 4041.13 (4056.83 / 4057.18)
+NM	0	00:11:40.651	Core 1	2026.08.04 09:35:00   deal #16 sell 0.01 XAUUSD at 4056.83 done (based on order #16)
+GS	0	00:11:40.651	Core 1	2026.08.04 09:35:00   deal performed [#16 sell 0.01 XAUUSD at 4056.83]
+MR	0	00:11:40.651	Core 1	2026.08.04 09:35:00   order performed sell 0.01 at 4056.83 [#16 sell 0.01 XAUUSD at 4056.83]
+NK	0	00:11:40.651	Core 1	2026.08.04 09:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260804 SELL entry=4056.83 SL=4064.68 TP=4041.13 lots=0.01000000
+CQ	0	00:11:40.651	Core 1	2026.08.04 09:35:00   ORB [XAUUSD / 26021001] Recovered position 16 original risk=7.85
+EQ	0	00:11:40.651	Core 1	2026.08.04 09:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4056.83 fill=4056.83 SL=4064.68 TP=4041.13 lots=0.01000000
+QL	0	00:11:40.651	Core 1	2026.08.04 10:01:41   stop loss triggered #16 sell 0.01 XAUUSD 4056.83 sl: 4064.68 tp: 4041.13 [#17 buy 0.01 XAUUSD at 4064.68]
+DS	0	00:11:40.651	Core 1	2026.08.04 10:01:41   deal #17 buy 0.01 XAUUSD at 4064.68 done (based on order #17)
+DM	0	00:11:40.651	Core 1	2026.08.04 10:01:41   deal performed [#17 buy 0.01 XAUUSD at 4064.68]
+DS	0	00:11:40.651	Core 1	2026.08.04 10:01:41   order performed buy 0.01 at 4064.68 [#17 buy 0.01 XAUUSD at 4064.68]
+IM	0	00:11:40.651	Core 1	2026.08.04 10:01:41   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4056.83 fill=4064.68 SL=4064.68 TP=4041.13 lots=0.01000000
+NO	0	00:11:40.651	Core 1	2026.08.05 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260805 equity baseline 911.94
+NO	0	00:11:40.651	Core 1	2026.08.05 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260805 range high=4142.52 low=4135.17 server [2026.08.05 08:00,2026.08.05 08:30)
+PM	0	00:11:40.651	Core 1	2026.08.05 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260805 confirmed close crossing LONG
+HR	0	00:11:40.651	Core 1	2026.08.05 08:35:00   market buy 0.01 XAUUSD sl: 4135.17 tp: 4162.11 (4143.77 / 4144.15)
+CO	0	00:11:40.651	Core 1	2026.08.05 08:35:00   deal #18 buy 0.01 XAUUSD at 4144.15 done (based on order #18)
+RQ	0	00:11:40.651	Core 1	2026.08.05 08:35:00   deal performed [#18 buy 0.01 XAUUSD at 4144.15]
+IG	0	00:11:40.651	Core 1	2026.08.05 08:35:00   order performed buy 0.01 at 4144.15 [#18 buy 0.01 XAUUSD at 4144.15]
+MJ	0	00:11:40.651	Core 1	2026.08.05 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260805 BUY entry=4144.15 SL=4135.17 TP=4162.11 lots=0.01000000
+HE	0	00:11:40.651	Core 1	2026.08.05 08:35:00   ORB [XAUUSD / 26021001] Recovered position 18 original risk=8.98
+PI	0	00:11:40.651	Core 1	2026.08.05 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4144.15 fill=4144.15 SL=4135.17 TP=4162.11 lots=0.01000000
+HL	0	00:11:40.651	Core 1	2026.08.05 08:38:36   position modified [#18 buy 0.01 XAUUSD 4144.15 sl: 4144.15 tp: 4162.11]
+DJ	0	00:11:40.651	Core 1	2026.08.05 08:38:36   ORB [XAUUSD / 26021001] SL improved to 4144.15
+GJ	0	00:11:40.651	Core 1	2026.08.05 08:46:32   take profit triggered #18 buy 0.01 XAUUSD 4144.15 sl: 4144.15 tp: 4162.11 [#19 sell 0.01 XAUUSD at 4162.11]
+FD	0	00:11:40.651	Core 1	2026.08.05 08:46:32   deal #19 sell 0.01 XAUUSD at 4162.26 done (based on order #19)
+FJ	0	00:11:40.651	Core 1	2026.08.05 08:46:32   deal performed [#19 sell 0.01 XAUUSD at 4162.26]
+CK	0	00:11:40.651	Core 1	2026.08.05 08:46:32   order performed sell 0.01 at 4162.26 [#19 sell 0.01 XAUUSD at 4162.11]
+QH	0	00:11:40.651	Core 1	2026.08.05 08:46:32   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4144.15 fill=4162.26 SL=4135.17 TP=4162.11 lots=0.01000000
+QH	0	00:11:40.651	Core 1	2026.08.06 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260806 equity baseline 930.05
+JG	0	00:11:40.651	Core 1	2026.08.06 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260806 range high=4264.98 low=4252.92 server [2026.08.06 08:00,2026.08.06 08:30)
+HE	0	00:11:40.651	Core 1	2026.08.06 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260806 confirmed close crossing LONG
+NJ	0	00:11:40.651	Core 1	2026.08.06 08:55:00   market buy 0.01 XAUUSD sl: 4252.92 tp: 4294.80 (4266.52 / 4266.88)
+OG	0	00:11:40.651	Core 1	2026.08.06 08:55:00   deal #20 buy 0.01 XAUUSD at 4266.88 done (based on order #20)
+CI	0	00:11:40.651	Core 1	2026.08.06 08:55:00   deal performed [#20 buy 0.01 XAUUSD at 4266.88]
+QO	0	00:11:40.651	Core 1	2026.08.06 08:55:00   order performed buy 0.01 at 4266.88 [#20 buy 0.01 XAUUSD at 4266.88]
+GR	0	00:11:40.651	Core 1	2026.08.06 08:55:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260806 BUY entry=4266.88 SL=4252.92 TP=4294.80 lots=0.01000000
+PN	0	00:11:40.651	Core 1	2026.08.06 08:55:00   ORB [XAUUSD / 26021001] Recovered position 20 original risk=13.96
+HQ	0	00:11:40.651	Core 1	2026.08.06 08:55:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4266.88 fill=4266.88 SL=4252.92 TP=4294.80 lots=0.01000000
+FH	0	00:11:40.651	Core 1	2026.08.06 09:36:53   stop loss triggered #20 buy 0.01 XAUUSD 4266.88 sl: 4252.92 tp: 4294.80 [#21 sell 0.01 XAUUSD at 4252.92]
+KG	0	00:11:40.651	Core 1	2026.08.06 09:36:53   deal #21 sell 0.01 XAUUSD at 4252.87 done (based on order #21)
+RF	0	00:11:40.651	Core 1	2026.08.06 09:36:53   deal performed [#21 sell 0.01 XAUUSD at 4252.87]
+NL	0	00:11:40.651	Core 1	2026.08.06 09:36:53   order performed sell 0.01 at 4252.87 [#21 sell 0.01 XAUUSD at 4252.92]
+FL	0	00:11:40.651	Core 1	2026.08.06 09:36:53   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4266.88 fill=4252.87 SL=4252.92 TP=4294.80 lots=0.01000000
+LK	0	00:11:40.651	Core 1	2026.08.07 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260807 equity baseline 916.04
+PR	0	00:11:40.651	Core 1	2026.08.07 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260807 range high=4271.18 low=4261.92 server [2026.08.07 08:00,2026.08.07 08:30)
+DH	0	00:11:40.651	Core 1	2026.08.07 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260807 confirmed close crossing LONG
+JF	0	00:11:40.651	Core 1	2026.08.07 08:35:00   market buy 0.01 XAUUSD sl: 4261.92 tp: 4302.42 (4275.04 / 4275.42)
+PD	0	00:11:40.651	Core 1	2026.08.07 08:35:00   deal #22 buy 0.01 XAUUSD at 4275.42 done (based on order #22)
+FN	0	00:11:40.651	Core 1	2026.08.07 08:35:00   deal performed [#22 buy 0.01 XAUUSD at 4275.42]
+LP	0	00:11:40.651	Core 1	2026.08.07 08:35:00   order performed buy 0.01 at 4275.42 [#22 buy 0.01 XAUUSD at 4275.42]
+CQ	0	00:11:40.651	Core 1	2026.08.07 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260807 BUY entry=4275.42 SL=4261.92 TP=4302.42 lots=0.01000000
+GS	0	00:11:40.651	Core 1	2026.08.07 08:35:00   ORB [XAUUSD / 26021001] Recovered position 22 original risk=13.50
+OM	0	00:11:40.651	Core 1	2026.08.07 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4275.42 fill=4275.42 SL=4261.92 TP=4302.42 lots=0.01000000
+FQ	0	00:11:40.651	Core 1	2026.08.07 09:12:36   position modified [#22 buy 0.01 XAUUSD 4275.42 sl: 4275.42 tp: 4302.42]
+RQ	0	00:11:40.651	Core 1	2026.08.07 09:12:36   ORB [XAUUSD / 26021001] SL improved to 4275.42
+MQ	0	00:11:46.754	Core 1	2026.08.07 11:33:52   take profit triggered #22 buy 0.01 XAUUSD 4275.42 sl: 4275.42 tp: 4302.42 [#23 sell 0.01 XAUUSD at 4302.42]
+DO	0	00:11:46.754	Core 1	2026.08.07 11:33:52   deal #23 sell 0.01 XAUUSD at 4302.48 done (based on order #23)
+GN	0	00:11:46.754	Core 1	2026.08.07 11:33:52   deal performed [#23 sell 0.01 XAUUSD at 4302.48]
+LD	0	00:11:46.754	Core 1	2026.08.07 11:33:52   order performed sell 0.01 at 4302.48 [#23 sell 0.01 XAUUSD at 4302.42]
+QD	0	00:11:46.754	Core 1	2026.08.07 11:33:52   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4275.42 fill=4302.48 SL=4261.92 TP=4302.42 lots=0.01000000
+QS	0	00:11:46.754	Core 1	2026.08.10 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260810 equity baseline 943.10
+FJ	0	00:11:46.754	Core 1	2026.08.10 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260810 range high=4339.73 low=4332.66 server [2026.08.10 08:00,2026.08.10 08:30)
+FP	0	00:11:46.754	Core 1	2026.08.10 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260810 confirmed close crossing LONG
+LN	0	00:11:46.754	Core 1	2026.08.10 08:35:00   market buy 0.01 XAUUSD sl: 4332.66 tp: 4356.54 (4340.24 / 4340.62)
+OL	0	00:11:46.754	Core 1	2026.08.10 08:35:00   deal #24 buy 0.01 XAUUSD at 4340.62 done (based on order #24)
+GF	0	00:11:46.754	Core 1	2026.08.10 08:35:00   deal performed [#24 buy 0.01 XAUUSD at 4340.62]
+NH	0	00:11:46.754	Core 1	2026.08.10 08:35:00   order performed buy 0.01 at 4340.62 [#24 buy 0.01 XAUUSD at 4340.62]
+PI	0	00:11:46.754	Core 1	2026.08.10 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260810 BUY entry=4340.62 SL=4332.66 TP=4356.54 lots=0.01000000
+LH	0	00:11:46.754	Core 1	2026.08.10 08:35:00   ORB [XAUUSD / 26021001] Recovered position 24 original risk=7.96
+CE	0	00:11:46.754	Core 1	2026.08.10 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4340.62 fill=4340.62 SL=4332.66 TP=4356.54 lots=0.01000000
+DI	0	00:11:46.754	Core 1	2026.08.10 08:51:16   position modified [#24 buy 0.01 XAUUSD 4340.62 sl: 4340.62 tp: 4356.54]
+KI	0	00:11:46.754	Core 1	2026.08.10 08:51:16   ORB [XAUUSD / 26021001] SL improved to 4340.62
+HI	0	00:11:46.754	Core 1	2026.08.10 09:46:29   take profit triggered #24 buy 0.01 XAUUSD 4340.62 sl: 4340.62 tp: 4356.54 [#25 sell 0.01 XAUUSD at 4356.54]
+HH	0	00:11:46.754	Core 1	2026.08.10 09:46:29   deal #25 sell 0.01 XAUUSD at 4356.60 done (based on order #25)
+MF	0	00:11:46.754	Core 1	2026.08.10 09:46:29   deal performed [#25 sell 0.01 XAUUSD at 4356.60]
+PO	0	00:11:46.754	Core 1	2026.08.10 09:46:29   order performed sell 0.01 at 4356.60 [#25 sell 0.01 XAUUSD at 4356.54]
+LL	0	00:11:46.754	Core 1	2026.08.10 09:46:29   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4340.62 fill=4356.60 SL=4332.66 TP=4356.54 lots=0.01000000
+MK	0	00:11:46.754	Core 1	2026.08.11 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260811 equity baseline 959.08
+LR	0	00:11:46.754	Core 1	2026.08.11 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260811 range high=4408.88 low=4390.67 server [2026.08.11 08:00,2026.08.11 08:30)
+NI	0	00:11:46.754	Core 1	2026.08.11 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+IK	0	00:11:46.754	Core 1	2026.08.12 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260812 equity baseline 959.08
+QS	0	00:11:46.754	Core 1	2026.08.12 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260812 range high=4404.37 low=4392.00 server [2026.08.12 08:00,2026.08.12 08:30)
+FH	0	00:11:46.754	Core 1	2026.08.12 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+QK	0	00:11:46.754	Core 1	2026.08.12 10:40:00   ORB [XAUUSD / 26021001] ORB|0|20260812 confirmed close crossing LONG
+IQ	0	00:11:46.754	Core 1	2026.08.12 10:40:00   market buy 0.01 XAUUSD sl: 4392.00 tp: 4438.20 (4407.04 / 4407.40)
+JQ	0	00:11:46.754	Core 1	2026.08.12 10:40:00   deal #26 buy 0.01 XAUUSD at 4407.40 done (based on order #26)
+HR	0	00:11:46.754	Core 1	2026.08.12 10:40:00   deal performed [#26 buy 0.01 XAUUSD at 4407.40]
+QD	0	00:11:46.754	Core 1	2026.08.12 10:40:00   order performed buy 0.01 at 4407.40 [#26 buy 0.01 XAUUSD at 4407.40]
+ID	0	00:11:46.754	Core 1	2026.08.12 10:40:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260812 BUY entry=4407.40 SL=4392.00 TP=4438.20 lots=0.01000000
+KP	0	00:11:46.754	Core 1	2026.08.12 10:40:00   ORB [XAUUSD / 26021001] Recovered position 26 original risk=15.40
+RJ	0	00:11:46.754	Core 1	2026.08.12 10:40:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4407.40 fill=4407.40 SL=4392.00 TP=4438.20 lots=0.01000000
+FN	0	00:11:46.754	Core 1	2026.08.12 12:24:11   position modified [#26 buy 0.01 XAUUSD 4407.40 sl: 4407.40 tp: 4438.20]
+CL	0	00:11:46.754	Core 1	2026.08.12 12:24:11   ORB [XAUUSD / 26021001] SL improved to 4407.40
+GE	0	00:11:46.754	Core 1	2026.08.12 13:49:00   stop loss triggered #26 buy 0.01 XAUUSD 4407.40 sl: 4407.40 tp: 4438.20 [#27 sell 0.01 XAUUSD at 4407.40]
+FS	0	00:11:46.754	Core 1	2026.08.12 13:49:00   deal #27 sell 0.01 XAUUSD at 4407.39 done (based on order #27)
+QI	0	00:11:46.754	Core 1	2026.08.12 13:49:00   deal performed [#27 sell 0.01 XAUUSD at 4407.39]
+RH	0	00:11:46.754	Core 1	2026.08.12 13:49:00   order performed sell 0.01 at 4407.39 [#27 sell 0.01 XAUUSD at 4407.40]
+PI	0	00:11:46.754	Core 1	2026.08.12 13:49:00   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4407.40 fill=4407.39 SL=4392.00 TP=4438.20 lots=0.01000000
+KF	0	00:11:46.754	Core 1	2026.08.13 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260813 equity baseline 959.07
+EF	0	00:11:46.754	Core 1	2026.08.13 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260813 range high=4406.59 low=4392.53 server [2026.08.13 08:00,2026.08.13 08:30)
+EE	0	00:11:46.754	Core 1	2026.08.13 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+PF	0	00:11:46.754	Core 1	2026.08.14 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260814 equity baseline 959.07
+GF	0	00:11:46.754	Core 1	2026.08.14 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260814 range high=4326.88 low=4317.11 server [2026.08.14 08:00,2026.08.14 08:30)
+IE	0	00:11:46.754	Core 1	2026.08.14 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+RG	0	00:11:46.754	Core 1	2026.08.14 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260814 confirmed close crossing LONG
+CD	0	00:11:46.754	Core 1	2026.08.14 08:55:00   market buy 0.01 XAUUSD sl: 4317.11 tp: 4354.76 (4329.28 / 4329.66)
+RE	0	00:11:46.754	Core 1	2026.08.14 08:55:00   deal #28 buy 0.01 XAUUSD at 4329.66 done (based on order #28)
+NO	0	00:11:46.754	Core 1	2026.08.14 08:55:00   deal performed [#28 buy 0.01 XAUUSD at 4329.66]
+RQ	0	00:11:46.754	Core 1	2026.08.14 08:55:00   order performed buy 0.01 at 4329.66 [#28 buy 0.01 XAUUSD at 4329.66]
+NS	0	00:11:46.754	Core 1	2026.08.14 08:55:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260814 BUY entry=4329.66 SL=4317.11 TP=4354.76 lots=0.01000000
+EM	0	00:11:46.754	Core 1	2026.08.14 08:55:00   ORB [XAUUSD / 26021001] Recovered position 28 original risk=12.55
+FO	0	00:11:46.754	Core 1	2026.08.14 08:55:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4329.66 fill=4329.66 SL=4317.11 TP=4354.76 lots=0.01000000
+LS	0	00:11:46.754	Core 1	2026.08.14 10:45:14   position modified [#28 buy 0.01 XAUUSD 4329.66 sl: 4329.66 tp: 4354.76]
+HS	0	00:11:46.754	Core 1	2026.08.14 10:45:14   ORB [XAUUSD / 26021001] SL improved to 4329.66
+IS	0	00:11:46.754	Core 1	2026.08.14 12:50:50   take profit triggered #28 buy 0.01 XAUUSD 4329.66 sl: 4329.66 tp: 4354.76 [#29 sell 0.01 XAUUSD at 4354.76]
+MN	0	00:11:46.754	Core 1	2026.08.14 12:50:50   deal #29 sell 0.01 XAUUSD at 4354.91 done (based on order #29)
+LL	0	00:11:46.754	Core 1	2026.08.14 12:50:50   deal performed [#29 sell 0.01 XAUUSD at 4354.91]
+OE	0	00:11:46.754	Core 1	2026.08.14 12:50:50   order performed sell 0.01 at 4354.91 [#29 sell 0.01 XAUUSD at 4354.76]
+KF	0	00:11:46.754	Core 1	2026.08.14 12:50:50   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4329.66 fill=4354.91 SL=4317.11 TP=4354.76 lots=0.01000000
+RQ	0	00:11:46.754	Core 1	2026.08.17 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260817 equity baseline 984.32
+MM	0	00:11:46.754	Core 1	2026.08.17 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260817 range high=4399.18 low=4386.69 server [2026.08.17 08:00,2026.08.17 08:30)
+NO	0	00:11:46.754	Core 1	2026.08.17 09:50:00   ORB [XAUUSD / 26021001] ORB|0|20260817 confirmed close crossing LONG
+CL	0	00:11:46.754	Core 1	2026.08.17 09:50:00   market buy 0.01 XAUUSD sl: 4386.69 tp: 4427.91 (4400.07 / 4400.43)
+FM	0	00:11:46.754	Core 1	2026.08.17 09:50:00   deal #30 buy 0.01 XAUUSD at 4400.43 done (based on order #30)
+QG	0	00:11:46.754	Core 1	2026.08.17 09:50:00   deal performed [#30 buy 0.01 XAUUSD at 4400.43]
+DI	0	00:11:46.754	Core 1	2026.08.17 09:50:00   order performed buy 0.01 at 4400.43 [#30 buy 0.01 XAUUSD at 4400.43]
+LK	0	00:11:46.754	Core 1	2026.08.17 09:50:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260817 BUY entry=4400.43 SL=4386.69 TP=4427.91 lots=0.01000000
+QE	0	00:11:46.754	Core 1	2026.08.17 09:50:00   ORB [XAUUSD / 26021001] Recovered position 30 original risk=13.74
+LG	0	00:11:46.754	Core 1	2026.08.17 09:50:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4400.43 fill=4400.43 SL=4386.69 TP=4427.91 lots=0.01000000
+IG	0	00:11:46.754	Core 1	2026.08.17 15:26:39   stop loss triggered #30 buy 0.01 XAUUSD 4400.43 sl: 4386.69 tp: 4427.91 [#31 sell 0.01 XAUUSD at 4386.69]
+JQ	0	00:11:46.754	Core 1	2026.08.17 15:26:39   deal #31 sell 0.01 XAUUSD at 4385.89 done (based on order #31)
+DO	0	00:11:46.754	Core 1	2026.08.17 15:26:39   deal performed [#31 sell 0.01 XAUUSD at 4385.89]
+LF	0	00:11:46.754	Core 1	2026.08.17 15:26:39   order performed sell 0.01 at 4385.89 [#31 sell 0.01 XAUUSD at 4386.69]
+RK	0	00:11:46.754	Core 1	2026.08.17 15:26:39   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4400.43 fill=4385.89 SL=4386.69 TP=4427.91 lots=0.01000000
+CD	0	00:11:46.754	Core 1	2026.08.18 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260818 equity baseline 969.78
+RH	0	00:11:46.754	Core 1	2026.08.18 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260818 range high=4395.68 low=4390.55 server [2026.08.18 08:00,2026.08.18 08:30)
+OS	0	00:11:46.754	Core 1	2026.08.18 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+EE	0	00:11:46.754	Core 1	2026.08.18 09:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+FG	0	00:11:46.754	Core 1	2026.08.18 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20260818 confirmed close crossing LONG
+DE	0	00:11:46.754	Core 1	2026.08.18 09:25:00   market buy 0.01 XAUUSD sl: 4390.55 tp: 4412.15 (4397.39 / 4397.75)
+KE	0	00:11:46.754	Core 1	2026.08.18 09:25:00   deal #32 buy 0.01 XAUUSD at 4397.75 done (based on order #32)
+JO	0	00:11:46.754	Core 1	2026.08.18 09:25:00   deal performed [#32 buy 0.01 XAUUSD at 4397.75]
+GQ	0	00:11:46.754	Core 1	2026.08.18 09:25:00   order performed buy 0.01 at 4397.75 [#32 buy 0.01 XAUUSD at 4397.75]
+NP	0	00:11:46.754	Core 1	2026.08.18 09:25:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260818 BUY entry=4397.75 SL=4390.55 TP=4412.15 lots=0.01000000
+NO	0	00:11:46.754	Core 1	2026.08.18 09:25:00   ORB [XAUUSD / 26021001] Recovered position 32 original risk=7.20
+EN	0	00:11:46.754	Core 1	2026.08.18 09:25:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4397.75 fill=4397.75 SL=4390.55 TP=4412.15 lots=0.01000000
+HN	0	00:11:46.754	Core 1	2026.08.18 11:06:28   stop loss triggered #32 buy 0.01 XAUUSD 4397.75 sl: 4390.55 tp: 4412.15 [#33 sell 0.01 XAUUSD at 4390.55]
+RJ	0	00:11:46.754	Core 1	2026.08.18 11:06:28   deal #33 sell 0.01 XAUUSD at 4390.44 done (based on order #33)
+FP	0	00:11:46.754	Core 1	2026.08.18 11:06:28   deal performed [#33 sell 0.01 XAUUSD at 4390.44]
+NQ	0	00:11:46.754	Core 1	2026.08.18 11:06:28   order performed sell 0.01 at 4390.44 [#33 sell 0.01 XAUUSD at 4390.55]
+DR	0	00:11:46.754	Core 1	2026.08.18 11:06:28   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4397.75 fill=4390.44 SL=4390.55 TP=4412.15 lots=0.01000000
+NM	0	00:11:46.754	Core 1	2026.08.19 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260819 equity baseline 962.47
+FQ	0	00:11:46.754	Core 1	2026.08.19 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260819 range high=4350.35 low=4336.50 server [2026.08.19 08:00,2026.08.19 08:30)
+LG	0	00:11:46.754	Core 1	2026.08.19 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260819 confirmed close crossing SHORT
+PO	0	00:11:46.754	Core 1	2026.08.19 08:55:00   market sell 0.01 XAUUSD sl: 4350.35 tp: 4305.11 (4335.27 / 4335.65)
+KM	0	00:11:46.754	Core 1	2026.08.19 08:55:00   deal #34 sell 0.01 XAUUSD at 4335.27 done (based on order #34)
+FS	0	00:11:46.754	Core 1	2026.08.19 08:55:00   deal performed [#34 sell 0.01 XAUUSD at 4335.27]
+DR	0	00:11:46.754	Core 1	2026.08.19 08:55:00   order performed sell 0.01 at 4335.27 [#34 sell 0.01 XAUUSD at 4335.27]
+PK	0	00:11:46.754	Core 1	2026.08.19 08:55:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260819 SELL entry=4335.27 SL=4350.35 TP=4305.11 lots=0.01000000
+PR	0	00:11:46.754	Core 1	2026.08.19 08:55:00   ORB [XAUUSD / 26021001] Recovered position 34 original risk=15.08
+IQ	0	00:11:46.754	Core 1	2026.08.19 08:55:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4335.27 fill=4335.27 SL=4350.35 TP=4305.11 lots=0.01000000
+NL	0	00:11:46.754	Core 1	2026.08.19 10:00:24   stop loss triggered #34 sell 0.01 XAUUSD 4335.27 sl: 4350.35 tp: 4305.11 [#35 buy 0.01 XAUUSD at 4350.35]
+ES	0	00:11:46.754	Core 1	2026.08.19 10:00:24   deal #35 buy 0.01 XAUUSD at 4350.36 done (based on order #35)
+EM	0	00:11:46.754	Core 1	2026.08.19 10:00:24   deal performed [#35 buy 0.01 XAUUSD at 4350.36]
+QS	0	00:11:46.754	Core 1	2026.08.19 10:00:24   order performed buy 0.01 at 4350.36 [#35 buy 0.01 XAUUSD at 4350.35]
+CM	0	00:11:46.754	Core 1	2026.08.19 10:00:24   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4335.27 fill=4350.36 SL=4350.35 TP=4305.11 lots=0.01000000
+OO	0	00:11:46.754	Core 1	2026.08.20 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260820 equity baseline 947.38
+PO	0	00:11:46.754	Core 1	2026.08.20 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260820 range high=4494.03 low=4483.00 server [2026.08.20 08:00,2026.08.20 08:30)
+FL	0	00:11:46.754	Core 1	2026.08.20 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+RP	0	00:11:46.754	Core 1	2026.08.20 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20260820 confirmed close crossing LONG
+LM	0	00:11:46.754	Core 1	2026.08.20 09:30:00   market buy 0.01 XAUUSD sl: 4483.00 tp: 4517.56 (4494.17 / 4494.52)
+QL	0	00:11:46.754	Core 1	2026.08.20 09:30:00   deal #36 buy 0.01 XAUUSD at 4494.52 done (based on order #36)
+HF	0	00:11:46.754	Core 1	2026.08.20 09:30:00   deal performed [#36 buy 0.01 XAUUSD at 4494.52]
+JH	0	00:11:46.754	Core 1	2026.08.20 09:30:00   order performed buy 0.01 at 4494.52 [#36 buy 0.01 XAUUSD at 4494.52]
+CH	0	00:11:46.754	Core 1	2026.08.20 09:30:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260820 BUY entry=4494.52 SL=4483.00 TP=4517.56 lots=0.01000000
+MD	0	00:11:46.754	Core 1	2026.08.20 09:30:00   ORB [XAUUSD / 26021001] Recovered position 36 original risk=11.52
+DF	0	00:11:46.754	Core 1	2026.08.20 09:30:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4494.52 fill=4494.52 SL=4483.00 TP=4517.56 lots=0.01000000
+MF	0	00:11:46.754	Core 1	2026.08.20 12:53:41   stop loss triggered #36 buy 0.01 XAUUSD 4494.52 sl: 4483.00 tp: 4517.56 [#37 sell 0.01 XAUUSD at 4483.00]
+JR	0	00:11:46.754	Core 1	2026.08.20 12:53:41   deal #37 sell 0.01 XAUUSD at 4483.00 done (based on order #37)
+NH	0	00:11:46.754	Core 1	2026.08.20 12:53:41   deal performed [#37 sell 0.01 XAUUSD at 4483.00]
+EI	0	00:11:46.754	Core 1	2026.08.20 12:53:41   order performed sell 0.01 at 4483.00 [#37 sell 0.01 XAUUSD at 4483.00]
+MJ	0	00:11:46.754	Core 1	2026.08.20 12:53:41   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4494.52 fill=4483.00 SL=4483.00 TP=4517.56 lots=0.01000000
+QE	0	00:11:46.754	Core 1	2026.08.21 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260821 equity baseline 935.86
+RI	0	00:11:46.754	Core 1	2026.08.21 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260821 range high=4540.58 low=4530.30 server [2026.08.21 08:00,2026.08.21 08:30)
+MS	0	00:11:46.754	Core 1	2026.08.21 08:45:00   ORB [XAUUSD / 26021001] ORB|0|20260821 confirmed close crossing LONG
+MH	0	00:11:46.754	Core 1	2026.08.21 08:45:00   market buy 0.01 XAUUSD sl: 4530.30 tp: 4569.63 (4543.02 / 4543.41)
+FI	0	00:11:46.754	Core 1	2026.08.21 08:45:00   deal #38 buy 0.01 XAUUSD at 4543.41 done (based on order #38)
+QK	0	00:11:46.754	Core 1	2026.08.21 08:45:00   deal performed [#38 buy 0.01 XAUUSD at 4543.41]
+HM	0	00:11:46.754	Core 1	2026.08.21 08:45:00   order performed buy 0.01 at 4543.41 [#38 buy 0.01 XAUUSD at 4543.41]
+PO	0	00:11:46.754	Core 1	2026.08.21 08:45:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260821 BUY entry=4543.41 SL=4530.30 TP=4569.63 lots=0.01000000
+DI	0	00:11:46.754	Core 1	2026.08.21 08:45:00   ORB [XAUUSD / 26021001] Recovered position 38 original risk=13.11
+GS	0	00:11:46.754	Core 1	2026.08.21 08:45:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4543.41 fill=4543.41 SL=4530.30 TP=4569.63 lots=0.01000000
+EG	0	00:11:46.754	Core 1	2026.08.21 09:27:49   position modified [#38 buy 0.01 XAUUSD 4543.41 sl: 4543.41 tp: 4569.63]
+OG	0	00:11:46.754	Core 1	2026.08.21 09:27:49   ORB [XAUUSD / 26021001] SL improved to 4543.41
+ML	0	00:11:46.754	Core 1	2026.08.21 11:17:47   take profit triggered #38 buy 0.01 XAUUSD 4543.41 sl: 4543.41 tp: 4569.63 [#39 sell 0.01 XAUUSD at 4569.63]
+PJ	0	00:11:46.754	Core 1	2026.08.21 11:17:47   deal #39 sell 0.01 XAUUSD at 4569.92 done (based on order #39)
+RP	0	00:11:46.754	Core 1	2026.08.21 11:17:47   deal performed [#39 sell 0.01 XAUUSD at 4569.92]
+IQ	0	00:11:46.754	Core 1	2026.08.21 11:17:47   order performed sell 0.01 at 4569.92 [#39 sell 0.01 XAUUSD at 4569.63]
+OR	0	00:11:46.754	Core 1	2026.08.21 11:17:47   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4543.41 fill=4569.92 SL=4530.30 TP=4569.63 lots=0.01000000
+IM	0	00:11:46.754	Core 1	2026.08.24 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260824 equity baseline 962.37
+IQ	0	00:11:46.754	Core 1	2026.08.24 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260824 range high=4646.27 low=4635.67 server [2026.08.24 08:00,2026.08.24 08:30)
+HJ	0	00:11:46.754	Core 1	2026.08.24 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+RN	0	00:11:46.754	Core 1	2026.08.24 09:10:00   ORB [XAUUSD / 26021001] ORB|0|20260824 confirmed close crossing LONG
+ES	0	00:11:46.754	Core 1	2026.08.24 09:10:00   market buy 0.01 XAUUSD sl: 4635.67 tp: 4676.14 (4648.80 / 4649.16)
+KN	0	00:11:46.754	Core 1	2026.08.24 09:10:00   deal #40 buy 0.01 XAUUSD at 4649.16 done (based on order #40)
+EP	0	00:11:46.754	Core 1	2026.08.24 09:10:00   deal performed [#40 buy 0.01 XAUUSD at 4649.16]
+EF	0	00:11:46.754	Core 1	2026.08.24 09:10:00   order performed buy 0.01 at 4649.16 [#40 buy 0.01 XAUUSD at 4649.16]
+MJ	0	00:11:46.754	Core 1	2026.08.24 09:10:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260824 BUY entry=4649.16 SL=4635.67 TP=4676.14 lots=0.01000000
+FF	0	00:11:46.754	Core 1	2026.08.24 09:10:00   ORB [XAUUSD / 26021001] Recovered position 40 original risk=13.49
+HH	0	00:11:46.754	Core 1	2026.08.24 09:10:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4649.16 fill=4649.16 SL=4635.67 TP=4676.14 lots=0.01000000
+EP	0	00:11:46.754	Core 1	2026.08.24 10:43:48   stop loss triggered #40 buy 0.01 XAUUSD 4649.16 sl: 4635.67 tp: 4676.14 [#41 sell 0.01 XAUUSD at 4635.67]
+NP	0	00:11:46.754	Core 1	2026.08.24 10:43:48   deal #41 sell 0.01 XAUUSD at 4635.65 done (based on order #41)
+MN	0	00:11:46.754	Core 1	2026.08.24 10:43:48   deal performed [#41 sell 0.01 XAUUSD at 4635.65]
+DG	0	00:11:46.754	Core 1	2026.08.24 10:43:48   order performed sell 0.01 at 4635.65 [#41 sell 0.01 XAUUSD at 4635.67]
+GD	0	00:11:46.754	Core 1	2026.08.24 10:43:48   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4649.16 fill=4635.65 SL=4635.67 TP=4676.14 lots=0.01000000
+ES	0	00:11:46.754	Core 1	2026.08.25 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260825 equity baseline 948.86
+JK	0	00:11:46.754	Core 1	2026.08.25 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260825 range high=4647.64 low=4623.56 server [2026.08.25 08:00,2026.08.25 08:30)
+PQ	0	00:11:46.754	Core 1	2026.08.25 09:10:00   ORB [XAUUSD / 26021001] ORB|0|20260825 confirmed close crossing LONG
+PN	0	00:11:46.754	Core 1	2026.08.25 09:10:00   market buy 0.01 XAUUSD sl: 4623.56 tp: 4697.48 (4647.88 / 4648.20)
+RK	0	00:11:46.754	Core 1	2026.08.25 09:10:00   deal #42 buy 0.01 XAUUSD at 4648.20 done (based on order #42)
+JE	0	00:11:46.754	Core 1	2026.08.25 09:10:00   deal performed [#42 buy 0.01 XAUUSD at 4648.20]
+FK	0	00:11:46.754	Core 1	2026.08.25 09:10:00   order performed buy 0.01 at 4648.20 [#42 buy 0.01 XAUUSD at 4648.20]
+NI	0	00:11:46.754	Core 1	2026.08.25 09:10:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260825 BUY entry=4648.20 SL=4623.56 TP=4697.48 lots=0.01000000
+PK	0	00:11:46.754	Core 1	2026.08.25 09:10:00   ORB [XAUUSD / 26021001] Recovered position 42 original risk=24.64
+LE	0	00:11:46.754	Core 1	2026.08.25 09:10:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4648.20 fill=4648.20 SL=4623.56 TP=4697.48 lots=0.01000000
+MI	0	00:11:46.754	Core 1	2026.08.25 11:00:42   ORB [XAUUSD / 26021001] DAILY EQUITY LOSS LIMIT: equity=929.88 baseline=948.86 threshold=929.88 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+PF	0	00:11:46.754	Core 1	2026.08.25 11:00:42   market sell 0.01 XAUUSD, close #42 (4629.22 / 4629.58)
+EN	0	00:11:46.754	Core 1	2026.08.25 11:00:42   deal #43 sell 0.01 XAUUSD at 4629.22 done (based on order #43)
+PL	0	00:11:46.754	Core 1	2026.08.25 11:00:42   deal performed [#43 sell 0.01 XAUUSD at 4629.22]
+IE	0	00:11:46.754	Core 1	2026.08.25 11:00:42   order performed sell 0.01 at 4629.22 [#43 sell 0.01 XAUUSD at 4629.22]
+PH	0	00:11:46.754	Core 1	2026.08.25 11:00:42   ORB [XAUUSD / 26021001] Close: daily halt position=42 comment=ORB|DAILYLOSS entry=4648.20 exit=4629.22 lots=0.01000000 threshold=equity<=929.88 baseline=948.86 loss_limit_pct=2.00 current_equity=929.88
+EE	0	00:11:46.754	Core 1	2026.08.25 11:00:42   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4648.20 fill=4629.22 SL=4623.56 TP=4697.48 lots=0.01000000
+OR	0	00:11:46.754	Core 1	2026.08.26 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260826 equity baseline 929.88
+JJ	0	00:11:46.754	Core 1	2026.08.26 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260826 range high=4645.54 low=4639.83 server [2026.08.26 08:00,2026.08.26 08:30)
+CQ	0	00:11:46.754	Core 1	2026.08.26 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+HR	0	00:11:46.754	Core 1	2026.08.26 09:10:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+PE	0	00:11:46.754	Core 1	2026.08.27 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260827 equity baseline 929.88
+JI	0	00:11:46.754	Core 1	2026.08.27 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260827 range high=4621.33 low=4616.05 server [2026.08.27 08:00,2026.08.27 08:30)
+IR	0	00:11:46.754	Core 1	2026.08.27 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+DF	0	00:11:46.754	Core 1	2026.08.28 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260828 equity baseline 929.88
+OI	0	00:11:46.754	Core 1	2026.08.28 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260828 range high=4586.03 low=4577.92 server [2026.08.28 08:00,2026.08.28 08:30)
+JR	0	00:11:46.754	Core 1	2026.08.28 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+QF	0	00:11:46.754	Core 1	2026.08.28 09:40:00   ORB [XAUUSD / 26021001] ORB|0|20260828 confirmed close crossing LONG
+CK	0	00:11:46.754	Core 1	2026.08.28 09:40:00   market buy 0.01 XAUUSD sl: 4577.92 tp: 4604.14 (4586.30 / 4586.66)
+EF	0	00:11:46.754	Core 1	2026.08.28 09:40:00   deal #44 buy 0.01 XAUUSD at 4586.66 done (based on order #44)
+GH	0	00:11:46.754	Core 1	2026.08.28 09:40:00   deal performed [#44 buy 0.01 XAUUSD at 4586.66]
+FN	0	00:11:46.754	Core 1	2026.08.28 09:40:00   order performed buy 0.01 at 4586.66 [#44 buy 0.01 XAUUSD at 4586.66]
+IR	0	00:11:46.754	Core 1	2026.08.28 09:40:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260828 BUY entry=4586.66 SL=4577.92 TP=4604.14 lots=0.01000000
+QM	0	00:11:46.754	Core 1	2026.08.28 09:40:00   ORB [XAUUSD / 26021001] Recovered position 44 original risk=8.74
+OP	0	00:11:46.754	Core 1	2026.08.28 09:40:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4586.66 fill=4586.66 SL=4577.92 TP=4604.14 lots=0.01000000
+FS	0	00:11:46.754	Core 1	2026.08.28 09:49:00   position modified [#44 buy 0.01 XAUUSD 4586.66 sl: 4586.66 tp: 4604.14]
+ES	0	00:11:46.754	Core 1	2026.08.28 09:49:00   ORB [XAUUSD / 26021001] SL improved to 4586.66
+MS	0	00:11:46.754	Core 1	2026.08.28 09:52:22   take profit triggered #44 buy 0.01 XAUUSD 4586.66 sl: 4586.66 tp: 4604.14 [#45 sell 0.01 XAUUSD at 4604.14]
+QM	0	00:11:46.754	Core 1	2026.08.28 09:52:22   deal #45 sell 0.01 XAUUSD at 4604.22 done (based on order #45)
+FS	0	00:11:46.754	Core 1	2026.08.28 09:52:22   deal performed [#45 sell 0.01 XAUUSD at 4604.22]
+IR	0	00:11:46.754	Core 1	2026.08.28 09:52:22   order performed sell 0.01 at 4604.22 [#45 sell 0.01 XAUUSD at 4604.14]
+GG	0	00:11:46.754	Core 1	2026.08.28 09:52:22   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4586.66 fill=4604.22 SL=4577.92 TP=4604.14 lots=0.01000000
+IP	0	00:11:46.754	Core 1	2026.08.31 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260831 equity baseline 947.44
+HL	0	00:11:46.754	Core 1	2026.08.31 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260831 range high=4440.64 low=4419.03 server [2026.08.31 08:00,2026.08.31 08:30)
+GO	0	00:11:46.754	Core 1	2026.08.31 09:00:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+HP	0	00:11:46.754	Core 1	2026.08.31 09:50:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+FR	0	00:11:46.754	Core 1	2026.08.31 10:25:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+EF	0	00:11:46.754	Core 1	2026.09.01 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260901 equity baseline 947.44
+IF	0	00:11:46.754	Core 1	2026.09.01 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260901 range high=4432.27 low=4425.01 server [2026.09.01 08:00,2026.09.01 08:30)
+JH	0	00:11:46.754	Core 1	2026.09.01 08:35:00   ORB [XAUUSD / 26021001] BLOCK spread points actual=41.00 max=40.00
+KD	0	00:11:46.754	Core 1	2026.09.01 09:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+HI	0	00:11:46.754	Core 1	2026.09.01 10:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+KJ	0	00:11:46.754	Core 1	2026.09.01 10:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+QR	0	00:11:46.754	Core 1	2026.09.01 10:40:00   ORB [XAUUSD / 26021001] BLOCK spread points actual=50.00 max=40.00
+FO	0	00:11:46.754	Core 1	2026.09.02 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260902 equity baseline 947.44
+HO	0	00:11:46.754	Core 1	2026.09.02 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260902 range high=4313.78 low=4303.69 server [2026.09.02 08:00,2026.09.02 08:30)
+IL	0	00:11:46.754	Core 1	2026.09.02 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+IO	0	00:11:46.754	Core 1	2026.09.03 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260903 equity baseline 947.44
+HO	0	00:11:46.754	Core 1	2026.09.03 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260903 range high=4440.04 low=4421.97 server [2026.09.03 08:00,2026.09.03 08:30)
+JP	0	00:11:46.754	Core 1	2026.09.03 09:25:00   ORB [XAUUSD / 26021001] ORB|0|20260903 confirmed close crossing SHORT
+DM	0	00:11:46.754	Core 1	2026.09.03 09:25:00   market sell 0.01 XAUUSD sl: 4440.04 tp: 4376.92 (4419.00 / 4419.36)
+CP	0	00:11:46.754	Core 1	2026.09.03 09:25:00   deal #46 sell 0.01 XAUUSD at 4419.00 done (based on order #46)
+QN	0	00:11:46.754	Core 1	2026.09.03 09:25:00   deal performed [#46 sell 0.01 XAUUSD at 4419.00]
+CG	0	00:11:46.754	Core 1	2026.09.03 09:25:00   order performed sell 0.01 at 4419.00 [#46 sell 0.01 XAUUSD at 4419.00]
+GH	0	00:11:46.754	Core 1	2026.09.03 09:25:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260903 SELL entry=4419.00 SL=4440.04 TP=4376.92 lots=0.01000000
+JG	0	00:11:46.754	Core 1	2026.09.03 09:25:00   ORB [XAUUSD / 26021001] Recovered position 46 original risk=21.04
+LG	0	00:11:46.754	Core 1	2026.09.03 09:25:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4419.00 fill=4419.00 SL=4440.04 TP=4376.92 lots=0.01000000
+GM	0	00:11:46.754	Core 1	2026.09.03 11:03:59   ORB [XAUUSD / 26021001] DAILY EQUITY LOSS LIMIT: equity=928.20 baseline=947.44 threshold=928.49 loss_limit_pct=2.00; close owned exposure and halt until next broker day
+PD	0	00:11:46.754	Core 1	2026.09.03 11:03:59   market buy 0.01 XAUUSD, close #46 (4437.88 / 4438.24)
+OE	0	00:11:46.754	Core 1	2026.09.03 11:03:59   deal #47 buy 0.01 XAUUSD at 4438.24 done (based on order #47)
+DO	0	00:11:46.754	Core 1	2026.09.03 11:03:59   deal performed [#47 buy 0.01 XAUUSD at 4438.24]
+GQ	0	00:11:46.754	Core 1	2026.09.03 11:03:59   order performed buy 0.01 at 4438.24 [#47 buy 0.01 XAUUSD at 4438.24]
+LL	0	00:11:46.754	Core 1	2026.09.03 11:03:59   ORB [XAUUSD / 26021001] Close: daily halt position=46 comment=ORB|DAILYLOSS entry=4419.00 exit=4438.24 lots=0.01000000 threshold=equity<=928.49 baseline=947.44 loss_limit_pct=2.00 current_equity=928.20
+LL	0	00:11:46.754	Core 1	2026.09.03 11:03:59   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4419.00 fill=4438.24 SL=4440.04 TP=4376.92 lots=0.01000000
+NN	0	00:11:46.754	Core 1	2026.09.04 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260904 equity baseline 928.20
+MN	0	00:11:46.754	Core 1	2026.09.04 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260904 range high=4474.87 low=4467.05 server [2026.09.04 08:00,2026.09.04 08:30)
+NL	0	00:11:46.754	Core 1	2026.09.04 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260904 confirmed close crossing LONG
+IQ	0	00:11:46.754	Core 1	2026.09.04 08:40:00   market buy 0.01 XAUUSD sl: 4467.05 tp: 4494.95 (4475.97 / 4476.35)
+CP	0	00:11:46.754	Core 1	2026.09.04 08:40:00   deal #48 buy 0.01 XAUUSD at 4476.35 done (based on order #48)
+ER	0	00:11:46.754	Core 1	2026.09.04 08:40:00   deal performed [#48 buy 0.01 XAUUSD at 4476.35]
+PD	0	00:11:46.754	Core 1	2026.09.04 08:40:00   order performed buy 0.01 at 4476.35 [#48 buy 0.01 XAUUSD at 4476.35]
+JD	0	00:11:46.754	Core 1	2026.09.04 08:40:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260904 BUY entry=4476.35 SL=4467.05 TP=4494.95 lots=0.01000000
+LS	0	00:11:46.754	Core 1	2026.09.04 08:40:00   ORB [XAUUSD / 26021001] Recovered position 48 original risk=9.30
+MJ	0	00:11:46.754	Core 1	2026.09.04 08:40:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4476.35 fill=4476.35 SL=4467.05 TP=4494.95 lots=0.01000000
+LR	0	00:11:46.754	Core 1	2026.09.04 08:54:50   stop loss triggered #48 buy 0.01 XAUUSD 4476.35 sl: 4467.05 tp: 4494.95 [#49 sell 0.01 XAUUSD at 4467.05]
+HN	0	00:11:46.754	Core 1	2026.09.04 08:54:50   deal #49 sell 0.01 XAUUSD at 4467.03 done (based on order #49)
+CL	0	00:11:46.754	Core 1	2026.09.04 08:54:50   deal performed [#49 sell 0.01 XAUUSD at 4467.03]
+IE	0	00:11:46.754	Core 1	2026.09.04 08:54:50   order performed sell 0.01 at 4467.03 [#49 sell 0.01 XAUUSD at 4467.05]
+RF	0	00:11:46.754	Core 1	2026.09.04 08:54:50   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4476.35 fill=4467.03 SL=4467.05 TP=4494.95 lots=0.01000000
+JQ	0	00:11:52.857	Core 1	2026.09.07 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260907 equity baseline 918.88
+KM	0	00:11:52.857	Core 1	2026.09.07 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260907 range high=4410.29 low=4397.37 server [2026.09.07 08:00,2026.09.07 08:30)
+MR	0	00:11:52.857	Core 1	2026.09.07 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260907 confirmed close crossing SHORT
+DS	0	00:11:52.857	Core 1	2026.09.07 08:55:00   market sell 0.01 XAUUSD sl: 4410.29 tp: 4369.64 (4396.74 / 4397.12)
+MR	0	00:11:52.857	Core 1	2026.09.07 08:55:00   deal #50 sell 0.01 XAUUSD at 4396.74 done (based on order #50)
+JH	0	00:11:52.857	Core 1	2026.09.07 08:55:00   deal performed [#50 sell 0.01 XAUUSD at 4396.74]
+QI	0	00:11:52.857	Core 1	2026.09.07 08:55:00   order performed sell 0.01 at 4396.74 [#50 sell 0.01 XAUUSD at 4396.74]
+FF	0	00:11:52.857	Core 1	2026.09.07 08:55:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260907 SELL entry=4396.74 SL=4410.29 TP=4369.64 lots=0.01000000
+OE	0	00:11:52.857	Core 1	2026.09.07 08:55:00   ORB [XAUUSD / 26021001] Recovered position 50 original risk=13.55
+PE	0	00:11:52.857	Core 1	2026.09.07 08:55:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4396.74 fill=4396.74 SL=4410.29 TP=4369.64 lots=0.01000000
+KP	0	00:11:52.857	Core 1	2026.09.07 11:01:30   stop loss triggered #50 sell 0.01 XAUUSD 4396.74 sl: 4410.29 tp: 4369.64 [#51 buy 0.01 XAUUSD at 4410.29]
+CO	0	00:11:52.857	Core 1	2026.09.07 11:01:30   deal #51 buy 0.01 XAUUSD at 4410.80 done (based on order #51)
+MQ	0	00:11:52.857	Core 1	2026.09.07 11:01:30   deal performed [#51 buy 0.01 XAUUSD at 4410.80]
+KG	0	00:11:52.857	Core 1	2026.09.07 11:01:30   order performed buy 0.01 at 4410.80 [#51 buy 0.01 XAUUSD at 4410.29]
+RF	0	00:11:52.857	Core 1	2026.09.07 11:01:30   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4396.74 fill=4410.80 SL=4410.29 TP=4369.64 lots=0.01000000
+KD	0	00:11:52.857	Core 1	2026.09.08 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260908 equity baseline 904.82
+KK	0	00:11:52.857	Core 1	2026.09.08 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260908 range high=4437.48 low=4419.87 server [2026.09.08 08:00,2026.09.08 08:30)
+EL	0	00:11:52.857	Core 1	2026.09.08 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20260908 confirmed close crossing SHORT
+CP	0	00:11:52.857	Core 1	2026.09.08 08:55:00   market sell 0.01 XAUUSD sl: 4437.48 tp: 4383.18 (4419.38 / 4419.76)
+HD	0	00:11:52.857	Core 1	2026.09.08 08:55:00   deal #52 sell 0.01 XAUUSD at 4419.38 done (based on order #52)
+MJ	0	00:11:52.857	Core 1	2026.09.08 08:55:00   deal performed [#52 sell 0.01 XAUUSD at 4419.38]
+NK	0	00:11:52.857	Core 1	2026.09.08 08:55:00   order performed sell 0.01 at 4419.38 [#52 sell 0.01 XAUUSD at 4419.38]
+QD	0	00:11:52.857	Core 1	2026.09.08 08:55:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260908 SELL entry=4419.38 SL=4437.48 TP=4383.18 lots=0.01000000
+FK	0	00:11:52.857	Core 1	2026.09.08 08:55:00   ORB [XAUUSD / 26021001] Recovered position 52 original risk=18.10
+JH	0	00:11:52.857	Core 1	2026.09.08 08:55:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4419.38 fill=4419.38 SL=4437.48 TP=4383.18 lots=0.01000000
+KF	0	00:11:52.857	Core 1	2026.09.08 09:20:10   position modified [#52 sell 0.01 XAUUSD 4419.38 sl: 4419.38 tp: 4383.18]
+QI	0	00:11:52.857	Core 1	2026.09.08 09:20:10   ORB [XAUUSD / 26021001] SL improved to 4419.38
+LI	0	00:11:52.857	Core 1	2026.09.08 17:00:00   market buy 0.01 XAUUSD, close #52 (4395.50 / 4395.86)
+JQ	0	00:11:52.857	Core 1	2026.09.08 17:00:00   deal #53 buy 0.01 XAUUSD at 4395.86 done (based on order #53)
+RS	0	00:11:52.857	Core 1	2026.09.08 17:00:00   deal performed [#53 buy 0.01 XAUUSD at 4395.86]
+EE	0	00:11:52.857	Core 1	2026.09.08 17:00:00   order performed buy 0.01 at 4395.86 [#53 buy 0.01 XAUUSD at 4395.86]
+NI	0	00:11:52.857	Core 1	2026.09.08 17:00:00   ORB [XAUUSD / 26021001] Close: session hard time exit position=52 comment=ORB|TIMEEXIT entry=4419.38 exit=4395.86 lots=0.01000000 threshold=server_time=2026.09.08 17:00:00
+HD	0	00:11:52.857	Core 1	2026.09.08 17:00:00   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4419.38 fill=4395.86 SL=4437.48 TP=4383.18 lots=0.01000000
+FF	0	00:11:52.857	Core 1	2026.09.09 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260909 equity baseline 928.34
+EF	0	00:11:52.857	Core 1	2026.09.09 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260909 range high=4389.88 low=4380.51 server [2026.09.09 08:00,2026.09.09 08:30)
+CE	0	00:11:52.857	Core 1	2026.09.09 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+RG	0	00:11:52.857	Core 1	2026.09.10 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260910 equity baseline 928.34
+IF	0	00:11:52.857	Core 1	2026.09.10 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260910 range high=4420.58 low=4408.02 server [2026.09.10 08:00,2026.09.10 08:30)
+IE	0	00:11:52.857	Core 1	2026.09.10 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+OF	0	00:11:52.857	Core 1	2026.09.10 09:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+DG	0	00:11:52.857	Core 1	2026.09.10 10:35:00   ORB [XAUUSD / 26021001] ORB|0|20260910 confirmed close crossing SHORT
+PH	0	00:11:52.857	Core 1	2026.09.10 10:35:00   market sell 0.01 XAUUSD sl: 4420.58 tp: 4371.68 (4404.28 / 4404.64)
+ML	0	00:11:52.857	Core 1	2026.09.10 10:35:00   deal #54 sell 0.01 XAUUSD at 4404.28 done (based on order #54)
+FR	0	00:11:52.857	Core 1	2026.09.10 10:35:00   deal performed [#54 sell 0.01 XAUUSD at 4404.28]
+RS	0	00:11:52.857	Core 1	2026.09.10 10:35:00   order performed sell 0.01 at 4404.28 [#54 sell 0.01 XAUUSD at 4404.28]
+HL	0	00:11:52.857	Core 1	2026.09.10 10:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260910 SELL entry=4404.28 SL=4420.58 TP=4371.68 lots=0.01000000
+NS	0	00:11:52.857	Core 1	2026.09.10 10:35:00   ORB [XAUUSD / 26021001] Recovered position 54 original risk=16.30
+CP	0	00:11:52.857	Core 1	2026.09.10 10:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4404.28 fill=4404.28 SL=4420.58 TP=4371.68 lots=0.01000000
+PN	0	00:11:52.857	Core 1	2026.09.10 13:32:14   position modified [#54 sell 0.01 XAUUSD 4404.28 sl: 4404.28 tp: 4371.68]
+MQ	0	00:11:52.857	Core 1	2026.09.10 13:32:14   ORB [XAUUSD / 26021001] SL improved to 4404.28
+PQ	0	00:11:52.857	Core 1	2026.09.10 15:03:36   take profit triggered #54 sell 0.01 XAUUSD 4404.28 sl: 4404.28 tp: 4371.68 [#55 buy 0.01 XAUUSD at 4371.68]
+GO	0	00:11:52.857	Core 1	2026.09.10 15:03:36   deal #55 buy 0.01 XAUUSD at 4371.64 done (based on order #55)
+MQ	0	00:11:52.857	Core 1	2026.09.10 15:03:36   deal performed [#55 buy 0.01 XAUUSD at 4371.64]
+PG	0	00:11:52.857	Core 1	2026.09.10 15:03:36   order performed buy 0.01 at 4371.64 [#55 buy 0.01 XAUUSD at 4371.68]
+QI	0	00:11:52.857	Core 1	2026.09.10 15:03:36   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4404.28 fill=4371.64 SL=4420.58 TP=4371.68 lots=0.01000000
+LS	0	00:11:52.857	Core 1	2026.09.11 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260911 equity baseline 960.98
+RK	0	00:11:52.857	Core 1	2026.09.11 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260911 range high=4338.10 low=4327.78 server [2026.09.11 08:00,2026.09.11 08:30)
+OP	0	00:11:52.857	Core 1	2026.09.11 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+HD	0	00:11:52.857	Core 1	2026.09.14 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260914 equity baseline 960.98
+GK	0	00:11:52.857	Core 1	2026.09.14 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260914 range high=4332.41 low=4326.07 server [2026.09.14 08:00,2026.09.14 08:30)
+CP	0	00:11:52.857	Core 1	2026.09.14 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+RI	0	00:11:52.857	Core 1	2026.09.14 08:50:00   ORB [XAUUSD / 26021001] ORB|0|20260914 confirmed close crossing SHORT
+LF	0	00:11:52.857	Core 1	2026.09.14 08:50:00   market sell 0.01 XAUUSD sl: 4332.41 tp: 4310.45 (4325.09 / 4325.47)
+RG	0	00:11:52.857	Core 1	2026.09.14 08:50:00   deal #56 sell 0.01 XAUUSD at 4325.09 done (based on order #56)
+GE	0	00:11:52.857	Core 1	2026.09.14 08:50:00   deal performed [#56 sell 0.01 XAUUSD at 4325.09]
+RL	0	00:11:52.857	Core 1	2026.09.14 08:50:00   order performed sell 0.01 at 4325.09 [#56 sell 0.01 XAUUSD at 4325.09]
+CQ	0	00:11:52.857	Core 1	2026.09.14 08:50:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260914 SELL entry=4325.09 SL=4332.41 TP=4310.45 lots=0.01000000
+LK	0	00:11:52.857	Core 1	2026.09.14 08:50:00   ORB [XAUUSD / 26021001] Recovered position 56 original risk=7.32
+ON	0	00:11:52.857	Core 1	2026.09.14 08:50:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4325.09 fill=4325.09 SL=4332.41 TP=4310.45 lots=0.01000000
+EJ	0	00:11:52.857	Core 1	2026.09.14 08:54:13   stop loss triggered #56 sell 0.01 XAUUSD 4325.09 sl: 4332.41 tp: 4310.45 [#57 buy 0.01 XAUUSD at 4332.41]
+FJ	0	00:11:52.857	Core 1	2026.09.14 08:54:13   deal #57 buy 0.01 XAUUSD at 4332.54 done (based on order #57)
+JK	0	00:11:52.857	Core 1	2026.09.14 08:54:13   deal performed [#57 buy 0.01 XAUUSD at 4332.54]
+OM	0	00:11:52.857	Core 1	2026.09.14 08:54:13   order performed buy 0.01 at 4332.54 [#57 buy 0.01 XAUUSD at 4332.41]
+QS	0	00:11:52.857	Core 1	2026.09.14 08:54:13   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4325.09 fill=4332.54 SL=4332.41 TP=4310.45 lots=0.01000000
+HI	0	00:11:52.857	Core 1	2026.09.15 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260915 equity baseline 953.53
+NE	0	00:11:52.857	Core 1	2026.09.15 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260915 range high=4308.33 low=4295.16 server [2026.09.15 08:00,2026.09.15 08:30)
+IK	0	00:11:52.857	Core 1	2026.09.15 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260915 confirmed close crossing SHORT
+CK	0	00:11:52.857	Core 1	2026.09.15 08:35:00   market sell 0.01 XAUUSD sl: 4308.33 tp: 4257.93 (4291.53 / 4291.91)
+II	0	00:11:52.857	Core 1	2026.09.15 08:35:00   deal #58 sell 0.01 XAUUSD at 4291.53 done (based on order #58)
+JG	0	00:11:52.857	Core 1	2026.09.15 08:35:00   deal performed [#58 sell 0.01 XAUUSD at 4291.53]
+LN	0	00:11:52.857	Core 1	2026.09.15 08:35:00   order performed sell 0.01 at 4291.53 [#58 sell 0.01 XAUUSD at 4291.53]
+LO	0	00:11:52.857	Core 1	2026.09.15 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260915 SELL entry=4291.53 SL=4308.33 TP=4257.93 lots=0.01000000
+IN	0	00:11:52.857	Core 1	2026.09.15 08:35:00   ORB [XAUUSD / 26021001] Recovered position 58 original risk=16.80
+FM	0	00:11:52.857	Core 1	2026.09.15 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4291.53 fill=4291.53 SL=4308.33 TP=4257.93 lots=0.01000000
+HK	0	00:11:52.857	Core 1	2026.09.15 11:01:27   position modified [#58 sell 0.01 XAUUSD 4291.53 sl: 4291.53 tp: 4257.93]
+HR	0	00:11:52.857	Core 1	2026.09.15 11:01:27   ORB [XAUUSD / 26021001] SL improved to 4291.53
+CS	0	00:11:52.857	Core 1	2026.09.15 15:50:09   stop loss triggered #58 sell 0.01 XAUUSD 4291.53 sl: 4291.53 tp: 4257.93 [#59 buy 0.01 XAUUSD at 4291.53]
+RR	0	00:11:52.857	Core 1	2026.09.15 15:50:09   deal #59 buy 0.01 XAUUSD at 4291.69 done (based on order #59)
+HL	0	00:11:52.857	Core 1	2026.09.15 15:50:09   deal performed [#59 buy 0.01 XAUUSD at 4291.69]
+HR	0	00:11:52.857	Core 1	2026.09.15 15:50:09   order performed buy 0.01 at 4291.69 [#59 buy 0.01 XAUUSD at 4291.53]
+IJ	0	00:11:52.857	Core 1	2026.09.15 15:50:09   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4291.53 fill=4291.69 SL=4308.33 TP=4257.93 lots=0.01000000
+RP	0	00:11:52.857	Core 1	2026.09.16 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260916 equity baseline 953.37
+RL	0	00:11:52.857	Core 1	2026.09.16 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260916 range high=4327.16 low=4320.97 server [2026.09.16 08:00,2026.09.16 08:30)
+QO	0	00:11:52.857	Core 1	2026.09.16 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+RP	0	00:11:52.857	Core 1	2026.09.16 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CR	0	00:11:52.857	Core 1	2026.09.16 09:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+KG	0	00:11:52.857	Core 1	2026.09.16 11:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+DH	0	00:11:52.857	Core 1	2026.09.16 11:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+EL	0	00:11:52.857	Core 1	2026.09.17 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260917 equity baseline 953.37
+QS	0	00:11:52.857	Core 1	2026.09.17 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260917 range high=4298.24 low=4284.55 server [2026.09.17 08:00,2026.09.17 08:30)
+HH	0	00:11:52.857	Core 1	2026.09.17 08:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+JL	0	00:11:52.857	Core 1	2026.09.18 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260918 equity baseline 953.37
+OP	0	00:11:52.857	Core 1	2026.09.18 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260918 range high=4369.43 low=4363.80 server [2026.09.18 08:00,2026.09.18 08:30)
+KH	0	00:11:52.857	Core 1	2026.09.18 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+KL	0	00:11:52.857	Core 1	2026.09.18 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260918 confirmed close crossing LONG
+NR	0	00:11:52.857	Core 1	2026.09.18 08:40:00   market buy 0.01 XAUUSD sl: 4363.80 tp: 4389.96 (4372.14 / 4372.52)
+OP	0	00:11:52.857	Core 1	2026.09.18 08:40:00   deal #60 buy 0.01 XAUUSD at 4372.52 done (based on order #60)
+GR	0	00:11:52.857	Core 1	2026.09.18 08:40:00   deal performed [#60 buy 0.01 XAUUSD at 4372.52]
+LD	0	00:11:52.857	Core 1	2026.09.18 08:40:00   order performed buy 0.01 at 4372.52 [#60 buy 0.01 XAUUSD at 4372.52]
+GE	0	00:11:52.857	Core 1	2026.09.18 08:40:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260918 BUY entry=4372.52 SL=4363.80 TP=4389.96 lots=0.01000000
+QD	0	00:11:52.857	Core 1	2026.09.18 08:40:00   ORB [XAUUSD / 26021001] Recovered position 60 original risk=8.72
+EI	0	00:11:52.857	Core 1	2026.09.18 08:40:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4372.52 fill=4372.52 SL=4363.80 TP=4389.96 lots=0.01000000
+HM	0	00:11:52.857	Core 1	2026.09.18 09:00:28   position modified [#60 buy 0.01 XAUUSD 4372.52 sl: 4372.52 tp: 4389.96]
+EM	0	00:11:52.857	Core 1	2026.09.18 09:00:28   ORB [XAUUSD / 26021001] SL improved to 4372.52
+ME	0	00:11:52.857	Core 1	2026.09.18 09:13:40   take profit triggered #60 buy 0.01 XAUUSD 4372.52 sl: 4372.52 tp: 4389.96 [#61 sell 0.01 XAUUSD at 4389.96]
+ED	0	00:11:52.857	Core 1	2026.09.18 09:13:40   deal #61 sell 0.01 XAUUSD at 4390.04 done (based on order #61)
+PJ	0	00:11:52.857	Core 1	2026.09.18 09:13:40   deal performed [#61 sell 0.01 XAUUSD at 4390.04]
+IK	0	00:11:52.857	Core 1	2026.09.18 09:13:40   order performed sell 0.01 at 4390.04 [#61 sell 0.01 XAUUSD at 4389.96]
+OH	0	00:11:52.857	Core 1	2026.09.18 09:13:40   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4372.52 fill=4390.04 SL=4363.80 TP=4389.96 lots=0.01000000
+CG	0	00:11:52.857	Core 1	2026.09.21 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260921 equity baseline 970.89
+LF	0	00:11:52.857	Core 1	2026.09.21 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260921 range high=4360.78 low=4352.44 server [2026.09.21 08:00,2026.09.21 08:30)
+JI	0	00:11:52.857	Core 1	2026.09.21 08:50:00   ORB [XAUUSD / 26021001] ORB|0|20260921 confirmed close crossing SHORT
+QE	0	00:11:52.857	Core 1	2026.09.21 08:50:00   market sell 0.01 XAUUSD sl: 4360.78 tp: 4329.13 (4350.23 / 4350.60)
+NG	0	00:11:52.857	Core 1	2026.09.21 08:50:00   deal #62 sell 0.01 XAUUSD at 4350.23 done (based on order #62)
+JE	0	00:11:52.857	Core 1	2026.09.21 08:50:00   deal performed [#62 sell 0.01 XAUUSD at 4350.23]
+IL	0	00:11:52.857	Core 1	2026.09.21 08:50:00   order performed sell 0.01 at 4350.23 [#62 sell 0.01 XAUUSD at 4350.23]
+IQ	0	00:11:52.857	Core 1	2026.09.21 08:50:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260921 SELL entry=4350.23 SL=4360.78 TP=4329.13 lots=0.01000000
+JH	0	00:11:52.857	Core 1	2026.09.21 08:50:00   ORB [XAUUSD / 26021001] Recovered position 62 original risk=10.55
+GO	0	00:11:52.857	Core 1	2026.09.21 08:50:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4350.23 fill=4350.23 SL=4360.78 TP=4329.13 lots=0.01000000
+IJ	0	00:11:52.857	Core 1	2026.09.21 14:38:02   stop loss triggered #62 sell 0.01 XAUUSD 4350.23 sl: 4360.78 tp: 4329.13 [#63 buy 0.01 XAUUSD at 4360.78]
+DI	0	00:11:52.857	Core 1	2026.09.21 14:38:02   deal #63 buy 0.01 XAUUSD at 4360.83 done (based on order #63)
+MK	0	00:11:52.857	Core 1	2026.09.21 14:38:02   deal performed [#63 buy 0.01 XAUUSD at 4360.83]
+OM	0	00:11:52.857	Core 1	2026.09.21 14:38:02   order performed buy 0.01 at 4360.83 [#63 buy 0.01 XAUUSD at 4360.78]
+IS	0	00:11:52.857	Core 1	2026.09.21 14:38:02   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4350.23 fill=4360.83 SL=4360.78 TP=4329.13 lots=0.01000000
+EI	0	00:11:52.857	Core 1	2026.09.22 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260922 equity baseline 960.29
+QE	0	00:11:52.857	Core 1	2026.09.22 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260922 range high=4347.03 low=4322.32 server [2026.09.22 08:00,2026.09.22 08:30)
+QJ	0	00:11:52.857	Core 1	2026.09.22 08:40:00   ORB [XAUUSD / 26021001] ORB|0|20260922 confirmed close crossing SHORT
+EK	0	00:11:52.857	Core 1	2026.09.22 08:40:00   market sell 0.01 XAUUSD sl: 4347.03 tp: 4272.30 (4322.12 / 4322.50)
+IJ	0	00:11:52.857	Core 1	2026.09.22 08:40:00   deal #64 sell 0.01 XAUUSD at 4322.12 done (based on order #64)
+OP	0	00:11:52.857	Core 1	2026.09.22 08:40:00   deal performed [#64 sell 0.01 XAUUSD at 4322.12]
+MQ	0	00:11:52.857	Core 1	2026.09.22 08:40:00   order performed sell 0.01 at 4322.12 [#64 sell 0.01 XAUUSD at 4322.12]
+RN	0	00:11:52.857	Core 1	2026.09.22 08:40:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260922 SELL entry=4322.12 SL=4347.03 TP=4272.30 lots=0.01000000
+GM	0	00:11:52.857	Core 1	2026.09.22 08:40:00   ORB [XAUUSD / 26021001] Recovered position 64 original risk=24.91
+LM	0	00:11:52.857	Core 1	2026.09.22 08:40:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4322.12 fill=4322.12 SL=4347.03 TP=4272.30 lots=0.01000000
+DK	0	00:11:52.857	Core 1	2026.09.22 11:31:01   position modified [#64 sell 0.01 XAUUSD 4322.12 sl: 4322.12 tp: 4272.30]
+CR	0	00:11:52.857	Core 1	2026.09.22 11:31:01   ORB [XAUUSD / 26021001] SL improved to 4322.12
+DS	0	00:11:52.857	Core 1	2026.09.22 11:48:36   stop loss triggered #64 sell 0.01 XAUUSD 4322.12 sl: 4322.12 tp: 4272.30 [#65 buy 0.01 XAUUSD at 4322.12]
+GR	0	00:11:52.857	Core 1	2026.09.22 11:48:36   deal #65 buy 0.01 XAUUSD at 4322.24 done (based on order #65)
+LL	0	00:11:52.857	Core 1	2026.09.22 11:48:36   deal performed [#65 buy 0.01 XAUUSD at 4322.24]
+HR	0	00:11:52.857	Core 1	2026.09.22 11:48:36   order performed buy 0.01 at 4322.24 [#65 buy 0.01 XAUUSD at 4322.12]
+FK	0	00:11:52.857	Core 1	2026.09.22 11:48:36   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4322.12 fill=4322.24 SL=4347.03 TP=4272.30 lots=0.01000000
+IQ	0	00:11:52.857	Core 1	2026.09.23 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260923 equity baseline 960.17
+CL	0	00:11:52.857	Core 1	2026.09.23 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260923 range high=4346.36 low=4339.93 server [2026.09.23 08:00,2026.09.23 08:30)
+GS	0	00:11:52.857	Core 1	2026.09.23 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260923 confirmed close crossing SHORT
+FS	0	00:11:52.857	Core 1	2026.09.23 08:35:00   market sell 0.01 XAUUSD sl: 4346.36 tp: 4319.18 (4337.30 / 4337.68)
+LQ	0	00:11:52.857	Core 1	2026.09.23 08:35:00   deal #66 sell 0.01 XAUUSD at 4337.30 done (based on order #66)
+DO	0	00:11:52.857	Core 1	2026.09.23 08:35:00   deal performed [#66 sell 0.01 XAUUSD at 4337.30]
+FF	0	00:11:52.857	Core 1	2026.09.23 08:35:00   order performed sell 0.01 at 4337.30 [#66 sell 0.01 XAUUSD at 4337.30]
+CG	0	00:11:52.857	Core 1	2026.09.23 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260923 SELL entry=4337.30 SL=4346.36 TP=4319.18 lots=0.01000000
+OE	0	00:11:52.857	Core 1	2026.09.23 08:35:00   ORB [XAUUSD / 26021001] Recovered position 66 original risk=9.06
+DE	0	00:11:52.857	Core 1	2026.09.23 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4337.30 fill=4337.30 SL=4346.36 TP=4319.18 lots=0.01000000
+PS	0	00:11:52.857	Core 1	2026.09.23 08:50:10   position modified [#66 sell 0.01 XAUUSD 4337.30 sl: 4337.30 tp: 4319.18]
+CJ	0	00:11:52.857	Core 1	2026.09.23 08:50:10   ORB [XAUUSD / 26021001] SL improved to 4337.30
+NK	0	00:11:52.857	Core 1	2026.09.23 09:48:30   stop loss triggered #66 sell 0.01 XAUUSD 4337.30 sl: 4337.30 tp: 4319.18 [#67 buy 0.01 XAUUSD at 4337.30]
+GJ	0	00:11:52.857	Core 1	2026.09.23 09:48:30   deal #67 buy 0.01 XAUUSD at 4337.31 done (based on order #67)
+FD	0	00:11:52.857	Core 1	2026.09.23 09:48:30   deal performed [#67 buy 0.01 XAUUSD at 4337.31]
+NJ	0	00:11:52.857	Core 1	2026.09.23 09:48:30   order performed buy 0.01 at 4337.31 [#67 buy 0.01 XAUUSD at 4337.30]
+ER	0	00:11:52.857	Core 1	2026.09.23 09:48:30   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4337.30 fill=4337.31 SL=4346.36 TP=4319.18 lots=0.01000000
+PH	0	00:11:52.857	Core 1	2026.09.24 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260924 equity baseline 960.16
+HD	0	00:11:52.857	Core 1	2026.09.24 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260924 range high=4295.89 low=4287.17 server [2026.09.24 08:00,2026.09.24 08:30)
+QK	0	00:11:52.857	Core 1	2026.09.24 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260924 confirmed close crossing SHORT
+GD	0	00:11:52.857	Core 1	2026.09.24 08:35:00   market sell 0.01 XAUUSD sl: 4295.89 tp: 4266.97 (4286.25 / 4286.63)
+NI	0	00:11:52.857	Core 1	2026.09.24 08:35:00   deal #68 sell 0.01 XAUUSD at 4286.25 done (based on order #68)
+LG	0	00:11:52.857	Core 1	2026.09.24 08:35:00   deal performed [#68 sell 0.01 XAUUSD at 4286.25]
+CN	0	00:11:52.857	Core 1	2026.09.24 08:35:00   order performed sell 0.01 at 4286.25 [#68 sell 0.01 XAUUSD at 4286.25]
+GO	0	00:11:52.857	Core 1	2026.09.24 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260924 SELL entry=4286.25 SL=4295.89 TP=4266.97 lots=0.01000000
+NM	0	00:11:52.857	Core 1	2026.09.24 08:35:00   ORB [XAUUSD / 26021001] Recovered position 68 original risk=9.64
+HM	0	00:11:52.857	Core 1	2026.09.24 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4286.25 fill=4286.25 SL=4295.89 TP=4266.97 lots=0.01000000
+KK	0	00:11:52.857	Core 1	2026.09.24 09:37:18   position modified [#68 sell 0.01 XAUUSD 4286.25 sl: 4286.25 tp: 4266.97]
+IR	0	00:11:52.857	Core 1	2026.09.24 09:37:18   ORB [XAUUSD / 26021001] SL improved to 4286.25
+JS	0	00:11:52.857	Core 1	2026.09.24 10:16:22   stop loss triggered #68 sell 0.01 XAUUSD 4286.25 sl: 4286.25 tp: 4266.97 [#69 buy 0.01 XAUUSD at 4286.25]
+GS	0	00:11:52.857	Core 1	2026.09.24 10:16:22   deal #69 buy 0.01 XAUUSD at 4286.26 done (based on order #69)
+PL	0	00:11:52.857	Core 1	2026.09.24 10:16:22   deal performed [#69 buy 0.01 XAUUSD at 4286.26]
+MR	0	00:11:52.857	Core 1	2026.09.24 10:16:22   order performed buy 0.01 at 4286.26 [#69 buy 0.01 XAUUSD at 4286.25]
+GJ	0	00:11:52.857	Core 1	2026.09.24 10:16:22   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4286.25 fill=4286.26 SL=4295.89 TP=4266.97 lots=0.01000000
+LP	0	00:11:52.857	Core 1	2026.09.25 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260925 equity baseline 960.15
+HL	0	00:11:52.857	Core 1	2026.09.25 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260925 range high=4264.29 low=4255.70 server [2026.09.25 08:00,2026.09.25 08:30)
+KO	0	00:11:52.857	Core 1	2026.09.25 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+OP	0	00:11:52.857	Core 1	2026.09.28 01:05:00   ORB [XAUUSD / 26021001] Broker day 20260928 equity baseline 960.15
+ML	0	00:11:52.857	Core 1	2026.09.28 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260928 range high=4197.25 low=4184.88 server [2026.09.28 08:00,2026.09.28 08:30)
+OS	0	00:11:52.857	Core 1	2026.09.28 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260928 confirmed close crossing SHORT
+PL	0	00:11:52.857	Core 1	2026.09.28 08:35:00   market sell 0.01 XAUUSD sl: 4197.25 tp: 4155.76 (4183.42 / 4183.80)
+EQ	0	00:11:52.857	Core 1	2026.09.28 08:35:00   deal #70 sell 0.01 XAUUSD at 4183.42 done (based on order #70)
+PO	0	00:11:52.857	Core 1	2026.09.28 08:35:00   deal performed [#70 sell 0.01 XAUUSD at 4183.42]
+JF	0	00:11:52.857	Core 1	2026.09.28 08:35:00   order performed sell 0.01 at 4183.42 [#70 sell 0.01 XAUUSD at 4183.42]
+QG	0	00:11:52.857	Core 1	2026.09.28 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260928 SELL entry=4183.42 SL=4197.25 TP=4155.76 lots=0.01000000
+QF	0	00:11:52.857	Core 1	2026.09.28 08:35:00   ORB [XAUUSD / 26021001] Recovered position 70 original risk=13.83
+QD	0	00:11:52.857	Core 1	2026.09.28 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4183.42 fill=4183.42 SL=4197.25 TP=4155.76 lots=0.01000000
+PR	0	00:11:52.857	Core 1	2026.09.28 09:28:34   position modified [#70 sell 0.01 XAUUSD 4183.42 sl: 4183.42 tp: 4155.76]
+DM	0	00:11:52.857	Core 1	2026.09.28 09:28:34   ORB [XAUUSD / 26021001] SL improved to 4183.42
+OE	0	00:11:52.857	Core 1	2026.09.28 10:37:18   take profit triggered #70 sell 0.01 XAUUSD 4183.42 sl: 4183.42 tp: 4155.76 [#71 buy 0.01 XAUUSD at 4155.76]
+JK	0	00:11:52.857	Core 1	2026.09.28 10:37:18   deal #71 buy 0.01 XAUUSD at 4155.73 done (based on order #71)
+JE	0	00:11:52.857	Core 1	2026.09.28 10:37:18   deal performed [#71 buy 0.01 XAUUSD at 4155.73]
+NK	0	00:11:52.857	Core 1	2026.09.28 10:37:18   order performed buy 0.01 at 4155.73 [#71 buy 0.01 XAUUSD at 4155.76]
+NR	0	00:11:52.857	Core 1	2026.09.28 10:37:18   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4183.42 fill=4155.73 SL=4197.25 TP=4155.76 lots=0.01000000
+CH	0	00:11:52.857	Core 1	2026.09.29 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260929 equity baseline 987.84
+DG	0	00:11:52.857	Core 1	2026.09.29 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260929 range high=4132.67 low=4125.50 server [2026.09.29 08:00,2026.09.29 08:30)
+CH	0	00:11:52.857	Core 1	2026.09.29 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20260929 confirmed close crossing SHORT
+IE	0	00:11:52.857	Core 1	2026.09.29 08:35:00   market sell 0.01 XAUUSD sl: 4132.67 tp: 4106.45 (4123.93 / 4124.31)
+DH	0	00:11:52.857	Core 1	2026.09.29 08:35:00   deal #72 sell 0.01 XAUUSD at 4123.93 done (based on order #72)
+OF	0	00:11:52.857	Core 1	2026.09.29 08:35:00   deal performed [#72 sell 0.01 XAUUSD at 4123.93]
+CO	0	00:11:52.857	Core 1	2026.09.29 08:35:00   order performed sell 0.01 at 4123.93 [#72 sell 0.01 XAUUSD at 4123.93]
+FP	0	00:11:52.857	Core 1	2026.09.29 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20260929 SELL entry=4123.93 SL=4132.67 TP=4106.45 lots=0.01000000
+NL	0	00:11:52.857	Core 1	2026.09.29 08:35:00   ORB [XAUUSD / 26021001] Recovered position 72 original risk=8.74
+QL	0	00:11:52.857	Core 1	2026.09.29 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4123.93 fill=4123.93 SL=4132.67 TP=4106.45 lots=0.01000000
+HI	0	00:11:52.857	Core 1	2026.09.29 08:39:17   stop loss triggered #72 sell 0.01 XAUUSD 4123.93 sl: 4132.67 tp: 4106.45 [#73 buy 0.01 XAUUSD at 4132.67]
+EH	0	00:11:52.857	Core 1	2026.09.29 08:39:17   deal #73 buy 0.01 XAUUSD at 4132.69 done (based on order #73)
+KJ	0	00:11:52.857	Core 1	2026.09.29 08:39:17   deal performed [#73 buy 0.01 XAUUSD at 4132.69]
+HL	0	00:11:52.857	Core 1	2026.09.29 08:39:17   order performed buy 0.01 at 4132.69 [#73 buy 0.01 XAUUSD at 4132.67]
+NP	0	00:11:52.857	Core 1	2026.09.29 08:39:17   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4123.93 fill=4132.69 SL=4132.67 TP=4106.45 lots=0.01000000
+RJ	0	00:11:52.857	Core 1	2026.09.30 01:05:01   ORB [XAUUSD / 26021001] Broker day 20260930 equity baseline 979.08
+DR	0	00:11:52.857	Core 1	2026.09.30 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20260930 range high=4182.24 low=4165.47 server [2026.09.30 08:00,2026.09.30 08:30)
+PI	0	00:11:52.857	Core 1	2026.09.30 09:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+GK	0	00:11:52.857	Core 1	2026.09.30 09:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+DL	0	00:11:52.857	Core 1	2026.09.30 09:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+FP	0	00:11:52.857	Core 1	2026.10.01 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261001 equity baseline 979.08
+OL	0	00:11:52.857	Core 1	2026.10.01 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261001 range high=4187.17 low=4179.13 server [2026.10.01 08:00,2026.10.01 08:30)
+KL	0	00:11:52.857	Core 1	2026.10.01 08:35:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+RQ	0	00:11:52.857	Core 1	2026.10.01 08:50:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+JR	0	00:11:52.857	Core 1	2026.10.01 09:00:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+DK	0	00:11:52.857	Core 1	2026.10.01 10:15:00   ORB [XAUUSD / 26021001] ORB|0|20261001 confirmed close crossing SHORT
+RD	0	00:11:52.857	Core 1	2026.10.01 10:15:00   market sell 0.01 XAUUSD sl: 4187.17 tp: 4142.92 (4172.42 / 4172.77)
+MH	0	00:11:52.857	Core 1	2026.10.01 10:15:00   deal #74 sell 0.01 XAUUSD at 4172.42 done (based on order #74)
+PG	0	00:11:52.857	Core 1	2026.10.01 10:15:00   deal performed [#74 sell 0.01 XAUUSD at 4172.42]
+HO	0	00:11:52.857	Core 1	2026.10.01 10:15:00   order performed sell 0.01 at 4172.42 [#74 sell 0.01 XAUUSD at 4172.42]
+HO	0	00:11:52.857	Core 1	2026.10.01 10:15:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261001 SELL entry=4172.42 SL=4187.17 TP=4142.92 lots=0.01000000
+EO	0	00:11:52.857	Core 1	2026.10.01 10:15:00   ORB [XAUUSD / 26021001] Recovered position 74 original risk=14.75
+OL	0	00:11:52.857	Core 1	2026.10.01 10:15:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4172.42 fill=4172.42 SL=4187.17 TP=4142.92 lots=0.01000000
+HJ	0	00:11:52.857	Core 1	2026.10.01 10:25:56   position modified [#74 sell 0.01 XAUUSD 4172.42 sl: 4172.42 tp: 4142.92]
+NE	0	00:11:52.857	Core 1	2026.10.01 10:25:56   ORB [XAUUSD / 26021001] SL improved to 4172.42
+LL	0	00:11:52.857	Core 1	2026.10.01 13:36:43   stop loss triggered #74 sell 0.01 XAUUSD 4172.42 sl: 4172.42 tp: 4142.92 [#75 buy 0.01 XAUUSD at 4172.42]
+MS	0	00:11:52.857	Core 1	2026.10.01 13:36:43   deal #75 buy 0.01 XAUUSD at 4172.49 done (based on order #75)
+IM	0	00:11:52.857	Core 1	2026.10.01 13:36:43   deal performed [#75 buy 0.01 XAUUSD at 4172.49]
+KS	0	00:11:52.857	Core 1	2026.10.01 13:36:43   order performed buy 0.01 at 4172.49 [#75 buy 0.01 XAUUSD at 4172.42]
+KJ	0	00:11:52.857	Core 1	2026.10.01 13:36:43   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4172.42 fill=4172.49 SL=4187.17 TP=4142.92 lots=0.01000000
+RP	0	00:11:52.857	Core 1	2026.10.02 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261002 equity baseline 979.01
+OO	0	00:11:52.857	Core 1	2026.10.02 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261002 range high=4192.11 low=4183.90 server [2026.10.02 08:00,2026.10.02 08:30)
+PL	0	00:11:52.857	Core 1	2026.10.02 09:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+PM	0	00:11:52.857	Core 1	2026.10.02 09:40:00   ORB [XAUUSD / 26021001] ORB|0|20261002 confirmed close crossing SHORT
+LR	0	00:11:52.857	Core 1	2026.10.02 09:40:00   market sell 0.01 XAUUSD sl: 4192.11 tp: 4167.15 (4183.79 / 4184.15)
+NS	0	00:11:52.857	Core 1	2026.10.02 09:40:00   deal #76 sell 0.01 XAUUSD at 4183.79 done (based on order #76)
+II	0	00:11:52.857	Core 1	2026.10.02 09:40:00   deal performed [#76 sell 0.01 XAUUSD at 4183.79]
+CH	0	00:11:52.857	Core 1	2026.10.02 09:40:00   order performed sell 0.01 at 4183.79 [#76 sell 0.01 XAUUSD at 4183.79]
+HE	0	00:11:52.857	Core 1	2026.10.02 09:40:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261002 SELL entry=4183.79 SL=4192.11 TP=4167.15 lots=0.01000000
+LG	0	00:11:52.857	Core 1	2026.10.02 09:40:00   ORB [XAUUSD / 26021001] Recovered position 76 original risk=8.32
+JK	0	00:11:52.857	Core 1	2026.10.02 09:40:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4183.79 fill=4183.79 SL=4192.11 TP=4167.15 lots=0.01000000
+GF	0	00:11:52.857	Core 1	2026.10.02 10:58:13   stop loss triggered #76 sell 0.01 XAUUSD 4183.79 sl: 4192.11 tp: 4167.15 [#77 buy 0.01 XAUUSD at 4192.11]
+EN	0	00:11:52.857	Core 1	2026.10.02 10:58:13   deal #77 buy 0.01 XAUUSD at 4192.11 done (based on order #77)
+GG	0	00:11:52.857	Core 1	2026.10.02 10:58:13   deal performed [#77 buy 0.01 XAUUSD at 4192.11]
+EI	0	00:11:52.857	Core 1	2026.10.02 10:58:13   order performed buy 0.01 at 4192.11 [#77 buy 0.01 XAUUSD at 4192.11]
+CG	0	00:11:52.857	Core 1	2026.10.02 10:58:13   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4183.79 fill=4192.11 SL=4192.11 TP=4167.15 lots=0.01000000
+EE	0	00:11:52.857	Core 1	2026.10.05 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261005 equity baseline 970.69
+KI	0	00:11:52.857	Core 1	2026.10.05 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261005 range high=4139.84 low=4130.35 server [2026.10.05 08:00,2026.10.05 08:30)
+HR	0	00:11:52.857	Core 1	2026.10.05 08:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+OD	0	00:11:52.857	Core 1	2026.10.05 09:05:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+FH	0	00:11:52.857	Core 1	2026.10.06 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261006 equity baseline 970.69
+HD	0	00:11:52.857	Core 1	2026.10.06 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261006 range high=4125.45 low=4119.88 server [2026.10.06 08:00,2026.10.06 08:30)
+QK	0	00:11:52.857	Core 1	2026.10.06 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20261006 confirmed close crossing SHORT
+RD	0	00:11:52.857	Core 1	2026.10.06 08:55:00   market sell 0.01 XAUUSD sl: 4125.45 tp: 4108.14 (4119.68 / 4120.05)
+JH	0	00:11:52.857	Core 1	2026.10.06 08:55:00   deal #78 sell 0.01 XAUUSD at 4119.68 done (based on order #78)
+CF	0	00:11:52.857	Core 1	2026.10.06 08:55:00   deal performed [#78 sell 0.01 XAUUSD at 4119.68]
+DO	0	00:11:52.857	Core 1	2026.10.06 08:55:00   order performed sell 0.01 at 4119.68 [#78 sell 0.01 XAUUSD at 4119.68]
+OP	0	00:11:52.857	Core 1	2026.10.06 08:55:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261006 SELL entry=4119.68 SL=4125.45 TP=4108.14 lots=0.01000000
+GL	0	00:11:52.857	Core 1	2026.10.06 08:55:00   ORB [XAUUSD / 26021001] Recovered position 78 original risk=5.77
+LL	0	00:11:52.857	Core 1	2026.10.06 08:55:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4119.68 fill=4119.68 SL=4125.45 TP=4108.14 lots=0.01000000
+FJ	0	00:11:52.857	Core 1	2026.10.06 09:02:56   position modified [#78 sell 0.01 XAUUSD 4119.68 sl: 4119.68 tp: 4108.14]
+GE	0	00:11:52.857	Core 1	2026.10.06 09:02:56   ORB [XAUUSD / 26021001] SL improved to 4119.68
+RL	0	00:11:52.857	Core 1	2026.10.06 09:09:40   stop loss triggered #78 sell 0.01 XAUUSD 4119.68 sl: 4119.68 tp: 4108.14 [#79 buy 0.01 XAUUSD at 4119.68]
+QS	0	00:11:52.857	Core 1	2026.10.06 09:09:40   deal #79 buy 0.01 XAUUSD at 4119.70 done (based on order #79)
+QM	0	00:11:52.857	Core 1	2026.10.06 09:09:40   deal performed [#79 buy 0.01 XAUUSD at 4119.70]
+HS	0	00:11:52.857	Core 1	2026.10.06 09:09:40   order performed buy 0.01 at 4119.70 [#79 buy 0.01 XAUUSD at 4119.68]
+IJ	0	00:11:52.857	Core 1	2026.10.06 09:09:40   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4119.68 fill=4119.70 SL=4125.45 TP=4108.14 lots=0.01000000
+IP	0	00:11:52.857	Core 1	2026.10.07 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261007 equity baseline 970.67
+FO	0	00:11:52.857	Core 1	2026.10.07 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261007 range high=4136.46 low=4131.03 server [2026.10.07 08:00,2026.10.07 08:30)
+HP	0	00:11:52.857	Core 1	2026.10.07 09:00:00   ORB [XAUUSD / 26021001] ORB|0|20261007 confirmed close crossing SHORT
+PM	0	00:11:52.857	Core 1	2026.10.07 09:00:00   market sell 0.01 XAUUSD sl: 4136.46 tp: 4111.74 (4128.22 / 4128.60)
+DP	0	00:11:52.857	Core 1	2026.10.07 09:00:00   deal #80 sell 0.01 XAUUSD at 4128.22 done (based on order #80)
+PN	0	00:11:52.857	Core 1	2026.10.07 09:00:00   deal performed [#80 sell 0.01 XAUUSD at 4128.22]
+OG	0	00:11:52.857	Core 1	2026.10.07 09:00:00   order performed sell 0.01 at 4128.22 [#80 sell 0.01 XAUUSD at 4128.22]
+KH	0	00:11:52.857	Core 1	2026.10.07 09:00:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261007 SELL entry=4128.22 SL=4136.46 TP=4111.74 lots=0.01000000
+ED	0	00:11:52.857	Core 1	2026.10.07 09:00:00   ORB [XAUUSD / 26021001] Recovered position 80 original risk=8.24
+KD	0	00:11:52.857	Core 1	2026.10.07 09:00:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4128.22 fill=4128.22 SL=4136.46 TP=4111.74 lots=0.01000000
+LQ	0	00:11:52.857	Core 1	2026.10.07 10:32:38   stop loss triggered #80 sell 0.01 XAUUSD 4128.22 sl: 4136.46 tp: 4111.74 [#81 buy 0.01 XAUUSD at 4136.46]
+PP	0	00:11:52.857	Core 1	2026.10.07 10:32:38   deal #81 buy 0.01 XAUUSD at 4136.58 done (based on order #81)
+MR	0	00:11:52.857	Core 1	2026.10.07 10:32:38   deal performed [#81 buy 0.01 XAUUSD at 4136.58]
+CD	0	00:11:52.857	Core 1	2026.10.07 10:32:38   order performed buy 0.01 at 4136.58 [#81 buy 0.01 XAUUSD at 4136.46]
+EH	0	00:11:52.857	Core 1	2026.10.07 10:32:38   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4128.22 fill=4136.58 SL=4136.46 TP=4111.74 lots=0.01000000
+KR	0	00:11:52.857	Core 1	2026.10.08 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261008 equity baseline 962.31
+OJ	0	00:11:52.857	Core 1	2026.10.08 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261008 range high=4135.59 low=4127.95 server [2026.10.08 08:00,2026.10.08 08:30)
+NM	0	00:11:52.857	Core 1	2026.10.08 08:45:00   ORB [XAUUSD / 26021001] ORB|0|20261008 confirmed close crossing SHORT
+NR	0	00:11:52.857	Core 1	2026.10.08 08:45:00   market sell 0.01 XAUUSD sl: 4135.59 tp: 4107.57 (4126.25 / 4126.63)
+DS	0	00:11:52.857	Core 1	2026.10.08 08:45:00   deal #82 sell 0.01 XAUUSD at 4126.25 done (based on order #82)
+FI	0	00:11:52.857	Core 1	2026.10.08 08:45:00   deal performed [#82 sell 0.01 XAUUSD at 4126.25]
+JH	0	00:11:52.857	Core 1	2026.10.08 08:45:00   order performed sell 0.01 at 4126.25 [#82 sell 0.01 XAUUSD at 4126.25]
+CE	0	00:11:52.857	Core 1	2026.10.08 08:45:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261008 SELL entry=4126.25 SL=4135.59 TP=4107.57 lots=0.01000000
+LG	0	00:11:52.857	Core 1	2026.10.08 08:45:00   ORB [XAUUSD / 26021001] Recovered position 82 original risk=9.34
+IJ	0	00:11:52.857	Core 1	2026.10.08 08:45:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4126.25 fill=4126.25 SL=4135.59 TP=4107.57 lots=0.01000000
+LE	0	00:11:52.857	Core 1	2026.10.08 08:56:17   position modified [#82 sell 0.01 XAUUSD 4126.25 sl: 4126.25 tp: 4107.57]
+QK	0	00:11:52.857	Core 1	2026.10.08 08:56:17   ORB [XAUUSD / 26021001] SL improved to 4126.25
+CI	0	00:11:52.857	Core 1	2026.10.08 09:51:09   stop loss triggered #82 sell 0.01 XAUUSD 4126.25 sl: 4126.25 tp: 4107.57 [#83 buy 0.01 XAUUSD at 4126.25]
+KI	0	00:11:52.857	Core 1	2026.10.08 09:51:09   deal #83 buy 0.01 XAUUSD at 4126.25 done (based on order #83)
+HJ	0	00:11:52.857	Core 1	2026.10.08 09:51:09   deal performed [#83 buy 0.01 XAUUSD at 4126.25]
+NL	0	00:11:52.857	Core 1	2026.10.08 09:51:09   order performed buy 0.01 at 4126.25 [#83 buy 0.01 XAUUSD at 4126.25]
+DP	0	00:11:52.857	Core 1	2026.10.08 09:51:09   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4126.25 fill=4126.25 SL=4135.59 TP=4107.57 lots=0.01000000
+FJ	0	00:11:52.857	Core 1	2026.10.09 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261009 equity baseline 962.31
+NR	0	00:11:52.857	Core 1	2026.10.09 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261009 range high=4192.61 low=4182.04 server [2026.10.09 08:00,2026.10.09 08:30)
+QG	0	00:11:52.857	Core 1	2026.10.09 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20261009 confirmed close crossing LONG
+RE	0	00:11:52.857	Core 1	2026.10.09 08:35:00   market buy 0.01 XAUUSD sl: 4182.04 tp: 4238.47 (4200.47 / 4200.85)
+OE	0	00:11:52.857	Core 1	2026.10.09 08:35:00   deal #84 buy 0.01 XAUUSD at 4200.85 done (based on order #84)
+IN	0	00:11:52.857	Core 1	2026.10.09 08:35:00   deal performed [#84 buy 0.01 XAUUSD at 4200.85]
+HP	0	00:11:52.857	Core 1	2026.10.09 08:35:00   order performed buy 0.01 at 4200.85 [#84 buy 0.01 XAUUSD at 4200.85]
+EP	0	00:11:52.857	Core 1	2026.10.09 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261009 BUY entry=4200.85 SL=4182.04 TP=4238.47 lots=0.01000000
+RL	0	00:11:52.857	Core 1	2026.10.09 08:35:00   ORB [XAUUSD / 26021001] Recovered position 84 original risk=18.81
+KN	0	00:11:52.857	Core 1	2026.10.09 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4200.85 fill=4200.85 SL=4182.04 TP=4238.47 lots=0.01000000
+CN	0	00:11:52.857	Core 1	2026.10.09 13:33:59   stop loss triggered #84 buy 0.01 XAUUSD 4200.85 sl: 4182.04 tp: 4238.47 [#85 sell 0.01 XAUUSD at 4182.04]
+GJ	0	00:11:52.857	Core 1	2026.10.09 13:33:59   deal #85 sell 0.01 XAUUSD at 4181.94 done (based on order #85)
+DP	0	00:11:52.857	Core 1	2026.10.09 13:33:59   deal performed [#85 sell 0.01 XAUUSD at 4181.94]
+KQ	0	00:11:52.857	Core 1	2026.10.09 13:33:59   order performed sell 0.01 at 4181.94 [#85 sell 0.01 XAUUSD at 4182.04]
+ER	0	00:11:52.857	Core 1	2026.10.09 13:33:59   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4200.85 fill=4181.94 SL=4182.04 TP=4238.47 lots=0.01000000
+LM	0	00:11:52.857	Core 1	2026.10.12 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261012 equity baseline 943.40
+PQ	0	00:11:52.857	Core 1	2026.10.12 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261012 range high=4195.72 low=4183.15 server [2026.10.12 08:00,2026.10.12 08:30)
+DJ	0	00:11:52.857	Core 1	2026.10.12 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+IL	0	00:11:52.857	Core 1	2026.10.12 10:45:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+FQ	0	00:11:52.857	Core 1	2026.10.12 10:55:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+GS	0	00:11:52.857	Core 1	2026.10.13 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261013 equity baseline 943.40
+NJ	0	00:11:52.857	Core 1	2026.10.13 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261013 range high=4200.60 low=4194.15 server [2026.10.13 08:00,2026.10.13 08:30)
+NQ	0	00:11:52.857	Core 1	2026.10.13 08:40:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+LS	0	00:11:52.857	Core 1	2026.10.14 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261014 equity baseline 943.40
+IK	0	00:11:52.857	Core 1	2026.10.14 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261014 range high=4165.95 low=4156.89 server [2026.10.14 08:00,2026.10.14 08:30)
+NL	0	00:11:52.857	Core 1	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] ORB|0|20261014 confirmed close crossing SHORT
+HQ	0	00:11:52.857	Core 1	2026.10.14 08:50:00   market sell 0.01 XAUUSD sl: 4165.95 tp: 4136.58 (4156.16 / 4156.53)
+FS	0	00:11:52.857	Core 1	2026.10.14 08:50:00   deal #86 sell 0.01 XAUUSD at 4156.16 done (based on order #86)
+HI	0	00:11:52.857	Core 1	2026.10.14 08:50:00   deal performed [#86 sell 0.01 XAUUSD at 4156.16]
+IH	0	00:11:52.857	Core 1	2026.10.14 08:50:00   order performed sell 0.01 at 4156.16 [#86 sell 0.01 XAUUSD at 4156.16]
+JE	0	00:11:52.857	Core 1	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261014 SELL entry=4156.16 SL=4165.95 TP=4136.58 lots=0.01000000
+DG	0	00:11:52.857	Core 1	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] Recovered position 86 original risk=9.79
+FK	0	00:11:52.857	Core 1	2026.10.14 08:50:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4156.16 fill=4156.16 SL=4165.95 TP=4136.58 lots=0.01000000
+RE	0	00:11:52.857	Core 1	2026.10.14 09:01:29   position modified [#86 sell 0.01 XAUUSD 4156.16 sl: 4156.16 tp: 4136.58]
+QH	0	00:11:52.857	Core 1	2026.10.14 09:01:29   ORB [XAUUSD / 26021001] SL improved to 4156.16
+PI	0	00:11:52.857	Core 1	2026.10.14 09:08:21   stop loss triggered #86 sell 0.01 XAUUSD 4156.16 sl: 4156.16 tp: 4136.58 [#87 buy 0.01 XAUUSD at 4156.16]
+QH	0	00:11:52.857	Core 1	2026.10.14 09:08:21   deal #87 buy 0.01 XAUUSD at 4156.18 done (based on order #87)
+RJ	0	00:11:52.857	Core 1	2026.10.14 09:08:21   deal performed [#87 buy 0.01 XAUUSD at 4156.18]
+IL	0	00:11:52.857	Core 1	2026.10.14 09:08:21   order performed buy 0.01 at 4156.18 [#87 buy 0.01 XAUUSD at 4156.16]
+KQ	0	00:11:52.857	Core 1	2026.10.14 09:08:21   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4156.16 fill=4156.18 SL=4165.95 TP=4136.58 lots=0.01000000
+OK	0	00:11:52.857	Core 1	2026.10.15 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261015 equity baseline 943.38
+MR	0	00:11:52.857	Core 1	2026.10.15 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261015 range high=4147.37 low=4140.48 server [2026.10.15 08:00,2026.10.15 08:30)
+GE	0	00:11:52.857	Core 1	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] ORB|0|20261015 confirmed close crossing SHORT
+RJ	0	00:11:52.857	Core 1	2026.10.15 08:55:00   market sell 0.01 XAUUSD sl: 4147.37 tp: 4121.36 (4138.70 / 4139.05)
+HK	0	00:11:52.857	Core 1	2026.10.15 08:55:00   deal #88 sell 0.01 XAUUSD at 4138.70 done (based on order #88)
+DQ	0	00:11:52.857	Core 1	2026.10.15 08:55:00   deal performed [#88 sell 0.01 XAUUSD at 4138.70]
+IP	0	00:11:52.857	Core 1	2026.10.15 08:55:00   order performed sell 0.01 at 4138.70 [#88 sell 0.01 XAUUSD at 4138.70]
+MM	0	00:11:52.857	Core 1	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261015 SELL entry=4138.70 SL=4147.37 TP=4121.36 lots=0.01000000
+RO	0	00:11:52.857	Core 1	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] Recovered position 88 original risk=8.67
+RS	0	00:11:52.857	Core 1	2026.10.15 08:55:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4138.70 fill=4138.70 SL=4147.37 TP=4121.36 lots=0.01000000
+ON	0	00:11:52.857	Core 1	2026.10.15 11:04:28   stop loss triggered #88 sell 0.01 XAUUSD 4138.70 sl: 4147.37 tp: 4121.36 [#89 buy 0.01 XAUUSD at 4147.37]
+EE	0	00:11:52.857	Core 1	2026.10.15 11:04:28   deal #89 buy 0.01 XAUUSD at 4147.46 done (based on order #89)
+PO	0	00:11:52.857	Core 1	2026.10.15 11:04:28   deal performed [#89 buy 0.01 XAUUSD at 4147.46]
+JQ	0	00:11:52.857	Core 1	2026.10.15 11:04:28   order performed buy 0.01 at 4147.46 [#89 buy 0.01 XAUUSD at 4147.37]
+QO	0	00:11:52.857	Core 1	2026.10.15 11:04:28   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4138.70 fill=4147.46 SL=4147.37 TP=4121.36 lots=0.01000000
+PM	0	00:11:52.857	Core 1	2026.10.16 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261016 equity baseline 934.62
+EQ	0	00:11:52.857	Core 1	2026.10.16 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 range high=4175.78 low=4169.69 server [2026.10.16 08:00,2026.10.16 08:30)
+JJ	0	00:11:52.857	Core 1	2026.10.16 09:15:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+GN	0	00:11:52.857	Core 1	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] ORB|0|20261016 confirmed close crossing LONG
+NS	0	00:11:52.857	Core 1	2026.10.16 09:30:00   market buy 0.01 XAUUSD sl: 4169.69 tp: 4189.97 (4176.09 / 4176.45)
+IN	0	00:11:52.857	Core 1	2026.10.16 09:30:00   deal #90 buy 0.01 XAUUSD at 4176.45 done (based on order #90)
+DP	0	00:11:52.857	Core 1	2026.10.16 09:30:00   deal performed [#90 buy 0.01 XAUUSD at 4176.45]
+OF	0	00:11:52.857	Core 1	2026.10.16 09:30:00   order performed buy 0.01 at 4176.45 [#90 buy 0.01 XAUUSD at 4176.45]
+CJ	0	00:11:52.857	Core 1	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261016 BUY entry=4176.45 SL=4169.69 TP=4189.97 lots=0.01000000
+HE	0	00:11:52.857	Core 1	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] Recovered position 90 original risk=6.76
+GH	0	00:11:52.857	Core 1	2026.10.16 09:30:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4176.45 fill=4176.45 SL=4169.69 TP=4189.97 lots=0.01000000
+QL	0	00:11:52.857	Core 1	2026.10.16 10:09:22   position modified [#90 buy 0.01 XAUUSD 4176.45 sl: 4176.45 tp: 4189.97]
+HJ	0	00:11:52.857	Core 1	2026.10.16 10:09:22   ORB [XAUUSD / 26021001] SL improved to 4176.45
+GJ	0	00:11:52.857	Core 1	2026.10.16 12:07:50   take profit triggered #90 buy 0.01 XAUUSD 4176.45 sl: 4176.45 tp: 4189.97 [#91 sell 0.01 XAUUSD at 4189.97]
+OE	0	00:11:52.857	Core 1	2026.10.16 12:07:50   deal #91 sell 0.01 XAUUSD at 4189.97 done (based on order #91)
+CK	0	00:11:52.857	Core 1	2026.10.16 12:07:50   deal performed [#91 sell 0.01 XAUUSD at 4189.97]
+GJ	0	00:11:52.857	Core 1	2026.10.16 12:07:50   order performed sell 0.01 at 4189.97 [#91 sell 0.01 XAUUSD at 4189.97]
+EO	0	00:11:52.857	Core 1	2026.10.16 12:07:50   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4176.45 fill=4189.97 SL=4169.69 TP=4189.97 lots=0.01000000
+CH	0	00:11:52.857	Core 1	2026.10.19 01:05:01   ORB [XAUUSD / 26021001] Broker day 20261019 equity baseline 948.14
+KD	0	00:11:52.857	Core 1	2026.10.19 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261019 range high=4184.25 low=4173.93 server [2026.10.19 08:00,2026.10.19 08:30)
+HF	0	00:11:52.857	Core 1	2026.10.19 08:45:00   ORB [XAUUSD / 26021001] ORB|0|20261019 confirmed close crossing LONG
+GK	0	00:11:52.857	Core 1	2026.10.19 08:45:00   market buy 0.01 XAUUSD sl: 4173.93 tp: 4207.14 (4184.62 / 4185.00)
+HF	0	00:11:52.857	Core 1	2026.10.19 08:45:00   deal #92 buy 0.01 XAUUSD at 4185.00 done (based on order #92)
+CH	0	00:11:52.857	Core 1	2026.10.19 08:45:00   deal performed [#92 buy 0.01 XAUUSD at 4185.00]
+CN	0	00:11:52.857	Core 1	2026.10.19 08:45:00   order performed buy 0.01 at 4185.00 [#92 buy 0.01 XAUUSD at 4185.00]
+KR	0	00:11:52.857	Core 1	2026.10.19 08:45:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261019 BUY entry=4185.00 SL=4173.93 TP=4207.14 lots=0.01000000
+PN	0	00:11:52.857	Core 1	2026.10.19 08:45:00   ORB [XAUUSD / 26021001] Recovered position 92 original risk=11.07
+KP	0	00:11:52.857	Core 1	2026.10.19 08:45:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN LONG entry=4185.00 fill=4185.00 SL=4173.93 TP=4207.14 lots=0.01000000
+HH	0	00:11:52.857	Core 1	2026.10.19 09:30:58   stop loss triggered #92 buy 0.01 XAUUSD 4185.00 sl: 4173.93 tp: 4207.14 [#93 sell 0.01 XAUUSD at 4173.93]
+MH	0	00:11:52.857	Core 1	2026.10.19 09:30:58   deal #93 sell 0.01 XAUUSD at 4173.93 done (based on order #93)
+KF	0	00:11:52.857	Core 1	2026.10.19 09:30:58   deal performed [#93 sell 0.01 XAUUSD at 4173.93]
+DO	0	00:11:52.857	Core 1	2026.10.19 09:30:58   order performed sell 0.01 at 4173.93 [#93 sell 0.01 XAUUSD at 4173.93]
+HL	0	00:11:52.857	Core 1	2026.10.19 09:30:58   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE LONG entry=4185.00 fill=4173.93 SL=4173.93 TP=4207.14 lots=0.01000000
+PK	0	00:11:52.857	Core 1	2026.10.20 01:05:00   ORB [XAUUSD / 26021001] Broker day 20261020 equity baseline 937.07
+QS	0	00:11:52.857	Core 1	2026.10.20 08:30:00   ORB [XAUUSD / 26021001] ORB|0|20261020 range high=4144.25 low=4132.16 server [2026.10.20 08:00,2026.10.20 08:30)
+OD	0	00:11:52.857	Core 1	2026.10.20 08:35:00   ORB [XAUUSD / 26021001] ORB|0|20261020 confirmed close crossing SHORT
+GI	0	00:11:52.857	Core 1	2026.10.20 08:35:00   market sell 0.01 XAUUSD sl: 4144.25 tp: 4107.26 (4131.92 / 4132.30)
+IL	0	00:11:52.857	Core 1	2026.10.20 08:35:00   deal #94 sell 0.01 XAUUSD at 4131.92 done (based on order #94)
+FR	0	00:11:52.857	Core 1	2026.10.20 08:35:00   deal performed [#94 sell 0.01 XAUUSD at 4131.92]
+PS	0	00:11:52.857	Core 1	2026.10.20 08:35:00   order performed sell 0.01 at 4131.92 [#94 sell 0.01 XAUUSD at 4131.92]
+IL	0	00:11:52.857	Core 1	2026.10.20 08:35:00   ORB [XAUUSD / 26021001] Accepted ORB|0|20261020 SELL entry=4131.92 SL=4144.25 TP=4107.26 lots=0.01000000
+QS	0	00:11:52.857	Core 1	2026.10.20 08:35:00   ORB [XAUUSD / 26021001] Recovered position 94 original risk=12.33
+ES	0	00:11:52.857	Core 1	2026.10.20 08:35:00   ORB [XAUUSD / 26021001] ORB XAUUSD OPEN SHORT entry=4131.92 fill=4131.92 SL=4144.25 TP=4107.26 lots=0.01000000
+DM	0	00:11:52.857	Core 1	2026.10.20 08:59:51   position modified [#94 sell 0.01 XAUUSD 4131.92 sl: 4131.92 tp: 4107.26]
+DP	0	00:11:52.857	Core 1	2026.10.20 08:59:51   ORB [XAUUSD / 26021001] SL improved to 4131.92
+EQ	0	00:11:52.956	Core 1	2026.10.20 09:24:54   stop loss triggered #94 sell 0.01 XAUUSD 4131.92 sl: 4131.92 tp: 4107.26 [#95 buy 0.01 XAUUSD at 4131.92]
+GP	0	00:11:52.956	Core 1	2026.10.20 09:24:54   deal #95 buy 0.01 XAUUSD at 4131.92 done (based on order #95)
+IR	0	00:11:52.956	Core 1	2026.10.20 09:24:54   deal performed [#95 buy 0.01 XAUUSD at 4131.92]
+ED	0	00:11:52.956	Core 1	2026.10.20 09:24:54   order performed buy 0.01 at 4131.92 [#95 buy 0.01 XAUUSD at 4131.92]
+KI	0	00:11:52.956	Core 1	2026.10.20 09:24:54   ORB [XAUUSD / 26021001] ORB XAUUSD CLOSE SHORT entry=4131.92 fill=4131.92 SL=4144.25 TP=4107.26 lots=0.01000000
+IL	0	00:11:52.956	Core 1	final balance 937.07 USD
+KQ	0	00:11:52.956	Core 1	XAUUSD,M5: 37629891 ticks, 17845 bars generated. Environment synchronized in 0:00:22.288. Test passed in 0:00:18.415 (including ticks preprocessing 0:00:02.906).
+QD	0	00:11:52.956	Core 1	XAUUSD,M5: total time from login to stop testing 0:00:40.703 (including 0:00:22.288 for history data synchronization)
+FS	0	00:11:52.956	Core 1	989 Mb memory used including 45 Mb of history data, 768 Mb of tick data
+CK	0	00:11:52.956	Core 1	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261022.log" written
+OP	0	00:11:53.023	Core 1	connection closed

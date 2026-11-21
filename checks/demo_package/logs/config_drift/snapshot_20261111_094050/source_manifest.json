@@ -1,0 +1,352 @@
+[
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261103.log",
+    "saved": "raw\\current_experts\\20261103.log",
+    "bytes": 3632,
+    "sha256": "b770d8152ea6d1117ea0cfe062a9596efee04ac9b28e63557b795f5879a5f5db",
+    "source_mtime_utc": "2026-11-03T14:57:00.293942+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261105.log",
+    "saved": "raw\\current_experts\\20261105.log",
+    "bytes": 9752,
+    "sha256": "fb2c412c28c9d9c34a451bcc065d19a5c1d322e89f0b9d32e32219c7caa71e84",
+    "source_mtime_utc": "2026-11-05T19:58:10.756059+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261107.log",
+    "saved": "raw\\current_experts\\20261107.log",
+    "bytes": 6920,
+    "sha256": "9f91e200eb304581a84d5c3e180af8699d6750c597722b7dcca4e6319f1bbea2",
+    "source_mtime_utc": "2026-11-07T20:20:15.824509+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261108.log",
+    "saved": "raw\\current_experts\\20261108.log",
+    "bytes": 3002,
+    "sha256": "bd0935c43207a4b77875d3e35ad4ba271af8a00ec62be00366e41f8534f76484",
+    "source_mtime_utc": "2026-11-08T13:15:03.534204+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261109.log",
+    "saved": "raw\\current_experts\\20261109.log",
+    "bytes": 7938,
+    "sha256": "27dc94333934fdf39eaf89638955d003a7abe4f2944cd916d16db6a1accf4019",
+    "source_mtime_utc": "2026-11-09T15:40:00.028558+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261110.log",
+    "saved": "raw\\current_experts\\20261110.log",
+    "bytes": 45332,
+    "sha256": "474cf8172388afd8865bc4f88adf6aeb6526ee989814cd7b18b72f7f9cab55ec",
+    "source_mtime_utc": "2026-11-10T22:16:52.634039+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261111.log",
+    "saved": "raw\\current_experts\\20261111.log",
+    "bytes": 56794,
+    "sha256": "8053c44e0fab32bca935997b3f232dfea05888613065fd8bdd32eb8fa826f616",
+    "source_mtime_utc": "2026-11-11T08:40:11.131191+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261024.log",
+    "saved": "raw\\terminal_journal\\20261024.log",
+    "bytes": 42990,
+    "sha256": "95ec9c7e7910b99537729ba15aa74b9b3524c0b6e9414b4b0f59c0a716f76cee",
+    "source_mtime_utc": "2026-10-24T22:22:49.988700+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261025.log",
+    "saved": "raw\\terminal_journal\\20261025.log",
+    "bytes": 62110,
+    "sha256": "2eada3dcb4e7e83075969a16e417559be78e6d28e5b56a9421c3eedea4ec957f",
+    "source_mtime_utc": "2026-10-25T19:23:55.329796+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261026.log",
+    "saved": "raw\\terminal_journal\\20261026.log",
+    "bytes": 73000,
+    "sha256": "337d4fccf99e9ec2e691091a7ef0c6b233cd72bd75ed946c32a727cf5ed00bcd",
+    "source_mtime_utc": "2026-10-26T21:56:36.041095+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261027.log",
+    "saved": "raw\\terminal_journal\\20261027.log",
+    "bytes": 58640,
+    "sha256": "929163913ed3879b90814edab91bf60759530745ede181fba2255ffc3e035f07",
+    "source_mtime_utc": "2026-10-27T21:58:44.463503+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261028.log",
+    "saved": "raw\\terminal_journal\\20261028.log",
+    "bytes": 20906,
+    "sha256": "b944293d6d1fe3d81cfd328a503a5fe08d3a9ea7168175aee26847b179dfa459",
+    "source_mtime_utc": "2026-10-28T14:48:17.828816+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261030.log",
+    "saved": "raw\\terminal_journal\\20261030.log",
+    "bytes": 1562,
+    "sha256": "c9c1d870e8d65ea1f77173d5685437697f0f429d49ddcf62c1b884a708087b80",
+    "source_mtime_utc": "2026-10-30T20:51:37.881061+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261031.log",
+    "saved": "raw\\terminal_journal\\20261031.log",
+    "bytes": 35752,
+    "sha256": "7ea62f2459f545172ecb0b86996dff2d893489f466d9f0f2fcea63393ede03fb",
+    "source_mtime_utc": "2026-10-31T21:36:24.773726+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261101.log",
+    "saved": "raw\\terminal_journal\\20261101.log",
+    "bytes": 10546,
+    "sha256": "24775bd509db42113f67ba41b51ec776baf78320c2841ecaf374e3d95ceefed9",
+    "source_mtime_utc": "2026-11-01T16:11:51.693910+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261103.log",
+    "saved": "raw\\terminal_journal\\20261103.log",
+    "bytes": 3812,
+    "sha256": "c3fae2c95a4d74ba900ed4db434da34bf9bc9810959cacaf61c77aaccce410b3",
+    "source_mtime_utc": "2026-11-04T17:28:32.441358+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261104.log",
+    "saved": "raw\\terminal_journal\\20261104.log",
+    "bytes": 15144,
+    "sha256": "5e2647029b4418c21e7c2e8ae3b020c9e38c65873d4db563982a591221166e4c",
+    "source_mtime_utc": "2026-11-04T18:40:44.007146+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261105.log",
+    "saved": "raw\\terminal_journal\\20261105.log",
+    "bytes": 28888,
+    "sha256": "4b0cf7f92dd98eb7d4317cf668cf0dcc3482a81bca862425d3de301dbf733751",
+    "source_mtime_utc": "2026-11-05T20:28:07.986213+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261107.log",
+    "saved": "raw\\terminal_journal\\20261107.log",
+    "bytes": 13090,
+    "sha256": "95629497cd5e7c36441d01224b440d676370cb32db4664dae82667c99a2cea79",
+    "source_mtime_utc": "2026-11-07T22:21:21.827354+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261108.log",
+    "saved": "raw\\terminal_journal\\20261108.log",
+    "bytes": 21346,
+    "sha256": "96bfd780b98fc27a54b046f92bac52980e12978569c96ade6be87c44e3516771",
+    "source_mtime_utc": "2026-11-08T14:48:58.966350+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261109.log",
+    "saved": "raw\\terminal_journal\\20261109.log",
+    "bytes": 24720,
+    "sha256": "78fd641ee8230e09b43dc18e1e8e4de8e35228cc696c24677f0e4091beffeaf7",
+    "source_mtime_utc": "2026-11-09T19:49:06.593770+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261110.log",
+    "saved": "raw\\terminal_journal\\20261110.log",
+    "bytes": 99766,
+    "sha256": "314aa81fb4629db5d4e84f6c861c406585601846198e3d8865c58f15935209b3",
+    "source_mtime_utc": "2026-11-10T22:04:40.109997+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\Logs\\20261111.log",
+    "saved": "raw\\terminal_journal\\20261111.log",
+    "bytes": 33404,
+    "sha256": "795085fac78e962987fdc78a590841af2264e343b5af60bf728a6b2980200269",
+    "source_mtime_utc": "2026-11-11T08:21:52.556301+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\daily\\2026-10-26\\raw\\20261026.log",
+    "saved": "raw\\archived_experts\\000_20261026.log",
+    "bytes": 30794,
+    "sha256": "147f3e1969b79ad714fbf8089ee75248660ccb169a3bc3c0593e280b7bb130d9",
+    "source_mtime_utc": "2026-10-26T12:07:07.112028+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\daily\\2026-10-26\\raw\\MQL5_Logs_20261025_110057UTC.log",
+    "saved": "raw\\archived_experts\\003_MQL5_Logs_20261025_110057UTC.log",
+    "bytes": 3670,
+    "sha256": "b85ad119904630428154e3007ba1576875295da6213631af4cfb5fe2aac6f146",
+    "source_mtime_utc": "2026-10-25T01:49:12.913899+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\daily\\2026-10-26\\raw\\MQL5_Logs_20261026_110057UTC.log",
+    "saved": "raw\\archived_experts\\004_MQL5_Logs_20261026_110057UTC.log",
+    "bytes": 21378,
+    "sha256": "4b1c1c25f339e8a237e9042e49f1ff9d127297d38c6dfa846b7ae60b1dfe3436",
+    "source_mtime_utc": "2026-10-26T10:55:55.232524+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\daily\\2026-10-27\\raw\\experts_20261026.log",
+    "saved": "raw\\archived_experts\\006_experts_20261026.log",
+    "bytes": 35252,
+    "sha256": "4c0c4531cbd02959227b8540abe45fc0304984b56198adfa36e2472ad6b96ac1",
+    "source_mtime_utc": "2026-10-27T18:28:12.696178+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\daily\\2026-10-27\\raw\\experts_20261027.log",
+    "saved": "raw\\archived_experts\\007_experts_20261027.log",
+    "bytes": 5302,
+    "sha256": "b8271e66b7dfd76304eae59b197537559334e67dbca6aa17c8f69eeb16efebad",
+    "source_mtime_utc": "2026-10-27T18:28:12.708709+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\daily\\2026-10-28\\raw\\experts_20261027.log",
+    "saved": "raw\\archived_experts\\010_experts_20261027.log",
+    "bytes": 5938,
+    "sha256": "2bdd9a7fd891cadeb200e4c0fdae0b841ee7f4a0c5ba3f9d34180696610a83d0",
+    "source_mtime_utc": "2026-10-28T14:09:39.890797+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\daily\\2026-10-28\\raw\\experts_20261028.log",
+    "saved": "raw\\archived_experts\\011_experts_20261028.log",
+    "bytes": 9776,
+    "sha256": "cf8308400bcdfe08daee5dc40aa3aaa211b5336b20407bdb783002878ba761a7",
+    "source_mtime_utc": "2026-10-28T14:09:39.926893+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\equity_log_2026-10.csv",
+    "saved": "raw\\equity\\equity_log_2026-10.csv",
+    "bytes": 596711,
+    "sha256": "d43e4d3750ae2e569ebebc860b6d702ed9100359350dffaf9e349d3d33c3c579",
+    "source_mtime_utc": "2026-10-31T21:35:39.598515+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\equity_log_2026-11.csv",
+    "saved": "raw\\equity\\equity_log_2026-11.csv",
+    "bytes": 317577,
+    "sha256": "33eccc5cdb1a6743f591ff2e1829dad087a0c4e852c27b92e1e80b29fa40acc4",
+    "source_mtime_utc": "2026-11-11T08:40:10.478798+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_EURUSD_DEMO.set",
+    "saved": "frozen\\EURUSD.set",
+    "bytes": 2848,
+    "sha256": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8",
+    "source_mtime_utc": "2026-10-22T13:07:16.324439+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_GBPUSD_DEMO.set",
+    "saved": "frozen\\GBPUSD.set",
+    "bytes": 2848,
+    "sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256",
+    "source_mtime_utc": "2026-10-22T13:07:16.327040+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_USDJPY_DEMO.set",
+    "saved": "frozen\\USDJPY.set",
+    "bytes": 2848,
+    "sha256": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f",
+    "source_mtime_utc": "2026-10-22T13:07:16.327040+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\build_manifest.json",
+    "saved": "frozen\\build_manifest.json",
+    "bytes": 7532,
+    "sha256": "4d810b5eabeddcdf4edd7f0a5d27d04d91de2e524ad46df68250552db08979ee",
+    "source_mtime_utc": "2026-10-25T01:50:30.703102+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\SETTINGS_DIFF.md",
+    "saved": "frozen\\SETTINGS_DIFF.md",
+    "bytes": 1411,
+    "sha256": "3611aa3d5f24c18b29bd513bfb8911eff78b96b6a5c6a0ac0cc09fd1bb7a2c02",
+    "source_mtime_utc": "2026-10-22T13:07:16.334184+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\PASS_FAIL.md",
+    "saved": "frozen\\PASS_FAIL.md",
+    "bytes": 8981,
+    "sha256": "4f43fcda9512d6094bf27fa31a8c7c46ea894eb2c8ad2de8665060f4d4d4a6d9",
+    "source_mtime_utc": "2026-10-26T13:54:06.957570+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\Default\\chart28.chr",
+    "saved": "raw\\profiles\\Default\\chart28.chr",
+    "bytes": 14270,
+    "sha256": "2e4eef2042c3c5e25b715c8cf96b2d209e049597bb9c7da129cc0b4d8613560d",
+    "source_mtime_utc": "2026-10-25T01:48:04.124242+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\Default\\chart29.chr",
+    "saved": "raw\\profiles\\Default\\chart29.chr",
+    "bytes": 10378,
+    "sha256": "40ffdd5cb4c51774f28315037707ef961bd76932afdb066570e7eda8014c4834",
+    "source_mtime_utc": "2026-10-25T01:48:04.124242+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\Default\\chart30.chr",
+    "saved": "raw\\profiles\\Default\\chart30.chr",
+    "bytes": 10404,
+    "sha256": "080470d429dbc2994ca58a2bf098360f7dac139280c85968f38beaca4dbe2434",
+    "source_mtime_utc": "2026-10-25T01:48:04.125243+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\ORB_Forward_Frozen_20261025\\chart28.chr",
+    "saved": "raw\\profiles\\ORB_Forward_Frozen_20261025\\chart28.chr",
+    "bytes": 15512,
+    "sha256": "936d365c410dc7eac595ee01fbfcbb00c3ddd298a1a721096194688c49a56c0e",
+    "source_mtime_utc": "2026-11-10T14:39:22.376410+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\ORB_Forward_Frozen_20261025\\chart29.chr",
+    "saved": "raw\\profiles\\ORB_Forward_Frozen_20261025\\chart29.chr",
+    "bytes": 10326,
+    "sha256": "84ec0d0483f4e773513aa62a96e6c8035f07def2c52b58e42b7f16068a1c135b",
+    "source_mtime_utc": "2026-11-10T14:39:22.378937+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\ORB_Forward_Frozen_20261025\\chart30.chr",
+    "saved": "raw\\profiles\\ORB_Forward_Frozen_20261025\\chart30.chr",
+    "bytes": 10362,
+    "sha256": "fed8458b516c626a5f0650c36ace88dce8d2a6ff1d0b20bb1442d3b3d6ee8734",
+    "source_mtime_utc": "2026-11-10T14:39:22.404782+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\runtime_overrides\\2026-11-05\\APPLY_REPORT.json",
+    "saved": "prior_evidence\\runtime_overrides_2026-11-05\\APPLY_REPORT.json",
+    "bytes": 365,
+    "sha256": "7f8e3224dfd86791614027be4f72cce6fa4c0b08fbe44b499270f84e1f206214",
+    "source_mtime_utc": "2026-11-05T08:53:48.228992+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\runtime_overrides\\2026-11-05\\RISK5_APPLY_REPORT.json",
+    "saved": "prior_evidence\\runtime_overrides_2026-11-05\\RISK5_APPLY_REPORT.json",
+    "bytes": 282,
+    "sha256": "008eab837430e3472fca4b7b4cf3756ce5b532103a91bb71eb9fbec8e296b8ec",
+    "source_mtime_utc": "2026-11-05T09:16:08.071241+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\incident_usdjpy\\CONCLUSION.json",
+    "saved": "prior_evidence\\logs_incident_usdjpy\\CONCLUSION.json",
+    "bytes": 2121,
+    "sha256": "125ddb99fb20cd987a0b9c2889f9b0b38b62ff0cd7b8c710623cfccbb87beba1",
+    "source_mtime_utc": "2026-11-11T08:21:00.274348+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\hold_losing_to_sl\\2026-11-10\\build_manifest.json",
+    "saved": "prior_evidence\\hold_losing_to_sl_manifest.json",
+    "bytes": 3404,
+    "sha256": "d46e2850abd8f0a653141151c9e328867fd2d36a095e18539935a9819b684fbc",
+    "source_mtime_utc": "2026-11-10T18:28:35.899402+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\daily_limit_disabled\\2026-11-11\\build_manifest.json",
+    "saved": "prior_evidence\\daily_limit_disabled_manifest.json",
+    "bytes": 2258,
+    "sha256": "94110eb898a2c34f0f40743452cddfa95d9cc60dcbf507f29b2b55e74f044300",
+    "source_mtime_utc": "2026-11-11T06:56:33.493479+00:00"
+  },
+  {
+    "source": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\unlimited_entries\\2026-11-11\\build_manifest.json",
+    "saved": "prior_evidence\\unlimited_entries_manifest.json",
+    "bytes": 2471,
+    "sha256": "16d52af8207cafd49060431bb21e646666cb6855d3330e670f51ee7577a3f111",
+    "source_mtime_utc": "2026-11-11T07:46:47.258486+00:00"
+  }
+]

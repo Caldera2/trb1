@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/data/guide/3.html",
+  "retrieved_utc": "2026-11-18T10:32:20.777201+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/data/guide/3.html",
+  "content_type": "text/html",
+  "bytes": 15761,
+  "sha256": "4e5a7b0356552ef98294cce938ec9bfbaa51d5f806f1ce7d7d7347b43ffbbff5",
+  "snapshot": "jp_general_times.body"
+}

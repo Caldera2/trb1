@@ -1,0 +1,33 @@
+RM	0	18:47:36.557	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS requested hold mode defaults on
+IJ	0	18:47:36.557	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY loser: no daily close request
+IH	0	18:47:36.557	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY loser: no time close request
+DM	0	18:47:36.557	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY loser: no streak close request
+JM	0	18:47:36.557	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY loser: no unknown-halt close request
+RJ	0	18:47:36.557	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY protected loser: recovery close deferred
+JJ	0	18:47:36.557	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY winner: original time exit still works
+DL	0	18:47:36.557	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY missing SL: safety close still works
+EE	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY daily limit latches without flattening loser
+MI	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY daily halt persisted
+MQ	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY daily halt still blocks entry evaluator
+OM	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY restored daily halt keeps loser open
+MS	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS BUY loser held past hard-exit time
+LF	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL loser: no daily close request
+NG	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL loser: no time close request
+ER	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL loser: no streak close request
+IR	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL loser: no unknown-halt close request
+KQ	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL protected loser: recovery close deferred
+EI	0	18:47:36.558	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL winner: original time exit still works
+FS	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL missing SL: safety close still works
+DE	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL daily limit latches without flattening loser
+NF	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL daily halt persisted
+PQ	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL daily halt still blocks entry evaluator
+LS	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL restored daily halt keeps loser open
+DI	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS SELL loser held past hard-exit time
+QE	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS missing quote cannot trigger a protected close
+DI	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS crossed invalid quote defers close
+GR	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS negative P&L including swap defers close
+KK	0	18:47:36.559	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS break-even position can take deferred time exit
+MS	0	18:47:36.756	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS retry rechecks loss after requote and sends no second close
+QG	0	18:47:36.757	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS held position still receives break-even stop management while daily halt is active
+HH	0	18:47:36.757	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_PASS other magic never managed or closed
+PK	0	18:47:36.823	ORB_Hold_Losing_Test (EURUSD,H1)	HOLD_TEST_RESULT checks=32 failures=0 native_order_requests=0

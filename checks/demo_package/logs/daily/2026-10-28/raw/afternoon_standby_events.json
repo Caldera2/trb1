@@ -1,0 +1,112 @@
+[
+  {
+    "TimeLagos": "2026-10-28T13:47:18.7497609+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Lid."
+  },
+  {
+    "TimeLagos": "2026-10-28T12:02:51.9039120+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Austerity Battery Drain Budget Exceeded."
+  },
+  {
+    "TimeLagos": "2026-10-28T12:02:51.9013369+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Austerity Battery Drain Budget Exceeded."
+  },
+  {
+    "TimeLagos": "2026-10-28T11:52:02.8593514+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T11:52:02.8571463+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T11:11:43.1879901+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T11:11:43.1856131+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T11:10:51.4080370+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T11:10:51.4051161+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T10:31:32.2547971+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T10:31:32.2525618+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T10:11:59.2153520+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Austerity Battery Drain Budget Exceeded."
+  },
+  {
+    "TimeLagos": "2026-10-28T10:11:59.2131336+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Austerity Battery Drain Budget Exceeded."
+  },
+  {
+    "TimeLagos": "2026-10-28T10:10:18.4401845+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T10:10:18.4375637+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T09:32:26.4823008+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T09:32:26.4798387+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: AC/DC Display Burst Suppressed."
+  },
+  {
+    "TimeLagos": "2026-10-28T08:51:05.9900009+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Austerity Battery Drain Budget Exceeded."
+  },
+  {
+    "TimeLagos": "2026-10-28T08:51:05.9876589+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Austerity Battery Drain Budget Exceeded."
+  },
+  {
+    "TimeLagos": "2026-10-28T08:50:48.9169659+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Lid."
+  },
+  {
+    "TimeLagos": "2026-10-28T08:50:48.9150043+01:00",
+    "Id": 507,
+    "Message": "The system is exiting Modern Standby \r\n\r\nReason: Lid."
+  },
+  {
+    "TimeLagos": "2026-10-28T08:50:39.3738894+01:00",
+    "Id": 506,
+    "Message": "The system is entering Modern Standby \r\n\r\nReason: Screen Off Request."
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/cpi/1582.html",
+  "retrieved_utc": "2026-11-18T10:32:23.729501+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/cpi/1582.html",
+  "content_type": "text/html",
+  "bytes": 13839,
+  "sha256": "09bad0238470a50763a480c56910d642496902956682268e3122ffd3537d1262",
+  "snapshot": "jp_cpi.body"
+}

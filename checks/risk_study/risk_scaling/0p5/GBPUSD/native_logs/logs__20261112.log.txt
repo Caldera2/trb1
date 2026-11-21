@@ -1,0 +1,25 @@
+FI	0	19:05:57.971	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\risk_scaling\0p5\GBPUSD\tester.ini"
+MI	0	19:05:58.008	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+RH	0	19:05:58.008	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 4 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+RD	0	19:05:58.008	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+DG	0	19:05:58.008	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\risk_scaling\0p5\GBPUSD\tester.ini
+PK	3	19:05:58.010	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+ID	0	19:06:00.771	Network	'5636781': authorized on Headway-Demo through DE-2103
+IS	0	19:06:00.771	Network	'5636781': previous successful authorization performed from 102.89.22.89 on 2026.11.12 20:00:27
+CS	0	19:06:01.446	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+ML	0	19:06:01.446	Network	'5636781': trading has been enabled, demo account - hedging mode
+CQ	0	19:06:01.446	Network	'5636781': balance management has been disabled - demo account
+HI	0	19:06:01.532	Tester	automatic testing started
+CR	1	19:06:01.825	Network	'5636781': connection to Headway-Demo lost
+QD	0	19:06:03.521	Network	'5636781': authorized on Headway-Demo through DE-2103
+HS	0	19:06:03.521	Network	'5636781': previous successful authorization performed from 102.89.22.89 on 2026.11.12 20:06:00
+QR	0	19:06:04.274	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+OL	0	19:06:04.274	Network	'5636781': trading has been enabled, demo account - hedging mode
+IQ	0	19:06:04.274	Network	'5636781': balance management has been disabled - demo account
+HI	0	19:06:04.662	AutoTesting	GBPUSD: preliminary downloading of M1 history started
+FN	0	19:06:36.071	AutoTesting	GBPUSD: preliminary downloading of M1 history completed in 0:00:34.531
+PS	0	19:07:30.993	Tester	last test passed with result "successfully finished" in 0:00:10.114
+NE	0	19:07:31.138	Terminal	exit with code 0
+FO	0	19:07:31.155	Network	'5636781': disconnected from Headway-Demo
+DK	0	19:07:31.198	Terminal	stopped with 0
+PR	0	19:07:31.201	Terminal	shutdown with 0

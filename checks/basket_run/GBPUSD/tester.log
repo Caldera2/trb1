@@ -1,0 +1,1318 @@
+OJ	0	19:34:22.185	Tester	Local network farm switched off
+OP	0	19:34:22.185	Tester	Cloud servers switched off
+NF	0	19:34:25.890	Tester	"ORB_EA.ex5" X64
+DM	0	19:34:26.116	Tester	GBPUSD: history check started
+NR	0	19:34:28.847	Tester	GBPUSD: history data begins from 2016.12.22 00:00
+JQ	0	19:34:28.848	Tester	GBPUSD: preliminary downloading of history ticks started, it may take quite a long time
+NF	0	19:34:28.848	Tester	GBPUSD: "bases\Headway-Demo\ticks\GBPUSD\202610.tkc" download
+MD	0	19:36:54.796	Tester	GBPUSD: "bases\Headway-Demo\ticks\GBPUSD\202609.tkc" download (60.17 Kb/sec)
+OM	0	19:37:47.152	Tester	GBPUSD: 38% ticks downloaded (65.22 Kb/sec)
+OD	0	19:39:47.981	Tester	GBPUSD: 52% ticks downloaded (53.50 Kb/sec)
+KK	0	19:41:07.584	Tester	GBPUSD: 64% ticks downloaded (53.93 Kb/sec)
+IL	0	19:41:07.585	Tester	GBPUSD: "bases\Headway-Demo\ticks\GBPUSD\202608.tkc" download (50.33 Kb/sec)
+MF	0	19:42:56.319	Tester	GBPUSD: 78% ticks downloaded (50.90 Kb/sec)
+DM	0	19:46:04.604	Tester	GBPUSD: 91% ticks downloaded (43.09 Kb/sec)
+QJ	0	19:46:04.604	Tester	GBPUSD: "bases\Headway-Demo\ticks\GBPUSD\202607.tkc" download (28.55 Kb/sec)
+QG	0	19:48:56.970	Tester	GBPUSD: preliminary downloading of history ticks completed, 32.41 Mb in 0:14:28.125 (38.22 Kb/sec)
+FF	0	19:48:56.970	Tester	GBPUSD: ticks data begins from 2026.07.22 00:00
+OP	0	19:48:56.970	Tester	GBPUSD: history data begins from 2016.12.22 00:00
+JK	0	19:48:56.970	Tester	GBPUSD: ticks data begins from 2026.07.22 00:00
+OR	0	19:48:56.998	Core 1	agent process started on 127.0.0.1:3000
+JR	0	19:48:56.998	Core 1	connecting to 127.0.0.1:3000
+HS	0	19:48:57.562	Core 1	connected
+GJ	0	19:48:57.584	Core 1	authorized (agent build 6230)
+EM	0	19:48:57.593	Tester	GBPUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00
+RP	0	19:48:57.644	Core 1	common synchronization completed
+FK	0	19:48:58.010	Core 1	GBPUSD: history for 2025 year synchronized
+HP	0	19:48:58.288	Core 1	GBPUSD: history for 2026 year synchronized
+ED	0	19:48:58.288	Core 1	GBPUSD: history synchronization completed [3435 Kb]
+NN	0	19:48:58.290	Core 1	GBPUSD: 3.35 Mb of history processed in 0:00:00.641
+KG	0	19:48:58.366	Core 1	GBPUSD: ticks synchronization [15681 Kb]
+FO	0	19:48:58.964	Core 1	GBPUSD: ticks synchronization [14887 Kb]
+JH	0	19:48:59.519	Core 1	GBPUSD: ticks synchronization completed [2228 Kb]
+JF	0	19:49:05.722	Core 1	MetaTester 5 started on 127.0.0.1:3000
+NL	0	19:49:05.722	Core 1	cloud network mode is off
+KN	0	19:49:05.722	Core 1	initialization finished
+PG	0	19:49:05.722	Core 1	login (build 6230)
+PQ	0	19:49:05.722	Core 1	22188 bytes of account info loaded
+GE	0	19:49:05.722	Core 1	1478 bytes of tester parameters loaded
+OQ	0	19:49:05.722	Core 1	43716 bytes of input parameters loaded
+NG	0	19:49:05.722	Core 1	1579 bytes of symbols list loaded (300 symbols)
+OO	0	19:49:05.722	Core 1	expert file added: Experts\ORB_EA.ex5. 131206 bytes loaded
+JD	0	19:49:05.722	Core 1	7852 Mb available, 97 blocks set for ticks generating
+OF	0	19:49:05.722	Core 1	initial deposit 993.00 USD, leverage 1:1000
+LN	0	19:49:05.722	Core 1	successfully initialized
+KS	0	19:49:05.722	Core 1	131 Kb of total initialization data received
+CS	0	19:49:05.722	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+DJ	0	19:49:05.722	Core 1	GBPUSD: symbol to be synchronized
+KM	0	19:49:05.722	Core 1	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+LD	0	19:49:05.722	Core 1	GBPUSD: load 3.35 Mb of history data to synchronize in 0:00:00.661
+PG	0	19:49:05.722	Core 1	GBPUSD: history synchronized from 2025.01.02 to 2026.10.20
+CO	0	19:49:05.722	Core 1	GBPUSD: ticks synchronization started
+PG	0	19:49:05.722	Core 1	GBPUSD: load 31.99 Mb of tick data to synchronize in 0:00:01.282
+OM	0	19:49:05.722	Core 1	GBPUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+HS	0	19:49:05.722	Core 1	GBPUSD,M5: history cache allocated for 134127 bars and contains 115407 bars from 2025.01.02 00:00 to 2026.07.21 23:55
+DP	0	19:49:05.722	Core 1	GBPUSD,M5: history begins from 2025.01.02 00:00
+NE	0	19:49:05.722	Core 1	GBPUSD,M5 (Headway-Demo): generating based on real ticks
+FQ	0	19:49:05.722	Core 1	GBPUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00 started with inputs:
+LQ	0	19:49:05.722	Core 1	  01 Identity and signal=
+DG	0	19:49:05.722	Core 1	  InpMagic=26021102
+LP	0	19:49:05.722	Core 1	  InpSignalTF=5
+KJ	0	19:49:05.722	Core 1	  InpTouchEntry=false
+HJ	0	19:49:05.722	Core 1	  InpRangeMinutes=30
+EM	0	19:49:05.722	Core 1	  InpMaxTrades=1
+ND	0	19:49:05.722	Core 1	  InpBufferMode=0
+QL	0	19:49:05.722	Core 1	  InpBufferPoints=10
+LN	0	19:49:05.722	Core 1	  InpATRPeriod=14
+QI	0	19:49:05.722	Core 1	  InpBufferATR=0.10
+CS	0	19:49:05.722	Core 1	  02 Broker clock (explicit in live AND tester)=
+JG	0	19:49:05.722	Core 1	  InpBrokerUTCMinutes=120
+DQ	0	19:49:05.722	Core 1	  InpBrokerDST=1
+PO	0	19:49:05.722	Core 1	  03 Session A=
+FF	0	19:49:05.722	Core 1	  InpSessionA=true
+NP	0	19:49:05.722	Core 1	  InpZoneA=0
+DP	0	19:49:05.722	Core 1	  InpStartA=08:00
+KE	0	19:49:05.722	Core 1	  InpEndA=17:00
+NP	0	19:49:05.722	Core 1	  InpCutoffA=12:00
+KM	0	19:49:05.722	Core 1	  04 Session B (optional)=
+FF	0	19:49:05.722	Core 1	  InpSessionB=false
+DS	0	19:49:05.722	Core 1	  InpZoneB=3
+QQ	0	19:49:05.722	Core 1	  InpStartB=09:30
+GK	0	19:49:05.722	Core 1	  InpEndB=16:00
+QR	0	19:49:05.722	Core 1	  InpCutoffB=12:00
+PG	0	19:49:05.722	Core 1	  05 Stops, targets and management=
+HH	0	19:49:05.722	Core 1	  InpStopMode=0
+JM	0	19:49:05.722	Core 1	  InpStopATR=1.5
+ME	0	19:49:05.722	Core 1	  InpTargetMode=0
+RQ	0	19:49:05.722	Core 1	  InpTargetR=2.0
+GL	0	19:49:05.722	Core 1	  InpTargetRange=2.0
+HI	0	19:49:05.722	Core 1	  InpBreakEven=true
+MM	0	19:49:05.722	Core 1	  InpBreakEvenR=1.0
+EQ	0	19:49:05.722	Core 1	  InpPartial=false
+KK	0	19:49:05.722	Core 1	  InpPartialR=1.0
+PM	0	19:49:05.722	Core 1	  InpPartialPercent=50.0
+ID	0	19:49:05.722	Core 1	  InpTrailing=0
+EJ	0	19:49:05.722	Core 1	  InpTrailATR=1.0
+IM	0	19:49:05.722	Core 1	  InpTrailRange=0.5
+HE	0	19:49:05.722	Core 1	  InpHardExit=true
+FJ	0	19:49:05.722	Core 1	  InpExitTime=
+FR	0	19:49:05.722	Core 1	  06 Risk and execution=
+QE	0	19:49:05.722	Core 1	  InpSizing=0
+PF	0	19:49:05.722	Core 1	  InpRiskPercent=0.5
+DO	0	19:49:05.722	Core 1	  InpFixedLots=0.01
+MG	0	19:49:05.722	Core 1	  InpMaxDailyLoss=2.0
+IL	0	19:49:05.722	Core 1	  InpMaxConsecutiveLosses=3
+MM	0	19:49:05.722	Core 1	  InpDeviationPoints=20
+GG	0	19:49:05.722	Core 1	  InpRetries=2
+NN	0	19:49:05.722	Core 1	  InpRetryDelayMs=200
+LJ	0	19:49:05.722	Core 1	  07 Trend, range and volatility filters=
+PS	0	19:49:05.722	Core 1	  InpEMAFilter=true
+OM	0	19:49:05.722	Core 1	  InpTrendTF=16385
+ID	0	19:49:05.722	Core 1	  InpEMAPeriod=200
+RS	0	19:49:05.722	Core 1	  InpVWAPFilter=false
+CE	0	19:49:05.722	Core 1	  InpRangeFilter=false
+PG	0	19:49:05.722	Core 1	  InpRangeMinATR=0.05
+QL	0	19:49:05.722	Core 1	  InpRangeMaxATR=0.80
+KH	0	19:49:05.722	Core 1	  InpVolatilityFilter=false
+KL	0	19:49:05.722	Core 1	  InpVolatilityDays=60
+IM	0	19:49:05.722	Core 1	  InpVolatilityLow=10
+GH	0	19:49:05.722	Core 1	  InpVolatilityHigh=90
+NP	0	19:49:05.722	Core 1	  08 Spread, news, weekday and gap filters=
+JI	0	19:49:05.722	Core 1	  InpSpreadFilter=true
+OR	0	19:49:05.722	Core 1	  InpMaxSpreadPoints=40
+GJ	0	19:49:05.722	Core 1	  InpNewsFilter=false
+QG	0	19:49:05.722	Core 1	  InpNewsBeforeMinutes=30
+NR	0	19:49:05.722	Core 1	  InpNewsAfterMinutes=30
+MF	0	19:49:05.722	Core 1	  InpNewsCurrencies=
+ER	0	19:49:05.722	Core 1	  InpManualBlackouts=
+GM	0	19:49:05.722	Core 1	  InpWeekdayFilter=true
+CJ	0	19:49:05.722	Core 1	  InpMonday=true
+DR	0	19:49:05.722	Core 1	  InpTuesday=true
+CI	0	19:49:05.722	Core 1	  InpWednesday=true
+EI	0	19:49:05.722	Core 1	  InpThursday=true
+PM	0	19:49:05.722	Core 1	  InpFriday=true
+CH	0	19:49:05.722	Core 1	  InpSaturday=false
+HG	0	19:49:05.722	Core 1	  InpSunday=false
+RQ	0	19:49:05.722	Core 1	  InpGapFilter=false
+OJ	0	19:49:05.722	Core 1	  InpGapMaxATR=0.50
+HI	0	19:49:05.722	Core 1	  09 Display and diagnostics=
+JM	0	19:49:05.722	Core 1	  InpVerbosity=2
+GE	0	19:49:05.722	Core 1	  InpPanel=true
+NP	0	19:49:05.722	Core 1	  InpPush=false
+OO	0	19:49:05.722	Core 1	  InpAlerts=false
+KD	0	19:49:05.722	Core 1	GBPUSD,Daily: history cache allocated for 467 bars and contains 402 bars from 2025.01.02 00:00 to 2026.07.21 00:00
+CD	0	19:49:05.722	Core 1	GBPUSD,Daily: history begins from 2025.01.02 00:00
+RN	0	19:49:05.722	Core 1	GBPUSD,H1: history cache allocated for 11200 bars and contains 9640 bars from 2025.01.02 00:00 to 2026.07.21 23:00
+OJ	0	19:49:05.722	Core 1	GBPUSD,H1: history begins from 2025.01.02 00:00
+HP	0	19:49:05.722	Core 1	2026.07.22 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260722 equity baseline 993.00
+EM	0	19:49:05.722	Core 1	2026.07.22 00:00:00   ORB [GBPUSD / 26021102] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+KQ	0	19:49:05.722	Core 1	2026.07.22 00:00:00   ORB [GBPUSD / 26021102] News filter disabled by input
+NE	0	19:49:05.722	Core 1	GBPUSD : real ticks begin from 2026.07.22 00:00:00
+IM	0	19:49:05.722	Core 1	GBPUSD,M1: history cache allocated for 667855 bars and contains 574255 bars from 2025.01.02 00:00 to 2026.07.21 23:59
+LJ	0	19:49:05.722	Core 1	GBPUSD,M1: 505 bars from 2026.07.22 00:00 to 2026.07.22 08:30 added
+PN	0	19:49:05.722	Core 1	GBPUSD,M1: history begins from 2025.01.02 00:00
+RJ	0	19:49:05.722	Core 1	2026.07.22 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260722 range high=1.33851 low=1.33816 server [2026.07.22 08:00,2026.07.22 08:30)
+HO	0	19:49:05.722	Core 1	2026.07.22 08:45:01   ORB [GBPUSD / 26021102] PASS session weekday
+DE	0	19:49:05.722	Core 1	2026.07.22 08:45:01   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+MJ	0	19:49:05.722	Core 1	2026.07.22 08:45:01   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+PF	0	19:49:05.722	Core 1	2026.07.22 08:45:01   ORB [GBPUSD / 26021102] ORB|0|20260722 confirmed close crossing SHORT
+MI	0	19:49:05.722	Core 1	2026.07.22 08:45:01   market sell 0.09 GBPUSD sl: 1.33851 tp: 1.33692 (1.33798 / 1.33809)
+MM	0	19:49:05.722	Core 1	2026.07.22 08:45:01   deal #2 sell 0.09 GBPUSD at 1.33798 done (based on order #2)
+KQ	0	19:49:05.722	Core 1	2026.07.22 08:45:01   deal performed [#2 sell 0.09 GBPUSD at 1.33798]
+JP	0	19:49:05.722	Core 1	2026.07.22 08:45:01   order performed sell 0.09 at 1.33798 [#2 sell 0.09 GBPUSD at 1.33798]
+PJ	0	19:49:05.722	Core 1	2026.07.22 08:45:01   ORB [GBPUSD / 26021102] Accepted ORB|0|20260722 SELL entry=1.33798 SL=1.33851 TP=1.33692 lots=0.09000000
+DP	0	19:49:05.722	Core 1	2026.07.22 08:45:01   ORB [GBPUSD / 26021102] Recovered position 2 original risk=0.00053
+LQ	0	19:49:05.722	Core 1	2026.07.22 08:45:01   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.33798 fill=1.33798 SL=1.33851 TP=1.33692 lots=0.09000000
+IL	0	19:49:05.722	Core 1	2026.07.22 09:00:00   stop loss triggered #2 sell 0.09 GBPUSD 1.33798 sl: 1.33851 tp: 1.33692 [#3 buy 0.09 GBPUSD at 1.33851]
+FR	0	19:49:05.722	Core 1	2026.07.22 09:00:00   deal #3 buy 0.09 GBPUSD at 1.33857 done (based on order #3)
+EO	0	19:49:05.722	Core 1	2026.07.22 09:00:00   deal performed [#3 buy 0.09 GBPUSD at 1.33857]
+LQ	0	19:49:05.722	Core 1	2026.07.22 09:00:00   order performed buy 0.09 at 1.33857 [#3 buy 0.09 GBPUSD at 1.33851]
+EJ	0	19:49:05.722	Core 1	2026.07.22 09:00:00   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.33798 fill=1.33857 SL=1.33851 TP=1.33692 lots=0.09000000
+DQ	0	19:49:05.722	Core 1	2026.07.23 00:00:02   ORB [GBPUSD / 26021102] Broker day 20260723 equity baseline 987.69
+NN	0	19:49:05.722	Core 1	2026.07.23 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260723 range high=1.33863 low=1.33808 server [2026.07.23 08:00,2026.07.23 08:30)
+QS	0	19:49:05.722	Core 1	2026.07.23 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+IQ	0	19:49:05.722	Core 1	2026.07.23 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+FD	0	19:49:05.722	Core 1	2026.07.23 09:05:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+RH	0	19:49:05.722	Core 1	2026.07.23 09:15:00   ORB [GBPUSD / 26021102] PASS session weekday
+JH	0	19:49:05.722	Core 1	2026.07.23 09:15:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+EM	0	19:49:05.722	Core 1	2026.07.23 09:15:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+NQ	0	19:49:05.722	Core 1	2026.07.23 09:40:04   ORB [GBPUSD / 26021102] PASS session weekday
+MD	0	19:49:05.722	Core 1	2026.07.23 09:40:04   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+CH	0	19:49:05.722	Core 1	2026.07.23 09:40:04   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+ED	0	19:49:05.722	Core 1	2026.07.23 09:40:04   ORB [GBPUSD / 26021102] ORB|0|20260723 confirmed close crossing SHORT
+LH	0	19:49:05.722	Core 1	2026.07.23 09:40:04   market sell 0.06 GBPUSD sl: 1.33863 tp: 1.33635 (1.33787 / 1.33797)
+PJ	0	19:49:05.722	Core 1	2026.07.23 09:40:04   deal #4 sell 0.06 GBPUSD at 1.33787 done (based on order #4)
+HS	0	19:49:05.722	Core 1	2026.07.23 09:40:04   deal performed [#4 sell 0.06 GBPUSD at 1.33787]
+NR	0	19:49:05.722	Core 1	2026.07.23 09:40:04   order performed sell 0.06 at 1.33787 [#4 sell 0.06 GBPUSD at 1.33787]
+NM	0	19:49:05.722	Core 1	2026.07.23 09:40:04   ORB [GBPUSD / 26021102] Accepted ORB|0|20260723 SELL entry=1.33787 SL=1.33863 TP=1.33635 lots=0.06000000
+IQ	0	19:49:05.722	Core 1	2026.07.23 09:40:04   ORB [GBPUSD / 26021102] Recovered position 4 original risk=0.00076
+CS	0	19:49:05.722	Core 1	2026.07.23 09:40:04   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.33787 fill=1.33787 SL=1.33863 TP=1.33635 lots=0.06000000
+NO	0	19:49:05.722	Core 1	2026.07.23 10:04:57   position modified [#4 sell 0.06 GBPUSD 1.33787 sl: 1.33787 tp: 1.33635]
+JQ	0	19:49:05.722	Core 1	2026.07.23 10:04:57   ORB [GBPUSD / 26021102] SL improved to 1.33787
+JQ	0	19:49:05.722	Core 1	2026.07.23 10:22:25   stop loss triggered #4 sell 0.06 GBPUSD 1.33787 sl: 1.33787 tp: 1.33635 [#5 buy 0.06 GBPUSD at 1.33787]
+OQ	0	19:49:05.722	Core 1	2026.07.23 10:22:25   deal #5 buy 0.06 GBPUSD at 1.33787 done (based on order #5)
+NS	0	19:49:05.722	Core 1	2026.07.23 10:22:25   deal performed [#5 buy 0.06 GBPUSD at 1.33787]
+FE	0	19:49:05.722	Core 1	2026.07.23 10:22:25   order performed buy 0.06 at 1.33787 [#5 buy 0.06 GBPUSD at 1.33787]
+JF	0	19:49:05.722	Core 1	2026.07.23 10:22:25   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.33787 fill=1.33787 SL=1.33863 TP=1.33635 lots=0.06000000
+DE	0	19:49:05.722	Core 1	2026.07.24 00:00:06   ORB [GBPUSD / 26021102] Broker day 20260724 equity baseline 987.69
+HJ	0	19:49:05.722	Core 1	2026.07.24 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260724 range high=1.33139 low=1.33084 server [2026.07.24 08:00,2026.07.24 08:30)
+MO	0	19:49:05.722	Core 1	2026.07.24 09:20:00   ORB [GBPUSD / 26021102] PASS session weekday
+MF	0	19:49:05.722	Core 1	2026.07.24 09:20:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+RG	0	19:49:05.722	Core 1	2026.07.24 09:20:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+OK	0	19:49:05.722	Core 1	2026.07.27 00:00:03   ORB [GBPUSD / 26021102] Broker day 20260727 equity baseline 987.69
+OS	0	19:49:05.722	Core 1	2026.07.27 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260727 range high=1.33553 low=1.33489 server [2026.07.27 08:00,2026.07.27 08:30)
+CF	0	19:49:05.722	Core 1	2026.07.27 09:30:00   ORB [GBPUSD / 26021102] PASS session weekday
+RO	0	19:49:05.722	Core 1	2026.07.27 09:30:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+HN	0	19:49:05.722	Core 1	2026.07.27 09:30:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+JO	0	19:49:05.722	Core 1	2026.07.27 09:40:00   ORB [GBPUSD / 26021102] PASS session weekday
+KF	0	19:49:05.722	Core 1	2026.07.27 09:40:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+EG	0	19:49:05.722	Core 1	2026.07.27 09:40:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+QD	0	19:49:05.722	Core 1	2026.07.27 10:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+GN	0	19:49:05.722	Core 1	2026.07.27 10:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=13.00 max=40.00
+HM	0	19:49:05.722	Core 1	2026.07.27 10:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+FO	0	19:49:05.722	Core 1	2026.07.27 10:05:00   ORB [GBPUSD / 26021102] ORB|0|20260727 confirmed close crossing SHORT
+PF	0	19:49:05.722	Core 1	2026.07.27 10:05:00   market sell 0.04 GBPUSD sl: 1.33553 tp: 1.33226 (1.33444 / 1.33457)
+QD	0	19:49:05.722	Core 1	2026.07.27 10:05:00   deal #6 sell 0.04 GBPUSD at 1.33444 done (based on order #6)
+OF	0	19:49:05.722	Core 1	2026.07.27 10:05:00   deal performed [#6 sell 0.04 GBPUSD at 1.33444]
+OO	0	19:49:05.722	Core 1	2026.07.27 10:05:00   order performed sell 0.04 at 1.33444 [#6 sell 0.04 GBPUSD at 1.33444]
+GS	0	19:49:05.722	Core 1	2026.07.27 10:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260727 SELL entry=1.33444 SL=1.33553 TP=1.33226 lots=0.04000000
+CK	0	19:49:05.722	Core 1	2026.07.27 10:05:00   ORB [GBPUSD / 26021102] Recovered position 6 original risk=0.00109
+JI	0	19:49:05.722	Core 1	2026.07.27 10:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.33444 fill=1.33444 SL=1.33553 TP=1.33226 lots=0.04000000
+JJ	0	19:49:05.722	Core 1	2026.07.27 11:09:48   position modified [#6 sell 0.04 GBPUSD 1.33444 sl: 1.33444 tp: 1.33226]
+DF	0	19:49:05.722	Core 1	2026.07.27 11:09:48   ORB [GBPUSD / 26021102] SL improved to 1.33444
+JO	0	19:49:05.722	Core 1	2026.07.27 13:56:32   take profit triggered #6 sell 0.04 GBPUSD 1.33444 sl: 1.33444 tp: 1.33226 [#7 buy 0.04 GBPUSD at 1.33226]
+CG	0	19:49:05.722	Core 1	2026.07.27 13:56:32   deal #7 buy 0.04 GBPUSD at 1.33224 done (based on order #7)
+HM	0	19:49:05.722	Core 1	2026.07.27 13:56:32   deal performed [#7 buy 0.04 GBPUSD at 1.33224]
+DS	0	19:49:05.722	Core 1	2026.07.27 13:56:32   order performed buy 0.04 at 1.33224 [#7 buy 0.04 GBPUSD at 1.33226]
+RL	0	19:49:05.722	Core 1	2026.07.27 13:56:32   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.33444 fill=1.33224 SL=1.33553 TP=1.33226 lots=0.04000000
+CO	0	19:49:05.722	Core 1	2026.07.28 00:00:05   ORB [GBPUSD / 26021102] Broker day 20260728 equity baseline 996.49
+DP	0	19:49:05.722	Core 1	2026.07.28 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260728 range high=1.32937 low=1.32853 server [2026.07.28 08:00,2026.07.28 08:30)
+GE	0	19:49:05.722	Core 1	2026.07.28 09:55:00   ORB [GBPUSD / 26021102] PASS session weekday
+GL	0	19:49:05.722	Core 1	2026.07.28 09:55:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+DQ	0	19:49:05.722	Core 1	2026.07.28 09:55:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+PJ	0	19:49:05.722	Core 1	2026.07.28 10:10:00   ORB [GBPUSD / 26021102] PASS session weekday
+HH	0	19:49:05.722	Core 1	2026.07.28 10:10:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+QJ	0	19:49:05.722	Core 1	2026.07.28 10:10:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+IS	0	19:49:05.722	Core 1	2026.07.28 11:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+CQ	0	19:49:05.722	Core 1	2026.07.28 11:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=13.00 max=40.00
+LS	0	19:49:05.722	Core 1	2026.07.28 11:05:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+EG	0	19:49:05.722	Core 1	2026.07.29 00:00:03   ORB [GBPUSD / 26021102] Broker day 20260729 equity baseline 996.49
+EH	0	19:49:05.722	Core 1	2026.07.29 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260729 range high=1.32998 low=1.32963 server [2026.07.29 08:00,2026.07.29 08:30)
+GM	0	19:49:05.722	Core 1	2026.07.29 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+FK	0	19:49:05.722	Core 1	2026.07.29 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+LJ	0	19:49:05.722	Core 1	2026.07.29 09:05:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+IR	0	19:49:05.722	Core 1	2026.07.29 09:25:00   ORB [GBPUSD / 26021102] PASS session weekday
+QR	0	19:49:05.722	Core 1	2026.07.29 09:25:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+FN	0	19:49:05.722	Core 1	2026.07.29 09:25:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+JI	0	19:49:05.722	Core 1	2026.07.29 09:25:00   ORB [GBPUSD / 26021102] ORB|0|20260729 confirmed close crossing SHORT
+IF	0	19:49:05.722	Core 1	2026.07.29 09:25:00   market sell 0.1 GBPUSD sl: 1.32998 tp: 1.32851 (1.32949 / 1.32957)
+QJ	0	19:49:05.722	Core 1	2026.07.29 09:25:00   deal #8 sell 0.1 GBPUSD at 1.32949 done (based on order #8)
+GF	0	19:49:05.722	Core 1	2026.07.29 09:25:00   deal performed [#8 sell 0.1 GBPUSD at 1.32949]
+EL	0	19:49:05.722	Core 1	2026.07.29 09:25:00   order performed sell 0.1 at 1.32949 [#8 sell 0.1 GBPUSD at 1.32949]
+FN	0	19:49:05.722	Core 1	2026.07.29 09:25:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260729 SELL entry=1.32949 SL=1.32998 TP=1.32851 lots=0.10000000
+JL	0	19:49:05.722	Core 1	2026.07.29 09:25:00   ORB [GBPUSD / 26021102] Recovered position 8 original risk=0.00049
+RM	0	19:49:05.722	Core 1	2026.07.29 09:25:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.32949 fill=1.32949 SL=1.32998 TP=1.32851 lots=0.10000000
+PH	0	19:49:05.722	Core 1	2026.07.29 10:02:30   stop loss triggered #8 sell 0.1 GBPUSD 1.32949 sl: 1.32998 tp: 1.32851 [#9 buy 0.1 GBPUSD at 1.32998]
+GE	0	19:49:05.722	Core 1	2026.07.29 10:02:30   deal #9 buy 0.1 GBPUSD at 1.32998 done (based on order #9)
+PI	0	19:49:05.722	Core 1	2026.07.29 10:02:30   deal performed [#9 buy 0.1 GBPUSD at 1.32998]
+DL	0	19:49:05.722	Core 1	2026.07.29 10:02:30   order performed buy 0.1 at 1.32998 [#9 buy 0.1 GBPUSD at 1.32998]
+RO	0	19:49:05.722	Core 1	2026.07.29 10:02:30   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.32949 fill=1.32998 SL=1.32998 TP=1.32851 lots=0.10000000
+IL	0	19:49:05.722	Core 1	2026.07.30 00:00:03   ORB [GBPUSD / 26021102] Broker day 20260730 equity baseline 991.59
+EP	0	19:49:05.722	Core 1	2026.07.30 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260730 range high=1.33554 low=1.33428 server [2026.07.30 08:00,2026.07.30 08:30)
+RD	0	19:49:05.722	Core 1	2026.07.30 09:15:00   ORB [GBPUSD / 26021102] PASS session weekday
+MO	0	19:49:05.722	Core 1	2026.07.30 09:15:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+KL	0	19:49:05.722	Core 1	2026.07.30 09:15:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+GO	0	19:49:05.722	Core 1	2026.07.30 09:15:00   ORB [GBPUSD / 26021102] ORB|0|20260730 confirmed close crossing SHORT
+PG	0	19:49:05.722	Core 1	2026.07.30 09:15:00   market sell 0.02 GBPUSD sl: 1.33554 tp: 1.32972 (1.33360 / 1.33370)
+CG	0	19:49:05.722	Core 1	2026.07.30 09:15:00   deal #10 sell 0.02 GBPUSD at 1.33360 done (based on order #10)
+PE	0	19:49:05.722	Core 1	2026.07.30 09:15:00   deal performed [#10 sell 0.02 GBPUSD at 1.33360]
+OL	0	19:49:05.722	Core 1	2026.07.30 09:15:00   order performed sell 0.02 at 1.33360 [#10 sell 0.02 GBPUSD at 1.33360]
+OS	0	19:49:05.722	Core 1	2026.07.30 09:15:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260730 SELL entry=1.33360 SL=1.33554 TP=1.32972 lots=0.02000000
+EH	0	19:49:05.722	Core 1	2026.07.30 09:15:00   ORB [GBPUSD / 26021102] Recovered position 10 original risk=0.00194
+QN	0	19:49:05.722	Core 1	2026.07.30 09:15:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.33360 fill=1.33360 SL=1.33554 TP=1.32972 lots=0.02000000
+DK	0	19:49:05.722	Core 1	2026.07.30 11:28:02   stop loss triggered #10 sell 0.02 GBPUSD 1.33360 sl: 1.33554 tp: 1.32972 [#11 buy 0.02 GBPUSD at 1.33554]
+JK	0	19:49:05.722	Core 1	2026.07.30 11:28:02   deal #11 buy 0.02 GBPUSD at 1.33555 done (based on order #11)
+LE	0	19:49:05.722	Core 1	2026.07.30 11:28:02   deal performed [#11 buy 0.02 GBPUSD at 1.33555]
+JK	0	19:49:05.722	Core 1	2026.07.30 11:28:02   order performed buy 0.02 at 1.33555 [#11 buy 0.02 GBPUSD at 1.33554]
+DR	0	19:49:05.722	Core 1	2026.07.30 11:28:02   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.33360 fill=1.33555 SL=1.33554 TP=1.32972 lots=0.02000000
+II	0	19:49:11.832	Core 1	2026.07.31 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260731 equity baseline 987.69
+FE	0	19:49:11.832	Core 1	2026.07.31 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260731 range high=1.34500 low=1.34436 server [2026.07.31 08:00,2026.07.31 08:30)
+MH	0	19:49:11.832	Core 1	2026.07.31 08:50:03   ORB [GBPUSD / 26021102] PASS session weekday
+II	0	19:49:11.832	Core 1	2026.07.31 08:50:03   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+RL	0	19:49:11.832	Core 1	2026.07.31 08:50:03   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+OQ	0	19:49:11.832	Core 1	2026.07.31 09:10:00   ORB [GBPUSD / 26021102] PASS session weekday
+CP	0	19:49:11.832	Core 1	2026.07.31 09:10:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+DH	0	19:49:11.832	Core 1	2026.07.31 09:10:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+KI	0	19:49:11.832	Core 1	2026.07.31 09:10:00   ORB [GBPUSD / 26021102] ORB|0|20260731 confirmed close crossing LONG
+FD	0	19:49:11.832	Core 1	2026.07.31 09:10:00   market buy 0.04 GBPUSD sl: 1.34436 tp: 1.34766 (1.34538 / 1.34546)
+ME	0	19:49:11.832	Core 1	2026.07.31 09:10:00   deal #12 buy 0.04 GBPUSD at 1.34546 done (based on order #12)
+RO	0	19:49:11.832	Core 1	2026.07.31 09:10:00   deal performed [#12 buy 0.04 GBPUSD at 1.34546]
+FQ	0	19:49:11.832	Core 1	2026.07.31 09:10:00   order performed buy 0.04 at 1.34546 [#12 buy 0.04 GBPUSD at 1.34546]
+GQ	0	19:49:11.832	Core 1	2026.07.31 09:10:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260731 BUY entry=1.34546 SL=1.34436 TP=1.34766 lots=0.04000000
+JM	0	19:49:11.832	Core 1	2026.07.31 09:10:00   ORB [GBPUSD / 26021102] Recovered position 12 original risk=0.00110
+GN	0	19:49:11.832	Core 1	2026.07.31 09:10:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.34546 fill=1.34546 SL=1.34436 TP=1.34766 lots=0.04000000
+JN	0	19:49:11.832	Core 1	2026.07.31 11:07:14   stop loss triggered #12 buy 0.04 GBPUSD 1.34546 sl: 1.34436 tp: 1.34766 [#13 sell 0.04 GBPUSD at 1.34436]
+OK	0	19:49:11.832	Core 1	2026.07.31 11:07:14   deal #13 sell 0.04 GBPUSD at 1.34436 done (based on order #13)
+MQ	0	19:49:11.832	Core 1	2026.07.31 11:07:14   deal performed [#13 sell 0.04 GBPUSD at 1.34436]
+IP	0	19:49:11.832	Core 1	2026.07.31 11:07:14   order performed sell 0.04 at 1.34436 [#13 sell 0.04 GBPUSD at 1.34436]
+GR	0	19:49:11.832	Core 1	2026.07.31 11:07:14   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.34546 fill=1.34436 SL=1.34436 TP=1.34766 lots=0.04000000
+CL	0	19:49:11.832	Core 1	2026.08.03 00:00:06   ORB [GBPUSD / 26021102] Broker day 20260803 equity baseline 983.29
+FP	0	19:49:11.832	Core 1	2026.08.03 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260803 range high=1.34741 low=1.34699 server [2026.08.03 08:00,2026.08.03 08:30)
+EE	0	19:49:11.832	Core 1	2026.08.03 08:45:01   ORB [GBPUSD / 26021102] PASS session weekday
+IO	0	19:49:11.832	Core 1	2026.08.03 08:45:01   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+PL	0	19:49:11.832	Core 1	2026.08.03 08:45:01   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+QE	0	19:49:11.832	Core 1	2026.08.03 08:45:01   ORB [GBPUSD / 26021102] ORB|0|20260803 confirmed close crossing LONG
+IH	0	19:49:11.832	Core 1	2026.08.03 08:45:01   market buy 0.07 GBPUSD sl: 1.34699 tp: 1.34906 (1.34757 / 1.34768)
+RI	0	19:49:11.832	Core 1	2026.08.03 08:45:01   deal #14 buy 0.07 GBPUSD at 1.34768 done (based on order #14)
+GK	0	19:49:11.832	Core 1	2026.08.03 08:45:01   deal performed [#14 buy 0.07 GBPUSD at 1.34768]
+HM	0	19:49:11.832	Core 1	2026.08.03 08:45:01   order performed buy 0.07 at 1.34768 [#14 buy 0.07 GBPUSD at 1.34768]
+GM	0	19:49:11.832	Core 1	2026.08.03 08:45:01   ORB [GBPUSD / 26021102] Accepted ORB|0|20260803 BUY entry=1.34768 SL=1.34699 TP=1.34906 lots=0.07000000
+EI	0	19:49:11.832	Core 1	2026.08.03 08:45:01   ORB [GBPUSD / 26021102] Recovered position 14 original risk=0.00069
+GR	0	19:49:11.832	Core 1	2026.08.03 08:45:01   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.34768 fill=1.34768 SL=1.34699 TP=1.34906 lots=0.07000000
+HJ	0	19:49:11.832	Core 1	2026.08.03 09:22:21   stop loss triggered #14 buy 0.07 GBPUSD 1.34768 sl: 1.34699 tp: 1.34906 [#15 sell 0.07 GBPUSD at 1.34699]
+OG	0	19:49:11.832	Core 1	2026.08.03 09:22:21   deal #15 sell 0.07 GBPUSD at 1.34699 done (based on order #15)
+CE	0	19:49:11.832	Core 1	2026.08.03 09:22:21   deal performed [#15 sell 0.07 GBPUSD at 1.34699]
+GL	0	19:49:11.832	Core 1	2026.08.03 09:22:21   order performed sell 0.07 at 1.34699 [#15 sell 0.07 GBPUSD at 1.34699]
+LN	0	19:49:11.832	Core 1	2026.08.03 09:22:21   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.34768 fill=1.34699 SL=1.34699 TP=1.34906 lots=0.07000000
+LH	0	19:49:11.832	Core 1	2026.08.04 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260804 equity baseline 978.46
+RD	0	19:49:11.832	Core 1	2026.08.04 08:30:01   ORB [GBPUSD / 26021102] ORB|0|20260804 range high=1.34260 low=1.34209 server [2026.08.04 08:00,2026.08.04 08:30)
+FI	0	19:49:11.832	Core 1	2026.08.04 09:15:01   ORB [GBPUSD / 26021102] PASS session weekday
+MK	0	19:49:11.832	Core 1	2026.08.04 09:15:01   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+KP	0	19:49:11.832	Core 1	2026.08.04 09:15:01   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+KQ	0	19:49:11.832	Core 1	2026.08.04 09:15:01   ORB [GBPUSD / 26021102] ORB|0|20260804 confirmed close crossing LONG
+KL	0	19:49:11.832	Core 1	2026.08.04 09:15:01   market buy 0.06 GBPUSD sl: 1.34209 tp: 1.34434 (1.34274 / 1.34284)
+KM	0	19:49:11.832	Core 1	2026.08.04 09:15:01   deal #16 buy 0.06 GBPUSD at 1.34284 done (based on order #16)
+DG	0	19:49:11.832	Core 1	2026.08.04 09:15:01   deal performed [#16 buy 0.06 GBPUSD at 1.34284]
+II	0	19:49:11.832	Core 1	2026.08.04 09:15:01   order performed buy 0.06 at 1.34284 [#16 buy 0.06 GBPUSD at 1.34284]
+DI	0	19:49:11.832	Core 1	2026.08.04 09:15:01   ORB [GBPUSD / 26021102] Accepted ORB|0|20260804 BUY entry=1.34284 SL=1.34209 TP=1.34434 lots=0.06000000
+KE	0	19:49:11.832	Core 1	2026.08.04 09:15:01   ORB [GBPUSD / 26021102] Recovered position 16 original risk=0.00075
+DF	0	19:49:11.832	Core 1	2026.08.04 09:15:01   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.34284 fill=1.34284 SL=1.34209 TP=1.34434 lots=0.06000000
+NK	0	19:49:11.832	Core 1	2026.08.04 10:23:21   position modified [#16 buy 0.06 GBPUSD 1.34284 sl: 1.34284 tp: 1.34434]
+LI	0	19:49:11.832	Core 1	2026.08.04 10:23:21   ORB [GBPUSD / 26021102] SL improved to 1.34284
+MH	0	19:49:11.832	Core 1	2026.08.04 13:07:16   take profit triggered #16 buy 0.06 GBPUSD 1.34284 sl: 1.34284 tp: 1.34434 [#17 sell 0.06 GBPUSD at 1.34434]
+FF	0	19:49:11.832	Core 1	2026.08.04 13:07:16   deal #17 sell 0.06 GBPUSD at 1.34434 done (based on order #17)
+PD	0	19:49:11.832	Core 1	2026.08.04 13:07:16   deal performed [#17 sell 0.06 GBPUSD at 1.34434]
+PM	0	19:49:11.832	Core 1	2026.08.04 13:07:16   order performed sell 0.06 at 1.34434 [#17 sell 0.06 GBPUSD at 1.34434]
+CM	0	19:49:11.832	Core 1	2026.08.04 13:07:16   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.34284 fill=1.34434 SL=1.34209 TP=1.34434 lots=0.06000000
+HK	0	19:49:11.832	Core 1	2026.08.05 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260805 equity baseline 987.46
+LD	0	19:49:11.832	Core 1	2026.08.05 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260805 range high=1.34555 low=1.34504 server [2026.08.05 08:00,2026.08.05 08:30)
+QI	0	19:49:11.832	Core 1	2026.08.05 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+OL	0	19:49:11.832	Core 1	2026.08.05 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=13.00 max=40.00
+HP	0	19:49:11.832	Core 1	2026.08.05 09:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+GQ	0	19:49:11.832	Core 1	2026.08.05 09:05:00   ORB [GBPUSD / 26021102] ORB|0|20260805 confirmed close crossing LONG
+EO	0	19:49:11.832	Core 1	2026.08.05 09:05:00   market buy 0.06 GBPUSD sl: 1.34504 tp: 1.34738 (1.34569 / 1.34582)
+GM	0	19:49:11.832	Core 1	2026.08.05 09:05:00   deal #18 buy 0.06 GBPUSD at 1.34582 done (based on order #18)
+ND	0	19:49:11.832	Core 1	2026.08.05 09:05:00   deal performed [#18 buy 0.06 GBPUSD at 1.34582]
+PJ	0	19:49:11.832	Core 1	2026.08.05 09:05:00   order performed buy 0.06 at 1.34582 [#18 buy 0.06 GBPUSD at 1.34582]
+LH	0	19:49:11.832	Core 1	2026.08.05 09:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260805 BUY entry=1.34582 SL=1.34504 TP=1.34738 lots=0.06000000
+IJ	0	19:49:11.832	Core 1	2026.08.05 09:05:00   ORB [GBPUSD / 26021102] Recovered position 18 original risk=0.00078
+LF	0	19:49:11.832	Core 1	2026.08.05 09:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.34582 fill=1.34582 SL=1.34504 TP=1.34738 lots=0.06000000
+DE	0	19:49:11.832	Core 1	2026.08.05 09:30:58   stop loss triggered #18 buy 0.06 GBPUSD 1.34582 sl: 1.34504 tp: 1.34738 [#19 sell 0.06 GBPUSD at 1.34504]
+NS	0	19:49:11.832	Core 1	2026.08.05 09:30:58   deal #19 sell 0.06 GBPUSD at 1.34504 done (based on order #19)
+JH	0	19:49:11.832	Core 1	2026.08.05 09:30:58   deal performed [#19 sell 0.06 GBPUSD at 1.34504]
+LH	0	19:49:11.832	Core 1	2026.08.05 09:30:58   order performed sell 0.06 at 1.34504 [#19 sell 0.06 GBPUSD at 1.34504]
+CI	0	19:49:11.832	Core 1	2026.08.05 09:30:58   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.34582 fill=1.34504 SL=1.34504 TP=1.34738 lots=0.06000000
+QG	0	19:49:11.832	Core 1	2026.08.06 00:00:05   ORB [GBPUSD / 26021102] Broker day 20260806 equity baseline 982.78
+LH	0	19:49:11.832	Core 1	2026.08.06 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260806 range high=1.34599 low=1.34553 server [2026.08.06 08:00,2026.08.06 08:30)
+NM	0	19:49:11.832	Core 1	2026.08.06 08:50:01   ORB [GBPUSD / 26021102] PASS session weekday
+JK	0	19:49:11.832	Core 1	2026.08.06 08:50:01   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+ID	0	19:49:11.832	Core 1	2026.08.06 08:50:01   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+GM	0	19:49:11.832	Core 1	2026.08.06 08:50:01   ORB [GBPUSD / 26021102] ORB|0|20260806 confirmed close crossing LONG
+OS	0	19:49:11.832	Core 1	2026.08.06 08:50:01   market buy 0.06 GBPUSD sl: 1.34553 tp: 1.34766 (1.34616 / 1.34624)
+KQ	0	19:49:11.832	Core 1	2026.08.06 08:50:01   deal #20 buy 0.06 GBPUSD at 1.34624 done (based on order #20)
+OP	0	19:49:11.832	Core 1	2026.08.06 08:50:01   deal performed [#20 buy 0.06 GBPUSD at 1.34624]
+HF	0	19:49:11.832	Core 1	2026.08.06 08:50:01   order performed buy 0.06 at 1.34624 [#20 buy 0.06 GBPUSD at 1.34624]
+RD	0	19:49:11.832	Core 1	2026.08.06 08:50:01   ORB [GBPUSD / 26021102] Accepted ORB|0|20260806 BUY entry=1.34624 SL=1.34553 TP=1.34766 lots=0.06000000
+JF	0	19:49:11.832	Core 1	2026.08.06 08:50:01   ORB [GBPUSD / 26021102] Recovered position 20 original risk=0.00071
+FJ	0	19:49:11.832	Core 1	2026.08.06 08:50:01   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.34624 fill=1.34624 SL=1.34553 TP=1.34766 lots=0.06000000
+MQ	0	19:49:11.832	Core 1	2026.08.06 09:42:15   stop loss triggered #20 buy 0.06 GBPUSD 1.34624 sl: 1.34553 tp: 1.34766 [#21 sell 0.06 GBPUSD at 1.34553]
+IO	0	19:49:11.832	Core 1	2026.08.06 09:42:15   deal #21 sell 0.06 GBPUSD at 1.34553 done (based on order #21)
+DL	0	19:49:11.832	Core 1	2026.08.06 09:42:15   deal performed [#21 sell 0.06 GBPUSD at 1.34553]
+PD	0	19:49:11.832	Core 1	2026.08.06 09:42:15   order performed sell 0.06 at 1.34553 [#21 sell 0.06 GBPUSD at 1.34553]
+NE	0	19:49:11.832	Core 1	2026.08.06 09:42:15   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.34624 fill=1.34553 SL=1.34553 TP=1.34766 lots=0.06000000
+HS	0	19:49:11.832	Core 1	2026.08.07 00:00:03   ORB [GBPUSD / 26021102] Broker day 20260807 equity baseline 978.52
+GL	0	19:49:11.832	Core 1	2026.08.07 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260807 range high=1.34564 low=1.34518 server [2026.08.07 08:00,2026.08.07 08:30)
+KQ	0	19:49:11.832	Core 1	2026.08.07 09:25:00   ORB [GBPUSD / 26021102] PASS session weekday
+PD	0	19:49:11.832	Core 1	2026.08.07 09:25:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+JH	0	19:49:11.832	Core 1	2026.08.07 09:25:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+CI	0	19:49:11.832	Core 1	2026.08.07 09:25:00   ORB [GBPUSD / 26021102] ORB|0|20260807 confirmed close crossing LONG
+HG	0	19:49:11.832	Core 1	2026.08.07 09:25:00   market buy 0.06 GBPUSD sl: 1.34518 tp: 1.34743 (1.34583 / 1.34593)
+EE	0	19:49:11.832	Core 1	2026.08.07 09:25:00   deal #22 buy 0.06 GBPUSD at 1.34593 done (based on order #22)
+OO	0	19:49:11.832	Core 1	2026.08.07 09:25:00   deal performed [#22 buy 0.06 GBPUSD at 1.34593]
+MQ	0	19:49:11.832	Core 1	2026.08.07 09:25:00   order performed buy 0.06 at 1.34593 [#22 buy 0.06 GBPUSD at 1.34593]
+KP	0	19:49:11.832	Core 1	2026.08.07 09:25:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260807 BUY entry=1.34593 SL=1.34518 TP=1.34743 lots=0.06000000
+CR	0	19:49:11.832	Core 1	2026.08.07 09:25:00   ORB [GBPUSD / 26021102] Recovered position 22 original risk=0.00075
+MN	0	19:49:11.832	Core 1	2026.08.07 09:25:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.34593 fill=1.34593 SL=1.34518 TP=1.34743 lots=0.06000000
+QM	0	19:49:11.832	Core 1	2026.08.07 10:05:00   stop loss triggered #22 buy 0.06 GBPUSD 1.34593 sl: 1.34518 tp: 1.34743 [#23 sell 0.06 GBPUSD at 1.34518]
+HK	0	19:49:11.832	Core 1	2026.08.07 10:05:00   deal #23 sell 0.06 GBPUSD at 1.34518 done (based on order #23)
+OQ	0	19:49:11.832	Core 1	2026.08.07 10:05:00   deal performed [#23 sell 0.06 GBPUSD at 1.34518]
+FP	0	19:49:11.832	Core 1	2026.08.07 10:05:00   order performed sell 0.06 at 1.34518 [#23 sell 0.06 GBPUSD at 1.34518]
+FR	0	19:49:11.832	Core 1	2026.08.07 10:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.34593 fill=1.34518 SL=1.34518 TP=1.34743 lots=0.06000000
+RO	0	19:49:11.832	Core 1	2026.08.10 00:00:02   ORB [GBPUSD / 26021102] Broker day 20260810 equity baseline 974.02
+PP	0	19:49:11.832	Core 1	2026.08.10 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260810 range high=1.34916 low=1.34875 server [2026.08.10 08:00,2026.08.10 08:30)
+ME	0	19:49:11.832	Core 1	2026.08.10 08:55:00   ORB [GBPUSD / 26021102] PASS session weekday
+ML	0	19:49:11.832	Core 1	2026.08.10 08:55:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+JL	0	19:49:11.832	Core 1	2026.08.10 08:55:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+IE	0	19:49:11.832	Core 1	2026.08.10 08:55:00   ORB [GBPUSD / 26021102] ORB|0|20260810 confirmed close crossing LONG
+MK	0	19:49:11.832	Core 1	2026.08.10 08:55:00   market buy 0.07 GBPUSD sl: 1.34875 tp: 1.35061 (1.34929 / 1.34937)
+DI	0	19:49:11.832	Core 1	2026.08.10 08:55:00   deal #24 buy 0.07 GBPUSD at 1.34937 done (based on order #24)
+LK	0	19:49:11.832	Core 1	2026.08.10 08:55:00   deal performed [#24 buy 0.07 GBPUSD at 1.34937]
+OM	0	19:49:11.832	Core 1	2026.08.10 08:55:00   order performed buy 0.07 at 1.34937 [#24 buy 0.07 GBPUSD at 1.34937]
+PL	0	19:49:11.832	Core 1	2026.08.10 08:55:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260810 BUY entry=1.34937 SL=1.34875 TP=1.35061 lots=0.07000000
+CN	0	19:49:11.832	Core 1	2026.08.10 08:55:00   ORB [GBPUSD / 26021102] Recovered position 24 original risk=0.00062
+NR	0	19:49:11.832	Core 1	2026.08.10 08:55:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.34937 fill=1.34937 SL=1.34875 TP=1.35061 lots=0.07000000
+MD	0	19:49:11.832	Core 1	2026.08.10 10:45:15   position modified [#24 buy 0.07 GBPUSD 1.34937 sl: 1.34937 tp: 1.35061]
+QD	0	19:49:11.832	Core 1	2026.08.10 10:45:15   ORB [GBPUSD / 26021102] SL improved to 1.34937
+JM	0	19:49:11.832	Core 1	2026.08.10 12:14:24   take profit triggered #24 buy 0.07 GBPUSD 1.34937 sl: 1.34937 tp: 1.35061 [#25 sell 0.07 GBPUSD at 1.35061]
+MJ	0	19:49:11.832	Core 1	2026.08.10 12:14:24   deal #25 sell 0.07 GBPUSD at 1.35061 done (based on order #25)
+DP	0	19:49:11.832	Core 1	2026.08.10 12:14:24   deal performed [#25 sell 0.07 GBPUSD at 1.35061]
+DQ	0	19:49:11.832	Core 1	2026.08.10 12:14:24   order performed sell 0.07 at 1.35061 [#25 sell 0.07 GBPUSD at 1.35061]
+MQ	0	19:49:11.832	Core 1	2026.08.10 12:14:24   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.34937 fill=1.35061 SL=1.34875 TP=1.35061 lots=0.07000000
+NO	0	19:49:11.832	Core 1	2026.08.11 00:00:04   ORB [GBPUSD / 26021102] Broker day 20260811 equity baseline 982.70
+HO	0	19:49:11.832	Core 1	2026.08.11 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260811 range high=1.35122 low=1.35078 server [2026.08.11 08:00,2026.08.11 08:30)
+CR	0	19:49:11.832	Core 1	2026.08.11 08:45:04   ORB [GBPUSD / 26021102] PASS session weekday
+OS	0	19:49:11.832	Core 1	2026.08.11 08:45:04   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+HO	0	19:49:11.832	Core 1	2026.08.11 08:45:04   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+DD	0	19:49:11.832	Core 1	2026.08.11 08:45:04   ORB [GBPUSD / 26021102] ORB|0|20260811 confirmed close crossing LONG
+EK	0	19:49:11.832	Core 1	2026.08.11 08:45:04   market buy 0.06 GBPUSD sl: 1.35078 tp: 1.35297 (1.35143 / 1.35151)
+RF	0	19:49:11.832	Core 1	2026.08.11 08:45:04   deal #26 buy 0.06 GBPUSD at 1.35151 done (based on order #26)
+HH	0	19:49:11.832	Core 1	2026.08.11 08:45:04   deal performed [#26 buy 0.06 GBPUSD at 1.35151]
+KN	0	19:49:11.832	Core 1	2026.08.11 08:45:04   order performed buy 0.06 at 1.35151 [#26 buy 0.06 GBPUSD at 1.35151]
+LS	0	19:49:11.832	Core 1	2026.08.11 08:45:04   ORB [GBPUSD / 26021102] Accepted ORB|0|20260811 BUY entry=1.35151 SL=1.35078 TP=1.35297 lots=0.06000000
+CO	0	19:49:11.832	Core 1	2026.08.11 08:45:04   ORB [GBPUSD / 26021102] Recovered position 26 original risk=0.00073
+JQ	0	19:49:11.832	Core 1	2026.08.11 08:45:04   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.35151 fill=1.35151 SL=1.35078 TP=1.35297 lots=0.06000000
+OI	0	19:49:11.832	Core 1	2026.08.11 09:20:02   stop loss triggered #26 buy 0.06 GBPUSD 1.35151 sl: 1.35078 tp: 1.35297 [#27 sell 0.06 GBPUSD at 1.35078]
+GF	0	19:49:11.832	Core 1	2026.08.11 09:20:02   deal #27 sell 0.06 GBPUSD at 1.35077 done (based on order #27)
+PD	0	19:49:11.832	Core 1	2026.08.11 09:20:02   deal performed [#27 sell 0.06 GBPUSD at 1.35077]
+GM	0	19:49:11.832	Core 1	2026.08.11 09:20:02   order performed sell 0.06 at 1.35077 [#27 sell 0.06 GBPUSD at 1.35078]
+EM	0	19:49:11.832	Core 1	2026.08.11 09:20:02   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.35151 fill=1.35077 SL=1.35078 TP=1.35297 lots=0.06000000
+LK	0	19:49:11.832	Core 1	2026.08.12 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260812 equity baseline 978.26
+RS	0	19:49:11.832	Core 1	2026.08.12 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260812 range high=1.35077 low=1.35026 server [2026.08.12 08:00,2026.08.12 08:30)
+RF	0	19:49:11.832	Core 1	2026.08.12 10:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+LL	0	19:49:11.832	Core 1	2026.08.12 10:00:00   ORB [GBPUSD / 26021102] PASS spread points actual=13.00 max=40.00
+KS	0	19:49:11.832	Core 1	2026.08.12 10:00:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+FP	0	19:49:11.832	Core 1	2026.08.12 10:00:00   ORB [GBPUSD / 26021102] ORB|0|20260812 confirmed close crossing LONG
+RO	0	19:49:11.832	Core 1	2026.08.12 10:00:00   market buy 0.05 GBPUSD sl: 1.35026 tp: 1.35275 (1.35096 / 1.35109)
+CJ	0	19:49:11.832	Core 1	2026.08.12 10:00:00   deal #28 buy 0.05 GBPUSD at 1.35109 done (based on order #28)
+OD	0	19:49:11.832	Core 1	2026.08.12 10:00:00   deal performed [#28 buy 0.05 GBPUSD at 1.35109]
+RJ	0	19:49:11.832	Core 1	2026.08.12 10:00:00   order performed buy 0.05 at 1.35109 [#28 buy 0.05 GBPUSD at 1.35109]
+QO	0	19:49:11.832	Core 1	2026.08.12 10:00:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260812 BUY entry=1.35109 SL=1.35026 TP=1.35275 lots=0.05000000
+OK	0	19:49:11.832	Core 1	2026.08.12 10:00:00   ORB [GBPUSD / 26021102] Recovered position 28 original risk=0.00083
+QE	0	19:49:11.832	Core 1	2026.08.12 10:00:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.35109 fill=1.35109 SL=1.35026 TP=1.35275 lots=0.05000000
+NH	0	19:49:11.832	Core 1	2026.08.12 12:12:57   position modified [#28 buy 0.05 GBPUSD 1.35109 sl: 1.35109 tp: 1.35275]
+EH	0	19:49:11.832	Core 1	2026.08.12 12:12:57   ORB [GBPUSD / 26021102] SL improved to 1.35109
+HI	0	19:49:11.832	Core 1	2026.08.12 12:24:18   take profit triggered #28 buy 0.05 GBPUSD 1.35109 sl: 1.35109 tp: 1.35275 [#29 sell 0.05 GBPUSD at 1.35275]
+QI	0	19:49:11.832	Core 1	2026.08.12 12:24:18   deal #29 sell 0.05 GBPUSD at 1.35276 done (based on order #29)
+DG	0	19:49:11.832	Core 1	2026.08.12 12:24:18   deal performed [#29 sell 0.05 GBPUSD at 1.35276]
+ON	0	19:49:11.832	Core 1	2026.08.12 12:24:18   order performed sell 0.05 at 1.35276 [#29 sell 0.05 GBPUSD at 1.35275]
+ML	0	19:49:11.832	Core 1	2026.08.12 12:24:18   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.35109 fill=1.35276 SL=1.35026 TP=1.35275 lots=0.05000000
+RJ	0	19:49:11.832	Core 1	2026.08.13 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260813 equity baseline 986.61
+ER	0	19:49:11.832	Core 1	2026.08.13 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260813 range high=1.34976 low=1.34937 server [2026.08.13 08:00,2026.08.13 08:30)
+EG	0	19:49:11.832	Core 1	2026.08.13 08:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+RN	0	19:49:11.832	Core 1	2026.08.13 08:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=9.00 max=40.00
+JO	0	19:49:11.832	Core 1	2026.08.13 08:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+FL	0	19:49:11.832	Core 1	2026.08.13 09:10:00   ORB [GBPUSD / 26021102] PASS session weekday
+CE	0	19:49:11.832	Core 1	2026.08.13 09:10:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+IH	0	19:49:11.832	Core 1	2026.08.13 09:10:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+GE	0	19:49:11.832	Core 1	2026.08.13 09:25:01   ORB [GBPUSD / 26021102] PASS session weekday
+EO	0	19:49:11.832	Core 1	2026.08.13 09:25:01   ORB [GBPUSD / 26021102] PASS spread points actual=13.00 max=40.00
+FQ	0	19:49:11.832	Core 1	2026.08.13 09:25:01   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+HE	0	19:49:11.832	Core 1	2026.08.14 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260814 equity baseline 986.61
+EJ	0	19:49:11.832	Core 1	2026.08.14 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260814 range high=1.35002 low=1.34967 server [2026.08.14 08:00,2026.08.14 08:30)
+MO	0	19:49:11.832	Core 1	2026.08.14 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+MF	0	19:49:11.832	Core 1	2026.08.14 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+JJ	0	19:49:11.832	Core 1	2026.08.14 09:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+EK	0	19:49:11.832	Core 1	2026.08.14 09:05:00   ORB [GBPUSD / 26021102] ORB|0|20260814 confirmed close crossing LONG
+RQ	0	19:49:11.832	Core 1	2026.08.14 09:05:00   market buy 0.07 GBPUSD sl: 1.34967 tp: 1.35153 (1.35021 / 1.35029)
+IS	0	19:49:11.832	Core 1	2026.08.14 09:05:00   deal #30 buy 0.07 GBPUSD at 1.35029 done (based on order #30)
+NM	0	19:49:11.832	Core 1	2026.08.14 09:05:00   deal performed [#30 buy 0.07 GBPUSD at 1.35029]
+LS	0	19:49:11.832	Core 1	2026.08.14 09:05:00   order performed buy 0.07 at 1.35029 [#30 buy 0.07 GBPUSD at 1.35029]
+OF	0	19:49:11.832	Core 1	2026.08.14 09:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260814 BUY entry=1.35029 SL=1.34967 TP=1.35153 lots=0.07000000
+HP	0	19:49:11.832	Core 1	2026.08.14 09:05:00   ORB [GBPUSD / 26021102] Recovered position 30 original risk=0.00062
+LL	0	19:49:11.832	Core 1	2026.08.14 09:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.35029 fill=1.35029 SL=1.34967 TP=1.35153 lots=0.07000000
+PN	0	19:49:11.832	Core 1	2026.08.14 10:40:52   position modified [#30 buy 0.07 GBPUSD 1.35029 sl: 1.35029 tp: 1.35153]
+NN	0	19:49:11.832	Core 1	2026.08.14 10:40:52   ORB [GBPUSD / 26021102] SL improved to 1.35029
+DG	0	19:49:11.832	Core 1	2026.08.14 11:00:20   take profit triggered #30 buy 0.07 GBPUSD 1.35029 sl: 1.35029 tp: 1.35153 [#31 sell 0.07 GBPUSD at 1.35153]
+OP	0	19:49:11.832	Core 1	2026.08.14 11:00:20   deal #31 sell 0.07 GBPUSD at 1.35153 done (based on order #31)
+EN	0	19:49:11.832	Core 1	2026.08.14 11:00:20   deal performed [#31 sell 0.07 GBPUSD at 1.35153]
+EG	0	19:49:11.832	Core 1	2026.08.14 11:00:20   order performed sell 0.07 at 1.35153 [#31 sell 0.07 GBPUSD at 1.35153]
+LK	0	19:49:11.832	Core 1	2026.08.14 11:00:20   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.35029 fill=1.35153 SL=1.34967 TP=1.35153 lots=0.07000000
+DE	0	19:49:11.832	Core 1	2026.08.17 00:00:04   ORB [GBPUSD / 26021102] Broker day 20260817 equity baseline 995.29
+LI	0	19:49:11.832	Core 1	2026.08.17 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260817 range high=1.35561 low=1.35505 server [2026.08.17 08:00,2026.08.17 08:30)
+IL	0	19:49:11.832	Core 1	2026.08.17 08:50:00   ORB [GBPUSD / 26021102] PASS session weekday
+FF	0	19:49:11.832	Core 1	2026.08.17 08:50:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+DE	0	19:49:11.832	Core 1	2026.08.17 08:50:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+RJ	0	19:49:11.832	Core 1	2026.08.17 08:50:00   ORB [GBPUSD / 26021102] ORB|0|20260817 confirmed close crossing LONG
+OQ	0	19:49:11.832	Core 1	2026.08.17 08:50:00   market buy 0.05 GBPUSD sl: 1.35505 tp: 1.35778 (1.35586 / 1.35596)
+NP	0	19:49:11.832	Core 1	2026.08.17 08:50:00   deal #32 buy 0.05 GBPUSD at 1.35596 done (based on order #32)
+OR	0	19:49:11.832	Core 1	2026.08.17 08:50:00   deal performed [#32 buy 0.05 GBPUSD at 1.35596]
+PD	0	19:49:11.832	Core 1	2026.08.17 08:50:00   order performed buy 0.05 at 1.35596 [#32 buy 0.05 GBPUSD at 1.35596]
+OE	0	19:49:11.832	Core 1	2026.08.17 08:50:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260817 BUY entry=1.35596 SL=1.35505 TP=1.35778 lots=0.05000000
+PQ	0	19:49:11.832	Core 1	2026.08.17 08:50:00   ORB [GBPUSD / 26021102] Recovered position 32 original risk=0.00091
+NK	0	19:49:11.832	Core 1	2026.08.17 08:50:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.35596 fill=1.35596 SL=1.35505 TP=1.35778 lots=0.05000000
+CN	0	19:49:11.832	Core 1	2026.08.17 10:31:59   position modified [#32 buy 0.05 GBPUSD 1.35596 sl: 1.35596 tp: 1.35778]
+KN	0	19:49:11.832	Core 1	2026.08.17 10:31:59   ORB [GBPUSD / 26021102] SL improved to 1.35596
+HF	0	19:49:11.832	Core 1	2026.08.17 11:48:54   stop loss triggered #32 buy 0.05 GBPUSD 1.35596 sl: 1.35596 tp: 1.35778 [#33 sell 0.05 GBPUSD at 1.35596]
+PS	0	19:49:11.832	Core 1	2026.08.17 11:48:54   deal #33 sell 0.05 GBPUSD at 1.35594 done (based on order #33)
+DI	0	19:49:11.832	Core 1	2026.08.17 11:48:54   deal performed [#33 sell 0.05 GBPUSD at 1.35594]
+QH	0	19:49:11.832	Core 1	2026.08.17 11:48:54   order performed sell 0.05 at 1.35594 [#33 sell 0.05 GBPUSD at 1.35596]
+RJ	0	19:49:11.832	Core 1	2026.08.17 11:48:54   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.35596 fill=1.35594 SL=1.35505 TP=1.35778 lots=0.05000000
+ID	0	19:49:11.832	Core 1	2026.08.18 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260818 equity baseline 995.19
+EH	0	19:49:11.832	Core 1	2026.08.18 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260818 range high=1.35396 low=1.35335 server [2026.08.18 08:00,2026.08.18 08:30)
+KM	0	19:49:11.832	Core 1	2026.08.18 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+GD	0	19:49:11.832	Core 1	2026.08.18 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+HI	0	19:49:11.832	Core 1	2026.08.18 09:05:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+NR	0	19:49:11.832	Core 1	2026.08.18 09:35:00   ORB [GBPUSD / 26021102] PASS session weekday
+KS	0	19:49:11.832	Core 1	2026.08.18 09:35:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+IR	0	19:49:11.832	Core 1	2026.08.18 09:35:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+QD	0	19:49:11.832	Core 1	2026.08.19 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260819 equity baseline 995.19
+IH	0	19:49:11.832	Core 1	2026.08.19 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260819 range high=1.35442 low=1.35403 server [2026.08.19 08:00,2026.08.19 08:30)
+DL	0	19:49:11.832	Core 1	2026.08.19 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+PD	0	19:49:11.832	Core 1	2026.08.19 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+GD	0	19:49:11.832	Core 1	2026.08.19 09:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+KM	0	19:49:11.832	Core 1	2026.08.19 09:05:00   ORB [GBPUSD / 26021102] ORB|0|20260819 confirmed close crossing LONG
+GP	0	19:49:11.832	Core 1	2026.08.19 09:05:00   market buy 0.05 GBPUSD sl: 1.35403 tp: 1.35658 (1.35480 / 1.35488)
+OQ	0	19:49:11.832	Core 1	2026.08.19 09:05:00   deal #34 buy 0.05 GBPUSD at 1.35488 done (based on order #34)
+HS	0	19:49:11.832	Core 1	2026.08.19 09:05:00   deal performed [#34 buy 0.05 GBPUSD at 1.35488]
+ME	0	19:49:11.832	Core 1	2026.08.19 09:05:00   order performed buy 0.05 at 1.35488 [#34 buy 0.05 GBPUSD at 1.35488]
+PE	0	19:49:11.832	Core 1	2026.08.19 09:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260819 BUY entry=1.35488 SL=1.35403 TP=1.35658 lots=0.05000000
+NQ	0	19:49:11.832	Core 1	2026.08.19 09:05:00   ORB [GBPUSD / 26021102] Recovered position 34 original risk=0.00085
+MJ	0	19:49:11.832	Core 1	2026.08.19 09:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.35488 fill=1.35488 SL=1.35403 TP=1.35658 lots=0.05000000
+QO	0	19:49:11.832	Core 1	2026.08.19 09:23:19   position modified [#34 buy 0.05 GBPUSD 1.35488 sl: 1.35488 tp: 1.35658]
+PM	0	19:49:11.832	Core 1	2026.08.19 09:23:19   ORB [GBPUSD / 26021102] SL improved to 1.35488
+LE	0	19:49:11.832	Core 1	2026.08.19 10:15:01   stop loss triggered #34 buy 0.05 GBPUSD 1.35488 sl: 1.35488 tp: 1.35658 [#35 sell 0.05 GBPUSD at 1.35488]
+KR	0	19:49:11.832	Core 1	2026.08.19 10:15:01   deal #35 sell 0.05 GBPUSD at 1.35488 done (based on order #35)
+IH	0	19:49:11.832	Core 1	2026.08.19 10:15:01   deal performed [#35 sell 0.05 GBPUSD at 1.35488]
+FI	0	19:49:11.832	Core 1	2026.08.19 10:15:01   order performed sell 0.05 at 1.35488 [#35 sell 0.05 GBPUSD at 1.35488]
+GI	0	19:49:11.832	Core 1	2026.08.19 10:15:01   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.35488 fill=1.35488 SL=1.35403 TP=1.35658 lots=0.05000000
+GG	0	19:49:11.832	Core 1	2026.08.20 00:00:04   ORB [GBPUSD / 26021102] Broker day 20260820 equity baseline 995.19
+QG	0	19:49:11.832	Core 1	2026.08.20 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260820 range high=1.36112 low=1.36049 server [2026.08.20 08:00,2026.08.20 08:30)
+CJ	0	19:49:11.832	Core 1	2026.08.20 08:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+PH	0	19:49:11.832	Core 1	2026.08.20 08:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=14.00 max=40.00
+FJ	0	19:49:11.832	Core 1	2026.08.20 08:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+NR	0	19:49:11.832	Core 1	2026.08.20 09:50:00   ORB [GBPUSD / 26021102] PASS session weekday
+JR	0	19:49:11.832	Core 1	2026.08.20 09:50:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+QN	0	19:49:11.832	Core 1	2026.08.20 09:50:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+KG	0	19:49:11.832	Core 1	2026.08.20 09:50:00   ORB [GBPUSD / 26021102] ORB|0|20260820 confirmed close crossing LONG
+MJ	0	19:49:11.832	Core 1	2026.08.20 09:50:00   market buy 0.05 GBPUSD sl: 1.36049 tp: 1.36343 (1.36139 / 1.36147)
+FG	0	19:49:11.832	Core 1	2026.08.20 09:50:00   deal #36 buy 0.05 GBPUSD at 1.36147 done (based on order #36)
+KI	0	19:49:11.832	Core 1	2026.08.20 09:50:00   deal performed [#36 buy 0.05 GBPUSD at 1.36147]
+EO	0	19:49:11.832	Core 1	2026.08.20 09:50:00   order performed buy 0.05 at 1.36147 [#36 buy 0.05 GBPUSD at 1.36147]
+PS	0	19:49:11.832	Core 1	2026.08.20 09:50:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260820 BUY entry=1.36147 SL=1.36049 TP=1.36343 lots=0.05000000
+RO	0	19:49:11.832	Core 1	2026.08.20 09:50:00   ORB [GBPUSD / 26021102] Recovered position 36 original risk=0.00098
+HP	0	19:49:11.832	Core 1	2026.08.20 09:50:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.36147 fill=1.36147 SL=1.36049 TP=1.36343 lots=0.05000000
+DE	0	19:49:11.832	Core 1	2026.08.20 10:38:45   position modified [#36 buy 0.05 GBPUSD 1.36147 sl: 1.36147 tp: 1.36343]
+LS	0	19:49:11.832	Core 1	2026.08.20 10:38:45   ORB [GBPUSD / 26021102] SL improved to 1.36147
+GR	0	19:49:11.832	Core 1	2026.08.20 11:18:21   take profit triggered #36 buy 0.05 GBPUSD 1.36147 sl: 1.36147 tp: 1.36343 [#37 sell 0.05 GBPUSD at 1.36343]
+OL	0	19:49:11.832	Core 1	2026.08.20 11:18:21   deal #37 sell 0.05 GBPUSD at 1.36344 done (based on order #37)
+CR	0	19:49:11.832	Core 1	2026.08.20 11:18:21   deal performed [#37 sell 0.05 GBPUSD at 1.36344]
+IS	0	19:49:11.832	Core 1	2026.08.20 11:18:21   order performed sell 0.05 at 1.36344 [#37 sell 0.05 GBPUSD at 1.36343]
+CG	0	19:49:11.832	Core 1	2026.08.20 11:18:21   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.36147 fill=1.36344 SL=1.36049 TP=1.36343 lots=0.05000000
+DR	0	19:49:11.832	Core 1	2026.08.21 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260821 equity baseline 1005.04
+RN	0	19:49:11.832	Core 1	2026.08.21 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260821 range high=1.36447 low=1.36412 server [2026.08.21 08:00,2026.08.21 08:30)
+QS	0	19:49:11.832	Core 1	2026.08.21 08:40:00   ORB [GBPUSD / 26021102] PASS session weekday
+EQ	0	19:49:11.832	Core 1	2026.08.21 08:40:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+FN	0	19:49:11.832	Core 1	2026.08.21 08:40:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+GG	0	19:49:11.832	Core 1	2026.08.21 08:40:00   ORB [GBPUSD / 26021102] ORB|0|20260821 confirmed close crossing LONG
+FE	0	19:49:11.832	Core 1	2026.08.21 08:40:00   market buy 0.06 GBPUSD sl: 1.36412 tp: 1.36658 (1.36486 / 1.36494)
+IG	0	19:49:11.832	Core 1	2026.08.21 08:40:00   deal #38 buy 0.06 GBPUSD at 1.36494 done (based on order #38)
+NN	0	19:49:11.832	Core 1	2026.08.21 08:40:00   deal performed [#38 buy 0.06 GBPUSD at 1.36494]
+LP	0	19:49:11.832	Core 1	2026.08.21 08:40:00   order performed buy 0.06 at 1.36494 [#38 buy 0.06 GBPUSD at 1.36494]
+OR	0	19:49:11.832	Core 1	2026.08.21 08:40:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260821 BUY entry=1.36494 SL=1.36412 TP=1.36658 lots=0.06000000
+JL	0	19:49:11.832	Core 1	2026.08.21 08:40:00   ORB [GBPUSD / 26021102] Recovered position 38 original risk=0.00082
+QP	0	19:49:11.832	Core 1	2026.08.21 08:40:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.36494 fill=1.36494 SL=1.36412 TP=1.36658 lots=0.06000000
+HO	0	19:49:11.832	Core 1	2026.08.21 09:23:48   stop loss triggered #38 buy 0.06 GBPUSD 1.36494 sl: 1.36412 tp: 1.36658 [#39 sell 0.06 GBPUSD at 1.36412]
+MI	0	19:49:11.832	Core 1	2026.08.21 09:23:48   deal #39 sell 0.06 GBPUSD at 1.36412 done (based on order #39)
+GF	0	19:49:11.832	Core 1	2026.08.21 09:23:48   deal performed [#39 sell 0.06 GBPUSD at 1.36412]
+QN	0	19:49:11.832	Core 1	2026.08.21 09:23:48   order performed sell 0.06 at 1.36412 [#39 sell 0.06 GBPUSD at 1.36412]
+GS	0	19:49:11.832	Core 1	2026.08.21 09:23:48   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.36494 fill=1.36412 SL=1.36412 TP=1.36658 lots=0.06000000
+GN	0	19:49:11.832	Core 1	2026.08.24 00:01:22   ORB [GBPUSD / 26021102] Broker day 20260824 equity baseline 1000.12
+DR	0	19:49:11.832	Core 1	2026.08.24 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260824 range high=1.36481 low=1.36432 server [2026.08.24 08:00,2026.08.24 08:30)
+LG	0	19:49:11.832	Core 1	2026.08.24 08:40:00   ORB [GBPUSD / 26021102] PASS session weekday
+KN	0	19:49:11.832	Core 1	2026.08.24 08:40:00   ORB [GBPUSD / 26021102] PASS spread points actual=9.00 max=40.00
+OO	0	19:49:11.832	Core 1	2026.08.24 08:40:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+NL	0	19:49:11.832	Core 1	2026.08.24 09:25:00   ORB [GBPUSD / 26021102] PASS session weekday
+NE	0	19:49:11.832	Core 1	2026.08.24 09:25:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+QH	0	19:49:11.832	Core 1	2026.08.24 09:25:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+PE	0	19:49:11.832	Core 1	2026.08.24 09:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+PL	0	19:49:11.832	Core 1	2026.08.24 09:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+KQ	0	19:49:11.832	Core 1	2026.08.24 09:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+EJ	0	19:49:11.832	Core 1	2026.08.24 10:35:00   ORB [GBPUSD / 26021102] PASS session weekday
+EK	0	19:49:11.832	Core 1	2026.08.24 10:35:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+RG	0	19:49:11.832	Core 1	2026.08.24 10:35:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+LL	0	19:49:11.832	Core 1	2026.08.24 10:35:00   ORB [GBPUSD / 26021102] ORB|0|20260824 confirmed close crossing LONG
+PR	0	19:49:11.832	Core 1	2026.08.24 10:35:00   market buy 0.07 GBPUSD sl: 1.36432 tp: 1.36636 (1.36492 / 1.36500)
+FN	0	19:49:11.832	Core 1	2026.08.24 10:35:00   deal #40 buy 0.07 GBPUSD at 1.36500 done (based on order #40)
+LP	0	19:49:11.832	Core 1	2026.08.24 10:35:00   deal performed [#40 buy 0.07 GBPUSD at 1.36500]
+IF	0	19:49:11.832	Core 1	2026.08.24 10:35:00   order performed buy 0.07 at 1.36500 [#40 buy 0.07 GBPUSD at 1.36500]
+EK	0	19:49:11.832	Core 1	2026.08.24 10:35:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260824 BUY entry=1.36500 SL=1.36432 TP=1.36636 lots=0.07000000
+CG	0	19:49:11.832	Core 1	2026.08.24 10:35:00   ORB [GBPUSD / 26021102] Recovered position 40 original risk=0.00068
+LI	0	19:49:11.832	Core 1	2026.08.24 10:35:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.36500 fill=1.36500 SL=1.36432 TP=1.36636 lots=0.07000000
+OP	0	19:49:11.832	Core 1	2026.08.24 10:41:39   stop loss triggered #40 buy 0.07 GBPUSD 1.36500 sl: 1.36432 tp: 1.36636 [#41 sell 0.07 GBPUSD at 1.36432]
+GN	0	19:49:11.832	Core 1	2026.08.24 10:41:39   deal #41 sell 0.07 GBPUSD at 1.36432 done (based on order #41)
+LL	0	19:49:11.832	Core 1	2026.08.24 10:41:39   deal performed [#41 sell 0.07 GBPUSD at 1.36432]
+OE	0	19:49:11.832	Core 1	2026.08.24 10:41:39   order performed sell 0.07 at 1.36432 [#41 sell 0.07 GBPUSD at 1.36432]
+CE	0	19:49:11.832	Core 1	2026.08.24 10:41:39   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.36500 fill=1.36432 SL=1.36432 TP=1.36636 lots=0.07000000
+GR	0	19:49:17.946	Core 1	2026.08.25 00:00:05   ORB [GBPUSD / 26021102] Broker day 20260825 equity baseline 995.36
+JK	0	19:49:17.946	Core 1	2026.08.25 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260825 range high=1.36293 low=1.36255 server [2026.08.25 08:00,2026.08.25 08:30)
+PN	0	19:49:17.946	Core 1	2026.08.25 08:50:00   ORB [GBPUSD / 26021102] PASS session weekday
+CD	0	19:49:17.946	Core 1	2026.08.25 08:50:00   ORB [GBPUSD / 26021102] PASS spread points actual=14.00 max=40.00
+QF	0	19:49:17.946	Core 1	2026.08.25 08:50:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+JG	0	19:49:17.946	Core 1	2026.08.25 09:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+EM	0	19:49:17.946	Core 1	2026.08.25 09:00:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+KO	0	19:49:17.946	Core 1	2026.08.25 09:00:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+KL	0	19:49:17.946	Core 1	2026.08.25 10:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+MF	0	19:49:17.946	Core 1	2026.08.25 10:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=13.00 max=40.00
+FE	0	19:49:17.946	Core 1	2026.08.25 10:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+CJ	0	19:49:17.946	Core 1	2026.08.25 10:05:00   ORB [GBPUSD / 26021102] ORB|0|20260825 confirmed close crossing LONG
+NQ	0	19:49:17.946	Core 1	2026.08.25 10:05:00   market buy 0.04 GBPUSD sl: 1.36255 tp: 1.36621 (1.36364 / 1.36377)
+QP	0	19:49:17.946	Core 1	2026.08.25 10:05:00   deal #42 buy 0.04 GBPUSD at 1.36377 done (based on order #42)
+QR	0	19:49:17.946	Core 1	2026.08.25 10:05:00   deal performed [#42 buy 0.04 GBPUSD at 1.36377]
+GD	0	19:49:17.946	Core 1	2026.08.25 10:05:00   order performed buy 0.04 at 1.36377 [#42 buy 0.04 GBPUSD at 1.36377]
+NF	0	19:49:17.946	Core 1	2026.08.25 10:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260825 BUY entry=1.36377 SL=1.36255 TP=1.36621 lots=0.04000000
+DP	0	19:49:17.946	Core 1	2026.08.25 10:05:00   ORB [GBPUSD / 26021102] Recovered position 42 original risk=0.00122
+JK	0	19:49:17.946	Core 1	2026.08.25 10:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.36377 fill=1.36377 SL=1.36255 TP=1.36621 lots=0.04000000
+IN	0	19:49:17.946	Core 1	2026.08.25 12:11:54   position modified [#42 buy 0.04 GBPUSD 1.36377 sl: 1.36377 tp: 1.36621]
+ON	0	19:49:17.946	Core 1	2026.08.25 12:11:54   ORB [GBPUSD / 26021102] SL improved to 1.36377
+NF	0	19:49:17.946	Core 1	2026.08.25 13:14:07   stop loss triggered #42 buy 0.04 GBPUSD 1.36377 sl: 1.36377 tp: 1.36621 [#43 sell 0.04 GBPUSD at 1.36377]
+QS	0	19:49:17.946	Core 1	2026.08.25 13:14:07   deal #43 sell 0.04 GBPUSD at 1.36377 done (based on order #43)
+DI	0	19:49:17.946	Core 1	2026.08.25 13:14:07   deal performed [#43 sell 0.04 GBPUSD at 1.36377]
+DH	0	19:49:17.946	Core 1	2026.08.25 13:14:07   order performed sell 0.04 at 1.36377 [#43 sell 0.04 GBPUSD at 1.36377]
+PJ	0	19:49:17.946	Core 1	2026.08.25 13:14:07   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.36377 fill=1.36377 SL=1.36255 TP=1.36621 lots=0.04000000
+PD	0	19:49:17.946	Core 1	2026.08.26 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260826 equity baseline 995.36
+HH	0	19:49:17.946	Core 1	2026.08.26 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260826 range high=1.36353 low=1.36313 server [2026.08.26 08:00,2026.08.26 08:30)
+CM	0	19:49:17.946	Core 1	2026.08.26 09:35:00   ORB [GBPUSD / 26021102] PASS session weekday
+CG	0	19:49:17.946	Core 1	2026.08.26 09:35:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+FI	0	19:49:17.946	Core 1	2026.08.26 09:35:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+LR	0	19:49:17.946	Core 1	2026.08.26 10:10:00   ORB [GBPUSD / 26021102] PASS session weekday
+HS	0	19:49:17.946	Core 1	2026.08.26 10:10:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+GO	0	19:49:17.946	Core 1	2026.08.26 10:10:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+GD	0	19:49:17.946	Core 1	2026.08.26 10:10:00   ORB [GBPUSD / 26021102] ORB|0|20260826 confirmed close crossing LONG
+RK	0	19:49:17.946	Core 1	2026.08.26 10:10:00   market buy 0.06 GBPUSD sl: 1.36313 tp: 1.36556 (1.36386 / 1.36394)
+IF	0	19:49:17.946	Core 1	2026.08.26 10:10:00   deal #44 buy 0.06 GBPUSD at 1.36394 done (based on order #44)
+CH	0	19:49:17.946	Core 1	2026.08.26 10:10:00   deal performed [#44 buy 0.06 GBPUSD at 1.36394]
+HN	0	19:49:17.946	Core 1	2026.08.26 10:10:00   order performed buy 0.06 at 1.36394 [#44 buy 0.06 GBPUSD at 1.36394]
+CL	0	19:49:17.946	Core 1	2026.08.26 10:10:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260826 BUY entry=1.36394 SL=1.36313 TP=1.36556 lots=0.06000000
+KN	0	19:49:17.946	Core 1	2026.08.26 10:10:00   ORB [GBPUSD / 26021102] Recovered position 44 original risk=0.00081
+EQ	0	19:49:17.946	Core 1	2026.08.26 10:10:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.36394 fill=1.36394 SL=1.36313 TP=1.36556 lots=0.06000000
+JI	0	19:49:17.946	Core 1	2026.08.26 10:54:25   stop loss triggered #44 buy 0.06 GBPUSD 1.36394 sl: 1.36313 tp: 1.36556 [#45 sell 0.06 GBPUSD at 1.36313]
+GF	0	19:49:17.946	Core 1	2026.08.26 10:54:25   deal #45 sell 0.06 GBPUSD at 1.36313 done (based on order #45)
+DD	0	19:49:17.946	Core 1	2026.08.26 10:54:25   deal performed [#45 sell 0.06 GBPUSD at 1.36313]
+PM	0	19:49:17.946	Core 1	2026.08.26 10:54:25   order performed sell 0.06 at 1.36313 [#45 sell 0.06 GBPUSD at 1.36313]
+IM	0	19:49:17.946	Core 1	2026.08.26 10:54:25   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.36394 fill=1.36313 SL=1.36313 TP=1.36556 lots=0.06000000
+QK	0	19:49:17.946	Core 1	2026.08.27 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260827 equity baseline 990.50
+QS	0	19:49:17.946	Core 1	2026.08.27 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260827 range high=1.35911 low=1.35859 server [2026.08.27 08:00,2026.08.27 08:30)
+OF	0	19:49:17.946	Core 1	2026.08.27 10:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+LL	0	19:49:17.946	Core 1	2026.08.27 10:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+NN	0	19:49:17.946	Core 1	2026.08.27 10:05:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+NO	0	19:49:17.946	Core 1	2026.08.27 11:10:00   ORB [GBPUSD / 26021102] PASS session weekday
+EE	0	19:49:17.946	Core 1	2026.08.27 11:10:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+KG	0	19:49:17.946	Core 1	2026.08.27 11:10:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+EG	0	19:49:17.946	Core 1	2026.08.27 11:35:00   ORB [GBPUSD / 26021102] PASS session weekday
+RM	0	19:49:17.946	Core 1	2026.08.27 11:35:00   ORB [GBPUSD / 26021102] PASS spread points actual=9.00 max=40.00
+JM	0	19:49:17.946	Core 1	2026.08.27 11:35:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+QO	0	19:49:17.946	Core 1	2026.08.27 11:35:00   ORB [GBPUSD / 26021102] ORB|0|20260827 confirmed close crossing SHORT
+EF	0	19:49:17.946	Core 1	2026.08.27 11:35:00   market sell 0.07 GBPUSD sl: 1.35911 tp: 1.35707 (1.35843 / 1.35852)
+ED	0	19:49:17.946	Core 1	2026.08.27 11:35:00   deal #46 sell 0.07 GBPUSD at 1.35843 done (based on order #46)
+KJ	0	19:49:17.946	Core 1	2026.08.27 11:35:00   deal performed [#46 sell 0.07 GBPUSD at 1.35843]
+GK	0	19:49:17.946	Core 1	2026.08.27 11:35:00   order performed sell 0.07 at 1.35843 [#46 sell 0.07 GBPUSD at 1.35843]
+FR	0	19:49:17.946	Core 1	2026.08.27 11:35:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260827 SELL entry=1.35843 SL=1.35911 TP=1.35707 lots=0.07000000
+KK	0	19:49:17.946	Core 1	2026.08.27 11:35:00   ORB [GBPUSD / 26021102] Recovered position 46 original risk=0.00068
+CI	0	19:49:17.946	Core 1	2026.08.27 11:35:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.35843 fill=1.35843 SL=1.35911 TP=1.35707 lots=0.07000000
+QF	0	19:49:17.946	Core 1	2026.08.27 12:03:49   position modified [#46 sell 0.07 GBPUSD 1.35843 sl: 1.35843 tp: 1.35707]
+CG	0	19:49:17.946	Core 1	2026.08.27 12:03:49   ORB [GBPUSD / 26021102] SL improved to 1.35843
+OO	0	19:49:17.946	Core 1	2026.08.27 13:23:27   stop loss triggered #46 sell 0.07 GBPUSD 1.35843 sl: 1.35843 tp: 1.35707 [#47 buy 0.07 GBPUSD at 1.35843]
+GG	0	19:49:17.946	Core 1	2026.08.27 13:23:27   deal #47 buy 0.07 GBPUSD at 1.35843 done (based on order #47)
+LI	0	19:49:17.946	Core 1	2026.08.27 13:23:27   deal performed [#47 buy 0.07 GBPUSD at 1.35843]
+RO	0	19:49:17.946	Core 1	2026.08.27 13:23:27   order performed buy 0.07 at 1.35843 [#47 buy 0.07 GBPUSD at 1.35843]
+MN	0	19:49:17.946	Core 1	2026.08.27 13:23:27   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.35843 fill=1.35843 SL=1.35911 TP=1.35707 lots=0.07000000
+KM	0	19:49:17.946	Core 1	2026.08.28 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260828 equity baseline 990.50
+FQ	0	19:49:17.946	Core 1	2026.08.28 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260828 range high=1.35895 low=1.35879 server [2026.08.28 08:00,2026.08.28 08:30)
+LD	0	19:49:17.946	Core 1	2026.08.28 09:10:00   ORB [GBPUSD / 26021102] PASS session weekday
+LN	0	19:49:17.946	Core 1	2026.08.28 09:10:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+MP	0	19:49:17.946	Core 1	2026.08.28 09:10:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+KM	0	19:49:17.946	Core 1	2026.08.28 09:25:01   ORB [GBPUSD / 26021102] PASS session weekday
+QG	0	19:49:17.946	Core 1	2026.08.28 09:25:01   ORB [GBPUSD / 26021102] PASS spread points actual=13.00 max=40.00
+RI	0	19:49:17.946	Core 1	2026.08.28 09:25:01   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+JR	0	19:49:17.946	Core 1	2026.08.28 10:20:01   ORB [GBPUSD / 26021102] PASS session weekday
+KS	0	19:49:17.946	Core 1	2026.08.28 10:20:01   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+MO	0	19:49:17.946	Core 1	2026.08.28 10:20:01   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+KI	0	19:49:17.946	Core 1	2026.08.28 10:20:01   ORB [GBPUSD / 26021102] ORB|0|20260828 confirmed close crossing SHORT
+OD	0	19:49:17.946	Core 1	2026.08.28 10:20:01   market sell 0.07 GBPUSD sl: 1.35895 tp: 1.35706 (1.35832 / 1.35839)
+PF	0	19:49:17.946	Core 1	2026.08.28 10:20:01   deal #48 sell 0.07 GBPUSD at 1.35832 done (based on order #48)
+HG	0	19:49:17.946	Core 1	2026.08.28 10:20:01   deal performed [#48 sell 0.07 GBPUSD at 1.35832]
+FM	0	19:49:17.946	Core 1	2026.08.28 10:20:01   order performed sell 0.07 at 1.35832 [#48 sell 0.07 GBPUSD at 1.35832]
+FQ	0	19:49:17.946	Core 1	2026.08.28 10:20:01   ORB [GBPUSD / 26021102] Accepted ORB|0|20260828 SELL entry=1.35832 SL=1.35895 TP=1.35706 lots=0.07000000
+GI	0	19:49:17.946	Core 1	2026.08.28 10:20:01   ORB [GBPUSD / 26021102] Recovered position 48 original risk=0.00063
+HO	0	19:49:17.946	Core 1	2026.08.28 10:20:01   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.35832 fill=1.35832 SL=1.35895 TP=1.35706 lots=0.07000000
+PJ	0	19:49:17.946	Core 1	2026.08.28 10:44:11   stop loss triggered #48 sell 0.07 GBPUSD 1.35832 sl: 1.35895 tp: 1.35706 [#49 buy 0.07 GBPUSD at 1.35895]
+DH	0	19:49:17.946	Core 1	2026.08.28 10:44:11   deal #49 buy 0.07 GBPUSD at 1.35895 done (based on order #49)
+MJ	0	19:49:17.946	Core 1	2026.08.28 10:44:11   deal performed [#49 buy 0.07 GBPUSD at 1.35895]
+JL	0	19:49:17.946	Core 1	2026.08.28 10:44:11   order performed buy 0.07 at 1.35895 [#49 buy 0.07 GBPUSD at 1.35895]
+DS	0	19:49:17.946	Core 1	2026.08.28 10:44:11   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.35832 fill=1.35895 SL=1.35895 TP=1.35706 lots=0.07000000
+GH	0	19:49:17.946	Core 1	2026.08.31 00:00:05   ORB [GBPUSD / 26021102] Broker day 20260831 equity baseline 986.09
+PD	0	19:49:17.946	Core 1	2026.08.31 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260831 range high=1.35465 low=1.35410 server [2026.08.31 08:00,2026.08.31 08:30)
+DI	0	19:49:17.946	Core 1	2026.08.31 09:20:01   ORB [GBPUSD / 26021102] PASS session weekday
+EH	0	19:49:17.946	Core 1	2026.08.31 09:20:01   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+OM	0	19:49:17.946	Core 1	2026.08.31 09:20:01   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+IN	0	19:49:17.946	Core 1	2026.08.31 09:40:00   ORB [GBPUSD / 26021102] PASS session weekday
+MG	0	19:49:17.946	Core 1	2026.08.31 09:40:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+NF	0	19:49:17.946	Core 1	2026.08.31 09:40:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+RG	0	19:49:17.946	Core 1	2026.08.31 10:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+ON	0	19:49:17.946	Core 1	2026.08.31 10:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+MR	0	19:49:17.946	Core 1	2026.08.31 10:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+GN	0	19:49:17.946	Core 1	2026.08.31 10:05:00   ORB [GBPUSD / 26021102] ORB|0|20260831 confirmed close crossing SHORT
+LQ	0	19:49:17.946	Core 1	2026.08.31 10:05:00   market sell 0.07 GBPUSD sl: 1.35465 tp: 1.35261 (1.35397 / 1.35404)
+PD	0	19:49:17.946	Core 1	2026.08.31 10:05:00   deal #50 sell 0.07 GBPUSD at 1.35397 done (based on order #50)
+CJ	0	19:49:17.946	Core 1	2026.08.31 10:05:00   deal performed [#50 sell 0.07 GBPUSD at 1.35397]
+QK	0	19:49:17.946	Core 1	2026.08.31 10:05:00   order performed sell 0.07 at 1.35397 [#50 sell 0.07 GBPUSD at 1.35397]
+CR	0	19:49:17.946	Core 1	2026.08.31 10:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260831 SELL entry=1.35397 SL=1.35465 TP=1.35261 lots=0.07000000
+EK	0	19:49:17.946	Core 1	2026.08.31 10:05:00   ORB [GBPUSD / 26021102] Recovered position 50 original risk=0.00068
+IH	0	19:49:17.946	Core 1	2026.08.31 10:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.35397 fill=1.35397 SL=1.35465 TP=1.35261 lots=0.07000000
+EE	0	19:49:17.946	Core 1	2026.08.31 10:22:01   stop loss triggered #50 sell 0.07 GBPUSD 1.35397 sl: 1.35465 tp: 1.35261 [#51 buy 0.07 GBPUSD at 1.35465]
+HM	0	19:49:17.946	Core 1	2026.08.31 10:22:01   deal #51 buy 0.07 GBPUSD at 1.35465 done (based on order #51)
+RG	0	19:49:17.946	Core 1	2026.08.31 10:22:01   deal performed [#51 buy 0.07 GBPUSD at 1.35465]
+DI	0	19:49:17.946	Core 1	2026.08.31 10:22:01   order performed buy 0.07 at 1.35465 [#51 buy 0.07 GBPUSD at 1.35465]
+EE	0	19:49:17.946	Core 1	2026.08.31 10:22:01   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.35397 fill=1.35465 SL=1.35465 TP=1.35261 lots=0.07000000
+GF	0	19:49:17.946	Core 1	2026.09.01 00:00:01   ORB [GBPUSD / 26021102] Broker day 20260901 equity baseline 981.33
+DG	0	19:49:17.946	Core 1	2026.09.01 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260901 range high=1.35468 low=1.35424 server [2026.09.01 08:00,2026.09.01 08:30)
+MJ	0	19:49:17.946	Core 1	2026.09.01 08:50:04   ORB [GBPUSD / 26021102] PASS session weekday
+EJ	0	19:49:17.946	Core 1	2026.09.01 08:50:04   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+JK	0	19:49:17.946	Core 1	2026.09.01 08:50:04   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+PS	0	19:49:17.946	Core 1	2026.09.01 09:25:00   ORB [GBPUSD / 26021102] PASS session weekday
+HQ	0	19:49:17.946	Core 1	2026.09.01 09:25:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+KI	0	19:49:17.946	Core 1	2026.09.01 09:25:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+KJ	0	19:49:17.946	Core 1	2026.09.01 09:25:00   ORB [GBPUSD / 26021102] ORB|0|20260901 confirmed close crossing SHORT
+RJ	0	19:49:17.946	Core 1	2026.09.01 09:25:00   market sell 0.07 GBPUSD sl: 1.35468 tp: 1.35261 (1.35399 / 1.35407)
+HH	0	19:49:17.946	Core 1	2026.09.01 09:25:00   deal #52 sell 0.07 GBPUSD at 1.35399 done (based on order #52)
+QF	0	19:49:17.946	Core 1	2026.09.01 09:25:00   deal performed [#52 sell 0.07 GBPUSD at 1.35399]
+MO	0	19:49:17.946	Core 1	2026.09.01 09:25:00   order performed sell 0.07 at 1.35399 [#52 sell 0.07 GBPUSD at 1.35399]
+FN	0	19:49:17.946	Core 1	2026.09.01 09:25:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260901 SELL entry=1.35399 SL=1.35468 TP=1.35261 lots=0.07000000
+JO	0	19:49:17.946	Core 1	2026.09.01 09:25:00   ORB [GBPUSD / 26021102] Recovered position 52 original risk=0.00069
+PM	0	19:49:17.946	Core 1	2026.09.01 09:25:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.35399 fill=1.35399 SL=1.35468 TP=1.35261 lots=0.07000000
+DJ	0	19:49:17.946	Core 1	2026.09.01 10:37:33   position modified [#52 sell 0.07 GBPUSD 1.35399 sl: 1.35399 tp: 1.35261]
+JS	0	19:49:17.946	Core 1	2026.09.01 10:37:33   ORB [GBPUSD / 26021102] SL improved to 1.35399
+JS	0	19:49:17.946	Core 1	2026.09.01 11:05:35   stop loss triggered #52 sell 0.07 GBPUSD 1.35399 sl: 1.35399 tp: 1.35261 [#53 buy 0.07 GBPUSD at 1.35399]
+MS	0	19:49:17.946	Core 1	2026.09.01 11:05:35   deal #53 buy 0.07 GBPUSD at 1.35399 done (based on order #53)
+EM	0	19:49:17.946	Core 1	2026.09.01 11:05:35   deal performed [#53 buy 0.07 GBPUSD at 1.35399]
+KS	0	19:49:17.946	Core 1	2026.09.01 11:05:35   order performed buy 0.07 at 1.35399 [#53 buy 0.07 GBPUSD at 1.35399]
+MJ	0	19:49:17.946	Core 1	2026.09.01 11:05:35   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.35399 fill=1.35399 SL=1.35468 TP=1.35261 lots=0.07000000
+NQ	0	19:49:17.946	Core 1	2026.09.02 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260902 equity baseline 981.33
+PM	0	19:49:17.946	Core 1	2026.09.02 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260902 range high=1.35023 low=1.34943 server [2026.09.02 08:00,2026.09.02 08:30)
+IP	0	19:49:17.946	Core 1	2026.09.02 08:55:00   ORB [GBPUSD / 26021102] PASS session weekday
+MQ	0	19:49:17.946	Core 1	2026.09.02 08:55:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+FD	0	19:49:17.946	Core 1	2026.09.02 08:55:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+II	0	19:49:17.946	Core 1	2026.09.02 09:10:00   ORB [GBPUSD / 26021102] PASS session weekday
+DK	0	19:49:17.946	Core 1	2026.09.02 09:10:00   ORB [GBPUSD / 26021102] PASS spread points actual=12.00 max=40.00
+DM	0	19:49:17.946	Core 1	2026.09.02 09:10:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+EN	0	19:49:17.946	Core 1	2026.09.02 09:25:00   ORB [GBPUSD / 26021102] PASS session weekday
+PG	0	19:49:17.946	Core 1	2026.09.02 09:25:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+JF	0	19:49:17.946	Core 1	2026.09.02 09:25:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+PG	0	19:49:17.946	Core 1	2026.09.02 10:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+IM	0	19:49:17.946	Core 1	2026.09.02 10:00:00   ORB [GBPUSD / 26021102] PASS spread points actual=12.00 max=40.00
+IR	0	19:49:17.946	Core 1	2026.09.02 10:00:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+LN	0	19:49:17.946	Core 1	2026.09.02 10:00:00   ORB [GBPUSD / 26021102] ORB|0|20260902 confirmed close crossing SHORT
+DQ	0	19:49:17.946	Core 1	2026.09.02 10:00:00   market sell 0.05 GBPUSD sl: 1.35023 tp: 1.34732 (1.34926 / 1.34938)
+EE	0	19:49:17.946	Core 1	2026.09.02 10:00:00   deal #54 sell 0.05 GBPUSD at 1.34926 done (based on order #54)
+NK	0	19:49:17.946	Core 1	2026.09.02 10:00:00   deal performed [#54 sell 0.05 GBPUSD at 1.34926]
+IJ	0	19:49:17.946	Core 1	2026.09.02 10:00:00   order performed sell 0.05 at 1.34926 [#54 sell 0.05 GBPUSD at 1.34926]
+ME	0	19:49:17.946	Core 1	2026.09.02 10:00:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260902 SELL entry=1.34926 SL=1.35023 TP=1.34732 lots=0.05000000
+MJ	0	19:49:17.946	Core 1	2026.09.02 10:00:00   ORB [GBPUSD / 26021102] Recovered position 54 original risk=0.00097
+OH	0	19:49:17.946	Core 1	2026.09.02 10:00:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.34926 fill=1.34926 SL=1.35023 TP=1.34732 lots=0.05000000
+ME	0	19:49:17.946	Core 1	2026.09.02 10:17:05   stop loss triggered #54 sell 0.05 GBPUSD 1.34926 sl: 1.35023 tp: 1.34732 [#55 buy 0.05 GBPUSD at 1.35023]
+MM	0	19:49:17.946	Core 1	2026.09.02 10:17:05   deal #55 buy 0.05 GBPUSD at 1.35023 done (based on order #55)
+GG	0	19:49:17.946	Core 1	2026.09.02 10:17:05   deal performed [#55 buy 0.05 GBPUSD at 1.35023]
+QI	0	19:49:17.946	Core 1	2026.09.02 10:17:05   order performed buy 0.05 at 1.35023 [#55 buy 0.05 GBPUSD at 1.35023]
+KD	0	19:49:17.946	Core 1	2026.09.02 10:17:05   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.34926 fill=1.35023 SL=1.35023 TP=1.34732 lots=0.05000000
+MG	0	19:49:17.946	Core 1	2026.09.03 00:00:03   ORB [GBPUSD / 26021102] Broker day 20260903 equity baseline 976.48
+FG	0	19:49:17.946	Core 1	2026.09.03 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260903 range high=1.34965 low=1.34899 server [2026.09.03 08:00,2026.09.03 08:30)
+HJ	0	19:49:17.946	Core 1	2026.09.03 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+HH	0	19:49:17.946	Core 1	2026.09.03 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+QG	0	19:49:17.946	Core 1	2026.09.03 09:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+CQ	0	19:49:17.946	Core 1	2026.09.03 09:05:00   ORB [GBPUSD / 26021102] ORB|0|20260903 confirmed close crossing SHORT
+FL	0	19:49:17.946	Core 1	2026.09.03 09:05:00   market sell 0.05 GBPUSD sl: 1.34965 tp: 1.34677 (1.34869 / 1.34880)
+KQ	0	19:49:17.946	Core 1	2026.09.03 09:05:00   deal #56 sell 0.05 GBPUSD at 1.34869 done (based on order #56)
+FO	0	19:49:17.946	Core 1	2026.09.03 09:05:00   deal performed [#56 sell 0.05 GBPUSD at 1.34869]
+GF	0	19:49:17.946	Core 1	2026.09.03 09:05:00   order performed sell 0.05 at 1.34869 [#56 sell 0.05 GBPUSD at 1.34869]
+NI	0	19:49:17.946	Core 1	2026.09.03 09:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260903 SELL entry=1.34869 SL=1.34965 TP=1.34677 lots=0.05000000
+LF	0	19:49:17.946	Core 1	2026.09.03 09:05:00   ORB [GBPUSD / 26021102] Recovered position 56 original risk=0.00096
+IG	0	19:49:17.946	Core 1	2026.09.03 09:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.34869 fill=1.34869 SL=1.34965 TP=1.34677 lots=0.05000000
+RR	0	19:49:17.946	Core 1	2026.09.03 09:49:40   stop loss triggered #56 sell 0.05 GBPUSD 1.34869 sl: 1.34965 tp: 1.34677 [#57 buy 0.05 GBPUSD at 1.34965]
+GP	0	19:49:17.946	Core 1	2026.09.03 09:49:40   deal #57 buy 0.05 GBPUSD at 1.34966 done (based on order #57)
+CR	0	19:49:17.946	Core 1	2026.09.03 09:49:40   deal performed [#57 buy 0.05 GBPUSD at 1.34966]
+CD	0	19:49:17.946	Core 1	2026.09.03 09:49:40   order performed buy 0.05 at 1.34966 [#57 buy 0.05 GBPUSD at 1.34965]
+QH	0	19:49:17.946	Core 1	2026.09.03 09:49:40   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.34869 fill=1.34966 SL=1.34965 TP=1.34677 lots=0.05000000
+RS	0	19:49:17.946	Core 1	2026.09.04 00:00:04   ORB [GBPUSD / 26021102] Broker day 20260904 equity baseline 971.63
+GL	0	19:49:17.946	Core 1	2026.09.04 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260904 range high=1.35334 low=1.35296 server [2026.09.04 08:00,2026.09.04 08:30)
+QQ	0	19:49:17.946	Core 1	2026.09.04 08:40:00   ORB [GBPUSD / 26021102] PASS session weekday
+QP	0	19:49:17.946	Core 1	2026.09.04 08:40:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+NE	0	19:49:17.946	Core 1	2026.09.04 08:40:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+NF	0	19:49:17.946	Core 1	2026.09.04 09:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+NO	0	19:49:17.946	Core 1	2026.09.04 09:00:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+QN	0	19:49:17.946	Core 1	2026.09.04 09:00:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+JO	0	19:49:17.946	Core 1	2026.09.04 11:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+IF	0	19:49:17.946	Core 1	2026.09.04 11:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=9.00 max=40.00
+EG	0	19:49:17.946	Core 1	2026.09.04 11:05:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+IK	0	19:49:17.946	Core 1	2026.09.07 00:05:00   ORB [GBPUSD / 26021102] Broker day 20260907 equity baseline 971.63
+LS	0	19:49:17.946	Core 1	2026.09.07 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260907 range high=1.35125 low=1.35093 server [2026.09.07 08:00,2026.09.07 08:30)
+HF	0	19:49:17.946	Core 1	2026.09.07 08:40:00   ORB [GBPUSD / 26021102] PASS session weekday
+HO	0	19:49:17.946	Core 1	2026.09.07 08:40:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+CN	0	19:49:17.946	Core 1	2026.09.07 08:40:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+HO	0	19:49:17.946	Core 1	2026.09.07 08:50:01   ORB [GBPUSD / 26021102] PASS session weekday
+HF	0	19:49:17.946	Core 1	2026.09.07 08:50:01   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+CG	0	19:49:17.946	Core 1	2026.09.07 08:50:01   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+LK	0	19:49:17.946	Core 1	2026.09.08 00:00:02   ORB [GBPUSD / 26021102] Broker day 20260908 equity baseline 971.63
+DF	0	19:49:17.946	Core 1	2026.09.08 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260908 M1 coverage 28/30 (history unavailable or missing minutes)
+OH	0	19:49:17.946	Core 1	2026.09.09 00:00:01   ORB [GBPUSD / 26021102] Broker day 20260909 equity baseline 971.63
+ED	0	19:49:17.946	Core 1	2026.09.09 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260909 range high=1.35548 low=1.35491 server [2026.09.09 08:00,2026.09.09 08:30)
+HH	0	19:49:17.946	Core 1	2026.09.09 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+EK	0	19:49:17.946	Core 1	2026.09.09 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=12.00 max=40.00
+EP	0	19:49:17.946	Core 1	2026.09.09 09:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+EN	0	19:49:17.946	Core 1	2026.09.09 09:05:00   ORB [GBPUSD / 26021102] ORB|0|20260909 confirmed close crossing LONG
+ML	0	19:49:17.946	Core 1	2026.09.09 09:05:00   market buy 0.05 GBPUSD sl: 1.35491 tp: 1.35737 (1.35561 / 1.35573)
+FL	0	19:49:17.946	Core 1	2026.09.09 09:05:00   deal #58 buy 0.05 GBPUSD at 1.35573 done (based on order #58)
+KG	0	19:49:17.946	Core 1	2026.09.09 09:05:00   deal performed [#58 buy 0.05 GBPUSD at 1.35573]
+EI	0	19:49:17.946	Core 1	2026.09.09 09:05:00   order performed buy 0.05 at 1.35573 [#58 buy 0.05 GBPUSD at 1.35573]
+PI	0	19:49:17.946	Core 1	2026.09.09 09:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260909 BUY entry=1.35573 SL=1.35491 TP=1.35737 lots=0.05000000
+CE	0	19:49:17.946	Core 1	2026.09.09 09:05:00   ORB [GBPUSD / 26021102] Recovered position 58 original risk=0.00082
+RF	0	19:49:17.946	Core 1	2026.09.09 09:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.35573 fill=1.35573 SL=1.35491 TP=1.35737 lots=0.05000000
+NK	0	19:49:17.946	Core 1	2026.09.09 10:11:22   position modified [#58 buy 0.05 GBPUSD 1.35573 sl: 1.35573 tp: 1.35737]
+RI	0	19:49:17.946	Core 1	2026.09.09 10:11:22   ORB [GBPUSD / 26021102] SL improved to 1.35573
+MI	0	19:49:17.946	Core 1	2026.09.09 10:53:16   stop loss triggered #58 buy 0.05 GBPUSD 1.35573 sl: 1.35573 tp: 1.35737 [#59 sell 0.05 GBPUSD at 1.35573]
+NF	0	19:49:17.946	Core 1	2026.09.09 10:53:16   deal #59 sell 0.05 GBPUSD at 1.35573 done (based on order #59)
+ND	0	19:49:17.946	Core 1	2026.09.09 10:53:16   deal performed [#59 sell 0.05 GBPUSD at 1.35573]
+RM	0	19:49:17.946	Core 1	2026.09.09 10:53:16   order performed sell 0.05 at 1.35573 [#59 sell 0.05 GBPUSD at 1.35573]
+HM	0	19:49:17.946	Core 1	2026.09.09 10:53:16   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.35573 fill=1.35573 SL=1.35491 TP=1.35737 lots=0.05000000
+OK	0	19:49:17.946	Core 1	2026.09.10 00:00:01   ORB [GBPUSD / 26021102] Broker day 20260910 equity baseline 971.63
+JS	0	19:49:17.946	Core 1	2026.09.10 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260910 range high=1.35556 low=1.35521 server [2026.09.10 08:00,2026.09.10 08:30)
+KI	0	19:49:17.946	Core 1	2026.09.10 09:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+OL	0	19:49:17.946	Core 1	2026.09.10 09:00:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+RS	0	19:49:17.946	Core 1	2026.09.10 09:00:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+JQ	0	19:49:17.946	Core 1	2026.09.10 09:00:00   ORB [GBPUSD / 26021102] ORB|0|20260910 confirmed close crossing LONG
+HO	0	19:49:17.946	Core 1	2026.09.10 09:00:00   market buy 0.07 GBPUSD sl: 1.35521 tp: 1.35728 (1.35579 / 1.35590)
+DM	0	19:49:17.946	Core 1	2026.09.10 09:00:00   deal #60 buy 0.07 GBPUSD at 1.35590 done (based on order #60)
+DD	0	19:49:17.946	Core 1	2026.09.10 09:00:00   deal performed [#60 buy 0.07 GBPUSD at 1.35590]
+GJ	0	19:49:17.946	Core 1	2026.09.10 09:00:00   order performed buy 0.07 at 1.35590 [#60 buy 0.07 GBPUSD at 1.35590]
+FH	0	19:49:17.946	Core 1	2026.09.10 09:00:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260910 BUY entry=1.35590 SL=1.35521 TP=1.35728 lots=0.07000000
+FJ	0	19:49:17.946	Core 1	2026.09.10 09:00:00   ORB [GBPUSD / 26021102] Recovered position 60 original risk=0.00069
+GE	0	19:49:17.946	Core 1	2026.09.10 09:00:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.35590 fill=1.35590 SL=1.35521 TP=1.35728 lots=0.07000000
+JE	0	19:49:17.946	Core 1	2026.09.10 10:04:10   stop loss triggered #60 buy 0.07 GBPUSD 1.35590 sl: 1.35521 tp: 1.35728 [#61 sell 0.07 GBPUSD at 1.35521]
+NR	0	19:49:17.946	Core 1	2026.09.10 10:04:10   deal #61 sell 0.07 GBPUSD at 1.35519 done (based on order #61)
+GH	0	19:49:17.946	Core 1	2026.09.10 10:04:10   deal performed [#61 sell 0.07 GBPUSD at 1.35519]
+DI	0	19:49:17.946	Core 1	2026.09.10 10:04:10   order performed sell 0.07 at 1.35519 [#61 sell 0.07 GBPUSD at 1.35521]
+KI	0	19:49:17.946	Core 1	2026.09.10 10:04:10   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.35590 fill=1.35519 SL=1.35521 TP=1.35728 lots=0.07000000
+LG	0	19:49:17.946	Core 1	2026.09.11 00:00:05   ORB [GBPUSD / 26021102] Broker day 20260911 equity baseline 966.66
+CH	0	19:49:17.946	Core 1	2026.09.11 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260911 range high=1.35090 low=1.35011 server [2026.09.11 08:00,2026.09.11 08:30)
+OM	0	19:49:17.946	Core 1	2026.09.11 08:40:02   ORB [GBPUSD / 26021102] PASS session weekday
+GK	0	19:49:17.946	Core 1	2026.09.11 08:40:02   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+DJ	0	19:49:17.946	Core 1	2026.09.11 08:40:02   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+NR	0	19:49:17.946	Core 1	2026.09.11 09:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+ML	0	19:49:17.946	Core 1	2026.09.11 09:00:00   ORB [GBPUSD / 26021102] BLOCK spread points actual=81.00 max=40.00
+IS	0	19:49:17.946	Core 1	2026.09.14 00:01:03   ORB [GBPUSD / 26021102] Broker day 20260914 equity baseline 966.66
+GK	0	19:49:17.946	Core 1	2026.09.14 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260914 range high=1.35035 low=1.34992 server [2026.09.14 08:00,2026.09.14 08:30)
+IN	0	19:49:17.946	Core 1	2026.09.14 09:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+QG	0	19:49:17.946	Core 1	2026.09.14 09:00:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+NF	0	19:49:17.946	Core 1	2026.09.14 09:00:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+JG	0	19:49:17.946	Core 1	2026.09.14 09:10:00   ORB [GBPUSD / 26021102] PASS session weekday
+CN	0	19:49:17.946	Core 1	2026.09.14 09:10:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+ER	0	19:49:17.946	Core 1	2026.09.14 09:10:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+IN	0	19:49:17.946	Core 1	2026.09.14 09:10:00   ORB [GBPUSD / 26021102] ORB|0|20260914 confirmed close crossing SHORT
+PQ	0	19:49:17.946	Core 1	2026.09.14 09:10:00   market sell 0.05 GBPUSD sl: 1.35035 tp: 1.34765 (1.34945 / 1.34952)
+JD	0	19:49:17.946	Core 1	2026.09.14 09:10:00   deal #62 sell 0.05 GBPUSD at 1.34945 done (based on order #62)
+RJ	0	19:49:17.946	Core 1	2026.09.14 09:10:00   deal performed [#62 sell 0.05 GBPUSD at 1.34945]
+FK	0	19:49:17.946	Core 1	2026.09.14 09:10:00   order performed sell 0.05 at 1.34945 [#62 sell 0.05 GBPUSD at 1.34945]
+LR	0	19:49:17.946	Core 1	2026.09.14 09:10:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260914 SELL entry=1.34945 SL=1.35035 TP=1.34765 lots=0.05000000
+KK	0	19:49:17.946	Core 1	2026.09.14 09:10:00   ORB [GBPUSD / 26021102] Recovered position 62 original risk=0.00090
+LH	0	19:49:17.946	Core 1	2026.09.14 09:10:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.34945 fill=1.34945 SL=1.35035 TP=1.34765 lots=0.05000000
+PG	0	19:49:17.946	Core 1	2026.09.14 11:04:55   position modified [#62 sell 0.05 GBPUSD 1.34945 sl: 1.34945 tp: 1.34765]
+CH	0	19:49:17.946	Core 1	2026.09.14 11:04:55   ORB [GBPUSD / 26021102] SL improved to 1.34945
+QI	0	19:49:17.946	Core 1	2026.09.14 12:15:23   take profit triggered #62 sell 0.05 GBPUSD 1.34945 sl: 1.34945 tp: 1.34765 [#63 buy 0.05 GBPUSD at 1.34765]
+NF	0	19:49:17.946	Core 1	2026.09.14 12:15:23   deal #63 buy 0.05 GBPUSD at 1.34765 done (based on order #63)
+KH	0	19:49:17.946	Core 1	2026.09.14 12:15:23   deal performed [#63 buy 0.05 GBPUSD at 1.34765]
+IN	0	19:49:17.946	Core 1	2026.09.14 12:15:23   order performed buy 0.05 at 1.34765 [#63 buy 0.05 GBPUSD at 1.34765]
+PQ	0	19:49:17.946	Core 1	2026.09.14 12:15:23   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.34945 fill=1.34765 SL=1.35035 TP=1.34765 lots=0.05000000
+EJ	0	19:49:17.946	Core 1	2026.09.15 00:00:06   ORB [GBPUSD / 26021102] Broker day 20260915 equity baseline 975.66
+PR	0	19:49:17.946	Core 1	2026.09.15 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260915 range high=1.34856 low=1.34823 server [2026.09.15 08:00,2026.09.15 08:30)
+HG	0	19:49:17.946	Core 1	2026.09.15 09:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+KP	0	19:49:17.946	Core 1	2026.09.15 09:00:00   ORB [GBPUSD / 26021102] BLOCK spread points actual=54.00 max=40.00
+QN	0	19:49:17.946	Core 1	2026.09.16 00:00:02   ORB [GBPUSD / 26021102] Broker day 20260916 equity baseline 975.66
+NN	0	19:49:17.946	Core 1	2026.09.16 08:30:02   ORB [GBPUSD / 26021102] ORB|0|20260916 range high=1.34885 low=1.34830 server [2026.09.16 08:00,2026.09.16 08:30)
+RR	0	19:49:17.946	Core 1	2026.09.16 08:55:00   ORB [GBPUSD / 26021102] PASS session weekday
+FR	0	19:49:17.946	Core 1	2026.09.16 08:55:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+ES	0	19:49:17.946	Core 1	2026.09.16 08:55:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+LK	0	19:49:17.946	Core 1	2026.09.16 09:25:00   ORB [GBPUSD / 26021102] PASS session weekday
+QJ	0	19:49:17.946	Core 1	2026.09.16 09:25:00   ORB [GBPUSD / 26021102] PASS spread points actual=12.00 max=40.00
+QQ	0	19:49:17.946	Core 1	2026.09.16 09:25:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+KR	0	19:49:17.946	Core 1	2026.09.16 09:25:00   ORB [GBPUSD / 26021102] ORB|0|20260916 confirmed close crossing SHORT
+RR	0	19:49:17.946	Core 1	2026.09.16 09:25:00   market sell 0.06 GBPUSD sl: 1.34885 tp: 1.34651 (1.34807 / 1.34819)
+RP	0	19:49:17.946	Core 1	2026.09.16 09:25:00   deal #64 sell 0.06 GBPUSD at 1.34807 done (based on order #64)
+DN	0	19:49:17.946	Core 1	2026.09.16 09:25:00   deal performed [#64 sell 0.06 GBPUSD at 1.34807]
+LG	0	19:49:17.946	Core 1	2026.09.16 09:25:00   order performed sell 0.06 at 1.34807 [#64 sell 0.06 GBPUSD at 1.34807]
+JF	0	19:49:17.946	Core 1	2026.09.16 09:25:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260916 SELL entry=1.34807 SL=1.34885 TP=1.34651 lots=0.06000000
+GG	0	19:49:17.946	Core 1	2026.09.16 09:25:00   ORB [GBPUSD / 26021102] Recovered position 64 original risk=0.00078
+EE	0	19:49:17.946	Core 1	2026.09.16 09:25:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.34807 fill=1.34807 SL=1.34885 TP=1.34651 lots=0.06000000
+FR	0	19:49:17.946	Core 1	2026.09.16 10:55:13   position modified [#64 sell 0.06 GBPUSD 1.34807 sl: 1.34807 tp: 1.34651]
+MK	0	19:49:17.946	Core 1	2026.09.16 10:55:13   ORB [GBPUSD / 26021102] SL improved to 1.34807
+LJ	0	19:49:24.059	Core 1	2026.09.16 14:09:44   take profit triggered #64 sell 0.06 GBPUSD 1.34807 sl: 1.34807 tp: 1.34651 [#65 buy 0.06 GBPUSD at 1.34651]
+KJ	0	19:49:24.059	Core 1	2026.09.16 14:09:44   deal #65 buy 0.06 GBPUSD at 1.34650 done (based on order #65)
+PE	0	19:49:24.059	Core 1	2026.09.16 14:09:44   deal performed [#65 buy 0.06 GBPUSD at 1.34650]
+IK	0	19:49:24.059	Core 1	2026.09.16 14:09:44   order performed buy 0.06 at 1.34650 [#65 buy 0.06 GBPUSD at 1.34651]
+PR	0	19:49:24.059	Core 1	2026.09.16 14:09:44   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.34807 fill=1.34650 SL=1.34885 TP=1.34651 lots=0.06000000
+LI	0	19:49:24.059	Core 1	2026.09.17 00:00:05   ORB [GBPUSD / 26021102] Broker day 20260917 equity baseline 985.08
+EE	0	19:49:24.059	Core 1	2026.09.17 08:30:03   ORB [GBPUSD / 26021102] ORB|0|20260917 range high=1.33822 low=1.33768 server [2026.09.17 08:00,2026.09.17 08:30)
+OK	0	19:49:24.059	Core 1	2026.09.17 09:15:00   ORB [GBPUSD / 26021102] PASS session weekday
+RI	0	19:49:24.059	Core 1	2026.09.17 09:15:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+DL	0	19:49:24.059	Core 1	2026.09.17 09:15:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+CP	0	19:49:24.059	Core 1	2026.09.17 11:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+GS	0	19:49:24.059	Core 1	2026.09.17 11:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+RE	0	19:49:24.059	Core 1	2026.09.17 11:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+CF	0	19:49:24.059	Core 1	2026.09.18 00:00:06   ORB [GBPUSD / 26021102] Broker day 20260918 equity baseline 985.08
+JF	0	19:49:24.059	Core 1	2026.09.18 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260918 range high=1.33698 low=1.33633 server [2026.09.18 08:00,2026.09.18 08:30)
+MK	0	19:49:24.059	Core 1	2026.09.18 08:35:00   ORB [GBPUSD / 26021102] PASS session weekday
+NI	0	19:49:24.059	Core 1	2026.09.18 08:35:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+DF	0	19:49:24.059	Core 1	2026.09.18 08:35:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+HR	0	19:49:24.059	Core 1	2026.09.18 08:35:00   ORB [GBPUSD / 26021102] ORB|0|20260918 confirmed close crossing SHORT
+FM	0	19:49:24.059	Core 1	2026.09.18 08:35:00   market sell 0.06 GBPUSD sl: 1.33698 tp: 1.33452 (1.33616 / 1.33626)
+HP	0	19:49:24.059	Core 1	2026.09.18 08:35:00   deal #66 sell 0.06 GBPUSD at 1.33616 done (based on order #66)
+PN	0	19:49:24.059	Core 1	2026.09.18 08:35:00   deal performed [#66 sell 0.06 GBPUSD at 1.33616]
+KG	0	19:49:24.059	Core 1	2026.09.18 08:35:00   order performed sell 0.06 at 1.33616 [#66 sell 0.06 GBPUSD at 1.33616]
+GF	0	19:49:24.059	Core 1	2026.09.18 08:35:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260918 SELL entry=1.33616 SL=1.33698 TP=1.33452 lots=0.06000000
+CG	0	19:49:24.059	Core 1	2026.09.18 08:35:00   ORB [GBPUSD / 26021102] Recovered position 66 original risk=0.00082
+ED	0	19:49:24.059	Core 1	2026.09.18 08:35:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.33616 fill=1.33616 SL=1.33698 TP=1.33452 lots=0.06000000
+FQ	0	19:49:24.059	Core 1	2026.09.18 09:20:09   stop loss triggered #66 sell 0.06 GBPUSD 1.33616 sl: 1.33698 tp: 1.33452 [#67 buy 0.06 GBPUSD at 1.33698]
+DQ	0	19:49:24.059	Core 1	2026.09.18 09:20:09   deal #67 buy 0.06 GBPUSD at 1.33700 done (based on order #67)
+IS	0	19:49:24.059	Core 1	2026.09.18 09:20:09   deal performed [#67 buy 0.06 GBPUSD at 1.33700]
+RE	0	19:49:24.059	Core 1	2026.09.18 09:20:09   order performed buy 0.06 at 1.33700 [#67 buy 0.06 GBPUSD at 1.33698]
+EI	0	19:49:24.059	Core 1	2026.09.18 09:20:09   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.33616 fill=1.33700 SL=1.33698 TP=1.33452 lots=0.06000000
+ER	0	19:49:24.059	Core 1	2026.09.21 00:00:01   ORB [GBPUSD / 26021102] Broker day 20260921 equity baseline 980.04
+KK	0	19:49:24.059	Core 1	2026.09.21 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260921 range high=1.33788 low=1.33757 server [2026.09.21 08:00,2026.09.21 08:30)
+QN	0	19:49:24.059	Core 1	2026.09.21 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+JD	0	19:49:24.059	Core 1	2026.09.21 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+HK	0	19:49:24.059	Core 1	2026.09.21 09:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+NE	0	19:49:24.059	Core 1	2026.09.21 09:05:00   ORB [GBPUSD / 26021102] ORB|0|20260921 confirmed close crossing SHORT
+HH	0	19:49:24.059	Core 1	2026.09.21 09:05:00   market sell 0.08 GBPUSD sl: 1.33788 tp: 1.33614 (1.33730 / 1.33740)
+EM	0	19:49:24.059	Core 1	2026.09.21 09:05:00   deal #68 sell 0.08 GBPUSD at 1.33730 done (based on order #68)
+GS	0	19:49:24.059	Core 1	2026.09.21 09:05:00   deal performed [#68 sell 0.08 GBPUSD at 1.33730]
+MR	0	19:49:24.059	Core 1	2026.09.21 09:05:00   order performed sell 0.08 at 1.33730 [#68 sell 0.08 GBPUSD at 1.33730]
+LM	0	19:49:24.059	Core 1	2026.09.21 09:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260921 SELL entry=1.33730 SL=1.33788 TP=1.33614 lots=0.08000000
+HR	0	19:49:24.059	Core 1	2026.09.21 09:05:00   ORB [GBPUSD / 26021102] Recovered position 68 original risk=0.00058
+CS	0	19:49:24.059	Core 1	2026.09.21 09:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.33730 fill=1.33730 SL=1.33788 TP=1.33614 lots=0.08000000
+EN	0	19:49:24.059	Core 1	2026.09.21 09:26:50   stop loss triggered #68 sell 0.08 GBPUSD 1.33730 sl: 1.33788 tp: 1.33614 [#69 buy 0.08 GBPUSD at 1.33788]
+FD	0	19:49:24.059	Core 1	2026.09.21 09:26:50   deal #69 buy 0.08 GBPUSD at 1.33788 done (based on order #69)
+EN	0	19:49:24.059	Core 1	2026.09.21 09:26:50   deal performed [#69 buy 0.08 GBPUSD at 1.33788]
+HP	0	19:49:24.059	Core 1	2026.09.21 09:26:50   order performed buy 0.08 at 1.33788 [#69 buy 0.08 GBPUSD at 1.33788]
+PL	0	19:49:24.059	Core 1	2026.09.21 09:26:50   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.33730 fill=1.33788 SL=1.33788 TP=1.33614 lots=0.08000000
+NO	0	19:49:24.059	Core 1	2026.09.22 00:00:06   ORB [GBPUSD / 26021102] Broker day 20260922 equity baseline 975.40
+HP	0	19:49:24.059	Core 1	2026.09.22 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260922 range high=1.33867 low=1.33839 server [2026.09.22 08:00,2026.09.22 08:30)
+LE	0	19:49:24.059	Core 1	2026.09.22 08:40:00   ORB [GBPUSD / 26021102] PASS session weekday
+PP	0	19:49:24.059	Core 1	2026.09.22 08:40:00   ORB [GBPUSD / 26021102] PASS spread points actual=15.00 max=40.00
+EL	0	19:49:24.059	Core 1	2026.09.22 08:40:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+RH	0	19:49:24.059	Core 1	2026.09.22 08:40:00   ORB [GBPUSD / 26021102] ORB|0|20260922 confirmed close crossing SHORT
+ED	0	19:49:24.059	Core 1	2026.09.22 08:40:00   market sell 0.08 GBPUSD sl: 1.33867 tp: 1.33699 (1.33811 / 1.33826)
+DF	0	19:49:24.059	Core 1	2026.09.22 08:40:00   deal #70 sell 0.08 GBPUSD at 1.33811 done (based on order #70)
+QD	0	19:49:24.059	Core 1	2026.09.22 08:40:00   deal performed [#70 sell 0.08 GBPUSD at 1.33811]
+OM	0	19:49:24.059	Core 1	2026.09.22 08:40:00   order performed sell 0.08 at 1.33811 [#70 sell 0.08 GBPUSD at 1.33811]
+EP	0	19:49:24.059	Core 1	2026.09.22 08:40:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260922 SELL entry=1.33811 SL=1.33867 TP=1.33699 lots=0.08000000
+PI	0	19:49:24.059	Core 1	2026.09.22 08:40:00   ORB [GBPUSD / 26021102] Recovered position 70 original risk=0.00056
+GO	0	19:49:24.059	Core 1	2026.09.22 08:40:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.33811 fill=1.33811 SL=1.33867 TP=1.33699 lots=0.08000000
+CH	0	19:49:24.059	Core 1	2026.09.22 09:05:57   position modified [#70 sell 0.08 GBPUSD 1.33811 sl: 1.33811 tp: 1.33699]
+HE	0	19:49:24.059	Core 1	2026.09.22 09:05:57   ORB [GBPUSD / 26021102] SL improved to 1.33811
+PL	0	19:49:24.059	Core 1	2026.09.22 09:20:20   take profit triggered #70 sell 0.08 GBPUSD 1.33811 sl: 1.33811 tp: 1.33699 [#71 buy 0.08 GBPUSD at 1.33699]
+DD	0	19:49:24.059	Core 1	2026.09.22 09:20:20   deal #71 buy 0.08 GBPUSD at 1.33698 done (based on order #71)
+LN	0	19:49:24.059	Core 1	2026.09.22 09:20:20   deal performed [#71 buy 0.08 GBPUSD at 1.33698]
+RP	0	19:49:24.059	Core 1	2026.09.22 09:20:20   order performed buy 0.08 at 1.33698 [#71 buy 0.08 GBPUSD at 1.33699]
+KL	0	19:49:24.059	Core 1	2026.09.22 09:20:20   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.33811 fill=1.33698 SL=1.33867 TP=1.33699 lots=0.08000000
+GO	0	19:49:24.059	Core 1	2026.09.23 00:00:03   ORB [GBPUSD / 26021102] Broker day 20260923 equity baseline 984.44
+IP	0	19:49:24.059	Core 1	2026.09.23 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260923 range high=1.33172 low=1.33149 server [2026.09.23 08:00,2026.09.23 08:30)
+PE	0	19:49:24.059	Core 1	2026.09.23 08:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+OP	0	19:49:24.059	Core 1	2026.09.23 08:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+IL	0	19:49:24.059	Core 1	2026.09.23 08:45:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+MH	0	19:49:24.059	Core 1	2026.09.23 08:45:00   ORB [GBPUSD / 26021102] ORB|0|20260923 confirmed close crossing SHORT
+IG	0	19:49:24.059	Core 1	2026.09.23 08:45:00   market sell 0.1 GBPUSD sl: 1.33172 tp: 1.33025 (1.33123 / 1.33133)
+IE	0	19:49:24.059	Core 1	2026.09.23 08:45:00   deal #72 sell 0.1 GBPUSD at 1.33123 done (based on order #72)
+PG	0	19:49:24.059	Core 1	2026.09.23 08:45:00   deal performed [#72 sell 0.1 GBPUSD at 1.33123]
+OM	0	19:49:24.059	Core 1	2026.09.23 08:45:00   order performed sell 0.1 at 1.33123 [#72 sell 0.1 GBPUSD at 1.33123]
+GQ	0	19:49:24.059	Core 1	2026.09.23 08:45:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260923 SELL entry=1.33123 SL=1.33172 TP=1.33025 lots=0.10000000
+RN	0	19:49:24.059	Core 1	2026.09.23 08:45:00   ORB [GBPUSD / 26021102] Recovered position 72 original risk=0.00049
+RO	0	19:49:24.059	Core 1	2026.09.23 08:45:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.33123 fill=1.33123 SL=1.33172 TP=1.33025 lots=0.10000000
+CJ	0	19:49:24.059	Core 1	2026.09.23 09:39:09   stop loss triggered #72 sell 0.1 GBPUSD 1.33123 sl: 1.33172 tp: 1.33025 [#73 buy 0.1 GBPUSD at 1.33172]
+RK	0	19:49:24.059	Core 1	2026.09.23 09:39:09   deal #73 buy 0.1 GBPUSD at 1.33172 done (based on order #73)
+RH	0	19:49:24.059	Core 1	2026.09.23 09:39:09   deal performed [#73 buy 0.1 GBPUSD at 1.33172]
+GM	0	19:49:24.059	Core 1	2026.09.23 09:39:09   order performed buy 0.1 at 1.33172 [#73 buy 0.1 GBPUSD at 1.33172]
+QP	0	19:49:24.059	Core 1	2026.09.23 09:39:09   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.33123 fill=1.33172 SL=1.33172 TP=1.33025 lots=0.10000000
+PK	0	19:49:24.059	Core 1	2026.09.24 00:00:03   ORB [GBPUSD / 26021102] Broker day 20260924 equity baseline 979.54
+CS	0	19:49:24.059	Core 1	2026.09.24 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260924 range high=1.32434 low=1.32380 server [2026.09.24 08:00,2026.09.24 08:30)
+CF	0	19:49:24.059	Core 1	2026.09.24 09:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+OO	0	19:49:24.059	Core 1	2026.09.24 09:00:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+HS	0	19:49:24.059	Core 1	2026.09.24 09:00:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+QM	0	19:49:24.059	Core 1	2026.09.24 09:00:00   ORB [GBPUSD / 26021102] ORB|0|20260924 confirmed close crossing SHORT
+PP	0	19:49:24.059	Core 1	2026.09.24 09:00:00   market sell 0.03 GBPUSD sl: 1.32434 tp: 1.32059 (1.32309 / 1.32317)
+IE	0	19:49:24.059	Core 1	2026.09.24 09:00:00   deal #74 sell 0.03 GBPUSD at 1.32309 done (based on order #74)
+PK	0	19:49:24.059	Core 1	2026.09.24 09:00:00   deal performed [#74 sell 0.03 GBPUSD at 1.32309]
+JJ	0	19:49:24.059	Core 1	2026.09.24 09:00:00   order performed sell 0.03 at 1.32309 [#74 sell 0.03 GBPUSD at 1.32309]
+FE	0	19:49:24.059	Core 1	2026.09.24 09:00:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260924 SELL entry=1.32309 SL=1.32434 TP=1.32059 lots=0.03000000
+FJ	0	19:49:24.059	Core 1	2026.09.24 09:00:00   ORB [GBPUSD / 26021102] Recovered position 74 original risk=0.00125
+CK	0	19:49:24.059	Core 1	2026.09.24 09:00:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.32309 fill=1.32309 SL=1.32434 TP=1.32059 lots=0.03000000
+PF	0	19:49:24.059	Core 1	2026.09.24 09:08:31   stop loss triggered #74 sell 0.03 GBPUSD 1.32309 sl: 1.32434 tp: 1.32059 [#75 buy 0.03 GBPUSD at 1.32434]
+FL	0	19:49:24.059	Core 1	2026.09.24 09:08:31   deal #75 buy 0.03 GBPUSD at 1.32434 done (based on order #75)
+RF	0	19:49:24.059	Core 1	2026.09.24 09:08:31   deal performed [#75 buy 0.03 GBPUSD at 1.32434]
+IH	0	19:49:24.059	Core 1	2026.09.24 09:08:31   order performed buy 0.03 at 1.32434 [#75 buy 0.03 GBPUSD at 1.32434]
+LD	0	19:49:24.059	Core 1	2026.09.24 09:08:31   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.32309 fill=1.32434 SL=1.32434 TP=1.32059 lots=0.03000000
+JG	0	19:49:24.059	Core 1	2026.09.25 00:00:00   ORB [GBPUSD / 26021102] Broker day 20260925 equity baseline 975.79
+OH	0	19:49:24.059	Core 1	2026.09.25 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260925 range high=1.32154 low=1.32103 server [2026.09.25 08:00,2026.09.25 08:30)
+OM	0	19:49:24.059	Core 1	2026.09.25 08:35:00   ORB [GBPUSD / 26021102] PASS session weekday
+LH	0	19:49:24.059	Core 1	2026.09.25 08:35:00   ORB [GBPUSD / 26021102] PASS spread points actual=14.00 max=40.00
+RI	0	19:49:24.059	Core 1	2026.09.25 08:35:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+PR	0	19:49:24.059	Core 1	2026.09.25 08:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+DR	0	19:49:24.059	Core 1	2026.09.25 08:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+KR	0	19:49:24.059	Core 1	2026.09.25 08:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+MK	0	19:49:24.059	Core 1	2026.09.25 09:05:02   ORB [GBPUSD / 26021102] PASS session weekday
+PJ	0	19:49:24.059	Core 1	2026.09.25 09:05:02   ORB [GBPUSD / 26021102] PASS spread points actual=12.00 max=40.00
+PK	0	19:49:24.059	Core 1	2026.09.25 09:05:02   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+QO	0	19:49:24.059	Core 1	2026.09.28 00:00:05   ORB [GBPUSD / 26021102] Broker day 20260928 equity baseline 975.79
+CO	0	19:49:24.059	Core 1	2026.09.28 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260928 range high=1.32436 low=1.32399 server [2026.09.28 08:00,2026.09.28 08:30)
+QR	0	19:49:24.059	Core 1	2026.09.28 08:50:00   ORB [GBPUSD / 26021102] PASS session weekday
+QS	0	19:49:24.059	Core 1	2026.09.28 08:50:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+FO	0	19:49:24.059	Core 1	2026.09.28 08:50:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+CI	0	19:49:24.059	Core 1	2026.09.28 08:50:00   ORB [GBPUSD / 26021102] ORB|0|20260928 confirmed close crossing SHORT
+ID	0	19:49:24.059	Core 1	2026.09.28 08:50:00   market sell 0.09 GBPUSD sl: 1.32436 tp: 1.32274 (1.32382 / 1.32390)
+PF	0	19:49:24.059	Core 1	2026.09.28 08:50:00   deal #76 sell 0.09 GBPUSD at 1.32382 done (based on order #76)
+KG	0	19:49:24.059	Core 1	2026.09.28 08:50:00   deal performed [#76 sell 0.09 GBPUSD at 1.32382]
+JM	0	19:49:24.059	Core 1	2026.09.28 08:50:00   order performed sell 0.09 at 1.32382 [#76 sell 0.09 GBPUSD at 1.32382]
+JQ	0	19:49:24.059	Core 1	2026.09.28 08:50:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260928 SELL entry=1.32382 SL=1.32436 TP=1.32274 lots=0.09000000
+GI	0	19:49:24.059	Core 1	2026.09.28 08:50:00   ORB [GBPUSD / 26021102] Recovered position 76 original risk=0.00054
+JO	0	19:49:24.059	Core 1	2026.09.28 08:50:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.32382 fill=1.32382 SL=1.32436 TP=1.32274 lots=0.09000000
+JH	0	19:49:24.059	Core 1	2026.09.28 09:25:06   position modified [#76 sell 0.09 GBPUSD 1.32382 sl: 1.32382 tp: 1.32274]
+RE	0	19:49:24.059	Core 1	2026.09.28 09:25:06   ORB [GBPUSD / 26021102] SL improved to 1.32382
+FM	0	19:49:24.059	Core 1	2026.09.28 09:40:40   stop loss triggered #76 sell 0.09 GBPUSD 1.32382 sl: 1.32382 tp: 1.32274 [#77 buy 0.09 GBPUSD at 1.32382]
+ME	0	19:49:24.059	Core 1	2026.09.28 09:40:40   deal #77 buy 0.09 GBPUSD at 1.32383 done (based on order #77)
+OO	0	19:49:24.059	Core 1	2026.09.28 09:40:40   deal performed [#77 buy 0.09 GBPUSD at 1.32383]
+HQ	0	19:49:24.059	Core 1	2026.09.28 09:40:40   order performed buy 0.09 at 1.32383 [#77 buy 0.09 GBPUSD at 1.32382]
+KL	0	19:49:24.059	Core 1	2026.09.28 09:40:40   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.32382 fill=1.32383 SL=1.32436 TP=1.32274 lots=0.09000000
+IO	0	19:49:24.059	Core 1	2026.09.29 00:00:02   ORB [GBPUSD / 26021102] Broker day 20260929 equity baseline 975.70
+IO	0	19:49:24.059	Core 1	2026.09.29 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260929 range high=1.32393 low=1.32337 server [2026.09.29 08:00,2026.09.29 08:30)
+MR	0	19:49:24.059	Core 1	2026.09.29 08:35:00   ORB [GBPUSD / 26021102] PASS session weekday
+IS	0	19:49:24.059	Core 1	2026.09.29 08:35:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+RO	0	19:49:24.059	Core 1	2026.09.29 08:35:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+LI	0	19:49:24.059	Core 1	2026.09.29 08:35:00   ORB [GBPUSD / 26021102] ORB|0|20260929 confirmed close crossing SHORT
+DD	0	19:49:24.059	Core 1	2026.09.29 08:35:00   market sell 0.06 GBPUSD sl: 1.32393 tp: 1.32180 (1.32322 / 1.32330)
+CI	0	19:49:24.059	Core 1	2026.09.29 08:35:00   deal #78 sell 0.06 GBPUSD at 1.32322 done (based on order #78)
+JG	0	19:49:24.059	Core 1	2026.09.29 08:35:00   deal performed [#78 sell 0.06 GBPUSD at 1.32322]
+DN	0	19:49:24.059	Core 1	2026.09.29 08:35:00   order performed sell 0.06 at 1.32322 [#78 sell 0.06 GBPUSD at 1.32322]
+JQ	0	19:49:24.059	Core 1	2026.09.29 08:35:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20260929 SELL entry=1.32322 SL=1.32393 TP=1.32180 lots=0.06000000
+HN	0	19:49:24.059	Core 1	2026.09.29 08:35:00   ORB [GBPUSD / 26021102] Recovered position 78 original risk=0.00071
+CO	0	19:49:24.059	Core 1	2026.09.29 08:35:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.32322 fill=1.32322 SL=1.32393 TP=1.32180 lots=0.06000000
+CJ	0	19:49:24.059	Core 1	2026.09.29 09:04:20   stop loss triggered #78 sell 0.06 GBPUSD 1.32322 sl: 1.32393 tp: 1.32180 [#79 buy 0.06 GBPUSD at 1.32393]
+PH	0	19:49:24.059	Core 1	2026.09.29 09:04:20   deal #79 buy 0.06 GBPUSD at 1.32393 done (based on order #79)
+PJ	0	19:49:24.059	Core 1	2026.09.29 09:04:20   deal performed [#79 buy 0.06 GBPUSD at 1.32393]
+NL	0	19:49:24.059	Core 1	2026.09.29 09:04:20   order performed buy 0.06 at 1.32393 [#79 buy 0.06 GBPUSD at 1.32393]
+DP	0	19:49:24.059	Core 1	2026.09.29 09:04:20   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.32322 fill=1.32393 SL=1.32393 TP=1.32180 lots=0.06000000
+RK	0	19:49:24.059	Core 1	2026.09.30 00:00:02   ORB [GBPUSD / 26021102] Broker day 20260930 equity baseline 971.44
+MD	0	19:49:24.059	Core 1	2026.09.30 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20260930 range high=1.32330 low=1.32253 server [2026.09.30 08:00,2026.09.30 08:30)
+KI	0	19:49:24.059	Core 1	2026.09.30 08:35:00   ORB [GBPUSD / 26021102] PASS session weekday
+CO	0	19:49:24.059	Core 1	2026.09.30 08:35:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+HN	0	19:49:24.059	Core 1	2026.09.30 08:35:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+RN	0	19:49:24.059	Core 1	2026.09.30 08:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+RE	0	19:49:24.059	Core 1	2026.09.30 08:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+OF	0	19:49:24.059	Core 1	2026.09.30 08:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+DH	0	19:49:24.059	Core 1	2026.10.01 00:00:02   ORB [GBPUSD / 26021102] Broker day 20261001 equity baseline 971.44
+CD	0	19:49:24.059	Core 1	2026.10.01 08:30:02   ORB [GBPUSD / 26021102] ORB|0|20261001 range high=1.32506 low=1.32445 server [2026.10.01 08:00,2026.10.01 08:30)
+QI	0	19:49:24.059	Core 1	2026.10.01 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+EH	0	19:49:24.059	Core 1	2026.10.01 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+NM	0	19:49:24.059	Core 1	2026.10.01 09:05:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+MN	0	19:49:24.059	Core 1	2026.10.01 09:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+PD	0	19:49:24.059	Core 1	2026.10.01 09:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=12.00 max=40.00
+PF	0	19:49:24.059	Core 1	2026.10.01 09:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+LG	0	19:49:24.059	Core 1	2026.10.01 09:55:00   ORB [GBPUSD / 26021102] PASS session weekday
+IN	0	19:49:24.059	Core 1	2026.10.01 09:55:00   ORB [GBPUSD / 26021102] PASS spread points actual=7.00 max=40.00
+OO	0	19:49:24.059	Core 1	2026.10.01 09:55:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+EL	0	19:49:24.059	Core 1	2026.10.01 10:30:00   ORB [GBPUSD / 26021102] PASS session weekday
+EE	0	19:49:24.059	Core 1	2026.10.01 10:30:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+RE	0	19:49:24.059	Core 1	2026.10.01 10:30:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+RG	0	19:49:24.059	Core 1	2026.10.01 10:30:00   ORB [GBPUSD / 26021102] ORB|0|20261001 confirmed close crossing SHORT
+KN	0	19:49:24.059	Core 1	2026.10.01 10:30:00   market sell 0.04 GBPUSD sl: 1.32506 tp: 1.32194 (1.32402 / 1.32410)
+FL	0	19:49:24.059	Core 1	2026.10.01 10:30:00   deal #80 sell 0.04 GBPUSD at 1.32402 done (based on order #80)
+RM	0	19:49:24.059	Core 1	2026.10.01 10:30:00   deal performed [#80 sell 0.04 GBPUSD at 1.32402]
+ES	0	19:49:24.059	Core 1	2026.10.01 10:30:00   order performed sell 0.04 at 1.32402 [#80 sell 0.04 GBPUSD at 1.32402]
+HK	0	19:49:24.059	Core 1	2026.10.01 10:30:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20261001 SELL entry=1.32402 SL=1.32506 TP=1.32194 lots=0.04000000
+HS	0	19:49:24.059	Core 1	2026.10.01 10:30:00   ORB [GBPUSD / 26021102] Recovered position 80 original risk=0.00104
+LQ	0	19:49:24.059	Core 1	2026.10.01 10:30:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.32402 fill=1.32402 SL=1.32506 TP=1.32194 lots=0.04000000
+IN	0	19:49:24.059	Core 1	2026.10.01 10:42:15   position modified [#80 sell 0.04 GBPUSD 1.32402 sl: 1.32402 tp: 1.32194]
+KO	0	19:49:24.059	Core 1	2026.10.01 10:42:15   ORB [GBPUSD / 26021102] SL improved to 1.32402
+MG	0	19:49:24.059	Core 1	2026.10.01 10:53:42   stop loss triggered #80 sell 0.04 GBPUSD 1.32402 sl: 1.32402 tp: 1.32194 [#81 buy 0.04 GBPUSD at 1.32402]
+EO	0	19:49:24.059	Core 1	2026.10.01 10:53:42   deal #81 buy 0.04 GBPUSD at 1.32402 done (based on order #81)
+PQ	0	19:49:24.059	Core 1	2026.10.01 10:53:42   deal performed [#81 buy 0.04 GBPUSD at 1.32402]
+IG	0	19:49:24.059	Core 1	2026.10.01 10:53:42   order performed buy 0.04 at 1.32402 [#81 buy 0.04 GBPUSD at 1.32402]
+CF	0	19:49:24.059	Core 1	2026.10.01 10:53:42   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.32402 fill=1.32402 SL=1.32506 TP=1.32194 lots=0.04000000
+GE	0	19:49:24.059	Core 1	2026.10.02 00:00:03   ORB [GBPUSD / 26021102] Broker day 20261002 equity baseline 971.44
+GI	0	19:49:24.059	Core 1	2026.10.02 08:30:01   ORB [GBPUSD / 26021102] ORB|0|20261002 range high=1.32110 low=1.32058 server [2026.10.02 08:00,2026.10.02 08:30)
+LL	0	19:49:24.059	Core 1	2026.10.02 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+HE	0	19:49:24.059	Core 1	2026.10.02 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+GH	0	19:49:24.059	Core 1	2026.10.02 09:05:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+CE	0	19:49:24.059	Core 1	2026.10.02 10:15:00   ORB [GBPUSD / 26021102] PASS session weekday
+OL	0	19:49:24.059	Core 1	2026.10.02 10:15:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+PQ	0	19:49:24.059	Core 1	2026.10.02 10:15:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+HJ	0	19:49:24.059	Core 1	2026.10.02 11:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+DH	0	19:49:24.059	Core 1	2026.10.02 11:00:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+MJ	0	19:49:24.059	Core 1	2026.10.02 11:00:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+ES	0	19:49:24.059	Core 1	2026.10.02 11:50:00   ORB [GBPUSD / 26021102] PASS session weekday
+FQ	0	19:49:24.059	Core 1	2026.10.02 11:50:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+LN	0	19:49:24.059	Core 1	2026.10.02 11:50:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+QJ	0	19:49:24.059	Core 1	2026.10.02 11:50:00   ORB [GBPUSD / 26021102] ORB|0|20261002 confirmed close crossing SHORT
+EE	0	19:49:24.059	Core 1	2026.10.02 11:50:00   market sell 0.05 GBPUSD sl: 1.32110 tp: 1.31852 (1.32024 / 1.32034)
+KH	0	19:49:24.059	Core 1	2026.10.02 11:50:00   deal #82 sell 0.05 GBPUSD at 1.32024 done (based on order #82)
+MF	0	19:49:24.059	Core 1	2026.10.02 11:50:00   deal performed [#82 sell 0.05 GBPUSD at 1.32024]
+MO	0	19:49:24.059	Core 1	2026.10.02 11:50:00   order performed sell 0.05 at 1.32024 [#82 sell 0.05 GBPUSD at 1.32024]
+EN	0	19:49:24.059	Core 1	2026.10.02 11:50:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20261002 SELL entry=1.32024 SL=1.32110 TP=1.31852 lots=0.05000000
+IO	0	19:49:24.059	Core 1	2026.10.02 11:50:00   ORB [GBPUSD / 26021102] Recovered position 82 original risk=0.00086
+DL	0	19:49:24.059	Core 1	2026.10.02 11:50:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.32024 fill=1.32024 SL=1.32110 TP=1.31852 lots=0.05000000
+QI	0	19:49:24.059	Core 1	2026.10.02 12:10:24   stop loss triggered #82 sell 0.05 GBPUSD 1.32024 sl: 1.32110 tp: 1.31852 [#83 buy 0.05 GBPUSD at 1.32110]
+DI	0	19:49:24.059	Core 1	2026.10.02 12:10:24   deal #83 buy 0.05 GBPUSD at 1.32110 done (based on order #83)
+OK	0	19:49:24.059	Core 1	2026.10.02 12:10:24   deal performed [#83 buy 0.05 GBPUSD at 1.32110]
+CM	0	19:49:24.059	Core 1	2026.10.02 12:10:24   order performed buy 0.05 at 1.32110 [#83 buy 0.05 GBPUSD at 1.32110]
+OQ	0	19:49:24.059	Core 1	2026.10.02 12:10:24   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.32024 fill=1.32110 SL=1.32110 TP=1.31852 lots=0.05000000
+NJ	0	19:49:24.059	Core 1	2026.10.05 00:00:00   ORB [GBPUSD / 26021102] Broker day 20261005 equity baseline 967.14
+PS	0	19:49:24.059	Core 1	2026.10.05 08:30:01   ORB [GBPUSD / 26021102] ORB|0|20261005 range high=1.32113 low=1.32050 server [2026.10.05 08:00,2026.10.05 08:30)
+JF	0	19:49:24.059	Core 1	2026.10.05 09:20:00   ORB [GBPUSD / 26021102] PASS session weekday
+RL	0	19:49:24.059	Core 1	2026.10.05 09:20:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+GN	0	19:49:24.059	Core 1	2026.10.05 09:20:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+MO	0	19:49:24.059	Core 1	2026.10.05 09:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+IF	0	19:49:24.059	Core 1	2026.10.05 09:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+JG	0	19:49:24.059	Core 1	2026.10.05 09:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+GD	0	19:49:24.059	Core 1	2026.10.05 10:25:00   ORB [GBPUSD / 26021102] PASS session weekday
+KM	0	19:49:24.059	Core 1	2026.10.05 10:25:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+LP	0	19:49:24.059	Core 1	2026.10.05 10:25:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+PR	0	19:49:24.059	Core 1	2026.10.06 00:00:00   ORB [GBPUSD / 26021102] Broker day 20261006 equity baseline 967.14
+CJ	0	19:49:24.059	Core 1	2026.10.06 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20261006 range high=1.32180 low=1.32119 server [2026.10.06 08:00,2026.10.06 08:30)
+HN	0	19:49:24.059	Core 1	2026.10.06 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+FE	0	19:49:24.059	Core 1	2026.10.06 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=13.00 max=40.00
+EJ	0	19:49:24.059	Core 1	2026.10.06 09:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+PE	0	19:49:24.059	Core 1	2026.10.06 09:05:00   ORB [GBPUSD / 26021102] ORB|0|20261006 confirmed close crossing SHORT
+PI	0	19:49:24.059	Core 1	2026.10.06 09:05:00   market sell 0.05 GBPUSD sl: 1.32180 tp: 1.31937 (1.32099 / 1.32112)
+LM	0	19:49:24.059	Core 1	2026.10.06 09:05:00   deal #84 sell 0.05 GBPUSD at 1.32099 done (based on order #84)
+LS	0	19:49:24.059	Core 1	2026.10.06 09:05:00   deal performed [#84 sell 0.05 GBPUSD at 1.32099]
+NR	0	19:49:24.059	Core 1	2026.10.06 09:05:00   order performed sell 0.05 at 1.32099 [#84 sell 0.05 GBPUSD at 1.32099]
+KM	0	19:49:24.059	Core 1	2026.10.06 09:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20261006 SELL entry=1.32099 SL=1.32180 TP=1.31937 lots=0.05000000
+CR	0	19:49:24.059	Core 1	2026.10.06 09:05:00   ORB [GBPUSD / 26021102] Recovered position 84 original risk=0.00081
+PP	0	19:49:24.059	Core 1	2026.10.06 09:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.32099 fill=1.32099 SL=1.32180 TP=1.31937 lots=0.05000000
+CM	0	19:49:24.059	Core 1	2026.10.06 10:00:05   stop loss triggered #84 sell 0.05 GBPUSD 1.32099 sl: 1.32180 tp: 1.31937 [#85 buy 0.05 GBPUSD at 1.32180]
+ME	0	19:49:24.059	Core 1	2026.10.06 10:00:05   deal #85 buy 0.05 GBPUSD at 1.32180 done (based on order #85)
+LO	0	19:49:24.059	Core 1	2026.10.06 10:00:05   deal performed [#85 buy 0.05 GBPUSD at 1.32180]
+OQ	0	19:49:24.059	Core 1	2026.10.06 10:00:05   order performed buy 0.05 at 1.32180 [#85 buy 0.05 GBPUSD at 1.32180]
+IL	0	19:49:24.059	Core 1	2026.10.06 10:00:05   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.32099 fill=1.32180 SL=1.32180 TP=1.31937 lots=0.05000000
+PO	0	19:49:24.059	Core 1	2026.10.07 00:00:04   ORB [GBPUSD / 26021102] Broker day 20261007 equity baseline 963.09
+PO	0	19:49:24.059	Core 1	2026.10.07 08:30:02   ORB [GBPUSD / 26021102] ORB|0|20261007 range high=1.32509 low=1.32456 server [2026.10.07 08:00,2026.10.07 08:30)
+MR	0	19:49:24.059	Core 1	2026.10.07 09:25:00   ORB [GBPUSD / 26021102] PASS session weekday
+IS	0	19:49:24.059	Core 1	2026.10.07 09:25:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+JO	0	19:49:24.059	Core 1	2026.10.07 09:25:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+HI	0	19:49:24.059	Core 1	2026.10.07 09:25:00   ORB [GBPUSD / 26021102] ORB|0|20261007 confirmed close crossing SHORT
+ID	0	19:49:24.059	Core 1	2026.10.07 09:25:00   market sell 0.06 GBPUSD sl: 1.32509 tp: 1.32275 (1.32431 / 1.32439)
+HI	0	19:49:24.059	Core 1	2026.10.07 09:25:00   deal #86 sell 0.06 GBPUSD at 1.32431 done (based on order #86)
+FG	0	19:49:24.059	Core 1	2026.10.07 09:25:00   deal performed [#86 sell 0.06 GBPUSD at 1.32431]
+CN	0	19:49:24.059	Core 1	2026.10.07 09:25:00   order performed sell 0.06 at 1.32431 [#86 sell 0.06 GBPUSD at 1.32431]
+MQ	0	19:49:24.059	Core 1	2026.10.07 09:25:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20261007 SELL entry=1.32431 SL=1.32509 TP=1.32275 lots=0.06000000
+PN	0	19:49:24.059	Core 1	2026.10.07 09:25:00   ORB [GBPUSD / 26021102] Recovered position 86 original risk=0.00078
+OO	0	19:49:24.059	Core 1	2026.10.07 09:25:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN SHORT entry=1.32431 fill=1.32431 SL=1.32509 TP=1.32275 lots=0.06000000
+RJ	0	19:49:24.059	Core 1	2026.10.07 09:33:05   stop loss triggered #86 sell 0.06 GBPUSD 1.32431 sl: 1.32509 tp: 1.32275 [#87 buy 0.06 GBPUSD at 1.32509]
+FH	0	19:49:24.059	Core 1	2026.10.07 09:33:05   deal #87 buy 0.06 GBPUSD at 1.32509 done (based on order #87)
+MJ	0	19:49:24.059	Core 1	2026.10.07 09:33:05   deal performed [#87 buy 0.06 GBPUSD at 1.32509]
+LL	0	19:49:24.059	Core 1	2026.10.07 09:33:05   order performed buy 0.06 at 1.32509 [#87 buy 0.06 GBPUSD at 1.32509]
+QP	0	19:49:24.059	Core 1	2026.10.07 09:33:05   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE SHORT entry=1.32431 fill=1.32509 SL=1.32509 TP=1.32275 lots=0.06000000
+GK	0	19:49:24.059	Core 1	2026.10.08 00:00:03   ORB [GBPUSD / 26021102] Broker day 20261008 equity baseline 958.41
+IF	0	19:49:24.059	Core 1	2026.10.08 08:30:01   ORB [GBPUSD / 26021102] ORB|0|20261008 M1 coverage 29/30 (history unavailable or missing minutes)
+HH	0	19:49:24.059	Core 1	2026.10.09 00:00:04   ORB [GBPUSD / 26021102] Broker day 20261009 equity baseline 958.41
+MD	0	19:49:24.059	Core 1	2026.10.09 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20261009 range high=1.32457 low=1.32408 server [2026.10.09 08:00,2026.10.09 08:30)
+NH	0	19:49:24.059	Core 1	2026.10.09 08:40:01   ORB [GBPUSD / 26021102] PASS session weekday
+NK	0	19:49:24.059	Core 1	2026.10.09 08:40:01   ORB [GBPUSD / 26021102] PASS spread points actual=15.00 max=40.00
+OP	0	19:49:24.059	Core 1	2026.10.09 08:40:01   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+GN	0	19:49:24.059	Core 1	2026.10.09 08:40:01   ORB [GBPUSD / 26021102] ORB|0|20261009 confirmed close crossing LONG
+RL	0	19:49:24.059	Core 1	2026.10.09 08:40:01   market buy 0.05 GBPUSD sl: 1.32408 tp: 1.32660 (1.32477 / 1.32492)
+GL	0	19:49:24.059	Core 1	2026.10.09 08:40:01   deal #88 buy 0.05 GBPUSD at 1.32492 done (based on order #88)
+EG	0	19:49:24.059	Core 1	2026.10.09 08:40:01   deal performed [#88 buy 0.05 GBPUSD at 1.32492]
+DI	0	19:49:24.059	Core 1	2026.10.09 08:40:01   order performed buy 0.05 at 1.32492 [#88 buy 0.05 GBPUSD at 1.32492]
+DI	0	19:49:24.059	Core 1	2026.10.09 08:40:01   ORB [GBPUSD / 26021102] Accepted ORB|0|20261009 BUY entry=1.32492 SL=1.32408 TP=1.32660 lots=0.05000000
+HE	0	19:49:24.059	Core 1	2026.10.09 08:40:01   ORB [GBPUSD / 26021102] Recovered position 88 original risk=0.00084
+EF	0	19:49:24.059	Core 1	2026.10.09 08:40:01   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.32492 fill=1.32492 SL=1.32408 TP=1.32660 lots=0.05000000
+HF	0	19:49:24.059	Core 1	2026.10.09 08:53:32   stop loss triggered #88 buy 0.05 GBPUSD 1.32492 sl: 1.32408 tp: 1.32660 [#89 sell 0.05 GBPUSD at 1.32408]
+OS	0	19:49:24.059	Core 1	2026.10.09 08:53:32   deal #89 sell 0.05 GBPUSD at 1.32407 done (based on order #89)
+HI	0	19:49:24.059	Core 1	2026.10.09 08:53:32   deal performed [#89 sell 0.05 GBPUSD at 1.32407]
+RH	0	19:49:24.059	Core 1	2026.10.09 08:53:32   order performed sell 0.05 at 1.32407 [#89 sell 0.05 GBPUSD at 1.32408]
+OJ	0	19:49:24.059	Core 1	2026.10.09 08:53:32   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.32492 fill=1.32407 SL=1.32408 TP=1.32660 lots=0.05000000
+GD	0	19:49:24.059	Core 1	2026.10.12 00:02:29   ORB [GBPUSD / 26021102] Broker day 20261012 equity baseline 954.16
+FI	0	19:49:24.059	Core 1	2026.10.12 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20261012 range high=1.32429 low=1.32345 server [2026.10.12 08:00,2026.10.12 08:30)
+EL	0	19:49:24.059	Core 1	2026.10.12 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+MD	0	19:49:24.059	Core 1	2026.10.12 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+JD	0	19:49:24.059	Core 1	2026.10.12 09:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+HJ	0	19:49:24.059	Core 1	2026.10.12 09:05:00   ORB [GBPUSD / 26021102] ORB|0|20261012 confirmed close crossing LONG
+FP	0	19:49:24.059	Core 1	2026.10.12 09:05:00   market buy 0.04 GBPUSD sl: 1.32345 tp: 1.32660 (1.32442 / 1.32450)
+CP	0	19:49:24.059	Core 1	2026.10.12 09:05:00   deal #90 buy 0.04 GBPUSD at 1.32450 done (based on order #90)
+RS	0	19:49:24.059	Core 1	2026.10.12 09:05:00   deal performed [#90 buy 0.04 GBPUSD at 1.32450]
+FE	0	19:49:24.059	Core 1	2026.10.12 09:05:00   order performed buy 0.04 at 1.32450 [#90 buy 0.04 GBPUSD at 1.32450]
+DE	0	19:49:24.059	Core 1	2026.10.12 09:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20261012 BUY entry=1.32450 SL=1.32345 TP=1.32660 lots=0.04000000
+RQ	0	19:49:24.059	Core 1	2026.10.12 09:05:00   ORB [GBPUSD / 26021102] Recovered position 90 original risk=0.00105
+IJ	0	19:49:24.059	Core 1	2026.10.12 09:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.32450 fill=1.32450 SL=1.32345 TP=1.32660 lots=0.04000000
+RO	0	19:49:24.059	Core 1	2026.10.12 09:29:21   position modified [#90 buy 0.04 GBPUSD 1.32450 sl: 1.32450 tp: 1.32660]
+PM	0	19:49:24.059	Core 1	2026.10.12 09:29:21   ORB [GBPUSD / 26021102] SL improved to 1.32450
+KE	0	19:49:24.059	Core 1	2026.10.12 10:05:22   stop loss triggered #90 buy 0.04 GBPUSD 1.32450 sl: 1.32450 tp: 1.32660 [#91 sell 0.04 GBPUSD at 1.32450]
+MR	0	19:49:24.059	Core 1	2026.10.12 10:05:22   deal #91 sell 0.04 GBPUSD at 1.32447 done (based on order #91)
+QH	0	19:49:24.059	Core 1	2026.10.12 10:05:22   deal performed [#91 sell 0.04 GBPUSD at 1.32447]
+OI	0	19:49:24.059	Core 1	2026.10.12 10:05:22   order performed sell 0.04 at 1.32447 [#91 sell 0.04 GBPUSD at 1.32450]
+QI	0	19:49:24.059	Core 1	2026.10.12 10:05:22   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.32450 fill=1.32447 SL=1.32345 TP=1.32660 lots=0.04000000
+RG	0	19:49:24.059	Core 1	2026.10.13 00:00:03   ORB [GBPUSD / 26021102] Broker day 20261013 equity baseline 954.04
+QG	0	19:49:24.059	Core 1	2026.10.13 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20261013 range high=1.32187 low=1.32145 server [2026.10.13 08:00,2026.10.13 08:30)
+GM	0	19:49:24.059	Core 1	2026.10.13 08:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+KK	0	19:49:24.059	Core 1	2026.10.13 08:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+LJ	0	19:49:24.059	Core 1	2026.10.13 08:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+ER	0	19:49:24.059	Core 1	2026.10.13 09:35:00   ORB [GBPUSD / 26021102] PASS session weekday
+QR	0	19:49:24.059	Core 1	2026.10.13 09:35:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+RS	0	19:49:24.059	Core 1	2026.10.13 09:35:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+ID	0	19:49:24.059	Core 1	2026.10.14 00:00:02   ORB [GBPUSD / 26021102] Broker day 20261014 equity baseline 954.04
+LH	0	19:49:24.059	Core 1	2026.10.14 08:30:02   ORB [GBPUSD / 26021102] ORB|0|20261014 range high=1.32746 low=1.32710 server [2026.10.14 08:00,2026.10.14 08:30)
+NM	0	19:49:24.059	Core 1	2026.10.14 09:00:00   ORB [GBPUSD / 26021102] PASS session weekday
+PG	0	19:49:24.059	Core 1	2026.10.14 09:00:00   ORB [GBPUSD / 26021102] PASS spread points actual=13.00 max=40.00
+GI	0	19:49:24.059	Core 1	2026.10.14 09:00:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+RR	0	19:49:24.059	Core 1	2026.10.14 09:50:03   ORB [GBPUSD / 26021102] PASS session weekday
+JS	0	19:49:24.059	Core 1	2026.10.14 09:50:03   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+ER	0	19:49:24.059	Core 1	2026.10.14 09:50:03   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+ND	0	19:49:24.059	Core 1	2026.10.15 00:00:05   ORB [GBPUSD / 26021102] Broker day 20261015 equity baseline 954.04
+II	0	19:49:24.059	Core 1	2026.10.15 08:30:03   ORB [GBPUSD / 26021102] ORB|0|20261015 range high=1.32463 low=1.32390 server [2026.10.15 08:00,2026.10.15 08:30)
+CL	0	19:49:24.059	Core 1	2026.10.15 08:45:00   ORB [GBPUSD / 26021102] PASS session weekday
+KD	0	19:49:24.059	Core 1	2026.10.15 08:45:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+PI	0	19:49:24.059	Core 1	2026.10.15 08:45:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+EE	0	19:49:24.059	Core 1	2026.10.15 09:20:00   ORB [GBPUSD / 26021102] PASS session weekday
+FP	0	19:49:24.059	Core 1	2026.10.15 09:20:00   ORB [GBPUSD / 26021102] PASS spread points actual=10.00 max=40.00
+DQ	0	19:49:24.059	Core 1	2026.10.15 09:20:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+EJ	0	19:49:24.059	Core 1	2026.10.15 09:40:00   ORB [GBPUSD / 26021102] PASS session weekday
+QJ	0	19:49:24.059	Core 1	2026.10.15 09:40:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+JJ	0	19:49:24.059	Core 1	2026.10.15 09:40:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+OS	0	19:49:24.059	Core 1	2026.10.15 10:20:00   ORB [GBPUSD / 26021102] PASS session weekday
+CQ	0	19:49:24.059	Core 1	2026.10.15 10:20:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+DN	0	19:49:24.059	Core 1	2026.10.15 10:20:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+KG	0	19:49:24.059	Core 1	2026.10.15 10:20:00   ORB [GBPUSD / 26021102] ORB|0|20261015 confirmed close crossing LONG
+KE	0	19:49:24.059	Core 1	2026.10.15 10:20:00   market buy 0.04 GBPUSD sl: 1.32390 tp: 1.32681 (1.32479 / 1.32487)
+CG	0	19:49:24.059	Core 1	2026.10.15 10:20:00   deal #92 buy 0.04 GBPUSD at 1.32487 done (based on order #92)
+PN	0	19:49:24.059	Core 1	2026.10.15 10:20:00   deal performed [#92 buy 0.04 GBPUSD at 1.32487]
+NP	0	19:49:24.059	Core 1	2026.10.15 10:20:00   order performed buy 0.04 at 1.32487 [#92 buy 0.04 GBPUSD at 1.32487]
+PR	0	19:49:24.059	Core 1	2026.10.15 10:20:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20261015 BUY entry=1.32487 SL=1.32390 TP=1.32681 lots=0.04000000
+DL	0	19:49:24.059	Core 1	2026.10.15 10:20:00   ORB [GBPUSD / 26021102] Recovered position 92 original risk=0.00097
+JP	0	19:49:24.059	Core 1	2026.10.15 10:20:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.32487 fill=1.32487 SL=1.32390 TP=1.32681 lots=0.04000000
+RR	0	19:49:24.059	Core 1	2026.10.15 11:16:39   position modified [#92 buy 0.04 GBPUSD 1.32487 sl: 1.32487 tp: 1.32681]
+MR	0	19:49:24.059	Core 1	2026.10.15 11:16:39   ORB [GBPUSD / 26021102] SL improved to 1.32487
+OS	0	19:49:24.059	Core 1	2026.10.15 12:32:44   take profit triggered #92 buy 0.04 GBPUSD 1.32487 sl: 1.32487 tp: 1.32681 [#93 sell 0.04 GBPUSD at 1.32681]
+QL	0	19:49:24.059	Core 1	2026.10.15 12:32:44   deal #93 sell 0.04 GBPUSD at 1.32682 done (based on order #93)
+OR	0	19:49:24.059	Core 1	2026.10.15 12:32:44   deal performed [#93 sell 0.04 GBPUSD at 1.32682]
+GS	0	19:49:24.059	Core 1	2026.10.15 12:32:44   order performed sell 0.04 at 1.32682 [#93 sell 0.04 GBPUSD at 1.32681]
+FG	0	19:49:24.059	Core 1	2026.10.15 12:32:44   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.32487 fill=1.32682 SL=1.32390 TP=1.32681 lots=0.04000000
+CP	0	19:49:24.059	Core 1	2026.10.16 00:00:04   ORB [GBPUSD / 26021102] Broker day 20261016 equity baseline 961.84
+NM	0	19:49:24.059	Core 1	2026.10.16 08:30:01   ORB [GBPUSD / 26021102] ORB|0|20261016 range high=1.33038 low=1.32965 server [2026.10.16 08:00,2026.10.16 08:30)
+FP	0	19:49:24.059	Core 1	2026.10.16 08:50:00   ORB [GBPUSD / 26021102] PASS session weekday
+FQ	0	19:49:24.059	Core 1	2026.10.16 08:50:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+ID	0	19:49:24.059	Core 1	2026.10.16 08:50:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+II	0	19:49:24.059	Core 1	2026.10.16 09:10:00   ORB [GBPUSD / 26021102] PASS session weekday
+IH	0	19:49:24.059	Core 1	2026.10.16 09:10:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+FM	0	19:49:24.059	Core 1	2026.10.16 09:10:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+HN	0	19:49:24.059	Core 1	2026.10.16 09:20:00   ORB [GBPUSD / 26021102] PASS session weekday
+HG	0	19:49:24.059	Core 1	2026.10.16 09:20:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+KK	0	19:49:24.059	Core 1	2026.10.16 09:20:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+IH	0	19:49:24.059	Core 1	2026.10.16 09:20:00   ORB [GBPUSD / 26021102] ORB|0|20261016 confirmed close crossing LONG
+JF	0	19:49:24.059	Core 1	2026.10.16 09:20:00   market buy 0.04 GBPUSD sl: 1.32965 tp: 1.33271 (1.33059 / 1.33067)
+IR	0	19:49:24.059	Core 1	2026.10.16 09:20:00   deal #94 buy 0.04 GBPUSD at 1.33067 done (based on order #94)
+HL	0	19:49:24.059	Core 1	2026.10.16 09:20:00   deal performed [#94 buy 0.04 GBPUSD at 1.33067]
+KR	0	19:49:24.059	Core 1	2026.10.16 09:20:00   order performed buy 0.04 at 1.33067 [#94 buy 0.04 GBPUSD at 1.33067]
+IG	0	19:49:24.059	Core 1	2026.10.16 09:20:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20261016 BUY entry=1.33067 SL=1.32965 TP=1.33271 lots=0.04000000
+FS	0	19:49:24.059	Core 1	2026.10.16 09:20:00   ORB [GBPUSD / 26021102] Recovered position 94 original risk=0.00102
+GM	0	19:49:24.059	Core 1	2026.10.16 09:20:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.33067 fill=1.33067 SL=1.32965 TP=1.33271 lots=0.04000000
+OQ	0	19:49:24.059	Core 1	2026.10.16 10:12:10   position modified [#94 buy 0.04 GBPUSD 1.33067 sl: 1.33067 tp: 1.33271]
+QO	0	19:49:24.059	Core 1	2026.10.16 10:12:10   ORB [GBPUSD / 26021102] SL improved to 1.33067
+EF	0	19:49:24.059	Core 1	2026.10.16 11:58:37   take profit triggered #94 buy 0.04 GBPUSD 1.33067 sl: 1.33067 tp: 1.33271 [#95 sell 0.04 GBPUSD at 1.33271]
+LQ	0	19:49:24.059	Core 1	2026.10.16 11:58:37   deal #95 sell 0.04 GBPUSD at 1.33271 done (based on order #95)
+LO	0	19:49:24.059	Core 1	2026.10.16 11:58:37   deal performed [#95 sell 0.04 GBPUSD at 1.33271]
+RF	0	19:49:24.059	Core 1	2026.10.16 11:58:37   order performed sell 0.04 at 1.33271 [#95 sell 0.04 GBPUSD at 1.33271]
+DD	0	19:49:24.059	Core 1	2026.10.16 11:58:37   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.33067 fill=1.33271 SL=1.32965 TP=1.33271 lots=0.04000000
+HR	0	19:49:24.059	Core 1	2026.10.19 00:00:03   ORB [GBPUSD / 26021102] Broker day 20261019 equity baseline 970.00
+PJ	0	19:49:24.059	Core 1	2026.10.19 08:30:00   ORB [GBPUSD / 26021102] ORB|0|20261019 range high=1.33318 low=1.33249 server [2026.10.19 08:00,2026.10.19 08:30)
+FO	0	19:49:24.059	Core 1	2026.10.19 08:40:00   ORB [GBPUSD / 26021102] PASS session weekday
+RF	0	19:49:24.059	Core 1	2026.10.19 08:40:00   ORB [GBPUSD / 26021102] PASS spread points actual=8.00 max=40.00
+IJ	0	19:49:24.059	Core 1	2026.10.19 08:40:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+FK	0	19:49:24.059	Core 1	2026.10.19 08:40:00   ORB [GBPUSD / 26021102] ORB|0|20261019 confirmed close crossing LONG
+OF	0	19:49:24.059	Core 1	2026.10.19 08:40:00   market buy 0.04 GBPUSD sl: 1.33249 tp: 1.33549 (1.33341 / 1.33349)
+FS	0	19:49:24.059	Core 1	2026.10.19 08:40:00   deal #96 buy 0.04 GBPUSD at 1.33349 done (based on order #96)
+EM	0	19:49:24.059	Core 1	2026.10.19 08:40:00   deal performed [#96 buy 0.04 GBPUSD at 1.33349]
+CS	0	19:49:24.059	Core 1	2026.10.19 08:40:00   order performed buy 0.04 at 1.33349 [#96 buy 0.04 GBPUSD at 1.33349]
+CF	0	19:49:24.059	Core 1	2026.10.19 08:40:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20261019 BUY entry=1.33349 SL=1.33249 TP=1.33549 lots=0.04000000
+PP	0	19:49:24.059	Core 1	2026.10.19 08:40:00   ORB [GBPUSD / 26021102] Recovered position 96 original risk=0.00100
+EL	0	19:49:24.059	Core 1	2026.10.19 08:40:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.33349 fill=1.33349 SL=1.33249 TP=1.33549 lots=0.04000000
+FL	0	19:49:24.059	Core 1	2026.10.19 09:14:43   stop loss triggered #96 buy 0.04 GBPUSD 1.33349 sl: 1.33249 tp: 1.33549 [#97 sell 0.04 GBPUSD at 1.33249]
+FM	0	19:49:24.059	Core 1	2026.10.19 09:14:43   deal #97 sell 0.04 GBPUSD at 1.33245 done (based on order #97)
+DS	0	19:49:24.059	Core 1	2026.10.19 09:14:43   deal performed [#97 sell 0.04 GBPUSD at 1.33245]
+OR	0	19:49:24.059	Core 1	2026.10.19 09:14:43   order performed sell 0.04 at 1.33245 [#97 sell 0.04 GBPUSD at 1.33249]
+OP	0	19:49:24.059	Core 1	2026.10.19 09:14:43   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.33349 fill=1.33245 SL=1.33249 TP=1.33549 lots=0.04000000
+QN	0	19:49:24.708	Core 1	2026.10.20 00:00:03   ORB [GBPUSD / 26021102] Broker day 20261020 equity baseline 965.84
+KN	0	19:49:24.708	Core 1	2026.10.20 08:30:02   ORB [GBPUSD / 26021102] ORB|0|20261020 range high=1.33357 low=1.33321 server [2026.10.20 08:00,2026.10.20 08:30)
+QS	0	19:49:24.708	Core 1	2026.10.20 08:55:00   ORB [GBPUSD / 26021102] PASS session weekday
+LQ	0	19:49:24.708	Core 1	2026.10.20 08:55:00   ORB [GBPUSD / 26021102] PASS spread points actual=12.00 max=40.00
+DS	0	19:49:24.708	Core 1	2026.10.20 08:55:00   ORB [GBPUSD / 26021102] BLOCK closed higher-timeframe EMA
+KH	0	19:49:24.708	Core 1	2026.10.20 09:05:00   ORB [GBPUSD / 26021102] PASS session weekday
+KJ	0	19:49:24.708	Core 1	2026.10.20 09:05:00   ORB [GBPUSD / 26021102] PASS spread points actual=11.00 max=40.00
+FQ	0	19:49:24.708	Core 1	2026.10.20 09:05:00   ORB [GBPUSD / 26021102] PASS closed higher-timeframe EMA
+ON	0	19:49:24.708	Core 1	2026.10.20 09:05:00   ORB [GBPUSD / 26021102] ORB|0|20261020 confirmed close crossing LONG
+JM	0	19:49:24.708	Core 1	2026.10.20 09:05:00   market buy 0.03 GBPUSD sl: 1.33321 tp: 1.33684 (1.33431 / 1.33442)
+PL	0	19:49:24.708	Core 1	2026.10.20 09:05:00   deal #98 buy 0.03 GBPUSD at 1.33442 done (based on order #98)
+MF	0	19:49:24.708	Core 1	2026.10.20 09:05:00   deal performed [#98 buy 0.03 GBPUSD at 1.33442]
+FH	0	19:49:24.708	Core 1	2026.10.20 09:05:00   order performed buy 0.03 at 1.33442 [#98 buy 0.03 GBPUSD at 1.33442]
+LJ	0	19:49:24.708	Core 1	2026.10.20 09:05:00   ORB [GBPUSD / 26021102] Accepted ORB|0|20261020 BUY entry=1.33442 SL=1.33321 TP=1.33684 lots=0.03000000
+HD	0	19:49:24.708	Core 1	2026.10.20 09:05:00   ORB [GBPUSD / 26021102] Recovered position 98 original risk=0.00121
+PG	0	19:49:24.708	Core 1	2026.10.20 09:05:00   ORB [GBPUSD / 26021102] ORB GBPUSD OPEN LONG entry=1.33442 fill=1.33442 SL=1.33321 TP=1.33684 lots=0.03000000
+LJ	0	19:49:24.708	Core 1	2026.10.20 09:25:45   position modified [#98 buy 0.03 GBPUSD 1.33442 sl: 1.33442 tp: 1.33684]
+PJ	0	19:49:24.708	Core 1	2026.10.20 09:25:45   ORB [GBPUSD / 26021102] SL improved to 1.33442
+EJ	0	19:49:24.708	Core 1	2026.10.20 12:11:48   stop loss triggered #98 buy 0.03 GBPUSD 1.33442 sl: 1.33442 tp: 1.33684 [#99 sell 0.03 GBPUSD at 1.33442]
+MG	0	19:49:24.708	Core 1	2026.10.20 12:11:48   deal #99 sell 0.03 GBPUSD at 1.33442 done (based on order #99)
+EE	0	19:49:24.708	Core 1	2026.10.20 12:11:48   deal performed [#99 sell 0.03 GBPUSD at 1.33442]
+DL	0	19:49:24.708	Core 1	2026.10.20 12:11:48   order performed sell 0.03 at 1.33442 [#99 sell 0.03 GBPUSD at 1.33442]
+CN	0	19:49:24.708	Core 1	2026.10.20 12:11:48   ORB [GBPUSD / 26021102] ORB GBPUSD CLOSE LONG entry=1.33442 fill=1.33442 SL=1.33321 TP=1.33684 lots=0.03000000
+FF	0	19:49:24.708	Core 1	final balance 965.84 USD
+JL	0	19:49:24.708	Core 1	GBPUSD,M5: 8983900 ticks, 18688 bars generated. Environment synchronized in 0:00:02.010. Test passed in 0:00:25.116 (including ticks preprocessing 0:00:03.156).
+DL	0	19:49:24.708	Core 1	GBPUSD,M5: total time from login to stop testing 0:00:27.126 (including 0:00:02.010 for history data synchronization)
+KJ	0	19:49:24.708	Core 1	306 Mb memory used including 47 Mb of history data, 192 Mb of tick data
+OQ	0	19:49:24.708	Core 1	log file "C:\Users\HP\AppData\Roaming\MetaQuotes\Tester\D0E8209F77C8CF37AD8BF550E51FF075\Agent-127.0.0.1-3000\logs\20261021.log" written
+RK	0	19:49:24.841	Core 1	connection closed

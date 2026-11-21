@@ -1,0 +1,1 @@
+CLI test completed. Automatic Report key did not create the requested file; ShutdownTerminal=0 retained results for native Backtest HTML export. No repeat run or source change.

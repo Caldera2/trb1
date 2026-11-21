@@ -1,0 +1,13 @@
+{
+  "UTC": "2026-10-21T22:47:31.098751+00:00",
+  "authorization": "Latest user addendum permits one optional ETHUSD run with spread filter off, nothing else changed. Research only; known sizing defect is not fixed.",
+  "input_changes": {
+    "InpSpreadFilter": {
+      "before": "true",
+      "after": "false"
+    }
+  },
+  "unchanged_input_count": 75,
+  "same_dates_deposit_model_leverage_magic": true,
+  "no_production_changes": true
+}

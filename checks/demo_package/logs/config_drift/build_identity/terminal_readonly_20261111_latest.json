@@ -1,0 +1,41 @@
+{
+  "captured_local": "2026-11-11T11:52:01+01:00",
+  "captured_utc": "2026-11-11T10:52:01+00:00",
+  "terminal": {
+    "connected": true,
+    "trade_allowed": false,
+    "tradeapi_disabled": false,
+    "path": "C:\\Program Files\\MetaTrader 5",
+    "data_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075",
+    "build": 6230
+  },
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "currency": "USD",
+    "balance": 1017.73,
+    "equity": 1040.74,
+    "profit": 23.01,
+    "trade_allowed": true,
+    "trade_expert": true
+  },
+  "positions": [
+    {
+      "ticket": 1452969472,
+      "identifier": 1452969472,
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "side": "BUY",
+      "volume": 0.62,
+      "entry": 158.928,
+      "current": 158.987,
+      "SL": 158.803,
+      "TP": 159.175,
+      "profit": 23.01,
+      "swap": 0.0,
+      "native_profit_at_current_SL": -48.8,
+      "comment": "ORB|0|20261111"
+    }
+  ],
+  "pending_orders": []
+}

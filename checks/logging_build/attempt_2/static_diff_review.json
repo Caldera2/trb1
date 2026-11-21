@@ -1,0 +1,12 @@
+{
+  "all_non_diagnostic_tokens_identical": true,
+  "all_original_conditions_and_returns_unchanged": true,
+  "existing_call_order_unchanged": true,
+  "all_76_inputs_identical": true,
+  "all_new_call_sites_immediately_precede_existing_return": true,
+  "L3_condition_text_unchanged": true,
+  "other_MQL_source_files_unchanged": true,
+  "native_restore_returns_checked": true,
+  "diagnostic_array_resize_checked": true,
+  "method": "Remove only added diagnostic helpers/calls; normalize single-return braces; compare entire token stream"
+}

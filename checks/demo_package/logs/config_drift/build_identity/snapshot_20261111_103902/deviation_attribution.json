@@ -1,0 +1,59 @@
+[
+  {
+    "deviation": "Risk 0.5 -> 5",
+    "instruction": "use 5% risk",
+    "instruction_source": "visible user conversation",
+    "date": "2026-11-05",
+    "action": "Native Inputs GUI override by Codex, separately per chart",
+    "action_times_Lagos": {
+      "EURUSD": "10:12:24.413",
+      "GBPUSD": "10:15:57.809",
+      "USDJPY": "10:16:04.837"
+    },
+    "certainty": "CONFIRMED instruction and change; initialization times correlate with verification images, not standalone risk-value logs"
+  },
+  {
+    "deviation": "Added InpHoldLosingToSL=true",
+    "instruction": "i dont want it to close a losing trade before its SL.",
+    "instruction_source": "visible user conversation, repeated before continue",
+    "date": "2026-11-10",
+    "action": "Codex chose a new boolean input and implemented deferral of protected losing exits in v1.01",
+    "source_first_mtime_UTC": "2026-11-10T17:30:36+00:00",
+    "first_workspace_compile_log_UTC": "2026-11-10T17:38:07+00:00",
+    "installed_compile_UTC": "2026-11-10T17:54:49+00:00",
+    "live_activation_Lagos": {
+      "EURUSD": "19:03:43.710",
+      "GBPUSD": "19:03:50.212",
+      "USDJPY": "19:16:18.669"
+    },
+    "certainty": "CONFIRMED; the user requested behavior, not this input name; implementation choice was Codex's"
+  },
+  {
+    "deviation": "Daily equity limit 2 -> 0",
+    "instruction": "remove daily limits",
+    "instruction_source": "visible user conversation",
+    "date": "2026-11-11",
+    "action": "Codex added zero-disabled semantics and cleared only the old daily-loss latch, v1.02",
+    "live_activation_Lagos": {
+      "EURUSD": "07:54:32.038",
+      "GBPUSD": "07:54:35.722",
+      "USDJPY": "07:54:39.746"
+    },
+    "certainty": "CONFIRMED"
+  },
+  {
+    "deviation": "Entry count 1 -> 0/unlimited",
+    "instruction": "can we leave the aamount of trades that can be opened for a day on all pairs to infinite",
+    "instruction_source": "visible user conversation",
+    "date": "2026-11-11",
+    "action": "Codex implemented unlimited count plus separate uncertainty/reservation protection, v1.03",
+    "source_mtime_UTC": "2026-11-11T07:40:11.636240+00:00",
+    "binary_mtime_UTC": "2026-11-11T07:42:11.675452+00:00",
+    "live_activation_Lagos": {
+      "EURUSD": "08:43:59.226",
+      "GBPUSD": "08:44:02.940",
+      "USDJPY": "08:44:06.723"
+    },
+    "certainty": "CONFIRMED"
+  }
+]

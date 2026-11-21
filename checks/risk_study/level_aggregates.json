@@ -1,0 +1,54 @@
+[
+  {
+    "risk_pct": 0.5,
+    "capital_basis": "3 independent $1000 native accounts; $3000 total",
+    "trades": 137,
+    "net": 83.35000000000001,
+    "profit_factor": 1.2538372517968082,
+    "largest_individual_equity_dd_pct": 5.61,
+    "combined_realized_balance_dd_pct": 2.633886800572484,
+    "worst_combined_realized_day": "2026.09.10",
+    "worst_combined_realized_day_net": -14.91,
+    "guard_activations": 0,
+    "guard_closed_trades": 0
+  },
+  {
+    "risk_pct": 1,
+    "capital_basis": "3 independent $1000 native accounts; $3000 total",
+    "trades": 137,
+    "net": 171.31,
+    "profit_factor": 1.2502848961224906,
+    "largest_individual_equity_dd_pct": 11.27,
+    "combined_realized_balance_dd_pct": 5.3436357021121585,
+    "worst_combined_realized_day": "2026.08.26",
+    "worst_combined_realized_day_net": -30.529999999999998,
+    "guard_activations": 0,
+    "guard_closed_trades": 0
+  },
+  {
+    "risk_pct": 2,
+    "capital_basis": "3 independent $1000 native accounts; $3000 total",
+    "trades": 137,
+    "net": 357.06999999999994,
+    "profit_factor": 1.2515374590539254,
+    "largest_individual_equity_dd_pct": 22.01,
+    "combined_realized_balance_dd_pct": 10.640170394296563,
+    "worst_combined_realized_day": "2026.10.02",
+    "worst_combined_realized_day_net": -62.83,
+    "guard_activations": 14,
+    "guard_closed_trades": 0
+  },
+  {
+    "risk_pct": 5,
+    "capital_basis": "3 independent $1000 native accounts; $3000 total",
+    "trades": 137,
+    "net": -455.99,
+    "profit_factor": 0.7808477916085933,
+    "largest_individual_equity_dd_pct": 51.36,
+    "combined_realized_balance_dd_pct": 23.36252605747983,
+    "worst_combined_realized_day": "2026.08.05",
+    "worst_combined_realized_day_net": -70.19,
+    "guard_activations": 109,
+    "guard_closed_trades": 109
+  }
+]

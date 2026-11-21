@@ -1,0 +1,12 @@
+PM	0	07:54:31.878	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained
+MJ	0	07:54:32.038	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+NH	0	07:54:32.038	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Protected losing positions held through EA exits: true
+KH	0	07:54:32.038	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Daily equity loss limit: DISABLED
+NR	0	07:54:35.583	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained
+MM	0	07:54:35.722	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+NQ	0	07:54:35.722	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Protected losing positions held through EA exits: true
+KS	0	07:54:35.722	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Daily equity loss limit: DISABLED
+EH	0	07:54:39.615	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained
+PG	0	07:54:39.746	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+OG	0	07:54:39.746	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Protected losing positions held through EA exits: true
+RE	0	07:54:39.746	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Daily equity loss limit: DISABLED

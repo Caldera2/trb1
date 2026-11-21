@@ -1,0 +1,100 @@
+[
+  {
+    "source": "BLS",
+    "url": "https://www.bls.gov/schedule/2026/08_sched_list.htm",
+    "status": "MONTHLY_LIST_READ",
+    "parsed_rows": 16
+  },
+  {
+    "source": "BLS",
+    "url": "https://www.bls.gov/schedule/2026/09_sched_list.htm",
+    "status": "MONTHLY_LIST_READ",
+    "parsed_rows": 15
+  },
+  {
+    "source": "BLS",
+    "url": "https://www.bls.gov/schedule/2026/10_sched_list.htm",
+    "status": "MONTHLY_LIST_READ",
+    "parsed_rows": 11
+  },
+  {
+    "source": "BEA",
+    "url": "https://www.bea.gov/news/schedule/full",
+    "status": "FULL_2026_SCHEDULE_READ",
+    "parsed_rows": 50
+  },
+  {
+    "source": "BLS",
+    "url": "https://www.bls.gov/schedule/2026/07_sched_list.htm",
+    "status": "MONTHLY_LIST_READ",
+    "parsed_rows": 12
+  },
+  {
+    "source": "Federal Reserve Board",
+    "url": "https://www.federalreserve.gov/newsevents/2026-july.htm",
+    "status": "MONTHLY_STATISTICS_AND_POLICY_READ"
+  },
+  {
+    "source": "Federal Reserve Board",
+    "url": "https://www.federalreserve.gov/newsevents/2026-august.htm",
+    "status": "MONTHLY_STATISTICS_AND_POLICY_READ"
+  },
+  {
+    "source": "Federal Reserve Board",
+    "url": "https://www.federalreserve.gov/newsevents/2026-september.htm",
+    "status": "MONTHLY_STATISTICS_AND_POLICY_READ"
+  },
+  {
+    "source": "Federal Reserve Board",
+    "url": "https://www.federalreserve.gov/newsevents/2026-october.htm",
+    "status": "MONTHLY_STATISTICS_AND_POLICY_READ"
+  },
+  {
+    "source": "ONS",
+    "status": "ALL_3_PUBLISHED_PAGES_READ",
+    "records_with_padding": 223,
+    "scope": "All published release types in the supplied date filter, including statistical bulletins and time-series publications. Cancelled entries are excluded."
+  },
+  {
+    "source": "Eurostat",
+    "status": "HISTORICAL_DATES_READ_TIMES_NOT_SUPPLIED",
+    "raw_records": 302,
+    "data_release_records": 175,
+    "note": "All 302 returned records have allDay=true, including all data releases. No 11:00 or UTC time is imputed from the placeholder."
+  },
+  {
+    "source": "Bank of England",
+    "status": "MPC_DATES_AND_NOON_RULE_READ",
+    "in_window_decisions": 2
+  },
+  {
+    "source": "ECB",
+    "status": "PARTIAL_POLICY_ONLY",
+    "timed_policy_events": 4,
+    "note": "Historical weekly/statistical calendar for July\u2013October was not retrieved. Current weekly page and statistical-calendar view cover November onward. General statistical calendar URL initially tried returned 404; linked page timed out via direct HTTP but was readable through the web tool as an upcoming calendar."
+  },
+  {
+    "source": "Destatis",
+    "status": "HISTORICAL_COVERAGE_UNAVAILABLE",
+    "in_window_records": null,
+    "note": "Annual calendar was readable but showed upcoming dates starting November 18. Published text says ICS appointments default to 00:00 and releases are generally 08:00 CET/CEST. Historical text search yielded zero event cards; no complete July\u2013October schedule or exact event times were established. Zero retrieved records is not zero releases.",
+    "snapshots": [
+      "sources/destatis_calendar.body",
+      "sources/destatis_historical_search.body"
+    ]
+  },
+  {
+    "source": "Bank of Japan",
+    "status": "POLICY_SCHEDULE_READ_DECISION_TIMES_UNSPECIFIED",
+    "decision_dates": [
+      "2026-07-31",
+      "2026-09-18"
+    ],
+    "note": "Minutes/Opinions have scheduled 08:50 times; the decision itself does not."
+  },
+  {
+    "source": "Statistics Bureau of Japan",
+    "status": "PARTIAL_SERIES_COVERAGE",
+    "note": "Official date tables for labour, CPI, household income/expenditure, savings, household economy, retail prices, population and Annual Business Survey were read. Time rules come from the official Japanese schedule page and labour PDF. Complete historical schedules for migration, monthly services and consumption-trend releases were not established; their current index pages are retained. No zero-release claim is made for those omissions."
+  }
+]

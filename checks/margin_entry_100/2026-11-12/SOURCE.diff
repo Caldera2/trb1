@@ -1,0 +1,96 @@
+--- original/ORB_EA_v1.03.mq5
++++ new/ORB_EA_Margin_v1.04.mq5
+@@ -1,15 +1,16 @@
+ #property strict
+-#property version "1.03"
++#property version "1.04"
+ #property description "Opening Range Breakout; closed-bar signals, bounded risk and restart recovery."
+ #include <Trade/Trade.mqh>
+ #include <ORB_Common.mqh>
+ #include <ORB_Sizing.mqh>
++#include <ORB_Margin.mqh>
+ 
+ enum ORB_BUFFER { BUFFER_POINTS=0, BUFFER_ATR=1 };
+ enum ORB_STOP { STOP_RANGE=0, STOP_MIDPOINT=1, STOP_ATR=2 };
+ enum ORB_TARGET { TARGET_R=0, TARGET_RANGE=1, TARGET_SESSION=2 };
+ enum ORB_TRAIL { TRAIL_OFF=0, TRAIL_ATR=1, TRAIL_RANGE=2 };
+-enum ORB_SIZE { SIZE_EQUITY=0, SIZE_FIXED=1 };
++enum ORB_SIZE { SIZE_EQUITY=0, SIZE_FIXED=1, SIZE_MARGIN=2 };
+ enum ORB_STATE { WAITING=0, BUILDING=1, ARMED=2, IN_TRADE=3, DONE=4 };
+ enum ORB_HALT_CAUSE { HALT_UNKNOWN=0, HALT_DAILY_LOSS=1, HALT_CONSECUTIVE=2 };
+ 
+@@ -64,6 +65,7 @@
+ input ORB_SIZE InpSizing=SIZE_EQUITY;
+ input double InpRiskPercent=0.5;               // [.1..1, step .1] equity at hard SL (before costs)
+ input double InpFixedLots=0.01;
++input double InpEntryMargin=100.0;             // USD standalone margin per new entry; SL risk varies
+ input double InpMaxDailyLoss=0.0;              // 0=disabled; otherwise account equity drawdown percent
+ input int InpMaxConsecutiveLosses=3;           // [1..5, step 1] completed trades, reset next broker day
+ input ulong InpDeviationPoints=20;
+@@ -713,7 +715,16 @@
+       Log(2,StringFormat("SIZING budget=%.8f final_volume=%.8f native_SL_loss=%.8f entry=%s SL=%s currency=%s",
+                         budget,lots,final_loss,DoubleToString(entry,_Digits),DoubleToString(sl,_Digits),AccountInfoString(ACCOUNT_CURRENCY)));
+    }
+-   else lots=VolumeFloor(MathMin(lots,maximum));
++   else if(InpSizing==SIZE_MARGIN)
++    {
++       double sized_margin=0;
++       ORB_MARGIN_RESULT result=ORB_MarginVolume(_Symbol,direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,
++                                               entry,InpEntryMargin,lots,sized_margin);
++       if(result==ORB_MARGIN_MINIMUM) return Filter(false,"margin budget below broker minimum volume");
++       if(result==ORB_MARGIN_LIMIT) return Filter(false,"margin sizing blocked by symbol volume limit");
++       if(result!=ORB_MARGIN_OK) return Filter(false,"native margin sizing unavailable/invalid");
++    }
++    else lots=VolumeFloor(MathMin(lots,maximum));
+    if(lots<minimum) return Filter(false,StringFormat(
+       "risk-sized volume below broker minimum; never round risk upward mode=%s raw=%.8f rounded=%.8f min=%.8f step=%.8f risk_budget=%.2f min_SL_loss=%.2f currency=%s",
+       EnumToString(InpSizing),raw_lots,lots,minimum,SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP),budget,minimum_loss,AccountInfoString(ACCOUNT_CURRENCY)));
+@@ -722,7 +733,18 @@
+    if(lots<minimum) return Filter(false,"symbol volume limit below minimum");
+    double margin=0;
+    if(!OrderCalcMargin(direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,_Symbol,lots,entry,margin) ||
+-      margin>AccountInfoDouble(ACCOUNT_MARGIN_FREE)) return Filter(false,"insufficient/unavailable free margin");
++       margin>AccountInfoDouble(ACCOUNT_MARGIN_FREE)) return Filter(false,"insufficient/unavailable free margin");
++   if(InpSizing==SIZE_MARGIN)
++   {
++      if(!MathIsValidNumber(margin) || margin<=0 || margin>InpEntryMargin)
++         return Filter(false,"final native margin exceeds entry margin budget");
++      double profit=0;
++      if(!OrderCalcProfit(direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,_Symbol,lots,entry,sl,profit) ||
++         !MathIsValidNumber(profit) || profit>0) return Filter(false,"margin-mode SL loss unavailable/invalid");
++      Log(2,StringFormat("MARGIN_SIZING budget_margin=%.8f final_volume=%.8f native_margin=%.8f planned_SL_loss=%.8f equity=%.8f entry=%s SL=%s currency=%s",
++                        InpEntryMargin,lots,margin,-profit,AccountInfoDouble(ACCOUNT_EQUITY),DoubleToString(entry,_Digits),
++                        DoubleToString(sl,_Digits),AccountInfoString(ACCOUNT_CURRENCY)));
++   }
+    return true;
+ }
+ 
+@@ -1112,6 +1134,8 @@
+ // ---------------- Validation / lifecycle ----------------
+ bool ValidateInputs()
+ {
++   if(InpSizing!=SIZE_EQUITY && InpSizing!=SIZE_FIXED && InpSizing!=SIZE_MARGIN) return false;
++   if(InpSizing==SIZE_MARGIN && (!MathIsValidNumber(InpEntryMargin) || InpEntryMargin<=0)) return false;
+    if((!InpSessionA && !InpSessionB) || InpMagic==0 || InpRangeMinutes<1 || InpRangeMinutes>720 ||
+       InpMaxTrades<0 || PeriodSeconds(InpSignalTF)<60 || PeriodSeconds(InpSignalTF)>3600 ||
+       InpBrokerUTCMinutes < -720 || InpBrokerUTCMinutes>840 || InpATRPeriod<2 || InpEMAPeriod<2 ||
+@@ -1152,6 +1176,10 @@
+ 
+ int OnInit()
+ {
++   if(!MQLInfoInteger(MQL_TESTER) && AccountInfoInteger(ACCOUNT_TRADE_MODE)!=ACCOUNT_TRADE_MODE_DEMO)
++   { Print("ORB_MARGIN: this build permits demo accounts and Strategy Tester only"); return INIT_FAILED; }
++   if(InpSizing==SIZE_MARGIN && AccountInfoString(ACCOUNT_CURRENCY)!="USD")
++   { Print("ORB_MARGIN: USD account required for dollar margin sizing"); return INIT_FAILED; }
+    if(!ValidateInputs()) { Log(0,"Invalid inputs; see README constraints"); return INIT_PARAMETERS_INCORRECT; }
+    if(SymbolInfoDouble(_Symbol,SYMBOL_POINT)<=0 || SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE)<=0 ||
+       SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP)<=0 || SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN)<=0)
+@@ -1187,6 +1215,8 @@
+          StringFormat("Daily equity loss limit: %.2f%%",InpMaxDailyLoss));
+    Log(1,InpMaxTrades==0 ? "Session entry count: UNLIMITED; fresh signals and one position per symbol still required" :
+          StringFormat("Session entry count limit: %d",InpMaxTrades));
++   if(InpSizing==SIZE_MARGIN)
++      Log(1,StringFormat("ENTRY MARGIN MODE: %.2f USD per entry; lot step rounded down; SL risk varies; risk-percent input inactive",InpEntryMargin));
+    if(!InpNewsFilter) Log(1,"News filter disabled by input");
+    return INIT_SUCCEEDED;
+ }

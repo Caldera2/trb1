@@ -1,0 +1,199 @@
+{
+  "verified_UTC": "2026-11-18T10:52:22.474617+00:00",
+  "checks": [
+    {
+      "check": "137 saved baseline trades, unique keys, net USD 84.23",
+      "result": "PASS"
+    },
+    {
+      "check": "All original trade fields preserved",
+      "result": "PASS"
+    },
+    {
+      "check": "All 137 R denominators trace to frozen SIZING journals",
+      "result": "PASS"
+    },
+    {
+      "check": "All baseline entry and exit quotes matched; no fallback",
+      "result": "PASS"
+    },
+    {
+      "check": "Baseline costs are zero",
+      "result": "PASS"
+    },
+    {
+      "check": "Frozen SIZING journal hashes verified",
+      "result": "PASS"
+    },
+    {
+      "check": "Every catalog event has an official source snapshot with matching SHA-256",
+      "result": "PASS"
+    },
+    {
+      "check": "Every supplemental timing snapshot exists",
+      "result": "PASS"
+    },
+    {
+      "check": "All event IDs are unique",
+      "result": "PASS"
+    },
+    {
+      "check": "Every catalog source uses a named official domain",
+      "result": "PASS"
+    },
+    {
+      "check": "No Eurostat all-day record was assigned an exact clock",
+      "result": "PASS"
+    },
+    {
+      "check": "No invented fixed BoJ decision time",
+      "result": "PASS"
+    },
+    {
+      "check": "Trade broker labels converted to real UTC by the verified summer offset",
+      "result": "PASS"
+    },
+    {
+      "check": "All timed sample events have broker offset UTC+3",
+      "result": "PASS"
+    },
+    {
+      "check": "Clock conversion: Europe/London 2026-08-21T07:00:00",
+      "result": "PASS"
+    },
+    {
+      "check": "Clock conversion: America/New_York 2026-08-12T08:30:00",
+      "result": "PASS"
+    },
+    {
+      "check": "Clock conversion: Asia/Tokyo 2026-08-28T08:30:00",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: EURUSD release_30m_before_entry",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: GBPUSD release_30m_before_entry",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: USDJPY release_30m_before_entry",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: COMBINED release_30m_before_entry",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: EURUSD release_during_trade",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: GBPUSD release_during_trade",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: USDJPY release_during_trade",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: COMBINED release_during_trade",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: EURUSD release_10m_before_SL",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: GBPUSD release_10m_before_SL",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: USDJPY release_10m_before_SL",
+      "result": "PASS"
+    },
+    {
+      "check": "Cohort partition reconciles count/net: COMBINED release_10m_before_SL",
+      "result": "PASS"
+    },
+    {
+      "check": "All exact-match flags reference catalog event IDs",
+      "result": "PASS"
+    },
+    {
+      "check": "Ten adverse windows retain the original selection, order, times and price-move P/L",
+      "result": "PASS"
+    },
+    {
+      "check": "SL proximity is one unique trade at one release instant, four publication records",
+      "result": "PASS"
+    },
+    {
+      "check": "Study contains 65 weekdays",
+      "result": "PASS"
+    },
+    {
+      "check": "All 24 entry hours reconcile count and net: EURUSD",
+      "result": "PASS"
+    },
+    {
+      "check": "All 24 entry hours reconcile count and net: GBPUSD",
+      "result": "PASS"
+    },
+    {
+      "check": "All 24 entry hours reconcile count and net: USDJPY",
+      "result": "PASS"
+    },
+    {
+      "check": "All 24 entry hours reconcile count and net: COMBINED",
+      "result": "PASS"
+    },
+    {
+      "check": "Saved frozen binary, source and three preset hashes match recorded references",
+      "result": "PASS"
+    },
+    {
+      "check": "Part B cancelled, zero new backtests",
+      "result": "PASS"
+    }
+  ],
+  "clock_examples": [
+    {
+      "local": "2026-08-21T07:00:00",
+      "zone": "Europe/London",
+      "UTC": "2026-08-21T06:00:00+00:00",
+      "broker": "2026-08-21T09:00:00"
+    },
+    {
+      "local": "2026-08-12T08:30:00",
+      "zone": "America/New_York",
+      "UTC": "2026-08-12T12:30:00+00:00",
+      "broker": "2026-08-12T15:30:00"
+    },
+    {
+      "local": "2026-08-28T08:30:00",
+      "zone": "Asia/Tokyo",
+      "UTC": "2026-08-27T23:30:00+00:00",
+      "broker": "2026-08-28T02:30:00"
+    }
+  ],
+  "input_SHA256": {
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\news\\exposure\\part_a_trades.json": "5434bbebcc602893251b4d231d6e7195597ca9998117a75f8f9b39741f04f254",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\news\\exposure\\ten_largest_adverse_5min.csv": "d21e915c2b680852d4cb66c2d101ef89de126ad38a680b0ec4911a44a3834812",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\news\\exposure\\research_probe.json": "81385fda314b1fd79789ef307b257d2ff641304ca63d4d52ef18bc9efec122c9",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\attempt_2\\EURUSD\\EA_Journal.txt": "d83e8530faf037e110d9a170508be49be8fec72ac3b8c8b9ddd6febf78380646",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\attempt_2\\GBPUSD\\EA_Journal.txt": "277d7609199cd02d3d19b8ba6e9cd89b924b4a9aa0170a23e74c99c5150f59b7",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\attempt_2\\USDJPY\\EA_Journal.txt": "4bb37c7bbee0930f11eb23e8f01268cfebfb845732ab204a6e37df1fb8b25312",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\attempt_2\\verified_build\\ORB_EA.ex5": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\attempt_2\\verified_build\\ORB_EA.mq5": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_EURUSD_DEMO.set": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_GBPUSD_DEMO.set": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_USDJPY_DEMO.set": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f"
+  },
+  "catalog_records_with_date_padding": 689,
+  "source_snapshot_count": 19,
+  "scope": "Saved-files-only descriptive study. No live terminal access. Source coverage is partial; verification does not certify completeness.",
+  "new_backtests": 0,
+  "Part_B": "CANCELLED"
+}

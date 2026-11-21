@@ -1,0 +1,9 @@
+{
+  "EURUSD": {
+    "DIAG L2 cause=own_magic_position": 30
+  },
+  "GBPUSD": {},
+  "USDJPY": {
+    "closed higher-timeframe EMA": 2
+  }
+}

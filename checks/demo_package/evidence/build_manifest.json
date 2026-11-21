@@ -1,0 +1,77 @@
+{
+  "UTC": "2026-10-22T12:18:04.665636+00:00",
+  "compiler_result": "0 errors, 0 warnings",
+  "reference_EA_hash": "aa42da3f36f8cb328c3a455493b27034045f0b056359ccbac9ef52b056e00a17",
+  "files": {
+    "ORB_EA.mq5": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.mq5",
+      "bytes": 59769,
+      "mtime_UTC": "2026-10-22T12:15:42.475581+00:00",
+      "sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+      "previous_sha256": "342dc6dafa414959d69ac0a3bb38e9de14d204254771cda738307ce2afe1a90b",
+      "content_changed": true
+    },
+    "ORB_EA.ex5": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.ex5",
+      "bytes": 140802,
+      "mtime_UTC": "2026-10-22T12:17:01.251136+00:00",
+      "sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+      "previous_sha256": "aa42da3f36f8cb328c3a455493b27034045f0b056359ccbac9ef52b056e00a17",
+      "content_changed": true
+    },
+    "ORB_Common.mqh": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Common.mqh",
+      "bytes": 6212,
+      "mtime_UTC": "2026-10-21T11:52:24.644959+00:00",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "previous_sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "content_changed": false
+    },
+    "ORB_Sizing.mqh": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Sizing.mqh",
+      "bytes": 2233,
+      "mtime_UTC": "2026-10-21T23:07:12.404877+00:00",
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "previous_sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "content_changed": false
+    },
+    "ORB_Range_Check.mq5": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.mq5",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.mq5",
+      "bytes": 2802,
+      "mtime_UTC": "2026-10-21T12:22:05.400958+00:00",
+      "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "previous_sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "content_changed": false
+    },
+    "ORB_Range_Check.ex5": {
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.ex5",
+      "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.ex5",
+      "bytes": 17756,
+      "mtime_UTC": "2026-10-21T18:02:55.430501+00:00",
+      "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "previous_sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "content_changed": false
+    }
+  },
+  "demo_chart_activated": false,
+  "MT5_build": [
+    500,
+    6230,
+    "25 Sep 2026"
+  ],
+  "MetaEditor": {
+    "path": "C:\\Program Files\\MetaTrader 5\\MetaEditor64.exe",
+    "version": "5.0.0.6230",
+    "sha256": "cf2750bde55d98a1f3b4e56bcdd4f59300d0cff5caa6760985f7ef2c2cc12229"
+  },
+  "compiler_log": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\attempt_2\\ORB_EA.compile.log",
+  "verified_UTC": "2026-10-22T12:44:46.843515+00:00",
+  "all_137_native_Orders_Deals_identical_to_reference": true,
+  "restart_checks": 122,
+  "restart_failures": 0
+}

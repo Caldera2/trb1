@@ -1,0 +1,23 @@
+PJ	0	23:01:14.883	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\ablation\step1_sizing\EURUSD\tester.ini"
+QO	0	23:01:14.920	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+MJ	0	23:01:14.920	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 5 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+RJ	0	23:01:14.920	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+NJ	0	23:01:14.920	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\ablation\step1_sizing\EURUSD\tester.ini
+HJ	3	23:01:14.921	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+GD	2	23:01:26.624	Network	'5636781': no connection to Headway-Demo
+NO	2	23:02:04.611	Tester	not synchronized with trade server
+GD	2	23:02:04.652	Tester	terminal is not synchronized with the trade server before start automatic testing [1]
+CG	0	23:02:04.665	Tester	automatic testing started
+HO	0	23:02:25.470	Network	'5636781': authorized on Headway-Demo through NY-2102
+KF	0	23:02:25.470	Network	'5636781': previous successful authorization performed from 102.89.32.107 on 2026.11.12 22:56:33
+RE	0	23:02:26.157	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+HJ	0	23:02:26.157	Network	'5636781': trading has been enabled, demo account - hedging mode
+RO	0	23:02:26.157	Network	'5636781': balance management has been disabled - demo account
+LL	0	23:02:26.183	Network	'5636781': scanning network for access points
+RH	0	23:02:26.691	AutoTesting	EURUSD: preliminary downloading of M1 history started
+DL	0	23:02:26.802	AutoTesting	EURUSD: preliminary downloading of M1 history completed in 0:00:00.562
+CR	0	23:02:59.842	Tester	last test passed with result "successfully finished" in 0:00:04.709
+KD	0	23:03:00.156	Terminal	exit with code 0
+KP	0	23:03:00.177	Network	'5636781': disconnected from Headway-Demo
+KJ	0	23:03:00.318	Terminal	stopped with 0
+DQ	0	23:03:00.352	Terminal	shutdown with 0

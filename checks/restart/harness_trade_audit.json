@@ -1,0 +1,47 @@
+{
+  "native_harness_trades": 50,
+  "natural_strategy_trades": 47,
+  "explicit_tester_fixture_trades": 3,
+  "fixture_net_losses_USD": [
+    "-0.07",
+    "-0.07",
+    "-0.07"
+  ],
+  "all_openings_have_SL_TP": true,
+  "no_duplicate_natural_session_entries": true,
+  "all_successful_BE_modifications_at_most_once_at_entry": true,
+  "after_BE_restart_position_modification_count": 1,
+  "after_cutoff_restart_17_00_exit": {
+    "Time": "2026.09.01 17:00:00",
+    "Deal": "43",
+    "Symbol": "EURUSD",
+    "Type": "buy",
+    "Direction": "out",
+    "Volume": "0.07",
+    "Price": "1.16009",
+    "Order": "43",
+    "Commission": "0.00",
+    "Swap": "0.00",
+    "Profit": "0.77",
+    "Balance": "1 008.80",
+    "Comment": "ORB|TIMEEXIT"
+  },
+  "synthetic_daily_latch_actual_tagged_close": {
+    "Time": "2026.09.02 09:55:00",
+    "Deal": "45",
+    "Symbol": "EURUSD",
+    "Type": "buy",
+    "Direction": "out",
+    "Volume": "0.05",
+    "Price": "1.15709",
+    "Order": "45",
+    "Commission": "0.00",
+    "Swap": "0.00",
+    "Profit": "-0.35",
+    "Balance": "1 008.45",
+    "Comment": "ORB|DAILYLOSS"
+  },
+  "no_new_strategy_entry_on_streak_halt_day": true,
+  "report_history_quality": "100% real ticks",
+  "not_a_profitability_run": true
+}

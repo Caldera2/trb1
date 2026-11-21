@@ -1,0 +1,14 @@
+{
+  "ORB_EA.mq5": {
+    "workspace_sha256": "ee637aabba03ef7f5ba42c3b5c7bfad1cc810348089886d9e7b22ae71c2a6844",
+    "installed_sha256": "ee637aabba03ef7f5ba42c3b5c7bfad1cc810348089886d9e7b22ae71c2a6844"
+  },
+  "ORB_Range_Check.mq5": {
+    "workspace_sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+    "installed_sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193"
+  },
+  "ORB_Common.mqh": {
+    "workspace_sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+    "installed_sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c"
+  }
+}

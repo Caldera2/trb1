@@ -1,0 +1,74 @@
+{
+  "captured_utc": "2026-11-12T13:35:27.501115+00:00",
+  "captured_lagos": "2026-11-12T14:35:27.501115+01:00",
+  "scope": "Read-only audit; audit artifacts written only under build_identity",
+  "files": {
+    "frozen_source": {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\attempt_2\\verified_build\\ORB_EA.mq5",
+      "sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+      "bytes": 59769,
+      "modified_utc": "2026-10-22T12:15:42.475581+00:00"
+    },
+    "frozen_binary": {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\logging_build\\attempt_2\\verified_build\\ORB_EA.ex5",
+      "sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+      "bytes": 140802,
+      "modified_utc": "2026-10-22T12:17:01.251136+00:00"
+    },
+    "installed_source": {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "sha256": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6",
+      "bytes": 63159,
+      "modified_utc": "2026-11-11T07:40:11.636240+00:00"
+    },
+    "installed_binary": {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+      "bytes": 147228,
+      "modified_utc": "2026-11-11T07:42:11.675452+00:00"
+    },
+    "installed_common_include": {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "bytes": 6212,
+      "modified_utc": "2026-10-21T11:52:24.644959+00:00"
+    },
+    "installed_sizing_include": {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "bytes": 2233,
+      "modified_utc": "2026-10-21T23:07:12.404877+00:00"
+    }
+  },
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "balance": 1113.94,
+    "equity": 1112.31,
+    "margin": 5.0,
+    "currency": "USD"
+  },
+  "terminal": {
+    "connected": true,
+    "trade_allowed": true,
+    "tradeapi_disabled": false,
+    "path": "C:\\Program Files\\MetaTrader 5",
+    "data_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075"
+  },
+  "positions": [
+    {
+      "ticket": 1458261814,
+      "symbol": "USDJPY",
+      "type": 1,
+      "volume": 0.05,
+      "price_open": 159.673,
+      "sl": 159.833,
+      "tp": 159.356,
+      "profit": -1.63,
+      "magic": 26021203,
+      "time": 1794480300,
+      "comment": "ORB|0|20261112"
+    }
+  ],
+  "pending_orders": []
+}

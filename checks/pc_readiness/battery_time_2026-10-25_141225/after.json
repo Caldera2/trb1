@@ -1,0 +1,32 @@
+{
+  "CheckedAt": "2026-10-25T14:16:43.9070906+01:00",
+  "Sleep": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (Sleep)\r\n    GUID Alias: SUB_SLEEP\r\n    Power Setting GUID: 29f6c1db-86da-48c5-9fdb-f2b67b1f44da  (Sleep after)\r\n      GUID Alias: STANDBYIDLE\r\n      Minimum Possible Setting: 0x00000000\r\n      Maximum Possible Setting: 0xffffffff\r\n      Possible Settings increment: 0x00000001\r\n      Possible Settings units: Seconds\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000000\r\n\r\n",
+  "Hibernate": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (Sleep)\r\n    GUID Alias: SUB_SLEEP\r\n    Power Setting GUID: 9d7815a6-7ee4-497e-8888-515a05f02364  (Hibernate after)\r\n      GUID Alias: HIBERNATEIDLE\r\n      Minimum Possible Setting: 0x00000000\r\n      Maximum Possible Setting: 0xffffffff\r\n      Possible Settings increment: 0x00000001\r\n      Possible Settings units: Seconds\r\n    Current AC Power Setting Index: 0x00000000\r\n    Current DC Power Setting Index: 0x00000000\r\n\r\n",
+  "TimeStatus": "Leap Indicator: 0(no warning)\r\nStratum: 5 (secondary reference - syncd by (S)NTP)\r\nPrecision: -23 (119.209ns per tick)\r\nRoot Delay: 3.8056981s\r\nRoot Dispersion: 8.6919653s\r\nReferenceId: 0x33917B1D (source IP:  51.145.123.29)\r\nLast Successful Sync Time: 10/25/2026 2:15:51 PM\r\nSource: time.windows.com,0x9 \r\nPoll Interval: 10 (1024s)\r\n\r\nPhase Offset: -0.9218887s\r\nClockRate: 0.0156250s\r\nState Machine: 1 (Hold)\r\nTime Source Flags: 0 (None)\r\nServer Role: 0 (None)\r\nLast Sync Error: 0 (The command completed successfully.)\r\nTime since Last Good Sync Time: 52.4647862s\r\n\r\n",
+  "TimeSource": "The following error occurred: Access is denied. (0x80070005)\r\n",
+  "TimeService": {
+    "Name": "w32time",
+    "State": "Running",
+    "StartMode": "Auto"
+  },
+  "NtpPeer": "time.windows.com,0x9",
+  "MT5": {
+    "ProcessId": 14720,
+    "CreationDate": "2026-10-24T21:08:20.987142+01:00",
+    "ExecutablePath": "C:\\Program Files\\MetaTrader 5\\terminal64.exe"
+  },
+  "Drive": {
+    "DeviceID": "C:",
+    "FreeSpace": 12954976256,
+    "Size": 254841712640
+  },
+  "Power": {
+    "PowerOnline": false,
+    "Charging": false,
+    "Discharging": true
+  },
+  "Battery": {
+    "EstimatedChargeRemaining": 65,
+    "Status": "OK"
+  }
+}

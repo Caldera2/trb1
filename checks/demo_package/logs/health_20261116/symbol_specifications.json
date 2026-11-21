@@ -1,0 +1,1766 @@
+[
+  {
+    "Symbol": "EURUSD",
+    "TradeMode": "Full access",
+    "ObservedLagos": "2026-11-16T09:14:59.9821054+01:00",
+    "Specification": [
+      [
+        "EURUSD, Euro vs US Dollar",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Exchange",
+        "XCCY",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sector",
+        "Currency",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Digits",
+        "5",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Contract size",
+        "100 000 EUR",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Spread",
+        "floating",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Stops level",
+        "0",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Margin currency",
+        "EUR",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Profit currency",
+        "USD",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Calculation",
+        "Forex",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Hedged margin",
+        "100000",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Chart mode",
+        "By bid price",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Trade",
+        "Full access",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Execution",
+        "Market",
+        "",
+        "",
+        ""
+      ],
+      [
+        "GTC mode",
+        "Good till cancelled",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Filling",
+        "Fill or Kill, Immediate or Cancel",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Expiration",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Orders",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Minimal volume",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Maximal volume",
+        "100",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Volume step",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap type",
+        "In points",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap long",
+        "-6.33561",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap short",
+        "1.46981",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap rates",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Monday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Tuesday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Wednesday",
+        "3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Thursday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Friday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sessions",
+        "Quotes",
+        "",
+        "Trade",
+        ""
+      ],
+      [
+        "Sunday",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Monday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Tuesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Wednesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Thursday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Friday",
+        "00:00-22:59",
+        "",
+        "00:00-22:59",
+        ""
+      ],
+      [
+        "Saturday",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Margin rates: notional value",
+        "Initial",
+        "usd / lot",
+        "Maintenance",
+        "usd / lot"
+      ],
+      [
+        "Market buy",
+        "1.0000000",
+        "~110.12",
+        "1.0000000",
+        "~110.12"
+      ],
+      [
+        "Market sell",
+        "1.0000000",
+        "~110.11",
+        "1.0000000",
+        "~110.11"
+      ]
+    ]
+  },
+  {
+    "Symbol": "GBPUSD",
+    "TradeMode": "Full access",
+    "ObservedLagos": "2026-11-16T09:15:01.7516408+01:00",
+    "Specification": [
+      [
+        "GBPUSD, Great Britain Pound vs US Dollar",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Exchange",
+        "XCCY",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sector",
+        "Currency",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Digits",
+        "5",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Contract size",
+        "100 000 GBP",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Spread",
+        "floating",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Stops level",
+        "0",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Margin currency",
+        "GBP",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Profit currency",
+        "USD",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Calculation",
+        "Forex",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Hedged margin",
+        "100000",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Chart mode",
+        "By bid price",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Trade",
+        "Full access",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Execution",
+        "Market",
+        "",
+        "",
+        ""
+      ],
+      [
+        "GTC mode",
+        "Good till cancelled",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Filling",
+        "Fill or Kill, Immediate or Cancel",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Expiration",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Orders",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Minimal volume",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Maximal volume",
+        "100",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Volume step",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap type",
+        "In points",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap long",
+        "-3.26",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap short",
+        "-2.02",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap rates",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Monday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Tuesday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Wednesday",
+        "3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Thursday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Friday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sessions",
+        "Quotes",
+        "",
+        "Trade",
+        ""
+      ],
+      [
+        "Sunday",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Monday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Tuesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Wednesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Thursday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Friday",
+        "00:00-22:59",
+        "",
+        "00:00-22:59",
+        ""
+      ],
+      [
+        "Saturday",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Margin rates: notional value",
+        "Initial",
+        "usd / lot",
+        "Maintenance",
+        "usd / lot"
+      ],
+      [
+        "Market buy",
+        "1.0000000",
+        "~132.04",
+        "1.0000000",
+        "~132.04"
+      ],
+      [
+        "Market sell",
+        "1.0000000",
+        "~132.03",
+        "1.0000000",
+        "~132.03"
+      ]
+    ]
+  },
+  {
+    "Symbol": "USDJPY",
+    "TradeMode": "Full access",
+    "ObservedLagos": "2026-11-16T09:15:03.1008673+01:00",
+    "Specification": [
+      [
+        "USDJPY, US Dollar vs Japanese Yen",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Exchange",
+        "XCCY",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sector",
+        "Currency",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Digits",
+        "3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Contract size",
+        "100 000 USD",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Spread",
+        "floating",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Stops level",
+        "0",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Margin currency",
+        "USD",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Profit currency",
+        "JPY",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Calculation",
+        "Forex",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Hedged margin",
+        "100000",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Chart mode",
+        "By bid price",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Trade",
+        "Full access",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Execution",
+        "Market",
+        "",
+        "",
+        ""
+      ],
+      [
+        "GTC mode",
+        "Good till cancelled",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Filling",
+        "Fill or Kill, Immediate or Cancel",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Expiration",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Orders",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Minimal volume",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Maximal volume",
+        "100",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Volume step",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap type",
+        "In points",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap long",
+        "8.0551",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap short",
+        "-32.2",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap rates",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Monday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Tuesday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Wednesday",
+        "3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Thursday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Friday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sessions",
+        "Quotes",
+        "",
+        "Trade",
+        ""
+      ],
+      [
+        "Sunday",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Monday",
+        "00:00-23:00",
+        "",
+        "00:00-23:00",
+        ""
+      ],
+      [
+        "Tuesday",
+        "00:00-23:00",
+        "",
+        "00:00-23:00",
+        ""
+      ],
+      [
+        "Wednesday",
+        "00:00-23:00",
+        "",
+        "00:00-23:00",
+        ""
+      ],
+      [
+        "Thursday",
+        "00:00-23:00",
+        "",
+        "00:00-23:00",
+        ""
+      ],
+      [
+        "Friday",
+        "00:00-22:59",
+        "",
+        "00:00-22:59",
+        ""
+      ],
+      [
+        "Saturday",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Margin rates: notional value",
+        "Initial",
+        "usd / lot",
+        "Maintenance",
+        "usd / lot"
+      ],
+      [
+        "Market buy",
+        "1.0000000",
+        "100.00",
+        "1.0000000",
+        "100.00"
+      ],
+      [
+        "Market sell",
+        "1.0000000",
+        "100.00",
+        "1.0000000",
+        "100.00"
+      ]
+    ]
+  },
+  {
+    "Symbol": "BTCUSD",
+    "TradeMode": "Close only",
+    "ObservedLagos": "2026-11-16T09:15:04.6430886+01:00",
+    "Specification": [
+      [
+        "BTCUSD, Bitcoin vs US Dollar",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Exchange",
+        "XCCC",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sector",
+        "Crypto Currency",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Digits",
+        "2",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Contract size",
+        "1 BTC",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Spread",
+        "floating",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Stops level",
+        "0",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Margin currency",
+        "BTC",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Profit currency",
+        "USD",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Calculation",
+        "Forex No Leverage",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Hedged margin",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Chart mode",
+        "By bid price",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Trade",
+        "Close only",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Execution",
+        "Market",
+        "",
+        "",
+        ""
+      ],
+      [
+        "GTC mode",
+        "Good till cancelled",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Filling",
+        "Fill or Kill, Immediate or Cancel",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Expiration",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Orders",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Minimal volume",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Maximal volume",
+        "100",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Volume step",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap type",
+        "In percentage terms, using current price",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap long",
+        "-22",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap short",
+        "-3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap rates",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Monday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Tuesday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Wednesday",
+        "3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Thursday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Friday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sessions",
+        "Quotes",
+        "",
+        "Trade",
+        ""
+      ],
+      [
+        "Sunday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Monday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Tuesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Wednesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Thursday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Friday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Saturday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Margin rates: notional value",
+        "Initial",
+        "usd / lot",
+        "Maintenance",
+        "usd / lot"
+      ],
+      [
+        "Market buy",
+        "0.0030000",
+        "~194.29",
+        "0.0030000",
+        "~194.29"
+      ],
+      [
+        "Market sell",
+        "0.0030000",
+        "~194.11",
+        "0.0030000",
+        "~194.11"
+      ]
+    ]
+  },
+  {
+    "Symbol": "ETHUSD",
+    "TradeMode": "Close only",
+    "ObservedLagos": "2026-11-16T09:15:06.2309148+01:00",
+    "Specification": [
+      [
+        "ETHUSD, Ethereum vs US Dollar",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Exchange",
+        "XCCC",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sector",
+        "Crypto Currency",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Digits",
+        "2",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Contract size",
+        "1 ETH",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Spread",
+        "floating",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Stops level",
+        "0",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Margin currency",
+        "ETH",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Profit currency",
+        "USD",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Calculation",
+        "Forex No Leverage",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Hedged margin",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Chart mode",
+        "By bid price",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Trade",
+        "Close only",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Execution",
+        "Market",
+        "",
+        "",
+        ""
+      ],
+      [
+        "GTC mode",
+        "Good till cancelled",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Filling",
+        "Fill or Kill, Immediate or Cancel",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Expiration",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Orders",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Minimal volume",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Maximal volume",
+        "100",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Volume step",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap type",
+        "In percentage terms, using current price",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap long",
+        "-22",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap short",
+        "-3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap rates",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Monday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Tuesday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Wednesday",
+        "3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Thursday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Friday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sessions",
+        "Quotes",
+        "",
+        "Trade",
+        ""
+      ],
+      [
+        "Sunday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Monday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Tuesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Wednesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Thursday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Friday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Saturday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Margin rates: notional value",
+        "Initial",
+        "usd / lot",
+        "Maintenance",
+        "usd / lot"
+      ],
+      [
+        "Market buy",
+        "0.0025000",
+        "~4.54",
+        "0.0025000",
+        "~4.54"
+      ],
+      [
+        "Market sell",
+        "0.0025000",
+        "~4.53",
+        "0.0025000",
+        "~4.53"
+      ]
+    ]
+  },
+  {
+    "Symbol": "SOLUSD",
+    "TradeMode": "Close only",
+    "ObservedLagos": "2026-11-16T09:15:07.5710909+01:00",
+    "Specification": [
+      [
+        "SOLUSD, Solana Token vs US Dollar",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Exchange",
+        "XCCC",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sector",
+        "Crypto Currency",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Digits",
+        "2",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Contract size",
+        "10 SOL",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Spread",
+        "floating",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Stops level",
+        "0",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Margin currency",
+        "SOL",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Profit currency",
+        "USD",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Calculation",
+        "Forex No Leverage",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Hedged margin",
+        "10",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Chart mode",
+        "By bid price",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Trade",
+        "Close only",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Execution",
+        "Market",
+        "",
+        "",
+        ""
+      ],
+      [
+        "GTC mode",
+        "Good till cancelled",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Filling",
+        "Fill or Kill, Immediate or Cancel",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Expiration",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Orders",
+        "All",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Minimal volume",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Maximal volume",
+        "100",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Volume step",
+        "0.01",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap type",
+        "In percentage terms, using current price",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap long",
+        "-22",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap short",
+        "-3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Swap rates",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Monday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Tuesday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Wednesday",
+        "3",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Thursday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Friday",
+        "1",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sessions",
+        "Quotes",
+        "",
+        "Trade",
+        ""
+      ],
+      [
+        "Sunday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Monday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Tuesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Wednesday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Thursday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Friday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Saturday",
+        "00:00-24:00",
+        "",
+        "00:00-24:00",
+        ""
+      ],
+      [
+        "Margin rates: notional value",
+        "Initial",
+        "usd / lot",
+        "Maintenance",
+        "usd / lot"
+      ],
+      [
+        "Market buy",
+        "0.0500000",
+        "~36.15",
+        "0.0500000",
+        "~36.15"
+      ],
+      [
+        "Market sell",
+        "0.0500000",
+        "~35.49",
+        "0.0500000",
+        "~35.49"
+      ]
+    ]
+  }
+]

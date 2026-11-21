@@ -1,0 +1,29 @@
+{
+  "EURUSD": {
+    "chart": "EURUSD,M5",
+    "input_count": 78,
+    "magic": "26021201",
+    "mode": "2",
+    "entry_margin": "100.0",
+    "other_original_inputs_match": true,
+    "allow_algo_trading": true
+  },
+  "GBPUSD": {
+    "chart": "GBPUSD,M5",
+    "input_count": 78,
+    "magic": "26021202",
+    "mode": "2",
+    "entry_margin": "100.0",
+    "other_original_inputs_match": true,
+    "allow_algo_trading": true
+  },
+  "USDJPY": {
+    "chart": "USDJPY,H1",
+    "input_count": 78,
+    "magic": "26021203",
+    "mode": "2",
+    "entry_margin": "100.0",
+    "other_original_inputs_match": true,
+    "allow_algo_trading": true
+  }
+}

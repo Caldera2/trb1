@@ -1,0 +1,422 @@
+{
+  "observed_local": "2026-11-12T09:39:55.987704+01:00",
+  "account": {
+    "checked_local": "2026-11-12T09:39:55.663186+01:00",
+    "api_initialized": true,
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "balance": 1113.94,
+    "equity": 1113.94,
+    "account_trade_expert": true,
+    "terminal_connected": true,
+    "terminal_trade_allowed": true,
+    "positions": [],
+    "pending_orders": [],
+    "last_error": "(1, 'Success')"
+  },
+  "logger": {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\equity_log_2026-11.csv",
+    "exists": true,
+    "bytes": 405985,
+    "last_rows": [
+      "2026.11.12 08:37:52,2026.11.12 10:37:52,1113.94000000,1113.94000000,0.00000000,0,1113.94000000,0.00000000,5636781,Headway-Demo,USD,1,2026.11.12 10:37:53",
+      "2026.11.12 08:38:52,2026.11.12 10:38:52,1113.94000000,1113.94000000,0.00000000,0,1113.94000000,0.00000000,5636781,Headway-Demo,USD,1,2026.11.12 10:38:52",
+      "2026.11.12 08:39:52,2026.11.12 10:39:52,1113.94000000,1113.94000000,0.00000000,0,1113.94000000,0.00000000,5636781,Headway-Demo,USD,1,2026.11.12 10:39:53"
+    ]
+  },
+  "loaded_inputs": {
+    "EURUSD": {
+      "count": 77,
+      "captured_snapshot_file": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\config_drift\\state_now\\live_eurusd_inputs_2026-11-12.set",
+      "captured_file_mtime_local": "2026-11-12T09:25:29.697031+01:00",
+      "differences": [
+        {
+          "input": "InpEMAFilter",
+          "frozen": "true",
+          "live": "false",
+          "kind": "changed"
+        },
+        {
+          "input": "InpHoldLosingToSL",
+          "frozen": "<absent>",
+          "live": "true",
+          "kind": "extra"
+        },
+        {
+          "input": "InpMaxDailyLoss",
+          "frozen": "2.0",
+          "live": "0.0",
+          "kind": "changed"
+        },
+        {
+          "input": "InpMaxTrades",
+          "frozen": "1",
+          "live": "0",
+          "kind": "changed"
+        },
+        {
+          "input": "InpRiskPercent",
+          "frozen": "0.5",
+          "live": "0.45",
+          "kind": "changed"
+        }
+      ]
+    },
+    "GBPUSD": {
+      "count": 77,
+      "captured_snapshot_file": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\config_drift\\state_now\\live_gbpusd_inputs_2026-11-12.set",
+      "captured_file_mtime_local": "2026-11-12T09:25:25.802469+01:00",
+      "differences": [
+        {
+          "input": "InpEMAFilter",
+          "frozen": "true",
+          "live": "false",
+          "kind": "changed"
+        },
+        {
+          "input": "InpHoldLosingToSL",
+          "frozen": "<absent>",
+          "live": "true",
+          "kind": "extra"
+        },
+        {
+          "input": "InpMaxDailyLoss",
+          "frozen": "2.0",
+          "live": "0.0",
+          "kind": "changed"
+        },
+        {
+          "input": "InpMaxTrades",
+          "frozen": "1",
+          "live": "0",
+          "kind": "changed"
+        },
+        {
+          "input": "InpRiskPercent",
+          "frozen": "0.5",
+          "live": "0.45",
+          "kind": "changed"
+        }
+      ]
+    },
+    "USDJPY": {
+      "count": 77,
+      "captured_snapshot_file": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\config_drift\\state_now\\live_usdjpy_inputs_2026-11-12.set",
+      "captured_file_mtime_local": "2026-11-12T09:25:21.969616+01:00",
+      "differences": [
+        {
+          "input": "InpEMAFilter",
+          "frozen": "true",
+          "live": "false",
+          "kind": "changed"
+        },
+        {
+          "input": "InpHoldLosingToSL",
+          "frozen": "<absent>",
+          "live": "true",
+          "kind": "extra"
+        },
+        {
+          "input": "InpMaxDailyLoss",
+          "frozen": "2.0",
+          "live": "0.0",
+          "kind": "changed"
+        },
+        {
+          "input": "InpMaxTrades",
+          "frozen": "1",
+          "live": "0",
+          "kind": "changed"
+        },
+        {
+          "input": "InpRiskPercent",
+          "frozen": "0.5",
+          "live": "0.45",
+          "kind": "changed"
+        }
+      ]
+    }
+  },
+  "installed_files": [
+    {
+      "file": "ORB_EA.ex5",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+      "bytes": 147228,
+      "mtime_utc": "2026-11-11T07:42:11.675452+00:00",
+      "frozen_manifest_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+      "frozen_manifest_bytes": 140802,
+      "matches_frozen_manifest": false,
+      "v1_03_manifest_sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+      "matches_v1_03_manifest": true
+    },
+    {
+      "file": "ORB_EA.mq5",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "sha256": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6",
+      "bytes": 63159,
+      "mtime_utc": "2026-11-11T07:40:11.636240+00:00",
+      "frozen_manifest_sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+      "frozen_manifest_bytes": 59769,
+      "matches_frozen_manifest": false,
+      "v1_03_manifest_sha256": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6",
+      "matches_v1_03_manifest": true
+    },
+    {
+      "file": "ORB_Common.mqh",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "bytes": 6212,
+      "mtime_utc": "2026-10-21T11:52:24.644959+00:00",
+      "frozen_manifest_sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "frozen_manifest_bytes": 6212,
+      "matches_frozen_manifest": true,
+      "v1_03_manifest_sha256": null,
+      "matches_v1_03_manifest": null
+    },
+    {
+      "file": "ORB_Sizing.mqh",
+      "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "bytes": 2233,
+      "mtime_utc": "2026-10-21T23:07:12.404877+00:00",
+      "frozen_manifest_sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "frozen_manifest_bytes": 2233,
+      "matches_frozen_manifest": true,
+      "v1_03_manifest_sha256": null,
+      "matches_v1_03_manifest": null
+    }
+  ],
+  "frozen_presets": {
+    "EURUSD": {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_EURUSD_DEMO.set",
+      "sha256": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8",
+      "bytes": 2848,
+      "expected_manifest_sha256": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8",
+      "matches_manifest": true
+    },
+    "GBPUSD": {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_GBPUSD_DEMO.set",
+      "sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256",
+      "bytes": 2848,
+      "expected_manifest_sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256",
+      "matches_manifest": true
+    },
+    "USDJPY": {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_USDJPY_DEMO.set",
+      "sha256": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f",
+      "bytes": 2848,
+      "expected_manifest_sha256": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f",
+      "matches_manifest": true
+    }
+  },
+  "profiles": [
+    {
+      "chart_file": "chart28.chr",
+      "current_profile": {
+        "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\ORB_Forward_Frozen_20261025\\chart28.chr",
+        "sha256": "9aea6ea23bf83d4e0745059ed643a467f025bcb6dd758ed931c877676a490fb2",
+        "bytes": 18154,
+        "mtime_utc": "2026-11-11T19:44:18.287872+00:00",
+        "symbol": "EURUSD",
+        "period_type": "0",
+        "period_size": "5",
+        "expert": "ORB_EA",
+        "input_count": 77
+      },
+      "archived_frozen_profile": {
+        "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\restore_2026-10-25\\profile_saved_ORB_Forward_Frozen_20261025\\chart28.chr",
+        "sha256": "2e4eef2042c3c5e25b715c8cf96b2d209e049597bb9c7da129cc0b4d8613560d",
+        "bytes": 14270,
+        "mtime_utc": "2026-10-25T01:48:04.156406+00:00",
+        "symbol": "EURUSD",
+        "period_type": "0",
+        "period_size": "5",
+        "expert": "ORB_EA",
+        "input_count": 76
+      },
+      "input_differences": {
+        "InpEMAFilter": {
+          "frozen_backup": "true",
+          "current_profile": "false"
+        },
+        "InpHoldLosingToSL": {
+          "frozen_backup": "<absent>",
+          "current_profile": "true"
+        },
+        "InpMaxDailyLoss": {
+          "frozen_backup": "2.0",
+          "current_profile": "0.0"
+        },
+        "InpMaxTrades": {
+          "frozen_backup": "1",
+          "current_profile": "0"
+        },
+        "InpRiskPercent": {
+          "frozen_backup": "0.5",
+          "current_profile": "0.45"
+        }
+      },
+      "current_profile_differs_from_archived_frozen_profile": true
+    },
+    {
+      "chart_file": "chart29.chr",
+      "current_profile": {
+        "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\ORB_Forward_Frozen_20261025\\chart29.chr",
+        "sha256": "9bb5b1b05b2c9757f4c228ca3eeb5227018222e642754175e9d93dc49187e799",
+        "bytes": 11670,
+        "mtime_utc": "2026-11-11T19:44:18.289885+00:00",
+        "symbol": "GBPUSD",
+        "period_type": "0",
+        "period_size": "5",
+        "expert": "ORB_EA",
+        "input_count": 77
+      },
+      "archived_frozen_profile": {
+        "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\restore_2026-10-25\\profile_saved_ORB_Forward_Frozen_20261025\\chart29.chr",
+        "sha256": "40ffdd5cb4c51774f28315037707ef961bd76932afdb066570e7eda8014c4834",
+        "bytes": 10378,
+        "mtime_utc": "2026-10-25T01:48:04.156406+00:00",
+        "symbol": "GBPUSD",
+        "period_type": "0",
+        "period_size": "5",
+        "expert": "ORB_EA",
+        "input_count": 76
+      },
+      "input_differences": {
+        "InpEMAFilter": {
+          "frozen_backup": "true",
+          "current_profile": "false"
+        },
+        "InpHoldLosingToSL": {
+          "frozen_backup": "<absent>",
+          "current_profile": "true"
+        },
+        "InpMaxDailyLoss": {
+          "frozen_backup": "2.0",
+          "current_profile": "0.0"
+        },
+        "InpMaxTrades": {
+          "frozen_backup": "1",
+          "current_profile": "0"
+        },
+        "InpRiskPercent": {
+          "frozen_backup": "0.5",
+          "current_profile": "0.45"
+        }
+      },
+      "current_profile_differs_from_archived_frozen_profile": true
+    },
+    {
+      "chart_file": "chart30.chr",
+      "current_profile": {
+        "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\ORB_Forward_Frozen_20261025\\chart30.chr",
+        "sha256": "89619775782b3e314142109e5c0616ab2c0ad3475134a7c16368dd3109925309",
+        "bytes": 13046,
+        "mtime_utc": "2026-11-11T19:44:18.291898+00:00",
+        "symbol": "USDJPY",
+        "period_type": "1",
+        "period_size": "1",
+        "expert": "ORB_EA",
+        "input_count": 77
+      },
+      "archived_frozen_profile": {
+        "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\restore_2026-10-25\\profile_saved_ORB_Forward_Frozen_20261025\\chart30.chr",
+        "sha256": "080470d429dbc2994ca58a2bf098360f7dac139280c85968f38beaca4dbe2434",
+        "bytes": 10404,
+        "mtime_utc": "2026-10-25T01:48:04.157406+00:00",
+        "symbol": "USDJPY",
+        "period_type": "0",
+        "period_size": "5",
+        "expert": "ORB_EA",
+        "input_count": 76
+      },
+      "input_differences": {
+        "InpEMAFilter": {
+          "frozen_backup": "true",
+          "current_profile": "false"
+        },
+        "InpHoldLosingToSL": {
+          "frozen_backup": "<absent>",
+          "current_profile": "true"
+        },
+        "InpMaxDailyLoss": {
+          "frozen_backup": "2.0",
+          "current_profile": "0.0"
+        },
+        "InpMaxTrades": {
+          "frozen_backup": "1",
+          "current_profile": "0"
+        },
+        "InpRiskPercent": {
+          "frozen_backup": "0.5",
+          "current_profile": "0.45"
+        }
+      },
+      "current_profile_differs_from_archived_frozen_profile": true
+    }
+  ],
+  "current_profile_name": "ORB_Forward_Frozen_20261025",
+  "profile_archive_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\restore_2026-10-25\\profile_saved_ORB_Forward_Frozen_20261025",
+  "current_terminal_profile_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Profiles\\Charts\\ORB_Forward_Frozen_20261025",
+  "frozen_profile_archive_integrity": {
+    "verified_against": "checks/demo_package/restore_2026-10-25/profile_verification.json",
+    "files": [
+      {
+        "file": "chart28.chr",
+        "archived_sha256": "2e4eef2042c3c5e25b715c8cf96b2d209e049597bb9c7da129cc0b4d8613560d",
+        "verified_sha256": "2e4eef2042c3c5e25b715c8cf96b2d209e049597bb9c7da129cc0b4d8613560d",
+        "matches": true,
+        "bytes": 14270
+      },
+      {
+        "file": "chart29.chr",
+        "archived_sha256": "40ffdd5cb4c51774f28315037707ef961bd76932afdb066570e7eda8014c4834",
+        "verified_sha256": "40ffdd5cb4c51774f28315037707ef961bd76932afdb066570e7eda8014c4834",
+        "matches": true,
+        "bytes": 10378
+      },
+      {
+        "file": "chart30.chr",
+        "archived_sha256": "080470d429dbc2994ca58a2bf098360f7dac139280c85968f38beaca4dbe2434",
+        "verified_sha256": "080470d429dbc2994ca58a2bf098360f7dac139280c85968f38beaca4dbe2434",
+        "matches": true,
+        "bytes": 10404
+      },
+      {
+        "file": "chart31.chr",
+        "archived_sha256": "1379705d8069388305cc5b55ef2fb43490979de9bbec9c7c42d9c36afde0a147",
+        "verified_sha256": "1379705d8069388305cc5b55ef2fb43490979de9bbec9c7c42d9c36afde0a147",
+        "matches": true,
+        "bytes": 5620
+      }
+    ],
+    "all_match": true
+  },
+  "native_input_snapshot_vs_saved_current_profile": [
+    {
+      "symbol": "EURUSD",
+      "chart": "EURUSD,M5",
+      "profile_input_count": 77,
+      "live_dialog_input_count": 77,
+      "diffs": {},
+      "all_values_match": true
+    },
+    {
+      "symbol": "GBPUSD",
+      "chart": "GBPUSD,M5",
+      "profile_input_count": 77,
+      "live_dialog_input_count": 77,
+      "diffs": {},
+      "all_values_match": true
+    },
+    {
+      "symbol": "USDJPY",
+      "chart": "USDJPY,H1",
+      "profile_input_count": 77,
+      "live_dialog_input_count": 77,
+      "diffs": {},
+      "all_values_match": true
+    }
+  ]
+}

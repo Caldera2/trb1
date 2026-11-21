@@ -1,0 +1,7 @@
+{
+  "saved_trades": 137,
+  "all_entry_fill_lots_SL_match_original_native_Orders_Deals": true,
+  "all_signal_equity_equals_prior_deal_balance_with_no_other_positions": true,
+  "all_commission_swap_zero": true,
+  "max_actual_exit_native_cash_reconciliation_residual_USD": 8.881784197001252e-16
+}

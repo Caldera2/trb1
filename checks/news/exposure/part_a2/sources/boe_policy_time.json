@@ -1,0 +1,10 @@
+{
+  "url": "https://www.bankofengland.co.uk/monetary-policy",
+  "retrieved_utc": "2026-11-18T10:38:31.413398+00:00",
+  "status": 200,
+  "response_url": "https://www.bankofengland.co.uk/monetary-policy",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 83794,
+  "sha256": "3f908ee7fff39700373e821966db237d486a29376ecaa4bb25682e09435b7e71",
+  "snapshot": "boe_policy_time.body"
+}

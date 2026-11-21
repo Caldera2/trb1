@@ -1,0 +1,22 @@
+{
+  "status": "APPROVED PC CHANGES VERIFIED; FOUR FROZEN INSTANCES RESTORED",
+  "power_changes_verified": true,
+  "update_pause_until": "2026-11-29T01:17:09Z",
+  "active_hours_Lagos": "06:00-18:00 manual",
+  "time_service": "Automatic/Running",
+  "time_synchronized": true,
+  "startup_shortcut_verified": true,
+  "MT5_restarted_by_this_work": false,
+  "MT5_PID_unchanged": 14720,
+  "EA_source_binary_preset_changes": false,
+  "deleted_files": 0,
+  "remaining": [
+    "Disk reserve below target; no deletion approved by exact file list",
+    "Wi-Fi device-level checkbox not exposed",
+    "Phone hotspot settings not verified",
+    "Historical weekend recording gap retained as missing evidence",
+    "Monday range/first-trade checks and actual restart cases remain pending"
+  ],
+  "approval_for_terminal_restoration": "User approved: Verify and restore frozen instances",
+  "terminal_restoration_report": "../../demo_package/restore_2026-10-25/RESTORATION.md"
+}

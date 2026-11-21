@@ -1,0 +1,97 @@
+{
+  "updated_UTC": "2026-11-12T22:22:53.798119+00:00",
+  "completed": [
+    {
+      "stage": "step1_sizing",
+      "symbol": "EURUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step1_sizing",
+      "symbol": "GBPUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step1_sizing",
+      "symbol": "USDJPY",
+      "state": "complete"
+    },
+    {
+      "stage": "step2_entry_cap",
+      "symbol": "EURUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step2_entry_cap",
+      "symbol": "GBPUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step2_entry_cap",
+      "symbol": "USDJPY",
+      "state": "complete"
+    },
+    {
+      "stage": "step3_daily_limit",
+      "symbol": "EURUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step3_daily_limit",
+      "symbol": "GBPUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step3_daily_limit",
+      "symbol": "USDJPY",
+      "state": "complete"
+    },
+    {
+      "stage": "step4_time_exit",
+      "symbol": "EURUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step4_time_exit",
+      "symbol": "GBPUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step4_time_exit",
+      "symbol": "USDJPY",
+      "state": "complete"
+    },
+    {
+      "stage": "step5_ema",
+      "symbol": "EURUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step5_ema",
+      "symbol": "GBPUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step5_ema",
+      "symbol": "USDJPY",
+      "state": "complete"
+    },
+    {
+      "stage": "step6_frozen_control",
+      "symbol": "EURUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step6_frozen_control",
+      "symbol": "GBPUSD",
+      "state": "complete"
+    },
+    {
+      "stage": "step6_frozen_control",
+      "symbol": "USDJPY",
+      "state": "complete"
+    }
+  ],
+  "next": "see registered stage order",
+  "free_bytes": 3966894080
+}

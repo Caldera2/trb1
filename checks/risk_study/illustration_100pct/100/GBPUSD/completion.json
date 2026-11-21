@@ -1,0 +1,9 @@
+{
+  "finished_UTC": "2026-11-12T18:17:46.836740+00:00",
+  "state": "exited",
+  "elapsed_seconds": 28.07799999997951,
+  "report_exists": true,
+  "free_bytes": 3738107904,
+  "test_passed_in_research_logs": true,
+  "returncode": 0
+}

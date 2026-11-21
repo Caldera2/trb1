@@ -1,0 +1,30 @@
+{
+  "status": "INVESTIGATE; PC changes require approval",
+  "date_user_timezone": "2026-10-24 Africa/Lagos",
+  "scope": "Prompt A only",
+  "PC_configuration_changes": false,
+  "MT5_changes": false,
+  "services_changed": false,
+  "registry_changes": false,
+  "orders": false,
+  "source_or_preset_changes": false,
+  "main_findings": [
+    "Lid sleeps on AC and battery",
+    "Updates not paused; active hours 08:00-01:00 leave 07:00-08:00 unprotected",
+    "No MT5 startup registration; no before-login recovery",
+    "Recent NTP synchronization exists, current W32Time stopped, probe about -2.4 seconds with one timeout",
+    "13.76 GiB free, 5.80 percent",
+    "Wi-Fi power-off checkbox unverified; active hotspot gateway/DNS/MT5 TCP passed"
+  ],
+  "approval_options": [
+    "A1 lid/DC hibernate",
+    "A2 update hours/pause",
+    "A3 optional time-service improvement",
+    "A4 MT5 at sign-in",
+    "A5 optional disk/USB/Wi-Fi power precautions",
+    "A6 scoped storage/hotspot inspection"
+  ],
+  "daily_review_start": "2026-10-26 after 16:00 Lagos",
+  "weekly_review_start": "2026-11-06 after session",
+  "range_diagnostic": "Any time after 08:30 server on 2026-10-26; no need to be present exactly at 07:30 Lagos"
+}

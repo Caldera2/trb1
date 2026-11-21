@@ -1,0 +1,5 @@
+{
+  "UTC": "2026-10-28T10:11:44.895515+00:00",
+  "error": "TimeoutExpired(['powershell.exe', '-NoProfile', '-Command', \"$e=Get-WinEvent -FilterHashtable @{LogName='System';StartTime=[datetime]'2026-10-28T00:00:00';EndTime=[datetime]'2026-10-29T00:00:00';Id=1074,41,42,12,13,6005,6006,6008} -ErrorAction SilentlyContinue | Where-Object {$_.ProviderName -in @('User32','Microsoft-Windows-Kernel-Power','Microsoft-Windows-Kernel-General','EventLog')};ConvertTo-Json -InputObject @($e | Select-Object @{n='time';e={$_.TimeCreated.ToString('o')}},Id,ProviderName,Message) -Depth 3\"], 30)",
+  "no_trade_actions": true
+}

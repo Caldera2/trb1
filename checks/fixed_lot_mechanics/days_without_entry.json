@@ -1,0 +1,111 @@
+[
+  {
+    "date": "20260724",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  },
+  {
+    "date": "20260729",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 2
+    }
+  },
+  {
+    "date": "20260811",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  },
+  {
+    "date": "20260813",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  },
+  {
+    "date": "20260826",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 2
+    }
+  },
+  {
+    "date": "20260827",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  },
+  {
+    "date": "20260831",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 3
+    }
+  },
+  {
+    "date": "20260901",
+    "logged_blocks": {
+      "spread points": 2,
+      "closed higher-timeframe EMA": 3
+    }
+  },
+  {
+    "date": "20260902",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  },
+  {
+    "date": "20260909",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  },
+  {
+    "date": "20260911",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  },
+  {
+    "date": "20260916",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 5
+    }
+  },
+  {
+    "date": "20260917",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  },
+  {
+    "date": "20260925",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  },
+  {
+    "date": "20260930",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 3
+    }
+  },
+  {
+    "date": "20261005",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 2
+    }
+  },
+  {
+    "date": "20261012",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 3
+    }
+  },
+  {
+    "date": "20261013",
+    "logged_blocks": {
+      "closed higher-timeframe EMA": 1
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "UTC": "2026-10-26T13:28:46.468826+00:00",
+  "stopped_observer_PID": 16800,
+  "reason": "Reload analysis-only correction: exclude disconnected/uninitialized startup rows; retain raw data",
+  "command_line": [
+    "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-u",
+    "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\logs\\daily\\2026-10-26\\observe_and_review.py",
+    "--watch"
+  ],
+  "MT5_process_stopped_or_restarted": false,
+  "service_restarted": false
+}

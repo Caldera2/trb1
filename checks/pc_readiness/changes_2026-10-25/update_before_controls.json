@@ -1,0 +1,447 @@
+[
+  {
+    "type": "Window",
+    "id": "TitleBar",
+    "text": "Settings"
+  },
+  {
+    "type": "MenuBar",
+    "id": "SystemMenuBar",
+    "text": "System"
+  },
+  {
+    "type": "MenuItem",
+    "id": "",
+    "text": "System"
+  },
+  {
+    "type": "Button",
+    "id": "Minimize",
+    "text": "Minimize Settings"
+  },
+  {
+    "type": "Button",
+    "id": "Maximize",
+    "text": "Restore Settings"
+  },
+  {
+    "type": "Button",
+    "id": "Close",
+    "text": "Close Settings"
+  },
+  {
+    "type": "Window",
+    "id": "",
+    "text": "Settings"
+  },
+  {
+    "type": "Text",
+    "id": "SettingsLabel",
+    "text": "Settings"
+  },
+  {
+    "type": "Edit",
+    "id": "CommandSearchTextBox",
+    "text": ""
+  },
+  {
+    "type": "Custom",
+    "id": "PermanentNavigationView",
+    "text": ""
+  },
+  {
+    "type": "Button",
+    "id": "NavigationViewBackButton",
+    "text": "Back"
+  },
+  {
+    "type": "Window",
+    "id": "PaneRoot",
+    "text": ""
+  },
+  {
+    "type": "Button",
+    "id": "UserProfileControlButton",
+    "text": "johnson kalu johnsonkalu4bha@gmail.com"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": "User profile picture"
+  },
+  {
+    "type": "Text",
+    "id": "UserName",
+    "text": "johnson kalu"
+  },
+  {
+    "type": "Text",
+    "id": "UserAccount",
+    "text": "johnsonkalu4bha@gmail.com"
+  },
+  {
+    "type": "Pane",
+    "id": "MenuItemsScrollViewer",
+    "text": ""
+  },
+  {
+    "type": "Group",
+    "id": "MenuItemsHost",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Home"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "System"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Bluetooth & devices"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Network & internet"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Personalization"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Apps"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Accounts"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Time & language"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Gaming"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Accessibility"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Privacy & security"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "ListItem",
+    "id": "",
+    "text": "Windows Update"
+  },
+  {
+    "type": "Image",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "Group",
+    "id": "PermanentNavigationViewBreadcrumbBar",
+    "text": ""
+  },
+  {
+    "type": "Button",
+    "id": "",
+    "text": "Windows Update"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Windows Update"
+  },
+  {
+    "type": "Group",
+    "id": "",
+    "text": ""
+  },
+  {
+    "type": "Pane",
+    "id": "ItemsControlScrollViewer",
+    "text": ""
+  },
+  {
+    "type": "Text",
+    "id": "SystemSettings_MusUpdate_UpdateStatus3_DescriptionTextBlock",
+    "text": "You're up to date"
+  },
+  {
+    "type": "Text",
+    "id": "UpdateSubStatusDescription",
+    "text": "Last checked: \u200e10/\u200e22/\u200e2026, \u200f\u200e11:45 AM \r\n"
+  },
+  {
+    "type": "Button",
+    "id": "SystemSettings_MusUpdate_UpdateActionButton3_Button",
+    "text": "Check for updates"
+  },
+  {
+    "type": "Group",
+    "id": "",
+    "text": "More options"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "More options"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Get the latest updates as soon as they're available"
+  },
+  {
+    "type": "Hyperlink",
+    "id": "SystemSettings_MusUpdate_ContinuousInnovationOptin2_HyperlinkButton",
+    "text": "Be among the first to get the latest non-security updates, fixes, and improvements as they roll out. Learn more"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Learn more"
+  },
+  {
+    "type": "Button",
+    "id": "SystemSettings_MusUpdate_ContinuousInnovationOptin2_ToggleSwitch",
+    "text": "Get the latest updates as soon as they're available"
+  },
+  {
+    "type": "Group",
+    "id": "SystemSettings_MusUpdate_PauseUpdate3_ButtonEntityItem",
+    "text": "Pause updates"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Pause updates"
+  },
+  {
+    "type": "Text",
+    "id": "SystemSettings_MusUpdate_PauseUpdate3_SubtitleTextBlock",
+    "text": "Select the date to pause updates until."
+  },
+  {
+    "type": "Hyperlink",
+    "id": "SystemSettings_MusUpdate_PauseUpdate3_HyperlinkButton",
+    "text": "Select the date to pause updates until. Learn more"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Learn more"
+  },
+  {
+    "type": "Button",
+    "id": "SystemSettings_MusUpdate_PauseUpdate3_Button",
+    "text": "Pick a date"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Pick a date"
+  },
+  {
+    "type": "Group",
+    "id": "SystemSettings_MusUpdate_UpdateHistoryLink_ButtonEntityItem",
+    "text": "Update history"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Update history"
+  },
+  {
+    "type": "Button",
+    "id": "EntityItemButton",
+    "text": "Update history"
+  },
+  {
+    "type": "Group",
+    "id": "SystemSettings_MusUpdate_AdvancedSettingsLink_ButtonEntityItem",
+    "text": "Advanced options"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Advanced options"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Delivery optimization, optional updates, active hours, other update settings"
+  },
+  {
+    "type": "Button",
+    "id": "EntityItemButton",
+    "text": "Advanced options"
+  },
+  {
+    "type": "Group",
+    "id": "SystemSettings_MusUpdate_WindowsInsider_ButtonEntityItem",
+    "text": "Windows Insider Program"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Windows Insider Program"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Get preview builds of Windows to share feedback on new features and updates"
+  },
+  {
+    "type": "Button",
+    "id": "EntityItemButton",
+    "text": "Windows Insider Program"
+  },
+  {
+    "type": "Text",
+    "id": "SystemSettings_MusUpdate_SustainabilityMessage2_DescriptionTextBlock",
+    "text": "Windows Update is committed to helping reduce carbon emissions."
+  },
+  {
+    "type": "Hyperlink",
+    "id": "SystemSettings_MusUpdate_SustainabilityMessage2_HyperlinkButton",
+    "text": "Windows Update is committed to helping reduce carbon emissions. Learn more"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Learn more"
+  },
+  {
+    "type": "Group",
+    "id": "",
+    "text": "Related support"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Related support"
+  },
+  {
+    "type": "Group",
+    "id": "",
+    "text": "Help with Windows Update"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Help with Windows Update"
+  },
+  {
+    "type": "Button",
+    "id": "EntityItemButton",
+    "text": "Show more settings"
+  },
+  {
+    "type": "Hyperlink",
+    "id": "",
+    "text": "Uninstalling problematic Windows updates easily"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Uninstalling problematic Windows updates easily"
+  },
+  {
+    "type": "Hyperlink",
+    "id": "",
+    "text": "Installing pending Windows updates easily"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Installing pending Windows updates easily"
+  },
+  {
+    "type": "Hyperlink",
+    "id": "",
+    "text": "Manually updating your device drivers"
+  },
+  {
+    "type": "Text",
+    "id": "",
+    "text": "Manually updating your device drivers"
+  },
+  {
+    "type": "Pane",
+    "id": "",
+    "text": ""
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "authorized_runtime_change": "InpRiskPercent 0.5 -> 5.0 only",
+  "instances": [
+    {
+      "symbol": "GBPUSD",
+      "status": "accepted_pending_visual_readback"
+    },
+    {
+      "symbol": "USDJPY",
+      "status": "accepted_pending_visual_readback"
+    }
+  ]
+}

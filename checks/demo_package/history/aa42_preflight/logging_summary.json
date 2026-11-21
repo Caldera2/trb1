@@ -1,0 +1,45 @@
+{
+  "EURUSD": {
+    "journal_sha256": "8bce533844bf025ddbd18c32f71931ce722f9b759cac253dcace0ad5144de1dc",
+    "journal_counts": {
+      "BLOCK ": 72,
+      "SIZING budget=": 47,
+      "Close: ": 2
+    },
+    "tagged_close_counts": {
+      "ORB|TIMEEXIT": 2
+    }
+  },
+  "GBPUSD": {
+    "journal_sha256": "28ec98f6339ccb19790b3758531c9d20ab90c2a668a19ca35653a1df3c4d8467",
+    "journal_counts": {
+      "SIZING budget=": 49,
+      "BLOCK ": 68
+    },
+    "tagged_close_counts": {}
+  },
+  "USDJPY": {
+    "journal_sha256": "8ed80b236f1e123066c8a94ed0d95a015e6723d55c6fc2259f0b398a85972227",
+    "journal_counts": {
+      "BLOCK ": 74,
+      "SIZING budget=": 41,
+      "Close: ": 2
+    },
+    "tagged_close_counts": {
+      "ORB|TIMEEXIT": 2
+    }
+  },
+  "recovery_harness": {
+    "journal_sha256": "57eb4e9cc9dd0c12941a361686639aba1d412e3e05614feb83e7576e980b6ca5",
+    "journal_counts": {
+      "BLOCK ": 70,
+      "SIZING budget=": 47,
+      "Close: ": 3,
+      "CONSECUTIVE LOSS LIMIT:": 2
+    },
+    "tagged_close_counts": {
+      "ORB|TIMEEXIT": 2,
+      "ORB|DAILYLOSS": 1
+    }
+  }
+}

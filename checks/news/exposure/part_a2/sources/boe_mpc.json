@@ -1,0 +1,10 @@
+{
+  "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+  "retrieved_utc": "2026-11-18T10:32:19.658791+00:00",
+  "status": 200,
+  "response_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 79230,
+  "sha256": "bd6b678243575bb2c5e3e6c61c64caceda79abe35086ad2ac40f145167bb07bd",
+  "snapshot": "boe_mpc.body"
+}

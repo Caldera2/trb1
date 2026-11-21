@@ -1,0 +1,10 @@
+{
+  "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf",
+  "retrieved_utc": "2026-11-18T10:32:20.728284+00:00",
+  "status": 200,
+  "response_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf",
+  "content_type": "application/pdf",
+  "bytes": 284569,
+  "sha256": "b991fd32344b5af9236a42ae27dfe66b5d091fbfac31389e2103b319525339d7",
+  "snapshot": "boj_schedule_pdf.body"
+}

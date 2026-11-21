@@ -1,0 +1,64 @@
+{
+  "observed_utc": "2026-11-18T10:10:02.730083+00:00",
+  "summary": {
+    "EURUSD": {
+      "trades": 47,
+      "baseline_net_USD": 50.15,
+      "open_at_15_30": 3,
+      "open_at_15_30_percent": 6.382978723404255,
+      "eventual_net_of_held_trades_USD": 20.51,
+      "held_trade_pnl_change_15_25_to_16_00_USD": 6.789999999999327,
+      "all_trade_pnl_change_15_25_to_16_00_USD": 6.789999999999327,
+      "max_absolute_exit_reconstruction_residual_USD": 1.766586876783549e-12,
+      "exit_tick_time_fallbacks": 0
+    },
+    "GBPUSD": {
+      "trades": 49,
+      "baseline_net_USD": -27.16,
+      "open_at_15_30": 0,
+      "open_at_15_30_percent": 0.0,
+      "eventual_net_of_held_trades_USD": 0,
+      "held_trade_pnl_change_15_25_to_16_00_USD": 0,
+      "all_trade_pnl_change_15_25_to_16_00_USD": 0.0,
+      "max_absolute_exit_reconstruction_residual_USD": 1.4743761767022079e-12,
+      "exit_tick_time_fallbacks": 0
+    },
+    "USDJPY": {
+      "trades": 41,
+      "baseline_net_USD": 61.24,
+      "open_at_15_30": 6,
+      "open_at_15_30_percent": 14.634146341463415,
+      "eventual_net_of_held_trades_USD": 26.43,
+      "held_trade_pnl_change_15_25_to_16_00_USD": -1.0297235699477074,
+      "all_trade_pnl_change_15_25_to_16_00_USD": 1.4154431114908261,
+      "max_absolute_exit_reconstruction_residual_USD": 0.00549824888513939,
+      "exit_tick_time_fallbacks": 0
+    },
+    "COMBINED": {
+      "trades": 137,
+      "baseline_net_USD": 84.23,
+      "open_at_15_30": 9,
+      "open_at_15_30_percent": 6.569343065693431,
+      "eventual_net_of_held_trades_USD": 46.94,
+      "held_trade_pnl_change_15_25_to_16_00_USD": 5.76027643005162,
+      "all_trade_pnl_change_15_25_to_16_00_USD": 8.205443111490155,
+      "max_absolute_exit_reconstruction_residual_USD": 0.00549824888513939,
+      "exit_tick_time_fallbacks": 0
+    }
+  },
+  "held_dates": [
+    "2026-07-29",
+    "2026-08-13",
+    "2026-08-28",
+    "2026-09-01",
+    "2026-09-11",
+    "2026-09-18",
+    "2026-10-12",
+    "2026-10-14"
+  ],
+  "entry_quote_matches": 137,
+  "backtests_run": 0,
+  "variant_started": false,
+  "tick_time_convention": "Broker wall-clock labels encoded as epoch fields, as demonstrated by research_probe.json and all 137 executable entry quote matches.",
+  "unrealised_USDJPY_method": "Contemporaneous inverse JPY conversion using Ask for JPY proceeds and Bid for JPY liabilities; historical deal exits used for residual checks."
+}

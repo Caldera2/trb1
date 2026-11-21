@@ -1,0 +1,23 @@
+HS	0	19:14:33.873	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\risk_scaling\5\EURUSD\tester.ini"
+LF	0	19:14:33.965	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+QR	0	19:14:33.967	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 4 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+IQ	0	19:14:33.967	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+JP	0	19:14:33.967	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\risk_scaling\5\EURUSD\tester.ini
+JQ	3	19:14:33.970	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+DQ	0	19:14:36.787	Network	'5636781': authorized on Headway-Demo through DE-2103
+GN	0	19:14:36.787	Network	'5636781': previous successful authorization performed from 102.89.22.89 on 2026.11.12 20:13:46
+LI	0	19:14:37.203	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+FF	0	19:14:37.203	Network	'5636781': trading has been enabled, demo account - hedging mode
+LJ	0	19:14:37.203	Network	'5636781': balance management has been disabled - demo account
+CS	0	19:14:37.258	Tester	automatic testing started
+DE	1	19:14:37.473	Network	'5636781': connection to Headway-Demo lost
+LR	0	19:14:39.074	Network	'5636781': authorized on Headway-Demo through DE-2103
+GN	0	19:14:39.074	Network	'5636781': previous successful authorization performed from 102.89.22.89 on 2026.11.12 20:14:36
+NI	0	19:14:39.504	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads
+LF	0	19:14:39.504	Network	'5636781': trading has been enabled, demo account - hedging mode
+FJ	0	19:14:39.504	Network	'5636781': balance management has been disabled - demo account
+NN	0	19:14:49.824	Tester	last test passed with result "successfully finished" in 0:00:03.267
+KP	0	19:14:50.178	Terminal	exit with code 0
+NL	0	19:14:50.192	Network	'5636781': disconnected from Headway-Demo
+HN	0	19:14:50.232	Terminal	stopped with 0
+FM	0	19:14:50.259	Terminal	shutdown with 0

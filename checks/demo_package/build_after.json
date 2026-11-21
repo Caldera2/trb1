@@ -1,0 +1,50 @@
+{
+  "ORB_EA.mq5": {
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+    "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.mq5",
+    "sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+    "bytes": 59769,
+    "mtime_UTC": "2026-10-22T12:15:42.475581+00:00",
+    "verified_after_equity_amendment_UTC": "2026-10-22T14:00:31.983422+00:00"
+  },
+  "ORB_EA.ex5": {
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+    "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.ex5",
+    "sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+    "bytes": 140802,
+    "mtime_UTC": "2026-10-22T12:17:01.251136+00:00",
+    "verified_after_equity_amendment_UTC": "2026-10-22T14:00:31.984951+00:00"
+  },
+  "ORB_Common.mqh": {
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+    "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Common.mqh",
+    "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+    "bytes": 6212,
+    "mtime_UTC": "2026-10-21T11:52:24.644959+00:00",
+    "verified_after_equity_amendment_UTC": "2026-10-22T14:00:31.985532+00:00"
+  },
+  "ORB_Sizing.mqh": {
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+    "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Sizing.mqh",
+    "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+    "bytes": 2233,
+    "mtime_UTC": "2026-10-21T23:07:12.404877+00:00",
+    "verified_after_equity_amendment_UTC": "2026-10-22T14:00:31.985532+00:00"
+  },
+  "ORB_Range_Check.mq5": {
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.mq5",
+    "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.mq5",
+    "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+    "bytes": 2802,
+    "mtime_UTC": "2026-10-21T12:22:05.400958+00:00",
+    "verified_after_equity_amendment_UTC": "2026-10-22T14:00:31.986455+00:00"
+  },
+  "ORB_Range_Check.ex5": {
+    "installed_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.ex5",
+    "workspace_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.ex5",
+    "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+    "bytes": 17756,
+    "mtime_UTC": "2026-10-21T18:02:55.430501+00:00",
+    "verified_after_equity_amendment_UTC": "2026-10-22T14:00:31.986455+00:00"
+  }
+}

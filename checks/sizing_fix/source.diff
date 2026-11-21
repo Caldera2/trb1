@@ -1,0 +1,42 @@
+--- before/ORB_EA.mq5
++++ ORB_EA.mq5
+@@ -3,6 +3,7 @@
+ #property description "Opening Range Breakout; closed-bar signals, bounded risk and restart recovery."
+ #include <Trade/Trade.mqh>
+ #include <ORB_Common.mqh>
++#include <ORB_Sizing.mqh>
+ 
+ enum ORB_BUFFER { BUFFER_POINTS=0, BUFFER_ATR=1 };
+ enum ORB_STOP { STOP_RANGE=0, STOP_MIDPOINT=1, STOP_ATR=2 };
+@@ -604,19 +605,22 @@
+    }
+    if(!StopsValid(direction,sl,tp,tick)) return Filter(false,"SL/TP violates broker stops/freeze distance; order skipped");
+    double minimum=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN),maximum=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MAX);
+-   double budget=0,minimum_loss=0;
++   double budget=0,minimum_loss=0,final_loss=0,raw_lots=InpFixedLots;
+    lots=InpFixedLots;
+    if(InpSizing==SIZE_EQUITY)
+    {
+-      double loss=0;
+-      if(!OrderCalcProfit(direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,_Symbol,minimum,entry,sl,loss) || loss>=0)
+-         return Filter(false,"OrderCalcProfit unavailable/invalid");
+-      minimum_loss=-loss;
+       budget=AccountInfoDouble(ACCOUNT_EQUITY)*InpRiskPercent/100.0;
+-      lots=budget/(minimum_loss/minimum);
+-   }
+-   double raw_lots=lots;
+-   lots=VolumeFloor(MathMin(lots,maximum));
++      ORB_SIZE_RESULT result=ORB_RiskVolume(_Symbol,direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,
++                                          entry,sl,budget,raw_lots,lots,minimum_loss,final_loss);
++      if(result==ORB_SIZE_INVALID) return Filter(false,"OrderCalcProfit unavailable/invalid");
++      if(result==ORB_SIZE_LIMIT) return Filter(false,"symbol volume limit below minimum");
++      if(result==ORB_SIZE_MINIMUM) return Filter(false,StringFormat(
++         "risk-sized volume below broker minimum; never round risk upward mode=%s raw=%.8f rounded=%.8f min=%.8f step=%.8f risk_budget=%.2f min_SL_loss=%.2f currency=%s",
++         EnumToString(InpSizing),raw_lots,lots,minimum,SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP),budget,minimum_loss,AccountInfoString(ACCOUNT_CURRENCY)));
++      Log(2,StringFormat("SIZING budget=%.8f final_volume=%.8f native_SL_loss=%.8f entry=%s SL=%s currency=%s",
++                        budget,lots,final_loss,DoubleToString(entry,_Digits),DoubleToString(sl,_Digits),AccountInfoString(ACCOUNT_CURRENCY)));
++   }
++   else lots=VolumeFloor(MathMin(lots,maximum));
+    if(lots<minimum) return Filter(false,StringFormat(
+       "risk-sized volume below broker minimum; never round risk upward mode=%s raw=%.8f rounded=%.8f min=%.8f step=%.8f risk_budget=%.2f min_SL_loss=%.2f currency=%s",
+       EnumToString(InpSizing),raw_lots,lots,minimum,SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP),budget,minimum_loss,AccountInfoString(ACCOUNT_CURRENCY)));

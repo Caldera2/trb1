@@ -1,0 +1,56 @@
+{
+  "lid_hidden": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\r\n  GUID Alias: SCHEME_BALANCED\r\n  Subgroup GUID: 4f971e89-eebd-4455-a8de-9e59040e7347  (Power buttons and lid)\r\n    GUID Alias: SUB_BUTTONS\r\n    Power Setting GUID: 5ca83367-6e45-459f-a27b-476b1d01c936  (Lid close action)\r\n      GUID Alias: LIDACTION\r\n      Possible Setting Index: 000\r\n      Possible Setting Friendly Name: Do nothing\r\n      Possible Setting Index: 001\r\n      Possible Setting Friendly Name: Sleep\r\n      Possible Setting Index: 002\r\n      Possible Setting Friendly Name: Hibernate\r\n      Possible Setting Index: 003\r\n      Possible Setting Friendly Name: Shut down\r\n    Current AC Power Setting Index: 0x00000001\r\n    Current DC Power Setting Index: 0x00000001\r\n\r\n",
+  "lid_registry": null,
+  "battery_live": {
+    "PowerOnline": true,
+    "Charging": true,
+    "Discharging": false,
+    "RemainingCapacity": 39212
+  },
+  "gateway_ping": "\r\nPinging 10.187.211.183 with 32 bytes of data:\r\nReply from 10.187.211.183: bytes=32 time=40ms TTL=64\r\nReply from 10.187.211.183: bytes=32 time=1ms TTL=64\r\nReply from 10.187.211.183: bytes=32 time=2ms TTL=64\r\n\r\nPing statistics for 10.187.211.183:\r\n    Packets: Sent = 3, Received = 3, Lost = 0 (0% loss),\r\nApproximate round trip times in milli-seconds:\r\n    Minimum = 1ms, Maximum = 40ms, Average = 14ms\r\n",
+  "broker_peer_tcp": {
+    "ComputerName": "91.98.124.199",
+    "RemoteAddress": {
+      "AddressFamily": 2,
+      "ScopeId": null,
+      "IsIPv6Multicast": false,
+      "IsIPv6LinkLocal": false,
+      "IsIPv6SiteLocal": false,
+      "IsIPv6Teredo": false,
+      "IsIPv6UniqueLocal": false,
+      "IsIPv4MappedToIPv6": false,
+      "Address": 3346817627
+    },
+    "RemotePort": 1950,
+    "InterfaceAlias": "Wi-Fi",
+    "TcpTestSucceeded": true,
+    "PingSucceeded": false
+  },
+  "broker_website_dns": [
+    {
+      "Name": "hw.online",
+      "Type": 1,
+      "IPAddress": "104.26.5.141",
+      "NameHost": null
+    },
+    {
+      "Name": "hw.online",
+      "Type": 1,
+      "IPAddress": "172.67.72.180",
+      "NameHost": null
+    },
+    {
+      "Name": "hw.online",
+      "Type": 1,
+      "IPAddress": "104.26.4.141",
+      "NameHost": null
+    }
+  ],
+  "broker_peer_ptr": [
+    {
+      "Name": "199.124.98.91.in-addr.arpa",
+      "Type": 12,
+      "NameHost": "static.199.124.98.91.clients.your-server.de"
+    }
+  ]
+}

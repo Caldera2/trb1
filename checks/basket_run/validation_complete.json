@@ -1,0 +1,21 @@
+{
+  "status": "STOPPED_FOR_SIZING_DEFECT",
+  "validation_passed": false,
+  "reports_finished": true,
+  "further_native_testing_stopped": true,
+  "source_defaults_binary_changed": false,
+  "no_live_or_demo_EA_activated": true,
+  "completed_native_runs": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "ETHUSD",
+    "SOLUSD"
+  ],
+  "history_excluded": [
+    "BTCUSD"
+  ],
+  "read_only_sizing_arithmetic_failures": 106,
+  "timestamp_UTC": "2026-10-21T22:41:02.173316+00:00",
+  "evidence": "BUG_REPORT.md"
+}

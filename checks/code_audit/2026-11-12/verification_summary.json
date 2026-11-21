@@ -1,0 +1,19 @@
+{
+  "observed_UTC": "2026-11-12T17:30:59.928545+00:00",
+  "offline_tool_tests": {
+    "checks/demo_package/tools/check_tools.py": {
+      "passed": 14,
+      "failures": 0
+    },
+    "checks/demo_package/equity_logger/check_audit.py": {
+      "passed": 8,
+      "failures": 0
+    }
+  },
+  "existing_python_files_parsed": 96,
+  "python_syntax_errors": 0,
+  "native_MQL_compile_performed": false,
+  "native_strategy_tester_run_performed": false,
+  "production_source_modified": false,
+  "MT5_settings_modified_by_audit": false
+}

@@ -1,0 +1,34 @@
+{
+  "captured_local": "2026-11-11T12:14:27+01:00",
+  "terminal": {
+    "connected": true,
+    "trade_allowed": true,
+    "tradeapi_disabled": false,
+    "build": 6230,
+    "data_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075"
+  },
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "balance": 1017.73,
+    "equity": 1105.38,
+    "trade_allowed": true,
+    "trade_expert": true
+  },
+  "positions": [
+    {
+      "ticket": 1452969472,
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "side": "BUY",
+      "volume": 0.62,
+      "entry": 158.928,
+      "current": 159.153,
+      "SL": 158.928,
+      "TP": 159.175,
+      "profit": 87.65,
+      "comment": "ORB|0|20261111"
+    }
+  ],
+  "pending_orders": []
+}

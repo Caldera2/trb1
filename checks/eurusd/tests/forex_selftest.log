@@ -1,0 +1,56 @@
+LG	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: HH:MM parse
+JQ	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: reject hour 24
+PD	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: reject ambiguous time format
+KD	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: reject nonnumeric time
+JP	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: EU before spring transition
+II	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: EU spring transition
+RG	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: EU autumn transition
+PL	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: US before spring transition
+OJ	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: US spring transition
+PP	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: US autumn transition
+KI	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: US/EU spring mismatch week
+HE	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: NY summer -> broker summer
+FR	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: US/EU autumn mismatch week
+LI	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: NY winter -> broker winter
+NK	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: reject nonexistent NY hour
+GN	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: reject repeated NY hour
+QD	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: reject nonexistent London hour
+HF	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: reject repeated London hour
+GL	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: overnight session date
+EF	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: cutoff must follow range
+QR	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: reject session spanning DST jump
+RL	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: percentiles and boundaries
+LJ	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: fresh close above buffered range
+OM	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: equality is not breakout
+CN	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: intrabar touch ignored
+RD	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: no repeated same-side signal
+QO	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: fresh short close
+NG	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: stale signal rejected
+IF	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: gapped confirmation rejected
+MM	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: range candle cannot confirm itself
+LG	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: cutoff is exclusive
+FH	0	19:07:17.405	ORB_Forex_SelfTest (EURUSD,M5)	PASS: custom fixture creation
+LL	0	19:07:17.406	ORB_Forex_SelfTest (EURUSD,M5)	PASS: custom fixture selection
+GH	0	19:07:17.411	ORB_Forex_SelfTest (EURUSD,M5)	PASS: install synthetic M1 fixture
+PO	0	19:07:17.416	ORB_Forex_SelfTest (EURUSD,M5)	PASS: range exact endpoints; next candle excluded
+KN	0	19:07:17.417	ORB_Forex_SelfTest (EURUSD,M5)	PASS: delete one opening minute
+EF	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: missing opening minute blocks range
+II	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: holiday/no history blocks range
+NM	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	ORB_SELFTEST_RESULT checks=38 failures=0
+MO	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: reproduce EURUSD exact-1R floating-point boundary
+FI	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: exact EURUSD short 1R is reached
+FH	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: one EURUSD tick below 1R stays below
+RO	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: exact EURUSD long 1R is reached
+ME	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: long one tick below threshold rejected
+KD	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: USDJPY three-digit exact 1R
+FN	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: USDJPY one tick below 1R rejected
+DN	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: XAUUSD two-digit exact 1R
+GI	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: XAUUSD one tick below 1R rejected
+LL	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: nonpositive original risk rejected
+CS	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: daily-loss close tag
+MF	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: hard-time close tag
+JO	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: consecutive-loss close tag
+JI	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: legacy halt cause remains explicit
+DF	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: daily-loss threshold in log context
+GM	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	PASS: streak threshold in log context
+OP	0	19:07:17.448	ORB_Forex_SelfTest (EURUSD,M5)	ORB_FOREX_SELFTEST_RESULT checks=54 failures=0

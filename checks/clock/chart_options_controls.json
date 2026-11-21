@@ -1,0 +1,122 @@
+[
+  {
+    "class": "#32770",
+    "id": 0,
+    "text": "Charts",
+    "rect": "(L630, T436, R1330, B804)"
+  },
+  {
+    "class": "Button",
+    "id": 10045,
+    "text": "Chart color print",
+    "rect": "(L788, T456, R1261, B476)"
+  },
+  {
+    "class": "Button",
+    "id": 11074,
+    "text": "Show trade history",
+    "rect": "(L788, T486, R1261, B506)"
+  },
+  {
+    "class": "Button",
+    "id": 10208,
+    "text": "Show trade levels",
+    "rect": "(L788, T516, R1261, B536)"
+  },
+  {
+    "class": "ComboBox",
+    "id": 10230,
+    "text": "Enable dragging of trade levels",
+    "rect": "(L805, T546, R1251, B570)"
+  },
+  {
+    "class": "Button",
+    "id": 11080,
+    "text": "Preload chart data for open positions and orders",
+    "rect": "(L788, T582, R1261, B602)"
+  },
+  {
+    "class": "Button",
+    "id": 10271,
+    "text": "Show object properties after creation",
+    "rect": "(L788, T612, R1261, B632)"
+  },
+  {
+    "class": "Button",
+    "id": 10272,
+    "text": "Select object by single mouse click",
+    "rect": "(L788, T642, R1261, B662)"
+  },
+  {
+    "class": "Button",
+    "id": 10274,
+    "text": "Precise time scale",
+    "rect": "(L788, T672, R1261, B692)"
+  },
+  {
+    "class": "Button",
+    "id": 10275,
+    "text": "Select object after creation",
+    "rect": "(L788, T702, R1261, B722)"
+  },
+  {
+    "class": "Static",
+    "id": 10426,
+    "text": "Magnet sensitivity:",
+    "rect": "(L639, T735, R779, B755)"
+  },
+  {
+    "class": "ComboBox",
+    "id": 10273,
+    "text": "10",
+    "rect": "(L788, T732, R928, B756)"
+  },
+  {
+    "class": "Edit",
+    "id": 1001,
+    "text": "10",
+    "rect": "(L791, T735, R904, B753)"
+  },
+  {
+    "class": "Static",
+    "id": 10425,
+    "text": "Max bars in chart:",
+    "rect": "(L639, T769, R779, B789)"
+  },
+  {
+    "class": "ComboBox",
+    "id": 10046,
+    "text": "500000",
+    "rect": "(L788, T766, R928, B790)"
+  },
+  {
+    "class": "Edit",
+    "id": 1001,
+    "text": "500000",
+    "rect": "(L791, T769, R904, B787)"
+  },
+  {
+    "class": "Button",
+    "id": 1,
+    "text": "OK",
+    "rect": "(L1056, T818, R1144, B846)"
+  },
+  {
+    "class": "Button",
+    "id": 2,
+    "text": "Cancel",
+    "rect": "(L1149, T818, R1237, B846)"
+  },
+  {
+    "class": "Button",
+    "id": 9,
+    "text": "Help",
+    "rect": "(L1242, T818, R1330, B846)"
+  },
+  {
+    "class": "SysTabControl32",
+    "id": 12320,
+    "text": "",
+    "rect": "(L626, T409, R1336, B812)"
+  }
+]

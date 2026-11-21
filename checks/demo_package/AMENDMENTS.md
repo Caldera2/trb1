@@ -1,0 +1,23 @@
+# Pre-start amendments — 22 October 2026
+
+**27 October interim host failure:** the existing qualification rule evaluates today's host as NOT CLEAN due to the opening-range-spanning logger gap and native disconnect. No threshold is changed: the all-four-days gate has failed, and the official start is not qualified. A replacement schedule or VPS has not been chosen. The interrupted day is excluded from uninterrupted demo/tester comparisons while retaining all raw mechanics evidence. [Recorded finding](logs/daily/2026-10-27/host_interruption.md). This is an operational INVESTIGATE finding; no strategy mechanics failure has been identified so far.
+
+**27 October operational clarification:** a qualification day also requires **no disconnect during 07:00–16:00 Lagos**, checked against logger flags and native terminal connection-loss lines as well as observer snapshots. Record overnight gaps separately; do not count a future/incomplete session clean. The PC clock measured 0.6 seconds behind on time.is (accuracy ±0.676 s), so the user's conditional resync threshold was not met. No PC/MT5 setting was changed. The Sunday shutdown and Monday morning restart were already confirmed intentional; the separately observed Monday 16:31 restart is recorded without assuming its intent.
+
+**Latest operational decision — 26 October:** commission on the first closed demo trade was 0.00 on both sides, with swap/fees zero; P5 remains unchanged. All six recorded 26 October day baselines were 994.04. The user confirmed Sunday's shutdown and Monday's restart were intentional; the session remains interrupted, PRE_START and excluded from comparisons. Four clean host days, **27–30 October**, are required before the earliest official start on **2 November**; otherwise delay or migrate and qualify the new host. Details: [HOST_QUALIFICATION.md](HOST_QUALIFICATION.md). No frozen EA source, binary, input or global variable changed.
+
+User-authorized review changes, dated before official entries begin on **2 November**. No ORB code, includes, preset bytes or risk inputs changed. Frozen ORB build stays **4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27**.
+
+| Item | Decision now | Still pending |
+| --- | --- | --- |
+| P5 / commission | **Current all-in 115% limit retained.** Record price P&L, commissions, fees and swap separately. Proposed P5a/P5b split is documented, not made effective | Exact account commission and first closed position costs; if nonzero, choose/date any separate all-in threshold/response before official trades. If zero, no threshold change |
+| P11 / quiet days | **Amended:** PASS with active-load successful init, daily range line, no eligible buffered closed-candle crossing and connected/data-covered entry window. Missing evidence remains INVESTIGATE | First-day live initialization and exact range wording/candle evidence; a new init every day is not expected without reload |
+| Equity recorder | Independent 60-second account reader, monthly append files, restart peak recovery, init/deinit logs, no execution calls. Offline sampled-equity audit added | Runtime sampling/restart checks, because logger attachment was expressly excluded from this task. Minute sampling cannot capture every between-sample excursion |
+| Setup | Cache several days of M1 per pair; attach ORB on the requested **24–25 Oct weekend**; 26 Oct range comparison at about 07:30 Lagos | Actual weekend attachment/Inputs/init evidence; future range and SIZING lines |
+| Official comparisons | Use the actual comparison-period starting demo equity as deposit, same dates/build/settings, November real ticks downloaded first | Weekly official-period reruns after data exists; no pre-start reruns scheduled |
+
+Pre-amendment documents and ZIP are preserved in `history/before_equity_amendment_2026-10-22/`, excluded from the current delivery archive. All live restart cases remain unexercised; c/d remain NOT EXERCISED LIVE. Nothing in this amendment claims a future event has passed.
+
+## Weekend activation and schedule decision — 24 October 2026
+
+User-authorized weekend attachment completed and verified: three final-magic ORB instances plus one unchanged-hash equity logger. All 228 live-loaded inputs matched their frozen presets. Minute sampling and logger-only peak restore passed; ORB natural restart cases are still unexercised. Portal account 5636781 is Standard and its published commission is zero: retain P5 unchanged, with actual first-deal cost reconciliation still required. [Complete evidence](activation_2026-10-24/WEEKEND_SETUP.md). This records setup and schedule facts; no strategy parameter or pass/fail threshold was changed.

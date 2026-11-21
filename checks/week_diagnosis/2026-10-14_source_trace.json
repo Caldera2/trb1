@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-14",
+  "input_zone": "ORB_SERVER (0)",
+  "start_server": "2026-10-14 08:00:00",
+  "range_end_exclusive_server": "2026-10-14 08:30:00",
+  "entry_cutoff_exclusive_server": "2026-10-14 12:00:00",
+  "session_end_server": "2026-10-14 17:00:00",
+  "hard_exit_server": "2026-10-14 17:00:00",
+  "empty_exit_handling": "g_exit starts at -1; an empty InpExitTime bypasses HH:MM parsing; ORB_MakeWindow uses session end when exit_min < 0.",
+  "evidence": "Read-only source trace; compare actual EA Journal range-completion and crossing records.",
+  "default_verbosity": "1 includes BLOCK decisions; 2 adds evaluated PASS filters."
+}

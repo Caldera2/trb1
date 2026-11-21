@@ -1,0 +1,158 @@
+[
+  {
+    "line": 21,
+    "text": "input int InpMaxTrades=0;                      // 0=unlimited; positive=cap per session/local date"
+  },
+  {
+    "line": 61,
+    "text": "input bool InpHoldLosingToSL=true;             // Defer EA closes of protected losing positions"
+  },
+  {
+    "line": 65,
+    "text": "input double InpRiskPercent=0.5;               // [.1..1, step .1] equity at hard SL (before costs)"
+  },
+  {
+    "line": 67,
+    "text": "input double InpMaxDailyLoss=0.0;              // 0=disabled; otherwise account equity drawdown percent"
+  },
+  {
+    "line": 68,
+    "text": "input int InpMaxConsecutiveLosses=3;           // [1..5, step 1] completed trades, reset next broker day"
+  },
+  {
+    "line": 277,
+    "text": "      if(g_streak>=InpMaxConsecutiveLosses && !g_halt)"
+  },
+  {
+    "line": 281,
+    "text": "         Log(0,StringFormat(\"CONSECUTIVE LOSS LIMIT: streak=%d threshold=%d; halt until next broker day\",g_streak,InpMaxConsecutiveLosses));"
+  },
+  {
+    "line": 287,
+    "text": "void ClearDisabledDailyHalt()"
+  },
+  {
+    "line": 289,
+    "text": "   if(InpMaxDailyLoss>0 || !g_halt || g_halt_cause!=HALT_DAILY_LOSS) return;"
+  },
+  {
+    "line": 306,
+    "text": "   ClearDisabledDailyHalt();"
+  },
+  {
+    "line": 333,
+    "text": "bool SessionEntryBlocked(const Session &s)"
+  },
+  {
+    "line": 335,
+    "text": "   if(InpMaxTrades>0 && s.trades>=InpMaxTrades) return true;"
+  },
+  {
+    "line": 391,
+    "text": "         else if(now>=EntryDeadline(g_sessions[i]) || SessionEntryBlocked(g_sessions[i]) || g_halt) g_sessions[i].state=DONE;"
+  },
+  {
+    "line": 705,
+    "text": "      budget=AccountInfoDouble(ACCOUNT_EQUITY)*InpRiskPercent/100.0;"
+  },
+  {
+    "line": 731,
+    "text": "   s.trades=(uncertain && InpMaxTrades>0 ? InpMaxTrades : s.trades+1);"
+  },
+  {
+    "line": 738,
+    "text": "   if(g_halt || !g_history_ok || SymbolBusy() || SessionEntryBlocked(s) || now>=EntryDeadline(s))"
+  },
+  {
+    "line": 746,
+    "text": "      if(SymbolBusy() || SessionEntryBlocked(s) || TimeCurrent()>=EntryDeadline(s) || g_halt)"
+  },
+  {
+    "line": 803,
+    "text": "         now>=EntryDeadline(g_sessions[i]) || SessionEntryBlocked(g_sessions[i])) continue;"
+  },
+  {
+    "line": 843,
+    "text": "                         g_baseline*(1.0-InpMaxDailyLoss/100.0),g_baseline,InpMaxDailyLoss,AccountInfoDouble(ACCOUNT_EQUITY));"
+  },
+  {
+    "line": 845,
+    "text": "      return StringFormat(\"loss_streak>=%d current_streak=%d\",InpMaxConsecutiveLosses,g_streak);"
+  },
+  {
+    "line": 853,
+    "text": "bool HoldLosingSelected(const string reason)"
+  },
+  {
+    "line": 855,
+    "text": "   if(!InpHoldLosingToSL || PositionGetDouble(POSITION_SL)<=0) return false;"
+  },
+  {
+    "line": 873,
+    "text": "   if(reason==\"daily halt\" && InpMaxDailyLoss==0) return false;"
+  },
+  {
+    "line": 875,
+    "text": "   if(HoldLosingSelected(reason)) return false;"
+  },
+  {
+    "line": 883,
+    "text": "      if(HoldLosingSelected(reason)) return false;"
+  },
+  {
+    "line": 1006,
+    "text": "   ClearDisabledDailyHalt();"
+  },
+  {
+    "line": 1007,
+    "text": "   if(InpMaxDailyLoss>0 && g_baseline>0 && AccountInfoDouble(ACCOUNT_EQUITY)<=g_baseline*(1.0-InpMaxDailyLoss/100.0) && !g_halt)"
+  },
+  {
+    "line": 1012,
+    "text": "          AccountInfoDouble(ACCOUNT_EQUITY),g_baseline,g_baseline*(1.0-InpMaxDailyLoss/100.0),InpMaxDailyLoss,"
+  },
+  {
+    "line": 1013,
+    "text": "          InpHoldLosingToSL ? \"halt new entries until next broker day; keep protected losing positions under management\" :"
+  },
+  {
+    "line": 1024,
+    "text": "         if(!HoldLosingSelected(reason)) { CloseManaged(ticket,reason); continue; }"
+  },
+  {
+    "line": 1031,
+    "text": "      if((InpHardExit || InpTargetMode==TARGET_SESSION) && now>=end && !HoldLosingSelected(\"session hard time exit\"))"
+  },
+  {
+    "line": 1116,
+    "text": "      InpMaxTrades<0 || PeriodSeconds(InpSignalTF)<60 || PeriodSeconds(InpSignalTF)>3600 ||"
+  },
+  {
+    "line": 1118,
+    "text": "      InpRiskPercent<=0 || InpRiskPercent>5 || InpFixedLots<=0 || InpMaxDailyLoss<0 || InpMaxDailyLoss>100 ||"
+  },
+  {
+    "line": 1119,
+    "text": "      InpMaxConsecutiveLosses<1 || InpRetries<0 || InpRetries>3 || InpRetryDelayMs<0 || InpRetryDelayMs>500 ||"
+  },
+  {
+    "line": 1185,
+    "text": "   Log(1,\"Protected losing positions held through EA exits: \"+(string)InpHoldLosingToSL);"
+  },
+  {
+    "line": 1186,
+    "text": "   Log(1,InpMaxDailyLoss==0 ? \"Daily equity loss limit: DISABLED\" :"
+  },
+  {
+    "line": 1187,
+    "text": "         StringFormat(\"Daily equity loss limit: %.2f%%\",InpMaxDailyLoss));"
+  },
+  {
+    "line": 1188,
+    "text": "   Log(1,InpMaxTrades==0 ? \"Session entry count: UNLIMITED; fresh signals and one position per symbol still required\" :"
+  },
+  {
+    "line": 1189,
+    "text": "         StringFormat(\"Session entry count limit: %d\",InpMaxTrades));"
+  }
+]

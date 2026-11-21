@@ -1,0 +1,92 @@
+side,line,text,classification
+candidate,584,// Diagnostic-only memory: no trading state or terminal global variables.,Diagnostic helper and rate-limit memory only
+candidate,585,struct ORB_DiagnosticRate { string key; datetime bar; };,Diagnostic helper and rate-limit memory only
+candidate,586,ORB_DiagnosticRate g_diagnostics[];,Diagnostic helper and rate-limit memory only
+candidate,587,"void Diagnostic(const string code,const string cause,const string values,",Diagnostic helper and rate-limit memory only
+candidate,588,"                const ulong position=0,const bool always=false)",Diagnostic helper and rate-limit memory only
+candidate,589,{,Diagnostic helper and rate-limit memory only
+candidate,590,   if(!always && InpVerbosity<1) return;,Diagnostic helper and rate-limit memory only
+candidate,591,"   datetime now=TimeCurrent(),bar=(datetime)((long)now/300*300);",Diagnostic helper and rate-limit memory only
+candidate,592,   if(!always),Diagnostic helper and rate-limit memory only
+candidate,593,   {,Diagnostic helper and rate-limit memory only
+candidate,594,"      string key=code+""|""+cause+""|""+(string)position;",Diagnostic helper and rate-limit memory only
+candidate,595,      int index=-1;,Diagnostic helper and rate-limit memory only
+candidate,596,      for(int i=0;i<ArraySize(g_diagnostics);i++),Diagnostic helper and rate-limit memory only
+candidate,597,         if(g_diagnostics[i].key==key) { index=i; break; },Diagnostic helper and rate-limit memory only
+candidate,598,      if(index>=0 && (position>0 || g_diagnostics[index].bar==bar)) return;,Diagnostic helper and rate-limit memory only
+candidate,599,"      if(index<0) { index=ArraySize(g_diagnostics); ArrayResize(g_diagnostics,index+1); g_diagnostics[index].key=key; }",Diagnostic helper and rate-limit memory only
+candidate,600,      g_diagnostics[index].bar=bar;,Diagnostic helper and rate-limit memory only
+candidate,601,   },Diagnostic helper and rate-limit memory only
+candidate,602,"   Log(always ? 0 : 1,""DIAG ""+code+"" cause=""+cause+"" broker_time=""+",Diagnostic helper and rate-limit memory only
+candidate,603,"       TimeToString(now,TIME_DATE|TIME_SECONDS)+"" ""+values);",Diagnostic helper and rate-limit memory only
+candidate,604,},Diagnostic helper and rate-limit memory only
+candidate,605,,Diagnostic helper and rate-limit memory only
+candidate,606,"void DiagnosticEntry(const string stage,const datetime now,const datetime deadline=0)",Diagnostic helper and rate-limit memory only
+candidate,607,{,Diagnostic helper and rate-limit memory only
+candidate,608,"   string context=""stage=""+stage+"" halt=""+(string)g_halt+"" halt_cause=""+(string)g_halt_cause+",Diagnostic helper and rate-limit memory only
+candidate,609,"                  "" history_ok=""+(string)g_history_ok;",Diagnostic helper and rate-limit memory only
+candidate,610,"   if(g_halt) Diagnostic(""L2"",""halt"",context);",Diagnostic helper and rate-limit memory only
+candidate,611,"   if(!g_history_ok) Diagnostic(""L2"",""history_unavailable"",context);",Diagnostic helper and rate-limit memory only
+candidate,612,   if(g_halt || !g_history_ok) return;,Diagnostic helper and rate-limit memory only
+candidate,613,   // Restore native selection after collecting exposure details for the log.,Diagnostic helper and rate-limit memory only
+candidate,614,   ulong selected_position=(ulong)PositionGetInteger(POSITION_TICKET);,Diagnostic helper and rate-limit memory only
+candidate,615,   ulong selected_order=(ulong)OrderGetInteger(ORDER_TICKET);,Diagnostic helper and rate-limit memory only
+candidate,616,"   string cause="""",details="""";",Diagnostic helper and rate-limit memory only
+candidate,617,   for(int i=0;i<PositionsTotal();i++),Diagnostic helper and rate-limit memory only
+candidate,618,   {,Diagnostic helper and rate-limit memory only
+candidate,619,      ulong ticket=PositionGetTicket(i);,Diagnostic helper and rate-limit memory only
+candidate,620,      if(ticket>0 && PositionGetString(POSITION_SYMBOL)==_Symbol),Diagnostic helper and rate-limit memory only
+candidate,621,      {,Diagnostic helper and rate-limit memory only
+candidate,622,         ulong magic=(ulong)PositionGetInteger(POSITION_MAGIC);,Diagnostic helper and rate-limit memory only
+candidate,623,"         cause=(magic==InpMagic ? ""own_magic_position"" : ""other_magic_position"");",Diagnostic helper and rate-limit memory only
+candidate,624,"         details=StringFormat(""symbol_busy=true ticket=%I64u position=%I64u exposure_magic=%I64u lots=%.8f"",",Diagnostic helper and rate-limit memory only
+candidate,625,"                 ticket,(ulong)PositionGetInteger(POSITION_IDENTIFIER),magic,PositionGetDouble(POSITION_VOLUME));",Diagnostic helper and rate-limit memory only
+candidate,626,         break;,Diagnostic helper and rate-limit memory only
+candidate,627,      },Diagnostic helper and rate-limit memory only
+candidate,628,   },Diagnostic helper and rate-limit memory only
+candidate,629,"   if(cause=="""") for(int i=0;i<OrdersTotal();i++)",Diagnostic helper and rate-limit memory only
+candidate,630,   {,Diagnostic helper and rate-limit memory only
+candidate,631,      ulong ticket=OrderGetTicket(i);,Diagnostic helper and rate-limit memory only
+candidate,632,      if(ticket>0 && OrderGetString(ORDER_SYMBOL)==_Symbol),Diagnostic helper and rate-limit memory only
+candidate,633,      {,Diagnostic helper and rate-limit memory only
+candidate,634,"         cause=""pending_order"";",Diagnostic helper and rate-limit memory only
+candidate,635,"         details=StringFormat(""symbol_busy=true order=%I64u order_magic=%I64u order_type=%d lots=%.8f"",",Diagnostic helper and rate-limit memory only
+candidate,636,"                 ticket,(ulong)OrderGetInteger(ORDER_MAGIC),(int)OrderGetInteger(ORDER_TYPE),OrderGetDouble(ORDER_VOLUME_CURRENT));",Diagnostic helper and rate-limit memory only
+candidate,637,         break;,Diagnostic helper and rate-limit memory only
+candidate,638,      },Diagnostic helper and rate-limit memory only
+candidate,639,   },Diagnostic helper and rate-limit memory only
+candidate,640,   if(selected_position>0) PositionSelectByTicket(selected_position);,Diagnostic helper and rate-limit memory only
+candidate,641,   if(selected_order>0) OrderSelect(selected_order);,Diagnostic helper and rate-limit memory only
+candidate,642,"   if(cause!="""") Diagnostic(""L2"",cause,context+"" ""+details);",Diagnostic helper and rate-limit memory only
+candidate,643,   if(deadline>0 && now>=deadline),Diagnostic helper and rate-limit memory only
+candidate,644,"      Diagnostic(""L2"",""deadline"",context+"" deadline=""+TimeToString(deadline,TIME_DATE|TIME_SECONDS));",Diagnostic helper and rate-limit memory only
+candidate,645,},Diagnostic helper and rate-limit memory only
+candidate,646,,Diagnostic helper and rate-limit memory only
+before,644,   if(g_halt || !g_history_ok || SymbolBusy() || now>=EntryDeadline(s)) return;,Replaced single-line silent return with diagnostic body; condition preserved
+candidate,707,   if(g_halt || !g_history_ok || SymbolBusy() || now>=EntryDeadline(s)),Diagnostic call/formatting or braces around unchanged return
+candidate,708,"   { DiagnosticEntry(""open"",now,EntryDeadline(s)); return; }",Diagnostic call/formatting or braces around unchanged return
+before,651,      if(SymbolBusy() || TimeCurrent()>=EntryDeadline(s) || g_halt) return;,Replaced single-line silent return with diagnostic body; condition preserved
+candidate,715,      if(SymbolBusy() || TimeCurrent()>=EntryDeadline(s) || g_halt),Diagnostic call/formatting or braces around unchanged return
+candidate,716,"      { DiagnosticEntry(""retry"",TimeCurrent(),EntryDeadline(s)); return; }",Diagnostic call/formatting or braces around unchanged return
+before,694,   if(busy && !touch) return;,Replaced single-line silent return with diagnostic body; condition preserved
+candidate,759,"   if(busy && !touch) { DiagnosticEntry(""evaluate"",now); return; }",Diagnostic call/formatting or braces around unchanged return
+before,698,"   if(!touch && CopyRates(_Symbol,InpSignalTF,0,3,bars)!=3) return;",Replaced single-line silent return with diagnostic body; condition preserved
+candidate,763,"   if(!touch && CopyRates(_Symbol,InpSignalTF,0,3,bars)!=3)",Diagnostic call/formatting or braces around unchanged return
+candidate,764,"   { Diagnostic(""L1"",""confirmation_bars_unavailable"",StringFormat(""timeframe=%d requested=3 array_size=%d last_error=%d"",(int)InpSignalTF,ArraySize(bars),GetLastError())); return; }",Diagnostic call/formatting or braces around unchanged return
+before,701,   if(current_bar<=0) return;,Replaced single-line silent return with diagnostic body; condition preserved
+candidate,767,   if(current_bar<=0),Diagnostic call/formatting or braces around unchanged return
+candidate,768,"   { Diagnostic(""L1"",""current_bar_unavailable"",StringFormat(""timeframe=%d current_bar=%I64d last_error=%d"",(int)InpSignalTF,(long)current_bar,GetLastError())); return; }",Diagnostic call/formatting or braces around unchanged return
+before,859,"      MqlTick tick; if(!SymbolInfoTick(_Symbol,tick) || !StopsValid(direction,candidate,tp,tick)) return;",Replaced single-line silent return with diagnostic body; condition preserved
+candidate,926,"      MqlTick tick; if(!SymbolInfoTick(_Symbol,tick) || !StopsValid(direction,candidate,tp,tick))",Diagnostic call/formatting or braces around unchanged return
+candidate,927,"      { Diagnostic(""L3"",""missing quote or invalid stop"",StringFormat(""position=%I64u ticket=%I64u tick_bid=%s tick_ask=%s tick_time=%s candidate_SL=%s TP=%s current_SL=%s stops_level_points=%I64d"",",Diagnostic call/formatting or braces around unchanged return
+candidate,928,"          (ulong)PositionGetInteger(POSITION_IDENTIFIER),ticket,DoubleToString(tick.bid,_Digits),DoubleToString(tick.ask,_Digits),TimeToString(tick.time,TIME_DATE|TIME_SECONDS),",Diagnostic call/formatting or braces around unchanged return
+candidate,929,"          DoubleToString(candidate,_Digits),DoubleToString(tp,_Digits),DoubleToString(old,_Digits),SymbolInfoInteger(_Symbol,SYMBOL_TRADE_STOPS_LEVEL)),(ulong)PositionGetInteger(POSITION_IDENTIFIER)); return; }",Diagnostic call/formatting or braces around unchanged return
+before,1030,      return INIT_FAILED;,Replaced single-line silent return with diagnostic body; condition preserved
+candidate,1100,"   { Diagnostic(""L4"",""invalid_symbol_increments"",StringFormat(""point=%.12f tick_size=%.12f volume_step=%.8f volume_min=%.8f"",",Diagnostic call/formatting or braces around unchanged return
+candidate,1101,"       SymbolInfoDouble(_Symbol,SYMBOL_POINT),SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE),SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP),SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN)),0,true); return INIT_FAILED; }",Diagnostic call/formatting or braces around unchanged return
+before,1042,   if(!g_trade.SetTypeFillingBySymbol(_Symbol)) return INIT_FAILED;,Replaced single-line silent return with diagnostic body; condition preserved
+candidate,1113,   if(!g_trade.SetTypeFillingBySymbol(_Symbol)),Diagnostic call/formatting or braces around unchanged return
+candidate,1114,"   { Diagnostic(""L4"",""filling_type_unavailable"",StringFormat(""filling_mode=%I64d last_error=%d"",SymbolInfoInteger(_Symbol,SYMBOL_FILLING_MODE),GetLastError()),0,true); return INIT_FAILED; }",Diagnostic call/formatting or braces around unchanged return
+before,1046,   if(g_atr_handle==INVALID_HANDLE || g_daily_handle==INVALID_HANDLE || (InpEMAFilter && g_ema_handle==INVALID_HANDLE)) return INIT_FAILED;,Replaced single-line silent return with diagnostic body; condition preserved
+candidate,1118,   if(g_atr_handle==INVALID_HANDLE || g_daily_handle==INVALID_HANDLE || (InpEMAFilter && g_ema_handle==INVALID_HANDLE)),Diagnostic call/formatting or braces around unchanged return
+candidate,1119,"   { Diagnostic(""L4"",""invalid_indicator_handle"",StringFormat(""ATR_handle=%d daily_ATR_handle=%d EMA_handle=%d EMA_enabled=%s last_error=%d"",g_atr_handle,g_daily_handle,g_ema_handle,(string)InpEMAFilter,GetLastError()),0,true); return INIT_FAILED; }",Diagnostic call/formatting or braces around unchanged return

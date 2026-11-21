@@ -1,0 +1,11 @@
+{
+  "symbol": "EURUSD",
+  "native_dialog": "ORB_EA 1.00 (EURUSD,M5)",
+  "all_76_match": true,
+  "magic": "26021201",
+  "sizing": "0",
+  "risk": "0.5",
+  "verbosity": "2",
+  "allow_algo": true,
+  "native_input_export": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\restore_2026-10-25\\EURUSD_loaded_before_OK.set"
+}

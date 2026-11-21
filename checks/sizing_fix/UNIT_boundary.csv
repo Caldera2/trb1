@@ -1,0 +1,2 @@
+symbol,type,entry,SL,budget,raw_lots,lots,minimum_native_loss,final_native_loss,ratio,result,check
+USDJPY,ORDER_TYPE_SELL,160.00000000,160.05000000,2.18840700,0.07005099,0.06000000,0.31000000,1.87000000,0.8545028416,ORB_SIZE_OK,PASS

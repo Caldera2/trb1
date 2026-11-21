@@ -1,0 +1,34 @@
+{
+  "broker_day": "20261028",
+  "records": [
+    {
+      "Lagos": "2026-10-27T23:00:59.998000+01:00",
+      "line": "CF\t0\t23:00:59.998\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261028 equity baseline 1002.24",
+      "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261027.log",
+      "line_number": 22,
+      "symbol": "EURUSD",
+      "magic": 26021201,
+      "message": "Broker day 20261028 equity baseline 1002.24"
+    },
+    {
+      "Lagos": "2026-10-27T23:00:59.999000+01:00",
+      "line": "QE\t0\t23:00:59.999\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261028 equity baseline 1002.24",
+      "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261027.log",
+      "line_number": 23,
+      "symbol": "GBPUSD",
+      "magic": 26021202,
+      "message": "Broker day 20261028 equity baseline 1002.24"
+    },
+    {
+      "Lagos": "2026-10-27T23:01:00.030000+01:00",
+      "line": "OP\t0\t23:01:00.030\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261028 equity baseline 1002.24",
+      "source": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261027.log",
+      "line_number": 24,
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "message": "Broker day 20261028 equity baseline 1002.24"
+    }
+  ],
+  "zero_baseline": false,
+  "all_positive_1002_24": true
+}

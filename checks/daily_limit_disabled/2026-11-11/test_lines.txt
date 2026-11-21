@@ -1,0 +1,39 @@
+PI	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS daily equity limit defaults disabled
+GS	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS zero daily limit passes actual EA input validation
+NN	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY 50% equity drawdown does not daily-halt or close
+IR	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY profitable position not closed by account drawdown
+PS	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY explicit daily close action disabled
+KL	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained
+II	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Broker day 20261111 equity baseline 1000.00
+FD	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY previous saved daily halt cleared during actual restore
+HD	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY original equity baseline retained
+ES	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained
+MI	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY stale in-memory daily halt cleared without flattening
+CJ	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] DIAG EXIT_HOLD cause=consecutive-loss halt losing protected position broker_time=2026.11.11 09:00:00 position=9000000000006 ticket=9000000000006 entry=1.10000 bid=1.09900 ask=1.09920 SL=1.09000 TP=1.12000 floating=-10.00; broker SL/TP retained
+RP	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY consecutive-loss halt and losing-position management retained
+OR	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] DIAG EXIT_HOLD cause=persisted risk halt losing protected position broker_time=2026.11.11 09:00:00 position=9000000000007 ticket=9000000000007 entry=1.10000 bid=1.09900 ask=1.09920 SL=1.09000 TP=1.12000 floating=-10.00; broker SL/TP retained
+QF	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY unknown halt not cleared
+IG	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Close: session hard time exit position=9000000000008 comment=ORB|TIMEEXIT entry=1.10000 exit=1.10100 lots=0.10000000 threshold=server_time=2026.11.11 08:59:00
+KQ	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY independent profitable session exit retained
+MM	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Close: missing mandatory hard SL position=9000000000009 comment=ORB|SAFETYCLOSE entry=1.10000 exit=1.09900 lots=0.10000000 threshold=missing mandatory hard SL
+QS	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS BUY missing-SL safety close retained
+DO	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL 50% equity drawdown does not daily-halt or close
+ER	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL profitable position not closed by account drawdown
+FR	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL explicit daily close action disabled
+CH	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained
+QL	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Broker day 20261111 equity baseline 1000.00
+FM	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL previous saved daily halt cleared during actual restore
+JM	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL original equity baseline retained
+IL	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Daily equity loss limit disabled: cleared its saved halt; other limits and session counts retained
+QH	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL stale in-memory daily halt cleared without flattening
+JF	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] DIAG EXIT_HOLD cause=consecutive-loss halt losing protected position broker_time=2026.11.11 09:00:00 position=9000000000015 ticket=9000000000015 entry=1.10000 bid=1.10080 ask=1.10100 SL=1.11000 TP=1.08000 floating=-10.00; broker SL/TP retained
+HP	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL consecutive-loss halt and losing-position management retained
+HM	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] DIAG EXIT_HOLD cause=persisted risk halt losing protected position broker_time=2026.11.11 09:00:00 position=9000000000016 ticket=9000000000016 entry=1.10000 bid=1.10080 ask=1.10100 SL=1.11000 TP=1.08000 floating=-10.00; broker SL/TP retained
+ID	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL unknown halt not cleared
+IQ	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Close: session hard time exit position=9000000000017 comment=ORB|TIMEEXIT entry=1.10000 exit=1.09900 lots=0.10000000 threshold=server_time=2026.11.11 08:59:00
+IO	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL independent profitable session exit retained
+QP	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Close: missing mandatory hard SL position=9000000000018 comment=ORB|SAFETYCLOSE entry=1.10000 exit=1.10100 lots=0.10000000 threshold=missing mandatory hard SL
+MS	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS SELL missing-SL safety close retained
+CK	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	ORB [EURUSD / 26021001] SL improved to 1.10000
+PK	0	07:52:32.233	ORB_No_Daily_Limit_Test (EURUSD,H1)	HOLD_TEST_PASS break-even management still runs
+ID	0	07:52:32.234	ORB_No_Daily_Limit_Test (EURUSD,H1)	NO_DAILY_TEST_RESULT checks=23 failures=0 native_order_requests=0

@@ -1,0 +1,15 @@
+{
+  "observed_UTC": "2026-11-12T18:34:51.532188+00:00",
+  "processes": [
+    {
+      "exe": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+      "pid": 7136,
+      "name": "terminal64.exe",
+      "create_time": 1794502105.0171108
+    }
+  ],
+  "live_files": {
+    "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+    "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6"
+  }
+}

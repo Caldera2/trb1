@@ -1,0 +1,11 @@
+{
+  "input_count": 76,
+  "changes": {
+    "InpRiskPercent": {
+      "before": "0.5",
+      "after": "5"
+    }
+  },
+  "frozen_sha256": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256",
+  "research_preset_sha256": "b4fd036c9d1bc95c0104e5809a5f38cbf2f3b7104bbd51da36438894da65c66a"
+}

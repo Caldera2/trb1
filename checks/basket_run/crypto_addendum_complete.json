@@ -1,0 +1,15 @@
+{
+  "status": "ADDENDUM_COMPLETE_RESEARCH_ONLY",
+  "completed_UTC": "2026-10-21T22:56:58.969819+00:00",
+  "production_files_unchanged": true,
+  "baseline_outputs_preserved": true,
+  "diagnostic_only_input_change": "InpSpreadFilter=false",
+  "diagnostic_close_only_rejections": 120,
+  "diagnostic_trades": 0,
+  "baseline_preset_restored": true,
+  "main_validation_passed": false,
+  "unresolved": "Sizing precision defect; BTC history unavailable; shared portfolio/account-wide guard inputs absent.",
+  "forex_current_trade_mode_full": true,
+  "crypto_current_close_only": true,
+  "no_live_or_demo_EA_activated": true
+}

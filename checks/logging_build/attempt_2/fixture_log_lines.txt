@@ -1,0 +1,16 @@
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L4 cause=invalid_symbol_increments broker_time=2026.10.14 09:00:01 point=0.000000000000 tick_size=0.000010000000 volume_step=0.01000000 volume_min=0.01000000
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L4 cause=filling_type_unavailable broker_time=2026.10.14 09:00:01 filling_mode=0 last_error=4202
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L4 cause=invalid_indicator_handle broker_time=2026.10.14 09:00:01 ATR_handle=-1 daily_ATR_handle=-1 EMA_handle=10 EMA_enabled=true last_error=4202
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L1 cause=confirmation_bars_unavailable broker_time=2026.10.14 09:00:01 timeframe=5 requested=3 array_size=0 last_error=4202
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L1 cause=current_bar_unavailable broker_time=2026.10.14 09:00:01 timeframe=5 current_bar=0 last_error=4202
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L2 cause=halt broker_time=2026.10.14 09:00:01 stage=open halt=true halt_cause=0 history_ok=true
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L2 cause=history_unavailable broker_time=2026.10.14 09:00:01 stage=open halt=false halt_cause=0 history_ok=false
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L2 cause=other_magic_position broker_time=2026.10.14 09:00:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26111101 lots=0.01000000
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L2 cause=position_restore_failed broker_time=2026.10.14 09:00:01 stage=evaluate ticket=2 last_error=4753
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L2 cause=own_magic_position broker_time=2026.10.14 09:00:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021101 lots=0.01000000
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L3 cause=missing quote or invalid stop broker_time=2026.10.14 09:00:01 position=4 ticket=4 tick_bid=1.12049 tick_ask=1.12057 tick_time=2026.10.14 09:00:01 candidate_SL=1.13057 TP=1.14057 current_SL=1.10049 stops_level_points=0
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L3 cause=missing quote or invalid stop broker_time=2026.10.14 09:00:01 position=6 ticket=6 tick_bid=0.00000 tick_ask=0.00000 tick_time=1970.01.01 00:00:00 candidate_SL=1.12057 TP=1.14057 current_SL=1.10049 stops_level_points=0
+2026.10.14 12:05:00   ORB [EURUSD / 26021101] DIAG L2 cause=position_restore_failed broker_time=2026.10.14 12:05:00 stage=open ticket=6 last_error=4753
+2026.10.14 12:05:00   ORB [EURUSD / 26021101] DIAG L2 cause=deadline broker_time=2026.10.14 12:05:00 stage=open halt=false halt_cause=0 history_ok=true deadline=2026.10.14 12:00:00
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L2 cause=pending_order broker_time=2026.10.14 09:00:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true order=2 order_magic=26111101 order_type=2 lots=0.01000000
+2026.10.14 09:00:01   ORB [EURUSD / 26021101] DIAG L2 cause=order_restore_failed broker_time=2026.10.14 09:00:01 stage=evaluate order=2 last_error=4753

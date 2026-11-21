@@ -1,0 +1,8 @@
+{
+  "method": "Native Strategy Tester UI",
+  "settings_reference_ini": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\clock\\tester_spring\\USDJPY_20250310\\tester_USDJPY_used.ini",
+  "preset": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\clock\\tester_spring\\USDJPY_20250310\\clock.set",
+  "started_UTC": "2026-10-21T23:36:44.588921+00:00",
+  "reason": "Keep the existing terminal open after native IPC startup timeout. Config values applied to native controls; actual inputs checked from the completed native report/log.",
+  "no_terminal_restart": true
+}

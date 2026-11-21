@@ -1,0 +1,4 @@
+﻿time,message
+2026.07.30 09:15:00,Close: daily halt position=2 comment=ORB|DAILYLOSS entry=1.33360 exit=1.33369 lots=5.15000000 threshold=equity<=980.00 baseline=1000.00 loss_limit_pct=2.00 current_equity=953.65
+2026.10.12 09:15:00,Close: daily halt position=4 comment=ORB|DAILYLOSS entry=1.32487 exit=1.32481 lots=6.71000000 threshold=equity<=934.58 baseline=953.65 loss_limit_pct=2.00 current_equity=913.39
+2026.10.15 11:05:01,Close: daily halt position=6 comment=ORB|DAILYLOSS entry=1.32542 exit=1.32534 lots=6.00000000 threshold=equity<=895.12 baseline=913.39 loss_limit_pct=2.00 current_equity=865.39

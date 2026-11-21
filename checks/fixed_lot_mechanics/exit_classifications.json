@@ -1,0 +1,7 @@
+{
+  "original_stop": 24,
+  "take_profit": 10,
+  "break_even_stop": 10,
+  "daily_equity_halt": 2,
+  "hard_time_exit": 1
+}

@@ -1,0 +1,1318 @@
+[
+  {
+    "comparison": "original_pre_fix_vs_prompt3",
+    "table": "orders",
+    "old_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\USDJPY\\orders.csv",
+    "new_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\USDJPY\\orders.csv",
+    "old_sha256": "65168fe659e66af13ae66fcba2aba0b5313e8320276843aed06a7d5332839478",
+    "new_sha256": "9fd18376e196b5924bd16d814dd2ba7ae5cab2568c4b15ffa6d3652d87b0aa92",
+    "records_each": 82,
+    "all_fields_identical": false,
+    "differing_fields": 2,
+    "differences": [
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "orders",
+        "CSV_line": 26,
+        "record_id": "26",
+        "time": "2026.08.19 08:35:00",
+        "field": "Volume",
+        "old": "0.06 / 0.06",
+        "new": "0.07 / 0.07"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "orders",
+        "CSV_line": 27,
+        "record_id": "27",
+        "time": "2026.08.19 08:56:13",
+        "field": "Volume",
+        "old": "0.06 / 0.06",
+        "new": "0.07 / 0.07"
+      }
+    ]
+  },
+  {
+    "comparison": "original_pre_fix_vs_prompt3",
+    "table": "deals",
+    "old_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\USDJPY\\deals.csv",
+    "new_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\USDJPY\\deals.csv",
+    "old_sha256": "bc7ee63f43ef2d99792c69abbc754fda16b9753943fa816fab9837e6c39dbe7e",
+    "new_sha256": "246ceaca42781a24a4357b57559792f7d2ed3980c08539a893a12d5c890582f4",
+    "records_each": 83,
+    "all_fields_identical": false,
+    "differing_fields": 60,
+    "differences": [
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 27,
+        "record_id": "26",
+        "time": "2026.08.19 08:35:00",
+        "field": "Volume",
+        "old": "0.06",
+        "new": "0.07"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 28,
+        "record_id": "27",
+        "time": "2026.08.19 08:56:13",
+        "field": "Volume",
+        "old": "0.06",
+        "new": "0.07"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 28,
+        "record_id": "27",
+        "time": "2026.08.19 08:56:13",
+        "field": "Profit",
+        "old": "-4.29",
+        "new": "-5.01"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 28,
+        "record_id": "27",
+        "time": "2026.08.19 08:56:13",
+        "field": "Balance",
+        "old": "998.45",
+        "new": "997.73"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 29,
+        "record_id": "28",
+        "time": "2026.08.20 09:20:00",
+        "field": "Balance",
+        "old": "998.45",
+        "new": "997.73"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 30,
+        "record_id": "29",
+        "time": "2026.08.20 10:26:21",
+        "field": "Balance",
+        "old": "998.32",
+        "new": "997.60"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 31,
+        "record_id": "30",
+        "time": "2026.08.21 08:35:00",
+        "field": "Balance",
+        "old": "998.32",
+        "new": "997.60"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 32,
+        "record_id": "31",
+        "time": "2026.08.21 08:50:36",
+        "field": "Balance",
+        "old": "1 007.84",
+        "new": "1 007.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 33,
+        "record_id": "32",
+        "time": "2026.08.25 09:25:00",
+        "field": "Balance",
+        "old": "1 007.84",
+        "new": "1 007.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 34,
+        "record_id": "33",
+        "time": "2026.08.25 11:24:51",
+        "field": "Balance",
+        "old": "1 007.84",
+        "new": "1 007.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 35,
+        "record_id": "34",
+        "time": "2026.08.26 08:35:01",
+        "field": "Balance",
+        "old": "1 007.84",
+        "new": "1 007.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 36,
+        "record_id": "35",
+        "time": "2026.08.26 09:03:21",
+        "field": "Balance",
+        "old": "1 002.93",
+        "new": "1 002.21"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 37,
+        "record_id": "36",
+        "time": "2026.08.28 11:55:00",
+        "field": "Balance",
+        "old": "1 002.93",
+        "new": "1 002.21"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 38,
+        "record_id": "37",
+        "time": "2026.08.28 15:57:22",
+        "field": "Balance",
+        "old": "1 002.93",
+        "new": "1 002.21"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 39,
+        "record_id": "38",
+        "time": "2026.08.31 08:55:00",
+        "field": "Balance",
+        "old": "1 002.93",
+        "new": "1 002.21"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 40,
+        "record_id": "39",
+        "time": "2026.08.31 10:06:50",
+        "field": "Balance",
+        "old": "998.61",
+        "new": "997.89"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 41,
+        "record_id": "40",
+        "time": "2026.09.01 09:15:00",
+        "field": "Balance",
+        "old": "998.61",
+        "new": "997.89"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 42,
+        "record_id": "41",
+        "time": "2026.09.01 14:04:57",
+        "field": "Balance",
+        "old": "1 008.30",
+        "new": "1 007.58"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 43,
+        "record_id": "42",
+        "time": "2026.09.03 08:40:00",
+        "field": "Balance",
+        "old": "1 008.30",
+        "new": "1 007.58"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 44,
+        "record_id": "43",
+        "time": "2026.09.03 09:52:41",
+        "field": "Balance",
+        "old": "1 018.08",
+        "new": "1 017.36"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 45,
+        "record_id": "44",
+        "time": "2026.09.04 09:30:00",
+        "field": "Balance",
+        "old": "1 018.08",
+        "new": "1 017.36"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 46,
+        "record_id": "45",
+        "time": "2026.09.04 10:17:21",
+        "field": "Balance",
+        "old": "1 013.57",
+        "new": "1 012.85"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 47,
+        "record_id": "46",
+        "time": "2026.09.07 08:40:00",
+        "field": "Balance",
+        "old": "1 013.57",
+        "new": "1 012.85"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 48,
+        "record_id": "47",
+        "time": "2026.09.07 09:19:36",
+        "field": "Balance",
+        "old": "1 023.37",
+        "new": "1 022.65"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 49,
+        "record_id": "48",
+        "time": "2026.09.09 09:05:00",
+        "field": "Balance",
+        "old": "1 023.37",
+        "new": "1 022.65"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 50,
+        "record_id": "49",
+        "time": "2026.09.09 11:25:35",
+        "field": "Balance",
+        "old": "1 018.84",
+        "new": "1 018.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 51,
+        "record_id": "50",
+        "time": "2026.09.10 08:35:02",
+        "field": "Balance",
+        "old": "1 018.84",
+        "new": "1 018.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 52,
+        "record_id": "51",
+        "time": "2026.09.10 08:38:14",
+        "field": "Balance",
+        "old": "1 013.63",
+        "new": "1 012.91"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 53,
+        "record_id": "52",
+        "time": "2026.09.11 08:40:00",
+        "field": "Balance",
+        "old": "1 013.63",
+        "new": "1 012.91"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 54,
+        "record_id": "53",
+        "time": "2026.09.11 11:21:15",
+        "field": "Balance",
+        "old": "1 008.65",
+        "new": "1 007.93"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 55,
+        "record_id": "54",
+        "time": "2026.09.18 10:40:00",
+        "field": "Balance",
+        "old": "1 008.65",
+        "new": "1 007.93"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 56,
+        "record_id": "55",
+        "time": "2026.09.18 17:00:00",
+        "field": "Balance",
+        "old": "1 013.59",
+        "new": "1 012.87"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 57,
+        "record_id": "56",
+        "time": "2026.09.21 08:45:00",
+        "field": "Balance",
+        "old": "1 013.59",
+        "new": "1 012.87"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 58,
+        "record_id": "57",
+        "time": "2026.09.21 12:35:47",
+        "field": "Balance",
+        "old": "1 023.07",
+        "new": "1 022.35"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 59,
+        "record_id": "58",
+        "time": "2026.09.22 09:05:00",
+        "field": "Balance",
+        "old": "1 023.07",
+        "new": "1 022.35"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 60,
+        "record_id": "59",
+        "time": "2026.09.22 11:39:50",
+        "field": "Balance",
+        "old": "1 023.07",
+        "new": "1 022.35"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 61,
+        "record_id": "60",
+        "time": "2026.09.23 08:35:00",
+        "field": "Balance",
+        "old": "1 023.07",
+        "new": "1 022.35"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 62,
+        "record_id": "61",
+        "time": "2026.09.23 10:09:09",
+        "field": "Balance",
+        "old": "1 032.97",
+        "new": "1 032.25"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 63,
+        "record_id": "62",
+        "time": "2026.09.24 08:35:00",
+        "field": "Balance",
+        "old": "1 032.97",
+        "new": "1 032.25"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 64,
+        "record_id": "63",
+        "time": "2026.09.24 09:37:06",
+        "field": "Balance",
+        "old": "1 042.72",
+        "new": "1 042.00"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 65,
+        "record_id": "64",
+        "time": "2026.09.30 08:35:00",
+        "field": "Balance",
+        "old": "1 042.72",
+        "new": "1 042.00"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 66,
+        "record_id": "65",
+        "time": "2026.09.30 10:58:18",
+        "field": "Balance",
+        "old": "1 042.72",
+        "new": "1 042.00"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 67,
+        "record_id": "66",
+        "time": "2026.10.01 08:55:00",
+        "field": "Balance",
+        "old": "1 042.72",
+        "new": "1 042.00"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 68,
+        "record_id": "67",
+        "time": "2026.10.01 09:11:33",
+        "field": "Balance",
+        "old": "1 037.60",
+        "new": "1 036.88"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 69,
+        "record_id": "68",
+        "time": "2026.10.02 10:25:00",
+        "field": "Balance",
+        "old": "1 037.60",
+        "new": "1 036.88"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 70,
+        "record_id": "69",
+        "time": "2026.10.02 10:32:23",
+        "field": "Balance",
+        "old": "1 033.08",
+        "new": "1 032.36"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 71,
+        "record_id": "70",
+        "time": "2026.10.08 08:45:00",
+        "field": "Balance",
+        "old": "1 033.08",
+        "new": "1 032.36"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 72,
+        "record_id": "71",
+        "time": "2026.10.08 09:04:24",
+        "field": "Balance",
+        "old": "1 028.21",
+        "new": "1 027.49"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 73,
+        "record_id": "72",
+        "time": "2026.10.09 08:55:00",
+        "field": "Balance",
+        "old": "1 028.21",
+        "new": "1 027.49"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 74,
+        "record_id": "73",
+        "time": "2026.10.09 11:04:48",
+        "field": "Balance",
+        "old": "1 038.02",
+        "new": "1 037.30"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 75,
+        "record_id": "74",
+        "time": "2026.10.12 10:05:01",
+        "field": "Balance",
+        "old": "1 038.02",
+        "new": "1 037.30"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 76,
+        "record_id": "75",
+        "time": "2026.10.12 17:00:00",
+        "field": "Balance",
+        "old": "1 046.54",
+        "new": "1 045.82"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 77,
+        "record_id": "76",
+        "time": "2026.10.14 08:45:00",
+        "field": "Balance",
+        "old": "1 046.54",
+        "new": "1 045.82"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 78,
+        "record_id": "77",
+        "time": "2026.10.14 15:31:44",
+        "field": "Balance",
+        "old": "1 054.52",
+        "new": "1 053.80"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 79,
+        "record_id": "78",
+        "time": "2026.10.15 08:50:00",
+        "field": "Balance",
+        "old": "1 054.52",
+        "new": "1 053.80"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 80,
+        "record_id": "79",
+        "time": "2026.10.15 09:08:43",
+        "field": "Balance",
+        "old": "1 049.92",
+        "new": "1 049.20"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 81,
+        "record_id": "80",
+        "time": "2026.10.19 09:40:00",
+        "field": "Balance",
+        "old": "1 049.92",
+        "new": "1 049.20"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 82,
+        "record_id": "81",
+        "time": "2026.10.19 10:55:26",
+        "field": "Balance",
+        "old": "1 044.76",
+        "new": "1 044.04"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 83,
+        "record_id": "82",
+        "time": "2026.10.20 08:40:00",
+        "field": "Balance",
+        "old": "1 044.76",
+        "new": "1 044.04"
+      },
+      {
+        "comparison": "original_pre_fix_vs_prompt3",
+        "table": "deals",
+        "CSV_line": 84,
+        "record_id": "83",
+        "time": "2026.10.20 15:25:48",
+        "field": "Balance",
+        "old": "1 054.96",
+        "new": "1 054.24"
+      }
+    ]
+  },
+  {
+    "comparison": "original_pre_fix_vs_sizing_fix",
+    "table": "orders",
+    "old_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\USDJPY\\orders.csv",
+    "new_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\USDJPY\\orders.csv",
+    "old_sha256": "65168fe659e66af13ae66fcba2aba0b5313e8320276843aed06a7d5332839478",
+    "new_sha256": "9fd18376e196b5924bd16d814dd2ba7ae5cab2568c4b15ffa6d3652d87b0aa92",
+    "records_each": 82,
+    "all_fields_identical": false,
+    "differing_fields": 2,
+    "differences": [
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "orders",
+        "CSV_line": 26,
+        "record_id": "26",
+        "time": "2026.08.19 08:35:00",
+        "field": "Volume",
+        "old": "0.06 / 0.06",
+        "new": "0.07 / 0.07"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "orders",
+        "CSV_line": 27,
+        "record_id": "27",
+        "time": "2026.08.19 08:56:13",
+        "field": "Volume",
+        "old": "0.06 / 0.06",
+        "new": "0.07 / 0.07"
+      }
+    ]
+  },
+  {
+    "comparison": "original_pre_fix_vs_sizing_fix",
+    "table": "deals",
+    "old_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\USDJPY\\deals.csv",
+    "new_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\USDJPY\\deals.csv",
+    "old_sha256": "bc7ee63f43ef2d99792c69abbc754fda16b9753943fa816fab9837e6c39dbe7e",
+    "new_sha256": "246ceaca42781a24a4357b57559792f7d2ed3980c08539a893a12d5c890582f4",
+    "records_each": 83,
+    "all_fields_identical": false,
+    "differing_fields": 60,
+    "differences": [
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 27,
+        "record_id": "26",
+        "time": "2026.08.19 08:35:00",
+        "field": "Volume",
+        "old": "0.06",
+        "new": "0.07"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 28,
+        "record_id": "27",
+        "time": "2026.08.19 08:56:13",
+        "field": "Volume",
+        "old": "0.06",
+        "new": "0.07"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 28,
+        "record_id": "27",
+        "time": "2026.08.19 08:56:13",
+        "field": "Profit",
+        "old": "-4.29",
+        "new": "-5.01"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 28,
+        "record_id": "27",
+        "time": "2026.08.19 08:56:13",
+        "field": "Balance",
+        "old": "998.45",
+        "new": "997.73"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 29,
+        "record_id": "28",
+        "time": "2026.08.20 09:20:00",
+        "field": "Balance",
+        "old": "998.45",
+        "new": "997.73"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 30,
+        "record_id": "29",
+        "time": "2026.08.20 10:26:21",
+        "field": "Balance",
+        "old": "998.32",
+        "new": "997.60"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 31,
+        "record_id": "30",
+        "time": "2026.08.21 08:35:00",
+        "field": "Balance",
+        "old": "998.32",
+        "new": "997.60"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 32,
+        "record_id": "31",
+        "time": "2026.08.21 08:50:36",
+        "field": "Balance",
+        "old": "1 007.84",
+        "new": "1 007.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 33,
+        "record_id": "32",
+        "time": "2026.08.25 09:25:00",
+        "field": "Balance",
+        "old": "1 007.84",
+        "new": "1 007.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 34,
+        "record_id": "33",
+        "time": "2026.08.25 11:24:51",
+        "field": "Balance",
+        "old": "1 007.84",
+        "new": "1 007.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 35,
+        "record_id": "34",
+        "time": "2026.08.26 08:35:01",
+        "field": "Balance",
+        "old": "1 007.84",
+        "new": "1 007.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 36,
+        "record_id": "35",
+        "time": "2026.08.26 09:03:21",
+        "field": "Balance",
+        "old": "1 002.93",
+        "new": "1 002.21"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 37,
+        "record_id": "36",
+        "time": "2026.08.28 11:55:00",
+        "field": "Balance",
+        "old": "1 002.93",
+        "new": "1 002.21"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 38,
+        "record_id": "37",
+        "time": "2026.08.28 15:57:22",
+        "field": "Balance",
+        "old": "1 002.93",
+        "new": "1 002.21"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 39,
+        "record_id": "38",
+        "time": "2026.08.31 08:55:00",
+        "field": "Balance",
+        "old": "1 002.93",
+        "new": "1 002.21"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 40,
+        "record_id": "39",
+        "time": "2026.08.31 10:06:50",
+        "field": "Balance",
+        "old": "998.61",
+        "new": "997.89"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 41,
+        "record_id": "40",
+        "time": "2026.09.01 09:15:00",
+        "field": "Balance",
+        "old": "998.61",
+        "new": "997.89"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 42,
+        "record_id": "41",
+        "time": "2026.09.01 14:04:57",
+        "field": "Balance",
+        "old": "1 008.30",
+        "new": "1 007.58"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 43,
+        "record_id": "42",
+        "time": "2026.09.03 08:40:00",
+        "field": "Balance",
+        "old": "1 008.30",
+        "new": "1 007.58"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 44,
+        "record_id": "43",
+        "time": "2026.09.03 09:52:41",
+        "field": "Balance",
+        "old": "1 018.08",
+        "new": "1 017.36"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 45,
+        "record_id": "44",
+        "time": "2026.09.04 09:30:00",
+        "field": "Balance",
+        "old": "1 018.08",
+        "new": "1 017.36"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 46,
+        "record_id": "45",
+        "time": "2026.09.04 10:17:21",
+        "field": "Balance",
+        "old": "1 013.57",
+        "new": "1 012.85"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 47,
+        "record_id": "46",
+        "time": "2026.09.07 08:40:00",
+        "field": "Balance",
+        "old": "1 013.57",
+        "new": "1 012.85"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 48,
+        "record_id": "47",
+        "time": "2026.09.07 09:19:36",
+        "field": "Balance",
+        "old": "1 023.37",
+        "new": "1 022.65"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 49,
+        "record_id": "48",
+        "time": "2026.09.09 09:05:00",
+        "field": "Balance",
+        "old": "1 023.37",
+        "new": "1 022.65"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 50,
+        "record_id": "49",
+        "time": "2026.09.09 11:25:35",
+        "field": "Balance",
+        "old": "1 018.84",
+        "new": "1 018.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 51,
+        "record_id": "50",
+        "time": "2026.09.10 08:35:02",
+        "field": "Balance",
+        "old": "1 018.84",
+        "new": "1 018.12"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 52,
+        "record_id": "51",
+        "time": "2026.09.10 08:38:14",
+        "field": "Balance",
+        "old": "1 013.63",
+        "new": "1 012.91"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 53,
+        "record_id": "52",
+        "time": "2026.09.11 08:40:00",
+        "field": "Balance",
+        "old": "1 013.63",
+        "new": "1 012.91"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 54,
+        "record_id": "53",
+        "time": "2026.09.11 11:21:15",
+        "field": "Balance",
+        "old": "1 008.65",
+        "new": "1 007.93"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 55,
+        "record_id": "54",
+        "time": "2026.09.18 10:40:00",
+        "field": "Balance",
+        "old": "1 008.65",
+        "new": "1 007.93"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 56,
+        "record_id": "55",
+        "time": "2026.09.18 17:00:00",
+        "field": "Balance",
+        "old": "1 013.59",
+        "new": "1 012.87"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 57,
+        "record_id": "56",
+        "time": "2026.09.21 08:45:00",
+        "field": "Balance",
+        "old": "1 013.59",
+        "new": "1 012.87"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 58,
+        "record_id": "57",
+        "time": "2026.09.21 12:35:47",
+        "field": "Balance",
+        "old": "1 023.07",
+        "new": "1 022.35"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 59,
+        "record_id": "58",
+        "time": "2026.09.22 09:05:00",
+        "field": "Balance",
+        "old": "1 023.07",
+        "new": "1 022.35"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 60,
+        "record_id": "59",
+        "time": "2026.09.22 11:39:50",
+        "field": "Balance",
+        "old": "1 023.07",
+        "new": "1 022.35"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 61,
+        "record_id": "60",
+        "time": "2026.09.23 08:35:00",
+        "field": "Balance",
+        "old": "1 023.07",
+        "new": "1 022.35"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 62,
+        "record_id": "61",
+        "time": "2026.09.23 10:09:09",
+        "field": "Balance",
+        "old": "1 032.97",
+        "new": "1 032.25"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 63,
+        "record_id": "62",
+        "time": "2026.09.24 08:35:00",
+        "field": "Balance",
+        "old": "1 032.97",
+        "new": "1 032.25"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 64,
+        "record_id": "63",
+        "time": "2026.09.24 09:37:06",
+        "field": "Balance",
+        "old": "1 042.72",
+        "new": "1 042.00"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 65,
+        "record_id": "64",
+        "time": "2026.09.30 08:35:00",
+        "field": "Balance",
+        "old": "1 042.72",
+        "new": "1 042.00"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 66,
+        "record_id": "65",
+        "time": "2026.09.30 10:58:18",
+        "field": "Balance",
+        "old": "1 042.72",
+        "new": "1 042.00"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 67,
+        "record_id": "66",
+        "time": "2026.10.01 08:55:00",
+        "field": "Balance",
+        "old": "1 042.72",
+        "new": "1 042.00"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 68,
+        "record_id": "67",
+        "time": "2026.10.01 09:11:33",
+        "field": "Balance",
+        "old": "1 037.60",
+        "new": "1 036.88"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 69,
+        "record_id": "68",
+        "time": "2026.10.02 10:25:00",
+        "field": "Balance",
+        "old": "1 037.60",
+        "new": "1 036.88"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 70,
+        "record_id": "69",
+        "time": "2026.10.02 10:32:23",
+        "field": "Balance",
+        "old": "1 033.08",
+        "new": "1 032.36"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 71,
+        "record_id": "70",
+        "time": "2026.10.08 08:45:00",
+        "field": "Balance",
+        "old": "1 033.08",
+        "new": "1 032.36"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 72,
+        "record_id": "71",
+        "time": "2026.10.08 09:04:24",
+        "field": "Balance",
+        "old": "1 028.21",
+        "new": "1 027.49"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 73,
+        "record_id": "72",
+        "time": "2026.10.09 08:55:00",
+        "field": "Balance",
+        "old": "1 028.21",
+        "new": "1 027.49"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 74,
+        "record_id": "73",
+        "time": "2026.10.09 11:04:48",
+        "field": "Balance",
+        "old": "1 038.02",
+        "new": "1 037.30"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 75,
+        "record_id": "74",
+        "time": "2026.10.12 10:05:01",
+        "field": "Balance",
+        "old": "1 038.02",
+        "new": "1 037.30"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 76,
+        "record_id": "75",
+        "time": "2026.10.12 17:00:00",
+        "field": "Balance",
+        "old": "1 046.54",
+        "new": "1 045.82"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 77,
+        "record_id": "76",
+        "time": "2026.10.14 08:45:00",
+        "field": "Balance",
+        "old": "1 046.54",
+        "new": "1 045.82"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 78,
+        "record_id": "77",
+        "time": "2026.10.14 15:31:44",
+        "field": "Balance",
+        "old": "1 054.52",
+        "new": "1 053.80"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 79,
+        "record_id": "78",
+        "time": "2026.10.15 08:50:00",
+        "field": "Balance",
+        "old": "1 054.52",
+        "new": "1 053.80"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 80,
+        "record_id": "79",
+        "time": "2026.10.15 09:08:43",
+        "field": "Balance",
+        "old": "1 049.92",
+        "new": "1 049.20"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 81,
+        "record_id": "80",
+        "time": "2026.10.19 09:40:00",
+        "field": "Balance",
+        "old": "1 049.92",
+        "new": "1 049.20"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 82,
+        "record_id": "81",
+        "time": "2026.10.19 10:55:26",
+        "field": "Balance",
+        "old": "1 044.76",
+        "new": "1 044.04"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 83,
+        "record_id": "82",
+        "time": "2026.10.20 08:40:00",
+        "field": "Balance",
+        "old": "1 044.76",
+        "new": "1 044.04"
+      },
+      {
+        "comparison": "original_pre_fix_vs_sizing_fix",
+        "table": "deals",
+        "CSV_line": 84,
+        "record_id": "83",
+        "time": "2026.10.20 15:25:48",
+        "field": "Balance",
+        "old": "1 054.96",
+        "new": "1 054.24"
+      }
+    ]
+  },
+  {
+    "comparison": "sizing_fix_vs_prompt3",
+    "table": "orders",
+    "old_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\USDJPY\\orders.csv",
+    "new_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\USDJPY\\orders.csv",
+    "old_sha256": "9fd18376e196b5924bd16d814dd2ba7ae5cab2568c4b15ffa6d3652d87b0aa92",
+    "new_sha256": "9fd18376e196b5924bd16d814dd2ba7ae5cab2568c4b15ffa6d3652d87b0aa92",
+    "records_each": 82,
+    "all_fields_identical": true,
+    "differing_fields": 0,
+    "differences": []
+  },
+  {
+    "comparison": "sizing_fix_vs_prompt3",
+    "table": "deals",
+    "old_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sizing_fix\\USDJPY\\deals.csv",
+    "new_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\restart\\USDJPY\\deals.csv",
+    "old_sha256": "246ceaca42781a24a4357b57559792f7d2ed3980c08539a893a12d5c890582f4",
+    "new_sha256": "246ceaca42781a24a4357b57559792f7d2ed3980c08539a893a12d5c890582f4",
+    "records_each": 83,
+    "all_fields_identical": true,
+    "differing_fields": 0,
+    "differences": []
+  }
+]

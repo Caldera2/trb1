@@ -1,0 +1,20 @@
+{
+  "v1.00_frozen_control": {
+    "expert": "ORB_EA.ex5",
+    "source_sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+    "binary_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+    "bytes": 140802
+  },
+  "v1.03_inventory_only": {
+    "expert": "ORB_EA_v103.ex5",
+    "source_sha256": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6",
+    "binary_sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+    "bytes": 147228
+  },
+  "v1.04_as_deployed": {
+    "expert": "ORB_EA_Margin.ex5",
+    "source_sha256": "f2c85e70e8bcfae1c113f5de5aa23d76103d3386d4baa160c0030b46d74ce1a0",
+    "binary_sha256": "1853beb69c66949c82b734bf3de85beaabbb224b6f4857cbfbf32f574d2e742e",
+    "bytes": 150674
+  }
+}

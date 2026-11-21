@@ -1,0 +1,40 @@
+CS	0	20:31:19.595	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	20:31:19.597	Startup	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 5 / 19 Gb memory, 5 / 237 Gb disk, UAC, GMT+1
+CS	0	20:31:19.603	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	20:31:19.609	Startup	cloud network mode is off
+CS	0	20:31:19.609	Startup	initialization finished
+CS	0	20:31:20.095	127.0.0.1	login (build 6230)
+CS	0	20:31:20.117	Network	22188 bytes of account info loaded
+CS	0	20:31:20.117	Network	1478 bytes of tester parameters loaded
+CS	0	20:31:20.117	Network	196 bytes of input parameters loaded
+CS	0	20:31:20.119	Network	1585 bytes of symbols list loaded (301 symbols)
+CS	0	20:31:20.124	Tester	expert file added: Experts\ORB_Margin_Test.ex5. 9985 bytes loaded
+CS	0	20:31:20.141	Tester	5860 Mb available, 72 blocks set for ticks generating
+CS	0	20:31:20.141	Tester	initial deposit 1000.00 USD, leverage 1:1000
+CS	0	20:31:20.141	Tester	successfully initialized
+CS	0	20:31:20.141	Network	13 Kb of total initialization data received
+CS	0	20:31:20.142	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	20:31:20.163	Symbols	EURUSD: symbol to be synchronized
+CS	0	20:31:20.165	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	20:31:20.174	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+CS	0	20:31:20.174	History	EURUSD: history synchronized from 2025.01.02 to 2026.10.21
+CS	0	20:31:20.176	Ticks	EURUSD: ticks synchronization started
+CS	0	20:31:39.307	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:19.125
+CS	0	20:31:39.307	Ticks	EURUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+CS	0	20:31:39.581	History	EURUSD,M5: history cache allocated for 132942 bars and contains 132736 bars from 2025.01.02 00:00 to 2026.10.13 23:55
+CS	0	20:31:39.581	History	EURUSD,M5: history begins from 2025.01.02 00:00
+CS	0	20:31:39.631	Tester	EURUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	20:31:39.631	Tester	EURUSD,M5: testing of Experts\ORB_Margin_Test.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00 started
+CS	0	20:31:39.664	ORB_Margin_Test (EURUSD,M5)	2026.10.14 00:00:00   ORB_MARGIN_TEST_RESULT checks=22 failures=0
+CS	0	20:31:39.739	Ticks	EURUSD : real ticks begin from 2026.07.22 00:00:00
+CS	0	20:31:39.804	Tester	final balance 1000.00 USD
+CS	0	20:31:39.826	Tester	EURUSD,M5: 116031 ticks, 288 bars generated. Environment synchronized in 0:00:19.182. Test passed in 0:00:00.548 (including ticks preprocessing 0:00:00.078).
+CS	0	20:31:39.826	Tester	EURUSD,M5: total time from login to stop testing 0:00:19.730 (including 0:00:19.182 for history data synchronization)
+CS	0	20:31:39.826	Tester	65 Mb memory used including 7 Mb of history data, 64 Mb of tick data
+CS	0	20:31:39.826	Tester	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261112.log" written
+CS	0	20:31:39.827	Tester	test Experts\ORB_Margin_Test.ex5 on EURUSD,M5 thread finished
+CS	0	20:31:39.991	127.0.0.1	tester forced to close
+CS	0	20:31:39.992	127.0.0.1	prepare for shutdown
+CS	0	20:31:39.992	127.0.0.1	stop immediately
+CS	0	20:31:39.992	127.0.0.1	shutdown finished
+CS	0	20:31:40.220	Server	MetaTester 5 stopped

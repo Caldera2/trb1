@@ -1,0 +1,15 @@
+MJ	0	07:54:32.038	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+KH	0	07:54:32.038	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Daily equity loss limit: DISABLED
+MM	0	07:54:35.722	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+KS	0	07:54:35.722	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Daily equity loss limit: DISABLED
+PG	0	07:54:39.746	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+RE	0	07:54:39.746	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Daily equity loss limit: DISABLED
+FD	0	08:43:59.226	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+DJ	0	08:43:59.226	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Daily equity loss limit: DISABLED
+DO	0	08:43:59.226	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Session entry count: UNLIMITED; fresh signals and one position per symbol still required
+IL	0	08:44:02.940	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+GR	0	08:44:02.940	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Daily equity loss limit: DISABLED
+GG	0	08:44:02.940	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Session entry count: UNLIMITED; fresh signals and one position per symbol still required
+GD	0	08:44:06.723	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+IJ	0	08:44:06.723	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Daily equity loss limit: DISABLED
+IO	0	08:44:06.723	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Session entry count: UNLIMITED; fresh signals and one position per symbol still required

@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/kkj/schedule.html",
+  "retrieved_utc": "2026-11-18T10:32:26.536243+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/kkj/schedule.html",
+  "content_type": "text/html",
+  "bytes": 9639,
+  "sha256": "ffcc0f23a9d27c764a06ab095402058e81e28585b035be795c6ed3179c5dc3c7",
+  "snapshot": "jp_annual_business.body"
+}

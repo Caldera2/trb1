@@ -1,0 +1,78 @@
+[
+  {
+    "symbol": "USDJPY",
+    "date": "2025-10-24",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 153.034,
+      "low": 152.889
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 153.034,
+      "low": 152.889
+    }
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2025-10-27",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 153.141,
+      "low": 152.978
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 153.141,
+      "low": 152.978
+    }
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2025-10-31",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 154.096,
+      "low": 153.886
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 154.096,
+      "low": 153.886
+    }
+  },
+  {
+    "symbol": "USDJPY",
+    "date": "2025-11-03",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 154.23,
+      "low": 154.102
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 154.23,
+      "low": 154.102
+    }
+  }
+]

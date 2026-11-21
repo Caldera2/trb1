@@ -1,0 +1,14 @@
+{
+  "program": "ORB_Log_Pending_Reference",
+  "checks": 5,
+  "failures": 0,
+  "native_OrderSend_calls": 2,
+  "diagnostic_lines": [],
+  "no_request_snapshots": [
+    "2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 pending order requests_before=1 requests_after=1 positions=0 orders=1",
+    "2026.10.14 09:00:01   LOG_FIXTURE_SNAPSHOT L2 forced order restore failure requests_before=1 requests_after=1 positions=0 orders=1"
+  ],
+  "history_quality": "100% real ticks",
+  "native_orders": 1,
+  "native_deals": 1
+}

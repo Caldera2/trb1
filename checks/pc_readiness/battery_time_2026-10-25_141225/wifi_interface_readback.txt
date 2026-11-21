@@ -1,0 +1,28 @@
+
+There is 1 interface on the system: 
+
+    Name                   : Wi-Fi
+    Description            : Intel(R) Wi-Fi 6 AX201 160MHz
+    GUID                   : 829bb788-d3e6-48b5-8367-fbfa77104583
+    Physical address       : 20:c1:9b:42:3e:98
+    Interface type         : Primary
+    State                  : connected
+    SSID                   : Galaxy A07 1931
+    AP BSSID               : 96:45:7f:09:da:08
+    Band                   : 2.4 GHz
+    Channel                : 13
+    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]
+    Network type           : Infrastructure
+    Radio type             : 802.11n
+    Authentication         : WPA2-Personal
+    Cipher                 : CCMP
+    Connection mode        : Auto Connect
+    Receive rate (Mbps)    : 65
+    Transmit rate (Mbps)   : 72.2
+    Signal                 : 97% 
+    Rssi                   : -32
+    Profile                : Galaxy A07 1931 
+    QoS MSCS Configured         : 0
+    QoS Map Configured          : 0
+    QoS Map Allowed by Policy   : 0
+

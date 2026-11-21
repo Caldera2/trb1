@@ -1,0 +1,154 @@
+[
+  {
+    "symbol": "SOLUSD",
+    "date": "2026-07-22",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 78.07,
+      "low": 77.51
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 78.07,
+      "low": 77.51
+    }
+  },
+  {
+    "symbol": "SOLUSD",
+    "date": "2026-08-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 85.07,
+      "low": 84.81
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 85.07,
+      "low": 84.81
+    }
+  },
+  {
+    "symbol": "SOLUSD",
+    "date": "2026-09-15",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 101.31,
+      "low": 100.58
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 101.31,
+      "low": 100.58
+    }
+  },
+  {
+    "symbol": "SOLUSD",
+    "date": "2026-10-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 105.27,
+      "low": 104.77
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 105.27,
+      "low": 104.77
+    }
+  },
+  {
+    "symbol": "SOLUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 87.96,
+      "low": 87.66
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 87.96,
+      "low": 87.66
+    }
+  },
+  {
+    "symbol": "SOLUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 84.3,
+      "low": 83.69
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 84.3,
+      "low": 83.69
+    }
+  },
+  {
+    "symbol": "SOLUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "16:30",
+    "server_end": "17:00",
+    "M1": {
+      "bars": 30,
+      "high": 85.37,
+      "low": 83.95
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 85.37,
+      "low": 83.95
+    }
+  },
+  {
+    "symbol": "SOLUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "15:30",
+    "server_end": "16:00",
+    "M1": {
+      "bars": 30,
+      "high": 85.69,
+      "low": 84.66
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 85.69,
+      "low": 84.66
+    }
+  }
+]

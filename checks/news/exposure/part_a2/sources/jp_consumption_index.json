@@ -1,0 +1,10 @@
+{
+  "url": "https://www.stat.go.jp/english/data/cti/index.html",
+  "retrieved_utc": "2026-11-18T10:32:27.927535+00:00",
+  "status": 200,
+  "response_url": "https://www.stat.go.jp/english/data/cti/index.html",
+  "content_type": "text/html",
+  "bytes": 18267,
+  "sha256": "7b389e0f001bb95df8d9346fe0781ca651699061d92cb9f488e9a137b97aa342",
+  "snapshot": "jp_consumption_index.body"
+}

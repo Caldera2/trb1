@@ -1,0 +1,30 @@
+{
+  "MT5_calls": [
+    "account_info",
+    "history_deals_get",
+    "history_orders_get",
+    "initialize",
+    "last_error",
+    "orders_get",
+    "positions_get",
+    "shutdown",
+    "symbol_info",
+    "symbol_info_tick",
+    "terminal_info"
+  ],
+  "no_trading_functions": true,
+  "no_UI_operations_in_recorder": true,
+  "source_sha256": "fb03af3eb6fbcfcd95f550ce456876c5f0ab71c9486a0584a4e3b61092f97876",
+  "observer_PID": 16800,
+  "heartbeat": {
+    "UTC": "2026-10-26T11:33:38.767327+00:00",
+    "PID": 16800,
+    "MT5_PID": 13216,
+    "error": null,
+    "open_positions": 1
+  },
+  "deadline_Lagos": "2026-10-26 16:05",
+  "scheduled_task_or_startup_entry_created": false,
+  "manual_or_automated_order_actions": false,
+  "scope": "Temporary read-only evidence collection; no interactive AI or automatic SL intervention is promised by the recorder"
+}

@@ -1,0 +1,46 @@
+{
+  "ObservedLagos": "2026-11-16T09:31:02.1119301+01:00",
+  "PID": 17068,
+  "AlgoTrading": "On",
+  "TradeTabRows": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "LatestEquityRow": "2026.11.16 08:30:34,2026.11.16 10:30:34,1108.90000000,1107.82000000,6.61000000,1,1116.26000000,0.75609625,5636781,Headway-Demo,USD,1,2026.11.16 10:30:35",
+  "RecentExperts": [
+    "IS\t0\t09:14:59.510\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Trading permission unavailable",
+    "RE\t0\t09:17:38.812\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU",
+    "DG\t0\t09:17:38.812\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] News filter disabled by input",
+    "KO\t0\t09:22:27.464\tExperts\tautomated trading is enabled",
+    "QG\t0\t09:29:59.328\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS session weekday",
+    "FD\t0\t09:29:59.328\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS spread points actual=9.00 max=40.00",
+    "FO\t0\t09:29:59.328\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] PASS closed higher-timeframe EMA",
+    "CR\t0\t09:29:59.328\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB|0|20261116 confirmed close crossing SHORT",
+    "EF\t0\t09:29:59.330\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] SIZING budget=5.54450000 final_volume=0.06000000 native_SL_loss=5.52000000 entry=1.10122 SL=1.10214 currency=USD",
+    "GM\t0\t09:29:59.827\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Accepted ORB|0|20261116 SELL entry=1.10123 SL=1.10214 TP=1.09938 lots=0.06000000",
+    "ES\t0\t09:29:59.829\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Recovered position 1476233116 original risk=0.00091",
+    "CP\t0\t09:29:59.829\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.10123 fill=1.10123 SL=1.10214 TP=1.09938 lots=0.06000000"
+  ]
+}

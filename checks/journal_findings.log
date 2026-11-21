@@ -1,0 +1,21 @@
+Verified run: 22 July to 21 October 2026 exclusive; server timestamps.
+All rejection events are in skipped_setups.csv.
+Representative journal lines:
+CS	0	17:57:29.792	ORB_EA (XAUUSD,M5)	2026.07.22 08:40:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	17:57:29.799	ORB_EA (XAUUSD,M5)	2026.07.22 09:00:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	17:57:29.802	ORB_EA (XAUUSD,M5)	2026.07.22 09:20:00   ORB [XAUUSD / 26021001] BLOCK risk-sized volume below broker minimum; never round risk upward
+CS	0	17:57:29.802	ORB_EA (XAUUSD,M5)	2026.07.22 09:30:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	17:57:30.109	ORB_EA (XAUUSD,M5)	2026.07.23 10:00:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	17:57:30.418	ORB_EA (XAUUSD,M5)	2026.07.24 09:20:00   ORB [XAUUSD / 26021001] BLOCK closed higher-timeframe EMA
+CS	0	17:57:34.728	ORB_EA (XAUUSD,M5)	2026.08.18 11:25:00   ORB [XAUUSD / 26021001] BLOCK spread points
+CS	0	17:57:35.934	ORB_EA (XAUUSD,M5)	2026.08.24 11:30:00   ORB [XAUUSD / 26021001] BLOCK spread points
+CS	0	17:57:39.133	ORB_EA (XAUUSD,M5)	2026.09.01 08:35:00   ORB [XAUUSD / 26021001] BLOCK spread points
+
+Data coverage and completion:
+CS	0	17:56:48.625	Tester	initial deposit 994.00 USD, leverage 1:1000
+CS	0	17:57:16.989	Ticks	XAUUSD: history ticks synchronized from 2026.07.22 to 2026.10.20
+CS	0	17:57:29.199	Ticks	XAUUSD : real ticks begin from 2026.07.22 00:00:00
+CS	0	17:57:48.011	Tester	final balance 994.00 USD
+CS	0	17:57:48.064	Tester	XAUUSD,M5: 37629891 ticks, 17845 bars generated. Environment synchronized in 0:00:28.409. Test passed in 0:00:31.051 (including ticks preprocessing 0:00:11.812).
+
+No execution errors or retcodes found in the captured verified journal.

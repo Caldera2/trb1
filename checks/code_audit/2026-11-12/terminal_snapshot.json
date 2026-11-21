@@ -1,0 +1,146 @@
+{
+  "observed_UTC": "2026-11-12T17:33:43.407054+00:00",
+  "mode": "Read-only existing-terminal observation; no orders, setting changes or launch requested",
+  "processes": [
+    {
+      "pid": 7136,
+      "started_UTC": "2026-11-12T16:48:25.017111+00:00"
+    }
+  ],
+  "terminal": {
+    "connected": true,
+    "trade_allowed": true,
+    "path": "C:\\Program Files\\MetaTrader 5",
+    "data_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075"
+  },
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "trade_mode": 0,
+    "currency": "USD",
+    "balance": 1108.9,
+    "equity": 1108.9,
+    "margin": 0.0
+  },
+  "positions": [],
+  "pending_orders": [],
+  "equity_logger": {
+    "file": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\equity_log_2026-11.csv",
+    "file_size": 462657,
+    "modified_UTC": "2026-11-12T17:33:34.349778+00:00",
+    "last_row": {
+      "utc_time": "2026.11.12 17:33:34",
+      "broker_time": "2026.11.12 19:33:34",
+      "balance": "1108.90000000",
+      "equity": "1108.90000000",
+      "margin": "0.00000000",
+      "open_positions": "0",
+      "running_peak": "1116.26000000",
+      "drawdown_pct": "0.65934460",
+      "account": "5636781",
+      "server": "Headway-Demo",
+      "currency": "USD",
+      "connected": "1",
+      "last_quote_broker": "2026.11.12 19:33:33"
+    },
+    "sample_age_seconds": 9.407054
+  },
+  "production_identity_recheck": [
+    {
+      "location": "workspace",
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.mq5",
+      "sha256": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "installed",
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "sha256": "3fbc8f672384604d074b84dc657daa0ef8a88fae7a1be0c0f56749edda5050a6",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "workspace",
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.ex5",
+      "sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "installed",
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "sha256": "9c1fa3b22639889d3933626498cba0a6bb414688b54a99a2176dc96765b76256",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "workspace",
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Common.mqh",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "installed",
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "workspace",
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Sizing.mqh",
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "installed",
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "workspace",
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.mq5",
+      "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "installed",
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.mq5",
+      "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "workspace",
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Range_Check.ex5",
+      "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "installed",
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.ex5",
+      "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "workspace",
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\equity_logger\\Equity_Logger.mq5",
+      "sha256": "397c8b742e0e1ccc90274406402e0b5a76508627df29760feba0b92d4503fddf",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "installed",
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.mq5",
+      "sha256": "397c8b742e0e1ccc90274406402e0b5a76508627df29760feba0b92d4503fddf",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "workspace",
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\equity_logger\\Equity_Logger.ex5",
+      "sha256": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+      "unchanged_since_audit_inventory": true
+    },
+    {
+      "location": "installed",
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.ex5",
+      "sha256": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+      "unchanged_since_audit_inventory": true
+    }
+  ]
+}

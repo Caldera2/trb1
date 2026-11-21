@@ -1,0 +1,186 @@
+server_date,server_time,block_reason
+2026.07.22,08:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.22,09:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.22,09:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.22,09:30:00,closed higher-timeframe EMA
+2026.07.23,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.23,09:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.23,10:00:00,closed higher-timeframe EMA
+2026.07.24,09:20:00,closed higher-timeframe EMA
+2026.07.27,09:30:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.27,11:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.28,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.28,08:55:00,closed higher-timeframe EMA
+2026.07.28,11:50:00,closed higher-timeframe EMA
+2026.07.29,08:35:00,closed higher-timeframe EMA
+2026.07.29,08:45:00,closed higher-timeframe EMA
+2026.07.30,08:35:00,closed higher-timeframe EMA
+2026.07.30,08:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.30,09:10:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.30,10:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.30,10:20:00,closed higher-timeframe EMA
+2026.07.30,11:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.30,11:10:00,closed higher-timeframe EMA
+2026.07.31,08:35:00,closed higher-timeframe EMA
+2026.07.31,08:45:00,closed higher-timeframe EMA
+2026.07.31,09:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.07.31,09:35:00,closed higher-timeframe EMA
+2026.08.03,09:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.03,09:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.04,09:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.04,10:25:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.04,10:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.04,10:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.04,11:50:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.05,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.06,08:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.06,09:55:00,closed higher-timeframe EMA
+2026.08.06,11:15:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.07,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.10,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.11,08:35:00,closed higher-timeframe EMA
+2026.08.12,08:45:00,closed higher-timeframe EMA
+2026.08.12,10:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.13,08:45:00,closed higher-timeframe EMA
+2026.08.14,08:35:00,closed higher-timeframe EMA
+2026.08.14,08:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.17,09:50:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.17,10:30:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.18,08:35:00,closed higher-timeframe EMA
+2026.08.18,09:05:00,closed higher-timeframe EMA
+2026.08.18,09:25:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.18,09:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.18,11:25:00,spread points
+2026.08.18,11:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.19,08:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.19,10:10:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.19,10:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.20,08:35:00,closed higher-timeframe EMA
+2026.08.20,09:30:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.20,11:10:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.21,08:45:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.24,08:35:00,closed higher-timeframe EMA
+2026.08.24,09:10:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.24,09:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.24,09:50:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.24,10:45:00,closed higher-timeframe EMA
+2026.08.24,11:30:00,spread points
+2026.08.25,09:10:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.25,09:25:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.25,11:10:00,closed higher-timeframe EMA
+2026.08.26,08:45:00,closed higher-timeframe EMA
+2026.08.26,09:10:00,closed higher-timeframe EMA
+2026.08.27,08:35:00,closed higher-timeframe EMA
+2026.08.28,08:40:00,closed higher-timeframe EMA
+2026.08.28,09:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.08.31,09:00:00,closed higher-timeframe EMA
+2026.08.31,09:50:00,closed higher-timeframe EMA
+2026.08.31,10:25:00,closed higher-timeframe EMA
+2026.09.01,08:35:00,spread points
+2026.09.01,09:40:00,closed higher-timeframe EMA
+2026.09.01,10:05:00,closed higher-timeframe EMA
+2026.09.01,10:15:00,closed higher-timeframe EMA
+2026.09.01,10:40:00,spread points
+2026.09.02,08:35:00,closed higher-timeframe EMA
+2026.09.03,09:25:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.03,10:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.03,10:15:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.04,08:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.04,09:35:00,closed higher-timeframe EMA
+2026.09.04,10:45:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.04,11:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.07,08:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.07,09:30:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.07,09:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.07,10:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.07,10:30:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.07,11:05:00,closed higher-timeframe EMA
+2026.09.08,08:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.09,08:40:00,closed higher-timeframe EMA
+2026.09.10,08:35:00,closed higher-timeframe EMA
+2026.09.10,09:45:00,closed higher-timeframe EMA
+2026.09.10,10:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.10,11:05:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.10,11:15:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.11,08:45:00,closed higher-timeframe EMA
+2026.09.14,08:40:00,closed higher-timeframe EMA
+2026.09.14,08:50:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.14,08:55:00,closed higher-timeframe EMA
+2026.09.14,09:50:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.15,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.16,08:35:00,closed higher-timeframe EMA
+2026.09.16,09:20:00,closed higher-timeframe EMA
+2026.09.16,09:45:00,closed higher-timeframe EMA
+2026.09.16,11:15:00,closed higher-timeframe EMA
+2026.09.16,11:45:00,closed higher-timeframe EMA
+2026.09.17,08:55:00,closed higher-timeframe EMA
+2026.09.18,08:35:00,closed higher-timeframe EMA
+2026.09.18,08:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.21,08:50:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.21,09:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.21,09:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.21,09:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.21,10:10:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.21,10:25:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.21,11:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.22,08:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.22,09:05:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.23,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.24,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.24,09:15:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.25,08:35:00,closed higher-timeframe EMA
+2026.09.28,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.29,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.09.29,08:40:00,spread points
+2026.09.30,09:15:00,closed higher-timeframe EMA
+2026.09.30,09:45:00,closed higher-timeframe EMA
+2026.09.30,09:55:00,closed higher-timeframe EMA
+2026.10.01,08:35:00,closed higher-timeframe EMA
+2026.10.01,08:50:00,closed higher-timeframe EMA
+2026.10.01,09:00:00,closed higher-timeframe EMA
+2026.10.01,10:15:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.02,09:05:00,closed higher-timeframe EMA
+2026.10.02,09:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.02,10:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.02,10:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.02,11:10:00,closed higher-timeframe EMA
+2026.10.02,11:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.05,08:45:00,closed higher-timeframe EMA
+2026.10.05,09:05:00,closed higher-timeframe EMA
+2026.10.06,08:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.06,09:20:00,closed higher-timeframe EMA
+2026.10.07,09:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.07,09:25:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.07,10:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.07,10:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.07,10:35:00,closed higher-timeframe EMA
+2026.10.07,10:45:00,closed higher-timeframe EMA
+2026.10.07,11:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.08,08:45:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.08,10:30:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.08,11:30:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.09,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.09,09:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.09,09:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.09,09:40:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.09,10:50:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.12,09:20:00,closed higher-timeframe EMA
+2026.10.12,10:45:00,closed higher-timeframe EMA
+2026.10.12,10:55:00,closed higher-timeframe EMA
+2026.10.13,08:40:00,closed higher-timeframe EMA
+2026.10.14,08:50:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.14,09:25:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.15,08:55:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.15,10:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.15,11:05:00,closed higher-timeframe EMA
+2026.10.16,09:15:00,closed higher-timeframe EMA
+2026.10.16,09:30:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.19,08:45:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.19,09:00:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.19,10:05:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.19,10:20:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.19,11:00:00,closed higher-timeframe EMA
+2026.10.19,11:35:00,closed higher-timeframe EMA
+2026.10.20,08:35:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.20,10:10:00,risk-sized volume below broker minimum; never round risk upward
+2026.10.20,10:30:00,risk-sized volume below broker minimum; never round risk upward

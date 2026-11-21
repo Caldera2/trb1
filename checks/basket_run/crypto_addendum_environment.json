@@ -1,0 +1,33 @@
+{
+  "captured_UTC": "2026-10-21T22:46:04.523219+00:00",
+  "account_server": "Headway-Demo",
+  "account_balance": 994.04,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "symbols": {
+    "BTCUSD": {
+      "trade_mode": 3,
+      "digits": 2,
+      "point": 0.01,
+      "spread_points_snapshot": 6000,
+      "volume_min": 0.01,
+      "volume_step": 0.01
+    },
+    "ETHUSD": {
+      "trade_mode": 3,
+      "digits": 2,
+      "point": 0.01,
+      "spread_points_snapshot": 481,
+      "volume_min": 0.01,
+      "volume_step": 0.01
+    },
+    "SOLUSD": {
+      "trade_mode": 3,
+      "digits": 2,
+      "point": 0.01,
+      "spread_points_snapshot": 132,
+      "volume_min": 0.01,
+      "volume_step": 0.01
+    }
+  }
+}

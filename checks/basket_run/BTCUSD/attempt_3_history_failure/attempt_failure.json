@@ -1,0 +1,13 @@
+{
+  "symbol": "BTCUSD",
+  "attempt": 3,
+  "collected_UTC": "2026-10-21T22:26:36.001157+00:00",
+  "completed_backtest": false,
+  "EA_initialized": false,
+  "status": "HISTORY_PRELOAD_FAILED",
+  "reason_lines": [
+    "EL\t0\t23:26:12.477\tTester\tBTCUSD: history check timeout",
+    "HS\t3\t23:26:12.477\tTester\tBTCUSD: no history data from 2026.07.22 00:00 to 2026.10.21 00:00",
+    "MR\t3\t23:26:12.477\tTester\tno history data, stop testing"
+  ]
+}

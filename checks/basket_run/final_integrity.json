@@ -1,0 +1,62 @@
+{
+  "verified_UTC": "2026-10-21T22:55:26.178124+00:00",
+  "production_files": {
+    "ORB_EA.mq5": {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "sha256": "5e06fe4c2e8d9c5e419139c75837dbf199b9763b68ba48ab54ed57db6803773b",
+      "size": 53861,
+      "modified_UTC": "2026-10-21T18:02:15.908356+00:00",
+      "unchanged": true
+    },
+    "ORB_EA.ex5": {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "sha256": "41c2bdc38624f0114dd3f05704bbed2a4291068001df9ca02225dc1bd16a33bf",
+      "size": 131184,
+      "modified_UTC": "2026-10-21T18:02:54.301684+00:00",
+      "unchanged": true
+    },
+    "ORB_Common.mqh": {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "size": 6212,
+      "modified_UTC": "2026-10-21T11:52:24.644959+00:00",
+      "unchanged": true
+    },
+    "ORB_Range_Check.mq5": {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.mq5",
+      "sha256": "d70db75dfe2f8c456974ce7f0937e5203c451f86aae886814c5381465571d193",
+      "size": 2802,
+      "modified_UTC": "2026-10-21T12:22:05.400958+00:00",
+      "unchanged": true
+    },
+    "ORB_Range_Check.ex5": {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Scripts\\ORB_Range_Check.ex5",
+      "sha256": "da06774dd912c9db2a8e82106876fb613b1b041c3cb861da14145e2d7e0e21ab",
+      "size": 17756,
+      "modified_UTC": "2026-10-21T18:02:55.430501+00:00",
+      "unchanged": true
+    }
+  },
+  "completed_symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "ETHUSD",
+    "SOLUSD"
+  ],
+  "excluded_symbols": [
+    "BTCUSD"
+  ],
+  "audited_trades": 137,
+  "reconstruction_reconciles": true,
+  "account_snapshot": {
+    "captured_UTC": "2026-10-21T22:55:26.178124+00:00",
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "balance": 994.04,
+    "equity": 994.04,
+    "open_positions": 0,
+    "pending_orders": 0
+  },
+  "no_live_or_demo_EA_activated": true
+}

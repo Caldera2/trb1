@@ -1,0 +1,7 @@
+{
+  "confirmation": "I unplugged it",
+  "classification": "Intentional disconnection from mains",
+  "diagnostic_limit": "This explains the observed battery operation; it is not evidence of a charger malfunction or a hardware health test",
+  "last_readback": "At 14:59 Lagos mains and charging were detected; AC adapter device Status OK",
+  "settings_changed": false
+}

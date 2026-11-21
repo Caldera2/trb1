@@ -1,0 +1,76 @@
+{
+  "forex": [
+    {
+      "symbol": "EURUSD",
+      "old_trades": 47,
+      "new_trades": 47,
+      "changed_lot_trades": 0,
+      "old_net": "50.15",
+      "new_net": "50.15",
+      "mean_new_ratio": 0.939850652556787,
+      "max_new_ratio": 0.9986354677313387,
+      "over_budget": 0,
+      "block_counts_unchanged": true,
+      "block_counts": {
+        "EMA": 72,
+        "spread": 0,
+        "minimum_lot": 0,
+        "weekday": 0,
+        "other_filter": 0
+      },
+      "unchanged_entry_exit_SL_TP_BE": true,
+      "sizing_log_count": 47
+    },
+    {
+      "symbol": "GBPUSD",
+      "old_trades": 49,
+      "new_trades": 49,
+      "changed_lot_trades": 0,
+      "old_net": "-27.16",
+      "new_net": "-27.16",
+      "mean_new_ratio": 0.913372882016142,
+      "max_new_ratio": 0.998903642343769,
+      "over_budget": 0,
+      "block_counts_unchanged": true,
+      "block_counts": {
+        "EMA": 66,
+        "spread": 2,
+        "minimum_lot": 0,
+        "weekday": 0,
+        "other_filter": 0
+      },
+      "unchanged_entry_exit_SL_TP_BE": true,
+      "sizing_log_count": 49
+    },
+    {
+      "symbol": "USDJPY",
+      "old_trades": 41,
+      "new_trades": 41,
+      "changed_lot_trades": 1,
+      "old_net": "61.96",
+      "new_net": "61.24",
+      "mean_new_ratio": 0.9361375080410554,
+      "max_new_ratio": 0.9992620220595568,
+      "over_budget": 0,
+      "block_counts_unchanged": true,
+      "block_counts": {
+        "EMA": 74,
+        "spread": 0,
+        "minimum_lot": 0,
+        "weekday": 0,
+        "other_filter": 0
+      },
+      "unchanged_entry_exit_SL_TP_BE": true,
+      "sizing_log_count": 41
+    }
+  ],
+  "gold": {
+    "trades": 47,
+    "matched_baseline_fills_SL_TP_BE_times_lots_PnL": true,
+    "BE_changes": 21,
+    "time_exits": 1,
+    "daily_guard_closes": 2,
+    "net_USD": -56.93,
+    "closed_comment_tags_note": "Existing close-reason tags from the earlier forex stage differ from the older gold report; frozen before-sizing source already contains them."
+  }
+}

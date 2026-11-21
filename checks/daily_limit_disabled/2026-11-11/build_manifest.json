@@ -1,0 +1,74 @@
+{
+  "captured_utc": "2026-11-11T06:56:33.488494+00:00",
+  "version": "1.02",
+  "installed_binary": {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+    "sha256": "6c12cf12a181f588deab9cd45ce39850cb7877f7591dd23329ebc29a2b381bb0",
+    "bytes": 144816
+  },
+  "installed_source": {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+    "sha256": "5a1e07b13306cf29aaf0e2831795b9754285b81f7f788a374dfd6cac67c0b5a8",
+    "bytes": 62439
+  },
+  "prior_binary": {
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\daily_limit_disabled\\2026-11-11\\before\\ORB_EA.ex5",
+    "sha256": "cd642bc3702fd62c1a7585736c19a7896aab8fed511c10b6bdc723509068f506",
+    "bytes": 143442
+  },
+  "runtime_input_review": [
+    {
+      "symbol": "EURUSD",
+      "differences": [
+        {
+          "input": "InpMaxDailyLoss",
+          "before": "2.0",
+          "after": "0.0"
+        }
+      ],
+      "other_inputs_identical": 76,
+      "risk_percent": 5,
+      "magic": 26021201
+    },
+    {
+      "symbol": "GBPUSD",
+      "differences": [
+        {
+          "input": "InpMaxDailyLoss",
+          "before": "2.0",
+          "after": "0.0"
+        }
+      ],
+      "other_inputs_identical": 76,
+      "risk_percent": 5,
+      "magic": 26021202
+    },
+    {
+      "symbol": "USDJPY",
+      "differences": [
+        {
+          "input": "InpMaxDailyLoss",
+          "before": "2.0",
+          "after": "0.0"
+        }
+      ],
+      "other_inputs_identical": 76,
+      "risk_percent": 5,
+      "magic": 26021203
+    }
+  ],
+  "compared_inputs": 231,
+  "changed_inputs": 3,
+  "unchanged_inputs": 228,
+  "tests_passed": 23,
+  "tests_failed": 0,
+  "native_order_requests_in_tests": 0,
+  "daily_saved_halts_cleared": 3,
+  "non_daily_halts_preserved": true,
+  "open_position_ticket": 1452647900,
+  "open_position_volume": 0.84,
+  "open_position_SL": 158.803,
+  "open_position_TP": 159.079,
+  "existing_position_and_stops_preserved_between_deployment_snapshots": true,
+  "historical_regression": "not run for this intentional policy change"
+}

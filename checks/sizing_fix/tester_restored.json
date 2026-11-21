@@ -1,0 +1,12 @@
+{
+  "symbol": "EURUSD",
+  "deposit_USD": 993,
+  "InpSizing": 0,
+  "InpRiskPercent": 0.5,
+  "InpMagic": 26021101,
+  "InpSpreadFilter": true,
+  "InpEMAFilter": true,
+  "InpVerbosity": 2,
+  "test_started": false,
+  "demo_EA_activated": false
+}

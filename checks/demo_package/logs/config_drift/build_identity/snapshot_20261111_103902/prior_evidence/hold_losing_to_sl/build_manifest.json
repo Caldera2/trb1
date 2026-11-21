@@ -1,0 +1,87 @@
+{
+  "captured_utc": "2026-11-10T18:28:35.897390+00:00",
+  "version": "1.01",
+  "installed_binary_sha256": "cd642bc3702fd62c1a7585736c19a7896aab8fed511c10b6bdc723509068f506",
+  "previous_binary_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "files": [
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.mq5",
+      "sha256": "cb7c4ec439bda7594ccb10b1e8e784168a52d62be440264d2c62adf398c2b478",
+      "bytes": 61777
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "sha256": "cb7c4ec439bda7594ccb10b1e8e784168a52d62be440264d2c62adf398c2b478",
+      "bytes": 61777
+    },
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_EA.ex5",
+      "sha256": "cd642bc3702fd62c1a7585736c19a7896aab8fed511c10b6bdc723509068f506",
+      "bytes": 143442
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "sha256": "cd642bc3702fd62c1a7585736c19a7896aab8fed511c10b6bdc723509068f506",
+      "bytes": 143442
+    },
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Common.mqh",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "bytes": 6212
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "bytes": 6212
+    },
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\ORB_Sizing.mqh",
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "bytes": 2233
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+      "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "bytes": 2233
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.ex5",
+      "sha256": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+      "bytes": 25588
+    }
+  ],
+  "runtime_inputs": [
+    {
+      "symbol": "EURUSD",
+      "magic": 26021201,
+      "risk_percent": 5,
+      "original_inputs_identical": 76,
+      "hold_losing_to_sl": true,
+      "readback_file": "EURUSD_after_reloaded.set"
+    },
+    {
+      "symbol": "GBPUSD",
+      "magic": 26021202,
+      "risk_percent": 5,
+      "original_inputs_identical": 76,
+      "hold_losing_to_sl": true,
+      "readback_file": "GBPUSD_after_reloaded.set"
+    },
+    {
+      "symbol": "USDJPY",
+      "magic": 26021203,
+      "risk_percent": 5,
+      "original_inputs_identical": 76,
+      "hold_losing_to_sl": true,
+      "readback_file": "USDJPY_after_reloaded.set"
+    }
+  ],
+  "existing_input_comparisons": 228,
+  "existing_input_changes": 0,
+  "new_input": "InpHoldLosingToSL=true",
+  "unit_checks": 32,
+  "unit_failures": 0,
+  "demo_execution_requests_during_tests": 0,
+  "today_halt_preserved": true,
+  "historical_137_trade_regression": "belongs to old build; not rerun or claimed for this intentional exit-policy change"
+}

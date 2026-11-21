@@ -1,0 +1,49 @@
+{
+  "purpose": "Hashes of audit evidence only; not an MT5 build/demo manifest",
+  "files": {
+    "AUDIT.md": {
+      "bytes": 17689,
+      "sha256": "48615bf6c77b46271470e18efb1772a3f48ab15dccc2e4a3de95c79b48621d0d"
+    },
+    "BACKTEST_DAYS.md": {
+      "bytes": 2539,
+      "sha256": "eaea4415ce3046f688e2c885311bd36cf896a1a7b1179af2040cdc15ac0dea27"
+    },
+    "backtest_inventory.json": {
+      "bytes": 12416,
+      "sha256": "af286bbcb0516d818dfe1bf739188908bfddaa6bdf8fccf82b159f0cd3bb3f78"
+    },
+    "build_identity.json": {
+      "bytes": 5105,
+      "sha256": "d71564461ed49bce8c5493a82c56c5e2c4a4f7ab28b848389a38c90cbecf714b"
+    },
+    "extracted_flow_probe.cpp": {
+      "bytes": 10044,
+      "sha256": "9351515027487ce071589faf4498626ec26dc56aee015952ae4d092f274673c7"
+    },
+    "frozen_function_comparison.json": {
+      "bytes": 507,
+      "sha256": "cfba904fa5698948a4aa2c6a529e26613077f29b3df4bfad36511e53042b1c6d"
+    },
+    "probe_results.json": {
+      "bytes": 2768,
+      "sha256": "ec11fe3fe4ee2a59813fa044a9179321fd08b96080206900bb72ecfbd9534b3c"
+    },
+    "python_inventory.json": {
+      "bytes": 20519,
+      "sha256": "c1f9620427e3e49b75c11f1571689f9fd53710ef6931c5696e4db1a629075c50"
+    },
+    "run_offline_probes.py": {
+      "bytes": 9514,
+      "sha256": "7a4af96e8a7d0be1f53f5d3a69c717a90b8939145540d161d1b8d77133368179"
+    },
+    "terminal_snapshot.json": {
+      "bytes": 6188,
+      "sha256": "9c170c78b67228f0c083efecb9defbe4bfcb94f3753f651308d061dce03358c1"
+    },
+    "verification_summary.json": {
+      "bytes": 546,
+      "sha256": "407f8669abea67c3ac70dcf0c0d6f9d3a12fcf4180552e88f9ef51534f03fd35"
+    }
+  }
+}

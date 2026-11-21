@@ -1,0 +1,15 @@
+{
+  "completed_UTC": "2026-10-21T23:22:45.489858+00:00",
+  "scope": "sizing precision correction and required read-only/native tester revalidation",
+  "source_defaults_unchanged": 76,
+  "saved_forex_rows": 137,
+  "new_forex_rows": 137,
+  "gold_regression_trades": 47,
+  "distinct_native_sizing_cases": 36,
+  "autumn_range_matches": 8,
+  "installed_binary_verified": true,
+  "no_crypto_backtests": true,
+  "forward_test_started": false,
+  "actual_demo_account_unchanged": true,
+  "manual_restart_cases_executed": false
+}

@@ -1,0 +1,3 @@
+NN	0	19:03:43.710	ORB_EA (EURUSD,M5)	ORB [EURUSD / 26021201] Protected losing positions held through EA exits: true
+HH	0	19:03:50.212	ORB_EA (GBPUSD,M5)	ORB [GBPUSD / 26021202] Protected losing positions held through EA exits: true
+OS	0	19:16:18.669	ORB_EA (USDJPY,M5)	ORB [USDJPY / 26021203] Protected losing positions held through EA exits: true

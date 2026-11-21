@@ -1,0 +1,39 @@
+{
+  "captured_UTC": "2026-10-21T19:03:28.009557+00:00",
+  "bid": 158.309,
+  "ask": 158.319,
+  "examples": [
+    {
+      "side": 0,
+      "entry": 160.0,
+      "close": 159.0,
+      "volume": 0.01,
+      "API_profit_USD": -6.29,
+      "formula_profit_USD": -6.289308176100629
+    },
+    {
+      "side": 1,
+      "entry": 160.0,
+      "close": 161.0,
+      "volume": 0.01,
+      "API_profit_USD": -6.21,
+      "formula_profit_USD": -6.211180124223603
+    },
+    {
+      "side": 0,
+      "entry": 160.0,
+      "close": 159.923,
+      "volume": 0.01,
+      "API_profit_USD": -0.48,
+      "formula_profit_USD": -0.4814817130744057
+    },
+    {
+      "side": 0,
+      "entry": 160.0,
+      "close": 159.923,
+      "volume": 0.1,
+      "API_profit_USD": -4.8100000000000005,
+      "formula_profit_USD": -4.814817130744057
+    }
+  ]
+}

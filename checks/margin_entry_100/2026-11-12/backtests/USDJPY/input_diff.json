@@ -1,0 +1,13 @@
+{
+  "existing_input_changes": {
+    "InpSizing": {
+      "before": "0",
+      "after": "2"
+    }
+  },
+  "new_input": {
+    "InpEntryMargin": "100.0"
+  },
+  "other_existing_inputs_preserved": 76,
+  "source_chart_timeframe": "USDJPY,H1"
+}

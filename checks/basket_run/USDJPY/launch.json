@@ -1,0 +1,9 @@
+{
+  "command": [
+    "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+    "/config:C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\basket_run\\USDJPY\\tester_USDJPY_used.ini"
+  ],
+  "pid": 152,
+  "started_UTC": "2026-10-21T18:49:49.039164+00:00",
+  "shutdown_terminal": false
+}

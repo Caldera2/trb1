@@ -1,0 +1,9 @@
+{
+  "EURUSD": {
+    "L2:own_magic_position": 4
+  },
+  "GBPUSD": {
+    "L2:own_magic_position": 5
+  },
+  "USDJPY": {}
+}

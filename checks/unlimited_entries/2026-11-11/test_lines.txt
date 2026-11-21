@@ -1,0 +1,37 @@
+QK	0	08:42:32.193	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS zero unlimited cap passes actual validation
+EH	0	08:42:32.193	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS 1000 confirmed entries do not exhaust unlimited cap
+EH	0	08:42:32.193	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS session re-arms after previous trades
+FQ	0	08:42:32.193	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] ORB|0|20261111 confirmed close crossing LONG
+ER	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Accepted ORB|0|20261111 BUY entry=1.10050 SL=1.09900 TP=1.10350 lots=0.03000000
+RM	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS actual evaluator opens sixth protected trade on fresh signal
+KE	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS actual entry request includes SL and TP
+FM	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS unreconciled accepted reservation blocks duplicate attempts
+HL	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS confirmed fill releases reservation gate
+MN	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] DIAG L2 cause=own_magic_position broker_time=2026.11.11 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=9100000000001 position=9100000000001 exposure_magic=26021001 lots=0.03000000
+KK	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS open symbol position prevents stacking
+ER	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS closing position within same signal bar cannot replay entry
+MQ	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS attempted signal bar persisted
+KO	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] ORB|0|20261111 confirmed close crossing LONG
+QL	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Accepted ORB|0|20261111 BUY entry=1.10050 SL=1.09900 TP=1.10350 lots=0.03000000
+ON	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS next fresh crossing can open seventh trade
+GO	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] ORB|0|20261111 confirmed close crossing LONG
+HN	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	CTrade::FxSend: market buy 0.03 EURUSD sl: 1.09900 tp: 1.10350 [timeout]
+MS	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Entry attempt 1 retcode=10012 timeout
+JJ	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Ambiguous entry result: session disabled to prevent duplicate exposure; reconcile account before re-enabling
+FO	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS ambiguous order blocks unlimited session independently of cap
+QO	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS ambiguous order preserves its reservation count
+RS	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS new bar cannot retry an ambiguous session
+LQ	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS ambiguity latch survives in-memory session reconstruction
+FQ	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS later history fill does not erase explicit ambiguity halt
+HN	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS legacy crash reservation remains protected when lifting finite cap
+OQ	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] ORB|0|20261111 confirmed close crossing LONG
+RR	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	CTrade::FxSend: market buy 0.03 EURUSD sl: 1.09900 tp: 1.10350 [invalid volume]
+GL	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Entry attempt 1 retcode=10014 invalid volume
+PP	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS definite rejection releases reservation without ambiguity halt
+EO	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] ORB|0|20261111 confirmed close crossing LONG
+CL	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	ORB [EURUSD / 26021001] Accepted ORB|0|20261111 BUY entry=1.10050 SL=1.09900 TP=1.10350 lots=0.03000000
+GQ	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS later fresh signal can enter after a definite rejection
+DR	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS consecutive-loss halt still blocks entries
+PN	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS entry cutoff still blocks entries
+QL	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_PASS real demo exposure unchanged by virtual tests
+GI	0	08:42:32.194	ORB_Unlimited_Test (EURUSD,H1)	UNLIMITED_TEST_RESULT checks=22 failures=0 native_order_requests=0

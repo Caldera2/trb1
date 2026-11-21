@@ -1,0 +1,21 @@
+{
+  "UTC": "2026-10-22T11:43:51.534648+00:00",
+  "task": "Logging-only build L1-L4",
+  "status": "STOPPED at compilation verification: 0 errors, 1 warning",
+  "warning": "83: return value of OrderSelect should be checked",
+  "warning_candidate_line": 641,
+  "candidate_installed": false,
+  "current_production_hash": "aa42da3f36f8cb328c3a455493b27034045f0b056359ccbac9ef52b056e00a17",
+  "workspace_restored_to_reference": true,
+  "installed_build_changed": false,
+  "non_diagnostic_tokens_unchanged": true,
+  "all_76_input_definitions_unchanged": true,
+  "L3_original_condition_text_unchanged": true,
+  "regression_runs_completed": 0,
+  "restart_122_checks_rerun": false,
+  "new_log_fixtures_run": false,
+  "log_volume_measured": false,
+  "demo_chart_activated": false,
+  "prompt_4_items_started": false,
+  "report": "README.md"
+}

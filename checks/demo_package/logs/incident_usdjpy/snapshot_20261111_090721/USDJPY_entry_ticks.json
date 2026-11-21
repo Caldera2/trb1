@@ -1,0 +1,381 @@
+{
+  "from_raw_epoch": 1794386394,
+  "to_raw_epoch": 1794386415,
+  "native_error": [
+    1,
+    "Success"
+  ],
+  "count": 37,
+  "ticks": [
+    {
+      "time": 1794386394,
+      "bid": 158.887,
+      "ask": 158.897,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386394825,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386395,
+      "bid": 158.887,
+      "ask": 158.896,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386395021,
+      "flags": 100,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386395,
+      "bid": 158.887,
+      "ask": 158.897,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386395091,
+      "flags": 100,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386395,
+      "bid": 158.887,
+      "ask": 158.897,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386395337,
+      "flags": 96,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386395,
+      "bid": 158.886,
+      "ask": 158.896,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386395431,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386397,
+      "bid": 158.886,
+      "ask": 158.897,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386397201,
+      "flags": 100,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386397,
+      "bid": 158.886,
+      "ask": 158.896,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386397319,
+      "flags": 100,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386397,
+      "bid": 158.887,
+      "ask": 158.897,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386397385,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386399,
+      "bid": 158.887,
+      "ask": 158.897,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386399745,
+      "flags": 96,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386400,
+      "bid": 158.886,
+      "ask": 158.896,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386400301,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386400,
+      "bid": 158.885,
+      "ask": 158.895,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386400460,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386400,
+      "bid": 158.884,
+      "ask": 158.895,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386400634,
+      "flags": 226,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386400,
+      "bid": 158.884,
+      "ask": 158.894,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386400768,
+      "flags": 100,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386400,
+      "bid": 158.885,
+      "ask": 158.895,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386400836,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386400,
+      "bid": 158.886,
+      "ask": 158.896,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386400929,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386400,
+      "bid": 158.885,
+      "ask": 158.895,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386400995,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386401,
+      "bid": 158.885,
+      "ask": 158.895,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386401327,
+      "flags": 96,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386401,
+      "bid": 158.885,
+      "ask": 158.895,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386401582,
+      "flags": 96,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386402,
+      "bid": 158.883,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386402161,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386402,
+      "bid": 158.882,
+      "ask": 158.892,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386402276,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386402,
+      "bid": 158.883,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386402767,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386402,
+      "bid": 158.883,
+      "ask": 158.894,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386402945,
+      "flags": 100,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386403,
+      "bid": 158.883,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386403087,
+      "flags": 100,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386403,
+      "bid": 158.884,
+      "ask": 158.894,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386403775,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386405,
+      "bid": 158.883,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386405750,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386405,
+      "bid": 158.883,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386405974,
+      "flags": 96,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386407,
+      "bid": 158.882,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386407484,
+      "flags": 226,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386407,
+      "bid": 158.882,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386407646,
+      "flags": 96,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386407,
+      "bid": 158.883,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386407706,
+      "flags": 226,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386408,
+      "bid": 158.882,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386408287,
+      "flags": 226,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386409,
+      "bid": 158.882,
+      "ask": 158.892,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386409048,
+      "flags": 100,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386410,
+      "bid": 158.883,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386410240,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386411,
+      "bid": 158.882,
+      "ask": 158.892,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386411594,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386411,
+      "bid": 158.883,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386411656,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386411,
+      "bid": 158.884,
+      "ask": 158.894,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386411750,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386411,
+      "bid": 158.883,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386411905,
+      "flags": 230,
+      "volume_real": 0.0
+    },
+    {
+      "time": 1794386414,
+      "bid": 158.882,
+      "ask": 158.893,
+      "last": 0.0,
+      "volume": 0,
+      "time_msc": 1794386414599,
+      "flags": 226,
+      "volume_real": 0.0
+    }
+  ]
+}

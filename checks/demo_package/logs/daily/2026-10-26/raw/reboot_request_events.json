@@ -1,0 +1,20 @@
+[
+  {
+    "TimeCreated": "2026-10-26T08:56:42.9687394+01:00",
+    "ProviderName": "User32",
+    "Id": 1074,
+    "Message": "The process Explorer.EXE has initiated the restart of computer KALU on behalf of user KALU\\HP for the following reason: Other (Unplanned)\r\n Reason Code: 0x0\r\n Shutdown Type: restart\r\n Comment: "
+  },
+  {
+    "TimeCreated": "2026-10-25T20:24:02.1905106+01:00",
+    "ProviderName": "User32",
+    "Id": 1074,
+    "Message": "The process C:\\WINDOWS\\system32\\winlogon.exe (KALU) has initiated the power off of computer KALU on behalf of user NT AUTHORITY\\SYSTEM for the following reason: No title for this reason could be found\r\n Reason Code: 0x500ff\r\n Shutdown Type: power off\r\n Comment: "
+  },
+  {
+    "TimeCreated": "2026-10-25T20:23:54.0851868+01:00",
+    "ProviderName": "User32",
+    "Id": 1074,
+    "Message": "The process Explorer.EXE has initiated the power off of computer KALU on behalf of user KALU\\HP for the following reason: Other (Unplanned)\r\n Reason Code: 0x0\r\n Shutdown Type: power off\r\n Comment: "
+  }
+]

@@ -1,0 +1,285 @@
+Statistical calendars (https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html)
+
+L0: Skip to: 【0†Skip to navigation】 【1†Skip to content】 【2†Skip to footer】
+L1: 
+L2: EN
+L3: 
+L4: 【3†Български】【4†Čeština】【5†Dansk】【6†Deutsch】【7†Eλληνικά】【8†English】【9†Español】【10†Eesti keel】【11†Suomi】【12†Français】【13†Gaeilge】【14†Hrvatski】【15†Magyar】【16†Italiano】【17†Lietuvių】【18†Latviešu】【19†Malti】【20†Nederlands】【21†Polski】【22†Português】【23†Română】【24†Slovenčina】【25†Slovenščina】【26†Svenska】
+L5: 
+L6: Menu
+L7: 
+L8: [Input] 【27†Search】
+L9: 
+L10: Menu
+L11: 
+L12: [Input] ANYTIME
+L13: 
+L14: [Input] PAST MONTH
+L15: 
+L16: [Input] PAST YEAR
+L17: 
+L18: Search Options
+L19: 
+L20: Sort by
+L21: 
+L22: [Select]
+L23: 
+L24: Suggestions
+L25: [Select]
+L26: 
+L27: Home Media Explainers Research & Publications Statistics Monetary Policy The €uro Payments & Markets Careers
+L28: 
+L29: Suggestions
+L30: 
+L31: Sort by
+L32: 
+L33: [Input]Relevance [Input]Date
+L34: 
+L35:   *   *   *   *   * # Statistical calendars
+L36: 
+L37: The ECB, together with national central banks, regularly publishes macro- and micro-level statistics on various topics related to central banking and the euro area economy. All forthcoming releases are listed below.
+L38: The complete set of supervisory banking statistics – with additional quantitative risk indicators – is available on the ECB’s banking supervision website.
+L39: 【28†Supervisory banking statistics†www.bankingsupervision.europa.eu】
+L40: 
+L41: All times are local to Frankfurt am Main.
+L42: 04/11/2026 10:00
+L43:     ECB Wage Tracker (Dataset: EWT)
+L44: Reference period: Oct-2026
+L45: Includes press release.
+L46: 04/11/2026 15:00
+L47:     Euro area seasonally adjusted HICP flash estimate (Dataset: HICP)
+L48: Reference period: Oct-2026
+L49: 05/11/2026 10:00
+L50:     Harmonised Competitiveness Indicators (Dataset: EXR)
+L51: Reference period: Oct-2026
+L52: 06/11/2026 10:00
+L53: Tentative
+L54:     Consolidated Banking Data Statistics (Dataset: CBD2)
+L55: Reference period: Q2 2026
+L56: Includes press release.
+L57: 11/11/2026 10:00
+L58:     Long term interest rates statistics (Dataset: IRS)
+L59: Reference period: Oct-2026
+L60: 13/11/2026 10:00
+L61:     Securities issues statistics (Dataset: CSEC)
+L62: Reference period: Oct-2026
+L63: 16/11/2026 10:00
+L64:     Euro area financial vehicle corporations statistics (Dataset: FVC)
+L65: Reference period: Q3 2026
+L66: 16/11/2026 10:00
+L67:     Euro area investment fund statistics (Dataset: IVF)
+L68: Reference period: Sep-2026 / Q3 2026
+L69: 16/11/2026 12:00
+L70:     ECB and Eurosystem templates on international reserves and foreign currency liquidity (Dataset: RAS)
+L71: Reference period: Oct-2026
+L72: 18/11/2026 12:00
+L73:     Euro area seasonally adjusted HICP (Dataset: HICP)
+L74: Reference period: Oct-2026
+L75: 19/11/2026 10:00
+L76:     Euro area monthly balance of payments (Dataset: BPS)
+L77: Reference period: Sep-2026
+L78: Includes press release.
+L79: 20/11/2026 11:00
+L80:     Euro Area Indicator of Negotiated Wage Rates (Dataset: INW)
+L81: Reference period: Q3 2026
+L82: 24/11/2026 10:00
+L83:     Euro money market statistics (Dataset: MMSR)
+L84: Reference period: 16-Sep-2026 / 03-Nov-2026
+L85: 24/11/2026 10:00
+L86:     Monthly indicators on government debt securities (Dataset: GFS)
+L87: Reference period: Oct-2026
+L88: 25/11/2026 11:00
+L89:     Distributional Wealth Accounts (DWA) (Dataset: DWA)
+L90: Reference period: Q2 2026
+L91: 26/11/2026 10:00
+L92:     Euro area quarterly insurance corporations statistics (Dataset: ICB)
+L93: Reference period: Q3 2026
+L94: 26/11/2026 10:00
+L95:     National balance sheet of euro area monetary financial institutions, excluding the Eurosystem (Dataset: BSI)
+L96: Reference period: Oct-2026 / Q3 2026
+L97: 26/11/2026 10:00
+L98:     Monetary developments in the euro area (Dataset: BSI)
+L99: Reference period: Oct-2026
+L100: Includes press release.
+L101: 30/11/2026 10:00
+L102:     Securities holdings statistics (Dataset: SHSS)
+L103: Reference period: Q3 2026
+L104: 01/12/2026 10:00
+L105:     TARGET balances statistics (Dataset: TGB)
+L106: Reference period: Oct-2026
+L107: 01/12/2026 15:00
+L108:     Euro area seasonally adjusted HICP flash estimate (Dataset: HICP)
+L109: Reference period: Nov-2026
+L110: 02/12/2026 10:00
+L111:     Euro area bank interest rate statistics (Dataset: MIR)
+L112: Reference period: Oct-2026
+L113: Includes press release.
+L114: 04/12/2026 10:00
+L115:     Harmonised Competitiveness Indicators (Dataset: EXR)
+L116: Reference period: Nov-2026
+L117: 10/12/2026 10:00
+L118:     Euro area quarterly pension funds statistics (statistical release) (Dataset: PFBR)
+L119: Reference period: Q3 2026
+L120: 10/12/2026 10:00
+L121:     Long term interest rates statistics (Dataset: IRS)
+L122: Reference period: Nov-2026
+L123: 11/12/2026 10:00
+L124:     Quarterly payments statistics (all related datasets) (Dataset: PAY)
+L125: Reference period: Q3 2026
+L126: 14/12/2026 10:00
+L127:     Securities issues statistics (Dataset: CSEC)
+L128: Reference period: Nov-2026
+L129: 15/12/2026 12:00
+L130:     ECB and Eurosystem templates on international reserves and foreign currency liquidity (Dataset: RAS)
+L131: Reference period: Nov-2026
+L132: 17/12/2026 10:00
+L133:     Euro area investment fund statistics (Dataset: IVF)
+L134: Reference period: Oct-2026
+L135: 17/12/2026 12:00
+L136:     Euro area seasonally adjusted HICP (Dataset: HICP)
+L137: Reference period: Nov-2026
+L138: 18/12/2026 10:00
+L139:     Euro area monthly balance of payments (Dataset: BPS)
+L140: Reference period: Oct-2026
+L141: Includes press release.
+L142: 21/12/2026 10:00
+L143: Tentative
+L144:     Monthly indicators on government debt securities (Dataset: GFS)
+L145: Reference period: Nov-2026
+L146: 30/12/2026 10:00
+L147:     National balance sheet of euro area monetary financial institutions, excluding the Eurosystem (Dataset: BSI)
+L148: Reference period: Nov-2026
+L149: 30/12/2026 10:00
+L150:     Monetary developments in the euro area (Dataset: BSI)
+L151: Reference period: Nov-2026
+L152: Includes press release.
+L153: 04/01/2027 10:00
+L154:     TARGET balances statistics (Dataset: TGB)
+L155: Reference period: Nov-2026
+L156: 06/01/2027 10:00
+L157:     Euro area bank interest rate statistics (Dataset: MIR)
+L158: Reference period: Nov-2026
+L159: Includes press release.
+L160: 06/01/2027 15:00
+L161:     Euro area seasonally adjusted HICP flash estimate (Dataset: HICP)
+L162: Reference period: Dec-2026
+L163: 07/01/2027 10:00
+--------------------------------------------------------------------------------
+Monetary policy | Bank of England – the UK's central bank (https://www.bankofengland.co.uk/monetary-policy)
+
+L0: 【0†Skip to main content】
+L1: 
+L2: ## In this section
+L3: 
+L4:   * 【1†Inflation and the 2% target】
+L5:   * 【2†Interest rates and Bank Rate】
+L6:   * 【3†Quantitative easing】
+L7: 
+L8: ## Current Bank Rate 4%
+L9: 
+L10: Next due: 17 December 2026
+L11: 
+L12: ## Current inflation rate 3.6%
+L13: 
+L14:   Target: 2%
+L15: ## What is monetary policy?
+L16: 
+L17: Monetary policy is action that a country's 【4†central bank】 or government can take to influence how much money is in the economy and how much it costs to borrow.
+L18: 
+L19: As the UK’s central bank, we use two main monetary policy tools. The primary tool we use is 【2†Bank Rate】. This is the interest rate we pay on deposits placed with us overnight by eligible firms such as commercial banks.
+L20: Additionally, when required, we can buy bonds to bring down long-term interest rates on savings and loans through 【3†quantitative easing (QE)】.
+L21: ## What we use monetary policy for
+L22: 
+L23: Monetary policy affects how much prices are rising – called the rate of inflation. We set monetary policy to achieve low and stable inflation. This is our primary monetary policy objective.
+L24: 
+L25: In practice, this means 【1†keeping inflation at 2%】 over the medium term, which is the 【1†target set for us by the Government】.
+L26: 
+L27: Subject to this primary objective, we also support the Government’s other economic aim, which is strong, sustainable and balanced growth.
+L28: 【5†Latest and upcoming MPC dates】
+L29: ## How we decide what action to take
+L30: 
+L31: Our Monetary Policy Committee (MPC) decides what monetary policy action to take. The MPC sets and 【6†announces policy】 eight times a year (roughly once every six weeks).
+L32: 
+L33: The MPC has 【7†nine individual members】. Before they decide what action to take, they hold several meetings to look at how the economy is working.
+L34: It can take around 18 – 24 months for monetary policy to have its full effect on the economy. So MPC members need to consider what inflation and growth in the economy are likely to be in the next few years.
+L35: 
+L36: We explain the reasons behind our monetary policy decisions (for example to raise or lower interest rates) in our quarterly 【8†Monetary Policy Report】 and in the published minutes of each MPC meeting.
+L37: 
+L38: 【9†Monetary Policy Committee voting history】
+L39: ## Monetary Policy Committee meetings
+L40: 
+L41: We publish 【5†the dates the MPC will make announcements on monetary policy】 in advance. In the week leading up to each announcement, the committee meets several times.
+L42: 
+L43: 
+L44: 
+L45: ### Pre-MPC meeting
+L46: 
+L47: Members are briefed on the latest data and analysis on the economy by our staff. The briefing includes a report on business conditions around the UK from our 【10†agents】.
+L48: ### First meeting
+L49: 
+L50: Members discuss the most recent economic data. The meeting is normally held in the week before the week of the announcement.
+L51: 
+L52: ### Second meeting
+L53: 
+L54: Members debate what monetary policy action to take. The meeting is normally held a few days before the announcement.
+L55: ### Final meeting
+L56: 
+L57: The Governor recommends the policy he believes will be supported by the majority of MPC members, and the members vote. The meeting usually is on the Wednesday, the day before the announcement.
+L58: 
+L59: Each individual member gets a vote, and the decision is based on the policy with a majority of votes. If there is a tie, the Governor casts the deciding vote. Any member in a minority is asked to say what stance of policy they would have preferred.
+L60: ### MPC announcement
+L61: 
+L62: We publish the MPC’s decision with the minutes of the meetings at 12 noon on the day of the announcement, which is usually a Thursday.
+L63: 
+L64: We publish rate announcements both to our website and directly to market participants.
+L65: 
+L66: ### Monetary Policy Committee voting history
+L67: 
+L68: You can 【9†download a spreadsheet of the MPC’s voting history】.
+L69: ### Monetary Policy Committee documentation
+L70: 
+L71: The Bank has released written transcripts of MPC meetings from 2015 onwards at which policy was decided, as well as the associated policy briefing material.
+L72: These documents have been published outside the Bank’s usual archive release schedule as part of the Bank's commitments under the Warsh review in 2014 (【11†Transparency and accountability at the Bank of England】) to publish these materials with an eight year delay. These documents will be released annually.
+L73: 
+L74:   * 【12†2017 Monetary Policy Committee documentation】
+L75:   * 【13†2016 Monetary Policy Committee documentation】
+L76:   * 【14†2015 Monetary Policy Committee documentation】
+L77: ## Monetary Policy Committee announcements and remit letters
+L78: 
+L79: 【15†News // Monetary Policy Committee (MPC) 05 November 2026 Bank rate increased to 4% - November 2026... Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes】
+L80: 
+L81: 【16†Publication // Monetary Policy Report (MPR) 05 November 2026 Monetary Policy Report - November 2026 Monetary Policy Report - November 2026】
+L82: 【17†News // Letter 28 October 2026 Remit for the Monetary Policy Committee -... Remit for the Monetary Policy Committee - October 2026】
+L83: 
+L84: 【18†News // News release 17 September 2026 Monetary Policy Committee dates for 2027 Monetary Policy Committee dates for 2027】
+L85: 
+L86: 【19†View more Monetary Policy Committee announcements and remit letters】
+L87: 
+L88: 【20†Back to top】
+L89: 
+L90: This page was last updated 21 October 2026
+L91: 
+L92: 【21†Page Survey】
+L93: 
+L94:   * ### Useful links Useful links
+L95:     * 【22†About us】
+L96:     * 【23†Archive】
+L97:     * 【24†Careers】
+L98:     * 【25†Contact us】
+L99:     * 【26†Explainers】
+L100:     * 【27†FAQs】
+L101:     * 【28†Freedom of Information】
+L102:     * 【29†Glossary】
+L103:     * 【30†Museum】
+L104:     * 【31†Subscribe to emails】
+L105: ### Bank of England
+L106: 
+L107:   * Threadneedle Street, London, EC2R 8AH
+L108:   * Switchboard: +44(0)20 3461 4444
+L109:   * Enquiries: +44(0)20 3461 4878
+L110: 
+L111: ### Bank of England Museum
+L112: 
+L113:   * Bartholomew Lane, London, EC2R 8AH
+L114: 
+

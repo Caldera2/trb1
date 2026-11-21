@@ -1,0 +1,15 @@
+{
+  "observed_UTC": "2026-10-28T12:48:40.534360+00:00",
+  "MT5_PID": 14572,
+  "connected": true,
+  "algo_trading": true,
+  "account": {
+    "login": 5636781,
+    "server": "Headway-Demo",
+    "balance": 992.28,
+    "equity": 992.28
+  },
+  "positions": [],
+  "pending_orders": 0,
+  "no_trade_or_settings_changes": true
+}

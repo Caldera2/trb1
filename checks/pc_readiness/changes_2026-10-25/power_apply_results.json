@@ -1,0 +1,97 @@
+﻿[
+    {
+        "id":  "lid_ac",
+        "operation":  {
+                          "arguments":  [
+                                            "/setacvalueindex",
+                                            "SCHEME_CURRENT",
+                                            "SUB_BUTTONS",
+                                            "LIDACTION",
+                                            "0"
+                                        ],
+                          "exit":  0,
+                          "output":  ""
+                      }
+    },
+    {
+        "id":  "lid_dc",
+        "operation":  {
+                          "arguments":  [
+                                            "/setdcvalueindex",
+                                            "SCHEME_CURRENT",
+                                            "SUB_BUTTONS",
+                                            "LIDACTION",
+                                            "0"
+                                        ],
+                          "exit":  0,
+                          "output":  ""
+                      }
+    },
+    {
+        "id":  "hibernate_dc",
+        "operation":  {
+                          "arguments":  [
+                                            "/setdcvalueindex",
+                                            "SCHEME_CURRENT",
+                                            "SUB_SLEEP",
+                                            "HIBERNATEIDLE",
+                                            "0"
+                                        ],
+                          "exit":  0,
+                          "output":  ""
+                      }
+    },
+    {
+        "id":  "disk_idle_ac",
+        "operation":  {
+                          "arguments":  [
+                                            "/setacvalueindex",
+                                            "SCHEME_CURRENT",
+                                            "SUB_DISK",
+                                            "DISKIDLE",
+                                            "0"
+                                        ],
+                          "exit":  0,
+                          "output":  ""
+                      }
+    },
+    {
+        "id":  "usb_suspend_ac",
+        "operation":  {
+                          "arguments":  [
+                                            "/setacvalueindex",
+                                            "SCHEME_CURRENT",
+                                            "2a737441-1930-4402-8d77-b2bebba308a3",
+                                            "48e6b7a6-50f5-4782-a5d4-53bb8f07e226",
+                                            "0"
+                                        ],
+                          "exit":  0,
+                          "output":  ""
+                      }
+    },
+    {
+        "id":  "wifi_saving_dc",
+        "operation":  {
+                          "arguments":  [
+                                            "/setdcvalueindex",
+                                            "SCHEME_CURRENT",
+                                            "19cbb8fa-5279-450e-9fac-8a3d5fedd0c1",
+                                            "12bbebe6-58d6-4636-95bb-3217ef867c1a",
+                                            "0"
+                                        ],
+                          "exit":  0,
+                          "output":  ""
+                      }
+    },
+    {
+        "id":  "activate_plan",
+        "operation":  {
+                          "arguments":  [
+                                            "/setactive",
+                                            "SCHEME_CURRENT"
+                                        ],
+                          "exit":  0,
+                          "output":  ""
+                      }
+    }
+]

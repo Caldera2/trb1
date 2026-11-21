@@ -1,0 +1,10 @@
+{
+  "url": "https://www.destatis.de/SiteGlobals/Forms/Suche/Termine/EN/Terminsuche_Formular.html",
+  "retrieved_utc": "2026-11-18T10:26:25.241507+00:00",
+  "status": 200,
+  "response_url": "https://www.destatis.de/SiteGlobals/Forms/Suche/Termine/EN/Terminsuche_Formular.html",
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 66547,
+  "sha256": "eb48d5cb156e484e3c11e5163a483623661b82906907fbff22b9d40471c6b610",
+  "snapshot": "destatis_calendar.body"
+}

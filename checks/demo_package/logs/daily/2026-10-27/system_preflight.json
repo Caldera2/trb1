@@ -1,0 +1,14 @@
+{
+  "At": "2026-10-27T13:57:31.1349487+01:00",
+  "Power": {
+    "PowerOnline": false,
+    "Charging": false,
+    "Discharging": true
+  },
+  "Battery": {
+    "EstimatedChargeRemaining": 14,
+    "BatteryStatus": 1
+  },
+  "TimeStatus": "Leap Indicator: 0(no warning)\r\nStratum: 5 (secondary reference - syncd by (S)NTP)\r\nPrecision: -23 (119.209ns per tick)\r\nRoot Delay: 0.1457694s\r\nRoot Dispersion: 8.6918173s\r\nReferenceId: 0x33917B1D (source IP:  51.145.123.29)\r\nLast Successful Sync Time: 10/27/2026 10:26:28 AM\r\nSource: time.windows.com,0x9 \r\nPoll Interval: 10 (1024s)\r\n\r\nPhase Offset: 0.0234526s\r\nClockRate: 0.0156250s\r\nState Machine: 2 (Sync)\r\nTime Source Flags: 0 (None)\r\nServer Role: 0 (None)\r\nLast Sync Error: 2 (The computer did not resync because only stale time data was available.)\r\nTime since Last Good Sync Time: 12663.2303642s\r\n\r\n",
+  "FreeBytes": 9641799680
+}

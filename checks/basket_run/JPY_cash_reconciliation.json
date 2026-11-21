@@ -1,0 +1,295 @@
+{
+  "trades": 41,
+  "all_within_half_cent": true,
+  "maximum_absolute_difference_USD": "0.004945667580081262401965416",
+  "method": "Actual USDJPY deal profit vs side*(close-entry)*contract*lots/close, before commissions/swap. Native cash rounds to cents.",
+  "rows": [
+    {
+      "entry_time": "2026.07.23 10:05:00",
+      "close": "163.349",
+      "formula_profit_USD": "9.917416084579642360834777072",
+      "native_profit_USD": "9.92",
+      "difference_USD": "-0.002583915420357639165222928"
+    },
+    {
+      "entry_time": "2026.07.28 10:50:00",
+      "close": "163.949",
+      "formula_profit_USD": "9.661541088997188149973467359",
+      "native_profit_USD": "9.66",
+      "difference_USD": "0.001541088997188149973467359"
+    },
+    {
+      "entry_time": "2026.07.29 09:00:00",
+      "close": "163.826",
+      "formula_profit_USD": "9.644378792133116843480277856",
+      "native_profit_USD": "9.64",
+      "difference_USD": "0.004378792133116843480277856"
+    },
+    {
+      "entry_time": "2026.07.30 09:00:00",
+      "close": "163.741",
+      "formula_profit_USD": "10.27842751662686804160228654",
+      "native_profit_USD": "10.28",
+      "difference_USD": "-0.00157248337313195839771346"
+    },
+    {
+      "entry_time": "2026.07.31 09:05:00",
+      "close": "160.5",
+      "formula_profit_USD": "-0.03738317757009345794392523364",
+      "native_profit_USD": "-0.04",
+      "difference_USD": "0.00261682242990654205607476636"
+    },
+    {
+      "entry_time": "2026.08.05 09:40:00",
+      "close": "157.714",
+      "formula_profit_USD": "-5.059791774985099610687700521",
+      "native_profit_USD": "-5.06",
+      "difference_USD": "0.000208225014900389312299479"
+    },
+    {
+      "entry_time": "2026.08.06 08:45:00",
+      "close": "157.78",
+      "formula_profit_USD": "-5.025985549499302826720750412",
+      "native_profit_USD": "-5.03",
+      "difference_USD": "0.004014450500697173279249588"
+    },
+    {
+      "entry_time": "2026.08.07 09:00:00",
+      "close": "158.396",
+      "formula_profit_USD": "-4.924366776938811586151165433",
+      "native_profit_USD": "-4.92",
+      "difference_USD": "-0.004366776938811586151165433"
+    },
+    {
+      "entry_time": "2026.08.11 09:20:02",
+      "close": "159.182",
+      "formula_profit_USD": "-5.101079267756404618612657210",
+      "native_profit_USD": "-5.10",
+      "difference_USD": "-0.001079267756404618612657210"
+    },
+    {
+      "entry_time": "2026.08.13 09:10:00",
+      "close": "159.221",
+      "formula_profit_USD": "-4.647628139504211127929104829",
+      "native_profit_USD": "-4.65",
+      "difference_USD": "0.002371860495788872070895171"
+    },
+    {
+      "entry_time": "2026.08.17 09:50:00",
+      "close": "159.005",
+      "formula_profit_USD": "-0.00",
+      "native_profit_USD": "0.00",
+      "difference_USD": "-0.00"
+    },
+    {
+      "entry_time": "2026.08.18 09:35:00",
+      "close": "159.659",
+      "formula_profit_USD": "-4.960572219542900807345655428",
+      "native_profit_USD": "-4.96",
+      "difference_USD": "-0.000572219542900807345655428"
+    },
+    {
+      "entry_time": "2026.08.19 08:35:00",
+      "close": "159.325",
+      "formula_profit_USD": "-4.293111564412364663423819237",
+      "native_profit_USD": "-4.29",
+      "difference_USD": "-0.003111564412364663423819237"
+    },
+    {
+      "entry_time": "2026.08.20 09:20:00",
+      "close": "158.515",
+      "formula_profit_USD": "-0.1261710248241491341513421443",
+      "native_profit_USD": "-0.13",
+      "difference_USD": "0.0038289751758508658486578557"
+    },
+    {
+      "entry_time": "2026.08.21 08:35:00",
+      "close": "158.842",
+      "formula_profit_USD": "9.518892988000654738671132320",
+      "native_profit_USD": "9.52",
+      "difference_USD": "-0.001107011999345261328867680"
+    },
+    {
+      "entry_time": "2026.08.25 09:25:00",
+      "close": "159.368",
+      "formula_profit_USD": "0.00",
+      "native_profit_USD": "0.00",
+      "difference_USD": "0.00"
+    },
+    {
+      "entry_time": "2026.08.26 08:35:01",
+      "close": "159.049",
+      "formula_profit_USD": "-4.910436406390483435922262950",
+      "native_profit_USD": "-4.91",
+      "difference_USD": "-0.000436406390483435922262950"
+    },
+    {
+      "entry_time": "2026.08.28 11:55:00",
+      "close": "159.589",
+      "formula_profit_USD": "0.00",
+      "native_profit_USD": "0.00",
+      "difference_USD": "0.00"
+    },
+    {
+      "entry_time": "2026.08.31 08:55:00",
+      "close": "159.771",
+      "formula_profit_USD": "-4.318681112342039544097489532",
+      "native_profit_USD": "-4.32",
+      "difference_USD": "0.001318887657960455902510468"
+    },
+    {
+      "entry_time": "2026.09.01 09:15:00",
+      "close": "160.137",
+      "formula_profit_USD": "9.691701480607230059261757120",
+      "native_profit_USD": "9.69",
+      "difference_USD": "0.001701480607230059261757120"
+    },
+    {
+      "entry_time": "2026.09.03 08:40:00",
+      "close": "157.022",
+      "formula_profit_USD": "9.782068754696794079810472418",
+      "native_profit_USD": "9.78",
+      "difference_USD": "0.002068754696794079810472418"
+    },
+    {
+      "entry_time": "2026.09.04 09:30:00",
+      "close": "156.42",
+      "formula_profit_USD": "-4.507096279248177982355197545",
+      "native_profit_USD": "-4.51",
+      "difference_USD": "0.002903720751822017644802455"
+    },
+    {
+      "entry_time": "2026.09.07 08:40:00",
+      "close": "155.773",
+      "formula_profit_USD": "9.796306163455797859706110815",
+      "native_profit_USD": "9.80",
+      "difference_USD": "-0.003693836544202140293889185"
+    },
+    {
+      "entry_time": "2026.09.09 09:05:00",
+      "close": "153.482",
+      "formula_profit_USD": "-4.534733714702701293962809971",
+      "native_profit_USD": "-4.53",
+      "difference_USD": "-0.004733714702701293962809971"
+    },
+    {
+      "entry_time": "2026.09.10 08:35:02",
+      "close": "153.495",
+      "formula_profit_USD": "-5.211896152969152089644613831",
+      "native_profit_USD": "-5.21",
+      "difference_USD": "-0.001896152969152089644613831"
+    },
+    {
+      "entry_time": "2026.09.11 08:40:00",
+      "close": "154.353",
+      "formula_profit_USD": "-4.975607859905541194534605741",
+      "native_profit_USD": "-4.98",
+      "difference_USD": "0.004392140094458805465394259"
+    },
+    {
+      "entry_time": "2026.09.18 10:40:00",
+      "close": "157.877",
+      "formula_profit_USD": "4.940554989010432171880641259",
+      "native_profit_USD": "4.94",
+      "difference_USD": "0.000554989010432171880641259"
+    },
+    {
+      "entry_time": "2026.09.21 08:45:00",
+      "close": "157.295",
+      "formula_profit_USD": "9.479004418449410343621857020",
+      "native_profit_USD": "9.48",
+      "difference_USD": "-0.000995581550589656378142980"
+    },
+    {
+      "entry_time": "2026.09.22 09:05:00",
+      "close": "157.554",
+      "formula_profit_USD": "0.00",
+      "native_profit_USD": "0.00",
+      "difference_USD": "0.00"
+    },
+    {
+      "entry_time": "2026.09.23 08:35:00",
+      "close": "157.788",
+      "formula_profit_USD": "9.899358633102644054047202576",
+      "native_profit_USD": "9.90",
+      "difference_USD": "-0.000641366897355945952797424"
+    },
+    {
+      "entry_time": "2026.09.24 08:35:00",
+      "close": "158.422",
+      "formula_profit_USD": "9.746121119541477825049551199",
+      "native_profit_USD": "9.75",
+      "difference_USD": "-0.003878880458522174950448801"
+    },
+    {
+      "entry_time": "2026.09.30 08:35:00",
+      "close": "156.934",
+      "formula_profit_USD": "-0.00",
+      "native_profit_USD": "0.00",
+      "difference_USD": "-0.00"
+    },
+    {
+      "entry_time": "2026.10.01 08:55:00",
+      "close": "158.27",
+      "formula_profit_USD": "-5.117836608327541542932962659",
+      "native_profit_USD": "-5.12",
+      "difference_USD": "0.002163391672458457067037341"
+    },
+    {
+      "entry_time": "2026.10.02 10:25:00",
+      "close": "157.797",
+      "formula_profit_USD": "-4.524800851727219148653016217",
+      "native_profit_USD": "-4.52",
+      "difference_USD": "-0.004800851727219148653016217"
+    },
+    {
+      "entry_time": "2026.10.08 08:45:00",
+      "close": "158.168",
+      "formula_profit_USD": "-4.868241363613373122249759749",
+      "native_profit_USD": "-4.87",
+      "difference_USD": "0.001758636386626877750240251"
+    },
+    {
+      "entry_time": "2026.10.09 08:55:00",
+      "close": "158.397",
+      "formula_profit_USD": "9.810791871058163980378416258",
+      "native_profit_USD": "9.81",
+      "difference_USD": "0.000791871058163980378416258"
+    },
+    {
+      "entry_time": "2026.10.12 10:05:01",
+      "close": "158.64",
+      "formula_profit_USD": "8.516137165910237014624306606",
+      "native_profit_USD": "8.52",
+      "difference_USD": "-0.003862834089762985375693394"
+    },
+    {
+      "entry_time": "2026.10.14 08:45:00",
+      "close": "158.745",
+      "formula_profit_USD": "7.975054332419918737598034584",
+      "native_profit_USD": "7.98",
+      "difference_USD": "-0.004945667580081262401965416"
+    },
+    {
+      "entry_time": "2026.10.15 08:50:00",
+      "close": "157.995",
+      "formula_profit_USD": "-4.595082122851988986993259280",
+      "native_profit_USD": "-4.60",
+      "difference_USD": "0.004917877148011013006740720"
+    },
+    {
+      "entry_time": "2026.10.19 09:40:00",
+      "close": "158.146",
+      "formula_profit_USD": "-5.159789055682723559242725077",
+      "native_profit_USD": "-5.16",
+      "difference_USD": "0.000210944317276440757274923"
+    },
+    {
+      "entry_time": "2026.10.20 08:40:00",
+      "close": "157.911",
+      "formula_profit_USD": "10.19561651816529564121562146",
+      "native_profit_USD": "10.20",
+      "difference_USD": "-0.00438348183470435878437854"
+    }
+  ]
+}

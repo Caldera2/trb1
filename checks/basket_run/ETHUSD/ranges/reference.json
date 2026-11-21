@@ -1,0 +1,154 @@
+[
+  {
+    "symbol": "ETHUSD",
+    "date": "2026-07-22",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 1936.63,
+      "low": 1921.31
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 1936.63,
+      "low": 1921.31
+    }
+  },
+  {
+    "symbol": "ETHUSD",
+    "date": "2026-08-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 2256.48,
+      "low": 2249.13
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 2256.48,
+      "low": 2249.13
+    }
+  },
+  {
+    "symbol": "ETHUSD",
+    "date": "2026-09-15",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 2493.55,
+      "low": 2477.89
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 2493.55,
+      "low": 2477.89
+    }
+  },
+  {
+    "symbol": "ETHUSD",
+    "date": "2026-10-20",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 2413.47,
+      "low": 2406.09
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 2413.47,
+      "low": 2406.09
+    }
+  },
+  {
+    "symbol": "ETHUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 2071.14,
+      "low": 2062.3
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 2071.14,
+      "low": 2062.3
+    }
+  },
+  {
+    "symbol": "ETHUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_SERVER",
+    "local_start": "08:00",
+    "server_start": "08:00",
+    "server_end": "08:30",
+    "M1": {
+      "bars": 30,
+      "high": 2011.49,
+      "low": 1997.65
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 2011.49,
+      "low": 1997.65
+    }
+  },
+  {
+    "symbol": "ETHUSD",
+    "date": "2026-03-06",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "16:30",
+    "server_end": "17:00",
+    "M1": {
+      "bars": 30,
+      "high": 2013.63,
+      "low": 1971.08
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 2013.63,
+      "low": 1971.08
+    }
+  },
+  {
+    "symbol": "ETHUSD",
+    "date": "2026-03-09",
+    "zone": "ORB_NEW_YORK",
+    "local_start": "09:30",
+    "server_start": "15:30",
+    "server_end": "16:00",
+    "M1": {
+      "bars": 30,
+      "high": 2029.29,
+      "low": 2007.02
+    },
+    "missing_M1_minutes": [],
+    "M5": {
+      "bars": 6,
+      "high": 2029.29,
+      "low": 2007.02
+    }
+  }
+]

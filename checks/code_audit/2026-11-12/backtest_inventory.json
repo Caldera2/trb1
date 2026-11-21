@@ -1,0 +1,378 @@
+{
+  "summary": [
+    {
+      "kind": "strategy",
+      "report_files": 27,
+      "unique_report_contents": 19,
+      "periods": [
+        {
+          "from": "2026-07-21",
+          "to_exclusive": "2026-10-21",
+          "calendar_days": 92,
+          "weekdays": 66,
+          "files": 1
+        },
+        {
+          "from": "2026-07-22",
+          "to_exclusive": "2026-10-21",
+          "calendar_days": 91,
+          "weekdays": 65,
+          "files": 21
+        },
+        {
+          "from": "2026-10-12",
+          "to_exclusive": "2026-10-17",
+          "calendar_days": 5,
+          "weekdays": 5,
+          "files": 5
+        }
+      ]
+    },
+    {
+      "kind": "fixture",
+      "report_files": 6,
+      "unique_report_contents": 5,
+      "periods": [
+        {
+          "from": "2026-10-14",
+          "to_exclusive": "2026-10-15",
+          "calendar_days": 1,
+          "weekdays": 1,
+          "files": 6
+        }
+      ]
+    },
+    {
+      "kind": "restart_harness",
+      "report_files": 2,
+      "unique_report_contents": 1,
+      "periods": [
+        {
+          "from": "2026-07-22",
+          "to_exclusive": "2026-10-21",
+          "calendar_days": 91,
+          "weekdays": 65,
+          "files": 2
+        }
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "path": "checks\\full_three_months.htm",
+      "kind": "strategy",
+      "from": "2026-07-21",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 92,
+      "weekdays": 66,
+      "sha256": "f6e0057fe7924d5c1e86f3fe4426635de12f04d0a71fdb75ad86c9d15872b3b4"
+    },
+    {
+      "path": "checks\\real_ticks_verified.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "e66b6c8beec2e666d314db1bb0aedd9036b021bb88483aecaef994f3c0e3cb87"
+    },
+    {
+      "path": "checks\\basket_run\\diagnostic_spread_off\\ETHUSD\\ETHUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "e10b58c9955861558c049fc01133f9a3b9015c25876c52f261d9312a0bcb7104"
+    },
+    {
+      "path": "checks\\basket_run\\ETHUSD\\ETHUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "a3b918589eac2866f01cb3cb62685365393bdad07761338c367a66715370b613"
+    },
+    {
+      "path": "checks\\basket_run\\EURUSD\\EURUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "76add9cf0d696b4e6f0beb741c64217f9d30aad94403b80aaeefa06695eeac22"
+    },
+    {
+      "path": "checks\\basket_run\\GBPUSD\\GBPUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "a1606379060aadf8a430a8d779a0a8b1ca8355e91472816483dc83561285103a"
+    },
+    {
+      "path": "checks\\basket_run\\SOLUSD\\SOLUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "19cd954fb588663cb974a4a9791d61b96f19584f7fd2a93fc41bb7350fc9603f"
+    },
+    {
+      "path": "checks\\basket_run\\USDJPY\\USDJPY.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "8e98c40cd1c947963510261a7ceb2e32595e2d83eb4498c3d985b5547661b141"
+    },
+    {
+      "path": "checks\\eurusd\\EURUSD_final_report.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "5d507eb53ea5b15986e9015e694fe85f8618e337b30aa6d8eea3f9a78edf34ff"
+    },
+    {
+      "path": "checks\\eurusd\\EURUSD_report.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "f9397d193e48752836e4b5910e21cedcf43cf10c8b38e86fb96bcf93c341064c"
+    },
+    {
+      "path": "checks\\eurusd\\tests\\recovery_report.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "3ffbd5718e7989949f4e9dd1bda58bc9c9fb265dd6bb98fe86903b2312831bff"
+    },
+    {
+      "path": "checks\\eurusd\\xau_week_confirmation\\report.htm",
+      "kind": "strategy",
+      "from": "2026-10-12",
+      "to_exclusive": "2026-10-17",
+      "calendar_days": 5,
+      "weekdays": 5,
+      "sha256": "0574a9c9afe90ee57ee27777f8903df017d6dae6f58851eda57be00790990e04"
+    },
+    {
+      "path": "checks\\fixed_lot_mechanics\\fixed_001_report.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "9911d25620f56f08f0983d585eb2238009dc51b8aeb031a6bdc75239c3169218"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\EURUSD\\EURUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "76add9cf0d696b4e6f0beb741c64217f9d30aad94403b80aaeefa06695eeac22"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\fixtures\\ORB_Log_Core\\EURUSD\\EURUSD.htm",
+      "kind": "fixture",
+      "from": "2026-10-14",
+      "to_exclusive": "2026-10-15",
+      "calendar_days": 1,
+      "weekdays": 1,
+      "sha256": "8db555d296058e9924db0b726b78333c205a4f1861b18d922a255ca18b11ab44"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\fixtures\\ORB_Log_Core_Reference\\EURUSD\\EURUSD.htm",
+      "kind": "fixture",
+      "from": "2026-10-14",
+      "to_exclusive": "2026-10-15",
+      "calendar_days": 1,
+      "weekdays": 1,
+      "sha256": "95f5ae2f96dbc27fa4d08ad5417a3149aa315fc4a78a89ecfc2ef8815ce7ee14"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\fixtures\\ORB_Log_Pending\\EURUSD\\EURUSD.htm",
+      "kind": "fixture",
+      "from": "2026-10-14",
+      "to_exclusive": "2026-10-15",
+      "calendar_days": 1,
+      "weekdays": 1,
+      "sha256": "97e88ce567f7ea2dd58523d6db4f08246ca1aebc92ac2bca3163dfb19f3ef156"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\fixtures\\ORB_Log_Pending_Reference\\EURUSD\\EURUSD.htm",
+      "kind": "fixture",
+      "from": "2026-10-14",
+      "to_exclusive": "2026-10-15",
+      "calendar_days": 1,
+      "weekdays": 1,
+      "sha256": "e896ae656f826f72ea0485abf0b9078f567f69974814f0b82cc070de38625e3a"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\fixtures\\ORB_Log_Pending_Reference_unmatched_input_control\\EURUSD\\EURUSD.htm",
+      "kind": "fixture",
+      "from": "2026-10-14",
+      "to_exclusive": "2026-10-15",
+      "calendar_days": 1,
+      "weekdays": 1,
+      "sha256": "e896ae656f826f72ea0485abf0b9078f567f69974814f0b82cc070de38625e3a"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\fixtures\\ORB_Log_Pending_unmatched_input_control\\EURUSD\\EURUSD.htm",
+      "kind": "fixture",
+      "from": "2026-10-14",
+      "to_exclusive": "2026-10-15",
+      "calendar_days": 1,
+      "weekdays": 1,
+      "sha256": "c905942b376b145d43f78d2b0924d52e3918dc2dd8990e695d5d1f0b96cf9d63"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\GBPUSD\\GBPUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "a1606379060aadf8a430a8d779a0a8b1ca8355e91472816483dc83561285103a"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\harness\\EURUSD\\EURUSD.htm",
+      "kind": "restart_harness",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "8f80ac8068787ef8d3918089a9840dadba58c1d167837519c49231d691490e53"
+    },
+    {
+      "path": "checks\\logging_build\\attempt_2\\USDJPY\\USDJPY.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "249d2400905b01ca5e6052fc2df2f70d3413e358251e3cd557be1553b8bbeac5"
+    },
+    {
+      "path": "checks\\restart\\EURUSD\\EURUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "76add9cf0d696b4e6f0beb741c64217f9d30aad94403b80aaeefa06695eeac22"
+    },
+    {
+      "path": "checks\\restart\\GBPUSD\\GBPUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "a1606379060aadf8a430a8d779a0a8b1ca8355e91472816483dc83561285103a"
+    },
+    {
+      "path": "checks\\restart\\harness\\EURUSD\\EURUSD.htm",
+      "kind": "restart_harness",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "8f80ac8068787ef8d3918089a9840dadba58c1d167837519c49231d691490e53"
+    },
+    {
+      "path": "checks\\restart\\USDJPY\\USDJPY.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "249d2400905b01ca5e6052fc2df2f70d3413e358251e3cd557be1553b8bbeac5"
+    },
+    {
+      "path": "checks\\sizing_fix\\EURUSD\\EURUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "76add9cf0d696b4e6f0beb741c64217f9d30aad94403b80aaeefa06695eeac22"
+    },
+    {
+      "path": "checks\\sizing_fix\\GBPUSD\\GBPUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "a1606379060aadf8a430a8d779a0a8b1ca8355e91472816483dc83561285103a"
+    },
+    {
+      "path": "checks\\sizing_fix\\USDJPY\\USDJPY.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "249d2400905b01ca5e6052fc2df2f70d3413e358251e3cd557be1553b8bbeac5"
+    },
+    {
+      "path": "checks\\sizing_fix\\XAUUSD\\XAUUSD.htm",
+      "kind": "strategy",
+      "from": "2026-07-22",
+      "to_exclusive": "2026-10-21",
+      "calendar_days": 91,
+      "weekdays": 65,
+      "sha256": "4bf2d4d0517f320f6cf24482aadeb66d57ebc76e489d0615770872da80a831d3"
+    },
+    {
+      "path": "checks\\week_diagnosis\\all_requested_off.htm",
+      "kind": "strategy",
+      "from": "2026-10-12",
+      "to_exclusive": "2026-10-17",
+      "calendar_days": 5,
+      "weekdays": 5,
+      "sha256": "d913795b4ad577fdf967cadbda30f9d669d9d5316b83f065621e65d5cc9a9d23"
+    },
+    {
+      "path": "checks\\week_diagnosis\\ema_off.htm",
+      "kind": "strategy",
+      "from": "2026-10-12",
+      "to_exclusive": "2026-10-17",
+      "calendar_days": 5,
+      "weekdays": 5,
+      "sha256": "014a939a5fd51d14e5f55ac4e5b9ac579cbbe3706c84edd7c998161a16443c4f"
+    },
+    {
+      "path": "checks\\week_diagnosis\\spread_off.htm",
+      "kind": "strategy",
+      "from": "2026-10-12",
+      "to_exclusive": "2026-10-17",
+      "calendar_days": 5,
+      "weekdays": 5,
+      "sha256": "638ac61a1b5c3564929c6692cbc94a00e0816a5fca5d6478bd4e8a94d08028b6"
+    },
+    {
+      "path": "checks\\week_diagnosis\\weekday_off.htm",
+      "kind": "strategy",
+      "from": "2026-10-12",
+      "to_exclusive": "2026-10-17",
+      "calendar_days": 5,
+      "weekdays": 5,
+      "sha256": "e9ccd406181deb90a86418d1f667eaf88cb7dbb55ff643e4874efcdad2f9fe19"
+    }
+  ],
+  "note": "File counts and unique contents are not execution counts; identical reports can result from reruns or copies. End dates are exclusive as configured in tester INIs."
+}
