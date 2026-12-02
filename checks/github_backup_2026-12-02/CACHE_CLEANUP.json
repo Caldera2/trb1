@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETED",
+  "started_utc": "2026-12-02T18:21:20.973029+00:00",
+  "authorization": "Human approved: Delete the verified cache files and free about 3.7 GB",
+  "preview_sha256": "382ee7675dcace99ac18aeef2051121ea58ebb680b6166220ad88ffadeece15a",
+  "release_id": 466287894,
+  "approved_count": 376,
+  "approved_logical_bytes": 3729211965,
+  "free_bytes_before": 2021367808,
+  "deleted_count": 376,
+  "deleted_logical_bytes": 3729211965,
+  "directories_removed": 0,
+  "runtime_processes_changed": false,
+  "uploader_changed": false,
+  "pending_provider_paths_missing": [],
+  "finished_utc": "2026-12-02T18:21:31.757677+00:00",
+  "free_bytes_after": 5750882304,
+  "free_space_increase_bytes": 3729514496
+}
