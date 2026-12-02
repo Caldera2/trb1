@@ -1,0 +1,3 @@
+# Local portable MT5 cache/config contains account-specific connection state.
+terminal/
+__pycache__/

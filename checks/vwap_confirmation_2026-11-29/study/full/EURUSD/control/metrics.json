@@ -1,0 +1,11 @@
+{
+  "status": "history_download_interrupted",
+  "strategy_metrics_not_scored": true,
+  "plan_sha256": "302a306a257fb1ab53ec5fb1e69aae82166431a56c1b2e83bd7564369e48831f",
+  "build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "relevant_logs": [
+    "KJ\t0\t21:09:22.508\tTester\tlast test passed with result \"some error after pass finished\" in 0:00:00.000",
+    "JI\t3\t21:09:21.266\tTester\tEURUSD: no history data from 2025.01.06 00:00 to 2025.07.01 00:00",
+    "NH\t3\t21:09:21.266\tTester\tno history data, stop testing"
+  ]
+}

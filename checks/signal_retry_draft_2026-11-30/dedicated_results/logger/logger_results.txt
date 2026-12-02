@@ -1,0 +1,28 @@
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS wait on missing startup currency
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS continue waiting without sampling
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS recover after identity available
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS subsequent sample runs
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS ready identity starts immediately
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS invalid identity fails closed
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS invalid later identity stops logger
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS initial sample failure stops logger
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS sample failure stops logger
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS queued timer cannot restart stopped logger
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS timer setup failure fails closed
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS live logger rejects actual tester mode
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS identity change stops sampling
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_RESULT 13 checks; failures=0
+OJ	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS wait on missing startup currency
+NG	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS continue waiting without sampling
+FH	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS recover after identity available
+PQ	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS subsequent sample runs
+CL	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS ready identity starts immediately
+EH	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS invalid identity fails closed
+KN	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS invalid later identity stops logger
+NQ	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS initial sample failure stops logger
+NQ	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS sample failure stops logger
+FQ	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS queued timer cannot restart stopped logger
+RI	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS timer setup failure fails closed
+KH	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS live logger rejects actual tester mode
+ME	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_PASS identity change stops sampling
+QQ	0	00:51:09.759	Core 1	2025.07.01 00:00:00   LOGGER_RESULT 13 checks; failures=0

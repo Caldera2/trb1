@@ -1,0 +1,20 @@
+{
+  "baseline_fault": {
+    "checks": 5,
+    "failures": 2,
+    "note": "forwarded duplicate messages counted as one case"
+  },
+  "draft_fault": {
+    "checks": 5,
+    "failures": 0,
+    "note": "forwarded duplicate messages counted as one case"
+  },
+  "native_audit": {
+    "raw_core_log": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\isolated_results\\native_audit\\native_logs\\Tester__logs__20261201.log.txt",
+    "sha256": "05a979c46b52ae41d2aee32720ccafc7baa46cfd2d2a1c213e98200bc7c09955",
+    "lagged_post_refresh_clock_and_missing_record_observed": true,
+    "safety_close_observed": true,
+    "exact_selection_bound_and_getter_success_unlogged": true,
+    "corrected_native_draft_not_tested": true
+  }
+}

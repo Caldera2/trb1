@@ -1,0 +1,692 @@
+{
+  "EURUSD": {
+    "trades": 99,
+    "timing_server": {
+      "08:30-08:59": {
+        "native": {
+          "trades": 35,
+          "wins": 5,
+          "losses": 26,
+          "flats": 4,
+          "win_rate_pct": 14.285714285714286,
+          "average_win": 9.114,
+          "average_loss": -3.1384615384615384,
+          "net": -36.03,
+          "expectancy": -1.0294285714285714,
+          "profit_factor": 0.5584558823529412
+        },
+        "stress": {
+          "trades": 35,
+          "wins": 5,
+          "losses": 30,
+          "flats": 0,
+          "win_rate_pct": 14.285714285714286,
+          "average_win": 8.722,
+          "average_loss": -3.14,
+          "net": -50.59,
+          "expectancy": -1.4454285714285715,
+          "profit_factor": 0.4629511677282378
+        },
+        "round_trip_lots": 2.08
+      },
+      "09:00-09:59": {
+        "native": {
+          "trades": 43,
+          "wins": 9,
+          "losses": 30,
+          "flats": 4,
+          "win_rate_pct": 20.930232558139537,
+          "average_win": 8.428888888888888,
+          "average_loss": -3.191666666666667,
+          "net": -19.89,
+          "expectancy": -0.4625581395348837,
+          "profit_factor": 0.792271540469974
+        },
+        "stress": {
+          "trades": 43,
+          "wins": 9,
+          "losses": 34,
+          "flats": 0,
+          "win_rate_pct": 20.930232558139537,
+          "average_win": 8.11,
+          "average_loss": -3.16,
+          "net": -34.45,
+          "expectancy": -0.8011627906976744,
+          "profit_factor": 0.6793559195830231
+        },
+        "round_trip_lots": 2.08
+      },
+      "10:00-10:59": {
+        "native": {
+          "trades": 15,
+          "wins": 6,
+          "losses": 9,
+          "flats": 0,
+          "win_rate_pct": 40.0,
+          "average_win": 8.731666666666667,
+          "average_loss": -4.032222222222222,
+          "net": 16.1,
+          "expectancy": 1.0733333333333333,
+          "profit_factor": 1.443648387985671
+        },
+        "stress": {
+          "trades": 15,
+          "wins": 6,
+          "losses": 9,
+          "flats": 0,
+          "win_rate_pct": 40.0,
+          "average_win": 8.37,
+          "average_loss": -4.366666666666666,
+          "net": 10.92,
+          "expectancy": 0.728,
+          "profit_factor": 1.2778625954198473
+        },
+        "round_trip_lots": 0.74
+      },
+      "11:00-11:59": {
+        "native": {
+          "trades": 6,
+          "wins": 3,
+          "losses": 3,
+          "flats": 0,
+          "win_rate_pct": 50.0,
+          "average_win": 8.84,
+          "average_loss": -4.576666666666667,
+          "net": 12.79,
+          "expectancy": 2.131666666666667,
+          "profit_factor": 1.931536780772032
+        },
+        "stress": {
+          "trades": 6,
+          "wins": 3,
+          "losses": 3,
+          "flats": 0,
+          "win_rate_pct": 50.0,
+          "average_win": 8.606666666666667,
+          "average_loss": -4.8566666666666665,
+          "net": 11.25,
+          "expectancy": 1.875,
+          "profit_factor": 1.7721345229924503
+        },
+        "round_trip_lots": 0.22
+      }
+    },
+    "range_width_median_pips": 5.800000000000249,
+    "range_absolute_width_split": {
+      "at_or_below_median": {
+        "native": {
+          "trades": 52,
+          "wins": 12,
+          "losses": 34,
+          "flats": 6,
+          "win_rate_pct": 23.076923076923077,
+          "average_win": 8.684166666666666,
+          "average_loss": -3.401470588235294,
+          "net": -11.44,
+          "expectancy": -0.22,
+          "profit_factor": 0.9010808473843493
+        },
+        "stress": {
+          "trades": 52,
+          "wins": 12,
+          "losses": 40,
+          "flats": 0,
+          "win_rate_pct": 23.076923076923077,
+          "average_win": 8.2875,
+          "average_loss": -3.3305,
+          "net": -33.77,
+          "expectancy": -0.6494230769230769,
+          "profit_factor": 0.7465095331031376
+        },
+        "round_trip_lots": 3.19
+      },
+      "above_median": {
+        "native": {
+          "trades": 47,
+          "wins": 11,
+          "losses": 34,
+          "flats": 2,
+          "win_rate_pct": 23.404255319148938,
+          "average_win": 8.739090909090908,
+          "average_loss": -3.2858823529411763,
+          "net": -15.59,
+          "expectancy": -0.33170212765957446,
+          "profit_factor": 0.8604547081990691
+        },
+        "stress": {
+          "trades": 47,
+          "wins": 11,
+          "losses": 36,
+          "flats": 0,
+          "win_rate_pct": 23.404255319148938,
+          "average_win": 8.471818181818183,
+          "average_loss": -3.3969444444444443,
+          "net": -29.1,
+          "expectancy": -0.6191489361702127,
+          "profit_factor": 0.7620410499632022
+        },
+        "round_trip_lots": 1.93
+      }
+    },
+    "spread_ratio_exact_timestamp_matched": 92,
+    "spread_ratio_at_or_below_15pct": {
+      "native": {
+        "trades": 84,
+        "wins": 22,
+        "losses": 55,
+        "flats": 7,
+        "win_rate_pct": 26.19047619047619,
+        "average_win": 8.689545454545454,
+        "average_loss": -3.5841818181818184,
+        "net": -5.96,
+        "expectancy": -0.07095238095238095,
+        "profit_factor": 0.9697661441688226
+      },
+      "stress": {
+        "trades": 84,
+        "wins": 22,
+        "losses": 62,
+        "flats": 0,
+        "win_rate_pct": 26.19047619047619,
+        "average_win": 8.361818181818181,
+        "average_loss": -3.529516129032258,
+        "net": -34.87,
+        "expectancy": -0.4151190476190476,
+        "profit_factor": 0.8406525613489924
+      },
+      "round_trip_lots": 4.13
+    },
+    "spread_ratio_above_15pct": {
+      "native": {
+        "trades": 8,
+        "wins": 1,
+        "losses": 6,
+        "flats": 1,
+        "win_rate_pct": 12.5,
+        "average_win": 9.17,
+        "average_loss": -4.545,
+        "net": -18.1,
+        "expectancy": -2.2625,
+        "profit_factor": 0.33626696002933626
+      },
+      "stress": {
+        "trades": 8,
+        "wins": 1,
+        "losses": 7,
+        "flats": 0,
+        "win_rate_pct": 12.5,
+        "average_win": 8.68,
+        "average_loss": -4.475714285714286,
+        "net": -22.65,
+        "expectancy": -2.83125,
+        "profit_factor": 0.27705075007979574
+      },
+      "round_trip_lots": 0.65
+    },
+    "skip_counts": {
+      "ema": 145,
+      "spread": 0,
+      "minimum_lot": 0
+    }
+  },
+  "GBPUSD": {
+    "trades": 98,
+    "timing_server": {
+      "08:30-08:59": {
+        "native": {
+          "trades": 33,
+          "wins": 5,
+          "losses": 26,
+          "flats": 2,
+          "win_rate_pct": 15.151515151515152,
+          "average_win": 8.57,
+          "average_loss": -3.5515384615384615,
+          "net": -49.49,
+          "expectancy": -1.4996969696969698,
+          "profit_factor": 0.46404591726229155
+        },
+        "stress": {
+          "trades": 33,
+          "wins": 5,
+          "losses": 28,
+          "flats": 0,
+          "win_rate_pct": 15.151515151515152,
+          "average_win": 8.248,
+          "average_loss": -3.6228571428571428,
+          "net": -60.2,
+          "expectancy": -1.8242424242424242,
+          "profit_factor": 0.40654574132492116
+        },
+        "round_trip_lots": 1.53
+      },
+      "09:00-09:59": {
+        "native": {
+          "trades": 45,
+          "wins": 12,
+          "losses": 30,
+          "flats": 3,
+          "win_rate_pct": 26.666666666666668,
+          "average_win": 8.395,
+          "average_loss": -3.798,
+          "net": -13.2,
+          "expectancy": -0.29333333333333333,
+          "profit_factor": 0.8841495523959979
+        },
+        "stress": {
+          "trades": 45,
+          "wins": 12,
+          "losses": 33,
+          "flats": 0,
+          "win_rate_pct": 26.666666666666668,
+          "average_win": 8.068333333333333,
+          "average_loss": -3.756060606060606,
+          "net": -27.13,
+          "expectancy": -0.6028888888888889,
+          "profit_factor": 0.78112141992739
+        },
+        "round_trip_lots": 1.99
+      },
+      "10:00-10:59": {
+        "native": {
+          "trades": 17,
+          "wins": 4,
+          "losses": 12,
+          "flats": 1,
+          "win_rate_pct": 23.529411764705884,
+          "average_win": 8.7975,
+          "average_loss": -2.7908333333333335,
+          "net": 1.7,
+          "expectancy": 0.1,
+          "profit_factor": 1.0507614213197969
+        },
+        "stress": {
+          "trades": 17,
+          "wins": 4,
+          "losses": 13,
+          "flats": 0,
+          "win_rate_pct": 23.529411764705884,
+          "average_win": 8.5175,
+          "average_loss": -2.866923076923077,
+          "net": -3.2,
+          "expectancy": -0.18823529411764706,
+          "profit_factor": 0.9141400590287094
+        },
+        "round_trip_lots": 0.7
+      },
+      "11:00-11:59": {
+        "native": {
+          "trades": 3,
+          "wins": 0,
+          "losses": 3,
+          "flats": 0,
+          "win_rate_pct": 0.0,
+          "average_win": null,
+          "average_loss": -4.466666666666667,
+          "net": -13.4,
+          "expectancy": -4.466666666666667,
+          "profit_factor": 0.0
+        },
+        "stress": {
+          "trades": 3,
+          "wins": 0,
+          "losses": 3,
+          "flats": 0,
+          "win_rate_pct": 0.0,
+          "average_win": null,
+          "average_loss": -4.77,
+          "net": -14.31,
+          "expectancy": -4.77,
+          "profit_factor": 0.0
+        },
+        "round_trip_lots": 0.13
+      }
+    },
+    "range_width_median_pips": 7.150000000000212,
+    "range_absolute_width_split": {
+      "at_or_below_median": {
+        "native": {
+          "trades": 49,
+          "wins": 12,
+          "losses": 33,
+          "flats": 4,
+          "win_rate_pct": 24.489795918367346,
+          "average_win": 8.898333333333333,
+          "average_loss": -3.8524242424242425,
+          "net": -20.35,
+          "expectancy": -0.4153061224489796,
+          "profit_factor": 0.8399276331314403
+        },
+        "stress": {
+          "trades": 49,
+          "wins": 12,
+          "losses": 37,
+          "flats": 0,
+          "win_rate_pct": 24.489795918367346,
+          "average_win": 8.513333333333334,
+          "average_loss": -3.806756756756757,
+          "net": -38.69,
+          "expectancy": -0.7895918367346939,
+          "profit_factor": 0.7253106141285055
+        },
+        "round_trip_lots": 2.62
+      },
+      "above_median": {
+        "native": {
+          "trades": 49,
+          "wins": 9,
+          "losses": 38,
+          "flats": 2,
+          "win_rate_pct": 18.367346938775512,
+          "average_win": 8.0,
+          "average_loss": -3.316842105263158,
+          "net": -54.04,
+          "expectancy": -1.1028571428571428,
+          "profit_factor": 0.5712472231037766
+        },
+        "stress": {
+          "trades": 49,
+          "wins": 9,
+          "losses": 40,
+          "flats": 0,
+          "win_rate_pct": 18.367346938775512,
+          "average_win": 7.774444444444445,
+          "average_loss": -3.403,
+          "net": -66.15,
+          "expectancy": -1.35,
+          "profit_factor": 0.5140317367029092
+        },
+        "round_trip_lots": 1.73
+      }
+    },
+    "spread_ratio_exact_timestamp_matched": 91,
+    "spread_ratio_at_or_below_15pct": {
+      "native": {
+        "trades": 80,
+        "wins": 17,
+        "losses": 59,
+        "flats": 4,
+        "win_rate_pct": 21.25,
+        "average_win": 8.50235294117647,
+        "average_loss": -3.550169491525424,
+        "net": -64.92,
+        "expectancy": -0.8115,
+        "profit_factor": 0.6900601546834718
+      },
+      "stress": {
+        "trades": 80,
+        "wins": 17,
+        "losses": 63,
+        "flats": 0,
+        "win_rate_pct": 21.25,
+        "average_win": 8.205882352941176,
+        "average_loss": -3.6192063492063493,
+        "net": -88.51,
+        "expectancy": -1.106375,
+        "profit_factor": 0.6118152712600324
+      },
+      "round_trip_lots": 3.37
+    },
+    "spread_ratio_above_15pct": {
+      "native": {
+        "trades": 11,
+        "wins": 3,
+        "losses": 6,
+        "flats": 2,
+        "win_rate_pct": 27.272727272727273,
+        "average_win": 8.953333333333333,
+        "average_loss": -4.626666666666667,
+        "net": -0.9,
+        "expectancy": -0.08181818181818182,
+        "profit_factor": 0.9675792507204611
+      },
+      "stress": {
+        "trades": 11,
+        "wins": 3,
+        "losses": 8,
+        "flats": 0,
+        "win_rate_pct": 27.272727272727273,
+        "average_win": 8.486666666666666,
+        "average_loss": -3.91625,
+        "net": -5.87,
+        "expectancy": -0.5336363636363637,
+        "profit_factor": 0.8126396425151612
+      },
+      "round_trip_lots": 0.71
+    },
+    "skip_counts": {
+      "ema": 135,
+      "spread": 0,
+      "minimum_lot": 0
+    }
+  },
+  "USDJPY": {
+    "trades": 90,
+    "timing_server": {
+      "08:30-08:59": {
+        "native": {
+          "trades": 41,
+          "wins": 12,
+          "losses": 26,
+          "flats": 3,
+          "win_rate_pct": 29.26829268292683,
+          "average_win": 6.685833333333333,
+          "average_loss": -3.1296153846153847,
+          "net": -1.14,
+          "expectancy": -0.027804878048780488,
+          "profit_factor": 0.9859899225758879
+        },
+        "stress": {
+          "trades": 41,
+          "wins": 12,
+          "losses": 29,
+          "flats": 0,
+          "win_rate_pct": 29.26829268292683,
+          "average_win": 6.3825,
+          "average_loss": -3.12448275862069,
+          "net": -14.02,
+          "expectancy": -0.34195121951219515,
+          "profit_factor": 0.8452709413971968
+        },
+        "round_trip_lots": 1.84
+      },
+      "09:00-09:59": {
+        "native": {
+          "trades": 33,
+          "wins": 8,
+          "losses": 20,
+          "flats": 5,
+          "win_rate_pct": 24.242424242424242,
+          "average_win": 8.02125,
+          "average_loss": -3.1795,
+          "net": 0.58,
+          "expectancy": 0.017575757575757574,
+          "profit_factor": 1.0091209309639881
+        },
+        "stress": {
+          "trades": 33,
+          "wins": 8,
+          "losses": 25,
+          "flats": 0,
+          "win_rate_pct": 24.242424242424242,
+          "average_win": 7.785,
+          "average_loss": -2.8124,
+          "net": -8.03,
+          "expectancy": -0.24333333333333335,
+          "profit_factor": 0.8857914948087043
+        },
+        "round_trip_lots": 1.23
+      },
+      "10:00-10:59": {
+        "native": {
+          "trades": 7,
+          "wins": 0,
+          "losses": 5,
+          "flats": 2,
+          "win_rate_pct": 0.0,
+          "average_win": null,
+          "average_loss": -3.526,
+          "net": -17.63,
+          "expectancy": -2.5185714285714287,
+          "profit_factor": 0.0
+        },
+        "stress": {
+          "trades": 7,
+          "wins": 0,
+          "losses": 7,
+          "flats": 0,
+          "win_rate_pct": 0.0,
+          "average_win": null,
+          "average_loss": -2.7985714285714285,
+          "net": -19.59,
+          "expectancy": -2.7985714285714285,
+          "profit_factor": 0.0
+        },
+        "round_trip_lots": 0.28
+      },
+      "11:00-11:59": {
+        "native": {
+          "trades": 9,
+          "wins": 2,
+          "losses": 6,
+          "flats": 1,
+          "win_rate_pct": 22.22222222222222,
+          "average_win": 5.345,
+          "average_loss": -3.325,
+          "net": -9.26,
+          "expectancy": -1.028888888888889,
+          "profit_factor": 0.5358395989974938
+        },
+        "stress": {
+          "trades": 9,
+          "wins": 2,
+          "losses": 7,
+          "flats": 0,
+          "win_rate_pct": 22.22222222222222,
+          "average_win": 5.03,
+          "average_loss": -3.15,
+          "net": -11.99,
+          "expectancy": -1.3322222222222222,
+          "profit_factor": 0.4562358276643991
+        },
+        "round_trip_lots": 0.39
+      }
+    },
+    "range_width_median_pips": 12.5,
+    "range_absolute_width_split": {
+      "at_or_below_median": {
+        "native": {
+          "trades": 46,
+          "wins": 9,
+          "losses": 31,
+          "flats": 6,
+          "win_rate_pct": 19.565217391304348,
+          "average_win": 8.253333333333334,
+          "average_loss": -3.621290322580645,
+          "net": -37.98,
+          "expectancy": -0.8256521739130435,
+          "profit_factor": 0.6616782469267771
+        },
+        "stress": {
+          "trades": 46,
+          "wins": 9,
+          "losses": 37,
+          "flats": 0,
+          "win_rate_pct": 19.565217391304348,
+          "average_win": 7.872222222222222,
+          "average_loss": -3.38027027027027,
+          "net": -54.22,
+          "expectancy": -1.1786956521739131,
+          "profit_factor": 0.5664827696489966
+        },
+        "round_trip_lots": 2.32
+      },
+      "above_median": {
+        "native": {
+          "trades": 44,
+          "wins": 13,
+          "losses": 26,
+          "flats": 5,
+          "win_rate_pct": 29.545454545454547,
+          "average_win": 6.216153846153846,
+          "average_loss": -2.703076923076923,
+          "net": 10.53,
+          "expectancy": 0.23931818181818182,
+          "profit_factor": 1.1498292544109276
+        },
+        "stress": {
+          "trades": 44,
+          "wins": 13,
+          "losses": 31,
+          "flats": 0,
+          "win_rate_pct": 29.545454545454547,
+          "average_win": 6.006153846153846,
+          "average_loss": -2.4996774193548386,
+          "net": 0.59,
+          "expectancy": 0.013409090909090909,
+          "profit_factor": 1.0076138856626662
+        },
+        "round_trip_lots": 1.42
+      }
+    },
+    "spread_ratio_exact_timestamp_matched": 83,
+    "spread_ratio_at_or_below_15pct": {
+      "native": {
+        "trades": 82,
+        "wins": 21,
+        "losses": 50,
+        "flats": 11,
+        "win_rate_pct": 25.609756097560975,
+        "average_win": 6.973809523809524,
+        "average_loss": -3.6038,
+        "net": -33.74,
+        "expectancy": -0.4114634146341463,
+        "profit_factor": 0.8127532049503302
+      },
+      "stress": {
+        "trades": 82,
+        "wins": 21,
+        "losses": 61,
+        "flats": 0,
+        "win_rate_pct": 25.609756097560975,
+        "average_win": 6.6971428571428575,
+        "average_loss": -3.2442622950819673,
+        "net": -57.26,
+        "expectancy": -0.6982926829268292,
+        "profit_factor": 0.7106619504800404
+      },
+      "round_trip_lots": 3.36
+    },
+    "spread_ratio_above_15pct": {
+      "native": {
+        "trades": 1,
+        "wins": 1,
+        "losses": 0,
+        "flats": 0,
+        "win_rate_pct": 100.0,
+        "average_win": 8.64,
+        "average_loss": null,
+        "net": 8.64,
+        "expectancy": 8.64,
+        "profit_factor": null
+      },
+      "stress": {
+        "trades": 1,
+        "wins": 1,
+        "losses": 0,
+        "flats": 0,
+        "win_rate_pct": 100.0,
+        "average_win": 8.29,
+        "average_loss": null,
+        "net": 8.29,
+        "expectancy": 8.29,
+        "profit_factor": null
+      },
+      "round_trip_lots": 0.05
+    },
+    "skip_counts": {
+      "ema": 173,
+      "spread": 0,
+      "minimum_lot": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+QQ	0	21:06:42.192	Tester	Local network farm switched off
+QJ	0	21:06:42.192	Tester	Cloud servers switched off
+LQ	0	21:06:51.442	Tester	"ORB_EA.ex5" X64
+MF	0	21:06:51.697	Tester	EURUSD: history check started
+CO	0	21:06:59.078	Tester	EURUSD: preliminary downloading of M1 history started
+FD	0	21:07:21.459	Tester	EURUSD: 80% history downloaded
+PM	0	21:07:58.971	Tester	EURUSD: 90% history downloaded
+ID	0	21:09:21.266	Tester	EURUSD: history check timeout
+HM	0	21:09:21.266	Tester	EURUSD: preliminary downloading of M1 history stopped due to timeout
+JI	3	21:09:21.266	Tester	EURUSD: no history data from 2025.01.06 00:00 to 2025.07.01 00:00
+NH	3	21:09:21.266	Tester	no history data, stop testing
+EE	0	21:09:21.404	Tester	automatic testing finished

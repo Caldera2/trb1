@@ -1,0 +1,263 @@
+
+0	2026.11.30 22:01:15.943	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Advisors\ExpertMACD.mq5 - 0 errors, 0 warnings, 1767 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:15.948	Compiler	compiled ExpertMACD.mq5
+0	2026.11.30 22:01:16.895	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Advisors\ExpertMAMA.mq5 - 0 errors, 0 warnings, 942 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:16.902	Compiler	compiled ExpertMAMA.mq5
+0	2026.11.30 22:01:17.805	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Advisors\ExpertMAPSAR.mq5 - 0 errors, 0 warnings, 901 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:17.810	Compiler	compiled ExpertMAPSAR.mq5
+0	2026.11.30 22:01:18.659	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Advisors\ExpertMAPSARSizeOptimized.mq5 - 0 errors, 0 warnings, 845 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:18.664	Compiler	compiled ExpertMAPSARSizeOptimized.mq5
+0	2026.11.30 22:01:19.010	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Examples\ChartInChart\ChartInChart.mq5 - 0 errors, 0 warnings, 344 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:19.012	Compiler	compiled ChartInChart.mq5
+0	2026.11.30 22:01:20.013	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Examples\Controls\Controls.mq5 - 0 errors, 0 warnings, 997 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:20.018	Compiler	compiled Controls.mq5
+0	2026.11.30 22:01:21.342	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Examples\Correlation Matrix 3D\Correlation Matrix 3D.mqproj - 0 errors, 0 warnings, 1321 ms elapsed, cpu='X64 Regular'
+0	2026.11.30 22:01:21.346	Compiler	compiled Correlation Matrix 3D.mqproj
+0	2026.11.30 22:01:21.788	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Examples\MACD\MACD Sample.mq5 - 0 errors, 0 warnings, 438 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:21.790	Compiler	compiled MACD Sample.mq5
+0	2026.11.30 22:01:22.237	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Examples\Math 3D\Math 3D.mqproj - 0 errors, 0 warnings, 444 ms elapsed, cpu='X64 Regular'
+0	2026.11.30 22:01:22.239	Compiler	compiled Math 3D.mqproj
+0	2026.11.30 22:01:23.374	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Examples\Math 3D Morpher\Math 3D Morpher.mqproj - 0 errors, 0 warnings, 1131 ms elapsed, cpu='X64 Regular'
+0	2026.11.30 22:01:23.378	Compiler	compiled Math 3D Morpher.mqproj
+0	2026.11.30 22:01:23.770	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Examples\Moving Average\Moving Average.mq5 - 0 errors, 0 warnings, 389 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:23.772	Compiler	compiled Moving Average.mq5
+0	2026.11.30 22:01:24.188	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BlackCrows WhiteSoldiers CCI.mq5 - 0 errors, 0 warnings, 411 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:24.190	Compiler	compiled BlackCrows WhiteSoldiers CCI.mq5
+0	2026.11.30 22:01:24.654	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BlackCrows WhiteSoldiers MFI.mq5 - 0 errors, 0 warnings, 462 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:24.658	Compiler	compiled BlackCrows WhiteSoldiers MFI.mq5
+0	2026.11.30 22:01:25.127	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BlackCrows WhiteSoldiers RSI.mq5 - 0 errors, 0 warnings, 467 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:25.131	Compiler	compiled BlackCrows WhiteSoldiers RSI.mq5
+0	2026.11.30 22:01:25.562	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BlackCrows WhiteSoldiers Stoch.mq5 - 0 errors, 0 warnings, 426 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:25.567	Compiler	compiled BlackCrows WhiteSoldiers Stoch.mq5
+0	2026.11.30 22:01:26.023	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish Engulfing CCI.mq5 - 0 errors, 0 warnings, 452 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:26.026	Compiler	compiled BullishBearish Engulfing CCI.mq5
+0	2026.11.30 22:01:26.442	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish Engulfing MFI.mq5 - 0 errors, 0 warnings, 413 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:26.444	Compiler	compiled BullishBearish Engulfing MFI.mq5
+0	2026.11.30 22:01:26.888	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish Engulfing RSI.mq5 - 0 errors, 0 warnings, 442 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:26.891	Compiler	compiled BullishBearish Engulfing RSI.mq5
+0	2026.11.30 22:01:27.325	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish Engulfing Stoch.mq5 - 0 errors, 0 warnings, 431 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:27.328	Compiler	compiled BullishBearish Engulfing Stoch.mq5
+0	2026.11.30 22:01:27.744	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish Harami CCI.mq5 - 0 errors, 0 warnings, 413 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:27.746	Compiler	compiled BullishBearish Harami CCI.mq5
+0	2026.11.30 22:01:28.198	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish Harami MFI.mq5 - 0 errors, 0 warnings, 448 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:28.200	Compiler	compiled BullishBearish Harami MFI.mq5
+0	2026.11.30 22:01:28.610	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish Harami RSI.mq5 - 0 errors, 0 warnings, 408 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:28.612	Compiler	compiled BullishBearish Harami RSI.mq5
+0	2026.11.30 22:01:29.023	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish Harami Stoch.mq5 - 0 errors, 0 warnings, 406 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:29.026	Compiler	compiled BullishBearish Harami Stoch.mq5
+0	2026.11.30 22:01:29.525	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish MeetingLines CCI.mq5 - 0 errors, 0 warnings, 495 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:29.527	Compiler	compiled BullishBearish MeetingLines CCI.mq5
+0	2026.11.30 22:01:30.232	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish MeetingLines MFI.mq5 - 0 errors, 0 warnings, 698 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:30.239	Compiler	compiled BullishBearish MeetingLines MFI.mq5
+0	2026.11.30 22:01:30.804	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish MeetingLines RSI.mq5 - 0 errors, 0 warnings, 560 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:30.807	Compiler	compiled BullishBearish MeetingLines RSI.mq5
+0	2026.11.30 22:01:31.235	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\BullishBearish MeetingLines Stoch.mq5 - 0 errors, 0 warnings, 425 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:31.238	Compiler	compiled BullishBearish MeetingLines Stoch.mq5
+0	2026.11.30 22:01:31.709	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\DarkCloud PiercingLine CCI.mq5 - 0 errors, 0 warnings, 469 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:31.711	Compiler	compiled DarkCloud PiercingLine CCI.mq5
+0	2026.11.30 22:01:32.186	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\DarkCloud PiercingLine MFI.mq5 - 0 errors, 0 warnings, 472 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:32.188	Compiler	compiled DarkCloud PiercingLine MFI.mq5
+0	2026.11.30 22:01:32.650	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\DarkCloud PiercingLine RSI.mq5 - 0 errors, 0 warnings, 459 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:32.652	Compiler	compiled DarkCloud PiercingLine RSI.mq5
+0	2026.11.30 22:01:33.117	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\DarkCloud PiercingLine Stoch.mq5 - 0 errors, 0 warnings, 462 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:33.119	Compiler	compiled DarkCloud PiercingLine Stoch.mq5
+0	2026.11.30 22:01:33.593	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\HangingMan Hammer CCI.mq5 - 0 errors, 0 warnings, 471 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:33.598	Compiler	compiled HangingMan Hammer CCI.mq5
+0	2026.11.30 22:01:34.487	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\HangingMan Hammer MFI.mq5 - 0 errors, 0 warnings, 880 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:34.493	Compiler	compiled HangingMan Hammer MFI.mq5
+0	2026.11.30 22:01:35.456	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\HangingMan Hammer RSI.mq5 - 0 errors, 0 warnings, 955 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:35.458	Compiler	compiled HangingMan Hammer RSI.mq5
+0	2026.11.30 22:01:36.325	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\HangingMan Hammer Stoch.mq5 - 0 errors, 0 warnings, 862 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:36.332	Compiler	compiled HangingMan Hammer Stoch.mq5
+0	2026.11.30 22:01:37.295	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\MorningEvening StarDoji CCI.mq5 - 0 errors, 0 warnings, 956 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:37.300	Compiler	compiled MorningEvening StarDoji CCI.mq5
+0	2026.11.30 22:01:38.174	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\MorningEvening StarDoji MFI.mq5 - 0 errors, 0 warnings, 866 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:38.178	Compiler	compiled MorningEvening StarDoji MFI.mq5
+0	2026.11.30 22:01:39.095	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\MorningEvening StarDoji RSI.mq5 - 0 errors, 0 warnings, 913 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:39.100	Compiler	compiled MorningEvening StarDoji RSI.mq5
+0	2026.11.30 22:01:39.854	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Experts\Free Robots\MorningEvening StarDoji Stoch.mq5 - 0 errors, 0 warnings, 751 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:39.857	Compiler	compiled MorningEvening StarDoji Stoch.mq5
+0	2026.11.30 22:01:40.365	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Accelerator.mq5 - 0 errors, 0 warnings, 494 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:40.369	Compiler	compiled Accelerator.mq5
+0	2026.11.30 22:01:40.960	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\AD.mq5 - 0 errors, 0 warnings, 583 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:40.962	Compiler	compiled AD.mq5
+0	2026.11.30 22:01:41.485	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ADX.mq5 - 0 errors, 0 warnings, 518 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:41.487	Compiler	compiled ADX.mq5
+0	2026.11.30 22:01:42.035	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ADXW.mq5 - 0 errors, 0 warnings, 545 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:42.037	Compiler	compiled ADXW.mq5
+0	2026.11.30 22:01:42.762	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Alligator.mq5 - 0 errors, 0 warnings, 721 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:42.765	Compiler	compiled Alligator.mq5
+0	2026.11.30 22:01:43.458	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\AMA.mq5 - 0 errors, 0 warnings, 685 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:43.462	Compiler	compiled AMA.mq5
+0	2026.11.30 22:01:44.137	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ASI.mq5 - 0 errors, 0 warnings, 666 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:44.143	Compiler	compiled ASI.mq5
+0	2026.11.30 22:01:44.752	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ATR.mq5 - 0 errors, 0 warnings, 598 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:44.755	Compiler	compiled ATR.mq5
+0	2026.11.30 22:01:45.383	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Awesome_Oscillator.mq5 - 0 errors, 0 warnings, 624 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:45.388	Compiler	compiled Awesome_Oscillator.mq5
+0	2026.11.30 22:01:45.955	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\BB.mq5 - 0 errors, 0 warnings, 557 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:45.958	Compiler	compiled BB.mq5
+0	2026.11.30 22:01:46.691	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Bears.mq5 - 0 errors, 0 warnings, 724 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:46.694	Compiler	compiled Bears.mq5
+0	2026.11.30 22:01:47.257	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Bulls.mq5 - 0 errors, 0 warnings, 555 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:47.262	Compiler	compiled Bulls.mq5
+0	2026.11.30 22:01:47.978	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\BW-ZoneTrade.mq5 - 0 errors, 0 warnings, 713 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:47.982	Compiler	compiled BW-ZoneTrade.mq5
+0	2026.11.30 22:01:48.742	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Canvas\FlameChart.mq5 - 0 errors, 0 warnings, 751 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:48.749	Compiler	compiled FlameChart.mq5
+0	2026.11.30 22:01:49.287	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\CCI.mq5 - 0 errors, 0 warnings, 530 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:49.291	Compiler	compiled CCI.mq5
+0	2026.11.30 22:01:49.902	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\CHO.mq5 - 0 errors, 0 warnings, 603 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:49.906	Compiler	compiled CHO.mq5
+0	2026.11.30 22:01:50.576	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\CHV.mq5 - 0 errors, 0 warnings, 662 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:50.581	Compiler	compiled CHV.mq5
+0	2026.11.30 22:01:51.180	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ColorBars.mq5 - 0 errors, 0 warnings, 590 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:51.182	Compiler	compiled ColorBars.mq5
+0	2026.11.30 22:01:51.835	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ColorCandlesDaily.mq5 - 0 errors, 0 warnings, 648 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:51.839	Compiler	compiled ColorCandlesDaily.mq5
+0	2026.11.30 22:01:52.443	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ColorLine.mq5 - 0 errors, 0 warnings, 595 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:52.446	Compiler	compiled ColorLine.mq5
+0	2026.11.30 22:01:53.074	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Custom Moving Average.mq5 - 0 errors, 0 warnings, 618 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:53.075	Compiler	compiled Custom Moving Average.mq5
+0	2026.11.30 22:01:53.643	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\DEMA.mq5 - 0 errors, 0 warnings, 564 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:53.645	Compiler	compiled DEMA.mq5
+0	2026.11.30 22:01:54.225	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\DeMarker.mq5 - 0 errors, 0 warnings, 575 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:54.229	Compiler	compiled DeMarker.mq5
+0	2026.11.30 22:01:54.696	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\DPO.mq5 - 0 errors, 0 warnings, 464 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:54.699	Compiler	compiled DPO.mq5
+0	2026.11.30 22:01:55.255	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Envelopes.mq5 - 0 errors, 0 warnings, 553 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:55.259	Compiler	compiled Envelopes.mq5
+0	2026.11.30 22:01:55.891	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Force_Index.mq5 - 0 errors, 0 warnings, 625 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:55.893	Compiler	compiled Force_Index.mq5
+0	2026.11.30 22:01:56.415	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Fractals.mq5 - 0 errors, 0 warnings, 518 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:56.420	Compiler	compiled Fractals.mq5
+0	2026.11.30 22:01:57.042	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\FrAMA.mq5 - 0 errors, 0 warnings, 616 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:57.044	Compiler	compiled FrAMA.mq5
+0	2026.11.30 22:01:57.632	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Gator.mq5 - 0 errors, 0 warnings, 584 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:57.634	Compiler	compiled Gator.mq5
+0	2026.11.30 22:01:58.230	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Gator_2.mq5 - 0 errors, 0 warnings, 586 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:58.232	Compiler	compiled Gator_2.mq5
+0	2026.11.30 22:01:58.782	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Heiken_Ashi.mq5 - 0 errors, 0 warnings, 545 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:58.786	Compiler	compiled Heiken_Ashi.mq5
+0	2026.11.30 22:01:59.461	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Ichimoku.mq5 - 0 errors, 0 warnings, 667 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:01:59.463	Compiler	compiled Ichimoku.mq5
+0	2026.11.30 22:02:00.026	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\MACD.mq5 - 0 errors, 0 warnings, 559 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:00.029	Compiler	compiled MACD.mq5
+0	2026.11.30 22:02:00.640	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\MarketFacilitationIndex.mq5 - 0 errors, 0 warnings, 608 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:00.643	Compiler	compiled MarketFacilitationIndex.mq5
+0	2026.11.30 22:02:01.336	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\MFI.mq5 - 0 errors, 0 warnings, 690 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:01.340	Compiler	compiled MFI.mq5
+0	2026.11.30 22:02:02.068	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\MI.mq5 - 0 errors, 0 warnings, 720 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:02.073	Compiler	compiled MI.mq5
+0	2026.11.30 22:02:02.631	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Momentum.mq5 - 0 errors, 0 warnings, 551 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:02.636	Compiler	compiled Momentum.mq5
+0	2026.11.30 22:02:03.206	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\OBV.mq5 - 0 errors, 0 warnings, 565 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:03.209	Compiler	compiled OBV.mq5
+0	2026.11.30 22:02:03.689	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\OsMA.mq5 - 0 errors, 0 warnings, 476 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:03.691	Compiler	compiled OsMA.mq5
+0	2026.11.30 22:02:04.869	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Panels\ChartPanel\ChartPanel.mq5 - 0 errors, 0 warnings, 1173 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:04.874	Compiler	compiled ChartPanel.mq5
+0	2026.11.30 22:02:05.998	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Panels\SimplePanel\SimplePanel.mq5 - 0 errors, 0 warnings, 1118 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:06.002	Compiler	compiled SimplePanel.mq5
+0	2026.11.30 22:02:06.438	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ParabolicSAR.mq5 - 0 errors, 0 warnings, 431 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:06.440	Compiler	compiled ParabolicSAR.mq5
+0	2026.11.30 22:02:06.850	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Price_Channel.mq5 - 0 errors, 0 warnings, 406 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:06.853	Compiler	compiled Price_Channel.mq5
+0	2026.11.30 22:02:07.242	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\PVT.mq5 - 0 errors, 0 warnings, 385 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:07.244	Compiler	compiled PVT.mq5
+0	2026.11.30 22:02:07.672	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ROC.mq5 - 0 errors, 0 warnings, 425 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:07.675	Compiler	compiled ROC.mq5
+0	2026.11.30 22:02:08.055	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\RSI.mq5 - 0 errors, 0 warnings, 376 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:08.057	Compiler	compiled RSI.mq5
+0	2026.11.30 22:02:08.467	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\RVI.mq5 - 0 errors, 0 warnings, 407 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:08.470	Compiler	compiled RVI.mq5
+0	2026.11.30 22:02:08.908	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\StdDev.mq5 - 0 errors, 0 warnings, 435 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:08.911	Compiler	compiled StdDev.mq5
+0	2026.11.30 22:02:09.308	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Stochastic.mq5 - 0 errors, 0 warnings, 392 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:09.311	Compiler	compiled Stochastic.mq5
+0	2026.11.30 22:02:09.767	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\TEMA.mq5 - 0 errors, 0 warnings, 452 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:09.769	Compiler	compiled TEMA.mq5
+0	2026.11.30 22:02:10.201	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\TRIX.mq5 - 0 errors, 0 warnings, 427 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:10.203	Compiler	compiled TRIX.mq5
+0	2026.11.30 22:02:10.640	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Ultimate_Oscillator.mq5 - 0 errors, 0 warnings, 428 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:10.643	Compiler	compiled Ultimate_Oscillator.mq5
+0	2026.11.30 22:02:11.065	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\VIDYA.mq5 - 0 errors, 0 warnings, 419 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:11.067	Compiler	compiled VIDYA.mq5
+0	2026.11.30 22:02:11.470	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\Volumes.mq5 - 0 errors, 0 warnings, 396 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:11.472	Compiler	compiled Volumes.mq5
+0	2026.11.30 22:02:11.875	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\VROC.mq5 - 0 errors, 0 warnings, 397 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:11.877	Compiler	compiled VROC.mq5
+0	2026.11.30 22:02:12.297	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\WPR.mq5 - 0 errors, 0 warnings, 418 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:12.300	Compiler	compiled WPR.mq5
+0	2026.11.30 22:02:12.695	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\W_AD.mq5 - 0 errors, 0 warnings, 386 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:12.696	Compiler	compiled W_AD.mq5
+0	2026.11.30 22:02:13.121	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ZigZag.mq5 - 0 errors, 0 warnings, 421 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:13.123	Compiler	compiled ZigZag.mq5
+0	2026.11.30 22:02:13.581	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Examples\ZigzagColor.mq5 - 0 errors, 0 warnings, 454 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:13.584	Compiler	compiled ZigzagColor.mq5
+0	2026.11.30 22:02:14.000	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\Camarilla Channel.mq5 - 0 errors, 0 warnings, 411 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:14.003	Compiler	compiled Camarilla Channel.mq5
+0	2026.11.30 22:02:14.485	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\DeMark Channel.mq5 - 0 errors, 0 warnings, 477 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:14.487	Compiler	compiled DeMark Channel.mq5
+0	2026.11.30 22:02:14.865	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\Donchian Channel.mq5 - 0 errors, 0 warnings, 374 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:14.867	Compiler	compiled Donchian Channel.mq5
+0	2026.11.30 22:02:15.351	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\Fibonacci Channel.mq5 - 0 errors, 0 warnings, 481 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:15.353	Compiler	compiled Fibonacci Channel.mq5
+0	2026.11.30 22:02:15.855	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\Keltner Channel.mq5 - 0 errors, 0 warnings, 498 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:15.857	Compiler	compiled Keltner Channel.mq5
+0	2026.11.30 22:02:16.390	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\MarketProfile Canvas.mq5 - 0 errors, 0 warnings, 529 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:16.393	Compiler	compiled MarketProfile Canvas.mq5
+0	2026.11.30 22:02:16.822	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\MarketProfile.mq5 - 0 errors, 0 warnings, 418 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:16.824	Compiler	compiled MarketProfile.mq5
+0	2026.11.30 22:02:17.294	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\MurreyMath Channel.mq5 - 0 errors, 0 warnings, 467 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:17.296	Compiler	compiled MurreyMath Channel.mq5
+0	2026.11.30 22:02:17.708	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\NRTR Channel.mq5 - 0 errors, 0 warnings, 408 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:17.710	Compiler	compiled NRTR Channel.mq5
+0	2026.11.30 22:02:18.153	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\Parabolic Channel.mq5 - 0 errors, 0 warnings, 440 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:18.155	Compiler	compiled Parabolic Channel.mq5
+0	2026.11.30 22:02:18.731	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\Pivot Channel.mq5 - 0 errors, 0 warnings, 572 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:18.733	Compiler	compiled Pivot Channel.mq5
+0	2026.11.30 22:02:19.242	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Indicators\Free Indicators\Woodie Channel.mq5 - 0 errors, 0 warnings, 504 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:19.244	Compiler	compiled Woodie Channel.mq5
+0	2026.11.30 22:02:19.772	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\AccountInfo\AccountInfoSample.mq5 - 0 errors, 0 warnings, 524 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:19.775	Compiler	compiled AccountInfoSample.mq5
+0	2026.11.30 22:02:20.599	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\ArrayDouble\ArrayDoubleSample.mq5 - 0 errors, 0 warnings, 820 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:20.601	Compiler	compiled ArrayDoubleSample.mq5
+0	2026.11.30 22:02:21.676	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\Canvas\CanvasSample.mq5 - 0 errors, 0 warnings, 1060 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:21.680	Compiler	compiled CanvasSample.mq5
+0	2026.11.30 22:02:22.758	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\Canvas\Charts\HistogramChartSample.mq5 - 0 errors, 0 warnings, 1073 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:22.763	Compiler	compiled HistogramChartSample.mq5
+0	2026.11.30 22:02:23.456	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\Canvas\Charts\LineChartSample.mq5 - 0 errors, 0 warnings, 690 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:23.460	Compiler	compiled LineChartSample.mq5
+0	2026.11.30 22:02:24.248	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\Canvas\Charts\PieChartSample.mq5 - 0 errors, 0 warnings, 784 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:24.254	Compiler	compiled PieChartSample.mq5
+0	2026.11.30 22:02:24.983	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\ObjectChart\ObjChartSample.mq5 - 0 errors, 0 warnings, 726 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:24.986	Compiler	compiled ObjChartSample.mq5
+0	2026.11.30 22:02:25.594	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\ObjectSphere\SphereSample.mq5 - 0 errors, 0 warnings, 604 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:25.596	Compiler	compiled SphereSample.mq5
+0	2026.11.30 22:02:26.140	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OpenCL\Double\BitonicSort.mq5 - 0 errors, 0 warnings, 538 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:26.145	Compiler	compiled BitonicSort.mq5
+0	2026.11.30 22:02:26.612	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OpenCL\Double\FFT.mq5 - 0 errors, 0 warnings, 462 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:26.615	Compiler	compiled FFT.mq5
+0	2026.11.30 22:02:27.084	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OpenCL\Double\MatrixMult.mq5 - 0 errors, 0 warnings, 465 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:27.089	Compiler	compiled MatrixMult.mq5
+0	2026.11.30 22:02:28.048	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OpenCL\Double\Wavelet.mq5 - 0 errors, 0 warnings, 954 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:28.053	Compiler	compiled Wavelet.mq5
+0	2026.11.30 22:02:28.604	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OpenCL\Float\BitonicSort.mq5 - 0 errors, 0 warnings, 547 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:28.608	Compiler	compiled BitonicSort.mq5
+0	2026.11.30 22:02:29.553	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OpenCL\Float\FFT.mq5 - 0 errors, 0 warnings, 940 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:29.564	Compiler	compiled FFT.mq5
+0	2026.11.30 22:02:30.371	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OpenCL\Float\MatrixMult.mq5 - 0 errors, 0 warnings, 801 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:30.373	Compiler	compiled MatrixMult.mq5
+0	2026.11.30 22:02:31.705	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OpenCL\Float\Wavelet.mq5 - 0 errors, 0 warnings, 1325 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:31.710	Compiler	compiled Wavelet.mq5
+0	2026.11.30 22:02:32.835	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OpenCL\Seascape\Seascape.mqproj - 0 errors, 0 warnings, 1120 ms elapsed, cpu='X64 Regular'
+0	2026.11.30 22:02:32.838	Compiler	compiled Seascape.mqproj
+0	2026.11.30 22:02:33.596	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\OrderInfo\OrderInfoSample.mq5 - 0 errors, 0 warnings, 753 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:33.600	Compiler	compiled OrderInfoSample.mq5
+0	2026.11.30 22:02:34.180	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\PositionInfo\PositionInfoSample.mq5 - 0 errors, 0 warnings, 571 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:34.183	Compiler	compiled PositionInfoSample.mq5
+0	2026.11.30 22:02:35.075	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\Remnant 3D\Remnant 3D.mqproj - 0 errors, 0 warnings, 887 ms elapsed, cpu='X64 Regular'
+0	2026.11.30 22:02:35.078	Compiler	compiled Remnant 3D.mqproj
+0	2026.11.30 22:02:35.878	Compile	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5\Scripts\Examples\SymbolInfo\SymbolInfoSample.mq5 - 0 errors, 0 warnings, 796 ms elapsed without optimizations, cpu='X64 Regular'
+0	2026.11.30 22:02:35.882	Compiler	compiled SymbolInfoSample.mq5

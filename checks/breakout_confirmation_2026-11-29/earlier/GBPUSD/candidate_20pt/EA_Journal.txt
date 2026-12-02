@@ -1,0 +1,4 @@
+KN	0	15:51:30.812	Tester	"ORB_EA.ex5" X64
+FN	0	15:51:31.761	Tester	GBPUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00
+QG	0	15:51:38.901	Core 1	expert file added: Experts\ORB_EA.ex5. 140824 bytes loaded
+LN	0	15:51:38.901	Core 1	GBPUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00 started with inputs:

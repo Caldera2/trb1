@@ -1,0 +1,5 @@
+IK	0	07:25:45.405	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\july_regression\GBPUSD_candidate\tester.ini"
+JG	0	07:25:45.511	LiveUpdate	start "C:\Users\HP\AppData\Roaming\MetaQuotes\Terminal\F08ADFFF6FD4F96B994F8BEAE36851FF\liveupdate\terminal64.exe" /update /path:"C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\detail_terminal" /portable /config:"C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\july_regression\GBPUSD_candidate\tester.ini"
+EH	0	07:25:46.543	Terminal	exit with code 0
+HN	0	07:25:46.546	Terminal	stopped with 0
+IM	0	07:25:46.650	Terminal	shutdown with 0

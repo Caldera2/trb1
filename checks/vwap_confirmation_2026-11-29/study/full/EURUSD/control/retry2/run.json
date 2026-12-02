@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-11-29T20:17:35.112051+00:00",
+  "period_end_exclusive": [
+    "2025.01.06",
+    "2025.07.01"
+  ],
+  "plan_sha256": "e54725442da780592fdebeb20328b9aee0512d050bffd6b3890adfb6d7d7666f",
+  "build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "live_terminal_pids_before": [
+    17292
+  ],
+  "execution_delay_ms": 250,
+  "variant": "control"
+}

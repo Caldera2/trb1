@@ -1,0 +1,66 @@
+CS	2	Logger	00:51:07	log was cleaned
+CS	0	00:51:07.392	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	00:51:07.393	Startup	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 2 / 237 Gb disk, UAC, GMT+1
+CS	0	00:51:07.393	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	00:51:07.396	Startup	cloud network mode is off
+CS	0	00:51:07.396	Startup	initialization finished
+CS	0	00:51:07.664	127.0.0.1	login (build 6230)
+CS	0	00:51:07.674	Network	22188 bytes of account info loaded
+CS	0	00:51:07.674	Network	1478 bytes of tester parameters loaded
+CS	0	00:51:07.674	Network	196 bytes of input parameters loaded
+CS	0	00:51:07.675	Network	1593 bytes of symbols list loaded (302 symbols)
+CS	0	00:51:07.675	Tester	expert file added: Experts\Logger_Test_Dedicated.ex5. 16953 bytes loaded
+CS	0	00:51:07.681	Tester	7602 Mb available, 94 blocks set for ticks generating
+CS	0	00:51:07.681	Tester	initial deposit 993.00 USD, leverage 1:1000
+CS	0	00:51:07.681	Tester	successfully initialized
+CS	0	00:51:07.681	Network	20 Kb of total initialization data received
+CS	0	00:51:07.681	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	00:51:07.685	Symbols	EURUSD: symbol to be synchronized
+CS	0	00:51:07.686	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	00:51:07.688	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+CS	0	00:51:07.688	History	EURUSD: history synchronized from 2024.01.02 to 2025.12.31
+CS	0	00:51:07.688	Ticks	EURUSD: ticks synchronization started
+CS	0	00:51:09.702	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:02.015
+CS	0	00:51:09.702	Ticks	EURUSD: history ticks synchronized from 2025.07.01 to 2025.07.31
+CS	0	00:51:09.743	History	EURUSD,M5: history cache allocated for 111775 bars and contains 111569 bars from 2024.01.02 00:05 to 2025.06.30 23:55
+CS	0	00:51:09.743	History	EURUSD,M5: history begins from 2024.01.02 00:05
+CS	0	00:51:09.753	Tester	EURUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	00:51:09.753	Tester	testing with execution delay 250 milliseconds
+CS	0	00:51:09.753	Tester	EURUSD,M5: testing of Experts\Logger_Test_Dedicated.ex5 from 2025.07.01 00:00 to 2025.07.02 00:00 started
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER waiting for account identity; will retry on timer
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS wait on missing startup currency
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS continue waiting without sampling
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER init account=123 server=Demo currency=USD UTC=mock broker=mock interval_seconds=60
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER ready path=isolated\MQL5\Files\fake.csv peak=0.00000000 monitoring_only=true
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS recover after identity available
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS subsequent sample runs
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER init account=123 server=Demo currency=USD UTC=mock broker=mock interval_seconds=60
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER ready path=isolated\MQL5\Files\fake.csv peak=0.00000000 monitoring_only=true
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS ready identity starts immediately
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS invalid identity fails closed
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER waiting for account identity; will retry on timer
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER startup stopped after error; investigate and reload
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS invalid later identity stops logger
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER init account=123 server=Demo currency=USD UTC=mock broker=mock interval_seconds=60
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS initial sample failure stops logger
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER init account=123 server=Demo currency=USD UTC=mock broker=mock interval_seconds=60
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER ready path=isolated\MQL5\Files\fake.csv peak=0.00000000 monitoring_only=true
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER sampling stopped after error; account/other programs unchanged; investigate and reload
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS sample failure stops logger
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS queued timer cannot restart stopped logger
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS timer setup failure fails closed
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS live logger rejects actual tester mode
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER init account=123 server=Demo currency=USD UTC=mock broker=mock interval_seconds=60
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER ready path=isolated\MQL5\Files\fake.csv peak=0.00000000 monitoring_only=true
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   EQUITY_LOGGER sampling stopped after error; account/other programs unchanged; investigate and reload
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_PASS identity change stops sampling
+CS	0	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   LOGGER_RESULT 13 checks; failures=0
+CS	3	00:51:09.758	Logger_Test_Dedicated (EURUSD,M5)	2025.07.01 00:00:00   ExpertRemove() function called
+CS	2	00:51:09.758	Tester	removed itself within OnInit
+CS	2	00:51:09.758	Tester	tester stopped because OnInit failed
+CS	0	00:51:09.758	Tester	test Experts\Logger_Test_Dedicated.ex5 on EURUSD,M5 thread finished
+CS	0	00:51:09.776	127.0.0.1	tester forced to close
+CS	0	00:51:09.776	127.0.0.1	prepare for shutdown
+CS	0	00:51:09.776	127.0.0.1	stop immediately
+CS	0	00:51:09.776	127.0.0.1	shutdown finished
+CS	0	00:51:10.008	Server	MetaTester 5 stopped

@@ -1,0 +1,20 @@
+{
+  "started_utc": "2026-11-30T15:49:20.649341+00:00",
+  "period_end_exclusive": [
+    "2025.07.01",
+    "2025.08.01"
+  ],
+  "symbol": "EURUSD",
+  "timeframe": "M5",
+  "tester_model": "Every tick based on real ticks",
+  "execution_delay_ms": 250,
+  "deposit_usd": 993,
+  "build_sha256": "cf9f786e316936d08f28fa2b9fec517f3136be5ba735b0daab7a7daab399c2e0",
+  "source_sha256": "7a24afb6c52d80717ac6db0886ddac3681ca1681edfc862ff6fa84f22f82f519",
+  "new_setting": {
+    "InpBreakEvenCostPoints": "10.0"
+  },
+  "live_pids_before": [
+    12924
+  ]
+}

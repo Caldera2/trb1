@@ -1,0 +1,4 @@
+NI	0	15:52:49.151	Tester	"ORB_EA.ex5" X64
+RJ	0	15:52:53.597	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.07.01 00:00 to 2026.07.21 00:00
+NL	0	15:53:11.769	Core 1	expert file added: Experts\ORB_EA.ex5. 140824 bytes loaded
+PD	0	15:53:13.399	Core 1	EURUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.07.01 00:00 to 2026.07.21 00:00 started with inputs:

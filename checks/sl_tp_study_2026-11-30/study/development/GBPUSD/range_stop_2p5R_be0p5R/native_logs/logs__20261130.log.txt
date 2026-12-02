@@ -1,0 +1,26 @@
+FK	0	21:19:56.639	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\sl_tp_study_2026-11-30\study\development\GBPUSD\range_stop_2p5R_be0p5R\tester.ini"
+MS	0	21:19:56.697	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+HG	0	21:19:56.697	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 8 / 19 Gb memory, 5 / 237 Gb disk, UAC, GMT+1
+RN	0	21:19:56.697	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+HI	0	21:19:56.697	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\sl_tp_study_2026-11-30\study\development\GBPUSD\range_stop_2p5R_be0p5R\tester.ini
+RL	0	21:20:09.818	Network	'5636781': authorized on Headway-Demo through NY-2102
+DJ	0	21:20:09.818	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 22:19:34
+HE	0	21:20:11.402	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+OJ	0	21:20:11.402	Network	'5636781': trading has been enabled, demo account - hedging mode
+IN	0	21:20:11.402	Network	'5636781': balance management has been disabled - demo account
+FO	0	21:20:11.532	Tester	automatic testing started
+KG	0	21:20:12.963	Network	'5636781': scanning network for access points
+CP	2	21:20:22.928	Virtual Hosting	failed to get list of virtual hosts [1009] (tls - handshake timeout)
+PG	1	21:22:01.203	Network	'5636781': connection to Headway-Demo lost
+EF	0	21:22:04.562	Network	'5636781': authorized on Headway-Demo through NY-2102
+FL	0	21:22:04.562	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 22:21:43
+LO	0	21:22:05.348	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+CP	0	21:22:05.348	Network	'5636781': trading has been enabled, demo account - hedging mode
+MD	0	21:22:05.348	Network	'5636781': balance management has been disabled - demo account
+KF	0	21:22:06.771	Network	'5636781': scanning network for access points
+KQ	0	21:22:16.232	Tester	last test passed with result "successfully finished" in 0:00:13.271
+EG	0	21:22:16.851	Terminal	exit with code 0
+MP	0	21:22:16.856	Network	'5636781': disconnected from Headway-Demo
+CD	2	21:22:17.028	MQL5.community	authorization failed
+CL	0	21:22:17.041	Terminal	stopped with 0
+QO	0	21:22:17.048	Terminal	shutdown with 0

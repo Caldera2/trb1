@@ -1,0 +1,28 @@
+EO	0	16:16:46.256	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\full\USDJPY\control\tester.ini"
+JJ	0	16:16:46.287	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+NN	0	16:16:46.288	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 6 / 237 Gb disk, UAC, GMT+1
+LE	0	16:16:46.288	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+NS	0	16:16:46.288	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\full\USDJPY\control\tester.ini
+DG	0	16:16:48.553	Network	'5636781': authorized on Headway-Demo through UK-2101
+RM	0	16:16:48.553	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:16:33
+NL	0	16:16:49.143	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+ES	0	16:16:49.143	Network	'5636781': trading has been enabled, demo account - hedging mode
+KG	0	16:16:49.143	Network	'5636781': balance management has been disabled - demo account
+FD	0	16:16:49.219	Tester	automatic testing started
+CP	1	16:16:49.403	Network	'5636781': connection to Headway-Demo lost
+CF	0	16:16:50.351	Network	'5636781': authorized on Headway-Demo through UK-2101
+EL	0	16:16:50.351	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:16:48
+CL	0	16:16:50.768	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+DS	0	16:16:50.768	Network	'5636781': trading has been enabled, demo account - hedging mode
+NG	0	16:16:50.768	Network	'5636781': balance management has been disabled - demo account
+KJ	0	16:16:51.058	AutoTesting	USDJPY: preliminary downloading of M1 history started
+FQ	0	16:16:52.029	AutoTesting	USDJPY: 71% history downloaded
+QI	0	16:16:57.108	AutoTesting	USDJPY: 80% history downloaded
+KQ	0	16:17:02.737	AutoTesting	USDJPY: 90% history downloaded
+OJ	0	16:17:09.463	AutoTesting	USDJPY: preliminary downloading of M1 history completed in 0:00:20.234
+PN	0	16:21:53.693	AutoTesting	history download 88 %
+KF	0	16:24:45.231	Tester	last test passed with result "successfully finished" in 0:00:31.463
+KH	0	16:24:45.374	Terminal	exit with code 0
+FD	0	16:24:45.383	Network	'5636781': disconnected from Headway-Demo
+NF	0	16:24:45.478	Terminal	stopped with 0
+ME	0	16:24:45.481	Terminal	shutdown with 0

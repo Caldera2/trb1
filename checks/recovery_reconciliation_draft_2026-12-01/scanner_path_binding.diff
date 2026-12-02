@@ -1,0 +1,11 @@
+--- C:\Users\HP\OneDrive\Desktop\trading bot\scripts\run_autonomous_demo_forward.py
++++ C:\Users\HP\OneDrive\Desktop\trading bot\scripts\run_autonomous_demo_forward.py
+@@ -307,7 +307,7 @@
+             report["adaptive_learning"] = {"status": "PARTIAL", "reason": f"REFRESH_FAILED:{type(exc).__name__}:{exc}"}
+         import MetaTrader5 as mt5
+ 
+-        if not mt5.initialize():
++        if not mt5.initialize(os.getenv("MT5_PATH") or r"C:\Program Files\MetaTrader 5\terminal64.exe"):
+             report.update({"bot": "DEGRADED", "market": "UNKNOWN", "new_entries": "WAITING_FOR_MT5", "reason": "MT5_INITIALIZE_FAILED", "mt5_error": mt5.last_error()})
+             _write(report)
+             return report

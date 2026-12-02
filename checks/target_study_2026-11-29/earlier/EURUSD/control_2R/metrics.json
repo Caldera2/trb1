@@ -1,0 +1,17 @@
+{
+  "window": "earlier",
+  "symbol": "EURUSD",
+  "variant": "control_2R",
+  "history_quality": "100% real ticks",
+  "bars": 18706,
+  "ticks": 6803321,
+  "trades": 47,
+  "wins": 18,
+  "losses": 26,
+  "net": 50.15,
+  "gross_wins": 164.82,
+  "gross_losses": 114.67,
+  "profit_factor": 1.44,
+  "relative_equity_dd_pct": 4.5,
+  "net_after_extra_cost": 24.74
+}

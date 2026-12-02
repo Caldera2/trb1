@@ -1,0 +1,84 @@
+{
+  "captured_utc": "2026-11-30T23:40:33.810485+00:00",
+  "processes": [
+    {
+      "name": "terminal64.exe",
+      "ppid": 8320,
+      "create_time": 1796068188.4076788,
+      "pid": 4852,
+      "exe": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+      "cmdline": [
+        "C:\\Program Files\\MetaTrader 5\\terminal64.exe"
+      ]
+    },
+    {
+      "name": "python.exe",
+      "ppid": 20376,
+      "create_time": 1796068182.4330301,
+      "pid": 8320,
+      "exe": "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_natural_outcome_test.py",
+        "--wait"
+      ]
+    },
+    {
+      "name": "python.exe",
+      "ppid": 10728,
+      "create_time": 1796068182.43304,
+      "pid": 11664,
+      "exe": "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\agents\\mt5-execution\\consumer.py"
+      ]
+    },
+    {
+      "name": "terminal64.exe",
+      "ppid": 17364,
+      "create_time": 1796070409.2616615,
+      "pid": 15612,
+      "exe": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+        "/portable"
+      ]
+    },
+    {
+      "name": "python.exe",
+      "ppid": 16368,
+      "create_time": 1796068182.4312346,
+      "pid": 17364,
+      "exe": "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_autonomous_demo_forward.py"
+      ]
+    },
+    {
+      "name": "python.exe",
+      "ppid": 2952,
+      "create_time": 1796071931.9394531,
+      "pid": 20488,
+      "exe": "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\agents\\mt5-agent\\agent.py",
+        "--start-source",
+        "WINDOWS_TASK_SCHEDULER"
+      ]
+    },
+    {
+      "name": "terminal64.exe",
+      "ppid": 17364,
+      "create_time": 1796081865.029205,
+      "pid": 23220,
+      "exe": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\coordinated_entry_research_2026-11-30\\terminal\\terminal64.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\coordinated_entry_research_2026-11-30\\terminal\\terminal64.exe",
+        "/portable"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "study_id": "london_anchor_2026-12-01",
+  "symbols": ["EURUSD", "GBPUSD", "USDJPY"],
+  "development_end_exclusive": ["2025.07.01", "2026.01.01"],
+  "future_reserved_end_exclusive": ["2026.12.01", "2027.06.01"],
+  "deposit_each": 993,
+  "execution_delay_ms": 250,
+  "additional_cost_per_round_trip_lot": 7,
+  "variants": {
+    "control": {"InpResearchCandleQuality": "false", "InpResearchEMASlope": "false"},
+    "london_anchor": {"InpResearchCandleQuality": "false", "InpResearchEMASlope": "false", "InpZoneA": "2", "InpStartA": "08:00", "InpCutoffA": "10:00", "InpEndA": "15:00"}
+  },
+  "acceptance": {"minimum_control_trades":150,"retention_pct":75,"stressed_wr_gain_pp":3,"positive_stressed_net_gain_usd":25,"no_pair_dd_increase":true,"no_worse_average_stressed_loss":true,"no_error_or_data_failure_increase":true,"exact_control_parity":true},
+  "status": "preregistered_exploratory_no_deployment"
+}

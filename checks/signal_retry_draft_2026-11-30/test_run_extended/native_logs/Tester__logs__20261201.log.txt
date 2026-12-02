@@ -1,0 +1,65 @@
+QS	0	00:31:10.350	Tester	Local network farm switched off
+IH	0	00:31:10.350	Tester	Cloud servers switched off
+HN	0	00:31:12.951	Tester	"ORB_Retry_Extended_NoSend_Test.ex5" X64
+MG	0	00:31:13.205	Tester	EURUSD: history data begins from 2023.10.16 00:00
+FM	0	00:31:13.295	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+QL	0	00:31:13.295	Tester	EURUSD: preliminary downloading of history ticks completed
+QJ	0	00:31:13.295	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+HS	0	00:31:13.295	Tester	EURUSD: history data begins from 2023.10.16 00:00
+HQ	0	00:31:13.295	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+CH	0	00:31:13.295	Tester	EURUSD: preliminary downloading of history ticks completed
+GE	0	00:31:13.295	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+RN	0	00:31:13.303	Core 1	agent process started on 127.0.0.1:3000
+OI	0	00:31:13.303	Core 1	connecting to 127.0.0.1:3000
+KN	0	00:31:13.824	Core 1	connected
+CO	0	00:31:13.834	Core 1	authorized (agent build 6230)
+FJ	0	00:31:13.839	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_Retry_Extended_NoSend_Test.ex5 from 2025.07.01 00:00 to 2025.07.02 00:00
+RR	0	00:31:13.848	Core 1	common synchronization completed
+FR	0	00:31:15.872	Core 1	EURUSD: ticks synchronization started
+IJ	0	00:31:16.881	Core 1	EURUSD: ticks downloading completed
+FR	0	00:31:16.881	Core 1	EURUSD: ticks synchronized already [43 bytes]
+ON	0	00:31:16.966	Core 1	MetaTester 5 started on 127.0.0.1:3000
+CD	0	00:31:16.966	Core 1	cloud network mode is off
+FF	0	00:31:16.966	Core 1	initialization finished
+IO	0	00:31:16.966	Core 1	login (build 6230)
+II	0	00:31:16.966	Core 1	22188 bytes of account info loaded
+RM	0	00:31:16.966	Core 1	1478 bytes of tester parameters loaded
+QI	0	00:31:16.966	Core 1	196 bytes of input parameters loaded
+EO	0	00:31:16.966	Core 1	1593 bytes of symbols list loaded (302 symbols)
+DJ	0	00:31:16.966	Core 1	expert file added: Experts\ORB_Retry_Extended_NoSend_Test.ex5. 15996 bytes loaded
+GK	0	00:31:16.966	Core 1	7295 Mb available, 90 blocks set for ticks generating
+NN	0	00:31:16.966	Core 1	initial deposit 1000.00 USD, leverage 1:1000
+IK	0	00:31:16.966	Core 1	successfully initialized
+OM	0	00:31:16.966	Core 1	19 Kb of total initialization data received
+HH	0	00:31:16.966	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+FM	0	00:31:16.966	Core 1	EURUSD: symbol to be synchronized
+MI	0	00:31:16.966	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+MR	0	00:31:16.966	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+PM	0	00:31:16.966	Core 1	EURUSD: history synchronized from 2024.01.02 to 2025.12.31
+CH	0	00:31:16.966	Core 1	EURUSD: ticks synchronization started
+QO	0	00:31:16.966	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:03.015
+RS	0	00:31:16.966	Core 1	EURUSD: history ticks synchronized from 2025.07.01 to 2025.12.31
+CG	0	00:31:16.966	Core 1	EURUSD,M5: history cache allocated for 111775 bars and contains 111569 bars from 2024.01.02 00:05 to 2025.06.30 23:55
+PD	0	00:31:16.966	Core 1	EURUSD,M5: history begins from 2024.01.02 00:05
+NN	0	00:31:16.966	Core 1	EURUSD,M5 (Headway-Demo): generating based on real ticks
+JO	0	00:31:16.966	Core 1	EURUSD,M5: testing of Experts\ORB_Retry_Extended_NoSend_Test.ex5 from 2025.07.01 00:00 to 2025.07.02 00:00 started
+OR	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS failed first data read causes no order
+FR	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS recovers same bar after unavailable rates
+CD	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS no duplicate after successful evaluation
+NK	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS retry survives temporarily unavailable bar time
+KQ	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS no retry after freshness deadline
+OQ	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS no replay at attach
+FD	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS normal new bar executes once
+RM	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS halt consumes pending retry
+JR	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS busy symbol consumes pending retry
+JJ	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS filter rejection consumes pending retry
+GK	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS no retry at entry deadline
+OO	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS new bar supersedes pending stale signal
+NR	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_RESULT 12 checks; failures=0
+FH	3	00:31:16.966	Core 1	2025.07.01 00:00:00   ExpertRemove() function called
+IS	2	00:31:16.966	Core 1	removed itself within OnInit
+FF	2	00:31:16.966	Core 1	tester stopped because OnInit failed
+NN	0	00:31:16.995	Tester	automatic testing finished
+CI	2	00:31:16.995	Core 1	disconnected
+HF	0	00:31:16.995	Core 1	connection closed
+HO	0	00:31:17.028	Tester	automatic testing finished

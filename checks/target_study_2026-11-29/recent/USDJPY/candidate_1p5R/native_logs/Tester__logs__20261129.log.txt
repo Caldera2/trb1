@@ -1,0 +1,990 @@
+MP	0	15:38:08.068	Tester	Local network farm switched off
+FI	0	15:38:08.069	Tester	Cloud servers switched off
+DP	0	15:38:10.643	Tester	"ORB_EA.ex5" X64
+KE	0	15:38:10.899	Tester	USDJPY: history check started
+HL	0	15:38:11.006	Tester	USDJPY: history data begins from 2024.11.18 00:00
+FI	0	15:38:11.008	Tester	USDJPY: preliminary downloading of history ticks started, it may take quite a long time
+QG	0	15:38:11.008	Tester	USDJPY: preliminary downloading of history ticks completed
+LN	0	15:38:11.008	Tester	USDJPY: ticks data begins from 2026.07.22 00:00
+OH	0	15:38:11.009	Tester	USDJPY: history data begins from 2024.11.18 00:00
+GM	0	15:38:11.009	Tester	USDJPY: preliminary downloading of history ticks started, it may take quite a long time
+DL	0	15:38:11.009	Tester	USDJPY: preliminary downloading of history ticks completed
+EJ	0	15:38:11.009	Tester	USDJPY: ticks data begins from 2026.07.22 00:00
+QR	0	15:38:11.024	Core 1	agent process started on 127.0.0.1:3000
+PE	0	15:38:11.024	Core 1	connecting to 127.0.0.1:3000
+IR	0	15:38:11.557	Core 1	connected
+GJ	0	15:38:11.581	Core 1	authorized (agent build 6230)
+KL	0	15:38:11.588	Tester	USDJPY,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.10.21 00:00 to 2026.11.26 00:00
+KS	0	15:38:11.602	Core 1	common synchronization completed
+LJ	0	15:38:11.628	Core 1	USDJPY: history for 2026 year synchronized
+QN	0	15:38:11.628	Core 1	USDJPY: history synchronization completed [72 Kb]
+RK	0	15:38:11.628	Core 1	USDJPY: 72.37 Kb of history processed in 0:00:00.000
+KP	0	15:38:11.647	Core 1	USDJPY: ticks synchronized already [43 bytes]
+LH	0	15:38:16.612	Core 1	MetaTester 5 started on 127.0.0.1:3000
+PR	0	15:38:16.612	Core 1	cloud network mode is off
+QE	0	15:38:16.612	Core 1	initialization finished
+FQ	0	15:38:16.612	Core 1	login (build 6230)
+FK	0	15:38:16.612	Core 1	22188 bytes of account info loaded
+EO	0	15:38:16.612	Core 1	1478 bytes of tester parameters loaded
+MK	0	15:38:16.612	Core 1	43716 bytes of input parameters loaded
+FM	0	15:38:16.612	Core 1	1593 bytes of symbols list loaded (302 symbols)
+IJ	0	15:38:16.612	Core 1	expert file added: Experts\ORB_EA.ex5. 140824 bytes loaded
+MN	0	15:38:16.612	Core 1	7720 Mb available, 96 blocks set for ticks generating
+MH	0	15:38:16.612	Core 1	initial deposit 993.00 USD, leverage 1:1000
+JP	0	15:38:16.612	Core 1	successfully initialized
+CI	0	15:38:16.612	Core 1	140 Kb of total initialization data received
+IM	0	15:38:16.612	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+DF	0	15:38:16.612	Core 1	USDJPY: symbol to be synchronized
+KR	0	15:38:16.612	Core 1	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+LR	0	15:38:16.612	Core 1	USDJPY: load 72 Kb of history data to synchronize in 0:00:00.023
+QH	0	15:38:16.612	Core 1	USDJPY: history synchronized from 2025.01.02 to 2026.11.26
+GE	0	15:38:16.612	Core 1	USDJPY: ticks synchronization started
+PR	0	15:38:16.612	Core 1	USDJPY: load 34 bytes of tick data to synchronize in 0:00:00.000
+OF	0	15:38:16.612	Core 1	USDJPY: history ticks synchronized from 2026.07.22 to 2026.11.25
+NL	0	15:38:16.612	Core 1	USDJPY,M5: history cache allocated for 140236 bars and contains 132830 bars from 2025.01.02 00:00 to 2026.10.20 23:55
+HK	0	15:38:16.612	Core 1	USDJPY,M5: history begins from 2025.01.02 00:00
+RS	0	15:38:16.612	Core 1	USDJPY,M5 (Headway-Demo): generating based on real ticks
+GJ	0	15:38:16.612	Core 1	USDJPY,M5: testing of Experts\ORB_EA.ex5 from 2026.10.21 00:00 to 2026.11.26 00:00 started with inputs:
+NK	0	15:38:16.612	Core 1	  01 Identity and signal=
+DR	0	15:38:16.612	Core 1	  InpMagic=26021203
+NE	0	15:38:16.612	Core 1	  InpSignalTF=5
+ME	0	15:38:16.612	Core 1	  InpTouchEntry=false
+JQ	0	15:38:16.612	Core 1	  InpRangeMinutes=30
+CJ	0	15:38:16.612	Core 1	  InpMaxTrades=1
+LN	0	15:38:16.612	Core 1	  InpBufferMode=0
+OQ	0	15:38:16.612	Core 1	  InpBufferPoints=10
+NH	0	15:38:16.612	Core 1	  InpATRPeriod=14
+OR	0	15:38:16.612	Core 1	  InpBufferATR=0.10
+EL	0	15:38:16.612	Core 1	  02 Broker clock (explicit in live AND tester)=
+HM	0	15:38:16.612	Core 1	  InpBrokerUTCMinutes=120
+FN	0	15:38:16.612	Core 1	  InpBrokerDST=1
+RJ	0	15:38:16.612	Core 1	  03 Session A=
+DL	0	15:38:16.612	Core 1	  InpSessionA=true
+LO	0	15:38:16.612	Core 1	  InpZoneA=0
+FE	0	15:38:16.612	Core 1	  InpStartA=08:00
+MO	0	15:38:16.612	Core 1	  InpEndA=17:00
+LN	0	15:38:16.612	Core 1	  InpCutoffA=12:00
+MG	0	15:38:16.612	Core 1	  04 Session B (optional)=
+DQ	0	15:38:16.612	Core 1	  InpSessionB=false
+FI	0	15:38:16.612	Core 1	  InpZoneB=3
+OK	0	15:38:16.612	Core 1	  InpStartB=09:30
+IL	0	15:38:16.612	Core 1	  InpEndB=16:00
+OH	0	15:38:16.612	Core 1	  InpCutoffB=12:00
+RJ	0	15:38:16.612	Core 1	  05 Stops, targets and management=
+JR	0	15:38:16.612	Core 1	  InpStopMode=0
+HJ	0	15:38:16.612	Core 1	  InpStopATR=1.5
+KO	0	15:38:16.612	Core 1	  InpTargetMode=0
+NL	0	15:38:16.612	Core 1	  InpTargetR=1.5
+IK	0	15:38:16.612	Core 1	  InpTargetRange=2.0
+JR	0	15:38:16.612	Core 1	  InpBreakEven=true
+KR	0	15:38:16.612	Core 1	  InpBreakEvenR=1.0
+CK	0	15:38:16.612	Core 1	  InpPartial=false
+MN	0	15:38:16.612	Core 1	  InpPartialR=1.0
+RS	0	15:38:16.612	Core 1	  InpPartialPercent=50.0
+GI	0	15:38:16.612	Core 1	  InpTrailing=0
+CL	0	15:38:16.612	Core 1	  InpTrailATR=1.0
+GF	0	15:38:16.612	Core 1	  InpTrailRange=0.5
+JK	0	15:38:16.612	Core 1	  InpHardExit=true
+DO	0	15:38:16.612	Core 1	  InpExitTime=
+DH	0	15:38:16.612	Core 1	  06 Risk and execution=
+OK	0	15:38:16.612	Core 1	  InpSizing=0
+RL	0	15:38:16.612	Core 1	  InpRiskPercent=0.5
+FI	0	15:38:16.612	Core 1	  InpFixedLots=0.01
+KM	0	15:38:16.612	Core 1	  InpMaxDailyLoss=2.0
+GR	0	15:38:16.612	Core 1	  InpMaxConsecutiveLosses=3
+KF	0	15:38:16.612	Core 1	  InpDeviationPoints=20
+IQ	0	15:38:16.612	Core 1	  InpRetries=2
+LD	0	15:38:16.612	Core 1	  InpRetryDelayMs=200
+ND	0	15:38:16.612	Core 1	  07 Trend, range and volatility filters=
+RL	0	15:38:16.612	Core 1	  InpEMAFilter=true
+QG	0	15:38:16.612	Core 1	  InpTrendTF=16385
+GR	0	15:38:16.612	Core 1	  InpEMAPeriod=200
+PN	0	15:38:16.612	Core 1	  InpVWAPFilter=false
+EH	0	15:38:16.612	Core 1	  InpRangeFilter=false
+RR	0	15:38:16.612	Core 1	  InpRangeMinATR=0.05
+OI	0	15:38:16.612	Core 1	  InpRangeMaxATR=0.80
+ME	0	15:38:16.612	Core 1	  InpVolatilityFilter=false
+MS	0	15:38:16.612	Core 1	  InpVolatilityDays=60
+GF	0	15:38:16.612	Core 1	  InpVolatilityLow=10
+IO	0	15:38:16.612	Core 1	  InpVolatilityHigh=90
+LK	0	15:38:16.612	Core 1	  08 Spread, news, weekday and gap filters=
+HL	0	15:38:16.612	Core 1	  InpSpreadFilter=true
+QO	0	15:38:16.612	Core 1	  InpMaxSpreadPoints=40
+IG	0	15:38:16.612	Core 1	  InpNewsFilter=false
+OR	0	15:38:16.612	Core 1	  InpNewsBeforeMinutes=30
+LD	0	15:38:16.612	Core 1	  InpNewsAfterMinutes=30
+KM	0	15:38:16.612	Core 1	  InpNewsCurrencies=
+CM	0	15:38:16.612	Core 1	  InpManualBlackouts=
+IF	0	15:38:16.612	Core 1	  InpWeekdayFilter=true
+EM	0	15:38:16.612	Core 1	  InpMonday=true
+FH	0	15:38:16.612	Core 1	  InpTuesday=true
+ED	0	15:38:16.612	Core 1	  InpWednesday=true
+CL	0	15:38:16.612	Core 1	  InpThursday=true
+RG	0	15:38:16.612	Core 1	  InpFriday=true
+EG	0	15:38:16.612	Core 1	  InpSaturday=false
+JM	0	15:38:16.612	Core 1	  InpSunday=false
+PD	0	15:38:16.612	Core 1	  InpGapFilter=false
+QG	0	15:38:16.612	Core 1	  InpGapMaxATR=0.50
+JS	0	15:38:16.612	Core 1	  09 Display and diagnostics=
+HG	0	15:38:16.612	Core 1	  InpVerbosity=2
+IP	0	15:38:16.612	Core 1	  InpPanel=true
+LN	0	15:38:16.612	Core 1	  InpPush=false
+QE	0	15:38:16.612	Core 1	  InpAlerts=false
+FP	0	15:38:16.612	Core 1	USDJPY,Daily: history cache allocated for 493 bars and contains 467 bars from 2025.01.02 00:00 to 2026.10.20 00:00
+GS	0	15:38:16.612	Core 1	USDJPY,Daily: history begins from 2025.01.02 00:00
+CF	0	15:38:16.612	Core 1	USDJPY,H1: history cache allocated for 11709 bars and contains 11092 bars from 2025.01.02 00:00 to 2026.10.20 23:00
+QD	0	15:38:16.612	Core 1	USDJPY,H1: history begins from 2025.01.02 00:00
+PK	0	15:38:16.612	Core 1	2026.10.21 00:00:00   ORB [USDJPY / 26021203] Broker day 20261021 equity baseline 993.00
+FR	0	15:38:16.612	Core 1	2026.10.21 00:00:00   ORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+LO	0	15:38:16.612	Core 1	2026.10.21 00:00:00   ORB [USDJPY / 26021203] News filter disabled by input
+PQ	0	15:38:16.612	Core 1	USDJPY : real ticks begin from 2026.07.22 00:00:00
+MF	0	15:38:16.612	Core 1	USDJPY,M1: history cache allocated for 698864 bars and contains 661835 bars from 2025.01.02 00:00 to 2026.10.20 23:59
+ME	0	15:38:16.612	Core 1	USDJPY,M1: 451 bars from 2026.10.21 01:00 to 2026.10.21 08:30 added
+JI	0	15:38:16.612	Core 1	USDJPY,M1: history begins from 2025.01.02 00:00
+CQ	0	15:38:16.612	Core 1	2026.10.21 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261021 range high=158.178 low=158.075 server [2026.10.21 08:00,2026.10.21 08:30)
+GD	0	15:38:16.612	Core 1	2026.10.21 08:55:00   ORB [USDJPY / 26021203] PASS session weekday
+PN	0	15:38:16.612	Core 1	2026.10.21 08:55:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+RM	0	15:38:16.612	Core 1	2026.10.21 08:55:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+DD	0	15:38:16.612	Core 1	2026.10.21 08:55:00   ORB [USDJPY / 26021203] ORB|0|20261021 confirmed close crossing LONG
+HK	0	15:38:16.612	Core 1	2026.10.21 08:55:00   ORB [USDJPY / 26021203] SIZING budget=4.96500000 final_volume=0.05000000 native_SL_loss=4.27000000 entry=158.210 SL=158.075 currency=USD
+QR	0	15:38:16.612	Core 1	2026.10.21 08:55:00   market buy 0.05 USDJPY sl: 158.075 tp: 158.413 (158.200 / 158.210)
+JO	0	15:38:16.612	Core 1	2026.10.21 08:55:00   deal #2 buy 0.05 USDJPY at 158.210 done (based on order #2)
+JR	0	15:38:16.612	Core 1	2026.10.21 08:55:00   deal performed [#2 buy 0.05 USDJPY at 158.210]
+ME	0	15:38:16.612	Core 1	2026.10.21 08:55:00   order performed buy 0.05 at 158.210 [#2 buy 0.05 USDJPY at 158.210]
+MJ	0	15:38:16.612	Core 1	2026.10.21 08:55:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261021 BUY entry=158.210 SL=158.075 TP=158.413 lots=0.05000000
+HE	0	15:38:16.612	Core 1	2026.10.21 08:55:00   ORB [USDJPY / 26021203] Recovered position 2 original risk=0.135
+FH	0	15:38:16.612	Core 1	2026.10.21 08:55:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.210 fill=158.210 SL=158.075 TP=158.413 lots=0.05000000
+FM	0	15:38:16.612	Core 1	2026.10.21 09:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+LL	0	15:38:16.612	Core 1	2026.10.21 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+RN	0	15:38:16.612	Core 1	2026.10.21 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+HP	0	15:38:16.612	Core 1	2026.10.21 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+NS	0	15:38:16.612	Core 1	2026.10.21 09:20:02   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:20:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+DE	0	15:38:16.612	Core 1	2026.10.21 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+JG	0	15:38:16.612	Core 1	2026.10.21 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+PF	0	15:38:16.612	Core 1	2026.10.21 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+FH	0	15:38:16.612	Core 1	2026.10.21 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+LK	0	15:38:16.612	Core 1	2026.10.21 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+RM	0	15:38:16.612	Core 1	2026.10.21 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+HO	0	15:38:16.612	Core 1	2026.10.21 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+NN	0	15:38:16.612	Core 1	2026.10.21 10:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+DP	0	15:38:16.612	Core 1	2026.10.21 10:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+JR	0	15:38:16.612	Core 1	2026.10.21 10:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+PE	0	15:38:16.612	Core 1	2026.10.21 10:15:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:15:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+FG	0	15:38:16.612	Core 1	2026.10.21 10:20:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+LF	0	15:38:16.612	Core 1	2026.10.21 10:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+RH	0	15:38:16.612	Core 1	2026.10.21 10:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021203 lots=0.05000000
+EG	0	15:38:16.612	Core 1	2026.10.21 10:32:02   stop loss triggered #2 buy 0.05 USDJPY 158.210 sl: 158.075 tp: 158.413 [#3 sell 0.05 USDJPY at 158.075]
+RQ	0	15:38:16.612	Core 1	2026.10.21 10:32:02   deal #3 sell 0.05 USDJPY at 158.065 done (based on order #3)
+KK	0	15:38:16.612	Core 1	2026.10.21 10:32:02   deal performed [#3 sell 0.05 USDJPY at 158.065]
+EJ	0	15:38:16.612	Core 1	2026.10.21 10:32:02   order performed sell 0.05 at 158.065 [#3 sell 0.05 USDJPY at 158.075]
+NJ	0	15:38:16.612	Core 1	2026.10.21 10:32:02   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=158.210 fill=158.065 SL=158.075 TP=158.413 lots=0.05000000
+HE	0	15:38:16.612	Core 1	2026.10.22 01:00:00   ORB [USDJPY / 26021203] Broker day 20261022 equity baseline 988.41
+EI	0	15:38:16.612	Core 1	2026.10.22 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261022 range high=157.737 low=157.599 server [2026.10.22 08:00,2026.10.22 08:30)
+LL	0	15:38:16.612	Core 1	2026.10.22 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CF	0	15:38:16.612	Core 1	2026.10.22 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+EE	0	15:38:16.612	Core 1	2026.10.22 08:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+JQ	0	15:38:16.612	Core 1	2026.10.22 08:35:00   ORB [USDJPY / 26021203] ORB|0|20261022 confirmed close crossing SHORT
+RS	0	15:38:16.612	Core 1	2026.10.22 08:35:00   ORB [USDJPY / 26021203] SIZING budget=4.94205000 final_volume=0.04000000 native_SL_loss=4.36000000 entry=157.565 SL=157.737 currency=USD
+RE	0	15:38:16.612	Core 1	2026.10.22 08:35:00   market sell 0.04 USDJPY sl: 157.737 tp: 157.307 (157.565 / 157.575)
+PG	0	15:38:16.612	Core 1	2026.10.22 08:35:00   deal #4 sell 0.04 USDJPY at 157.565 done (based on order #4)
+LE	0	15:38:16.612	Core 1	2026.10.22 08:35:00   deal performed [#4 sell 0.04 USDJPY at 157.565]
+LL	0	15:38:16.612	Core 1	2026.10.22 08:35:00   order performed sell 0.04 at 157.565 [#4 sell 0.04 USDJPY at 157.565]
+CP	0	15:38:16.612	Core 1	2026.10.22 08:35:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261022 SELL entry=157.565 SL=157.737 TP=157.307 lots=0.04000000
+RL	0	15:38:16.612	Core 1	2026.10.22 08:35:00   ORB [USDJPY / 26021203] Recovered position 4 original risk=0.172
+ML	0	15:38:16.612	Core 1	2026.10.22 08:35:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=157.565 fill=157.565 SL=157.737 TP=157.307 lots=0.04000000
+MD	0	15:38:16.612	Core 1	2026.10.22 08:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.22 08:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021203 lots=0.04000000
+CF	0	15:38:16.612	Core 1	2026.10.22 08:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.22 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021203 lots=0.04000000
+KE	0	15:38:16.612	Core 1	2026.10.22 08:45:11   position modified [#4 sell 0.04 USDJPY 157.565 sl: 157.565 tp: 157.307]
+QI	0	15:38:16.612	Core 1	2026.10.22 08:45:11   ORB [USDJPY / 26021203] SL improved to 157.565
+NN	0	15:38:16.612	Core 1	2026.10.22 08:48:12   take profit triggered #4 sell 0.04 USDJPY 157.565 sl: 157.565 tp: 157.307 [#5 buy 0.04 USDJPY at 157.307]
+KG	0	15:38:16.612	Core 1	2026.10.22 08:48:12   deal #5 buy 0.04 USDJPY at 157.307 done (based on order #5)
+RK	0	15:38:16.612	Core 1	2026.10.22 08:48:12   deal performed [#5 buy 0.04 USDJPY at 157.307]
+JM	0	15:38:16.612	Core 1	2026.10.22 08:48:12   order performed buy 0.04 at 157.307 [#5 buy 0.04 USDJPY at 157.307]
+PN	0	15:38:16.612	Core 1	2026.10.22 08:48:12   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=157.565 fill=157.307 SL=157.737 TP=157.307 lots=0.04000000
+HL	0	15:38:16.612	Core 1	2026.10.23 01:00:00   ORB [USDJPY / 26021203] Broker day 20261023 equity baseline 994.97
+RP	0	15:38:16.612	Core 1	2026.10.23 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261023 range high=157.048 low=156.851 server [2026.10.23 08:00,2026.10.23 08:30)
+PE	0	15:38:16.612	Core 1	2026.10.23 09:40:00   ORB [USDJPY / 26021203] PASS session weekday
+KO	0	15:38:16.612	Core 1	2026.10.23 09:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+EQ	0	15:38:16.612	Core 1	2026.10.23 09:40:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+FL	0	15:38:16.612	Core 1	2026.10.23 10:00:00   ORB [USDJPY / 26021203] PASS session weekday
+EF	0	15:38:16.612	Core 1	2026.10.23 10:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CH	0	15:38:16.612	Core 1	2026.10.23 10:00:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+DS	0	15:38:16.612	Core 1	2026.10.23 10:40:00   ORB [USDJPY / 26021203] PASS session weekday
+GQ	0	15:38:16.612	Core 1	2026.10.23 10:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+IS	0	15:38:16.612	Core 1	2026.10.23 10:40:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+EJ	0	15:38:16.612	Core 1	2026.10.23 10:50:00   ORB [USDJPY / 26021203] PASS session weekday
+NH	0	15:38:16.612	Core 1	2026.10.23 10:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+DJ	0	15:38:16.612	Core 1	2026.10.23 10:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+NR	0	15:38:16.612	Core 1	2026.10.23 11:30:00   ORB [USDJPY / 26021203] PASS session weekday
+QS	0	15:38:16.612	Core 1	2026.10.23 11:30:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+OH	0	15:38:16.612	Core 1	2026.10.23 11:30:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+GK	0	15:38:16.612	Core 1	2026.10.23 11:30:00   ORB [USDJPY / 26021203] ORB|0|20261023 confirmed close crossing SHORT
+PF	0	15:38:16.612	Core 1	2026.10.23 11:30:00   ORB [USDJPY / 26021203] SIZING budget=4.97485000 final_volume=0.03000000 native_SL_loss=4.51000000 entry=156.812 SL=157.048 currency=USD
+JR	0	15:38:16.612	Core 1	2026.10.23 11:30:00   market sell 0.03 USDJPY sl: 157.048 tp: 156.458 (156.812 / 156.822)
+KR	0	15:38:16.612	Core 1	2026.10.23 11:30:00   deal #6 sell 0.03 USDJPY at 156.812 done (based on order #6)
+EK	0	15:38:16.612	Core 1	2026.10.23 11:30:00   deal performed [#6 sell 0.03 USDJPY at 156.812]
+LJ	0	15:38:16.612	Core 1	2026.10.23 11:30:00   order performed sell 0.03 at 156.812 [#6 sell 0.03 USDJPY at 156.812]
+FE	0	15:38:16.612	Core 1	2026.10.23 11:30:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261023 SELL entry=156.812 SL=157.048 TP=156.458 lots=0.03000000
+CG	0	15:38:16.612	Core 1	2026.10.23 11:30:00   ORB [USDJPY / 26021203] Recovered position 6 original risk=0.236
+OJ	0	15:38:16.612	Core 1	2026.10.23 11:30:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=156.812 fill=156.812 SL=157.048 TP=156.458 lots=0.03000000
+RK	0	15:38:16.612	Core 1	2026.10.23 11:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+LM	0	15:38:16.612	Core 1	2026.10.23 11:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+FO	0	15:38:16.612	Core 1	2026.10.23 11:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+PN	0	15:38:16.612	Core 1	2026.10.23 11:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 11:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+JP	0	15:38:16.612	Core 1	2026.10.23 11:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+DR	0	15:38:16.612	Core 1	2026.10.23 12:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+NE	0	15:38:16.612	Core 1	2026.10.23 12:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+HG	0	15:38:16.612	Core 1	2026.10.23 12:10:03   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:10:03 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+RF	0	15:38:16.612	Core 1	2026.10.23 12:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+LH	0	15:38:16.612	Core 1	2026.10.23 12:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+FJ	0	15:38:16.612	Core 1	2026.10.23 12:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+PM	0	15:38:16.612	Core 1	2026.10.23 12:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+PR	0	15:38:16.612	Core 1	2026.10.23 12:34:35   position modified [#6 sell 0.03 USDJPY 156.812 sl: 156.812 tp: 156.458]
+QL	0	15:38:16.612	Core 1	2026.10.23 12:34:35   ORB [USDJPY / 26021203] SL improved to 156.812
+HH	0	15:38:16.612	Core 1	2026.10.23 12:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+RK	0	15:38:16.612	Core 1	2026.10.23 12:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+LM	0	15:38:16.612	Core 1	2026.10.23 12:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+FO	0	15:38:16.612	Core 1	2026.10.23 12:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+PN	0	15:38:16.612	Core 1	2026.10.23 12:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+JP	0	15:38:16.612	Core 1	2026.10.23 13:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+DR	0	15:38:16.612	Core 1	2026.10.23 13:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+NE	0	15:38:16.612	Core 1	2026.10.23 13:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+HG	0	15:38:16.612	Core 1	2026.10.23 13:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+RF	0	15:38:16.612	Core 1	2026.10.23 13:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+LH	0	15:38:16.612	Core 1	2026.10.23 13:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+FJ	0	15:38:16.612	Core 1	2026.10.23 13:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+PM	0	15:38:16.612	Core 1	2026.10.23 13:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+JO	0	15:38:16.612	Core 1	2026.10.23 13:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+DQ	0	15:38:16.612	Core 1	2026.10.23 13:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+NP	0	15:38:16.612	Core 1	2026.10.23 13:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.23 13:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021203 lots=0.03000000
+FO	0	15:38:16.612	Core 1	2026.10.23 13:52:14   stop loss triggered #6 sell 0.03 USDJPY 156.812 sl: 156.812 tp: 156.458 [#7 buy 0.03 USDJPY at 156.812]
+HF	0	15:38:16.612	Core 1	2026.10.23 13:52:14   deal #7 buy 0.03 USDJPY at 156.816 done (based on order #7)
+CL	0	15:38:16.612	Core 1	2026.10.23 13:52:14   deal performed [#7 buy 0.03 USDJPY at 156.816]
+HR	0	15:38:16.612	Core 1	2026.10.23 13:52:14   order performed buy 0.03 at 156.816 [#7 buy 0.03 USDJPY at 156.812]
+NO	0	15:38:16.612	Core 1	2026.10.23 13:52:14   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=156.812 fill=156.816 SL=157.048 TP=156.458 lots=0.03000000
+PM	0	15:38:16.612	Core 1	2026.10.26 00:00:04   ORB [USDJPY / 26021203] Broker day 20261026 equity baseline 994.89
+FQ	0	15:38:16.612	Core 1	2026.10.26 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261026 range high=157.137 low=156.986 server [2026.10.26 08:00,2026.10.26 08:30)
+ND	0	15:38:16.612	Core 1	2026.10.26 08:50:01   ORB [USDJPY / 26021203] PASS session weekday
+MN	0	15:38:16.612	Core 1	2026.10.26 08:50:01   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CM	0	15:38:16.612	Core 1	2026.10.26 08:50:01   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+DI	0	15:38:16.612	Core 1	2026.10.26 08:50:01   ORB [USDJPY / 26021203] ORB|0|20261026 confirmed close crossing SHORT
+EK	0	15:38:16.612	Core 1	2026.10.26 08:50:01   ORB [USDJPY / 26021203] SIZING budget=4.97445000 final_volume=0.04000000 native_SL_loss=4.48000000 entry=156.961 SL=157.137 currency=USD
+IM	0	15:38:16.612	Core 1	2026.10.26 08:50:01   market sell 0.04 USDJPY sl: 157.137 tp: 156.697 (156.961 / 156.971)
+IO	0	15:38:16.612	Core 1	2026.10.26 08:50:01   deal #8 sell 0.04 USDJPY at 156.961 done (based on order #8)
+QM	0	15:38:16.612	Core 1	2026.10.26 08:50:01   deal performed [#8 sell 0.04 USDJPY at 156.961]
+JD	0	15:38:16.612	Core 1	2026.10.26 08:50:01   order performed sell 0.04 at 156.961 [#8 sell 0.04 USDJPY at 156.961]
+OH	0	15:38:16.612	Core 1	2026.10.26 08:50:01   ORB [USDJPY / 26021203] Accepted ORB|0|20261026 SELL entry=156.961 SL=157.137 TP=156.697 lots=0.04000000
+HD	0	15:38:16.612	Core 1	2026.10.26 08:50:01   ORB [USDJPY / 26021203] Recovered position 8 original risk=0.176
+FD	0	15:38:16.612	Core 1	2026.10.26 08:50:01   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=156.961 fill=156.961 SL=157.137 TP=156.697 lots=0.04000000
+QL	0	15:38:16.612	Core 1	2026.10.26 08:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.26 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021203 lots=0.04000000
+GN	0	15:38:16.612	Core 1	2026.10.26 09:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021203 lots=0.04000000
+MQ	0	15:38:16.612	Core 1	2026.10.26 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021203 lots=0.04000000
+CS	0	15:38:16.612	Core 1	2026.10.26 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021203 lots=0.04000000
+IE	0	15:38:16.612	Core 1	2026.10.26 09:15:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:15:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021203 lots=0.04000000
+OD	0	15:38:16.612	Core 1	2026.10.26 09:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021203 lots=0.04000000
+EF	0	15:38:16.612	Core 1	2026.10.26 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021203 lots=0.04000000
+KI	0	15:38:16.612	Core 1	2026.10.26 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021203 lots=0.04000000
+KF	0	15:38:16.612	Core 1	2026.10.26 09:31:58   stop loss triggered #8 sell 0.04 USDJPY 156.961 sl: 157.137 tp: 156.697 [#9 buy 0.04 USDJPY at 157.137]
+IM	0	15:38:16.612	Core 1	2026.10.26 09:31:58   deal #9 buy 0.04 USDJPY at 157.137 done (based on order #9)
+PD	0	15:38:16.612	Core 1	2026.10.26 09:31:58   deal performed [#9 buy 0.04 USDJPY at 157.137]
+KK	0	15:38:16.612	Core 1	2026.10.26 09:31:58   order performed buy 0.04 at 157.137 [#9 buy 0.04 USDJPY at 157.137]
+PD	0	15:38:16.612	Core 1	2026.10.26 09:31:58   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=156.961 fill=157.137 SL=157.137 TP=156.697 lots=0.04000000
+OF	0	15:38:16.612	Core 1	2026.10.27 00:00:01   ORB [USDJPY / 26021203] Broker day 20261027 equity baseline 990.41
+MF	0	15:38:16.612	Core 1	2026.10.27 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261027 range high=157.833 low=157.699 server [2026.10.27 08:00,2026.10.27 08:30)
+QK	0	15:38:16.612	Core 1	2026.10.27 09:05:00   ORB [USDJPY / 26021203] PASS session weekday
+JI	0	15:38:16.612	Core 1	2026.10.27 09:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+HF	0	15:38:16.612	Core 1	2026.10.27 09:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+PM	0	15:38:16.612	Core 1	2026.10.27 09:05:00   ORB [USDJPY / 26021203] ORB|0|20261027 confirmed close crossing LONG
+CP	0	15:38:16.612	Core 1	2026.10.27 09:05:00   ORB [USDJPY / 26021203] SIZING budget=4.95205000 final_volume=0.04000000 native_SL_loss=4.26000000 entry=157.867 SL=157.699 currency=USD
+FK	0	15:38:16.612	Core 1	2026.10.27 09:05:00   market buy 0.04 USDJPY sl: 157.699 tp: 158.119 (157.857 / 157.867)
+LG	0	15:38:16.612	Core 1	2026.10.27 09:05:00   deal #10 buy 0.04 USDJPY at 157.867 done (based on order #10)
+QH	0	15:38:16.612	Core 1	2026.10.27 09:05:00   deal performed [#10 buy 0.04 USDJPY at 157.867]
+LN	0	15:38:16.612	Core 1	2026.10.27 09:05:00   order performed buy 0.04 at 157.867 [#10 buy 0.04 USDJPY at 157.867]
+QR	0	15:38:16.612	Core 1	2026.10.27 09:05:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261027 BUY entry=157.867 SL=157.699 TP=158.119 lots=0.04000000
+ON	0	15:38:16.612	Core 1	2026.10.27 09:05:00   ORB [USDJPY / 26021203] Recovered position 10 original risk=0.168
+IP	0	15:38:16.612	Core 1	2026.10.27 09:05:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=157.867 fill=157.867 SL=157.699 TP=158.119 lots=0.04000000
+CE	0	15:38:16.612	Core 1	2026.10.27 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+EG	0	15:38:16.612	Core 1	2026.10.27 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+GI	0	15:38:16.612	Core 1	2026.10.27 09:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+IK	0	15:38:16.612	Core 1	2026.10.27 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+KJ	0	15:38:16.612	Core 1	2026.10.27 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+ML	0	15:38:16.612	Core 1	2026.10.27 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+ON	0	15:38:16.612	Core 1	2026.10.27 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+QP	0	15:38:16.612	Core 1	2026.10.27 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+CR	0	15:38:16.612	Core 1	2026.10.27 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+ED	0	15:38:16.612	Core 1	2026.10.27 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+GF	0	15:38:16.612	Core 1	2026.10.27 10:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+IH	0	15:38:16.612	Core 1	2026.10.27 10:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+KK	0	15:38:16.612	Core 1	2026.10.27 10:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+MM	0	15:38:16.612	Core 1	2026.10.27 10:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+OO	0	15:38:16.612	Core 1	2026.10.27 10:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+QQ	0	15:38:16.612	Core 1	2026.10.27 10:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+CS	0	15:38:16.612	Core 1	2026.10.27 10:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+EE	0	15:38:16.612	Core 1	2026.10.27 10:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+GG	0	15:38:16.612	Core 1	2026.10.27 10:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+II	0	15:38:16.612	Core 1	2026.10.27 10:45:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+KH	0	15:38:16.612	Core 1	2026.10.27 10:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+MJ	0	15:38:16.612	Core 1	2026.10.27 10:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+OL	0	15:38:16.612	Core 1	2026.10.27 11:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+QN	0	15:38:16.612	Core 1	2026.10.27 11:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.27 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021203 lots=0.04000000
+JM	0	15:38:16.612	Core 1	2026.10.27 11:06:09   stop loss triggered #10 buy 0.04 USDJPY 157.867 sl: 157.699 tp: 158.119 [#11 sell 0.04 USDJPY at 157.699]
+MK	0	15:38:16.612	Core 1	2026.10.27 11:06:09   deal #11 sell 0.04 USDJPY at 157.694 done (based on order #11)
+EQ	0	15:38:16.612	Core 1	2026.10.27 11:06:09   deal performed [#11 sell 0.04 USDJPY at 157.694]
+CP	0	15:38:16.612	Core 1	2026.10.27 11:06:09   order performed sell 0.04 at 157.694 [#11 sell 0.04 USDJPY at 157.699]
+JQ	0	15:38:16.612	Core 1	2026.10.27 11:06:09   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=157.867 fill=157.694 SL=157.699 TP=158.119 lots=0.04000000
+QN	0	15:38:16.612	Core 1	2026.10.28 00:00:03   ORB [USDJPY / 26021203] Broker day 20261028 equity baseline 986.02
+DN	0	15:38:16.612	Core 1	2026.10.28 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261028 range high=157.930 low=157.825 server [2026.10.28 08:00,2026.10.28 08:30)
+DS	0	15:38:16.612	Core 1	2026.10.28 09:05:00   ORB [USDJPY / 26021203] PASS session weekday
+KQ	0	15:38:16.612	Core 1	2026.10.28 09:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+MN	0	15:38:16.612	Core 1	2026.10.28 09:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+PE	0	15:38:16.612	Core 1	2026.10.28 09:05:00   ORB [USDJPY / 26021203] ORB|0|20261028 confirmed close crossing LONG
+CH	0	15:38:16.612	Core 1	2026.10.28 09:05:00   ORB [USDJPY / 26021203] SIZING budget=4.93010000 final_volume=0.04000000 native_SL_loss=4.13000000 entry=157.988 SL=157.825 currency=USD
+ES	0	15:38:16.612	Core 1	2026.10.28 09:05:00   market buy 0.04 USDJPY sl: 157.825 tp: 158.233 (157.978 / 157.988)
+IO	0	15:38:16.612	Core 1	2026.10.28 09:05:00   deal #12 buy 0.04 USDJPY at 157.988 done (based on order #12)
+FP	0	15:38:16.612	Core 1	2026.10.28 09:05:00   deal performed [#12 buy 0.04 USDJPY at 157.988]
+GF	0	15:38:16.612	Core 1	2026.10.28 09:05:00   order performed buy 0.04 at 157.988 [#12 buy 0.04 USDJPY at 157.988]
+OJ	0	15:38:16.612	Core 1	2026.10.28 09:05:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261028 BUY entry=157.988 SL=157.825 TP=158.233 lots=0.04000000
+MF	0	15:38:16.612	Core 1	2026.10.28 09:05:00   ORB [USDJPY / 26021203] Recovered position 12 original risk=0.163
+NH	0	15:38:16.612	Core 1	2026.10.28 09:05:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=157.988 fill=157.988 SL=157.825 TP=158.233 lots=0.04000000
+CM	0	15:38:16.612	Core 1	2026.10.28 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+EO	0	15:38:16.612	Core 1	2026.10.28 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+GQ	0	15:38:16.612	Core 1	2026.10.28 09:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+IS	0	15:38:16.612	Core 1	2026.10.28 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+KR	0	15:38:16.612	Core 1	2026.10.28 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+MD	0	15:38:16.612	Core 1	2026.10.28 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+OF	0	15:38:16.612	Core 1	2026.10.28 09:40:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+QH	0	15:38:16.612	Core 1	2026.10.28 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+CJ	0	15:38:16.612	Core 1	2026.10.28 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+EL	0	15:38:16.612	Core 1	2026.10.28 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021203 lots=0.04000000
+HS	0	15:38:16.612	Core 1	2026.10.28 09:56:52   stop loss triggered #12 buy 0.04 USDJPY 157.988 sl: 157.825 tp: 158.233 [#13 sell 0.04 USDJPY at 157.825]
+RM	0	15:38:16.612	Core 1	2026.10.28 09:56:52   deal #13 sell 0.04 USDJPY at 157.825 done (based on order #13)
+HS	0	15:38:16.612	Core 1	2026.10.28 09:56:52   deal performed [#13 sell 0.04 USDJPY at 157.825]
+QR	0	15:38:16.612	Core 1	2026.10.28 09:56:52   order performed sell 0.04 at 157.825 [#13 sell 0.04 USDJPY at 157.825]
+CG	0	15:38:16.612	Core 1	2026.10.28 09:56:52   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=157.988 fill=157.825 SL=157.825 TP=158.233 lots=0.04000000
+MP	0	15:38:16.612	Core 1	2026.10.29 00:00:07   ORB [USDJPY / 26021203] Broker day 20261029 equity baseline 981.89
+KL	0	15:38:16.612	Core 1	2026.10.29 08:30:01   ORB [USDJPY / 26021203] ORB|0|20261029 range high=157.909 low=157.810 server [2026.10.29 08:00,2026.10.29 08:30)
+GQ	0	15:38:16.612	Core 1	2026.10.29 09:40:01   ORB [USDJPY / 26021203] PASS session weekday
+HS	0	15:38:16.612	Core 1	2026.10.29 09:40:01   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+RH	0	15:38:16.612	Core 1	2026.10.29 09:40:01   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+LG	0	15:38:16.612	Core 1	2026.10.29 09:40:01   ORB [USDJPY / 26021203] ORB|0|20261029 confirmed close crossing LONG
+HF	0	15:38:16.612	Core 1	2026.10.29 09:40:01   ORB [USDJPY / 26021203] SIZING budget=4.90945000 final_volume=0.05000000 native_SL_loss=4.25000000 entry=157.944 SL=157.810 currency=USD
+EM	0	15:38:16.612	Core 1	2026.10.29 09:40:01   market buy 0.05 USDJPY sl: 157.810 tp: 158.145 (157.934 / 157.944)
+ML	0	15:38:16.612	Core 1	2026.10.29 09:40:01   deal #14 buy 0.05 USDJPY at 157.944 done (based on order #14)
+DF	0	15:38:16.612	Core 1	2026.10.29 09:40:01   deal performed [#14 buy 0.05 USDJPY at 157.944]
+JH	0	15:38:16.612	Core 1	2026.10.29 09:40:01   order performed buy 0.05 at 157.944 [#14 buy 0.05 USDJPY at 157.944]
+PH	0	15:38:16.612	Core 1	2026.10.29 09:40:01   ORB [USDJPY / 26021203] Accepted ORB|0|20261029 BUY entry=157.944 SL=157.810 TP=158.145 lots=0.05000000
+ND	0	15:38:16.612	Core 1	2026.10.29 09:40:01   ORB [USDJPY / 26021203] Recovered position 14 original risk=0.134
+FF	0	15:38:16.612	Core 1	2026.10.29 09:40:01   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=157.944 fill=157.944 SL=157.810 TP=158.145 lots=0.05000000
+HK	0	15:38:16.612	Core 1	2026.10.29 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.29 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021203 lots=0.05000000
+JM	0	15:38:16.612	Core 1	2026.10.29 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.29 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021203 lots=0.05000000
+MQ	0	15:38:16.612	Core 1	2026.10.29 09:50:45   stop loss triggered #14 buy 0.05 USDJPY 157.944 sl: 157.810 tp: 158.145 [#15 sell 0.05 USDJPY at 157.810]
+PN	0	15:38:16.612	Core 1	2026.10.29 09:50:45   deal #15 sell 0.05 USDJPY at 157.810 done (based on order #15)
+DL	0	15:38:16.612	Core 1	2026.10.29 09:50:45   deal performed [#15 sell 0.05 USDJPY at 157.810]
+PE	0	15:38:16.612	Core 1	2026.10.29 09:50:45   order performed sell 0.05 at 157.810 [#15 sell 0.05 USDJPY at 157.810]
+IF	0	15:38:16.612	Core 1	2026.10.29 09:50:45   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=157.944 fill=157.810 SL=157.810 TP=158.145 lots=0.05000000
+MR	0	15:38:16.612	Core 1	2026.10.30 00:00:01   ORB [USDJPY / 26021203] Broker day 20261030 equity baseline 977.64
+QM	0	15:38:16.612	Core 1	2026.10.30 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261030 range high=157.637 low=157.514 server [2026.10.30 08:00,2026.10.30 08:30)
+HP	0	15:38:16.612	Core 1	2026.10.30 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+PR	0	15:38:16.612	Core 1	2026.10.30 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+ID	0	15:38:16.612	Core 1	2026.10.30 09:00:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+OG	0	15:38:16.612	Core 1	2026.10.30 09:25:00   ORB [USDJPY / 26021203] PASS session weekday
+LM	0	15:38:16.612	Core 1	2026.10.30 09:25:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+NR	0	15:38:16.612	Core 1	2026.10.30 09:25:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+DL	0	15:38:16.612	Core 1	2026.10.30 09:25:00   ORB [USDJPY / 26021203] ORB|0|20261030 confirmed close crossing SHORT
+EL	0	15:38:16.612	Core 1	2026.10.30 09:25:00   ORB [USDJPY / 26021203] SIZING budget=4.88820000 final_volume=0.05000000 native_SL_loss=4.82000000 entry=157.485 SL=157.637 currency=USD
+EH	0	15:38:16.612	Core 1	2026.10.30 09:25:00   market sell 0.05 USDJPY sl: 157.637 tp: 157.257 (157.485 / 157.495)
+MM	0	15:38:16.612	Core 1	2026.10.30 09:25:00   deal #16 sell 0.05 USDJPY at 157.485 done (based on order #16)
+HS	0	15:38:16.612	Core 1	2026.10.30 09:25:00   deal performed [#16 sell 0.05 USDJPY at 157.485]
+LR	0	15:38:16.612	Core 1	2026.10.30 09:25:00   order performed sell 0.05 at 157.485 [#16 sell 0.05 USDJPY at 157.485]
+PK	0	15:38:16.612	Core 1	2026.10.30 09:25:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261030 SELL entry=157.485 SL=157.637 TP=157.257 lots=0.05000000
+RR	0	15:38:16.612	Core 1	2026.10.30 09:25:00   ORB [USDJPY / 26021203] Recovered position 16 original risk=0.152
+DP	0	15:38:16.612	Core 1	2026.10.30 09:25:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=157.485 fill=157.485 SL=157.637 TP=157.257 lots=0.05000000
+JP	0	15:38:16.612	Core 1	2026.10.30 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.30 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021203 lots=0.05000000
+LS	0	15:38:16.612	Core 1	2026.10.30 09:35:02   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.30 09:35:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021203 lots=0.05000000
+NE	0	15:38:16.612	Core 1	2026.10.30 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.10.30 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021203 lots=0.05000000
+PJ	0	15:38:16.612	Core 1	2026.10.30 09:44:00   stop loss triggered #16 sell 0.05 USDJPY 157.485 sl: 157.637 tp: 157.257 [#17 buy 0.05 USDJPY at 157.637]
+QI	0	15:38:16.612	Core 1	2026.10.30 09:44:00   deal #17 buy 0.05 USDJPY at 157.637 done (based on order #17)
+IK	0	15:38:16.612	Core 1	2026.10.30 09:44:00   deal performed [#17 buy 0.05 USDJPY at 157.637]
+NM	0	15:38:16.612	Core 1	2026.10.30 09:44:00   order performed buy 0.05 at 157.637 [#17 buy 0.05 USDJPY at 157.637]
+LS	0	15:38:16.612	Core 1	2026.10.30 09:44:00   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=157.485 fill=157.637 SL=157.637 TP=157.257 lots=0.05000000
+KI	0	15:38:16.612	Core 1	2026.11.02 00:05:01   ORB [USDJPY / 26021203] Broker day 20261102 equity baseline 972.82
+KE	0	15:38:16.612	Core 1	2026.11.02 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261102 range high=157.888 low=157.727 server [2026.11.02 08:00,2026.11.02 08:30)
+FH	0	15:38:16.612	Core 1	2026.11.02 10:15:00   ORB [USDJPY / 26021203] PASS session weekday
+IJ	0	15:38:16.612	Core 1	2026.11.02 10:15:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+OQ	0	15:38:16.612	Core 1	2026.11.02 10:15:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+QM	0	15:38:16.612	Core 1	2026.11.02 10:15:00   ORB [USDJPY / 26021203] ORB|0|20261102 confirmed close crossing SHORT
+KO	0	15:38:16.612	Core 1	2026.11.02 10:15:00   ORB [USDJPY / 26021203] SIZING budget=4.86410000 final_volume=0.03000000 native_SL_loss=4.24000000 entry=157.665 SL=157.888 currency=USD
+LI	0	15:38:16.612	Core 1	2026.11.02 10:15:00   market sell 0.03 USDJPY sl: 157.888 tp: 157.330 (157.665 / 157.675)
+JK	0	15:38:16.612	Core 1	2026.11.02 10:15:00   deal #18 sell 0.03 USDJPY at 157.665 done (based on order #18)
+IQ	0	15:38:16.612	Core 1	2026.11.02 10:15:00   deal performed [#18 sell 0.03 USDJPY at 157.665]
+CP	0	15:38:16.612	Core 1	2026.11.02 10:15:00   order performed sell 0.03 at 157.665 [#18 sell 0.03 USDJPY at 157.665]
+MM	0	15:38:16.612	Core 1	2026.11.02 10:15:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261102 SELL entry=157.665 SL=157.888 TP=157.330 lots=0.03000000
+FL	0	15:38:16.612	Core 1	2026.11.02 10:15:00   ORB [USDJPY / 26021203] Recovered position 18 original risk=0.223
+ES	0	15:38:16.612	Core 1	2026.11.02 10:15:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=157.665 fill=157.665 SL=157.888 TP=157.330 lots=0.03000000
+HS	0	15:38:16.612	Core 1	2026.11.02 10:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+FE	0	15:38:16.612	Core 1	2026.11.02 10:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+DG	0	15:38:16.612	Core 1	2026.11.02 10:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+RF	0	15:38:16.612	Core 1	2026.11.02 10:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+PH	0	15:38:16.612	Core 1	2026.11.02 10:40:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+NJ	0	15:38:16.612	Core 1	2026.11.02 10:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+LL	0	15:38:16.612	Core 1	2026.11.02 10:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+JN	0	15:38:16.612	Core 1	2026.11.02 10:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+HP	0	15:38:16.612	Core 1	2026.11.02 11:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+FR	0	15:38:16.612	Core 1	2026.11.02 11:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+DD	0	15:38:16.612	Core 1	2026.11.02 11:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+RG	0	15:38:16.612	Core 1	2026.11.02 11:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+PI	0	15:38:16.612	Core 1	2026.11.02 11:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+NK	0	15:38:16.612	Core 1	2026.11.02 11:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+LM	0	15:38:16.612	Core 1	2026.11.02 11:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.02 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021203 lots=0.03000000
+FR	0	15:38:16.612	Core 1	2026.11.02 11:32:35   stop loss triggered #18 sell 0.03 USDJPY 157.665 sl: 157.888 tp: 157.330 [#19 buy 0.03 USDJPY at 157.888]
+KQ	0	15:38:16.612	Core 1	2026.11.02 11:32:35   deal #19 buy 0.03 USDJPY at 157.888 done (based on order #19)
+IS	0	15:38:16.612	Core 1	2026.11.02 11:32:35   deal performed [#19 buy 0.03 USDJPY at 157.888]
+JE	0	15:38:16.612	Core 1	2026.11.02 11:32:35   order performed buy 0.03 at 157.888 [#19 buy 0.03 USDJPY at 157.888]
+LK	0	15:38:16.612	Core 1	2026.11.02 11:32:35   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=157.665 fill=157.888 SL=157.888 TP=157.330 lots=0.03000000
+FQ	0	15:38:16.612	Core 1	2026.11.03 00:05:31   ORB [USDJPY / 26021203] Broker day 20261103 equity baseline 968.58
+HM	0	15:38:16.612	Core 1	2026.11.03 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261103 range high=157.868 low=157.805 server [2026.11.03 08:00,2026.11.03 08:30)
+KP	0	15:38:16.612	Core 1	2026.11.03 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+PR	0	15:38:16.612	Core 1	2026.11.03 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+JD	0	15:38:16.612	Core 1	2026.11.03 09:20:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+QG	0	15:38:16.612	Core 1	2026.11.03 09:35:00   ORB [USDJPY / 26021203] PASS session weekday
+QM	0	15:38:16.612	Core 1	2026.11.03 09:35:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+PO	0	15:38:16.612	Core 1	2026.11.03 09:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+FN	0	15:38:16.612	Core 1	2026.11.03 10:05:00   ORB [USDJPY / 26021203] PASS session weekday
+JD	0	15:38:16.612	Core 1	2026.11.03 10:05:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+OK	0	15:38:16.612	Core 1	2026.11.03 10:05:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+JJ	0	15:38:16.612	Core 1	2026.11.03 10:05:00   ORB [USDJPY / 26021203] ORB|0|20261103 confirmed close crossing LONG
+GE	0	15:38:16.612	Core 1	2026.11.03 10:05:00   ORB [USDJPY / 26021203] SIZING budget=4.84290000 final_volume=0.08000000 native_SL_loss=4.31000000 entry=157.890 SL=157.805 currency=USD
+PH	0	15:38:16.612	Core 1	2026.11.03 10:05:00   market buy 0.08 USDJPY sl: 157.805 tp: 158.018 (157.879 / 157.890)
+OI	0	15:38:16.612	Core 1	2026.11.03 10:05:00   deal #20 buy 0.08 USDJPY at 157.890 done (based on order #20)
+CK	0	15:38:16.612	Core 1	2026.11.03 10:05:00   deal performed [#20 buy 0.08 USDJPY at 157.890]
+FM	0	15:38:16.612	Core 1	2026.11.03 10:05:00   order performed buy 0.08 at 157.890 [#20 buy 0.08 USDJPY at 157.890]
+NO	0	15:38:16.612	Core 1	2026.11.03 10:05:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261103 BUY entry=157.890 SL=157.805 TP=158.018 lots=0.08000000
+CI	0	15:38:16.612	Core 1	2026.11.03 10:05:00   ORB [USDJPY / 26021203] Recovered position 20 original risk=0.085
+OS	0	15:38:16.612	Core 1	2026.11.03 10:05:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=157.890 fill=157.890 SL=157.805 TP=158.018 lots=0.08000000
+QF	0	15:38:16.612	Core 1	2026.11.03 10:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+KH	0	15:38:16.612	Core 1	2026.11.03 10:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+MJ	0	15:38:16.612	Core 1	2026.11.03 10:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+GM	0	15:38:16.612	Core 1	2026.11.03 10:25:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:25:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+IO	0	15:38:16.612	Core 1	2026.11.03 10:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+CQ	0	15:38:16.612	Core 1	2026.11.03 10:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+ES	0	15:38:16.612	Core 1	2026.11.03 10:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+OE	0	15:38:16.612	Core 1	2026.11.03 10:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+QG	0	15:38:16.612	Core 1	2026.11.03 10:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+KI	0	15:38:16.612	Core 1	2026.11.03 10:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+DJ	0	15:38:16.612	Core 1	2026.11.03 10:56:44   position modified [#20 buy 0.08 USDJPY 157.890 sl: 157.890 tp: 158.018]
+CH	0	15:38:16.612	Core 1	2026.11.03 10:56:44   ORB [USDJPY / 26021203] SL improved to 157.890
+GE	0	15:38:16.612	Core 1	2026.11.03 11:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+IG	0	15:38:16.612	Core 1	2026.11.03 11:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.03 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021203 lots=0.08000000
+ME	0	15:38:16.612	Core 1	2026.11.03 11:06:17   take profit triggered #20 buy 0.08 USDJPY 157.890 sl: 157.890 tp: 158.018 [#21 sell 0.08 USDJPY at 158.018]
+DS	0	15:38:16.612	Core 1	2026.11.03 11:06:17   deal #21 sell 0.08 USDJPY at 158.030 done (based on order #21)
+MI	0	15:38:16.612	Core 1	2026.11.03 11:06:17   deal performed [#21 sell 0.08 USDJPY at 158.030]
+GH	0	15:38:16.612	Core 1	2026.11.03 11:06:17   order performed sell 0.08 at 158.030 [#21 sell 0.08 USDJPY at 158.018]
+RI	0	15:38:16.612	Core 1	2026.11.03 11:06:17   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=157.890 fill=158.030 SL=157.805 TP=158.018 lots=0.08000000
+QG	0	15:38:16.612	Core 1	2026.11.04 00:05:01   ORB [USDJPY / 26021203] Broker day 20261104 equity baseline 975.67
+HF	0	15:38:16.612	Core 1	2026.11.04 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261104 range high=158.205 low=157.980 server [2026.11.04 08:00,2026.11.04 08:30)
+MK	0	15:38:16.612	Core 1	2026.11.04 11:00:00   ORB [USDJPY / 26021203] PASS session weekday
+FI	0	15:38:16.612	Core 1	2026.11.04 11:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+DF	0	15:38:16.612	Core 1	2026.11.04 11:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+LM	0	15:38:16.612	Core 1	2026.11.04 11:00:00   ORB [USDJPY / 26021203] ORB|0|20261104 confirmed close crossing LONG
+HP	0	15:38:16.612	Core 1	2026.11.04 11:00:00   ORB [USDJPY / 26021203] SIZING budget=4.87835000 final_volume=0.03000000 native_SL_loss=4.86000000 entry=158.236 SL=157.980 currency=USD
+KK	0	15:38:16.612	Core 1	2026.11.04 11:00:00   market buy 0.03 USDJPY sl: 157.980 tp: 158.620 (158.226 / 158.236)
+NF	0	15:38:16.612	Core 1	2026.11.04 11:00:00   deal #22 buy 0.03 USDJPY at 158.236 done (based on order #22)
+PH	0	15:38:16.612	Core 1	2026.11.04 11:00:00   deal performed [#22 buy 0.03 USDJPY at 158.236]
+ON	0	15:38:16.612	Core 1	2026.11.04 11:00:00   order performed buy 0.03 at 158.236 [#22 buy 0.03 USDJPY at 158.236]
+IS	0	15:38:16.612	Core 1	2026.11.04 11:00:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261104 BUY entry=158.236 SL=157.980 TP=158.620 lots=0.03000000
+JM	0	15:38:16.612	Core 1	2026.11.04 11:00:00   ORB [USDJPY / 26021203] Recovered position 22 original risk=0.256
+RP	0	15:38:16.612	Core 1	2026.11.04 11:00:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.236 fill=158.236 SL=157.980 TP=158.620 lots=0.03000000
+RR	0	15:38:16.612	Core 1	2026.11.04 11:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+PD	0	15:38:16.612	Core 1	2026.11.04 11:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+NF	0	15:38:16.612	Core 1	2026.11.04 11:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+LH	0	15:38:16.612	Core 1	2026.11.04 11:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+JJ	0	15:38:16.612	Core 1	2026.11.04 11:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+HL	0	15:38:16.612	Core 1	2026.11.04 11:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+FN	0	15:38:16.612	Core 1	2026.11.04 11:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+DP	0	15:38:16.612	Core 1	2026.11.04 11:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+RS	0	15:38:16.612	Core 1	2026.11.04 11:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+PE	0	15:38:16.612	Core 1	2026.11.04 11:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+NG	0	15:38:16.612	Core 1	2026.11.04 11:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+LI	0	15:38:16.612	Core 1	2026.11.04 12:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+JK	0	15:38:16.612	Core 1	2026.11.04 12:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+HM	0	15:38:16.612	Core 1	2026.11.04 12:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+FO	0	15:38:16.612	Core 1	2026.11.04 12:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+DQ	0	15:38:16.612	Core 1	2026.11.04 12:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+RP	0	15:38:16.612	Core 1	2026.11.04 12:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+PR	0	15:38:16.612	Core 1	2026.11.04 12:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+RE	0	15:38:16.612	Core 1	2026.11.04 12:34:10   position modified [#22 buy 0.03 USDJPY 158.236 sl: 158.236 tp: 158.620]
+FE	0	15:38:16.612	Core 1	2026.11.04 12:34:10   ORB [USDJPY / 26021203] SL improved to 158.236
+LQ	0	15:38:16.612	Core 1	2026.11.04 12:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+JS	0	15:38:16.612	Core 1	2026.11.04 12:40:03   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:40:03 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+HE	0	15:38:16.612	Core 1	2026.11.04 12:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+FG	0	15:38:16.612	Core 1	2026.11.04 12:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+DI	0	15:38:16.612	Core 1	2026.11.04 12:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+RH	0	15:38:16.612	Core 1	2026.11.04 13:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+PJ	0	15:38:16.612	Core 1	2026.11.04 13:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+NL	0	15:38:16.612	Core 1	2026.11.04 13:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+LN	0	15:38:16.612	Core 1	2026.11.04 13:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+JP	0	15:38:16.612	Core 1	2026.11.04 13:20:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+HR	0	15:38:16.612	Core 1	2026.11.04 13:25:04   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:25:04 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+FD	0	15:38:16.612	Core 1	2026.11.04 13:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+DF	0	15:38:16.612	Core 1	2026.11.04 13:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+RI	0	15:38:16.612	Core 1	2026.11.04 13:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+PK	0	15:38:16.612	Core 1	2026.11.04 13:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+NM	0	15:38:16.612	Core 1	2026.11.04 13:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+LO	0	15:38:16.612	Core 1	2026.11.04 13:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+JQ	0	15:38:16.612	Core 1	2026.11.04 14:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+HS	0	15:38:16.612	Core 1	2026.11.04 14:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+FE	0	15:38:16.612	Core 1	2026.11.04 14:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+DG	0	15:38:16.612	Core 1	2026.11.04 14:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+RF	0	15:38:16.612	Core 1	2026.11.04 14:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+PH	0	15:38:16.612	Core 1	2026.11.04 14:25:05   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:25:05 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+NJ	0	15:38:16.612	Core 1	2026.11.04 14:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+LL	0	15:38:16.612	Core 1	2026.11.04 14:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+JN	0	15:38:16.612	Core 1	2026.11.04 14:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+HP	0	15:38:16.612	Core 1	2026.11.04 14:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+FR	0	15:38:16.612	Core 1	2026.11.04 14:50:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+DD	0	15:38:16.612	Core 1	2026.11.04 14:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 14:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+RG	0	15:38:16.612	Core 1	2026.11.04 15:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.04 15:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021203 lots=0.03000000
+KD	0	15:38:16.612	Core 1	2026.11.04 15:01:47   stop loss triggered #22 buy 0.03 USDJPY 158.236 sl: 158.236 tp: 158.620 [#23 sell 0.03 USDJPY at 158.236]
+PS	0	15:38:16.612	Core 1	2026.11.04 15:01:47   deal #23 sell 0.03 USDJPY at 158.236 done (based on order #23)
+KJ	0	15:38:16.612	Core 1	2026.11.04 15:01:47   deal performed [#23 sell 0.03 USDJPY at 158.236]
+RH	0	15:38:16.612	Core 1	2026.11.04 15:01:47   order performed sell 0.03 at 158.236 [#23 sell 0.03 USDJPY at 158.236]
+JH	0	15:38:16.612	Core 1	2026.11.04 15:01:47   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=158.236 fill=158.236 SL=157.980 TP=158.620 lots=0.03000000
+RG	0	15:38:16.612	Core 1	2026.11.05 00:05:02   ORB [USDJPY / 26021203] Broker day 20261105 equity baseline 975.67
+GF	0	15:38:16.612	Core 1	2026.11.05 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261105 range high=157.994 low=157.864 server [2026.11.05 08:00,2026.11.05 08:30)
+EK	0	15:38:16.612	Core 1	2026.11.05 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+JH	0	15:38:16.612	Core 1	2026.11.05 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+PF	0	15:38:16.612	Core 1	2026.11.05 09:20:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+CM	0	15:38:16.612	Core 1	2026.11.05 09:20:00   ORB [USDJPY / 26021203] ORB|0|20261105 confirmed close crossing LONG
+PQ	0	15:38:16.612	Core 1	2026.11.05 09:20:00   ORB [USDJPY / 26021203] SIZING budget=4.87835000 final_volume=0.04000000 native_SL_loss=3.95000000 entry=158.020 SL=157.864 currency=USD
+LK	0	15:38:16.612	Core 1	2026.11.05 09:20:00   market buy 0.04 USDJPY sl: 157.864 tp: 158.254 (158.010 / 158.020)
+PF	0	15:38:16.612	Core 1	2026.11.05 09:20:00   deal #24 buy 0.04 USDJPY at 158.020 done (based on order #24)
+HH	0	15:38:16.612	Core 1	2026.11.05 09:20:00   deal performed [#24 buy 0.04 USDJPY at 158.020]
+IN	0	15:38:16.612	Core 1	2026.11.05 09:20:00   order performed buy 0.04 at 158.020 [#24 buy 0.04 USDJPY at 158.020]
+DS	0	15:38:16.612	Core 1	2026.11.05 09:20:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261105 BUY entry=158.020 SL=157.864 TP=158.254 lots=0.04000000
+MM	0	15:38:16.612	Core 1	2026.11.05 09:20:00   ORB [USDJPY / 26021203] Recovered position 24 original risk=0.156
+OP	0	15:38:16.612	Core 1	2026.11.05 09:20:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.020 fill=158.020 SL=157.864 TP=158.254 lots=0.04000000
+MR	0	15:38:16.612	Core 1	2026.11.05 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+OD	0	15:38:16.612	Core 1	2026.11.05 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+QF	0	15:38:16.612	Core 1	2026.11.05 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+CH	0	15:38:16.612	Core 1	2026.11.05 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+EJ	0	15:38:16.612	Core 1	2026.11.05 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+GL	0	15:38:16.612	Core 1	2026.11.05 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+NO	0	15:38:16.612	Core 1	2026.11.05 09:52:57   position modified [#24 buy 0.04 USDJPY 158.020 sl: 158.020 tp: 158.254]
+GO	0	15:38:16.612	Core 1	2026.11.05 09:52:57   ORB [USDJPY / 26021203] SL improved to 158.020
+KH	0	15:38:16.612	Core 1	2026.11.05 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+MJ	0	15:38:16.612	Core 1	2026.11.05 10:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+OL	0	15:38:16.612	Core 1	2026.11.05 10:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+QN	0	15:38:16.612	Core 1	2026.11.05 10:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+CP	0	15:38:16.612	Core 1	2026.11.05 10:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+ER	0	15:38:16.612	Core 1	2026.11.05 10:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+GD	0	15:38:16.612	Core 1	2026.11.05 10:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+IF	0	15:38:16.612	Core 1	2026.11.05 10:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.05 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021203 lots=0.04000000
+PE	0	15:38:16.612	Core 1	2026.11.05 10:30:52   take profit triggered #24 buy 0.04 USDJPY 158.020 sl: 158.020 tp: 158.254 [#25 sell 0.04 USDJPY at 158.254]
+MS	0	15:38:16.612	Core 1	2026.11.05 10:30:52   deal #25 sell 0.04 USDJPY at 158.254 done (based on order #25)
+HI	0	15:38:16.612	Core 1	2026.11.05 10:30:52   deal performed [#25 sell 0.04 USDJPY at 158.254]
+PH	0	15:38:16.612	Core 1	2026.11.05 10:30:52   order performed sell 0.04 at 158.254 [#25 sell 0.04 USDJPY at 158.254]
+HI	0	15:38:16.612	Core 1	2026.11.05 10:30:52   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=158.020 fill=158.254 SL=157.864 TP=158.254 lots=0.04000000
+IF	0	15:38:16.612	Core 1	2026.11.06 00:05:31   ORB [USDJPY / 26021203] Broker day 20261106 equity baseline 981.58
+IF	0	15:38:16.612	Core 1	2026.11.06 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261106 range high=157.931 low=157.739 server [2026.11.06 08:00,2026.11.06 08:30)
+PK	0	15:38:16.612	Core 1	2026.11.06 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+PI	0	15:38:16.612	Core 1	2026.11.06 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+IF	0	15:38:16.612	Core 1	2026.11.06 08:45:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+OM	0	15:38:16.612	Core 1	2026.11.06 08:45:00   ORB [USDJPY / 26021203] ORB|0|20261106 confirmed close crossing LONG
+KP	0	15:38:16.612	Core 1	2026.11.06 08:45:00   ORB [USDJPY / 26021203] SIZING budget=4.90790000 final_volume=0.02000000 native_SL_loss=3.71000000 entry=158.032 SL=157.739 currency=USD
+OK	0	15:38:16.612	Core 1	2026.11.06 08:45:00   market buy 0.02 USDJPY sl: 157.739 tp: 158.472 (158.021 / 158.032)
+FF	0	15:38:16.612	Core 1	2026.11.06 08:45:00   deal #26 buy 0.02 USDJPY at 158.032 done (based on order #26)
+LH	0	15:38:16.612	Core 1	2026.11.06 08:45:00   deal performed [#26 buy 0.02 USDJPY at 158.032]
+RN	0	15:38:16.612	Core 1	2026.11.06 08:45:00   order performed buy 0.02 at 158.032 [#26 buy 0.02 USDJPY at 158.032]
+PR	0	15:38:16.612	Core 1	2026.11.06 08:45:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261106 BUY entry=158.032 SL=157.739 TP=158.472 lots=0.02000000
+PN	0	15:38:16.612	Core 1	2026.11.06 08:45:00   ORB [USDJPY / 26021203] Recovered position 26 original risk=0.293
+KP	0	15:38:16.612	Core 1	2026.11.06 08:45:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.032 fill=158.032 SL=157.739 TP=158.472 lots=0.02000000
+EE	0	15:38:16.612	Core 1	2026.11.06 08:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+CG	0	15:38:16.612	Core 1	2026.11.06 08:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+QF	0	15:38:16.612	Core 1	2026.11.06 09:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+OH	0	15:38:16.612	Core 1	2026.11.06 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+MJ	0	15:38:16.612	Core 1	2026.11.06 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+KL	0	15:38:16.612	Core 1	2026.11.06 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+IN	0	15:38:16.612	Core 1	2026.11.06 09:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+GP	0	15:38:16.612	Core 1	2026.11.06 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+ER	0	15:38:16.612	Core 1	2026.11.06 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+CD	0	15:38:16.612	Core 1	2026.11.06 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021203 lots=0.02000000
+MJ	0	15:38:16.612	Core 1	2026.11.06 09:37:39   stop loss triggered #26 buy 0.02 USDJPY 158.032 sl: 157.739 tp: 158.472 [#27 sell 0.02 USDJPY at 157.739]
+KE	0	15:38:16.612	Core 1	2026.11.06 09:37:39   deal #27 sell 0.02 USDJPY at 157.739 done (based on order #27)
+HK	0	15:38:16.612	Core 1	2026.11.06 09:37:39   deal performed [#27 sell 0.02 USDJPY at 157.739]
+MJ	0	15:38:16.612	Core 1	2026.11.06 09:37:39   order performed sell 0.02 at 157.739 [#27 sell 0.02 USDJPY at 157.739]
+DO	0	15:38:16.612	Core 1	2026.11.06 09:37:39   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=158.032 fill=157.739 SL=157.739 TP=158.472 lots=0.02000000
+EI	0	15:38:16.612	Core 1	2026.11.09 00:05:01   ORB [USDJPY / 26021203] Broker day 20261109 equity baseline 977.87
+FD	0	15:38:16.612	Core 1	2026.11.09 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261109 range high=158.290 low=158.217 server [2026.11.09 08:00,2026.11.09 08:30)
+MI	0	15:38:16.612	Core 1	2026.11.09 08:50:00   ORB [USDJPY / 26021203] PASS session weekday
+FK	0	15:38:16.612	Core 1	2026.11.09 08:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+LM	0	15:38:16.612	Core 1	2026.11.09 08:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+GO	0	15:38:16.612	Core 1	2026.11.10 00:05:10   ORB [USDJPY / 26021203] Broker day 20261110 equity baseline 977.87
+PO	0	15:38:16.612	Core 1	2026.11.10 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261110 range high=158.090 low=158.002 server [2026.11.10 08:00,2026.11.10 08:30)
+JS	0	15:38:16.612	Core 1	2026.11.10 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+EP	0	15:38:16.612	Core 1	2026.11.10 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CO	0	15:38:16.612	Core 1	2026.11.10 08:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+LH	0	15:38:16.612	Core 1	2026.11.10 08:35:00   ORB [USDJPY / 26021203] ORB|0|20261110 confirmed close crossing SHORT
+PI	0	15:38:16.612	Core 1	2026.11.10 08:35:00   ORB [USDJPY / 26021203] SIZING budget=4.88935000 final_volume=0.05000000 native_SL_loss=4.08000000 entry=157.961 SL=158.090 currency=USD
+NS	0	15:38:16.612	Core 1	2026.11.10 08:35:00   market sell 0.05 USDJPY sl: 158.090 tp: 157.767 (157.961 / 157.971)
+IQ	0	15:38:16.612	Core 1	2026.11.10 08:35:00   deal #28 sell 0.05 USDJPY at 157.961 done (based on order #28)
+GO	0	15:38:16.612	Core 1	2026.11.10 08:35:00   deal performed [#28 sell 0.05 USDJPY at 157.961]
+RF	0	15:38:16.612	Core 1	2026.11.10 08:35:00   order performed sell 0.05 at 157.961 [#28 sell 0.05 USDJPY at 157.961]
+CG	0	15:38:16.612	Core 1	2026.11.10 08:35:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261110 SELL entry=157.961 SL=158.090 TP=157.767 lots=0.05000000
+HF	0	15:38:16.612	Core 1	2026.11.10 08:35:00   ORB [USDJPY / 26021203] Recovered position 28 original risk=0.129
+KE	0	15:38:16.612	Core 1	2026.11.10 08:35:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=157.961 fill=157.961 SL=158.090 TP=157.767 lots=0.05000000
+RM	0	15:38:16.612	Core 1	2026.11.10 08:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 08:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+DO	0	15:38:16.612	Core 1	2026.11.10 08:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+FQ	0	15:38:16.612	Core 1	2026.11.10 08:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+HS	0	15:38:16.612	Core 1	2026.11.10 08:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+JE	0	15:38:16.612	Core 1	2026.11.10 09:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+LD	0	15:38:16.612	Core 1	2026.11.10 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+NF	0	15:38:16.612	Core 1	2026.11.10 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+PH	0	15:38:16.612	Core 1	2026.11.10 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+RJ	0	15:38:16.612	Core 1	2026.11.10 09:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+DL	0	15:38:16.612	Core 1	2026.11.10 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+FN	0	15:38:16.612	Core 1	2026.11.10 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+HP	0	15:38:16.612	Core 1	2026.11.10 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+JR	0	15:38:16.612	Core 1	2026.11.10 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+LE	0	15:38:16.612	Core 1	2026.11.10 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+NG	0	15:38:16.612	Core 1	2026.11.10 09:50:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+PI	0	15:38:16.612	Core 1	2026.11.10 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+RK	0	15:38:16.612	Core 1	2026.11.10 10:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+DM	0	15:38:16.612	Core 1	2026.11.10 10:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021203 lots=0.05000000
+KR	0	15:38:16.612	Core 1	2026.11.10 10:05:51   stop loss triggered #28 sell 0.05 USDJPY 157.961 sl: 158.090 tp: 157.767 [#29 buy 0.05 USDJPY at 158.090]
+JQ	0	15:38:16.612	Core 1	2026.11.10 10:05:51   deal #29 buy 0.05 USDJPY at 158.091 done (based on order #29)
+MS	0	15:38:16.612	Core 1	2026.11.10 10:05:51   deal performed [#29 buy 0.05 USDJPY at 158.091]
+FE	0	15:38:16.612	Core 1	2026.11.10 10:05:51   order performed buy 0.05 at 158.091 [#29 buy 0.05 USDJPY at 158.090]
+LH	0	15:38:16.612	Core 1	2026.11.10 10:05:51   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=157.961 fill=158.091 SL=158.090 TP=157.767 lots=0.05000000
+KR	0	15:38:16.612	Core 1	2026.11.11 00:05:10   ORB [USDJPY / 26021203] Broker day 20261111 equity baseline 973.76
+DM	0	15:38:16.612	Core 1	2026.11.11 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261111 range high=158.868 low=158.803 server [2026.11.11 08:00,2026.11.11 08:30)
+EP	0	15:38:16.612	Core 1	2026.11.11 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+NR	0	15:38:16.612	Core 1	2026.11.11 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+LI	0	15:38:16.612	Core 1	2026.11.11 08:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+HH	0	15:38:16.612	Core 1	2026.11.11 08:40:00   ORB [USDJPY / 26021203] ORB|0|20261111 confirmed close crossing LONG
+PG	0	15:38:16.612	Core 1	2026.11.11 08:40:00   ORB [USDJPY / 26021203] SIZING budget=4.86880000 final_volume=0.08000000 native_SL_loss=4.69000000 entry=158.896 SL=158.803 currency=USD
+QN	0	15:38:16.612	Core 1	2026.11.11 08:40:00   market buy 0.08 USDJPY sl: 158.803 tp: 159.036 (158.886 / 158.896)
+KK	0	15:38:16.612	Core 1	2026.11.11 08:40:00   deal #30 buy 0.08 USDJPY at 158.896 done (based on order #30)
+PE	0	15:38:16.612	Core 1	2026.11.11 08:40:00   deal performed [#30 buy 0.08 USDJPY at 158.896]
+JK	0	15:38:16.612	Core 1	2026.11.11 08:40:00   order performed buy 0.08 at 158.896 [#30 buy 0.08 USDJPY at 158.896]
+GN	0	15:38:16.612	Core 1	2026.11.11 08:40:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261111 BUY entry=158.896 SL=158.803 TP=159.036 lots=0.08000000
+JJ	0	15:38:16.612	Core 1	2026.11.11 08:40:00   ORB [USDJPY / 26021203] Recovered position 30 original risk=0.093
+LE	0	15:38:16.612	Core 1	2026.11.11 08:40:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=158.896 fill=158.896 SL=158.803 TP=159.036 lots=0.08000000
+GI	0	15:38:16.612	Core 1	2026.11.11 08:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021203 lots=0.08000000
+IK	0	15:38:16.612	Core 1	2026.11.11 08:50:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021203 lots=0.08000000
+CM	0	15:38:16.612	Core 1	2026.11.11 08:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021203 lots=0.08000000
+EO	0	15:38:16.612	Core 1	2026.11.11 09:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.11 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021203 lots=0.08000000
+KL	0	15:38:16.612	Core 1	2026.11.11 09:03:46   stop loss triggered #30 buy 0.08 USDJPY 158.896 sl: 158.803 tp: 159.036 [#31 sell 0.08 USDJPY at 158.803]
+ML	0	15:38:16.612	Core 1	2026.11.11 09:03:46   deal #31 sell 0.08 USDJPY at 158.803 done (based on order #31)
+CR	0	15:38:16.612	Core 1	2026.11.11 09:03:46   deal performed [#31 sell 0.08 USDJPY at 158.803]
+OS	0	15:38:16.612	Core 1	2026.11.11 09:03:46   order performed sell 0.08 at 158.803 [#31 sell 0.08 USDJPY at 158.803]
+LP	0	15:38:16.612	Core 1	2026.11.11 09:03:46   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=158.896 fill=158.803 SL=158.803 TP=159.036 lots=0.08000000
+PO	0	15:38:16.612	Core 1	2026.11.12 00:05:01   ORB [USDJPY / 26021203] Broker day 20261112 equity baseline 969.07
+CO	0	15:38:16.612	Core 1	2026.11.12 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261112 range high=159.833 low=159.693 server [2026.11.12 08:00,2026.11.12 08:30)
+LR	0	15:38:16.612	Core 1	2026.11.12 08:40:00   ORB [USDJPY / 26021203] PASS session weekday
+CP	0	15:38:16.612	Core 1	2026.11.12 08:40:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+EO	0	15:38:16.612	Core 1	2026.11.12 08:40:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+PF	0	15:38:16.612	Core 1	2026.11.12 08:40:00   ORB [USDJPY / 26021203] ORB|0|20261112 confirmed close crossing LONG
+KI	0	15:38:16.612	Core 1	2026.11.12 08:40:00   ORB [USDJPY / 26021203] SIZING budget=4.84535000 final_volume=0.04000000 native_SL_loss=4.36000000 entry=159.867 SL=159.693 currency=USD
+LL	0	15:38:16.612	Core 1	2026.11.12 08:40:00   market buy 0.04 USDJPY sl: 159.693 tp: 160.128 (159.857 / 159.867)
+CN	0	15:38:16.612	Core 1	2026.11.12 08:40:00   deal #32 buy 0.04 USDJPY at 159.867 done (based on order #32)
+JG	0	15:38:16.612	Core 1	2026.11.12 08:40:00   deal performed [#32 buy 0.04 USDJPY at 159.867]
+QI	0	15:38:16.612	Core 1	2026.11.12 08:40:00   order performed buy 0.04 at 159.867 [#32 buy 0.04 USDJPY at 159.867]
+PK	0	15:38:16.612	Core 1	2026.11.12 08:40:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261112 BUY entry=159.867 SL=159.693 TP=160.128 lots=0.04000000
+IE	0	15:38:16.612	Core 1	2026.11.12 08:40:00   ORB [USDJPY / 26021203] Recovered position 32 original risk=0.174
+OG	0	15:38:16.612	Core 1	2026.11.12 08:40:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=159.867 fill=159.867 SL=159.693 TP=160.128 lots=0.04000000
+CJ	0	15:38:16.612	Core 1	2026.11.12 08:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+EL	0	15:38:16.612	Core 1	2026.11.12 08:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+GN	0	15:38:16.612	Core 1	2026.11.12 08:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+IP	0	15:38:16.612	Core 1	2026.11.12 09:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+KS	0	15:38:16.612	Core 1	2026.11.12 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+ME	0	15:38:16.612	Core 1	2026.11.12 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+OG	0	15:38:16.612	Core 1	2026.11.12 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+QI	0	15:38:16.612	Core 1	2026.11.12 09:20:04   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:20:04 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+CK	0	15:38:16.612	Core 1	2026.11.12 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+EM	0	15:38:16.612	Core 1	2026.11.12 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+GO	0	15:38:16.612	Core 1	2026.11.12 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+IQ	0	15:38:16.612	Core 1	2026.11.12 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+KP	0	15:38:16.612	Core 1	2026.11.12 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+MR	0	15:38:16.612	Core 1	2026.11.12 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+OD	0	15:38:16.612	Core 1	2026.11.12 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021203 lots=0.04000000
+QK	0	15:38:16.612	Core 1	2026.11.12 09:57:47   stop loss triggered #32 buy 0.04 USDJPY 159.867 sl: 159.693 tp: 160.128 [#33 sell 0.04 USDJPY at 159.693]
+HE	0	15:38:16.612	Core 1	2026.11.12 09:57:47   deal #33 sell 0.04 USDJPY at 159.693 done (based on order #33)
+LK	0	15:38:16.612	Core 1	2026.11.12 09:57:47   deal performed [#33 sell 0.04 USDJPY at 159.693]
+NJ	0	15:38:16.612	Core 1	2026.11.12 09:57:47   order performed sell 0.04 at 159.693 [#33 sell 0.04 USDJPY at 159.693]
+RO	0	15:38:16.612	Core 1	2026.11.12 09:57:47   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=159.867 fill=159.693 SL=159.693 TP=160.128 lots=0.04000000
+PH	0	15:38:16.612	Core 1	2026.11.13 00:05:21   ORB [USDJPY / 26021203] Broker day 20261113 equity baseline 964.71
+QD	0	15:38:16.612	Core 1	2026.11.13 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261113 range high=160.190 low=159.956 server [2026.11.13 08:00,2026.11.13 08:30)
+GJ	0	15:38:16.612	Core 1	2026.11.13 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+CK	0	15:38:16.612	Core 1	2026.11.13 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=11.00 max=40.00
+NM	0	15:38:16.612	Core 1	2026.11.13 08:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+HN	0	15:38:16.612	Core 1	2026.11.16 00:05:01   ORB [USDJPY / 26021203] Broker day 20261116 equity baseline 964.71
+JN	0	15:38:16.612	Core 1	2026.11.16 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261116 range high=159.498 low=159.367 server [2026.11.16 08:00,2026.11.16 08:30)
+MS	0	15:38:16.612	Core 1	2026.11.16 08:35:01   ORB [USDJPY / 26021203] PASS session weekday
+NQ	0	15:38:16.612	Core 1	2026.11.16 08:35:01   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+DN	0	15:38:16.612	Core 1	2026.11.16 08:35:01   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+ME	0	15:38:16.612	Core 1	2026.11.16 08:35:01   ORB [USDJPY / 26021203] ORB|0|20261116 confirmed close crossing LONG
+EH	0	15:38:16.612	Core 1	2026.11.16 08:35:01   ORB [USDJPY / 26021203] SIZING budget=4.82355000 final_volume=0.04000000 native_SL_loss=4.74000000 entry=159.556 SL=159.367 currency=USD
+FS	0	15:38:16.612	Core 1	2026.11.16 08:35:01   market buy 0.04 USDJPY sl: 159.367 tp: 159.840 (159.546 / 159.556)
+GN	0	15:38:16.612	Core 1	2026.11.16 08:35:01   deal #34 buy 0.04 USDJPY at 159.556 done (based on order #34)
+PP	0	15:38:16.612	Core 1	2026.11.16 08:35:01   deal performed [#34 buy 0.04 USDJPY at 159.556]
+NF	0	15:38:16.612	Core 1	2026.11.16 08:35:01   order performed buy 0.04 at 159.556 [#34 buy 0.04 USDJPY at 159.556]
+IJ	0	15:38:16.612	Core 1	2026.11.16 08:35:01   ORB [USDJPY / 26021203] Accepted ORB|0|20261116 BUY entry=159.556 SL=159.367 TP=159.840 lots=0.04000000
+DF	0	15:38:16.612	Core 1	2026.11.16 08:35:01   ORB [USDJPY / 26021203] Recovered position 34 original risk=0.189
+GH	0	15:38:16.612	Core 1	2026.11.16 08:35:01   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=159.556 fill=159.556 SL=159.367 TP=159.840 lots=0.04000000
+GM	0	15:38:16.612	Core 1	2026.11.16 08:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 08:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+IO	0	15:38:16.612	Core 1	2026.11.16 08:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+KN	0	15:38:16.612	Core 1	2026.11.16 08:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+MP	0	15:38:16.612	Core 1	2026.11.16 08:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+OR	0	15:38:16.612	Core 1	2026.11.16 09:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+QD	0	15:38:16.612	Core 1	2026.11.16 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+CF	0	15:38:16.612	Core 1	2026.11.16 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+EH	0	15:38:16.612	Core 1	2026.11.16 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+GJ	0	15:38:16.612	Core 1	2026.11.16 09:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+IL	0	15:38:16.612	Core 1	2026.11.16 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+KO	0	15:38:16.612	Core 1	2026.11.16 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+MQ	0	15:38:16.612	Core 1	2026.11.16 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+OS	0	15:38:16.612	Core 1	2026.11.16 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+QE	0	15:38:16.612	Core 1	2026.11.16 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021203 lots=0.04000000
+CJ	0	15:38:16.612	Core 1	2026.11.16 09:49:39   stop loss triggered #34 buy 0.04 USDJPY 159.556 sl: 159.367 tp: 159.840 [#35 sell 0.04 USDJPY at 159.367]
+QF	0	15:38:16.612	Core 1	2026.11.16 09:49:39   deal #35 sell 0.04 USDJPY at 159.366 done (based on order #35)
+CD	0	15:38:16.612	Core 1	2026.11.16 09:49:39   deal performed [#35 sell 0.04 USDJPY at 159.366]
+KM	0	15:38:16.612	Core 1	2026.11.16 09:49:39   order performed sell 0.04 at 159.366 [#35 sell 0.04 USDJPY at 159.367]
+ON	0	15:38:16.612	Core 1	2026.11.16 09:49:39   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=159.556 fill=159.366 SL=159.367 TP=159.840 lots=0.04000000
+DI	0	15:38:16.612	Core 1	2026.11.17 00:05:26   ORB [USDJPY / 26021203] Broker day 20261117 equity baseline 959.94
+OE	0	15:38:16.612	Core 1	2026.11.17 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261117 range high=159.279 low=159.073 server [2026.11.17 08:00,2026.11.17 08:30)
+LH	0	15:38:16.612	Core 1	2026.11.17 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+CJ	0	15:38:16.612	Core 1	2026.11.17 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+EQ	0	15:38:16.612	Core 1	2026.11.17 09:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+KP	0	15:38:16.612	Core 1	2026.11.17 09:00:00   ORB [USDJPY / 26021203] ORB|0|20261117 confirmed close crossing LONG
+NO	0	15:38:16.612	Core 1	2026.11.17 09:00:00   ORB [USDJPY / 26021203] SIZING budget=4.79970000 final_volume=0.03000000 native_SL_loss=4.39000000 entry=159.306 SL=159.073 currency=USD
+LF	0	15:38:16.612	Core 1	2026.11.17 09:00:00   market buy 0.03 USDJPY sl: 159.073 tp: 159.656 (159.296 / 159.306)
+ND	0	15:38:16.612	Core 1	2026.11.17 09:00:00   deal #36 buy 0.03 USDJPY at 159.306 done (based on order #36)
+KM	0	15:38:16.612	Core 1	2026.11.17 09:00:00   deal performed [#36 buy 0.03 USDJPY at 159.306]
+MS	0	15:38:16.612	Core 1	2026.11.17 09:00:00   order performed buy 0.03 at 159.306 [#36 buy 0.03 USDJPY at 159.306]
+RQ	0	15:38:16.612	Core 1	2026.11.17 09:00:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261117 BUY entry=159.306 SL=159.073 TP=159.656 lots=0.03000000
+ES	0	15:38:16.612	Core 1	2026.11.17 09:00:00   ORB [USDJPY / 26021203] Recovered position 36 original risk=0.233
+JM	0	15:38:16.612	Core 1	2026.11.17 09:00:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=159.306 fill=159.306 SL=159.073 TP=159.656 lots=0.03000000
+JP	0	15:38:16.612	Core 1	2026.11.17 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+HR	0	15:38:16.612	Core 1	2026.11.17 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+FD	0	15:38:16.612	Core 1	2026.11.17 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+DF	0	15:38:16.612	Core 1	2026.11.17 09:20:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+RI	0	15:38:16.612	Core 1	2026.11.17 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+PK	0	15:38:16.612	Core 1	2026.11.17 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+NM	0	15:38:16.612	Core 1	2026.11.17 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+LO	0	15:38:16.612	Core 1	2026.11.17 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+JQ	0	15:38:16.612	Core 1	2026.11.17 09:45:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+HS	0	15:38:16.612	Core 1	2026.11.17 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+FE	0	15:38:16.612	Core 1	2026.11.17 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+DG	0	15:38:16.612	Core 1	2026.11.17 10:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+RF	0	15:38:16.612	Core 1	2026.11.17 10:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+PH	0	15:38:16.612	Core 1	2026.11.17 10:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+NJ	0	15:38:16.612	Core 1	2026.11.17 10:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+LL	0	15:38:16.612	Core 1	2026.11.17 10:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+JN	0	15:38:16.612	Core 1	2026.11.17 10:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+HP	0	15:38:16.612	Core 1	2026.11.17 10:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+FR	0	15:38:16.612	Core 1	2026.11.17 10:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+DD	0	15:38:16.612	Core 1	2026.11.17 10:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+RG	0	15:38:16.612	Core 1	2026.11.17 10:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+PI	0	15:38:16.612	Core 1	2026.11.17 10:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+NK	0	15:38:16.612	Core 1	2026.11.17 10:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021203 lots=0.03000000
+LP	0	15:38:16.612	Core 1	2026.11.17 10:57:23   stop loss triggered #36 buy 0.03 USDJPY 159.306 sl: 159.073 tp: 159.656 [#37 sell 0.03 USDJPY at 159.073]
+QP	0	15:38:16.612	Core 1	2026.11.17 10:57:23   deal #37 sell 0.03 USDJPY at 159.069 done (based on order #37)
+IN	0	15:38:16.612	Core 1	2026.11.17 10:57:23   deal performed [#37 sell 0.03 USDJPY at 159.069]
+NG	0	15:38:16.612	Core 1	2026.11.17 10:57:23   order performed sell 0.03 at 159.069 [#37 sell 0.03 USDJPY at 159.073]
+GD	0	15:38:16.612	Core 1	2026.11.17 10:57:23   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=159.306 fill=159.069 SL=159.073 TP=159.656 lots=0.03000000
+PS	0	15:38:16.612	Core 1	2026.11.18 00:05:04   ORB [USDJPY / 26021203] Broker day 20261118 equity baseline 955.47
+CK	0	15:38:16.612	Core 1	2026.11.18 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261118 range high=159.365 low=159.240 server [2026.11.18 08:00,2026.11.18 08:30)
+MO	0	15:38:16.612	Core 1	2026.11.18 09:20:00   ORB [USDJPY / 26021203] PASS session weekday
+RD	0	15:38:16.612	Core 1	2026.11.18 09:20:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+HF	0	15:38:16.612	Core 1	2026.11.18 09:20:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+LF	0	15:38:16.612	Core 1	2026.11.18 09:30:00   ORB [USDJPY / 26021203] PASS session weekday
+KO	0	15:38:16.612	Core 1	2026.11.18 09:30:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+MN	0	15:38:16.612	Core 1	2026.11.18 09:30:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+EM	0	15:38:16.612	Core 1	2026.11.18 10:35:00   ORB [USDJPY / 26021203] PASS session weekday
+JF	0	15:38:16.612	Core 1	2026.11.18 10:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+HI	0	15:38:16.612	Core 1	2026.11.18 10:35:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+FD	0	15:38:16.612	Core 1	2026.11.18 11:05:01   ORB [USDJPY / 26021203] PASS session weekday
+MN	0	15:38:16.612	Core 1	2026.11.18 11:05:01   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+CP	0	15:38:16.612	Core 1	2026.11.18 11:05:01   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+OD	0	15:38:16.612	Core 1	2026.11.19 00:05:05   ORB [USDJPY / 26021203] Broker day 20261119 equity baseline 955.47
+IH	0	15:38:16.612	Core 1	2026.11.19 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261119 range high=159.562 low=159.472 server [2026.11.19 08:00,2026.11.19 08:30)
+LN	0	15:38:16.612	Core 1	2026.11.19 09:00:00   ORB [USDJPY / 26021203] PASS session weekday
+OG	0	15:38:16.612	Core 1	2026.11.19 09:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+QD	0	15:38:16.612	Core 1	2026.11.19 09:00:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+IJ	0	15:38:16.612	Core 1	2026.11.19 09:00:00   ORB [USDJPY / 26021203] ORB|0|20261119 confirmed close crossing LONG
+PR	0	15:38:16.612	Core 1	2026.11.19 09:00:00   ORB [USDJPY / 26021203] SIZING budget=4.77735000 final_volume=0.05000000 native_SL_loss=4.14000000 entry=159.604 SL=159.472 currency=USD
+RI	0	15:38:16.612	Core 1	2026.11.19 09:00:00   market buy 0.05 USDJPY sl: 159.472 tp: 159.802 (159.594 / 159.604)
+II	0	15:38:16.612	Core 1	2026.11.19 09:00:00   deal #38 buy 0.05 USDJPY at 159.604 done (based on order #38)
+NJ	0	15:38:16.612	Core 1	2026.11.19 09:00:00   deal performed [#38 buy 0.05 USDJPY at 159.604]
+KL	0	15:38:16.612	Core 1	2026.11.19 09:00:00   order performed buy 0.05 at 159.604 [#38 buy 0.05 USDJPY at 159.604]
+ML	0	15:38:16.612	Core 1	2026.11.19 09:00:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261119 BUY entry=159.604 SL=159.472 TP=159.802 lots=0.05000000
+QH	0	15:38:16.612	Core 1	2026.11.19 09:00:00   ORB [USDJPY / 26021203] Recovered position 38 original risk=0.132
+FR	0	15:38:16.612	Core 1	2026.11.19 09:00:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=159.604 fill=159.604 SL=159.472 TP=159.802 lots=0.05000000
+RG	0	15:38:16.612	Core 1	2026.11.19 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+DI	0	15:38:16.612	Core 1	2026.11.19 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+FK	0	15:38:16.612	Core 1	2026.11.19 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+HM	0	15:38:16.612	Core 1	2026.11.19 09:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+JO	0	15:38:16.612	Core 1	2026.11.19 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+LN	0	15:38:16.612	Core 1	2026.11.19 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+NP	0	15:38:16.612	Core 1	2026.11.19 09:35:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:35:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+PR	0	15:38:16.612	Core 1	2026.11.19 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+RD	0	15:38:16.612	Core 1	2026.11.19 09:45:04   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:45:04 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+DF	0	15:38:16.612	Core 1	2026.11.19 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+HI	0	15:38:16.612	Core 1	2026.11.19 09:52:23   position modified [#38 buy 0.05 USDJPY 159.604 sl: 159.604 tp: 159.802]
+RI	0	15:38:16.612	Core 1	2026.11.19 09:52:23   ORB [USDJPY / 26021203] SL improved to 159.604
+HE	0	15:38:16.612	Core 1	2026.11.19 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+JG	0	15:38:16.612	Core 1	2026.11.19 10:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+LF	0	15:38:16.612	Core 1	2026.11.19 10:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+NH	0	15:38:16.612	Core 1	2026.11.19 10:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+PJ	0	15:38:16.612	Core 1	2026.11.19 10:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+RL	0	15:38:16.612	Core 1	2026.11.19 10:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+DN	0	15:38:16.612	Core 1	2026.11.19 10:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+FP	0	15:38:16.612	Core 1	2026.11.19 10:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+HR	0	15:38:16.612	Core 1	2026.11.19 10:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+JD	0	15:38:16.612	Core 1	2026.11.19 10:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+LG	0	15:38:16.612	Core 1	2026.11.19 10:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+NI	0	15:38:16.612	Core 1	2026.11.19 10:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+PK	0	15:38:16.612	Core 1	2026.11.19 10:55:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 10:55:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+RM	0	15:38:16.612	Core 1	2026.11.19 11:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+DO	0	15:38:16.612	Core 1	2026.11.19 11:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.19 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021203 lots=0.05000000
+MM	0	15:38:16.612	Core 1	2026.11.19 11:06:30   take profit triggered #38 buy 0.05 USDJPY 159.604 sl: 159.604 tp: 159.802 [#39 sell 0.05 USDJPY at 159.802]
+EL	0	15:38:16.612	Core 1	2026.11.19 11:06:30   deal #39 sell 0.05 USDJPY at 159.804 done (based on order #39)
+GR	0	15:38:16.612	Core 1	2026.11.19 11:06:30   deal performed [#39 sell 0.05 USDJPY at 159.804]
+DS	0	15:38:16.612	Core 1	2026.11.19 11:06:30   order performed sell 0.05 at 159.804 [#39 sell 0.05 USDJPY at 159.802]
+HP	0	15:38:16.612	Core 1	2026.11.19 11:06:30   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=159.604 fill=159.804 SL=159.472 TP=159.802 lots=0.05000000
+LO	0	15:38:16.612	Core 1	2026.11.20 00:05:00   ORB [USDJPY / 26021203] Broker day 20261120 equity baseline 961.73
+FO	0	15:38:16.612	Core 1	2026.11.20 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261120 range high=159.259 low=159.139 server [2026.11.20 08:00,2026.11.20 08:30)
+GS	0	15:38:16.612	Core 1	2026.11.20 08:35:00   ORB [USDJPY / 26021203] PASS session weekday
+DP	0	15:38:16.612	Core 1	2026.11.20 08:35:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+FO	0	15:38:16.612	Core 1	2026.11.20 08:35:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+LH	0	15:38:16.612	Core 1	2026.11.20 08:35:00   ORB [USDJPY / 26021203] ORB|0|20261120 confirmed close crossing SHORT
+FI	0	15:38:16.612	Core 1	2026.11.20 08:35:00   ORB [USDJPY / 26021203] SIZING budget=4.80865000 final_volume=0.05000000 native_SL_loss=4.43000000 entry=159.118 SL=159.259 currency=USD
+MS	0	15:38:16.612	Core 1	2026.11.20 08:35:00   market sell 0.05 USDJPY sl: 159.259 tp: 158.906 (159.118 / 159.128)
+PQ	0	15:38:16.612	Core 1	2026.11.20 08:35:00   deal #40 sell 0.05 USDJPY at 159.118 done (based on order #40)
+DO	0	15:38:16.612	Core 1	2026.11.20 08:35:00   deal performed [#40 sell 0.05 USDJPY at 159.118]
+EF	0	15:38:16.612	Core 1	2026.11.20 08:35:00   order performed sell 0.05 at 159.118 [#40 sell 0.05 USDJPY at 159.118]
+KG	0	15:38:16.612	Core 1	2026.11.20 08:35:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261120 SELL entry=159.118 SL=159.259 TP=158.906 lots=0.05000000
+IF	0	15:38:16.612	Core 1	2026.11.20 08:35:00   ORB [USDJPY / 26021203] Recovered position 40 original risk=0.141
+NE	0	15:38:16.612	Core 1	2026.11.20 08:35:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN SHORT entry=159.118 fill=159.118 SL=159.259 TP=158.906 lots=0.05000000
+RM	0	15:38:16.612	Core 1	2026.11.20 08:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 08:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+DO	0	15:38:16.612	Core 1	2026.11.20 08:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+FQ	0	15:38:16.612	Core 1	2026.11.20 08:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+HS	0	15:38:16.612	Core 1	2026.11.20 08:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+JE	0	15:38:16.612	Core 1	2026.11.20 09:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+LD	0	15:38:16.612	Core 1	2026.11.20 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+NF	0	15:38:16.612	Core 1	2026.11.20 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+PH	0	15:38:16.612	Core 1	2026.11.20 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+RJ	0	15:38:16.612	Core 1	2026.11.20 09:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+DL	0	15:38:16.612	Core 1	2026.11.20 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+FN	0	15:38:16.612	Core 1	2026.11.20 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+HP	0	15:38:16.612	Core 1	2026.11.20 09:35:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:35:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+JR	0	15:38:16.612	Core 1	2026.11.20 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+LE	0	15:38:16.612	Core 1	2026.11.20 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+NG	0	15:38:16.612	Core 1	2026.11.20 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+PI	0	15:38:16.612	Core 1	2026.11.20 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+RK	0	15:38:16.612	Core 1	2026.11.20 10:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+DM	0	15:38:16.612	Core 1	2026.11.20 10:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+FO	0	15:38:16.612	Core 1	2026.11.20 10:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+HQ	0	15:38:16.612	Core 1	2026.11.20 10:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+JS	0	15:38:16.612	Core 1	2026.11.20 10:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+LR	0	15:38:16.612	Core 1	2026.11.20 10:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+ND	0	15:38:16.612	Core 1	2026.11.20 10:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+PF	0	15:38:16.612	Core 1	2026.11.20 10:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+RH	0	15:38:16.612	Core 1	2026.11.20 10:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+DJ	0	15:38:16.612	Core 1	2026.11.20 10:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+LR	0	15:38:16.612	Core 1	2026.11.20 10:45:28   position modified [#40 sell 0.05 USDJPY 159.118 sl: 159.118 tp: 158.906]
+KM	0	15:38:16.612	Core 1	2026.11.20 10:45:28   ORB [USDJPY / 26021203] SL improved to 159.118
+FI	0	15:38:16.612	Core 1	2026.11.20 10:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+HK	0	15:38:16.612	Core 1	2026.11.20 10:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+JM	0	15:38:16.612	Core 1	2026.11.20 11:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+LL	0	15:38:16.612	Core 1	2026.11.20 11:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+NN	0	15:38:16.612	Core 1	2026.11.20 11:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+PP	0	15:38:16.612	Core 1	2026.11.20 11:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+RR	0	15:38:16.612	Core 1	2026.11.20 11:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021203 lots=0.05000000
+HI	0	15:38:16.612	Core 1	2026.11.20 11:24:37   stop loss triggered #40 sell 0.05 USDJPY 159.118 sl: 159.118 tp: 158.906 [#41 buy 0.05 USDJPY at 159.118]
+QH	0	15:38:16.612	Core 1	2026.11.20 11:24:37   deal #41 buy 0.05 USDJPY at 159.120 done (based on order #41)
+PJ	0	15:38:16.612	Core 1	2026.11.20 11:24:37   deal performed [#41 buy 0.05 USDJPY at 159.120]
+GL	0	15:38:16.612	Core 1	2026.11.20 11:24:37   order performed buy 0.05 at 159.120 [#41 buy 0.05 USDJPY at 159.118]
+GP	0	15:38:16.612	Core 1	2026.11.20 11:24:37   ORB [USDJPY / 26021203] ORB USDJPY CLOSE SHORT entry=159.118 fill=159.120 SL=159.259 TP=158.906 lots=0.05000000
+GJ	0	15:38:16.612	Core 1	2026.11.23 00:05:00   ORB [USDJPY / 26021203] Broker day 20261123 equity baseline 961.67
+MR	0	15:38:16.612	Core 1	2026.11.23 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261123 range high=158.974 low=158.916 server [2026.11.23 08:00,2026.11.23 08:30)
+LG	0	15:38:16.612	Core 1	2026.11.23 09:10:00   ORB [USDJPY / 26021203] PASS session weekday
+OM	0	15:38:16.612	Core 1	2026.11.23 09:10:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+IO	0	15:38:16.612	Core 1	2026.11.23 09:10:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+EN	0	15:38:16.612	Core 1	2026.11.23 10:00:00   ORB [USDJPY / 26021203] PASS session weekday
+FD	0	15:38:16.612	Core 1	2026.11.23 10:00:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+DF	0	15:38:16.612	Core 1	2026.11.23 10:00:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+QJ	0	15:38:16.612	Core 1	2026.11.24 00:05:17   ORB [USDJPY / 26021203] Broker day 20261124 equity baseline 961.67
+KE	0	15:38:16.612	Core 1	2026.11.24 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261124 range high=159.284 low=159.158 server [2026.11.24 08:00,2026.11.24 08:30)
+FH	0	15:38:16.612	Core 1	2026.11.24 08:45:00   ORB [USDJPY / 26021203] PASS session weekday
+IM	0	15:38:16.612	Core 1	2026.11.24 08:45:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+OQ	0	15:38:16.612	Core 1	2026.11.24 08:45:00   ORB [USDJPY / 26021203] PASS closed higher-timeframe EMA
+EP	0	15:38:16.612	Core 1	2026.11.24 08:45:00   ORB [USDJPY / 26021203] ORB|0|20261124 confirmed close crossing LONG
+GL	0	15:38:16.612	Core 1	2026.11.24 08:45:00   ORB [USDJPY / 26021203] SIZING budget=4.80835000 final_volume=0.04000000 native_SL_loss=3.90000000 entry=159.313 SL=159.158 currency=USD
+JF	0	15:38:16.612	Core 1	2026.11.24 08:45:00   market buy 0.04 USDJPY sl: 159.158 tp: 159.546 (159.303 / 159.313)
+QS	0	15:38:16.612	Core 1	2026.11.24 08:45:00   deal #42 buy 0.04 USDJPY at 159.313 done (based on order #42)
+IM	0	15:38:16.612	Core 1	2026.11.24 08:45:00   deal performed [#42 buy 0.04 USDJPY at 159.313]
+JS	0	15:38:16.612	Core 1	2026.11.24 08:45:00   order performed buy 0.04 at 159.313 [#42 buy 0.04 USDJPY at 159.313]
+OF	0	15:38:16.612	Core 1	2026.11.24 08:45:00   ORB [USDJPY / 26021203] Accepted ORB|0|20261124 BUY entry=159.313 SL=159.158 TP=159.546 lots=0.04000000
+KR	0	15:38:16.612	Core 1	2026.11.24 08:45:00   ORB [USDJPY / 26021203] Recovered position 42 original risk=0.155
+CM	0	15:38:16.612	Core 1	2026.11.24 08:45:00   ORB [USDJPY / 26021203] ORB USDJPY OPEN LONG entry=159.313 fill=159.313 SL=159.158 TP=159.546 lots=0.04000000
+MQ	0	15:38:16.612	Core 1	2026.11.24 08:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+OS	0	15:38:16.612	Core 1	2026.11.24 08:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+QE	0	15:38:16.612	Core 1	2026.11.24 09:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+CG	0	15:38:16.612	Core 1	2026.11.24 09:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+EI	0	15:38:16.612	Core 1	2026.11.24 09:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+GK	0	15:38:16.612	Core 1	2026.11.24 09:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+IM	0	15:38:16.612	Core 1	2026.11.24 09:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+KL	0	15:38:16.612	Core 1	2026.11.24 09:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+MN	0	15:38:16.612	Core 1	2026.11.24 09:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+OP	0	15:38:16.612	Core 1	2026.11.24 09:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+QR	0	15:38:16.612	Core 1	2026.11.24 09:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+CD	0	15:38:16.612	Core 1	2026.11.24 09:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+EF	0	15:38:16.612	Core 1	2026.11.24 09:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+GH	0	15:38:16.612	Core 1	2026.11.24 09:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+IJ	0	15:38:16.612	Core 1	2026.11.24 10:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+KM	0	15:38:16.612	Core 1	2026.11.24 10:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+MO	0	15:38:16.612	Core 1	2026.11.24 10:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+OQ	0	15:38:16.612	Core 1	2026.11.24 10:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+QS	0	15:38:16.612	Core 1	2026.11.24 10:20:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+CE	0	15:38:16.612	Core 1	2026.11.24 10:25:02   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:25:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+EG	0	15:38:16.612	Core 1	2026.11.24 10:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+GI	0	15:38:16.612	Core 1	2026.11.24 10:35:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+IK	0	15:38:16.612	Core 1	2026.11.24 10:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+KJ	0	15:38:16.612	Core 1	2026.11.24 10:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+ML	0	15:38:16.612	Core 1	2026.11.24 10:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+ON	0	15:38:16.612	Core 1	2026.11.24 10:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+QP	0	15:38:16.612	Core 1	2026.11.24 11:00:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+CR	0	15:38:16.612	Core 1	2026.11.24 11:05:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+ED	0	15:38:16.612	Core 1	2026.11.24 11:10:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+GF	0	15:38:16.612	Core 1	2026.11.24 11:15:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+IH	0	15:38:16.612	Core 1	2026.11.24 11:20:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+KK	0	15:38:16.612	Core 1	2026.11.24 11:25:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+MM	0	15:38:16.612	Core 1	2026.11.24 11:30:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+OO	0	15:38:16.612	Core 1	2026.11.24 11:35:01   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:35:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+QQ	0	15:38:16.612	Core 1	2026.11.24 11:40:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+CS	0	15:38:16.612	Core 1	2026.11.24 11:45:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+EE	0	15:38:16.612	Core 1	2026.11.24 11:50:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+GG	0	15:38:16.612	Core 1	2026.11.24 11:55:00   ORB [USDJPY / 26021203] DIAG L2 cause=own_magic_position broker_time=2026.11.24 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021203 lots=0.04000000
+JH	0	15:38:16.612	Core 1	2026.11.24 11:55:17   position modified [#42 buy 0.04 USDJPY 159.313 sl: 159.313 tp: 159.546]
+RF	0	15:38:16.612	Core 1	2026.11.24 11:55:17   ORB [USDJPY / 26021203] SL improved to 159.313
+PO	0	15:38:16.612	Core 1	2026.11.24 11:57:26   take profit triggered #42 buy 0.04 USDJPY 159.313 sl: 159.313 tp: 159.546 [#43 sell 0.04 USDJPY at 159.546]
+RI	0	15:38:16.612	Core 1	2026.11.24 11:57:26   deal #43 sell 0.04 USDJPY at 159.546 done (based on order #43)
+CG	0	15:38:16.612	Core 1	2026.11.24 11:57:26   deal performed [#43 sell 0.04 USDJPY at 159.546]
+PN	0	15:38:16.612	Core 1	2026.11.24 11:57:26   order performed sell 0.04 at 159.546 [#43 sell 0.04 USDJPY at 159.546]
+RS	0	15:38:16.612	Core 1	2026.11.24 11:57:26   ORB [USDJPY / 26021203] ORB USDJPY CLOSE LONG entry=159.313 fill=159.546 SL=159.158 TP=159.546 lots=0.04000000
+JL	0	15:38:16.612	Core 1	2026.11.25 00:05:13   ORB [USDJPY / 26021203] Broker day 20261125 equity baseline 967.51
+OP	0	15:38:16.612	Core 1	2026.11.25 08:30:00   ORB [USDJPY / 26021203] ORB|0|20261125 range high=159.493 low=159.376 server [2026.11.25 08:00,2026.11.25 08:30)
+KE	0	15:38:16.612	Core 1	2026.11.25 08:50:00   ORB [USDJPY / 26021203] PASS session weekday
+LO	0	15:38:16.612	Core 1	2026.11.25 08:50:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+NQ	0	15:38:16.612	Core 1	2026.11.25 08:50:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+IL	0	15:38:16.612	Core 1	2026.11.25 11:05:00   ORB [USDJPY / 26021203] PASS session weekday
+FF	0	15:38:16.612	Core 1	2026.11.25 11:05:00   ORB [USDJPY / 26021203] PASS spread points actual=10.00 max=40.00
+DH	0	15:38:16.612	Core 1	2026.11.25 11:05:00   ORB [USDJPY / 26021203] BLOCK closed higher-timeframe EMA
+GS	0	15:38:16.612	Core 1	final balance 967.51 USD
+LH	0	15:38:16.612	Core 1	USDJPY,M5: 6129136 ticks, 7155 bars generated. Environment synchronized in 0:00:00.047. Test passed in 0:00:04.981 (including ticks preprocessing 0:00:00.672).
+RO	0	15:38:16.612	Core 1	USDJPY,M5: total time from login to stop testing 0:00:05.028 (including 0:00:00.047 for history data synchronization)
+JL	0	15:38:16.612	Core 1	280 Mb memory used including 50 Mb of history data, 128 Mb of tick data
+DN	0	15:38:16.612	Core 1	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261129.log" written
+OM	0	15:38:16.702	Tester	automatic testing finished
+PG	0	15:38:16.703	Core 1	connection closed

@@ -1,0 +1,15 @@
+{
+  "terminal_path": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+  "account_login": 6533241,
+  "account_server": "Headway-Demo",
+  "account_trade_mode": 1,
+  "account_currency": "USC",
+  "poll_seconds": 15,
+  "chart_seconds": 60,
+  "quote_stale_seconds": 120,
+  "history_start_broker_date": "2026-11-23",
+  "symbols": ["EURUSD", "GBPUSD", "USDJPY", "BTC", "ETH", "SOL"],
+  "watched_order_tickets": [1510640888, 1510677699, 1510677715],
+  "notifications": true,
+  "runtime_relative": "../../logs/chart_monitor_6533241"
+}

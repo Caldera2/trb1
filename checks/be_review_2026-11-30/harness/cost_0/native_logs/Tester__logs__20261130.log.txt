@@ -1,0 +1,175 @@
+EP	0	16:27:01.824	Tester	Local network farm switched off
+EJ	0	16:27:01.824	Tester	Cloud servers switched off
+PP	0	16:27:10.867	Tester	"ORB_BreakEven_Research.ex5" X64
+NH	0	16:27:11.112	Tester	EURUSD: history check started
+EO	0	16:27:13.157	Tester	EURUSD: history data begins from 2023.10.16 00:00
+ID	0	16:27:13.160	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+FE	0	16:27:13.160	Tester	EURUSD: preliminary downloading of history ticks completed
+NQ	0	16:27:13.160	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+KJ	0	16:27:13.160	Tester	EURUSD: history data begins from 2023.10.16 00:00
+KH	0	16:27:13.160	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+HQ	0	16:27:13.160	Tester	EURUSD: preliminary downloading of history ticks completed
+DM	0	16:27:13.160	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+GG	0	16:27:13.168	Core 1	agent process started on 127.0.0.1:3000
+RP	0	16:27:13.168	Core 1	connecting to 127.0.0.1:3000
+JE	0	16:27:13.683	Core 1	connected
+HG	0	16:27:13.699	Core 1	authorized (agent build 6230)
+IS	0	16:27:13.715	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_BreakEven_Research.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00
+IL	0	16:27:13.724	Core 1	common synchronization completed
+OH	0	16:27:15.754	Core 1	EURUSD: ticks synchronization started
+PP	0	16:27:18.770	Core 1	EURUSD: ticks downloading completed
+CH	0	16:27:18.770	Core 1	EURUSD: ticks synchronized already [43 bytes]
+LP	0	16:27:18.871	Core 1	MetaTester 5 started on 127.0.0.1:3000
+PJ	0	16:27:18.871	Core 1	cloud network mode is off
+QL	0	16:27:18.871	Core 1	initialization finished
+FI	0	16:27:18.871	Core 1	login (build 6230)
+FR	0	16:27:18.871	Core 1	22188 bytes of account info loaded
+EG	0	16:27:18.871	Core 1	1478 bytes of tester parameters loaded
+QS	0	16:27:18.871	Core 1	44740 bytes of input parameters loaded
+FD	0	16:27:18.871	Core 1	1593 bytes of symbols list loaded (302 symbols)
+RR	0	16:27:18.871	Core 1	expert file added: Experts\ORB_BreakEven_Research.ex5. 86876 bytes loaded
+OD	0	16:27:18.871	Core 1	7605 Mb available, 94 blocks set for ticks generating
+ME	0	16:27:18.871	Core 1	initial deposit 1000.00 USD, leverage 1:1000
+JN	0	16:27:18.871	Core 1	successfully initialized
+HG	0	16:27:18.871	Core 1	88 Kb of total initialization data received
+GS	0	16:27:18.871	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+EK	0	16:27:18.871	Core 1	EURUSD: symbol to be synchronized
+NL	0	16:27:18.871	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+NH	0	16:27:18.871	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+MF	0	16:27:18.871	Core 1	EURUSD: history synchronized from 2024.01.02 to 2026.11.26
+DN	0	16:27:18.871	Core 1	EURUSD: ticks synchronization started
+RI	0	16:27:18.871	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:05.031
+ML	0	16:27:18.871	Core 1	EURUSD: history ticks synchronized from 2025.01.06 to 2026.11.25
+EQ	0	16:27:18.871	Core 1	EURUSD,M5: history cache allocated for 132942 bars and contains 132736 bars from 2025.01.02 00:00 to 2026.10.13 23:55
+KN	0	16:27:18.871	Core 1	EURUSD,M5: history begins from 2025.01.02 00:00
+MD	0	16:27:18.871	Core 1	EURUSD,M5 (Headway-Demo): generating based on real ticks
+FP	0	16:27:18.871	Core 1	EURUSD,M5: testing of Experts\ORB_BreakEven_Research.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00 started with inputs:
+JD	0	16:27:18.871	Core 1	  01 Identity and signal=
+PQ	0	16:27:18.871	Core 1	  InpMagic=26021001
+RR	0	16:27:18.871	Core 1	  InpSignalTF=5
+IH	0	16:27:18.871	Core 1	  InpTouchEntry=false
+NL	0	16:27:18.871	Core 1	  InpRangeMinutes=30
+HO	0	16:27:18.871	Core 1	  InpMaxTrades=0
+PJ	0	16:27:18.871	Core 1	  InpBufferMode=0
+IO	0	16:27:18.871	Core 1	  InpBufferPoints=10.0
+FK	0	16:27:18.871	Core 1	  InpATRPeriod=14
+GD	0	16:27:18.871	Core 1	  InpBufferATR=0.1
+KQ	0	16:27:18.871	Core 1	  02 Broker clock (explicit in live AND tester)=
+FI	0	16:27:18.871	Core 1	  InpBrokerUTCMinutes=120
+HS	0	16:27:18.871	Core 1	  InpBrokerDST=1
+HI	0	16:27:18.871	Core 1	  03 Session A=
+NK	0	16:27:18.871	Core 1	  InpSessionA=true
+JR	0	16:27:18.871	Core 1	  InpZoneA=0
+LF	0	16:27:18.871	Core 1	  InpStartA=08:00
+CH	0	16:27:18.871	Core 1	  InpEndA=17:00
+FS	0	16:27:18.871	Core 1	  InpCutoffA=12:00
+OK	0	16:27:18.871	Core 1	  04 Session B (optional)=
+ND	0	16:27:18.871	Core 1	  InpSessionB=false
+LL	0	16:27:18.871	Core 1	  InpZoneB=3
+ED	0	16:27:18.871	Core 1	  InpStartB=09:30
+KI	0	16:27:18.871	Core 1	  InpEndB=16:00
+ML	0	16:27:18.871	Core 1	  InpCutoffB=12:00
+HE	0	16:27:18.871	Core 1	  05 Stops, targets and management=
+PM	0	16:27:18.871	Core 1	  InpStopMode=0
+RO	0	16:27:18.871	Core 1	  InpStopATR=1.5
+QK	0	16:27:18.871	Core 1	  InpTargetMode=0
+NS	0	16:27:18.871	Core 1	  InpTargetR=2.0
+ON	0	16:27:18.871	Core 1	  InpTargetRange=2.0
+LG	0	16:27:18.871	Core 1	  InpBreakEven=true
+QO	0	16:27:18.871	Core 1	  InpBreakEvenR=1.0
+PK	0	16:27:18.871	Core 1	  InpBreakEvenCostPoints=0.0 
+QO	0	16:27:18.871	Core 1	  InpPartial=false
+CR	0	16:27:18.871	Core 1	  InpPartialR=1.0
+HG	0	16:27:18.871	Core 1	  InpPartialPercent=50.0
+MM	0	16:27:18.871	Core 1	  InpTrailing=0
+IQ	0	16:27:18.871	Core 1	  InpTrailATR=1.0
+EJ	0	16:27:18.871	Core 1	  InpTrailRange=0.5
+LO	0	16:27:18.871	Core 1	  InpHardExit=true
+NS	0	16:27:18.871	Core 1	  InpExitTime=
+DK	0	16:27:18.871	Core 1	  InpHoldLosingToSL=true
+PR	0	16:27:18.871	Core 1	  06 Risk and execution=
+KE	0	16:27:18.871	Core 1	  InpSizing=0
+NF	0	16:27:18.871	Core 1	  InpRiskPercent=0.5
+JO	0	16:27:18.871	Core 1	  InpFixedLots=0.01
+IG	0	16:27:18.871	Core 1	  InpMaxDailyLoss=0.0
+KL	0	16:27:18.871	Core 1	  InpMaxConsecutiveLosses=3
+OM	0	16:27:18.871	Core 1	  InpDeviationPoints=20
+MG	0	16:27:18.871	Core 1	  InpRetries=2
+HN	0	16:27:18.871	Core 1	  InpRetryDelayMs=200
+JJ	0	16:27:18.871	Core 1	  07 Trend, range and volatility filters=
+FR	0	16:27:18.871	Core 1	  InpEMAFilter=true
+MM	0	16:27:18.871	Core 1	  InpTrendTF=16385
+KD	0	16:27:18.871	Core 1	  InpEMAPeriod=200
+DP	0	16:27:18.871	Core 1	  InpVWAPFilter=false
+QR	0	16:27:18.871	Core 1	  InpRangeFilter=false
+NG	0	16:27:18.871	Core 1	  InpRangeMinATR=0.05
+KO	0	16:27:18.871	Core 1	  InpRangeMaxATR=0.8
+CK	0	16:27:18.871	Core 1	  InpVolatilityFilter=false
+CM	0	16:27:18.871	Core 1	  InpVolatilityDays=60
+GM	0	16:27:18.871	Core 1	  InpVolatilityLow=10.0
+MI	0	16:27:18.871	Core 1	  InpVolatilityHigh=90.0
+NP	0	16:27:18.871	Core 1	  08 Spread, news, weekday and gap filters=
+JI	0	16:27:18.871	Core 1	  InpSpreadFilter=true
+IS	0	16:27:18.871	Core 1	  InpMaxSpreadPoints=40.0
+OJ	0	16:27:18.871	Core 1	  InpNewsFilter=false
+IG	0	16:27:18.871	Core 1	  InpNewsBeforeMinutes=30
+FS	0	16:27:18.871	Core 1	  InpNewsAfterMinutes=30
+IF	0	16:27:18.871	Core 1	  InpNewsCurrencies=
+MR	0	16:27:18.871	Core 1	  InpManualBlackouts=
+OM	0	16:27:18.871	Core 1	  InpWeekdayFilter=true
+KJ	0	16:27:18.871	Core 1	  InpMonday=true
+PS	0	16:27:18.871	Core 1	  InpTuesday=true
+OI	0	16:27:18.871	Core 1	  InpWednesday=true
+II	0	16:27:18.871	Core 1	  InpThursday=true
+HR	0	16:27:18.871	Core 1	  InpFriday=true
+GH	0	16:27:18.871	Core 1	  InpSaturday=false
+LF	0	16:27:18.871	Core 1	  InpSunday=false
+FQ	0	16:27:18.871	Core 1	  InpGapFilter=false
+GI	0	16:27:18.871	Core 1	  InpGapMaxATR=0.5
+NN	0	16:27:18.871	Core 1	  09 Display and diagnostics=
+ML	0	16:27:18.871	Core 1	  InpVerbosity=1
+ME	0	16:27:18.871	Core 1	  InpPanel=true
+PP	0	16:27:18.871	Core 1	  InpPush=false
+EN	0	16:27:18.871	Core 1	  InpAlerts=false
+QK	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS expected symbol and tick size
+LG	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy below threshold
+JM	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy exact threshold
+LJ	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy above threshold
+MI	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy zero cost preserves fill
+CS	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy cost offset rounded outward
+FL	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy uses executable close-side quote
+MD	0	16:27:18.871	Core 1	2026.10.14 00:00:00   CTrade::BESend: modify position #9000000000001 EURUSD (sl: 1.10000, tp: 1.12000) [invalid stops]
+MD	0	16:27:18.871	Core 1	2026.10.14 00:00:00   ORB [EURUSD / 26021001] SL modification skipped/rejected: invalid stops
+JG	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy rejection leaves trigger persisted
+QD	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy rejection preserves original stop
+CL	0	16:27:18.871	Core 1	2026.10.14 00:00:00   CTrade::BESend: modify position #9000000000001 EURUSD (sl: 1.10000, tp: 1.12000) [done]
+CE	0	16:27:18.871	Core 1	2026.10.14 00:00:00   ORB [EURUSD / 26021001] SL improved to 1.10000
+IS	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy retry after simulated restart
+GM	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy no duplicate accepted break-even
+CJ	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy never loosens better stop
+NK	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS buy missing quote preserves original stop
+HO	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell below threshold
+DP	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell exact threshold
+DD	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell above threshold
+CQ	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell zero cost preserves fill
+OS	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell cost offset rounded outward
+DD	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell uses executable close-side quote
+ND	0	16:27:18.871	Core 1	2026.10.14 00:00:00   CTrade::BESend: modify position #9000000000003 EURUSD (sl: 1.10000, tp: 1.08000) [invalid stops]
+EE	0	16:27:18.871	Core 1	2026.10.14 00:00:00   ORB [EURUSD / 26021001] SL modification skipped/rejected: invalid stops
+JK	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell rejection leaves trigger persisted
+OJ	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell rejection preserves original stop
+PL	0	16:27:18.871	Core 1	2026.10.14 00:00:00   CTrade::BESend: modify position #9000000000003 EURUSD (sl: 1.10000, tp: 1.08000) [done]
+GE	0	16:27:18.871	Core 1	2026.10.14 00:00:00   ORB [EURUSD / 26021001] SL improved to 1.10000
+ML	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell retry after simulated restart
+QR	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell no duplicate accepted break-even
+KE	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell never loosens better stop
+DD	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_PASS sell missing quote preserves original stop
+EN	0	16:27:18.871	Core 1	2026.10.14 00:00:00   BE_RESEARCH_RESULT checks=25 failures=0 cost_points=0.00 native_order_requests=0
+HM	0	16:27:18.871	Core 1	EURUSD : real ticks begin from 2025.01.06 00:00:00
+PN	0	16:27:18.871	Core 1	final balance 1000.00 USD
+PL	0	16:27:18.871	Core 1	EURUSD,M5: 116031 ticks, 288 bars generated. Environment synchronized in 0:00:05.061. Test passed in 0:00:00.111.
+FK	0	16:27:18.871	Core 1	EURUSD,M5: total time from login to stop testing 0:00:05.172 (including 0:00:05.061 for history data synchronization)
+GK	0	16:27:18.871	Core 1	66 Mb memory used including 7 Mb of history data, 64 Mb of tick data
+PR	0	16:27:18.871	Core 1	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261130.log" written
+DI	0	16:27:18.896	Tester	automatic testing finished
+LP	0	16:27:18.896	Core 1	connection closed

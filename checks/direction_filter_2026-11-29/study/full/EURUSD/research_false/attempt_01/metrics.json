@@ -1,0 +1,14 @@
+{
+  "status": "history_download_interrupted_retryable",
+  "report_history_quality_display": "54%",
+  "report_history_quality_meaning": "MT5 one-minute price-data quality, not percentage of real ticks",
+  "tick_download_progress_last_reported_pct": 71,
+  "tick_download_canceled": true,
+  "tester_logged_no_history_data_stop": true,
+  "report_sha256": "09315008da66f17f632343e720e4f3d40f57e3df85ccbe7008ce31ae3516a1c4",
+  "plan_sha256_at_attempt": "c26db4806cc8a416557d96b44ec70a26c405dcdfa745eb907077b4a6b39d7073",
+  "current_plan_sha256": "1ad1a96a83a03f76bd98c88881b793d1a83e83b8a839a6908df907a09c55f642",
+  "candidate_ex5_sha256": "5039bc5f6984514c3bb903b3439c87cf253c929e2efa0266b2aca02bf5883dbd",
+  "strategy_metrics_not_scored": true,
+  "diagnosis": "Tester started preliminary tick-history download, reached 71%, then the Headway connection dropped. The tick download was canceled and the tester stopped before running the strategy."
+}

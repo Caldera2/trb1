@@ -1,0 +1,19 @@
+{
+  "symbol": "EURUSD",
+  "variant": "control_10pt",
+  "window": "recent",
+  "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\target_study_2026-11-29\\recent\\EURUSD\\control_2R\\report.htm",
+  "report_sha256": "80ed6c6d41eff527f3e6231ab71d43f2ca3c294dead38899ba20eabaace035f9",
+  "reused_control": true,
+  "history_quality": "100% real ticks",
+  "bars": 7432,
+  "ticks": 2970345,
+  "trades": 22,
+  "wins": 4,
+  "losses": 16,
+  "net": -14.68,
+  "gross_wins": 36.33,
+  "gross_losses": 51.01,
+  "relative_equity_dd_pct": 3.54,
+  "net_after_extra_cost": -23.43
+}

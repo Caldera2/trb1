@@ -1,0 +1,68 @@
+ket=26 position=26 exposure_magic=26021202 lots=0.02000000
+CS	0	07:25:42.111	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.29 12:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.29 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021202 lots=0.02000000
+CS	0	07:25:42.112	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.29 12:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.29 12:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021202 lots=0.02000000
+CS	0	07:25:42.113	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.29 12:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.29 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021202 lots=0.02000000
+CS	0	07:25:42.114	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.29 12:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.29 12:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021202 lots=0.02000000
+CS	0	07:25:42.115	Trade	2025.07.29 12:21:38   stop loss triggered #26 sell 0.02 GBPUSD 1.33305 sl: 1.33513 tp: 1.32889 [#27 buy 0.02 GBPUSD at 1.33513]
+CS	0	07:25:42.115	Trades	2025.07.29 12:21:38   deal #27 buy 0.02 GBPUSD at 1.33513 done (based on order #27)
+CS	0	07:25:42.115	Trade	2025.07.29 12:21:38   deal performed [#27 buy 0.02 GBPUSD at 1.33513]
+CS	0	07:25:42.115	Trade	2025.07.29 12:21:38   order performed buy 0.02 at 1.33513 [#27 buy 0.02 GBPUSD at 1.33513]
+CS	0	07:25:42.115	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.29 12:21:38   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE SHORT entry=1.33305 fill=1.33513 SL=1.33513 TP=1.32889 lots=0.02000000
+CS	0	07:25:42.133	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 00:05:00   ORB [GBPUSD / 26021202] Broker day 20250730 equity baseline 996.00
+CS	0	07:25:42.142	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20250730 range high=1.33525 low=1.33475 server [2025.07.30 08:00,2025.07.30 08:30)
+CS	0	07:25:42.142	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 08:35:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	07:25:42.142	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 08:35:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	07:25:42.142	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 08:35:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	07:25:42.143	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:05:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	07:25:42.143	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:05:00   ORB [GBPUSD / 26021202] PASS spread points actual=7.00 max=40.00
+CS	0	07:25:42.143	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:05:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	07:25:42.143	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:05:00   ORB [GBPUSD / 26021202] ORB|0|20250730 confirmed close crossing SHORT
+CS	0	07:25:42.143	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:05:00   ORB [GBPUSD / 26021202] SIZING budget=4.98000000 final_volume=0.05000000 native_SL_loss=4.95000000 entry=1.33426 SL=1.33525 currency=USD
+CS	0	07:25:42.143	Trade	2025.07.30 09:05:00   market sell 0.05 GBPUSD sl: 1.33525 tp: 1.33228 (1.33426 / 1.33433 / 1.33426)
+CS	0	07:25:42.143	Trades	2025.07.30 09:05:00   deal #28 sell 0.05 GBPUSD at 1.33426 done (based on order #28)
+CS	0	07:25:42.143	Trade	2025.07.30 09:05:00   deal performed [#28 sell 0.05 GBPUSD at 1.33426]
+CS	0	07:25:42.143	Trade	2025.07.30 09:05:00   order performed sell 0.05 at 1.33426 [#28 sell 0.05 GBPUSD at 1.33426]
+CS	0	07:25:42.143	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:05:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20250730 SELL entry=1.33426 SL=1.33525 TP=1.33228 lots=0.05000000
+CS	0	07:25:42.143	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:05:00   ORB [GBPUSD / 26021202] Recovered position 28 original risk=0.00099
+CS	0	07:25:42.143	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:05:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN SHORT entry=1.33426 fill=1.33426 SL=1.33525 TP=1.33228 lots=0.05000000
+CS	0	07:25:42.145	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.30 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021202 lots=0.05000000
+CS	0	07:25:42.146	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.30 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021202 lots=0.05000000
+CS	0	07:25:42.147	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.30 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021202 lots=0.05000000
+CS	0	07:25:42.147	Trade	2025.07.30 09:20:57   stop loss triggered #28 sell 0.05 GBPUSD 1.33426 sl: 1.33525 tp: 1.33228 [#29 buy 0.05 GBPUSD at 1.33525]
+CS	0	07:25:42.147	Trades	2025.07.30 09:20:57   deal #29 buy 0.05 GBPUSD at 1.33525 done (based on order #29)
+CS	0	07:25:42.147	Trade	2025.07.30 09:20:57   deal performed [#29 buy 0.05 GBPUSD at 1.33525]
+CS	0	07:25:42.147	Trade	2025.07.30 09:20:57   order performed buy 0.05 at 1.33525 [#29 buy 0.05 GBPUSD at 1.33525]
+CS	0	07:25:42.147	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.30 09:20:57   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE SHORT entry=1.33426 fill=1.33525 SL=1.33525 TP=1.33228 lots=0.05000000
+CS	0	07:25:42.172	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 00:21:00   ORB [GBPUSD / 26021202] Broker day 20250731 equity baseline 991.05
+CS	0	07:25:42.182	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20250731 range high=1.32720 low=1.32657 server [2025.07.31 08:00,2025.07.31 08:30)
+CS	0	07:25:42.183	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:00:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	07:25:42.183	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:00:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	07:25:42.183	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:00:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	07:25:42.183	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:00:00   ORB [GBPUSD / 26021202] ORB|0|20250731 confirmed close crossing SHORT
+CS	0	07:25:42.183	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:00:00   ORB [GBPUSD / 26021202] SIZING budget=4.95525000 final_volume=0.05000000 native_SL_loss=4.40000000 entry=1.32632 SL=1.32720 currency=USD
+CS	0	07:25:42.183	Trade	2025.07.31 09:00:00   market sell 0.05 GBPUSD sl: 1.32720 tp: 1.32456 (1.32632 / 1.32640 / 1.32632)
+CS	0	07:25:42.183	Trades	2025.07.31 09:00:00   deal #30 sell 0.05 GBPUSD at 1.32632 done (based on order #30)
+CS	0	07:25:42.183	Trade	2025.07.31 09:00:00   deal performed [#30 sell 0.05 GBPUSD at 1.32632]
+CS	0	07:25:42.183	Trade	2025.07.31 09:00:00   order performed sell 0.05 at 1.32632 [#30 sell 0.05 GBPUSD at 1.32632]
+CS	0	07:25:42.183	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:00:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20250731 SELL entry=1.32632 SL=1.32720 TP=1.32456 lots=0.05000000
+CS	0	07:25:42.183	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:00:00   ORB [GBPUSD / 26021202] Recovered position 30 original risk=0.00088
+CS	0	07:25:42.183	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:00:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN SHORT entry=1.32632 fill=1.32632 SL=1.32720 TP=1.32456 lots=0.05000000
+CS	0	07:25:42.185	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.31 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021202 lots=0.05000000
+CS	0	07:25:42.186	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.31 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021202 lots=0.05000000
+CS	0	07:25:42.187	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2025.07.31 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021202 lots=0.05000000
+CS	0	07:25:42.187	Trade	2025.07.31 09:17:40   stop loss triggered #30 sell 0.05 GBPUSD 1.32632 sl: 1.32720 tp: 1.32456 [#31 buy 0.05 GBPUSD at 1.32720]
+CS	0	07:25:42.187	Trades	2025.07.31 09:17:40   deal #31 buy 0.05 GBPUSD at 1.32721 done (based on order #31)
+CS	0	07:25:42.187	Trade	2025.07.31 09:17:40   deal performed [#31 buy 0.05 GBPUSD at 1.32721]
+CS	0	07:25:42.187	Trade	2025.07.31 09:17:40   order performed buy 0.05 at 1.32721 [#31 buy 0.05 GBPUSD at 1.32720]
+CS	0	07:25:42.187	ORB_July_Atomic_GBPUSD_baseline (GBPUSD,M5)	2025.07.31 09:17:40   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE SHORT entry=1.32632 fill=1.32721 SL=1.32720 TP=1.32456 lots=0.05000000
+CS	0	07:25:42.213	Tester	final balance 986.60 USD
+CS	0	07:25:42.219	Tester	GBPUSD,M5: 2459582 ticks, 6608 bars generated. Environment synchronized in 0:00:00.137. Test passed in 0:00:01.190 (including ticks preprocessing 0:00:00.062).
+CS	0	07:25:42.219	Tester	GBPUSD,M5: total time from login to stop testing 0:00:01.327 (including 0:00:00.137 for history data synchronization)
+CS	0	07:25:42.219	Tester	145 Mb memory used including 42 Mb of history data, 64 Mb of tick data
+CS	0	07:25:42.219	Tester	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\detail_terminal\Tester\Agent-127.0.0.1-3000\logs\20261201.log" written
+CS	0	07:25:42.221	Tester	test Experts\ORB_July_Atomic_GBPUSD_baseline.ex5 on GBPUSD,M5 thread finished
+CS	0	07:25:42.255	127.0.0.1	tester forced to close
+CS	0	07:25:42.255	127.0.0.1	prepare for shutdown
+CS	0	07:25:42.255	127.0.0.1	stop immediately
+CS	0	07:25:42.255	127.0.0.1	shutdown finished
+CS	0	07:25:42.495	Server	MetaTester 5 stopped

@@ -1,0 +1,56 @@
+{
+  "checks": {
+    "baseline_detail_orders_identical": true,
+    "baseline_detail_deals_identical": true,
+    "all_inputs_identical": true,
+    "all_periods_identical": true,
+    "all_deposits_identical": true,
+    "all_bars_ticks_identical": true,
+    "all_report_real_ticks": true
+  },
+  "case_metrics": {
+    "ea_baseline": {
+      "Period": "M5 (2025.07.25 - 2025.07.26)",
+      "Initial Deposit": "993.00",
+      "Total Trades": "1",
+      "Total Net Profit": "0.06",
+      "Bars": "288",
+      "Ticks": "140575",
+      "History Quality": "100% real ticks"
+    },
+    "ea_detail": {
+      "Period": "M5 (2025.07.25 - 2025.07.26)",
+      "Initial Deposit": "993.00",
+      "Total Trades": "1",
+      "Total Net Profit": "0.06",
+      "Bars": "288",
+      "Ticks": "140575",
+      "History Quality": "100% real ticks"
+    },
+    "ea_combined": {
+      "Period": "M5 (2025.07.25 - 2025.07.26)",
+      "Initial Deposit": "993.00",
+      "Total Trades": "1",
+      "Total Net Profit": "-0.06",
+      "Bars": "288",
+      "Ticks": "140575",
+      "History Quality": "100% real ticks"
+    }
+  },
+  "core_logs": {
+    "ea_baseline": {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\detail_results\\ea_baseline\\native_logs\\Tester__logs__20261201.log.txt",
+      "sha256": "19eb3c386a9a61599d8be72109cd1403b0d6d13a5273093049e0e356e0ab506a"
+    },
+    "ea_detail": {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\detail_results\\ea_detail\\native_logs\\Tester__logs__20261201.log.txt",
+      "sha256": "4764bee6a9900612d0f94c7f06361aab6ff5107ab04b3f8545445a536b5e6018"
+    },
+    "ea_combined": {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\detail_results\\ea_combined\\native_logs\\Tester__logs__20261201.log.txt",
+      "sha256": "c81e2c3b64c57a732ece6c64000d190ad8836b9cf9858340aec00fe7b1278be8"
+    }
+  },
+  "combined_entry_notification_count": 0,
+  "source_preserved_sha256": "7a24afb6c52d80717ac6db0886ddac3681ca1681edfc862ff6fa84f22f82f519"
+}

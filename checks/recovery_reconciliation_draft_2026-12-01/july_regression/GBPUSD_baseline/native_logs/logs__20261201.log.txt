@@ -1,0 +1,39 @@
+HO	0	07:23:22.445	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\july_regression\GBPUSD_baseline\tester.ini"
+NI	0	07:23:22.467	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+FI	0	07:23:22.467	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 8 / 19 Gb memory, 2 / 237 Gb disk, UAC, GMT+1
+ND	0	07:23:22.467	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\detail_terminal
+ND	0	07:23:22.467	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\july_regression\GBPUSD_baseline\tester.ini
+RD	3	07:23:22.469	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+RQ	3	07:23:22.469	Compiler	Please update your MetaEditor to the latest version
+MK	0	07:23:24.295	LiveUpdate	new version build 6230 (IDE: 6230, Tester: 6230) is available
+RF	0	07:23:24.683	Network	'5636781': authorized on Headway-Demo through UK-2101
+LL	0	07:23:24.683	Network	'5636781': previous successful authorization performed from 102.90.164.239 on 2026.12.01 08:23:13
+CL	0	07:23:25.067	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+LS	0	07:23:25.067	Network	'5636781': trading has been enabled, demo account - hedging mode
+FG	0	07:23:25.067	Network	'5636781': balance management has been disabled - demo account
+QD	0	07:23:25.128	Tester	automatic testing started
+FP	1	07:23:25.293	Network	'5636781': connection to Headway-Demo lost
+EF	0	07:23:26.020	Network	'5636781': authorized on Headway-Demo through UK-2101
+CL	0	07:23:26.020	Network	'5636781': previous successful authorization performed from 102.90.164.239 on 2026.12.01 08:23:24
+CL	0	07:23:26.367	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+LS	0	07:23:26.367	Network	'5636781': trading has been enabled, demo account - hedging mode
+FG	0	07:23:26.367	Network	'5636781': balance management has been disabled - demo account
+OK	0	07:23:26.630	AutoTesting	GBPUSD: preliminary downloading of M1 history started
+JO	0	07:23:30.605	AutoTesting	GBPUSD: 20% history downloaded
+FH	0	07:23:33.080	AutoTesting	GBPUSD: 31% history downloaded
+KP	0	07:23:35.996	AutoTesting	GBPUSD: 41% history downloaded
+GH	0	07:23:38.038	AutoTesting	GBPUSD: 50% history downloaded
+PP	0	07:23:40.082	AutoTesting	GBPUSD: 60% history downloaded
+NI	0	07:23:41.808	AutoTesting	GBPUSD: 70% history downloaded
+IP	0	07:23:43.957	LiveUpdate	'mt5clwide64' downloaded (46117 kb)
+FI	0	07:23:44.075	AutoTesting	GBPUSD: 80% history downloaded
+CP	0	07:23:44.275	LiveUpdate	downloaded successfully
+DD	0	07:23:44.278	LiveUpdate	'C:\Users\HP\AppData\Roaming\MetaQuotes\Terminal\F08ADFFF6FD4F96B994F8BEAE36851FF\liveupdate\mt5clwide64.6230' saved
+LH	0	07:23:45.903	AutoTesting	GBPUSD: 90% history downloaded
+LS	0	07:23:48.380	AutoTesting	GBPUSD: preliminary downloading of M1 history completed in 0:00:23.250
+LS	2	07:25:39.702	Ticks	GBPUSD: received too many containers without changes [52]
+JJ	0	07:25:43.347	Tester	last test passed with result "successfully finished" in 0:00:01.190
+ML	0	07:25:43.531	Terminal	exit with code 0
+JG	0	07:25:43.533	Network	'5636781': disconnected from Headway-Demo
+KR	0	07:25:43.591	Terminal	stopped with 0
+JJ	0	07:25:43.595	Terminal	shutdown with 0

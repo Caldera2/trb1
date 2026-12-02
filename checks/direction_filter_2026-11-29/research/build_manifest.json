@@ -1,0 +1,12 @@
+{
+  "study": "direction_filter_2026-11-29",
+  "frozen_source_sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+  "candidate_source_sha256": "565cff5deddd0bccfdeaeb8533f9fe82389809e52f1a002c852adefd07c8070d",
+  "candidate_binary_sha256": "5039bc5f6984514c3bb903b3439c87cf253c929e2efa0266b2aca02bf5883dbd",
+  "candidate_binary_bytes": 143210,
+  "plan_sha256": "1ad1a96a83a03f76bd98c88881b793d1a83e83b8a839a6908df907a09c55f642",
+  "compile": "0 errors, 0 warnings",
+  "compile_log": "compile.log",
+  "research_copy": "research/",
+  "production_deployment": "none"
+}

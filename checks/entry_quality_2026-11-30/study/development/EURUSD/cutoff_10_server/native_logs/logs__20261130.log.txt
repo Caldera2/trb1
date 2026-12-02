@@ -1,0 +1,21 @@
+PR	0	22:15:48.836	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\study\development\EURUSD\cutoff_10_server\tester.ini"
+RD	0	22:15:48.870	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+DL	0	22:15:48.870	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 8 / 19 Gb memory, 4 / 237 Gb disk, UAC, GMT+1
+JI	0	22:15:48.870	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal
+NP	0	22:15:48.870	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\study\development\EURUSD\cutoff_10_server\tester.ini
+LJ	3	22:15:48.872	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+JD	2	22:16:00.547	Network	'5636781': no connection to Headway-Demo
+MS	0	22:16:21.829	Network	'5636781': authorized on Headway-Demo through UK-2100
+DI	0	22:16:21.829	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 23:13:20
+IH	0	22:16:22.506	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+RG	0	22:16:22.506	Network	'5636781': trading has been enabled, demo account - hedging mode
+HK	0	22:16:22.506	Network	'5636781': balance management has been disabled - demo account
+IP	0	22:16:22.564	Tester	automatic testing started
+DJ	0	22:16:23.414	Network	'5636781': scanning network for access points
+OL	0	22:17:21.092	Network	'5636781': scanning network finished
+OE	0	22:17:21.092	Network	'5636781': auto connecting to better point was skipped due tester is working
+MJ	0	22:19:47.135	Tester	last test passed with result "successfully finished" in 0:00:11.735
+DL	0	22:19:47.237	Terminal	exit with code 0
+IH	0	22:19:47.255	Network	'5636781': disconnected from Headway-Demo
+NR	0	22:19:47.297	Terminal	stopped with 0
+NI	0	22:19:47.298	Terminal	shutdown with 0

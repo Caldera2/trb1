@@ -1,0 +1,21 @@
+CM	0	01:16:15.490	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\detail_results\ea_baseline\tester.ini"
+KG	0	01:16:15.527	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+IS	0	01:16:15.528	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 4 / 237 Gb disk, UAC, GMT+1
+FR	0	01:16:15.528	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\detail_terminal
+IL	0	01:16:15.528	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\detail_results\ea_baseline\tester.ini
+RJ	3	01:16:15.531	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+RF	3	01:16:15.531	Compiler	Please update your MetaEditor to the latest version
+PP	0	01:16:18.961	LiveUpdate	new version build 6230 (IDE: 6230, Tester: 6230) is available
+ML	0	01:16:20.026	Network	'5636781': authorized on Headway-Demo through UK-2101
+PJ	0	01:16:20.026	Network	'5636781': previous successful authorization performed from 102.88.109.4 on 2026.12.01 02:12:41
+KE	0	01:16:20.910	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+LE	0	01:16:20.910	Network	'5636781': trading has been enabled, demo account - hedging mode
+FN	0	01:16:20.910	Network	'5636781': balance management has been disabled - demo account
+EO	0	01:16:20.978	Tester	automatic testing started
+QJ	0	01:16:21.685	AutoTesting	EURUSD: preliminary downloading of M1 history started
+RR	0	01:16:25.884	AutoTesting	EURUSD: preliminary downloading of M1 history completed in 0:00:04.890
+FP	0	01:16:34.188	Tester	last test passed with result "successfully finished" in 0:00:00.291
+LF	0	01:16:34.354	Terminal	exit with code 0
+RQ	0	01:16:34.380	Network	'5636781': disconnected from Headway-Demo
+CD	0	01:16:34.434	Terminal	stopped with 0
+LP	0	01:16:34.436	Terminal	shutdown with 0

@@ -1,0 +1,17 @@
+OS	0	15:36:54.163	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\target_study_2026-11-29\recent\GBPUSD\candidate_1p5R\tester.ini"
+PP	0	15:36:54.232	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+MP	0	15:36:54.232	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 2 / 237 Gb disk, UAC, GMT+1
+CS	0	15:36:54.232	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+HN	0	15:36:54.232	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\target_study_2026-11-29\recent\GBPUSD\candidate_1p5R\tester.ini
+NP	3	15:36:54.236	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+HM	0	15:36:58.445	Network	'5636781': authorized on Headway-Demo through NY-2102 (ping: 315.74 ms, build 6230)
+OQ	0	15:36:58.445	Network	'5636781': previous successful authorization performed from 102.88.111.77 on 2026.11.29 16:36:15
+KR	0	15:37:00.624	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+DM	0	15:37:00.624	Network	'5636781': trading has been enabled, demo account - hedging mode
+NF	0	15:37:00.624	Network	'5636781': balance management has been disabled - demo account
+KF	0	15:37:00.756	Tester	automatic testing started
+IQ	0	15:37:06.460	Tester	last test passed with result "successfully finished" in 0:00:03.497
+FG	0	15:37:06.814	Terminal	exit with code 0
+OQ	0	15:37:06.818	Network	'5636781': disconnected from Headway-Demo
+LE	0	15:37:06.861	Terminal	stopped with 0
+CP	0	15:37:06.980	Terminal	shutdown with 0

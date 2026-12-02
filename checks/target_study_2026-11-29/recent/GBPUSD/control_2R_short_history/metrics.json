@@ -1,0 +1,17 @@
+{
+  "window": "recent",
+  "symbol": "GBPUSD",
+  "variant": "control_2R",
+  "history_quality": "100% real ticks",
+  "bars": 4865,
+  "ticks": 2032421,
+  "trades": 14,
+  "wins": 3,
+  "losses": 10,
+  "net": -10.52,
+  "gross_wins": 27.89,
+  "gross_losses": 38.41,
+  "profit_factor": 0.73,
+  "relative_equity_dd_pct": 2.36,
+  "net_after_extra_cost": -15.35
+}

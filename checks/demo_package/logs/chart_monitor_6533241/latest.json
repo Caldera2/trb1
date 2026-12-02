@@ -1,0 +1,825 @@
+{
+  "observed_UTC": "2026-11-23T17:35:13.824020+00:00",
+  "observed_Lagos": "2026-11-23T18:35:13.824020+01:00",
+  "monitor_PID": 24960,
+  "read_only": true,
+  "terminal_PID": 14020,
+  "account": {
+    "login": 6533241,
+    "server": "Headway-Demo",
+    "currency": "USC",
+    "balance": 32.65,
+    "equity": 32.65,
+    "profit": 0.0,
+    "margin": 0.0,
+    "margin_free": 32.65
+  },
+  "health": "OK",
+  "algo_trading_enabled": true,
+  "positions": [],
+  "orders": [
+    {
+      "ticket": 1510640888,
+      "time_setup": 1795437655,
+      "time_setup_msc": 1795437655272,
+      "time_done": 0,
+      "time_done_msc": 0,
+      "time_expiration": 1795392000,
+      "type": 3,
+      "type_time": 1,
+      "type_filling": 2,
+      "state": 1,
+      "magic": 26112391,
+      "position_id": 0,
+      "position_by_id": 0,
+      "reason": 3,
+      "volume_initial": 0.01,
+      "volume_current": 0.01,
+      "price_open": 1.09755,
+      "sl": 1.09822,
+      "tp": 1.09565,
+      "price_current": 1.08868,
+      "price_stoplimit": 0.0,
+      "symbol": "EURUSD",
+      "comment": "SMC_2311_EU_S",
+      "external_id": ""
+    },
+    {
+      "ticket": 1510677699,
+      "time_setup": 1795438219,
+      "time_setup_msc": 1795438219255,
+      "time_done": 0,
+      "time_done_msc": 0,
+      "time_expiration": 1795392000,
+      "type": 3,
+      "type_time": 1,
+      "type_filling": 2,
+      "state": 1,
+      "magic": 26112392,
+      "position_id": 0,
+      "position_by_id": 0,
+      "reason": 3,
+      "volume_initial": 0.01,
+      "volume_current": 0.01,
+      "price_open": 1.31172,
+      "sl": 1.31238,
+      "tp": 1.3103500000000001,
+      "price_current": 1.30192,
+      "price_stoplimit": 0.0,
+      "symbol": "GBPUSD",
+      "comment": "SMC_2311_GU_S",
+      "external_id": ""
+    }
+  ],
+  "deals": [
+    {
+      "ticket": 1298986886,
+      "order": 1510677715,
+      "time": 1795443460,
+      "time_msc": 1795443460289,
+      "type": 0,
+      "entry": 0,
+      "magic": 26112393,
+      "position_id": 1510677715,
+      "reason": 3,
+      "volume": 0.01,
+      "price": 158.988,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": 0.0,
+      "fee": 0.0,
+      "symbol": "USDJPY",
+      "comment": "SMC_2311_UJ_B",
+      "external_id": "",
+      "reason_label": "EXPERT",
+      "entry_label": "IN"
+    },
+    {
+      "ticket": 1299539971,
+      "order": 1511620830,
+      "time": 1795449384,
+      "time_msc": 1795449384987,
+      "type": 1,
+      "entry": 1,
+      "magic": 26112393,
+      "position_id": 1510677715,
+      "reason": 5,
+      "volume": 0.01,
+      "price": 159.185,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": 1.24,
+      "fee": 0.0,
+      "symbol": "USDJPY",
+      "comment": "[tp 159.185]",
+      "external_id": "",
+      "reason_label": "TP",
+      "entry_label": "OUT"
+    },
+    {
+      "ticket": 1299876721,
+      "order": 1511993213,
+      "time": 1795451424,
+      "time_msc": 1795451424206,
+      "type": 0,
+      "entry": 0,
+      "magic": 0,
+      "position_id": 1511993213,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.09372,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": 0.0,
+      "fee": 0.0,
+      "symbol": "EURUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "IN"
+    },
+    {
+      "ticket": 1300173234,
+      "order": 1512321818,
+      "time": 1795453932,
+      "time_msc": 1795453932005,
+      "type": 1,
+      "entry": 1,
+      "magic": 0,
+      "position_id": 1511993213,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.09184,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": -1.88,
+      "fee": 0.0,
+      "symbol": "EURUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "OUT"
+    },
+    {
+      "ticket": 1300310464,
+      "order": 1512475283,
+      "time": 1795455584,
+      "time_msc": 1795455584559,
+      "type": 0,
+      "entry": 0,
+      "magic": 0,
+      "position_id": 1512475283,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.30484,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": 0.0,
+      "fee": 0.0,
+      "symbol": "GBPUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "IN"
+    },
+    {
+      "ticket": 1300310513,
+      "order": 1512475337,
+      "time": 1795455585,
+      "time_msc": 1795455585855,
+      "type": 0,
+      "entry": 0,
+      "magic": 0,
+      "position_id": 1512475337,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.30487,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": 0.0,
+      "fee": 0.0,
+      "symbol": "GBPUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "IN"
+    },
+    {
+      "ticket": 1300310786,
+      "order": 1512475684,
+      "time": 1795455593,
+      "time_msc": 1795455593845,
+      "type": 0,
+      "entry": 0,
+      "magic": 0,
+      "position_id": 1512475684,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.09163,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": 0.0,
+      "fee": 0.0,
+      "symbol": "EURUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "IN"
+    },
+    {
+      "ticket": 1300310860,
+      "order": 1512475764,
+      "time": 1795455595,
+      "time_msc": 1795455595495,
+      "type": 0,
+      "entry": 0,
+      "magic": 0,
+      "position_id": 1512475764,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.09164,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": 0.0,
+      "fee": 0.0,
+      "symbol": "EURUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "IN"
+    },
+    {
+      "ticket": 1300396963,
+      "order": 1512572728,
+      "time": 1795456648,
+      "time_msc": 1795456648041,
+      "type": 1,
+      "entry": 1,
+      "magic": 0,
+      "position_id": 1512475764,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.08936,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": -2.2800000000000002,
+      "fee": 0.0,
+      "symbol": "EURUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "OUT"
+    },
+    {
+      "ticket": 1300397026,
+      "order": 1512572852,
+      "time": 1795456651,
+      "time_msc": 1795456651627,
+      "type": 1,
+      "entry": 1,
+      "magic": 0,
+      "position_id": 1512475684,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.08941,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": -2.22,
+      "fee": 0.0,
+      "symbol": "EURUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "OUT"
+    },
+    {
+      "ticket": 1300397284,
+      "order": 1512573102,
+      "time": 1795456655,
+      "time_msc": 1795456655840,
+      "type": 1,
+      "entry": 1,
+      "magic": 0,
+      "position_id": 1512475283,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.3021,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": -2.74,
+      "fee": 0.0,
+      "symbol": "GBPUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "OUT"
+    },
+    {
+      "ticket": 1300397510,
+      "order": 1512573428,
+      "time": 1795456661,
+      "time_msc": 1795456661563,
+      "type": 1,
+      "entry": 1,
+      "magic": 0,
+      "position_id": 1512475337,
+      "reason": 0,
+      "volume": 0.01,
+      "price": 1.3021099999999999,
+      "commission": 0.0,
+      "swap": 0.0,
+      "profit": -2.76,
+      "fee": 0.0,
+      "symbol": "GBPUSD",
+      "comment": "",
+      "external_id": "",
+      "reason_label": "CLIENT",
+      "entry_label": "OUT"
+    }
+  ],
+  "order_history": [],
+  "tracked_orders": [
+    1510640888,
+    1510677699,
+    1510677715
+  ],
+  "quotes": {
+    "EURUSD": {
+      "bid": 1.08868,
+      "ask": 1.08876,
+      "native_broker_time": 1795462506,
+      "observed_UTC": "2026-11-23T17:35:13.830464+00:00",
+      "age_seconds": 7.830463886260986,
+      "market_hours_estimated_open": true
+    },
+    "GBPUSD": {
+      "bid": 1.30192,
+      "ask": 1.30206,
+      "native_broker_time": 1795462510,
+      "observed_UTC": "2026-11-23T17:35:13.830464+00:00",
+      "age_seconds": 3.8304638862609863,
+      "market_hours_estimated_open": true
+    },
+    "USDJPY": {
+      "bid": 159.292,
+      "ask": 159.302,
+      "native_broker_time": 1795462507,
+      "observed_UTC": "2026-11-23T17:35:13.830464+00:00",
+      "age_seconds": 6.830463886260986,
+      "market_hours_estimated_open": true
+    },
+    "BTC": {
+      "bid": 61773.48,
+      "ask": 61773.58,
+      "native_broker_time": 1795462510,
+      "observed_UTC": "2026-11-23T17:35:13.830464+00:00",
+      "age_seconds": 3.8304638862609863,
+      "market_hours_estimated_open": true
+    },
+    "ETH": {
+      "bid": 1757.1,
+      "ask": 1758.73,
+      "native_broker_time": 1795462508,
+      "observed_UTC": "2026-11-23T17:35:13.830464+00:00",
+      "age_seconds": 5.830463886260986,
+      "market_hours_estimated_open": true
+    },
+    "SOL": {
+      "bid": 74.03,
+      "ask": 74.19,
+      "native_broker_time": 1795462510,
+      "observed_UTC": "2026-11-23T17:35:13.830464+00:00",
+      "age_seconds": 3.8304638862609863,
+      "market_hours_estimated_open": true
+    }
+  },
+  "chart_checked_UTC": "2026-11-23T17:34:43.808267+00:00",
+  "charts": {
+    "EURUSD": {
+      "H1": [
+        {
+          "time": 1795449600,
+          "open": 1.09315,
+          "high": 1.09464,
+          "low": 1.09253,
+          "close": 1.09274
+        },
+        {
+          "time": 1795453200,
+          "open": 1.09272,
+          "high": 1.09272,
+          "low": 1.08922,
+          "close": 1.08967
+        },
+        {
+          "time": 1795456800,
+          "open": 1.08966,
+          "high": 1.09015,
+          "low": 1.08807,
+          "close": 1.08922
+        }
+      ],
+      "M15": [
+        {
+          "time": 1795459500,
+          "open": 1.08916,
+          "high": 1.08924,
+          "low": 1.08841,
+          "close": 1.08922
+        },
+        {
+          "time": 1795460400,
+          "open": 1.08922,
+          "high": 1.0893,
+          "low": 1.0883099999999999,
+          "close": 1.08888
+        },
+        {
+          "time": 1795461300,
+          "open": 1.0889,
+          "high": 1.08898,
+          "low": 1.08832,
+          "close": 1.08837
+        }
+      ],
+      "M5": [
+        {
+          "time": 1795461300,
+          "open": 1.0889,
+          "high": 1.08898,
+          "low": 1.0887,
+          "close": 1.08885
+        },
+        {
+          "time": 1795461600,
+          "open": 1.08886,
+          "high": 1.08898,
+          "low": 1.08876,
+          "close": 1.08893
+        },
+        {
+          "time": 1795461900,
+          "open": 1.0889199999999999,
+          "high": 1.08894,
+          "low": 1.08832,
+          "close": 1.08837
+        }
+      ]
+    },
+    "GBPUSD": {
+      "H1": [
+        {
+          "time": 1795449600,
+          "open": 1.30687,
+          "high": 1.3079,
+          "low": 1.30436,
+          "close": 1.30462
+        },
+        {
+          "time": 1795453200,
+          "open": 1.30461,
+          "high": 1.30515,
+          "low": 1.30153,
+          "close": 1.3018
+        },
+        {
+          "time": 1795456800,
+          "open": 1.3018,
+          "high": 1.3026900000000001,
+          "low": 1.30115,
+          "close": 1.30214
+        }
+      ],
+      "M15": [
+        {
+          "time": 1795459500,
+          "open": 1.30154,
+          "high": 1.30214,
+          "low": 1.30115,
+          "close": 1.30214
+        },
+        {
+          "time": 1795460400,
+          "open": 1.30213,
+          "high": 1.3023500000000001,
+          "low": 1.30152,
+          "close": 1.30233
+        },
+        {
+          "time": 1795461300,
+          "open": 1.30233,
+          "high": 1.30251,
+          "low": 1.3018100000000001,
+          "close": 1.30185
+        }
+      ],
+      "M5": [
+        {
+          "time": 1795461300,
+          "open": 1.30233,
+          "high": 1.30251,
+          "low": 1.30213,
+          "close": 1.30233
+        },
+        {
+          "time": 1795461600,
+          "open": 1.30234,
+          "high": 1.3023500000000001,
+          "low": 1.30189,
+          "close": 1.30215
+        },
+        {
+          "time": 1795461900,
+          "open": 1.30214,
+          "high": 1.30219,
+          "low": 1.3018100000000001,
+          "close": 1.30185
+        }
+      ]
+    },
+    "USDJPY": {
+      "H1": [
+        {
+          "time": 1795449600,
+          "open": 159.287,
+          "high": 159.424,
+          "low": 159.239,
+          "close": 159.314
+        },
+        {
+          "time": 1795453200,
+          "open": 159.317,
+          "high": 159.43,
+          "low": 159.267,
+          "close": 159.43
+        },
+        {
+          "time": 1795456800,
+          "open": 159.429,
+          "high": 159.503,
+          "low": 159.21,
+          "close": 159.283
+        }
+      ],
+      "M15": [
+        {
+          "time": 1795459500,
+          "open": 159.254,
+          "high": 159.313,
+          "low": 159.232,
+          "close": 159.283
+        },
+        {
+          "time": 1795460400,
+          "open": 159.283,
+          "high": 159.311,
+          "low": 159.222,
+          "close": 159.295
+        },
+        {
+          "time": 1795461300,
+          "open": 159.296,
+          "high": 159.308,
+          "low": 159.25,
+          "close": 159.305
+        }
+      ],
+      "M5": [
+        {
+          "time": 1795461300,
+          "open": 159.296,
+          "high": 159.3,
+          "low": 159.25,
+          "close": 159.266
+        },
+        {
+          "time": 1795461600,
+          "open": 159.265,
+          "high": 159.293,
+          "low": 159.26,
+          "close": 159.279
+        },
+        {
+          "time": 1795461900,
+          "open": 159.278,
+          "high": 159.308,
+          "low": 159.278,
+          "close": 159.305
+        }
+      ]
+    },
+    "BTC": {
+      "H1": [
+        {
+          "time": 1795449600,
+          "open": 63832.48,
+          "high": 64541.93,
+          "low": 62615.48,
+          "close": 62886.87
+        },
+        {
+          "time": 1795453200,
+          "open": 62886.87,
+          "high": 63663.89,
+          "low": 62630.57,
+          "close": 62891.16
+        },
+        {
+          "time": 1795456800,
+          "open": 62887.35,
+          "high": 62932.95,
+          "low": 61799.97,
+          "close": 62244.65
+        }
+      ],
+      "M15": [
+        {
+          "time": 1795459500,
+          "open": 62186.16,
+          "high": 62261.25,
+          "low": 61799.97,
+          "close": 62244.65
+        },
+        {
+          "time": 1795460400,
+          "open": 62242.8,
+          "high": 62247.68,
+          "low": 61677.97,
+          "close": 62038.1
+        },
+        {
+          "time": 1795461300,
+          "open": 62040.45,
+          "high": 62077.06,
+          "low": 61702.25,
+          "close": 61739.64
+        }
+      ],
+      "M5": [
+        {
+          "time": 1795461300,
+          "open": 62040.45,
+          "high": 62077.06,
+          "low": 61924.65,
+          "close": 61994.74
+        },
+        {
+          "time": 1795461600,
+          "open": 61991.94,
+          "high": 61991.94,
+          "low": 61779.28,
+          "close": 61869.12
+        },
+        {
+          "time": 1795461900,
+          "open": 61868.01,
+          "high": 61910.06,
+          "low": 61702.25,
+          "close": 61739.64
+        }
+      ]
+    },
+    "ETH": {
+      "H1": [
+        {
+          "time": 1795449600,
+          "open": 1808.38,
+          "high": 1843.13,
+          "low": 1771.26,
+          "close": 1778.83
+        },
+        {
+          "time": 1795453200,
+          "open": 1778.82,
+          "high": 1796.24,
+          "low": 1765.97,
+          "close": 1773.71
+        },
+        {
+          "time": 1795456800,
+          "open": 1773.81,
+          "high": 1778.06,
+          "low": 1752.31,
+          "close": 1769.67
+        }
+      ],
+      "M15": [
+        {
+          "time": 1795459500,
+          "open": 1762.6,
+          "high": 1769.73,
+          "low": 1752.31,
+          "close": 1769.67
+        },
+        {
+          "time": 1795460400,
+          "open": 1769.6,
+          "high": 1769.6,
+          "low": 1757.37,
+          "close": 1767.44
+        },
+        {
+          "time": 1795461300,
+          "open": 1767.44,
+          "high": 1768.99,
+          "low": 1751.03,
+          "close": 1756.4
+        }
+      ],
+      "M5": [
+        {
+          "time": 1795461300,
+          "open": 1767.44,
+          "high": 1768.99,
+          "low": 1762.48,
+          "close": 1763.39
+        },
+        {
+          "time": 1795461600,
+          "open": 1763.39,
+          "high": 1763.4,
+          "low": 1759.04,
+          "close": 1761.84
+        },
+        {
+          "time": 1795461900,
+          "open": 1761.62,
+          "high": 1762.4,
+          "low": 1751.03,
+          "close": 1756.4
+        }
+      ]
+    },
+    "SOL": {
+      "H1": [
+        {
+          "time": 1795449600,
+          "open": 76.49,
+          "high": 78.34,
+          "low": 75.09,
+          "close": 76.41
+        },
+        {
+          "time": 1795453200,
+          "open": 76.41,
+          "high": 76.82,
+          "low": 75.24,
+          "close": 75.6
+        },
+        {
+          "time": 1795456800,
+          "open": 75.59,
+          "high": 75.84,
+          "low": 73.7,
+          "close": 74.54
+        }
+      ],
+      "M15": [
+        {
+          "time": 1795459500,
+          "open": 74.24,
+          "high": 74.56,
+          "low": 73.7,
+          "close": 74.54
+        },
+        {
+          "time": 1795460400,
+          "open": 74.54,
+          "high": 74.56,
+          "low": 73.96,
+          "close": 74.52
+        },
+        {
+          "time": 1795461300,
+          "open": 74.52,
+          "high": 74.65,
+          "low": 73.8,
+          "close": 73.87
+        }
+      ],
+      "M5": [
+        {
+          "time": 1795461300,
+          "open": 74.52,
+          "high": 74.65,
+          "low": 74.23,
+          "close": 74.23
+        },
+        {
+          "time": 1795461600,
+          "open": 74.22,
+          "high": 74.24,
+          "low": 74.01,
+          "close": 74.19
+        },
+        {
+          "time": 1795461900,
+          "open": 74.18,
+          "high": 74.22,
+          "low": 73.8,
+          "close": 73.87
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "captured_utc": "2026-12-01T06:30:04.560377+00:00",
+  "main_pid": 15712,
+  "main_created": 1796104975.4910283,
+  "path": "C:\\Program Files\\MetaTrader 5",
+  "data_path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075",
+  "account": 5636781,
+  "server": "Headway-Demo",
+  "demo": true,
+  "positions": 0,
+  "orders": 0,
+  "terminal_trade_allowed": true,
+  "installed_ORB_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "scanner_report": {
+    "started_at": "2026-12-01T06:20:55.399855+00:00",
+    "updated_at": "2026-12-01T06:29:54.144706+00:00",
+    "bot": "RUNNING",
+    "market": "OPEN",
+    "scanning": "7 / 7",
+    "new_entries": "DISABLED_RESEARCH_MODE",
+    "safety": {
+      "ALLOW_LIVE_TRADING_FALSE": true,
+      "DEMO_TRADE_MODE": true,
+      "HEADWAY_DEMO_SERVER": true,
+      "TERMINAL_TRADE_ALLOWED": true,
+      "ACCOUNT_TRADE_ALLOWED": true,
+      "ACCOUNT_TRADE_EXPERT": true,
+      "KILL_SWITCH_CLEAR": true
+    }
+  },
+  "scanner_pid": 26468,
+  "scanner_alive": "running",
+  "final_scanner_observed_utc": "2026-12-01T06:37:30.537431+00:00",
+  "final_scanner_report": {
+    "updated_at": "2026-12-01T06:37:02.457117+00:00",
+    "bot": "RUNNING",
+    "market": "OPEN",
+    "scanning": "7 / 7",
+    "new_entries": "DISABLED_RESEARCH_MODE",
+    "open_positions": 0,
+    "safety": {
+      "ALLOW_LIVE_TRADING_FALSE": true,
+      "DEMO_TRADE_MODE": true,
+      "HEADWAY_DEMO_SERVER": true,
+      "TERMINAL_TRADE_ALLOWED": true,
+      "ACCOUNT_TRADE_ALLOWED": true,
+      "ACCOUNT_TRADE_EXPERT": true,
+      "KILL_SWITCH_CLEAR": true
+    }
+  },
+  "final_active_clients": [
+    {
+      "pid": 26468,
+      "running": true,
+      "status": "running"
+    },
+    {
+      "pid": 14156,
+      "running": true,
+      "status": "running"
+    },
+    {
+      "pid": 16204,
+      "running": true,
+      "status": "running"
+    }
+  ],
+  "natural_monitor_original_pid_exited": true,
+  "active_metatester_count": 0
+}

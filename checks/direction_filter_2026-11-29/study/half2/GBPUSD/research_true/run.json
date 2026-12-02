@@ -1,0 +1,18 @@
+{
+  "return_code": 0,
+  "passed": true,
+  "control_frozen_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "candidate_ex5_sha256": "5039bc5f6984514c3bb903b3439c87cf253c929e2efa0266b2aca02bf5883dbd",
+  "live_terminal_pids_before": [
+    17292
+  ],
+  "live_terminal_pids_after": [
+    17292
+  ],
+  "plan_sha256": "1ad1a96a83a03f76bd98c88881b793d1a83e83b8a839a6908df907a09c55f642",
+  "execution_mode_ms": 250,
+  "history_range_end_exclusive": [
+    "2026.04.01",
+    "2026.07.01"
+  ]
+}

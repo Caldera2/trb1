@@ -1,0 +1,35 @@
+{
+  "binary_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "edit": "InpBufferPoints 10 to 20; points buffer and closed M5 crossing already enabled. Retain the fixed 2R target.",
+  "hypothesis": "Requiring a close farther beyond the range may avoid weak breakouts without sacrificing net returns.",
+  "windows_end_exclusive": {
+    "recent": [
+      "2026.10.21",
+      "2026.11.26"
+    ],
+    "earlier": [
+      "2026.07.22",
+      "2026.10.21"
+    ],
+    "holdout": [
+      "2026.07.01",
+      "2026.07.21"
+    ]
+  },
+  "holdout": "July 1 to July 20 was outside the saved ORB performance studies found. Candidate fixed before any study results.",
+  "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "deposit_usd_per_independent_test": 993,
+  "tester_model": "M5, real ticks, no added execution delay, 1:1000",
+  "hypothetical_extra_cost_usd_per_standard_lot_round_trip": "7.00",
+  "criteria_each_window": [
+    "Matching tick and bar counts by pair, 100% real ticks, and at least 3000 M5 bars per holdout pair.",
+    "Higher pooled net-positive-trade rate and higher summed net P&L.",
+    "Candidate's summed P&L remains positive after added costs.",
+    "Candidate's native relative equity drawdown is no higher on any pair.",
+    "Keep at least 75% of control trades in each window."
+  ]
+}

@@ -1,0 +1,11 @@
+# July operational regression — registered 1 December 2026
+
+This comparison checks the isolated recovery candidate across EURUSD, GBPUSD and USDJPY on M5, 1 July–1 August 2025. It does not optimize ORB, choose profitable settings, or provide untouched validation.
+
+Run the current worktree baseline binary saved under signal_retry_draft_2026-11-30 and the checked-ledger queue candidate once per pair, with the same demo preset, $993 initial balance, 250ms execution delay, real-tick model and zero break-even cost buffer. The baseline is the reviewed worktree snapshot, not the separately frozen installed EA. Preserve all existing results and use new expert aliases in the closed detail_terminal. The original account and monitoring services stay running on their explicitly bound main terminal.
+
+Before each launch require at least 2GiB free, no other metatester, no active process using detail_terminal, no unqualified natural-outcome monitor, and unchanged baseline/candidate binary hashes. Abort further launches if any guard fails. Do not stop or alter an external process. This batch does not require another client pause.
+
+For each pair retain native report, configuration, preset and complete per-case core-log segment. Check data counts, inputs, entry/deal rows, broker SL/TP and break-even messages, recovered-risk messages, safety-close reasons, notification counts, and recorded errors. Investigate every baseline/candidate order difference. A recovery correction can intentionally change exits and downstream equity sizing; complete order equality is not a universal pass condition. A new missing mandatory SL, unexplained entry change, duplicate notification, or protection/order error fails this operational screen. Confirmed safety-close events caused by missing history should recover in the candidate within its defined wait/fallback policy.
+
+The one-day reproduction and the actual-function 16-assertion harness are already complete in atomic_results. They are separate evidence. This July batch does not replace longer history, real terminal/account-switch restart tests, logger file validation, adverse broker execution tests, or a prospective demo observation period. Any changes to strategy settings or deployment require their own review.

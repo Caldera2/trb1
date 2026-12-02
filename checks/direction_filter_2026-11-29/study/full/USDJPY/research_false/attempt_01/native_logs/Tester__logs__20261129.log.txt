@@ -1,0 +1,10 @@
+CO	0	19:30:59.945	Tester	Local network farm switched off
+CE	0	19:30:59.945	Tester	Cloud servers switched off
+QG	0	19:31:24.798	Tester	"ORB_EA_FilterResearch.ex5" X64
+GS	0	19:31:25.054	Tester	USDJPY: history check started
+HJ	0	19:31:26.247	Tester	USDJPY: history data begins from 2024.11.18 00:00
+MO	0	19:31:26.251	Tester	USDJPY: preliminary downloading of history ticks started, it may take quite a long time
+DO	0	19:36:54.016	Tester	USDJPY: 46% ticks downloaded (27.06 Kb/sec)
+MG	0	19:38:32.881	Tester	USDJPY: preliminary downloading of history ticks canceled
+JI	3	19:38:32.881	Tester	no history data, stop testing
+GR	0	19:38:32.911	Tester	automatic testing finished

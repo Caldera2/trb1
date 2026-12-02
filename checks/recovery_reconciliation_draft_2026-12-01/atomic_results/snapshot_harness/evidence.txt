@@ -1,0 +1,17 @@
+CH	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS winning profit getter failure rejects snapshot
+DL	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS failed snapshot preserves prior ledger and streak
+FN	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS failed winning getter cannot persist false loss halt
+MS	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS next complete snapshot reconciles
+OL	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS retry commits actual net and winning streak reset
+FN	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS complete losses cannot commit halt before missing queued close reconciles
+DO	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS validated three-loss snapshot persists real halt
+CQ	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS entry stays queued until actual recovery succeeds
+RN	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS visible entry waits for original order stop history
+CS	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS late entry recovers and emits OPEN once
+JK	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS repeated deal notification is idempotent
+CE	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS pending tickets restore from persisted names
+KE	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS restored entry and close replay chronologically
+NI	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS unowned same-symbol event is discarded
+OO	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS adaptive retry waits until scheduled clock
+OL	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS adaptive retry becomes due at boundary
+QM	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_RESULT 16 checks; failures=0

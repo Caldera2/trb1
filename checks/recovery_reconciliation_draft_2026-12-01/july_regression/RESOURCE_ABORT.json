@@ -1,0 +1,22 @@
+{
+  "captured_utc": "2026-12-01T06:36:12.553311+00:00",
+  "status": "ABORTED_DOWNLOAD_RESOURCE_GUARD",
+  "reason": "Unbounded historical tick backfill was consuming remaining disk; stopped own download before the2GiBfloor",
+  "free_bytes_before": 2277748736,
+  "stopped_only": [
+    {
+      "pid": 18952,
+      "created": 1796106567.177026,
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\detail_terminal\\terminal64.exe"
+    },
+    {
+      "pid": 28068,
+      "created": 1796106566.127868,
+      "script": "run_july_regression.py"
+    }
+  ],
+  "main_and_external_clients_touched": false,
+  "USDJPY_baseline_report_exists": false,
+  "USDJPY_candidate_launched": false,
+  "free_bytes_after": 2279219200
+}

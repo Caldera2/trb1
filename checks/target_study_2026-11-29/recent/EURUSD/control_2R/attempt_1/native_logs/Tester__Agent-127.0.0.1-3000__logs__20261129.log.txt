@@ -1,0 +1,23 @@
+CS	2	Logger	15:29:57	log was cleaned
+CS	0	15:29:57.184	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	15:29:57.186	Startup	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 2 / 237 Gb disk, UAC, GMT+1
+CS	0	15:29:57.187	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	15:29:57.190	Startup	cloud network mode is off
+CS	0	15:29:57.190	Startup	initialization finished
+CS	0	15:29:57.204	127.0.0.1	login (build 6230)
+CS	0	15:29:57.223	Network	22188 bytes of account info loaded
+CS	0	15:29:57.223	Network	1478 bytes of tester parameters loaded
+CS	0	15:29:57.223	Network	43716 bytes of input parameters loaded
+CS	0	15:29:57.224	Network	1593 bytes of symbols list loaded (302 symbols)
+CS	0	15:29:57.225	Tester	expert file added: Experts\ORB_EA.ex5. 140824 bytes loaded
+CS	0	15:29:57.232	Tester	7647 Mb available, 95 blocks set for ticks generating
+CS	0	15:29:57.232	Tester	initial deposit 993.00 USD, leverage 1:1000
+CS	0	15:29:57.232	Tester	successfully initialized
+CS	0	15:29:57.232	Network	140 Kb of total initialization data received
+CS	0	15:29:57.232	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	15:29:57.246	Symbols	EURUSD: symbol to be synchronized
+CS	0	15:29:57.247	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:29:57.284	History	EURUSD: load 110 Kb of history data to synchronize in 0:00:00.026
+CS	0	15:29:57.284	History	EURUSD: history synchronized from 2025.01.02 to 2026.11.13
+CS	0	15:29:57.285	Ticks	EURUSD: ticks synchronization started
+CS	0	15:30:50.350	127.0.0.1	prepare for shutdown

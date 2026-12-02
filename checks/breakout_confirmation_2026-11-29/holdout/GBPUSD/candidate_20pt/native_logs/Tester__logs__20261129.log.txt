@@ -1,0 +1,592 @@
+MG	0	16:28:50.948	Tester	Local network farm switched off
+ML	0	16:28:50.948	Tester	Cloud servers switched off
+IS	0	16:28:54.044	Tester	"ORB_EA.ex5" X64
+II	0	16:28:54.284	Tester	GBPUSD: history check started
+IN	0	16:28:55.610	Tester	GBPUSD: history data begins from 2024.11.12 00:00
+ID	0	16:28:55.612	Tester	GBPUSD: preliminary downloading of history ticks started, it may take quite a long time
+FE	0	16:28:55.612	Tester	GBPUSD: preliminary downloading of history ticks completed
+PS	0	16:28:55.612	Tester	GBPUSD: ticks data begins from 2026.07.01 00:00
+QJ	0	16:28:55.616	Tester	GBPUSD: history data begins from 2024.11.12 00:00
+OI	0	16:28:55.616	Tester	GBPUSD: preliminary downloading of history ticks started, it may take quite a long time
+DQ	0	16:28:55.616	Tester	GBPUSD: preliminary downloading of history ticks completed
+FL	0	16:28:55.616	Tester	GBPUSD: ticks data begins from 2026.07.01 00:00
+QG	0	16:28:55.624	Core 1	agent process started on 127.0.0.1:3000
+HQ	0	16:28:55.624	Core 1	connecting to 127.0.0.1:3000
+DF	0	16:28:56.148	Core 1	connected
+FG	0	16:28:56.161	Core 1	authorized (agent build 6230)
+IR	0	16:28:56.163	Tester	GBPUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.07.01 00:00 to 2026.07.21 00:00
+IO	0	16:28:56.171	Core 1	common synchronization completed
+CH	0	16:28:56.178	Core 1	GBPUSD: ticks synchronized already [43 bytes]
+PS	0	16:28:57.525	Core 1	MetaTester 5 started on 127.0.0.1:3000
+DI	0	16:28:57.525	Core 1	cloud network mode is off
+EM	0	16:28:57.525	Core 1	initialization finished
+JH	0	16:28:57.525	Core 1	login (build 6230)
+JD	0	16:28:57.525	Core 1	22188 bytes of account info loaded
+QP	0	16:28:57.525	Core 1	1478 bytes of tester parameters loaded
+ID	0	16:28:57.525	Core 1	43716 bytes of input parameters loaded
+JR	0	16:28:57.525	Core 1	1593 bytes of symbols list loaded (302 symbols)
+MR	0	16:28:57.525	Core 1	expert file added: Experts\ORB_EA.ex5. 140824 bytes loaded
+FI	0	16:28:57.525	Core 1	7187 Mb available, 89 blocks set for ticks generating
+IS	0	16:28:57.525	Core 1	initial deposit 993.00 USD, leverage 1:1000
+FI	0	16:28:57.525	Core 1	successfully initialized
+GP	0	16:28:57.525	Core 1	140 Kb of total initialization data received
+MF	0	16:28:57.525	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+NO	0	16:28:57.525	Core 1	GBPUSD: symbol to be synchronized
+EJ	0	16:28:57.525	Core 1	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+ME	0	16:28:57.525	Core 1	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+ER	0	16:28:57.525	Core 1	GBPUSD: history synchronized from 2025.01.02 to 2026.11.26
+OL	0	16:28:57.525	Core 1	GBPUSD: ticks synchronization started
+HK	0	16:28:57.525	Core 1	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+DP	0	16:28:57.525	Core 1	GBPUSD: history ticks synchronized from 2026.07.01 to 2026.11.25
+RE	0	16:28:57.525	Core 1	GBPUSD,M5: history cache allocated for 115219 bars and contains 111104 bars from 2025.01.02 00:00 to 2026.06.30 23:55
+HR	0	16:28:57.525	Core 1	GBPUSD,M5: history begins from 2025.01.02 00:00
+JJ	0	16:28:57.525	Core 1	GBPUSD,M5 (Headway-Demo): generating based on real ticks
+OR	0	16:28:57.525	Core 1	GBPUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.07.01 00:00 to 2026.07.21 00:00 started with inputs:
+DR	0	16:28:57.525	Core 1	  01 Identity and signal=
+MJ	0	16:28:57.525	Core 1	  InpMagic=26021202
+DM	0	16:28:57.525	Core 1	  InpSignalTF=5
+CM	0	16:28:57.525	Core 1	  InpTouchEntry=false
+PI	0	16:28:57.525	Core 1	  InpRangeMinutes=30
+QR	0	16:28:57.525	Core 1	  InpMaxTrades=1
+FQ	0	16:28:57.525	Core 1	  InpBufferMode=0
+HI	0	16:28:57.525	Core 1	  InpBufferPoints=20
+PP	0	16:28:57.525	Core 1	  InpATRPeriod=14
+MJ	0	16:28:57.525	Core 1	  InpBufferATR=0.10
+OD	0	16:28:57.525	Core 1	  02 Broker clock (explicit in live AND tester)=
+RR	0	16:28:57.525	Core 1	  InpBrokerUTCMinutes=120
+LF	0	16:28:57.525	Core 1	  InpBrokerDST=1
+LR	0	16:28:57.525	Core 1	  03 Session A=
+RE	0	16:28:57.525	Core 1	  InpSessionA=true
+FG	0	16:28:57.525	Core 1	  InpZoneA=0
+PM	0	16:28:57.525	Core 1	  InpStartA=08:00
+GF	0	16:28:57.525	Core 1	  InpEndA=17:00
+RF	0	16:28:57.525	Core 1	  InpCutoffA=12:00
+CP	0	16:28:57.525	Core 1	  04 Session B (optional)=
+RI	0	16:28:57.525	Core 1	  InpSessionB=false
+HQ	0	16:28:57.525	Core 1	  InpZoneB=3
+IR	0	16:28:57.525	Core 1	  InpStartB=09:30
+OD	0	16:28:57.525	Core 1	  InpEndB=16:00
+IG	0	16:28:57.525	Core 1	  InpCutoffB=12:00
+DR	0	16:28:57.525	Core 1	  05 Stops, targets and management=
+DJ	0	16:28:57.525	Core 1	  InpStopMode=0
+NR	0	16:28:57.525	Core 1	  InpStopATR=1.5
+EP	0	16:28:57.525	Core 1	  InpTargetMode=0
+JD	0	16:28:57.525	Core 1	  InpTargetR=2.0
+CS	0	16:28:57.525	Core 1	  InpTargetRange=2.0
+PJ	0	16:28:57.525	Core 1	  InpBreakEven=true
+EJ	0	16:28:57.525	Core 1	  InpBreakEvenR=1.0
+ML	0	16:28:57.525	Core 1	  InpPartial=false
+OF	0	16:28:57.525	Core 1	  InpPartialR=1.0
+LK	0	16:28:57.525	Core 1	  InpPartialPercent=50.0
+QQ	0	16:28:57.525	Core 1	  InpTrailing=0
+ME	0	16:28:57.525	Core 1	  InpTrailATR=1.0
+QN	0	16:28:57.525	Core 1	  InpTrailRange=0.5
+PP	0	16:28:57.525	Core 1	  InpHardExit=true
+JG	0	16:28:57.525	Core 1	  InpExitTime=
+NQ	0	16:28:57.525	Core 1	  06 Risk and execution=
+MS	0	16:28:57.525	Core 1	  InpSizing=0
+LD	0	16:28:57.525	Core 1	  InpRiskPercent=0.5
+LR	0	16:28:57.525	Core 1	  InpFixedLots=0.01
+ER	0	16:28:57.525	Core 1	  InpMaxDailyLoss=2.0
+QI	0	16:28:57.525	Core 1	  InpMaxConsecutiveLosses=3
+EN	0	16:28:57.525	Core 1	  InpDeviationPoints=20
+OH	0	16:28:57.525	Core 1	  InpRetries=2
+JK	0	16:28:57.525	Core 1	  InpRetryDelayMs=200
+HO	0	16:28:57.525	Core 1	  07 Trend, range and volatility filters=
+DD	0	16:28:57.525	Core 1	  InpEMAFilter=true
+KO	0	16:28:57.525	Core 1	  InpTrendTF=16385
+QI	0	16:28:57.525	Core 1	  InpEMAPeriod=200
+FF	0	16:28:57.525	Core 1	  InpVWAPFilter=false
+OP	0	16:28:57.525	Core 1	  InpRangeFilter=false
+HJ	0	16:28:57.525	Core 1	  InpRangeMinATR=0.05
+IQ	0	16:28:57.525	Core 1	  InpRangeMaxATR=0.80
+CM	0	16:28:57.525	Core 1	  InpVolatilityFilter=false
+CK	0	16:28:57.525	Core 1	  InpVolatilityDays=60
+MN	0	16:28:57.525	Core 1	  InpVolatilityLow=10
+KG	0	16:28:57.525	Core 1	  InpVolatilityHigh=90
+FS	0	16:28:57.525	Core 1	  08 Spread, news, weekday and gap filters=
+RD	0	16:28:57.525	Core 1	  InpSpreadFilter=true
+CG	0	16:28:57.525	Core 1	  InpMaxSpreadPoints=40
+CO	0	16:28:57.525	Core 1	  InpNewsFilter=false
+MJ	0	16:28:57.525	Core 1	  InpNewsBeforeMinutes=30
+RL	0	16:28:57.525	Core 1	  InpNewsAfterMinutes=30
+EE	0	16:28:57.525	Core 1	  InpNewsCurrencies=
+QE	0	16:28:57.525	Core 1	  InpManualBlackouts=
+KN	0	16:28:57.525	Core 1	  InpWeekdayFilter=true
+GE	0	16:28:57.525	Core 1	  InpMonday=true
+LG	0	16:28:57.525	Core 1	  InpTuesday=true
+KL	0	16:28:57.525	Core 1	  InpWednesday=true
+MD	0	16:28:57.525	Core 1	  InpThursday=true
+DN	0	16:28:57.525	Core 1	  InpFriday=true
+KO	0	16:28:57.525	Core 1	  InpSaturday=false
+PJ	0	16:28:57.525	Core 1	  InpSunday=false
+JL	0	16:28:57.525	Core 1	  InpGapFilter=false
+CO	0	16:28:57.525	Core 1	  InpGapMaxATR=0.50
+DK	0	16:28:57.525	Core 1	  09 Display and diagnostics=
+FO	0	16:28:57.525	Core 1	  InpVerbosity=2
+OH	0	16:28:57.525	Core 1	  InpPanel=true
+FG	0	16:28:57.525	Core 1	  InpPush=false
+GR	0	16:28:57.525	Core 1	  InpAlerts=false
+KI	0	16:28:57.525	Core 1	GBPUSD,Daily: history cache allocated for 402 bars and contains 387 bars from 2025.01.02 00:00 to 2026.06.30 00:00
+GJ	0	16:28:57.525	Core 1	GBPUSD,Daily: history begins from 2025.01.02 00:00
+EN	0	16:28:57.525	Core 1	GBPUSD,H1: history cache allocated for 9623 bars and contains 9280 bars from 2025.01.02 00:00 to 2026.06.30 23:00
+IM	0	16:28:57.525	Core 1	GBPUSD,H1: history begins from 2025.01.02 00:00
+OE	0	16:28:57.525	Core 1	2026.07.01 00:00:00   ORB [GBPUSD / 26021202] Broker day 20260701 equity baseline 993.00
+MH	0	16:28:57.525	Core 1	2026.07.01 00:00:00   ORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CF	0	16:28:57.525	Core 1	2026.07.01 00:00:00   ORB [GBPUSD / 26021202] News filter disabled by input
+CH	0	16:28:57.525	Core 1	GBPUSD : real ticks begin from 2026.07.01 00:00:00
+PN	0	16:28:57.525	Core 1	GBPUSD,M1: history cache allocated for 573477 bars and contains 552905 bars from 2025.01.02 00:00 to 2026.06.30 23:59
+FM	0	16:28:57.525	Core 1	GBPUSD,M1: 498 bars from 2026.07.01 00:05 to 2026.07.01 08:30 added
+JQ	0	16:28:57.525	Core 1	GBPUSD,M1: history begins from 2025.01.02 00:00
+LG	0	16:28:57.525	Core 1	2026.07.01 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260701 range high=1.32434 low=1.32395 server [2026.07.01 08:00,2026.07.01 08:30)
+RJ	0	16:28:57.525	Core 1	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] PASS session weekday
+FK	0	16:28:57.525	Core 1	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+EG	0	16:28:57.525	Core 1	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CQ	0	16:28:57.525	Core 1	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] ORB|0|20260701 confirmed close crossing SHORT
+DQ	0	16:28:57.525	Core 1	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] SIZING budget=4.96500000 final_volume=0.08000000 native_SL_loss=4.96000000 entry=1.32372 SL=1.32434 currency=USD
+GE	0	16:28:57.525	Core 1	2026.07.01 09:30:00   market sell 0.08 GBPUSD sl: 1.32434 tp: 1.32248 (1.32372 / 1.32380)
+FI	0	16:28:57.525	Core 1	2026.07.01 09:30:00   deal #2 sell 0.08 GBPUSD at 1.32372 done (based on order #2)
+DE	0	16:28:57.525	Core 1	2026.07.01 09:30:00   deal performed [#2 sell 0.08 GBPUSD at 1.32372]
+QL	0	16:28:57.525	Core 1	2026.07.01 09:30:00   order performed sell 0.08 at 1.32372 [#2 sell 0.08 GBPUSD at 1.32372]
+MN	0	16:28:57.525	Core 1	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260701 SELL entry=1.32372 SL=1.32434 TP=1.32248 lots=0.08000000
+LL	0	16:28:57.525	Core 1	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] Recovered position 2 original risk=0.00062
+QM	0	16:28:57.525	Core 1	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN SHORT entry=1.32372 fill=1.32372 SL=1.32434 TP=1.32248 lots=0.08000000
+CD	0	16:28:57.525	Core 1	2026.07.01 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.01 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021202 lots=0.08000000
+MF	0	16:28:57.525	Core 1	2026.07.01 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.01 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021202 lots=0.08000000
+OH	0	16:28:57.525	Core 1	2026.07.01 09:45:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.01 09:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021202 lots=0.08000000
+II	0	16:28:57.525	Core 1	2026.07.01 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.01 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021202 lots=0.08000000
+EG	0	16:28:57.525	Core 1	2026.07.01 09:54:50   stop loss triggered #2 sell 0.08 GBPUSD 1.32372 sl: 1.32434 tp: 1.32248 [#3 buy 0.08 GBPUSD at 1.32434]
+OO	0	16:28:57.525	Core 1	2026.07.01 09:54:50   deal #3 buy 0.08 GBPUSD at 1.32435 done (based on order #3)
+PE	0	16:28:57.525	Core 1	2026.07.01 09:54:50   deal performed [#3 buy 0.08 GBPUSD at 1.32435]
+LK	0	16:28:57.525	Core 1	2026.07.01 09:54:50   order performed buy 0.08 at 1.32435 [#3 buy 0.08 GBPUSD at 1.32434]
+FG	0	16:28:57.525	Core 1	2026.07.01 09:54:50   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE SHORT entry=1.32372 fill=1.32435 SL=1.32434 TP=1.32248 lots=0.08000000
+ID	0	16:28:57.525	Core 1	2026.07.02 00:05:01   ORB [GBPUSD / 26021202] Broker day 20260702 equity baseline 987.96
+GH	0	16:28:57.525	Core 1	2026.07.02 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260702 range high=1.32912 low=1.32876 server [2026.07.02 08:00,2026.07.02 08:30)
+OM	0	16:28:57.525	Core 1	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] PASS session weekday
+ND	0	16:28:57.525	Core 1	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] PASS spread points actual=7.00 max=40.00
+LD	0	16:28:57.525	Core 1	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+OM	0	16:28:57.525	Core 1	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] ORB|0|20260702 confirmed close crossing LONG
+QR	0	16:28:57.525	Core 1	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] SIZING budget=4.93980000 final_volume=0.06000000 native_SL_loss=4.80000000 entry=1.32956 SL=1.32876 currency=USD
+NK	0	16:28:57.525	Core 1	2026.07.02 09:05:00   market buy 0.06 GBPUSD sl: 1.32876 tp: 1.33116 (1.32949 / 1.32956)
+IF	0	16:28:57.525	Core 1	2026.07.02 09:05:00   deal #4 buy 0.06 GBPUSD at 1.32956 done (based on order #4)
+CK	0	16:28:57.525	Core 1	2026.07.02 09:05:00   deal performed [#4 buy 0.06 GBPUSD at 1.32956]
+JM	0	16:28:57.525	Core 1	2026.07.02 09:05:00   order performed buy 0.06 at 1.32956 [#4 buy 0.06 GBPUSD at 1.32956]
+NS	0	16:28:57.525	Core 1	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260702 BUY entry=1.32956 SL=1.32876 TP=1.33116 lots=0.06000000
+IL	0	16:28:57.525	Core 1	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] Recovered position 4 original risk=0.00080
+QP	0	16:28:57.525	Core 1	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.32956 fill=1.32956 SL=1.32876 TP=1.33116 lots=0.06000000
+KD	0	16:28:57.525	Core 1	2026.07.02 09:10:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+IF	0	16:28:57.525	Core 1	2026.07.02 09:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+OG	0	16:28:57.525	Core 1	2026.07.02 09:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+MI	0	16:28:57.525	Core 1	2026.07.02 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+CK	0	16:28:57.525	Core 1	2026.07.02 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+QL	0	16:28:57.525	Core 1	2026.07.02 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+GN	0	16:28:57.525	Core 1	2026.07.02 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+EP	0	16:28:57.525	Core 1	2026.07.02 09:45:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+NS	0	16:28:57.525	Core 1	2026.07.02 09:48:49   position modified [#4 buy 0.06 GBPUSD 1.32956 sl: 1.32956 tp: 1.33116]
+NP	0	16:28:57.525	Core 1	2026.07.02 09:48:49   ORB [GBPUSD / 26021202] SL improved to 1.32956
+FQ	0	16:28:57.525	Core 1	2026.07.02 09:49:43   take profit triggered #4 buy 0.06 GBPUSD 1.32956 sl: 1.32956 tp: 1.33116 [#5 sell 0.06 GBPUSD at 1.33116]
+LQ	0	16:28:57.525	Core 1	2026.07.02 09:49:43   deal #5 sell 0.06 GBPUSD at 1.33120 done (based on order #5)
+KL	0	16:28:57.525	Core 1	2026.07.02 09:49:43   deal performed [#5 sell 0.06 GBPUSD at 1.33120]
+KE	0	16:28:57.525	Core 1	2026.07.02 09:49:43   order performed sell 0.06 at 1.33120 [#5 sell 0.06 GBPUSD at 1.33116]
+HD	0	16:28:57.525	Core 1	2026.07.02 09:49:43   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.32956 fill=1.33120 SL=1.32876 TP=1.33116 lots=0.06000000
+RE	0	16:28:57.525	Core 1	2026.07.03 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260703 equity baseline 997.80
+NJ	0	16:28:57.525	Core 1	2026.07.03 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260703 range high=1.33774 low=1.33646 server [2026.07.03 08:00,2026.07.03 08:30)
+LO	0	16:28:57.525	Core 1	2026.07.03 11:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+KF	0	16:28:57.525	Core 1	2026.07.03 11:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=9.00 max=40.00
+OG	0	16:28:57.525	Core 1	2026.07.03 11:40:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+KD	0	16:28:57.525	Core 1	2026.07.03 11:50:00   ORB [GBPUSD / 26021202] PASS session weekday
+LM	0	16:28:57.525	Core 1	2026.07.03 11:50:00   ORB [GBPUSD / 26021202] PASS spread points actual=9.00 max=40.00
+PP	0	16:28:57.525	Core 1	2026.07.03 11:50:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+JR	0	16:28:57.525	Core 1	2026.07.06 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260706 equity baseline 997.80
+FJ	0	16:28:57.525	Core 1	2026.07.06 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260706 range high=1.33436 low=1.33375 server [2026.07.06 08:00,2026.07.06 08:30)
+NO	0	16:28:57.525	Core 1	2026.07.06 09:20:00   ORB [GBPUSD / 26021202] PASS session weekday
+NF	0	16:28:57.525	Core 1	2026.07.06 09:20:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+QG	0	16:28:57.525	Core 1	2026.07.06 09:20:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+LD	0	16:28:57.525	Core 1	2026.07.06 09:55:00   ORB [GBPUSD / 26021202] PASS session weekday
+LM	0	16:28:57.525	Core 1	2026.07.06 09:55:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+OP	0	16:28:57.525	Core 1	2026.07.06 09:55:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+GM	0	16:28:57.525	Core 1	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] PASS session weekday
+GD	0	16:28:57.525	Core 1	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+LD	0	16:28:57.525	Core 1	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CM	0	16:28:57.525	Core 1	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] ORB|0|20260706 confirmed close crossing LONG
+QR	0	16:28:57.525	Core 1	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] SIZING budget=4.98900000 final_volume=0.05000000 native_SL_loss=4.50000000 entry=1.33465 SL=1.33375 currency=USD
+RK	0	16:28:57.525	Core 1	2026.07.06 10:50:00   market buy 0.05 GBPUSD sl: 1.33375 tp: 1.33645 (1.33457 / 1.33465)
+DF	0	16:28:57.525	Core 1	2026.07.06 10:50:00   deal #6 buy 0.05 GBPUSD at 1.33465 done (based on order #6)
+HK	0	16:28:57.525	Core 1	2026.07.06 10:50:00   deal performed [#6 buy 0.05 GBPUSD at 1.33465]
+PM	0	16:28:57.525	Core 1	2026.07.06 10:50:00   order performed buy 0.05 at 1.33465 [#6 buy 0.05 GBPUSD at 1.33465]
+CS	0	16:28:57.525	Core 1	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260706 BUY entry=1.33465 SL=1.33375 TP=1.33645 lots=0.05000000
+PL	0	16:28:57.525	Core 1	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] Recovered position 6 original risk=0.00090
+HQ	0	16:28:57.525	Core 1	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.33465 fill=1.33465 SL=1.33375 TP=1.33645 lots=0.05000000
+RD	0	16:28:57.525	Core 1	2026.07.06 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.06 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021202 lots=0.05000000
+LF	0	16:28:57.525	Core 1	2026.07.06 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.06 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021202 lots=0.05000000
+FH	0	16:28:57.525	Core 1	2026.07.06 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.06 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021202 lots=0.05000000
+PI	0	16:28:57.525	Core 1	2026.07.06 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.06 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021202 lots=0.05000000
+EG	0	16:28:57.525	Core 1	2026.07.06 11:11:44   stop loss triggered #6 buy 0.05 GBPUSD 1.33465 sl: 1.33375 tp: 1.33645 [#7 sell 0.05 GBPUSD at 1.33375]
+EP	0	16:28:57.525	Core 1	2026.07.06 11:11:44   deal #7 sell 0.05 GBPUSD at 1.33374 done (based on order #7)
+LM	0	16:28:57.525	Core 1	2026.07.06 11:11:44   deal performed [#7 sell 0.05 GBPUSD at 1.33374]
+PD	0	16:28:57.525	Core 1	2026.07.06 11:11:44   order performed sell 0.05 at 1.33374 [#7 sell 0.05 GBPUSD at 1.33375]
+MJ	0	16:28:57.525	Core 1	2026.07.06 11:11:44   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.33465 fill=1.33374 SL=1.33375 TP=1.33645 lots=0.05000000
+CD	0	16:28:57.525	Core 1	2026.07.07 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260707 equity baseline 993.25
+OI	0	16:28:57.525	Core 1	2026.07.07 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260707 range high=1.33898 low=1.33794 server [2026.07.07 08:00,2026.07.07 08:30)
+CL	0	16:28:57.525	Core 1	2026.07.07 09:15:00   ORB [GBPUSD / 26021202] PASS session weekday
+KD	0	16:28:57.525	Core 1	2026.07.07 09:15:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+PI	0	16:28:57.525	Core 1	2026.07.07 09:15:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+LE	0	16:28:57.525	Core 1	2026.07.07 10:05:00   ORB [GBPUSD / 26021202] PASS session weekday
+QS	0	16:28:57.525	Core 1	2026.07.07 10:05:00   ORB [GBPUSD / 26021202] PASS spread points actual=7.00 max=40.00
+GR	0	16:28:57.525	Core 1	2026.07.07 10:05:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+PJ	0	16:28:57.525	Core 1	2026.07.07 11:00:00   ORB [GBPUSD / 26021202] PASS session weekday
+HJ	0	16:28:57.525	Core 1	2026.07.07 11:00:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CK	0	16:28:57.525	Core 1	2026.07.07 11:00:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+LS	0	16:28:57.525	Core 1	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] PASS session weekday
+DQ	0	16:28:57.525	Core 1	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+OI	0	16:28:57.525	Core 1	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+OG	0	16:28:57.525	Core 1	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] ORB|0|20260707 confirmed close crossing LONG
+OG	0	16:28:57.525	Core 1	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] SIZING budget=4.96625000 final_volume=0.03000000 native_SL_loss=4.38000000 entry=1.33940 SL=1.33794 currency=USD
+CL	0	16:28:57.525	Core 1	2026.07.07 11:50:01   market buy 0.03 GBPUSD sl: 1.33794 tp: 1.34232 (1.33932 / 1.33940)
+CL	0	16:28:57.525	Core 1	2026.07.07 11:50:01   deal #8 buy 0.03 GBPUSD at 1.33940 done (based on order #8)
+MD	0	16:28:57.525	Core 1	2026.07.07 11:50:01   deal performed [#8 buy 0.03 GBPUSD at 1.33940]
+QJ	0	16:28:57.525	Core 1	2026.07.07 11:50:01   order performed buy 0.03 at 1.33940 [#8 buy 0.03 GBPUSD at 1.33940]
+KI	0	16:28:57.525	Core 1	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] Accepted ORB|0|20260707 BUY entry=1.33940 SL=1.33794 TP=1.34232 lots=0.03000000
+GF	0	16:28:57.525	Core 1	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] Recovered position 8 original risk=0.00146
+QF	0	16:28:57.525	Core 1	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.33940 fill=1.33940 SL=1.33794 TP=1.34232 lots=0.03000000
+HJ	0	16:28:57.525	Core 1	2026.07.07 11:55:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 11:55:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+NK	0	16:28:57.525	Core 1	2026.07.07 12:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+DM	0	16:28:57.525	Core 1	2026.07.07 12:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+JO	0	16:28:57.525	Core 1	2026.07.07 12:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+PP	0	16:28:57.525	Core 1	2026.07.07 12:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+FR	0	16:28:57.525	Core 1	2026.07.07 12:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+LS	0	16:28:57.525	Core 1	2026.07.07 12:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+RE	0	16:28:57.525	Core 1	2026.07.07 12:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+HG	0	16:28:57.525	Core 1	2026.07.07 12:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+NH	0	16:28:57.525	Core 1	2026.07.07 12:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+DJ	0	16:28:57.525	Core 1	2026.07.07 12:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+JL	0	16:28:57.525	Core 1	2026.07.07 12:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+PM	0	16:28:57.525	Core 1	2026.07.07 12:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+FO	0	16:28:57.525	Core 1	2026.07.07 13:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+HL	0	16:28:57.525	Core 1	2026.07.07 13:00:05   stop loss triggered #8 buy 0.03 GBPUSD 1.33940 sl: 1.33794 tp: 1.34232 [#9 sell 0.03 GBPUSD at 1.33794]
+CM	0	16:28:57.525	Core 1	2026.07.07 13:00:05   deal #9 sell 0.03 GBPUSD at 1.33794 done (based on order #9)
+HP	0	16:28:57.525	Core 1	2026.07.07 13:00:05   deal performed [#9 sell 0.03 GBPUSD at 1.33794]
+OQ	0	16:28:57.525	Core 1	2026.07.07 13:00:05   order performed sell 0.03 at 1.33794 [#9 sell 0.03 GBPUSD at 1.33794]
+MP	0	16:28:57.525	Core 1	2026.07.07 13:00:05   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.33940 fill=1.33794 SL=1.33794 TP=1.34232 lots=0.03000000
+MN	0	16:28:57.525	Core 1	2026.07.08 00:05:20   ORB [GBPUSD / 26021202] Broker day 20260708 equity baseline 988.87
+DN	0	16:28:57.525	Core 1	2026.07.08 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260708 range high=1.33587 low=1.33518 server [2026.07.08 08:00,2026.07.08 08:30)
+DS	0	16:28:57.525	Core 1	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] PASS session weekday
+LR	0	16:28:57.525	Core 1	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+GN	0	16:28:57.525	Core 1	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+NG	0	16:28:57.525	Core 1	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] ORB|0|20260708 confirmed close crossing LONG
+OH	0	16:28:57.525	Core 1	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] SIZING budget=4.94435000 final_volume=0.03000000 native_SL_loss=3.81000000 entry=1.33645 SL=1.33518 currency=USD
+EM	0	16:28:57.525	Core 1	2026.07.08 09:20:00   market buy 0.03 GBPUSD sl: 1.33518 tp: 1.33899 (1.33637 / 1.33645)
+EL	0	16:28:57.525	Core 1	2026.07.08 09:20:00   deal #10 buy 0.03 GBPUSD at 1.33645 done (based on order #10)
+HF	0	16:28:57.525	Core 1	2026.07.08 09:20:00   deal performed [#10 buy 0.03 GBPUSD at 1.33645]
+LH	0	16:28:57.525	Core 1	2026.07.08 09:20:00   order performed buy 0.03 at 1.33645 [#10 buy 0.03 GBPUSD at 1.33645]
+JJ	0	16:28:57.525	Core 1	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260708 BUY entry=1.33645 SL=1.33518 TP=1.33899 lots=0.03000000
+MD	0	16:28:57.525	Core 1	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] Recovered position 10 original risk=0.00127
+MG	0	16:28:57.525	Core 1	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.33645 fill=1.33645 SL=1.33518 TP=1.33899 lots=0.03000000
+FK	0	16:28:57.525	Core 1	2026.07.08 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+HM	0	16:28:57.525	Core 1	2026.07.08 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+JO	0	16:28:57.525	Core 1	2026.07.08 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+LP	0	16:28:57.525	Core 1	2026.07.08 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+NR	0	16:28:57.525	Core 1	2026.07.08 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+PD	0	16:28:57.525	Core 1	2026.07.08 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+RF	0	16:28:57.525	Core 1	2026.07.08 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+DH	0	16:28:57.525	Core 1	2026.07.08 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+FJ	0	16:28:57.525	Core 1	2026.07.08 10:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+HL	0	16:28:57.525	Core 1	2026.07.08 10:10:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+JN	0	16:28:57.525	Core 1	2026.07.08 10:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+LO	0	16:28:57.525	Core 1	2026.07.08 10:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+NQ	0	16:28:57.525	Core 1	2026.07.08 10:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+PS	0	16:28:57.525	Core 1	2026.07.08 10:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+RE	0	16:28:57.525	Core 1	2026.07.08 10:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+DG	0	16:28:57.525	Core 1	2026.07.08 10:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+FI	0	16:28:57.525	Core 1	2026.07.08 10:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+HK	0	16:28:57.525	Core 1	2026.07.08 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+JM	0	16:28:57.525	Core 1	2026.07.08 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+LN	0	16:28:57.525	Core 1	2026.07.08 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+NP	0	16:28:57.525	Core 1	2026.07.08 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+PR	0	16:28:57.525	Core 1	2026.07.08 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+RD	0	16:28:57.525	Core 1	2026.07.08 11:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+GJ	0	16:28:57.525	Core 1	2026.07.08 11:17:10   stop loss triggered #10 buy 0.03 GBPUSD 1.33645 sl: 1.33518 tp: 1.33899 [#11 sell 0.03 GBPUSD at 1.33518]
+PG	0	16:28:57.525	Core 1	2026.07.08 11:17:10   deal #11 sell 0.03 GBPUSD at 1.33518 done (based on order #11)
+HE	0	16:28:57.525	Core 1	2026.07.08 11:17:10   deal performed [#11 sell 0.03 GBPUSD at 1.33518]
+KL	0	16:28:57.525	Core 1	2026.07.08 11:17:10   order performed sell 0.03 at 1.33518 [#11 sell 0.03 GBPUSD at 1.33518]
+RN	0	16:28:57.525	Core 1	2026.07.08 11:17:10   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.33645 fill=1.33518 SL=1.33518 TP=1.33899 lots=0.03000000
+MH	0	16:28:57.525	Core 1	2026.07.09 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260709 equity baseline 985.06
+OD	0	16:28:57.525	Core 1	2026.07.09 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260709 range high=1.34083 low=1.33993 server [2026.07.09 08:00,2026.07.09 08:30)
+GI	0	16:28:57.525	Core 1	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] PASS session weekday
+GH	0	16:28:57.525	Core 1	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+LP	0	16:28:57.525	Core 1	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+RQ	0	16:28:57.525	Core 1	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] ORB|0|20260709 confirmed close crossing LONG
+KN	0	16:28:57.525	Core 1	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] SIZING budget=4.92530000 final_volume=0.03000000 native_SL_loss=3.99000000 entry=1.34126 SL=1.33993 currency=USD
+RG	0	16:28:57.525	Core 1	2026.07.09 09:20:00   market buy 0.03 GBPUSD sl: 1.33993 tp: 1.34392 (1.34118 / 1.34126)
+ER	0	16:28:57.525	Core 1	2026.07.09 09:20:00   deal #12 buy 0.03 GBPUSD at 1.34126 done (based on order #12)
+RL	0	16:28:57.525	Core 1	2026.07.09 09:20:00   deal performed [#12 buy 0.03 GBPUSD at 1.34126]
+IR	0	16:28:57.525	Core 1	2026.07.09 09:20:00   order performed buy 0.03 at 1.34126 [#12 buy 0.03 GBPUSD at 1.34126]
+QP	0	16:28:57.525	Core 1	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260709 BUY entry=1.34126 SL=1.33993 TP=1.34392 lots=0.03000000
+KR	0	16:28:57.525	Core 1	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] Recovered position 12 original risk=0.00133
+JM	0	16:28:57.525	Core 1	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34126 fill=1.34126 SL=1.33993 TP=1.34392 lots=0.03000000
+RP	0	16:28:57.525	Core 1	2026.07.09 09:23:42   position modified [#12 buy 0.03 GBPUSD 1.34126 sl: 1.34126 tp: 1.34392]
+RP	0	16:28:57.525	Core 1	2026.07.09 09:23:42   ORB [GBPUSD / 26021202] SL improved to 1.34126
+DL	0	16:28:57.525	Core 1	2026.07.09 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+FN	0	16:28:57.525	Core 1	2026.07.09 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+HP	0	16:28:57.525	Core 1	2026.07.09 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+JR	0	16:28:57.525	Core 1	2026.07.09 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+LS	0	16:28:57.525	Core 1	2026.07.09 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+NE	0	16:28:57.525	Core 1	2026.07.09 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+PG	0	16:28:57.525	Core 1	2026.07.09 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+RI	0	16:28:57.525	Core 1	2026.07.09 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+DK	0	16:28:57.525	Core 1	2026.07.09 10:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+FM	0	16:28:57.525	Core 1	2026.07.09 10:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+HO	0	16:28:57.525	Core 1	2026.07.09 10:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+JQ	0	16:28:57.525	Core 1	2026.07.09 10:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+LR	0	16:28:57.525	Core 1	2026.07.09 10:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+ND	0	16:28:57.525	Core 1	2026.07.09 10:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+PF	0	16:28:57.525	Core 1	2026.07.09 10:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+RH	0	16:28:57.525	Core 1	2026.07.09 10:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+DJ	0	16:28:57.525	Core 1	2026.07.09 10:45:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+FL	0	16:28:57.525	Core 1	2026.07.09 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+HN	0	16:28:57.525	Core 1	2026.07.09 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+HL	0	16:28:57.525	Core 1	2026.07.09 10:57:11   stop loss triggered #12 buy 0.03 GBPUSD 1.34126 sl: 1.34126 tp: 1.34392 [#13 sell 0.03 GBPUSD at 1.34126]
+KM	0	16:28:57.525	Core 1	2026.07.09 10:57:11   deal #13 sell 0.03 GBPUSD at 1.34126 done (based on order #13)
+IS	0	16:28:57.525	Core 1	2026.07.09 10:57:11   deal performed [#13 sell 0.03 GBPUSD at 1.34126]
+DR	0	16:28:57.525	Core 1	2026.07.09 10:57:11   order performed sell 0.03 at 1.34126 [#13 sell 0.03 GBPUSD at 1.34126]
+FP	0	16:28:57.525	Core 1	2026.07.09 10:57:11   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34126 fill=1.34126 SL=1.33993 TP=1.34392 lots=0.03000000
+PN	0	16:28:57.525	Core 1	2026.07.10 00:16:32   ORB [GBPUSD / 26021202] Broker day 20260710 equity baseline 985.06
+ON	0	16:28:57.525	Core 1	2026.07.10 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260710 range high=1.34335 low=1.34264 server [2026.07.10 08:00,2026.07.10 08:30)
+PS	0	16:28:57.525	Core 1	2026.07.10 08:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+DR	0	16:28:57.525	Core 1	2026.07.10 08:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:57.525	Core 1	2026.07.10 08:40:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+MH	0	16:28:57.525	Core 1	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] PASS session weekday
+II	0	16:28:57.525	Core 1	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+RQ	0	16:28:57.525	Core 1	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+HN	0	16:28:57.525	Core 1	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] ORB|0|20260710 confirmed close crossing LONG
+RO	0	16:28:57.525	Core 1	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] SIZING budget=4.92530000 final_volume=0.05000000 native_SL_loss=4.85000000 entry=1.34361 SL=1.34264 currency=USD
+QD	0	16:28:57.525	Core 1	2026.07.10 09:20:00   market buy 0.05 GBPUSD sl: 1.34264 tp: 1.34555 (1.34353 / 1.34361)
+NE	0	16:28:57.525	Core 1	2026.07.10 09:20:00   deal #14 buy 0.05 GBPUSD at 1.34361 done (based on order #14)
+KO	0	16:28:57.525	Core 1	2026.07.10 09:20:00   deal performed [#14 buy 0.05 GBPUSD at 1.34361]
+IQ	0	16:28:57.525	Core 1	2026.07.10 09:20:00   order performed buy 0.05 at 1.34361 [#14 buy 0.05 GBPUSD at 1.34361]
+MP	0	16:28:57.525	Core 1	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260710 BUY entry=1.34361 SL=1.34264 TP=1.34555 lots=0.05000000
+FR	0	16:28:57.525	Core 1	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] Recovered position 14 original risk=0.00097
+MN	0	16:28:57.525	Core 1	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34361 fill=1.34361 SL=1.34264 TP=1.34555 lots=0.05000000
+FR	0	16:28:57.525	Core 1	2026.07.10 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+DD	0	16:28:57.525	Core 1	2026.07.10 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+RE	0	16:28:57.525	Core 1	2026.07.10 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+PG	0	16:28:57.525	Core 1	2026.07.10 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+NI	0	16:28:57.525	Core 1	2026.07.10 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+FG	0	16:28:57.525	Core 1	2026.07.10 09:45:32   stop loss triggered #14 buy 0.05 GBPUSD 1.34361 sl: 1.34264 tp: 1.34555 [#15 sell 0.05 GBPUSD at 1.34264]
+HP	0	16:28:57.525	Core 1	2026.07.10 09:45:32   deal #15 sell 0.05 GBPUSD at 1.34260 done (based on order #15)
+PN	0	16:28:57.525	Core 1	2026.07.10 09:45:32   deal performed [#15 sell 0.05 GBPUSD at 1.34260]
+LG	0	16:28:57.525	Core 1	2026.07.10 09:45:32   order performed sell 0.05 at 1.34260 [#15 sell 0.05 GBPUSD at 1.34264]
+IK	0	16:28:57.525	Core 1	2026.07.10 09:45:32   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34361 fill=1.34260 SL=1.34264 TP=1.34555 lots=0.05000000
+IE	0	16:28:57.525	Core 1	2026.07.13 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260713 equity baseline 980.01
+QI	0	16:28:57.525	Core 1	2026.07.13 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260713 range high=1.33884 low=1.33795 server [2026.07.13 08:00,2026.07.13 08:30)
+FO	0	16:28:57.525	Core 1	2026.07.13 09:55:00   ORB [GBPUSD / 26021202] PASS session weekday
+CE	0	16:28:57.525	Core 1	2026.07.13 09:55:00   ORB [GBPUSD / 26021202] PASS spread points actual=7.00 max=40.00
+QH	0	16:28:57.525	Core 1	2026.07.13 09:55:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+RD	0	16:28:57.525	Core 1	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+FL	0	16:28:57.525	Core 1	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+ML	0	16:28:57.525	Core 1	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+FE	0	16:28:57.525	Core 1	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] ORB|0|20260713 confirmed close crossing LONG
+PJ	0	16:28:57.525	Core 1	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] SIZING budget=4.90005000 final_volume=0.04000000 native_SL_loss=4.80000000 entry=1.33915 SL=1.33795 currency=USD
+CS	0	16:28:57.525	Core 1	2026.07.13 10:40:00   market buy 0.04 GBPUSD sl: 1.33795 tp: 1.34155 (1.33907 / 1.33915)
+DQ	0	16:28:57.525	Core 1	2026.07.13 10:40:00   deal #16 buy 0.04 GBPUSD at 1.33915 done (based on order #16)
+CP	0	16:28:57.525	Core 1	2026.07.13 10:40:00   deal performed [#16 buy 0.04 GBPUSD at 1.33915]
+DF	0	16:28:57.525	Core 1	2026.07.13 10:40:00   order performed buy 0.04 at 1.33915 [#16 buy 0.04 GBPUSD at 1.33915]
+ND	0	16:28:57.525	Core 1	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260713 BUY entry=1.33915 SL=1.33795 TP=1.34155 lots=0.04000000
+LF	0	16:28:57.525	Core 1	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] Recovered position 16 original risk=0.00120
+II	0	16:28:57.525	Core 1	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.33915 fill=1.33915 SL=1.33795 TP=1.34155 lots=0.04000000
+MM	0	16:28:57.525	Core 1	2026.07.13 10:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+KO	0	16:28:57.525	Core 1	2026.07.13 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+IQ	0	16:28:57.525	Core 1	2026.07.13 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+GS	0	16:28:57.525	Core 1	2026.07.13 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+EE	0	16:28:57.525	Core 1	2026.07.13 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CG	0	16:28:57.525	Core 1	2026.07.13 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+GI	0	16:28:57.525	Core 1	2026.07.13 11:11:02   position modified [#16 buy 0.04 GBPUSD 1.33915 sl: 1.33915 tp: 1.34155]
+DG	0	16:28:57.525	Core 1	2026.07.13 11:11:02   ORB [GBPUSD / 26021202] SL improved to 1.33915
+OS	0	16:28:57.525	Core 1	2026.07.13 11:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+ME	0	16:28:57.525	Core 1	2026.07.13 11:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+KG	0	16:28:57.525	Core 1	2026.07.13 11:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+II	0	16:28:57.525	Core 1	2026.07.13 11:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+GK	0	16:28:57.525	Core 1	2026.07.13 11:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+EM	0	16:28:57.525	Core 1	2026.07.13 11:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CO	0	16:28:57.525	Core 1	2026.07.13 11:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+QP	0	16:28:57.525	Core 1	2026.07.13 11:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+OR	0	16:28:57.525	Core 1	2026.07.13 11:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+MD	0	16:28:57.525	Core 1	2026.07.13 12:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+HJ	0	16:28:57.525	Core 1	2026.07.13 12:00:41   stop loss triggered #16 buy 0.04 GBPUSD 1.33915 sl: 1.33915 tp: 1.34155 [#17 sell 0.04 GBPUSD at 1.33915]
+IG	0	16:28:57.525	Core 1	2026.07.13 12:00:41   deal #17 sell 0.04 GBPUSD at 1.33915 done (based on order #17)
+OE	0	16:28:57.525	Core 1	2026.07.13 12:00:41   deal performed [#17 sell 0.04 GBPUSD at 1.33915]
+FL	0	16:28:57.525	Core 1	2026.07.13 12:00:41   order performed sell 0.04 at 1.33915 [#17 sell 0.04 GBPUSD at 1.33915]
+FN	0	16:28:57.525	Core 1	2026.07.13 12:00:41   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.33915 fill=1.33915 SL=1.33795 TP=1.34155 lots=0.04000000
+HH	0	16:28:57.525	Core 1	2026.07.14 00:05:01   ORB [GBPUSD / 26021202] Broker day 20260714 equity baseline 980.01
+ED	0	16:28:57.525	Core 1	2026.07.14 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260714 range high=1.33666 low=1.33588 server [2026.07.14 08:00,2026.07.14 08:30)
+FH	0	16:28:57.525	Core 1	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] PASS session weekday
+RH	0	16:28:57.525	Core 1	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+IP	0	16:28:57.525	Core 1	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CL	0	16:28:57.525	Core 1	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] ORB|0|20260714 confirmed close crossing SHORT
+JN	0	16:28:57.525	Core 1	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] SIZING budget=4.90005000 final_volume=0.04000000 native_SL_loss=3.96000000 entry=1.33567 SL=1.33666 currency=USD
+HH	0	16:28:57.525	Core 1	2026.07.14 09:25:00   market sell 0.04 GBPUSD sl: 1.33666 tp: 1.33369 (1.33567 / 1.33575)
+KJ	0	16:28:57.525	Core 1	2026.07.14 09:25:00   deal #18 sell 0.04 GBPUSD at 1.33567 done (based on order #18)
+PP	0	16:28:57.525	Core 1	2026.07.14 09:25:00   deal performed [#18 sell 0.04 GBPUSD at 1.33567]
+NQ	0	16:28:57.525	Core 1	2026.07.14 09:25:00   order performed sell 0.04 at 1.33567 [#18 sell 0.04 GBPUSD at 1.33567]
+EL	0	16:28:57.525	Core 1	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260714 SELL entry=1.33567 SL=1.33666 TP=1.33369 lots=0.04000000
+MM	0	16:28:57.525	Core 1	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] Recovered position 18 original risk=0.00099
+JS	0	16:28:57.525	Core 1	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN SHORT entry=1.33567 fill=1.33567 SL=1.33666 TP=1.33369 lots=0.04000000
+MR	0	16:28:57.525	Core 1	2026.07.14 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+KD	0	16:28:57.525	Core 1	2026.07.14 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+IF	0	16:28:57.525	Core 1	2026.07.14 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+GH	0	16:28:57.525	Core 1	2026.07.14 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+EJ	0	16:28:57.525	Core 1	2026.07.14 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CL	0	16:28:57.525	Core 1	2026.07.14 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+QM	0	16:28:57.525	Core 1	2026.07.14 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+OO	0	16:28:57.525	Core 1	2026.07.14 10:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+MQ	0	16:28:57.525	Core 1	2026.07.14 10:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+KS	0	16:28:57.525	Core 1	2026.07.14 10:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+IE	0	16:28:57.525	Core 1	2026.07.14 10:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+GG	0	16:28:57.525	Core 1	2026.07.14 10:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+EI	0	16:28:57.525	Core 1	2026.07.14 10:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CK	0	16:28:57.525	Core 1	2026.07.14 10:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+QL	0	16:28:57.525	Core 1	2026.07.14 10:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+ON	0	16:28:57.525	Core 1	2026.07.14 10:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+MP	0	16:28:57.525	Core 1	2026.07.14 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+KR	0	16:28:57.525	Core 1	2026.07.14 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+ID	0	16:28:57.525	Core 1	2026.07.14 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+GF	0	16:28:57.525	Core 1	2026.07.14 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+EH	0	16:28:57.525	Core 1	2026.07.14 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CJ	0	16:28:57.525	Core 1	2026.07.14 11:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+QK	0	16:28:57.525	Core 1	2026.07.14 11:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+OM	0	16:28:57.525	Core 1	2026.07.14 11:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+MO	0	16:28:57.525	Core 1	2026.07.14 11:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+IM	0	16:28:57.525	Core 1	2026.07.14 11:33:32   stop loss triggered #18 sell 0.04 GBPUSD 1.33567 sl: 1.33666 tp: 1.33369 [#19 buy 0.04 GBPUSD at 1.33666]
+HE	0	16:28:57.525	Core 1	2026.07.14 11:33:32   deal #19 buy 0.04 GBPUSD at 1.33666 done (based on order #19)
+FO	0	16:28:57.525	Core 1	2026.07.14 11:33:32   deal performed [#19 buy 0.04 GBPUSD at 1.33666]
+LQ	0	16:28:57.525	Core 1	2026.07.14 11:33:32   order performed buy 0.04 at 1.33666 [#19 buy 0.04 GBPUSD at 1.33666]
+IL	0	16:28:57.525	Core 1	2026.07.14 11:33:32   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE SHORT entry=1.33567 fill=1.33666 SL=1.33666 TP=1.33369 lots=0.04000000
+IO	0	16:28:57.525	Core 1	2026.07.15 00:00:00   ORB [GBPUSD / 26021202] Broker day 20260715 equity baseline 976.05
+CO	0	16:28:57.525	Core 1	2026.07.15 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260715 range high=1.34056 low=1.34004 server [2026.07.15 08:00,2026.07.15 08:30)
+MR	0	16:28:57.525	Core 1	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+MP	0	16:28:57.525	Core 1	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=11.00 max=40.00
+DO	0	16:28:57.525	Core 1	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+QD	0	16:28:57.525	Core 1	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] ORB|0|20260715 confirmed close crossing LONG
+EI	0	16:28:57.525	Core 1	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] SIZING budget=4.88025000 final_volume=0.05000000 native_SL_loss=4.55000000 entry=1.34095 SL=1.34004 currency=USD
+MR	0	16:28:57.525	Core 1	2026.07.15 08:40:00   market buy 0.05 GBPUSD sl: 1.34004 tp: 1.34277 (1.34084 / 1.34095)
+HO	0	16:28:57.525	Core 1	2026.07.15 08:40:00   deal #20 buy 0.05 GBPUSD at 1.34095 done (based on order #20)
+LQ	0	16:28:57.525	Core 1	2026.07.15 08:40:00   deal performed [#20 buy 0.05 GBPUSD at 1.34095]
+RG	0	16:28:57.525	Core 1	2026.07.15 08:40:00   order performed buy 0.05 at 1.34095 [#20 buy 0.05 GBPUSD at 1.34095]
+MK	0	16:28:57.525	Core 1	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260715 BUY entry=1.34095 SL=1.34004 TP=1.34277 lots=0.05000000
+OG	0	16:28:57.525	Core 1	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] Recovered position 20 original risk=0.00091
+JH	0	16:28:57.525	Core 1	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34095 fill=1.34095 SL=1.34004 TP=1.34277 lots=0.05000000
+JL	0	16:28:57.525	Core 1	2026.07.15 08:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+HN	0	16:28:57.525	Core 1	2026.07.15 08:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+FP	0	16:28:57.525	Core 1	2026.07.15 08:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+DR	0	16:28:57.525	Core 1	2026.07.15 09:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+RS	0	16:28:57.525	Core 1	2026.07.15 09:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+PE	0	16:28:57.525	Core 1	2026.07.15 09:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+NG	0	16:28:57.525	Core 1	2026.07.15 09:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+IH	0	16:28:57.525	Core 1	2026.07.15 09:19:06   position modified [#20 buy 0.05 GBPUSD 1.34095 sl: 1.34095 tp: 1.34277]
+EH	0	16:28:57.525	Core 1	2026.07.15 09:19:06   ORB [GBPUSD / 26021202] SL improved to 1.34095
+JD	0	16:28:57.525	Core 1	2026.07.15 09:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+HF	0	16:28:57.525	Core 1	2026.07.15 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+FH	0	16:28:57.525	Core 1	2026.07.15 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+DJ	0	16:28:57.525	Core 1	2026.07.15 09:35:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:35:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+RK	0	16:28:57.525	Core 1	2026.07.15 09:40:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+PM	0	16:28:57.525	Core 1	2026.07.15 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+NO	0	16:28:57.525	Core 1	2026.07.15 09:50:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+LQ	0	16:28:57.525	Core 1	2026.07.15 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+JS	0	16:28:57.525	Core 1	2026.07.15 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+LI	0	16:28:57.525	Core 1	2026.07.15 10:01:50   stop loss triggered #20 buy 0.05 GBPUSD 1.34095 sl: 1.34095 tp: 1.34277 [#21 sell 0.05 GBPUSD at 1.34095]
+IF	0	16:28:57.525	Core 1	2026.07.15 10:01:50   deal #21 sell 0.05 GBPUSD at 1.34093 done (based on order #21)
+DD	0	16:28:57.525	Core 1	2026.07.15 10:01:50   deal performed [#21 sell 0.05 GBPUSD at 1.34093]
+DM	0	16:28:57.525	Core 1	2026.07.15 10:01:50   order performed sell 0.05 at 1.34093 [#21 sell 0.05 GBPUSD at 1.34095]
+IM	0	16:28:57.525	Core 1	2026.07.15 10:01:50   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34095 fill=1.34093 SL=1.34004 TP=1.34277 lots=0.05000000
+QK	0	16:28:57.525	Core 1	2026.07.16 00:00:04   ORB [GBPUSD / 26021202] Broker day 20260716 equity baseline 975.95
+GS	0	16:28:57.525	Core 1	2026.07.16 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260716 range high=1.35393 low=1.35338 server [2026.07.16 08:00,2026.07.16 08:30)
+MF	0	16:28:57.525	Core 1	2026.07.16 09:00:00   ORB [GBPUSD / 26021202] PASS session weekday
+ML	0	16:28:57.525	Core 1	2026.07.16 09:00:00   ORB [GBPUSD / 26021202] PASS spread points actual=15.00 max=40.00
+PN	0	16:28:57.525	Core 1	2026.07.16 09:00:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+GO	0	16:28:57.525	Core 1	2026.07.16 11:05:00   ORB [GBPUSD / 26021202] PASS session weekday
+HF	0	16:28:57.525	Core 1	2026.07.16 11:05:00   ORB [GBPUSD / 26021202] PASS spread points actual=9.00 max=40.00
+DG	0	16:28:57.525	Core 1	2026.07.16 11:05:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CK	0	16:28:57.525	Core 1	2026.07.17 00:00:00   ORB [GBPUSD / 26021202] Broker day 20260717 equity baseline 975.95
+ED	0	16:28:57.525	Core 1	2026.07.17 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260717 range high=1.34616 low=1.34585 server [2026.07.17 08:00,2026.07.17 08:30)
+GI	0	16:28:57.525	Core 1	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+RK	0	16:28:57.525	Core 1	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=12.00 max=40.00
+RP	0	16:28:57.525	Core 1	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+EQ	0	16:28:57.525	Core 1	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] ORB|0|20260717 confirmed close crossing LONG
+EN	0	16:28:57.525	Core 1	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] SIZING budget=4.87975000 final_volume=0.06000000 native_SL_loss=4.62000000 entry=1.34662 SL=1.34585 currency=USD
+RG	0	16:28:57.525	Core 1	2026.07.17 08:40:00   market buy 0.06 GBPUSD sl: 1.34585 tp: 1.34816 (1.34650 / 1.34662)
+QR	0	16:28:57.525	Core 1	2026.07.17 08:40:00   deal #22 buy 0.06 GBPUSD at 1.34662 done (based on order #22)
+KL	0	16:28:57.525	Core 1	2026.07.17 08:40:00   deal performed [#22 buy 0.06 GBPUSD at 1.34662]
+FR	0	16:28:57.525	Core 1	2026.07.17 08:40:00   order performed buy 0.06 at 1.34662 [#22 buy 0.06 GBPUSD at 1.34662]
+MG	0	16:28:57.525	Core 1	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260717 BUY entry=1.34662 SL=1.34585 TP=1.34816 lots=0.06000000
+KS	0	16:28:57.525	Core 1	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] Recovered position 22 original risk=0.00077
+NM	0	16:28:57.525	Core 1	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34662 fill=1.34662 SL=1.34585 TP=1.34816 lots=0.06000000
+CQ	0	16:28:57.525	Core 1	2026.07.17 08:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+ES	0	16:28:57.525	Core 1	2026.07.17 08:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+OD	0	16:28:57.525	Core 1	2026.07.17 08:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+QF	0	16:28:57.525	Core 1	2026.07.17 09:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+KH	0	16:28:57.525	Core 1	2026.07.17 09:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+MJ	0	16:28:57.525	Core 1	2026.07.17 09:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+GL	0	16:28:57.525	Core 1	2026.07.17 09:15:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:15:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+IN	0	16:28:57.525	Core 1	2026.07.17 09:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+GQ	0	16:28:57.525	Core 1	2026.07.17 09:23:18   position modified [#22 buy 0.06 GBPUSD 1.34662 sl: 1.34662 tp: 1.34816]
+EO	0	16:28:57.525	Core 1	2026.07.17 09:23:18   ORB [GBPUSD / 26021202] SL improved to 1.34662
+EK	0	16:28:57.525	Core 1	2026.07.17 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+OL	0	16:28:57.525	Core 1	2026.07.17 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+QN	0	16:28:57.525	Core 1	2026.07.17 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+KP	0	16:28:57.525	Core 1	2026.07.17 09:40:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+MR	0	16:28:57.525	Core 1	2026.07.17 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+GD	0	16:28:57.525	Core 1	2026.07.17 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+IF	0	16:28:57.525	Core 1	2026.07.17 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CH	0	16:28:57.525	Core 1	2026.07.17 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+EJ	0	16:28:57.525	Core 1	2026.07.17 10:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+OK	0	16:28:57.525	Core 1	2026.07.17 10:10:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 10:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+QM	0	16:28:57.525	Core 1	2026.07.17 10:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+RS	0	16:28:57.525	Core 1	2026.07.17 10:19:27   stop loss triggered #22 buy 0.06 GBPUSD 1.34662 sl: 1.34662 tp: 1.34816 [#23 sell 0.06 GBPUSD at 1.34662]
+CL	0	16:28:57.525	Core 1	2026.07.17 10:19:27   deal #23 sell 0.06 GBPUSD at 1.34662 done (based on order #23)
+LR	0	16:28:57.525	Core 1	2026.07.17 10:19:27   deal performed [#23 sell 0.06 GBPUSD at 1.34662]
+KS	0	16:28:57.525	Core 1	2026.07.17 10:19:27   order performed sell 0.06 at 1.34662 [#23 sell 0.06 GBPUSD at 1.34662]
+FG	0	16:28:57.525	Core 1	2026.07.17 10:19:27   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34662 fill=1.34662 SL=1.34585 TP=1.34816 lots=0.06000000
+EQ	0	16:28:57.525	Core 1	2026.07.20 00:00:06   ORB [GBPUSD / 26021202] Broker day 20260720 equity baseline 975.95
+LN	0	16:28:57.525	Core 1	2026.07.20 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260720 range high=1.34676 low=1.34634 server [2026.07.20 08:00,2026.07.20 08:30)
+ES	0	16:28:57.525	Core 1	2026.07.20 09:30:00   ORB [GBPUSD / 26021202] PASS session weekday
+ER	0	16:28:57.525	Core 1	2026.07.20 09:30:00   ORB [GBPUSD / 26021202] PASS spread points actual=11.00 max=40.00
+DS	0	16:28:57.525	Core 1	2026.07.20 09:30:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+JH	0	16:28:57.525	Core 1	2026.07.20 09:55:00   ORB [GBPUSD / 26021202] PASS session weekday
+EK	0	16:28:57.525	Core 1	2026.07.20 09:55:00   ORB [GBPUSD / 26021202] PASS spread points actual=10.00 max=40.00
+CL	0	16:28:57.525	Core 1	2026.07.20 09:55:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+QQ	0	16:28:57.525	Core 1	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] PASS session weekday
+IS	0	16:28:57.525	Core 1	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] PASS spread points actual=11.00 max=40.00
+HH	0	16:28:57.525	Core 1	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+OI	0	16:28:57.525	Core 1	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] ORB|0|20260720 confirmed close crossing LONG
+MF	0	16:28:57.525	Core 1	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] SIZING budget=4.87975000 final_volume=0.06000000 native_SL_loss=4.86000000 entry=1.34715 SL=1.34634 currency=USD
+MO	0	16:28:57.525	Core 1	2026.07.20 10:30:00   market buy 0.06 GBPUSD sl: 1.34634 tp: 1.34877 (1.34704 / 1.34715)
+HJ	0	16:28:57.525	Core 1	2026.07.20 10:30:00   deal #24 buy 0.06 GBPUSD at 1.34715 done (based on order #24)
+HD	0	16:28:57.525	Core 1	2026.07.20 10:30:00   deal performed [#24 buy 0.06 GBPUSD at 1.34715]
+RJ	0	16:28:57.525	Core 1	2026.07.20 10:30:00   order performed buy 0.06 at 1.34715 [#24 buy 0.06 GBPUSD at 1.34715]
+NO	0	16:28:57.525	Core 1	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260720 BUY entry=1.34715 SL=1.34634 TP=1.34877 lots=0.06000000
+PK	0	16:28:57.525	Core 1	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] Recovered position 24 original risk=0.00081
+RE	0	16:28:57.525	Core 1	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34715 fill=1.34715 SL=1.34634 TP=1.34877 lots=0.06000000
+CI	0	16:28:57.525	Core 1	2026.07.20 10:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+KJ	0	16:28:57.525	Core 1	2026.07.20 10:39:01   position modified [#24 buy 0.06 GBPUSD 1.34715 sl: 1.34715 tp: 1.34877]
+QJ	0	16:28:57.525	Core 1	2026.07.20 10:39:01   ORB [GBPUSD / 26021202] SL improved to 1.34715
+OE	0	16:28:57.525	Core 1	2026.07.20 10:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+QG	0	16:28:57.525	Core 1	2026.07.20 10:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+KI	0	16:28:57.525	Core 1	2026.07.20 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+MK	0	16:28:57.525	Core 1	2026.07.20 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+GM	0	16:28:57.525	Core 1	2026.07.20 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+IO	0	16:28:57.525	Core 1	2026.07.20 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CQ	0	16:28:57.525	Core 1	2026.07.20 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+ES	0	16:28:57.525	Core 1	2026.07.20 11:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+OD	0	16:28:57.525	Core 1	2026.07.20 11:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+GJ	0	16:28:57.525	Core 1	2026.07.20 11:20:23   stop loss triggered #24 buy 0.06 GBPUSD 1.34715 sl: 1.34715 tp: 1.34877 [#25 sell 0.06 GBPUSD at 1.34715]
+GD	0	16:28:57.525	Core 1	2026.07.20 11:20:23   deal #25 sell 0.06 GBPUSD at 1.34715 done (based on order #25)
+JE	0	16:28:57.525	Core 1	2026.07.20 11:20:23   deal performed [#25 sell 0.06 GBPUSD at 1.34715]
+NK	0	16:28:57.525	Core 1	2026.07.20 11:20:23   order performed sell 0.06 at 1.34715 [#25 sell 0.06 GBPUSD at 1.34715]
+GN	0	16:28:57.525	Core 1	2026.07.20 11:20:23   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34715 fill=1.34715 SL=1.34634 TP=1.34877 lots=0.06000000
+PF	0	16:28:57.525	Core 1	final balance 975.95 USD
+MN	0	16:28:57.525	Core 1	GBPUSD,M5: 2467802 ticks, 4016 bars generated. Environment synchronized in 0:00:00.017. Test passed in 0:00:01.352 (including ticks preprocessing 0:00:00.141).
+CK	0	16:28:57.525	Core 1	GBPUSD,M5: total time from login to stop testing 0:00:01.369 (including 0:00:00.017 for history data synchronization)
+FJ	0	16:28:57.525	Core 1	191 Mb memory used including 41 Mb of history data, 64 Mb of tick data
+HS	0	16:28:57.525	Core 1	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261129.log" written
+HH	0	16:28:57.582	Tester	automatic testing finished
+PP	0	16:28:57.582	Core 1	connection closed

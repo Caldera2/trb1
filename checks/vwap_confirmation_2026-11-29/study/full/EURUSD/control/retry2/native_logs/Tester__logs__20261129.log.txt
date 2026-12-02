@@ -1,0 +1,17 @@
+MS	0	21:17:38.281	Tester	Local network farm switched off
+MI	0	21:17:38.281	Tester	Cloud servers switched off
+DO	0	21:17:52.472	Tester	"ORB_EA.ex5" X64
+RE	0	21:17:52.789	Tester	EURUSD: history check started
+QN	0	21:17:56.053	Tester	EURUSD: preliminary downloading of M1 history started
+HF	0	21:18:42.061	Tester	EURUSD: preliminary downloading of M1 history completed in 0:00:49.484
+LR	0	21:18:42.061	Tester	EURUSD: history data begins from 2023.12.22 00:00
+HG	0	21:18:42.068	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+JK	0	21:20:09.802	Tester	EURUSD: "bases\Headway-Demo\ticks\EURUSD\202512.tkc" download (46.97 Kb/sec)
+IH	0	21:22:23.990	Tester	EURUSD: 54% ticks downloaded (38.06 Kb/sec)
+EN	0	21:22:23.990	Tester	EURUSD: "bases\Headway-Demo\ticks\EURUSD\202511.tkc" download (32.23 Kb/sec)
+DM	0	21:25:06.287	Tester	EURUSD: "bases\Headway-Demo\ticks\EURUSD\202510.tkc" download (25.28 Kb/sec)
+MG	0	21:27:26.431	Tester	EURUSD: 60% ticks downloaded (32.09 Kb/sec)
+GS	0	21:29:10.188	Tester	EURUSD: "bases\Headway-Demo\ticks\EURUSD\202509.tkc" download (34.82 Kb/sec)
+LR	0	21:29:46.506	Tester	EURUSD: preliminary downloading of history ticks canceled
+HE	3	21:29:46.506	Tester	no history data, stop testing
+PN	0	21:29:46.527	Tester	automatic testing finished

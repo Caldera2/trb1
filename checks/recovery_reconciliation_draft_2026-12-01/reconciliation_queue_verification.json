@@ -1,0 +1,119 @@
+{
+  "checks": 28,
+  "failures": 0,
+  "results": [
+    {
+      "name": "new pending tickets are persisted in terminal globals",
+      "passed": true
+    },
+    {
+      "name": "pending tickets are restored when the EA restarts",
+      "passed": true
+    },
+    {
+      "name": "ticket lookup iterates the HistorySelect list without clearing it",
+      "passed": true
+    },
+    {
+      "name": "unresolved tickets keep history dirty and block entries",
+      "passed": true
+    },
+    {
+      "name": "entry evaluation stops while history is unresolved",
+      "passed": true
+    },
+    {
+      "name": "other-symbol transaction events are ignored",
+      "passed": true
+    },
+    {
+      "name": "unowned same-symbol deal is discarded",
+      "passed": true
+    },
+    {
+      "name": "scheduled history retries use the adaptive delay; forced callbacks bypass it",
+      "passed": true
+    },
+    {
+      "name": "a successfully reconciled close refreshes session counts",
+      "passed": true
+    },
+    {
+      "name": "pending-ticket persistence is flushed and cleared after reconciliation",
+      "passed": true
+    },
+    {
+      "name": "pending recovery keeps a position with an existing broker stop under broker protection",
+      "passed": true
+    },
+    {
+      "name": "missing hard stop still follows immediate fail-safe",
+      "passed": true
+    },
+    {
+      "name": "visible entry waits until its original order stop is available",
+      "passed": true
+    },
+    {
+      "name": "entry notification does not precede successful recovery",
+      "passed": true
+    },
+    {
+      "name": "deal alerts use a persisted per-ticket idempotency marker",
+      "passed": true
+    },
+    {
+      "name": "a later history reconciliation replays a delayed deal alert",
+      "passed": true
+    },
+    {
+      "name": "queued alerts replay chronologically after every event is ready",
+      "passed": true
+    },
+    {
+      "name": "the original callback shares the same idempotent alert path",
+      "passed": true
+    },
+    {
+      "name": "recovery grace uses the shared test/live clock abstraction",
+      "passed": true
+    },
+    {
+      "name": "entry and close tickets remain pending when history omits both",
+      "passed": true
+    },
+    {
+      "name": "visible entry remains pending while original order SL is unavailable",
+      "passed": true
+    },
+    {
+      "name": "late close reconciles realized loss before new entries resume",
+      "passed": true
+    },
+    {
+      "name": "pending transaction survives process restart",
+      "passed": true
+    },
+    {
+      "name": "unrelated symbol and magic events do not remain queued",
+      "passed": true
+    },
+    {
+      "name": "delayed OPEN and CLOSE alerts replay in deal-time order",
+      "passed": true
+    },
+    {
+      "name": "repeated callback or restart does not duplicate alerts",
+      "passed": true
+    },
+    {
+      "name": "broker SL/TP stay fixed during wait and a successful timeout close is not repeated",
+      "passed": true
+    },
+    {
+      "name": "scheduled retry backoff starts at 500ms and caps at 5000ms",
+      "passed": true
+    }
+  ],
+  "scope": "source assertions and a duplicate Python state model; these do not execute the EA, broker API, callbacks or native harness"
+}

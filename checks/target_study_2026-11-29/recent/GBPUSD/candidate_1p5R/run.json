@@ -1,0 +1,11 @@
+{
+  "return_code": 0,
+  "passed": true,
+  "installed_tester_binary_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "live_terminal_pid_before": [
+    6040
+  ],
+  "live_terminal_pid_after": [
+    6040
+  ]
+}

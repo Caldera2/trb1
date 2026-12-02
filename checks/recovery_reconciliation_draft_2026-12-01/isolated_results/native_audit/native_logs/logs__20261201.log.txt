@@ -1,0 +1,19 @@
+DK	0	01:12:15.656	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\isolated_results\native_audit\tester.ini"
+NO	0	01:12:15.704	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+OK	0	01:12:15.705	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+MK	0	01:12:15.705	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\isolated_terminal
+KJ	0	01:12:15.705	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\isolated_results\native_audit\tester.ini
+HQ	3	01:12:15.708	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+GO	3	01:12:15.709	Compiler	Please update your MetaEditor to the latest version
+PI	0	01:12:20.052	LiveUpdate	new version build 6230 (IDE: 6230, Tester: 6230) is available
+KE	0	01:12:20.949	Network	'5636781': authorized on Headway-Demo through UK-2101
+KS	0	01:12:20.949	Network	'5636781': previous successful authorization performed from 102.88.109.4 on 2026.12.01 02:12:06
+JR	0	01:12:21.747	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+QM	0	01:12:21.747	Network	'5636781': trading has been enabled, demo account - hedging mode
+GQ	0	01:12:21.747	Network	'5636781': balance management has been disabled - demo account
+GF	0	01:12:22.055	Tester	automatic testing started
+RR	0	01:12:28.641	Tester	last test passed with result "successfully finished" in 0:00:00.731
+EG	0	01:12:28.866	Terminal	exit with code 0
+EP	0	01:12:28.869	Network	'5636781': disconnected from Headway-Demo
+CJ	0	01:12:28.929	Terminal	stopped with 0
+QQ	0	01:12:29.042	Terminal	shutdown with 0

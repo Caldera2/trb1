@@ -1,0 +1,22 @@
+FH	0	16:25:43.795	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\half2\USDJPY\control\tester.ini"
+KN	0	16:25:43.832	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+NE	0	16:25:43.833	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 6 / 19 Gb memory, 6 / 237 Gb disk, UAC, GMT+1
+GH	0	16:25:43.833	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+GD	0	16:25:43.833	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\half2\USDJPY\control\tester.ini
+PH	0	16:25:46.230	Network	'5636781': authorized on Headway-Demo through UK-2101
+CF	0	16:25:46.230	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:25:30
+NQ	0	16:25:46.786	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+EN	0	16:25:46.786	Network	'5636781': trading has been enabled, demo account - hedging mode
+KR	0	16:25:46.786	Network	'5636781': balance management has been disabled - demo account
+RK	0	16:25:46.876	Tester	automatic testing started
+PM	1	16:25:47.073	Network	'5636781': connection to Headway-Demo lost
+MK	0	16:25:47.865	Network	'5636781': authorized on Headway-Demo through UK-2101
+HQ	0	16:25:47.865	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:25:45
+GQ	0	16:25:48.253	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+HN	0	16:25:48.253	Network	'5636781': trading has been enabled, demo account - hedging mode
+RR	0	16:25:48.253	Network	'5636781': balance management has been disabled - demo account
+JF	0	16:26:01.401	Tester	last test passed with result "successfully finished" in 0:00:11.153
+MH	0	16:26:01.501	Terminal	exit with code 0
+OD	0	16:26:01.526	Network	'5636781': disconnected from Headway-Demo
+LF	0	16:26:01.564	Terminal	stopped with 0
+GE	0	16:26:01.566	Terminal	shutdown with 0

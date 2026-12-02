@@ -1,0 +1,75 @@
+{
+  "checks": 17,
+  "failures": 0,
+  "results": [
+    {
+      "name": "shared MQL helper sets 30-second bound",
+      "passed": true
+    },
+    {
+      "name": "grace uses a monotonic system clock rather than broker time",
+      "passed": true
+    },
+    {
+      "name": "MQL helper measures elapsed milliseconds",
+      "passed": true
+    },
+    {
+      "name": "EA calls the shared recovery-grace helper",
+      "passed": true
+    },
+    {
+      "name": "unresolved recent position requests another history refresh",
+      "passed": true
+    },
+    {
+      "name": "OnTick preserves retry state while history is pending",
+      "passed": true
+    },
+    {
+      "name": "entry notification waits for successful position recovery",
+      "passed": true
+    },
+    {
+      "name": "protected position starts monotonic grace",
+      "passed": true
+    },
+    {
+      "name": "grace persists across multiple ticks",
+      "passed": true
+    },
+    {
+      "name": "recovery remains pending through 29 seconds",
+      "passed": true
+    },
+    {
+      "name": "recovery grace ends at 30 seconds",
+      "passed": true
+    },
+    {
+      "name": "expired position remains fail-safe eligible",
+      "passed": true
+    },
+    {
+      "name": "missing broker stop does not receive grace",
+      "passed": true
+    },
+    {
+      "name": "system counter reset restarts bounded grace",
+      "passed": true
+    },
+    {
+      "name": "dirty reconciliation survives three ticks with unavailable history",
+      "passed": true
+    },
+    {
+      "name": "late history recovers before fail-safe close",
+      "passed": true
+    },
+    {
+      "name": "unresolved position reaches fail-safe after bound",
+      "passed": true
+    }
+  ],
+  "scope": "static source checks and a no-send state simulation; not a native MT5 or live-account test"
+}

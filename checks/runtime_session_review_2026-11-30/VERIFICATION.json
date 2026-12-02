@@ -1,0 +1,77 @@
+{
+  "checks": {
+    "plan_unchanged": true,
+    "registration_unchanged": true,
+    "six_completed_runs": true,
+    "main_pid_unchanged": true,
+    "source_preserved": true,
+    "readme_preserved": true,
+    "research_source_preserved": true,
+    "research_binary_preserved": true,
+    "all_case_checks": true
+  },
+  "cases": {
+    "EURUSD/control": {
+      "only_registered_input_differences": true,
+      "two_research_flags_false": true,
+      "configured_delay_250ms": true,
+      "no_live_trading": true,
+      "real_tick_model": true,
+      "matched_bar_tick_counts": true,
+      "reported_100pct_real_ticks": true,
+      "original_frozen_parity": true
+    },
+    "EURUSD/london_anchor": {
+      "only_registered_input_differences": true,
+      "two_research_flags_false": true,
+      "configured_delay_250ms": true,
+      "no_live_trading": true,
+      "real_tick_model": true,
+      "matched_bar_tick_counts": true,
+      "reported_100pct_real_ticks": true,
+      "original_frozen_parity": true
+    },
+    "GBPUSD/control": {
+      "only_registered_input_differences": true,
+      "two_research_flags_false": true,
+      "configured_delay_250ms": true,
+      "no_live_trading": true,
+      "real_tick_model": true,
+      "matched_bar_tick_counts": true,
+      "reported_100pct_real_ticks": true,
+      "original_frozen_parity": true
+    },
+    "GBPUSD/london_anchor": {
+      "only_registered_input_differences": true,
+      "two_research_flags_false": true,
+      "configured_delay_250ms": true,
+      "no_live_trading": true,
+      "real_tick_model": true,
+      "matched_bar_tick_counts": true,
+      "reported_100pct_real_ticks": true,
+      "original_frozen_parity": true
+    },
+    "USDJPY/control": {
+      "only_registered_input_differences": true,
+      "two_research_flags_false": true,
+      "configured_delay_250ms": true,
+      "no_live_trading": true,
+      "real_tick_model": true,
+      "matched_bar_tick_counts": true,
+      "reported_100pct_real_ticks": true,
+      "original_frozen_parity": true
+    },
+    "USDJPY/london_anchor": {
+      "only_registered_input_differences": true,
+      "two_research_flags_false": true,
+      "configured_delay_250ms": true,
+      "no_live_trading": true,
+      "real_tick_model": true,
+      "matched_bar_tick_counts": true,
+      "reported_100pct_real_ticks": true,
+      "original_frozen_parity": true
+    }
+  },
+  "passed": true,
+  "limits": "100% report label is not complete M1 coverage. The M1 integrity gate FAILED, as RESULTS.md records. Process interference excludes an exclusivity/continuous account-unchanged claim."
+}

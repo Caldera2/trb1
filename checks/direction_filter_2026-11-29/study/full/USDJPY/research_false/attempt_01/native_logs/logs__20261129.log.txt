@@ -1,0 +1,22 @@
+CN	0	19:30:58.524	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\direction_filter_2026-11-29\study\full\USDJPY\research_false\tester.ini"
+PK	0	19:30:58.559	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+NN	0	19:30:58.560	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 9 / 19 Gb memory, 7 / 237 Gb disk, UAC, GMT+1
+EF	0	19:30:58.560	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+QQ	0	19:30:58.560	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\direction_filter_2026-11-29\study\full\USDJPY\research_false\tester.ini
+JI	2	19:31:10.754	Network	'5636781': no connection to Headway-Demo
+NR	0	19:31:22.288	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 139.87 ms, build 6230)
+PI	0	19:31:22.288	Network	'5636781': previous successful authorization performed from 102.89.47.15 on 2026.11.29 20:30:37
+HI	0	19:31:24.740	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+OF	0	19:31:24.740	Network	'5636781': trading has been enabled, demo account - hedging mode
+IK	0	19:31:24.740	Network	'5636781': balance management has been disabled - demo account
+PS	0	19:31:24.825	Tester	automatic testing started
+GJ	0	19:31:25.007	Network	'5636781': scanning network for access points
+GL	0	19:32:26.838	Network	'5636781': scanning network finished
+GE	0	19:32:26.838	Network	'5636781': auto connecting to better point was skipped due tester is working
+KK	0	19:36:54.016	AutoTesting	history download 46 %
+FQ	1	19:38:32.841	Network	'5636781': connection to Headway-Demo lost
+CI	0	19:38:33.992	Tester	last test passed with result "some error after pass finished" in 0:00:00.000
+FM	0	19:38:34.290	Terminal	exit with code 0
+GG	0	19:38:34.294	Network	'5636781': disconnected from Headway-Demo
+NS	0	19:38:34.355	Terminal	stopped with 0
+KJ	0	19:38:34.359	Terminal	shutdown with 0

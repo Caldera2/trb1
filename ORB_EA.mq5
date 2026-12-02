@@ -50,6 +50,7 @@ input double InpTargetR=2.0;                   // [1..3, step .25]
 input double InpTargetRange=2.0;               // [1..3, step .25]
 input bool InpBreakEven=true;
 input double InpBreakEvenR=1.0;                // [.5..2, step .25]
+input double InpBreakEvenCostPoints=0.0;       // Estimated cost buffer in broker points; 0 preserves entry-price BE
 input bool InpPartial=false;
 input double InpPartialR=1.0;                  // [.5..2, step .25]
 input double InpPartialPercent=50.0;           // [10..75, step 5]
@@ -1001,6 +1002,15 @@ bool RiskMultipleReached(const int direction,const double market,const double en
    return risk>0 && tick_size>0 && direction*(market-entry)+tick_size*1e-7>=risk*multiple;
 }
 
+// Cost buffer is a user-supplied estimate, not a guarantee of net profit.
+// Round away from entry so a configured positive buffer is not rounded down.
+double BreakEvenPrice(const int direction,const double entry,const double cost_points)
+{
+   if(cost_points<=0) return entry;
+   double target=entry+direction*cost_points*_Point;
+   return direction>0 ? PriceCeil(target) : PriceFloor(target);
+}
+
 void ManagePositions(const datetime now)
 {
    ClearDisabledDailyHalt();
@@ -1041,7 +1051,11 @@ void ManagePositions(const datetime now)
       bool reached=(Saved(PositionKey(id,"B"))>0);
       if(!reached && RiskMultipleReached(direction,market,entry,risk,InpBreakEvenR,tick_size))
       { Save(PositionKey(id,"B"),1); GlobalVariablesFlush(); reached=true; }
-      if(InpBreakEven && reached) candidate=(direction>0 ? MathMax(candidate,entry) : MathMin(candidate,entry));
+      if(InpBreakEven && reached)
+      {
+         double break_even=BreakEvenPrice(direction,entry,InpBreakEvenCostPoints);
+         candidate=(direction>0 ? MathMax(candidate,break_even) : MathMin(candidate,break_even));
+      }
       // Trailing begins only once break-even is actually installed at the broker.
       if(InpTrailing!=TRAIL_OFF && reached && direction*(sl-entry)>=-SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE)*0.1)
       {
@@ -1117,7 +1131,7 @@ bool ValidateInputs()
       InpBrokerUTCMinutes < -720 || InpBrokerUTCMinutes>840 || InpATRPeriod<2 || InpEMAPeriod<2 ||
       InpRiskPercent<=0 || InpRiskPercent>5 || InpFixedLots<=0 || InpMaxDailyLoss<0 || InpMaxDailyLoss>100 ||
       InpMaxConsecutiveLosses<1 || InpRetries<0 || InpRetries>3 || InpRetryDelayMs<0 || InpRetryDelayMs>500 ||
-      InpStopATR<=0 || InpTargetR<=0 || InpTargetRange<=0 || InpBreakEvenR<=0 || InpPartialR<=0 ||
+      InpStopATR<=0 || InpTargetR<=0 || InpTargetRange<=0 || InpBreakEvenR<=0 || InpBreakEvenCostPoints<0 || !MathIsValidNumber(InpBreakEvenCostPoints) || InpPartialR<=0 ||
       InpPartialPercent<=0 || InpPartialPercent>=100 || InpTrailATR<=0 || InpTrailRange<=0 ||
       InpBufferPoints<0 || InpBufferATR<0 || InpRangeMinATR<0 || InpRangeMaxATR<=InpRangeMinATR ||
       InpVolatilityDays<5 || InpVolatilityDays>1000 || InpVolatilityLow<0 || InpVolatilityHigh>100 ||

@@ -1,0 +1,9 @@
+{
+  "status": "tester_failed_or_incomplete",
+  "strategy_metrics_not_scored": true,
+  "tester_success_signature": false,
+  "report_sha256": null,
+  "plan_sha256": "1ad1a96a83a03f76bd98c88881b793d1a83e83b8a839a6908df907a09c55f642",
+  "candidate_ex5_sha256": "5039bc5f6984514c3bb903b3439c87cf253c929e2efa0266b2aca02bf5883dbd",
+  "diagnostic_log_lines": []
+}

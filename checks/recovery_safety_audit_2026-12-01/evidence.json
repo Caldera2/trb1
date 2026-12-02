@@ -1,0 +1,1322 @@
+{
+  "status": "read_only_observational",
+  "pairs": {
+    "EURUSD": {
+      "accepted": 99,
+      "safety_closes": 7,
+      "signal_accept_histogram": {
+        "lag0s_safetyFalse": 92,
+        "lag1s_safetyTrue": 7
+      },
+      "delayed_accept_without_safety": [],
+      "non_safety_missing_recovery_or_open": [],
+      "original_journal": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\be_review_2026-11-30\\study\\development\\EURUSD\\baseline_1R\\EA_Journal.txt",
+      "original_report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\be_review_2026-11-30\\study\\development\\EURUSD\\baseline_1R\\report.htm",
+      "native_core_log": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\runtime_session_review_2026-11-30\\study\\development\\EURUSD\\control\\native_logs\\Tester__logs__20261201.log.txt",
+      "core_log_sha256": "c6dfc49c466d8a9a3ef2cbac9cc263fd96c4c3678c80748de09a947684084ea4",
+      "events": [
+        {
+          "symbol": "EURUSD",
+          "position": "28",
+          "signal": {
+            "time": "2025.07.25 08:40:02",
+            "line": 1317,
+            "text": "HK\t0\t00:35:39.996\tCore 1\t2025.07.25 08:40:02   ORB [EURUSD / 26021201] ORB|0|20250725 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.07.25 08:40:03",
+          "accept_line": 1329,
+          "accept_text": "JM\t0\t00:35:39.996\tCore 1\t2025.07.25 08:40:03   ORB [EURUSD / 26021201] Accepted ORB|0|20250725 BUY entry=1.17446 SL=1.17373 TP=1.17592 lots=0.06000000",
+          "entry_deal": {
+            "Time": "2025.07.25 08:40:03",
+            "Deal": "28",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.06",
+            "Price": "1.17446",
+            "Order": "28",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "973.55",
+            "Comment": "ORB|0|20250725"
+          },
+          "entry_order": {
+            "Open Time": "2025.07.25 08:40:03",
+            "Order": "28",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Volume": "0.06 / 0.06",
+            "Price": "0.00000",
+            "S / L": "1.17373",
+            "T / P": "1.17592",
+            "Time": "2025.07.25 08:40:03",
+            "State": "filled",
+            "Comment": "ORB|0|20250725"
+          },
+          "native_fill": {
+            "deal": "28",
+            "order": "28",
+            "time": "2025.07.25 08:40:03",
+            "line": 1323,
+            "text": "CH\t0\t00:35:39.996\tCore 1\t2025.07.25 08:40:03   deal #28 buy 0.06 EURUSD at 1.17446 done (based on order #28)"
+          },
+          "range": {
+            "line": 1307,
+            "text": "KL\t0\t00:35:39.996\tCore 1\t2025.07.25 08:30:01   ORB [EURUSD / 26021201] ORB|0|20250725 range high=1.17424 low=1.17373 server [2025.07.25 08:00,2025.07.25 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.07.25 08:40:08",
+            "line": 1339,
+            "text": "PD\t0\t00:35:39.996\tCore 1\t2025.07.25 08:40:08   ORB [EURUSD / 26021201] Close: original risk/session cannot be recovered safely position=28 comment=ORB|SAFETYCLOSE entry=1.17446 exit=1.17441 lots=0.06000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "EURUSD",
+          "position": "94",
+          "signal": {
+            "time": "2025.09.23 08:35:00",
+            "line": 3653,
+            "text": "FF\t0\t00:35:39.996\tCore 1\t2025.09.23 08:35:00   ORB [EURUSD / 26021201] ORB|0|20250923 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.09.23 08:35:01",
+          "accept_line": 3665,
+          "accept_text": "GH\t0\t00:35:39.996\tCore 1\t2025.09.23 08:35:01   ORB [EURUSD / 26021201] Accepted ORB|0|20250923 BUY entry=1.18053 SL=1.17951 TP=1.18254 lots=0.04000000",
+          "entry_deal": {
+            "Time": "2025.09.23 08:35:01",
+            "Deal": "94",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.04",
+            "Price": "1.18053",
+            "Order": "94",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "961.26",
+            "Comment": "ORB|0|20250923"
+          },
+          "entry_order": {
+            "Open Time": "2025.09.23 08:35:01",
+            "Order": "94",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Volume": "0.04 / 0.04",
+            "Price": "0.00000",
+            "S / L": "1.17951",
+            "T / P": "1.18254",
+            "Time": "2025.09.23 08:35:01",
+            "State": "filled",
+            "Comment": "ORB|0|20250923"
+          },
+          "native_fill": {
+            "deal": "94",
+            "order": "94",
+            "time": "2025.09.23 08:35:01",
+            "line": 3659,
+            "text": "RM\t0\t00:35:39.996\tCore 1\t2025.09.23 08:35:01   deal #94 buy 0.04 EURUSD at 1.18053 done (based on order #94)"
+          },
+          "range": {
+            "line": 3643,
+            "text": "ES\t0\t00:35:39.996\tCore 1\t2025.09.23 08:30:00   ORB [EURUSD / 26021201] ORB|0|20250923 range high=1.18026 low=1.17951 server [2025.09.23 08:00,2025.09.23 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.09.23 08:35:01",
+            "line": 3675,
+            "text": "GS\t0\t00:35:39.996\tCore 1\t2025.09.23 08:35:01   ORB [EURUSD / 26021201] Close: original risk/session cannot be recovered safely position=94 comment=ORB|SAFETYCLOSE entry=1.18053 exit=1.18044 lots=0.04000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "EURUSD",
+          "position": "106",
+          "signal": {
+            "time": "2025.10.02 09:05:00",
+            "line": 4121,
+            "text": "RR\t0\t00:35:39.996\tCore 1\t2025.10.02 09:05:00   ORB [EURUSD / 26021201] ORB|0|20251002 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.10.02 09:05:01",
+          "accept_line": 4133,
+          "accept_text": "PG\t0\t00:35:39.996\tCore 1\t2025.10.02 09:05:01   ORB [EURUSD / 26021201] Accepted ORB|0|20251002 BUY entry=1.17426 SL=1.17292 TP=1.17694 lots=0.03000000",
+          "entry_deal": {
+            "Time": "2025.10.02 09:05:01",
+            "Deal": "106",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.03",
+            "Price": "1.17426",
+            "Order": "106",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "943.36",
+            "Comment": "ORB|0|20251002"
+          },
+          "entry_order": {
+            "Open Time": "2025.10.02 09:05:01",
+            "Order": "106",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Volume": "0.03 / 0.03",
+            "Price": "0.00000",
+            "S / L": "1.17292",
+            "T / P": "1.17694",
+            "Time": "2025.10.02 09:05:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251002"
+          },
+          "native_fill": {
+            "deal": "106",
+            "order": "106",
+            "time": "2025.10.02 09:05:01",
+            "line": 4127,
+            "text": "MQ\t0\t00:35:39.996\tCore 1\t2025.10.02 09:05:01   deal #106 buy 0.03 EURUSD at 1.17426 done (based on order #106)"
+          },
+          "range": {
+            "line": 4111,
+            "text": "LG\t0\t00:35:39.996\tCore 1\t2025.10.02 08:30:00   ORB [EURUSD / 26021201] ORB|0|20251002 range high=1.17370 low=1.17292 server [2025.10.02 08:00,2025.10.02 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.10.02 09:05:06",
+            "line": 4143,
+            "text": "LM\t0\t00:35:39.996\tCore 1\t2025.10.02 09:05:06   ORB [EURUSD / 26021201] Close: original risk/session cannot be recovered safely position=106 comment=ORB|SAFETYCLOSE entry=1.17426 exit=1.17419 lots=0.03000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "EURUSD",
+          "position": "138",
+          "signal": {
+            "time": "2025.10.30 08:40:00",
+            "line": 5419,
+            "text": "NO\t0\t00:35:39.996\tCore 1\t2025.10.30 08:40:00   ORB [EURUSD / 26021201] ORB|0|20251030 confirmed close crossing SHORT"
+          },
+          "accept_time": "2025.10.30 08:40:01",
+          "accept_line": 5431,
+          "accept_text": "QK\t0\t00:35:39.996\tCore 1\t2025.10.30 08:40:01   ORB [EURUSD / 26021201] Accepted ORB|0|20251030 SELL entry=1.16215 SL=1.16306 TP=1.16036 lots=0.05000000",
+          "entry_deal": {
+            "Time": "2025.10.30 08:40:01",
+            "Deal": "138",
+            "Symbol": "EURUSD",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.05",
+            "Price": "1.16215",
+            "Order": "138",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "939.20",
+            "Comment": "ORB|0|20251030"
+          },
+          "entry_order": {
+            "Open Time": "2025.10.30 08:40:01",
+            "Order": "138",
+            "Symbol": "EURUSD",
+            "Type": "sell",
+            "Volume": "0.05 / 0.05",
+            "Price": "0.00000",
+            "S / L": "1.16306",
+            "T / P": "1.16036",
+            "Time": "2025.10.30 08:40:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251030"
+          },
+          "native_fill": {
+            "deal": "138",
+            "order": "138",
+            "time": "2025.10.30 08:40:01",
+            "line": 5425,
+            "text": "EN\t0\t00:35:39.996\tCore 1\t2025.10.30 08:40:01   deal #138 sell 0.05 EURUSD at 1.16215 done (based on order #138)"
+          },
+          "range": {
+            "line": 5409,
+            "text": "NG\t0\t00:35:39.996\tCore 1\t2025.10.30 08:30:00   ORB [EURUSD / 26021201] ORB|0|20251030 range high=1.16306 low=1.16240 server [2025.10.30 08:00,2025.10.30 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.10.30 08:40:01",
+            "line": 5441,
+            "text": "PM\t0\t00:35:39.996\tCore 1\t2025.10.30 08:40:01   ORB [EURUSD / 26021201] Close: original risk/session cannot be recovered safely position=138 comment=ORB|SAFETYCLOSE entry=1.16215 exit=1.16223 lots=0.05000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "EURUSD",
+          "position": "146",
+          "signal": {
+            "time": "2025.11.05 08:35:00",
+            "line": 5765,
+            "text": "JF\t0\t00:35:39.996\tCore 1\t2025.11.05 08:35:00   ORB [EURUSD / 26021201] ORB|0|20251105 confirmed close crossing SHORT"
+          },
+          "accept_time": "2025.11.05 08:35:01",
+          "accept_line": 5777,
+          "accept_text": "MR\t0\t00:35:39.996\tCore 1\t2025.11.05 08:35:01   ORB [EURUSD / 26021201] Accepted ORB|0|20251105 SELL entry=1.14875 SL=1.14941 TP=1.14743 lots=0.07000000",
+          "entry_deal": {
+            "Time": "2025.11.05 08:35:01",
+            "Deal": "146",
+            "Symbol": "EURUSD",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.07",
+            "Price": "1.14875",
+            "Order": "146",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "953.15",
+            "Comment": "ORB|0|20251105"
+          },
+          "entry_order": {
+            "Open Time": "2025.11.05 08:35:01",
+            "Order": "146",
+            "Symbol": "EURUSD",
+            "Type": "sell",
+            "Volume": "0.07 / 0.07",
+            "Price": "0.00000",
+            "S / L": "1.14941",
+            "T / P": "1.14743",
+            "Time": "2025.11.05 08:35:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251105"
+          },
+          "native_fill": {
+            "deal": "146",
+            "order": "146",
+            "time": "2025.11.05 08:35:01",
+            "line": 5771,
+            "text": "DF\t0\t00:35:39.996\tCore 1\t2025.11.05 08:35:01   deal #146 sell 0.07 EURUSD at 1.14875 done (based on order #146)"
+          },
+          "range": {
+            "line": 5755,
+            "text": "HL\t0\t00:35:39.996\tCore 1\t2025.11.05 08:30:00   ORB [EURUSD / 26021201] ORB|0|20251105 range high=1.14941 low=1.14904 server [2025.11.05 08:00,2025.11.05 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.11.05 08:35:02",
+            "line": 5787,
+            "text": "OE\t0\t00:35:39.996\tCore 1\t2025.11.05 08:35:02   ORB [EURUSD / 26021201] Close: original risk/session cannot be recovered safely position=146 comment=ORB|SAFETYCLOSE entry=1.14875 exit=1.14889 lots=0.07000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "EURUSD",
+          "position": "150",
+          "signal": {
+            "time": "2025.11.10 09:35:03",
+            "line": 5891,
+            "text": "RL\t0\t00:35:39.996\tCore 1\t2025.11.10 09:35:03   ORB [EURUSD / 26021201] ORB|0|20251110 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.11.10 09:35:04",
+          "accept_line": 5903,
+          "accept_text": "CM\t0\t00:35:39.996\tCore 1\t2025.11.10 09:35:04   ORB [EURUSD / 26021201] Accepted ORB|0|20251110 BUY entry=1.15671 SL=1.15592 TP=1.15829 lots=0.05000000",
+          "entry_deal": {
+            "Time": "2025.11.10 09:35:04",
+            "Deal": "150",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.05",
+            "Price": "1.15671",
+            "Order": "150",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "947.73",
+            "Comment": "ORB|0|20251110"
+          },
+          "entry_order": {
+            "Open Time": "2025.11.10 09:35:04",
+            "Order": "150",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Volume": "0.05 / 0.05",
+            "Price": "0.00000",
+            "S / L": "1.15592",
+            "T / P": "1.15829",
+            "Time": "2025.11.10 09:35:04",
+            "State": "filled",
+            "Comment": "ORB|0|20251110"
+          },
+          "native_fill": {
+            "deal": "150",
+            "order": "150",
+            "time": "2025.11.10 09:35:04",
+            "line": 5897,
+            "text": "MG\t0\t00:35:39.996\tCore 1\t2025.11.10 09:35:04   deal #150 buy 0.05 EURUSD at 1.15671 done (based on order #150)"
+          },
+          "range": {
+            "line": 5869,
+            "text": "MO\t0\t00:35:39.996\tCore 1\t2025.11.10 08:30:00   ORB [EURUSD / 26021201] ORB|0|20251110 range high=1.15642 low=1.15592 server [2025.11.10 08:00,2025.11.10 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.11.10 09:35:05",
+            "line": 5913,
+            "text": "DG\t0\t00:35:39.996\tCore 1\t2025.11.10 09:35:05   ORB [EURUSD / 26021201] Close: original risk/session cannot be recovered safely position=150 comment=ORB|SAFETYCLOSE entry=1.15671 exit=1.15663 lots=0.05000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "EURUSD",
+          "position": "174",
+          "signal": {
+            "time": "2025.12.04 09:55:01",
+            "line": 6857,
+            "text": "NS\t0\t00:35:41.179\tCore 1\t2025.12.04 09:55:01   ORB [EURUSD / 26021201] ORB|0|20251204 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.12.04 09:55:02",
+          "accept_line": 6869,
+          "accept_text": "JD\t0\t00:35:41.179\tCore 1\t2025.12.04 09:55:02   ORB [EURUSD / 26021201] Accepted ORB|0|20251204 BUY entry=1.16638 SL=1.16529 TP=1.16856 lots=0.04000000",
+          "entry_deal": {
+            "Time": "2025.12.04 09:55:02",
+            "Deal": "174",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.04",
+            "Price": "1.16638",
+            "Order": "174",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "944.12",
+            "Comment": "ORB|0|20251204"
+          },
+          "entry_order": {
+            "Open Time": "2025.12.04 09:55:02",
+            "Order": "174",
+            "Symbol": "EURUSD",
+            "Type": "buy",
+            "Volume": "0.04 / 0.04",
+            "Price": "0.00000",
+            "S / L": "1.16529",
+            "T / P": "1.16856",
+            "Time": "2025.12.04 09:55:02",
+            "State": "filled",
+            "Comment": "ORB|0|20251204"
+          },
+          "native_fill": {
+            "deal": "174",
+            "order": "174",
+            "time": "2025.12.04 09:55:02",
+            "line": 6863,
+            "text": "RQ\t0\t00:35:41.179\tCore 1\t2025.12.04 09:55:02   deal #174 buy 0.04 EURUSD at 1.16638 done (based on order #174)"
+          },
+          "range": {
+            "line": 6847,
+            "text": "CG\t0\t00:35:41.179\tCore 1\t2025.12.04 08:30:00   ORB [EURUSD / 26021201] ORB|0|20251204 range high=1.16598 low=1.16529 server [2025.12.04 08:00,2025.12.04 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.12.04 09:55:02",
+            "line": 6879,
+            "text": "IM\t0\t00:35:41.179\tCore 1\t2025.12.04 09:55:02   ORB [EURUSD / 26021201] Close: original risk/session cannot be recovered safely position=174 comment=ORB|SAFETYCLOSE entry=1.16638 exit=1.16630 lots=0.04000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        }
+      ]
+    },
+    "GBPUSD": {
+      "accepted": 98,
+      "safety_closes": 4,
+      "signal_accept_histogram": {
+        "lag0s_safetyFalse": 91,
+        "lag1s_safetyTrue": 4,
+        "lag1s_safetyFalse": 3
+      },
+      "delayed_accept_without_safety": [
+        {
+          "symbol": "GBPUSD",
+          "position": "104",
+          "signal": {
+            "time": "2025.10.02 09:05:00",
+            "line": 4281,
+            "text": "CD\t0\t00:36:02.952\tCore 1\t2025.10.02 09:05:00   ORB [GBPUSD / 26021202] ORB|0|20251002 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.10.02 09:05:01",
+          "accept_line": 4293,
+          "accept_text": "RK\t0\t00:36:02.952\tCore 1\t2025.10.02 09:05:01   ORB [GBPUSD / 26021202] Accepted ORB|0|20251002 BUY entry=1.34812 SL=1.34688 TP=1.35057 lots=0.03000000",
+          "entry_deal": {
+            "Time": "2025.10.02 09:05:01",
+            "Deal": "104",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.03",
+            "Price": "1.34812",
+            "Order": "104",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "938.54",
+            "Comment": "ORB|0|20251002"
+          },
+          "entry_order": {
+            "Open Time": "2025.10.02 09:05:01",
+            "Order": "104",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Volume": "0.03 / 0.03",
+            "Price": "0.00000",
+            "S / L": "1.34688",
+            "T / P": "1.35057",
+            "Time": "2025.10.02 09:05:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251002"
+          },
+          "native_fill": {
+            "deal": "104",
+            "order": "104",
+            "time": "2025.10.02 09:05:01",
+            "line": 4287,
+            "text": "OO\t0\t00:36:02.952\tCore 1\t2025.10.02 09:05:01   deal #104 buy 0.03 GBPUSD at 1.34812 done (based on order #104)"
+          },
+          "range": {
+            "line": 4271,
+            "text": "DS\t0\t00:36:02.952\tCore 1\t2025.10.02 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20251002 range high=1.34790 low=1.34688 server [2025.10.02 08:00,2025.10.02 08:30)"
+          },
+          "recovered": [
+            {
+              "time": "2025.10.02 09:05:01",
+              "line": 4295,
+              "text": "CD\t0\t00:36:02.952\tCore 1\t2025.10.02 09:05:01   ORB [GBPUSD / 26021202] Recovered position 104 original risk=0.00124"
+            }
+          ],
+          "open_notifications": [
+            {
+              "time": "2025.10.02 09:05:01",
+              "line": 4297,
+              "text": "GH\t0\t00:36:02.952\tCore 1\t2025.10.02 09:05:01   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34812 fill=1.34812 SL=1.34688 TP=1.35057 lots=0.03000000"
+            }
+          ],
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "GBPUSD",
+          "position": "124",
+          "signal": {
+            "time": "2025.10.17 08:45:00",
+            "line": 5017,
+            "text": "NQ\t0\t00:36:02.952\tCore 1\t2025.10.17 08:45:00   ORB [GBPUSD / 26021202] ORB|0|20251017 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.10.17 08:45:01",
+          "accept_line": 5029,
+          "accept_text": "CP\t0\t00:36:02.952\tCore 1\t2025.10.17 08:45:01   ORB [GBPUSD / 26021202] Accepted ORB|0|20251017 BUY entry=1.34633 SL=1.34514 TP=1.34865 lots=0.04000000",
+          "entry_deal": {
+            "Time": "2025.10.17 08:45:01",
+            "Deal": "124",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.04",
+            "Price": "1.34633",
+            "Order": "124",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "957.07",
+            "Comment": "ORB|0|20251017"
+          },
+          "entry_order": {
+            "Open Time": "2025.10.17 08:45:01",
+            "Order": "124",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Volume": "0.04 / 0.04",
+            "Price": "0.00000",
+            "S / L": "1.34514",
+            "T / P": "1.34865",
+            "Time": "2025.10.17 08:45:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251017"
+          },
+          "native_fill": {
+            "deal": "124",
+            "order": "124",
+            "time": "2025.10.17 08:45:01",
+            "line": 5023,
+            "text": "HE\t0\t00:36:02.952\tCore 1\t2025.10.17 08:45:01   deal #124 buy 0.04 GBPUSD at 1.34633 done (based on order #124)"
+          },
+          "range": {
+            "line": 5007,
+            "text": "RI\t0\t00:36:02.952\tCore 1\t2025.10.17 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20251017 range high=1.34598 low=1.34514 server [2025.10.17 08:00,2025.10.17 08:30)"
+          },
+          "recovered": [
+            {
+              "time": "2025.10.17 08:45:01",
+              "line": 5031,
+              "text": "FQ\t0\t00:36:02.952\tCore 1\t2025.10.17 08:45:01   ORB [GBPUSD / 26021202] Recovered position 124 original risk=0.00119"
+            }
+          ],
+          "open_notifications": [
+            {
+              "time": "2025.10.17 08:45:01",
+              "line": 5033,
+              "text": "QN\t0\t00:36:02.952\tCore 1\t2025.10.17 08:45:01   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34633 fill=1.34633 SL=1.34514 TP=1.34865 lots=0.04000000"
+            }
+          ],
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "GBPUSD",
+          "position": "170",
+          "signal": {
+            "time": "2025.12.04 09:05:02",
+            "line": 6639,
+            "text": "GJ\t0\t00:36:02.952\tCore 1\t2025.12.04 09:05:02   ORB [GBPUSD / 26021202] ORB|0|20251204 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.12.04 09:05:03",
+          "accept_line": 6651,
+          "accept_text": "MM\t0\t00:36:02.952\tCore 1\t2025.12.04 09:05:03   ORB [GBPUSD / 26021202] Accepted ORB|0|20251204 BUY entry=1.33400 SL=1.33328 TP=1.33571 lots=0.05000000",
+          "entry_deal": {
+            "Time": "2025.12.04 09:05:03",
+            "Deal": "170",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.05",
+            "Price": "1.33400",
+            "Order": "170",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "931.26",
+            "Comment": "ORB|0|20251204"
+          },
+          "entry_order": {
+            "Open Time": "2025.12.04 09:05:03",
+            "Order": "170",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Volume": "0.05 / 0.05",
+            "Price": "0.00000",
+            "S / L": "1.33328",
+            "T / P": "1.33571",
+            "Time": "2025.12.04 09:05:03",
+            "State": "filled",
+            "Comment": "ORB|0|20251204"
+          },
+          "native_fill": {
+            "deal": "170",
+            "order": "170",
+            "time": "2025.12.04 09:05:03",
+            "line": 6645,
+            "text": "QI\t0\t00:36:02.952\tCore 1\t2025.12.04 09:05:03   deal #170 buy 0.05 GBPUSD at 1.33400 done (based on order #170)"
+          },
+          "range": {
+            "line": 6629,
+            "text": "OM\t0\t00:36:02.952\tCore 1\t2025.12.04 08:30:03   ORB [GBPUSD / 26021202] ORB|0|20251204 range high=1.33391 low=1.33328 server [2025.12.04 08:00,2025.12.04 08:30)"
+          },
+          "recovered": [
+            {
+              "time": "2025.12.04 09:05:03",
+              "line": 6653,
+              "text": "DJ\t0\t00:36:02.952\tCore 1\t2025.12.04 09:05:03   ORB [GBPUSD / 26021202] Recovered position 170 original risk=0.00072"
+            }
+          ],
+          "open_notifications": [
+            {
+              "time": "2025.12.04 09:05:03",
+              "line": 6655,
+              "text": "DS\t0\t00:36:02.952\tCore 1\t2025.12.04 09:05:03   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.33400 fill=1.33400 SL=1.33328 TP=1.33571 lots=0.05000000"
+            }
+          ],
+          "signal_to_accept_seconds": 1.0
+        }
+      ],
+      "non_safety_missing_recovery_or_open": [],
+      "original_journal": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\be_review_2026-11-30\\study\\development\\GBPUSD\\baseline_1R\\EA_Journal.txt",
+      "original_report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\be_review_2026-11-30\\study\\development\\GBPUSD\\baseline_1R\\report.htm",
+      "native_core_log": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\runtime_session_review_2026-11-30\\study\\development\\GBPUSD\\control\\native_logs\\Tester__logs__20261201.log.txt",
+      "core_log_sha256": "ce205a76b7184f40db5de3eacea1d5bec3f36efe8250d09966723f35ea813ce9",
+      "events": [
+        {
+          "symbol": "GBPUSD",
+          "position": "84",
+          "signal": {
+            "time": "2025.09.17 09:00:00",
+            "line": 3685,
+            "text": "PK\t0\t00:35:59.472\tCore 1\t2025.09.17 09:00:00   ORB [GBPUSD / 26021202] ORB|0|20250917 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.09.17 09:00:01",
+          "accept_line": 3697,
+          "accept_text": "MN\t0\t00:35:59.472\tCore 1\t2025.09.17 09:00:01   ORB [GBPUSD / 26021202] Accepted ORB|0|20250917 BUY entry=1.36590 SL=1.36424 TP=1.36703 lots=0.05000000",
+          "entry_deal": {
+            "Time": "2025.09.17 09:00:01",
+            "Deal": "84",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.05",
+            "Price": "1.36590",
+            "Order": "84",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "960.22",
+            "Comment": "ORB|0|20250917"
+          },
+          "entry_order": {
+            "Open Time": "2025.09.17 09:00:01",
+            "Order": "84",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Volume": "0.05 / 0.05",
+            "Price": "0.00000",
+            "S / L": "1.36424",
+            "T / P": "1.36703",
+            "Time": "2025.09.17 09:00:01",
+            "State": "filled",
+            "Comment": "ORB|0|20250917"
+          },
+          "native_fill": {
+            "deal": "84",
+            "order": "84",
+            "time": "2025.09.17 09:00:01",
+            "line": 3691,
+            "text": "MH\t0\t00:35:59.472\tCore 1\t2025.09.17 09:00:01   deal #84 buy 0.05 GBPUSD at 1.36590 done (based on order #84)"
+          },
+          "range": {
+            "line": 3675,
+            "text": "ON\t0\t00:35:59.472\tCore 1\t2025.09.17 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20250917 range high=1.36483 low=1.36424 server [2025.09.17 08:00,2025.09.17 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.09.17 09:00:01",
+            "line": 3707,
+            "text": "IF\t0\t00:35:59.472\tCore 1\t2025.09.17 09:00:01   ORB [GBPUSD / 26021202] Close: original risk/session cannot be recovered safely position=84 comment=ORB|SAFETYCLOSE entry=1.36590 exit=1.36458 lots=0.05000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "GBPUSD",
+          "position": "128",
+          "signal": {
+            "time": "2025.10.21 08:40:00",
+            "line": 5119,
+            "text": "MK\t0\t00:36:02.952\tCore 1\t2025.10.21 08:40:00   ORB [GBPUSD / 26021202] ORB|0|20251021 confirmed close crossing SHORT"
+          },
+          "accept_time": "2025.10.21 08:40:01",
+          "accept_line": 5131,
+          "accept_text": "LD\t0\t00:36:02.952\tCore 1\t2025.10.21 08:40:01   ORB [GBPUSD / 26021202] Accepted ORB|0|20251021 SELL entry=1.33773 SL=1.33936 TP=1.33447 lots=0.02000000",
+          "entry_deal": {
+            "Time": "2025.10.21 08:40:01",
+            "Deal": "128",
+            "Symbol": "GBPUSD",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.02",
+            "Price": "1.33773",
+            "Order": "128",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "947.67",
+            "Comment": "ORB|0|20251021"
+          },
+          "entry_order": {
+            "Open Time": "2025.10.21 08:40:01",
+            "Order": "128",
+            "Symbol": "GBPUSD",
+            "Type": "sell",
+            "Volume": "0.02 / 0.02",
+            "Price": "0.00000",
+            "S / L": "1.33936",
+            "T / P": "1.33447",
+            "Time": "2025.10.21 08:40:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251021"
+          },
+          "native_fill": {
+            "deal": "128",
+            "order": "128",
+            "time": "2025.10.21 08:40:01",
+            "line": 5125,
+            "text": "DR\t0\t00:36:02.952\tCore 1\t2025.10.21 08:40:01   deal #128 sell 0.02 GBPUSD at 1.33773 done (based on order #128)"
+          },
+          "range": {
+            "line": 5109,
+            "text": "NQ\t0\t00:36:02.952\tCore 1\t2025.10.21 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20251021 range high=1.33936 low=1.33817 server [2025.10.21 08:00,2025.10.21 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.10.21 08:40:01",
+            "line": 5141,
+            "text": "IQ\t0\t00:36:02.952\tCore 1\t2025.10.21 08:40:01   ORB [GBPUSD / 26021202] Close: original risk/session cannot be recovered safely position=128 comment=ORB|SAFETYCLOSE entry=1.33773 exit=1.33781 lots=0.02000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "GBPUSD",
+          "position": "156",
+          "signal": {
+            "time": "2025.11.18 08:55:00",
+            "line": 6085,
+            "text": "EO\t0\t00:36:02.952\tCore 1\t2025.11.18 08:55:00   ORB [GBPUSD / 26021202] ORB|0|20251118 confirmed close crossing SHORT"
+          },
+          "accept_time": "2025.11.18 08:55:01",
+          "accept_line": 6097,
+          "accept_text": "MK\t0\t00:36:02.952\tCore 1\t2025.11.18 08:55:01   ORB [GBPUSD / 26021202] Accepted ORB|0|20251118 SELL entry=1.31519 SL=1.31621 TP=1.31315 lots=0.04000000",
+          "entry_deal": {
+            "Time": "2025.11.18 08:55:01",
+            "Deal": "156",
+            "Symbol": "GBPUSD",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.04",
+            "Price": "1.31519",
+            "Order": "156",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "938.35",
+            "Comment": "ORB|0|20251118"
+          },
+          "entry_order": {
+            "Open Time": "2025.11.18 08:55:01",
+            "Order": "156",
+            "Symbol": "GBPUSD",
+            "Type": "sell",
+            "Volume": "0.04 / 0.04",
+            "Price": "0.00000",
+            "S / L": "1.31621",
+            "T / P": "1.31315",
+            "Time": "2025.11.18 08:55:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251118"
+          },
+          "native_fill": {
+            "deal": "156",
+            "order": "156",
+            "time": "2025.11.18 08:55:01",
+            "line": 6091,
+            "text": "KO\t0\t00:36:02.952\tCore 1\t2025.11.18 08:55:01   deal #156 sell 0.04 GBPUSD at 1.31519 done (based on order #156)"
+          },
+          "range": {
+            "line": 6075,
+            "text": "EE\t0\t00:36:02.952\tCore 1\t2025.11.18 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20251118 range high=1.31621 low=1.31536 server [2025.11.18 08:00,2025.11.18 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.11.18 08:55:03",
+            "line": 6107,
+            "text": "RL\t0\t00:36:02.952\tCore 1\t2025.11.18 08:55:03   ORB [GBPUSD / 26021202] Close: original risk/session cannot be recovered safely position=156 comment=ORB|SAFETYCLOSE entry=1.31519 exit=1.31528 lots=0.04000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "GBPUSD",
+          "position": "180",
+          "signal": {
+            "time": "2025.12.15 08:45:00",
+            "line": 7119,
+            "text": "PS\t0\t00:36:02.952\tCore 1\t2025.12.15 08:45:00   ORB [GBPUSD / 26021202] ORB|0|20251215 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.12.15 08:45:01",
+          "accept_line": 7131,
+          "accept_text": "DF\t0\t00:36:02.952\tCore 1\t2025.12.15 08:45:01   ORB [GBPUSD / 26021202] Accepted ORB|0|20251215 BUY entry=1.33663 SL=1.33569 TP=1.33848 lots=0.04000000",
+          "entry_deal": {
+            "Time": "2025.12.15 08:45:01",
+            "Deal": "180",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.04",
+            "Price": "1.33663",
+            "Order": "180",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "922.91",
+            "Comment": "ORB|0|20251215"
+          },
+          "entry_order": {
+            "Open Time": "2025.12.15 08:45:01",
+            "Order": "180",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Volume": "0.04 / 0.04",
+            "Price": "0.00000",
+            "S / L": "1.33569",
+            "T / P": "1.33848",
+            "Time": "2025.12.15 08:45:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251215"
+          },
+          "native_fill": {
+            "deal": "180",
+            "order": "180",
+            "time": "2025.12.15 08:45:01",
+            "line": 7125,
+            "text": "PP\t0\t00:36:02.952\tCore 1\t2025.12.15 08:45:01   deal #180 buy 0.04 GBPUSD at 1.33663 done (based on order #180)"
+          },
+          "range": {
+            "line": 7109,
+            "text": "KF\t0\t00:36:02.952\tCore 1\t2025.12.15 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20251215 range high=1.33641 low=1.33569 server [2025.12.15 08:00,2025.12.15 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.12.15 08:45:01",
+            "line": 7141,
+            "text": "NL\t0\t00:36:02.952\tCore 1\t2025.12.15 08:45:01   ORB [GBPUSD / 26021202] Close: original risk/session cannot be recovered safely position=180 comment=ORB|SAFETYCLOSE entry=1.33663 exit=1.33656 lots=0.04000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        }
+      ]
+    },
+    "USDJPY": {
+      "accepted": 90,
+      "safety_closes": 7,
+      "signal_accept_histogram": {
+        "lag0s_safetyFalse": 83,
+        "lag1s_safetyTrue": 7
+      },
+      "delayed_accept_without_safety": [],
+      "non_safety_missing_recovery_or_open": [],
+      "original_journal": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\be_review_2026-11-30\\study\\development\\USDJPY\\baseline_1R\\EA_Journal.txt",
+      "original_report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\be_review_2026-11-30\\study\\development\\USDJPY\\baseline_1R\\report.htm",
+      "native_core_log": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\runtime_session_review_2026-11-30\\study\\development\\USDJPY\\control\\native_logs\\Tester__logs__20261201.log.txt",
+      "core_log_sha256": "b0fa70c7c71b73a8c9e818ad163580460a7a69cc24d7bade2979692ef9bb1668",
+      "events": [
+        {
+          "symbol": "USDJPY",
+          "position": "6",
+          "signal": {
+            "time": "2025.07.04 08:40:02",
+            "line": 423,
+            "text": "FP\t0\t00:36:20.110\tCore 1\t2025.07.04 08:40:02   ORB [USDJPY / 26021203] ORB|0|20250704 confirmed close crossing SHORT"
+          },
+          "accept_time": "2025.07.04 08:40:03",
+          "accept_line": 435,
+          "accept_text": "HN\t0\t00:36:20.110\tCore 1\t2025.07.04 08:40:03   ORB [USDJPY / 26021203] Accepted ORB|0|20250704 SELL entry=144.333 SL=144.399 TP=144.198 lots=0.10000000",
+          "entry_deal": {
+            "Time": "2025.07.04 08:40:03",
+            "Deal": "6",
+            "Symbol": "USDJPY",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.1",
+            "Price": "144.333",
+            "Order": "6",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "983.51",
+            "Comment": "ORB|0|20250704"
+          },
+          "entry_order": {
+            "Open Time": "2025.07.04 08:40:03",
+            "Order": "6",
+            "Symbol": "USDJPY",
+            "Type": "sell",
+            "Volume": "0.1 / 0.1",
+            "Price": "0.000",
+            "S / L": "144.399",
+            "T / P": "144.198",
+            "Time": "2025.07.04 08:40:03",
+            "State": "filled",
+            "Comment": "ORB|0|20250704"
+          },
+          "native_fill": {
+            "deal": "6",
+            "order": "6",
+            "time": "2025.07.04 08:40:03",
+            "line": 429,
+            "text": "HJ\t0\t00:36:20.110\tCore 1\t2025.07.04 08:40:03   deal #6 sell 0.1 USDJPY at 144.333 done (based on order #6)"
+          },
+          "range": {
+            "line": 413,
+            "text": "MK\t0\t00:36:20.110\tCore 1\t2025.07.04 08:30:00   ORB [USDJPY / 26021203] ORB|0|20250704 range high=144.399 low=144.348 server [2025.07.04 08:00,2025.07.04 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.07.04 08:40:03",
+            "line": 445,
+            "text": "GK\t0\t00:36:20.110\tCore 1\t2025.07.04 08:40:03   ORB [USDJPY / 26021203] Close: original risk/session cannot be recovered safely position=6 comment=ORB|SAFETYCLOSE entry=144.333 exit=144.341 lots=0.10000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "USDJPY",
+          "position": "20",
+          "signal": {
+            "time": "2025.07.22 08:40:00",
+            "line": 1415,
+            "text": "PE\t0\t00:36:20.110\tCore 1\t2025.07.22 08:40:00   ORB [USDJPY / 26021203] ORB|0|20250722 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.07.22 08:40:01",
+          "accept_line": 1427,
+          "accept_text": "JK\t0\t00:36:20.110\tCore 1\t2025.07.22 08:40:01   ORB [USDJPY / 26021203] Accepted ORB|0|20250722 BUY entry=147.779 SL=147.603 TP=148.131 lots=0.04000000",
+          "entry_deal": {
+            "Time": "2025.07.22 08:40:01",
+            "Deal": "20",
+            "Symbol": "USDJPY",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.04",
+            "Price": "147.779",
+            "Order": "20",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "990.12",
+            "Comment": "ORB|0|20250722"
+          },
+          "entry_order": {
+            "Open Time": "2025.07.22 08:40:01",
+            "Order": "20",
+            "Symbol": "USDJPY",
+            "Type": "buy",
+            "Volume": "0.04 / 0.04",
+            "Price": "0.000",
+            "S / L": "147.603",
+            "T / P": "148.131",
+            "Time": "2025.07.22 08:40:01",
+            "State": "filled",
+            "Comment": "ORB|0|20250722"
+          },
+          "native_fill": {
+            "deal": "20",
+            "order": "20",
+            "time": "2025.07.22 08:40:01",
+            "line": 1421,
+            "text": "HN\t0\t00:36:20.110\tCore 1\t2025.07.22 08:40:01   deal #20 buy 0.04 USDJPY at 147.779 done (based on order #20)"
+          },
+          "range": {
+            "line": 1405,
+            "text": "LS\t0\t00:36:20.110\tCore 1\t2025.07.22 08:30:00   ORB [USDJPY / 26021203] ORB|0|20250722 range high=147.754 low=147.603 server [2025.07.22 08:00,2025.07.22 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.07.22 08:40:02",
+            "line": 1437,
+            "text": "CR\t0\t00:36:20.110\tCore 1\t2025.07.22 08:40:02   ORB [USDJPY / 26021203] Close: original risk/session cannot be recovered safely position=20 comment=ORB|SAFETYCLOSE entry=147.779 exit=147.767 lots=0.04000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "USDJPY",
+          "position": "68",
+          "signal": {
+            "time": "2025.09.16 08:35:00",
+            "line": 3591,
+            "text": "JE\t0\t00:36:20.110\tCore 1\t2025.09.16 08:35:00   ORB [USDJPY / 26021203] ORB|0|20250916 confirmed close crossing SHORT"
+          },
+          "accept_time": "2025.09.16 08:35:01",
+          "accept_line": 3603,
+          "accept_text": "CD\t0\t00:36:20.110\tCore 1\t2025.09.16 08:35:01   ORB [USDJPY / 26021203] Accepted ORB|0|20250916 SELL entry=146.937 SL=147.037 TP=146.737 lots=0.07000000",
+          "entry_deal": {
+            "Time": "2025.09.16 08:35:01",
+            "Deal": "68",
+            "Symbol": "USDJPY",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.07",
+            "Price": "146.937",
+            "Order": "68",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "959.97",
+            "Comment": "ORB|0|20250916"
+          },
+          "entry_order": {
+            "Open Time": "2025.09.16 08:35:01",
+            "Order": "68",
+            "Symbol": "USDJPY",
+            "Type": "sell",
+            "Volume": "0.07 / 0.07",
+            "Price": "0.000",
+            "S / L": "147.037",
+            "T / P": "146.737",
+            "Time": "2025.09.16 08:35:01",
+            "State": "filled",
+            "Comment": "ORB|0|20250916"
+          },
+          "native_fill": {
+            "deal": "68",
+            "order": "68",
+            "time": "2025.09.16 08:35:01",
+            "line": 3597,
+            "text": "OD\t0\t00:36:20.110\tCore 1\t2025.09.16 08:35:01   deal #68 sell 0.07 USDJPY at 146.937 done (based on order #68)"
+          },
+          "range": {
+            "line": 3581,
+            "text": "QN\t0\t00:36:20.110\tCore 1\t2025.09.16 08:30:04   ORB [USDJPY / 26021203] ORB|0|20250916 range high=147.037 low=146.959 server [2025.09.16 08:00,2025.09.16 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.09.16 08:35:02",
+            "line": 3613,
+            "text": "IQ\t0\t00:36:20.110\tCore 1\t2025.09.16 08:35:02   ORB [USDJPY / 26021203] Close: original risk/session cannot be recovered safely position=68 comment=ORB|SAFETYCLOSE entry=146.937 exit=146.949 lots=0.07000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "USDJPY",
+          "position": "82",
+          "signal": {
+            "time": "2025.10.01 09:10:00",
+            "line": 4485,
+            "text": "KM\t0\t00:36:24.874\tCore 1\t2025.10.01 09:10:00   ORB [USDJPY / 26021203] ORB|0|20251001 confirmed close crossing SHORT"
+          },
+          "accept_time": "2025.10.01 09:10:01",
+          "accept_line": 4497,
+          "accept_text": "DL\t0\t00:36:24.874\tCore 1\t2025.10.01 09:10:01   ORB [USDJPY / 26021203] Accepted ORB|0|20251001 SELL entry=147.381 SL=147.638 TP=146.870 lots=0.02000000",
+          "entry_deal": {
+            "Time": "2025.10.01 09:10:01",
+            "Deal": "82",
+            "Symbol": "USDJPY",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.02",
+            "Price": "147.381",
+            "Order": "82",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "998.35",
+            "Comment": "ORB|0|20251001"
+          },
+          "entry_order": {
+            "Open Time": "2025.10.01 09:10:01",
+            "Order": "82",
+            "Symbol": "USDJPY",
+            "Type": "sell",
+            "Volume": "0.02 / 0.02",
+            "Price": "0.000",
+            "S / L": "147.638",
+            "T / P": "146.870",
+            "Time": "2025.10.01 09:10:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251001"
+          },
+          "native_fill": {
+            "deal": "82",
+            "order": "82",
+            "time": "2025.10.01 09:10:01",
+            "line": 4491,
+            "text": "ML\t0\t00:36:24.874\tCore 1\t2025.10.01 09:10:01   deal #82 sell 0.02 USDJPY at 147.381 done (based on order #82)"
+          },
+          "range": {
+            "line": 4475,
+            "text": "CF\t0\t00:36:24.874\tCore 1\t2025.10.01 08:30:00   ORB [USDJPY / 26021203] ORB|0|20251001 range high=147.638 low=147.459 server [2025.10.01 08:00,2025.10.01 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.10.01 09:10:01",
+            "line": 4507,
+            "text": "OI\t0\t00:36:24.874\tCore 1\t2025.10.01 09:10:01   ORB [USDJPY / 26021203] Close: original risk/session cannot be recovered safely position=82 comment=ORB|SAFETYCLOSE entry=147.381 exit=147.390 lots=0.02000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "USDJPY",
+          "position": "86",
+          "signal": {
+            "time": "2025.10.03 09:40:27",
+            "line": 4577,
+            "text": "KN\t0\t00:36:24.874\tCore 1\t2025.10.03 09:40:27   ORB [USDJPY / 26021203] ORB|0|20251003 confirmed close crossing SHORT"
+          },
+          "accept_time": "2025.10.03 09:40:28",
+          "accept_line": 4589,
+          "accept_text": "RI\t0\t00:36:24.874\tCore 1\t2025.10.03 09:40:28   ORB [USDJPY / 26021203] Accepted ORB|0|20251003 SELL entry=147.544 SL=147.774 TP=147.081 lots=0.03000000",
+          "entry_deal": {
+            "Time": "2025.10.03 09:40:28",
+            "Deal": "86",
+            "Symbol": "USDJPY",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.03",
+            "Price": "147.544",
+            "Order": "86",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "998.15",
+            "Comment": "ORB|0|20251003"
+          },
+          "entry_order": {
+            "Open Time": "2025.10.03 09:40:28",
+            "Order": "86",
+            "Symbol": "USDJPY",
+            "Type": "sell",
+            "Volume": "0.03 / 0.03",
+            "Price": "0.000",
+            "S / L": "147.774",
+            "T / P": "147.081",
+            "Time": "2025.10.03 09:40:28",
+            "State": "filled",
+            "Comment": "ORB|0|20251003"
+          },
+          "native_fill": {
+            "deal": "86",
+            "order": "86",
+            "time": "2025.10.03 09:40:28",
+            "line": 4583,
+            "text": "KO\t0\t00:36:24.874\tCore 1\t2025.10.03 09:40:28   deal #86 sell 0.03 USDJPY at 147.544 done (based on order #86)"
+          },
+          "range": {
+            "line": 4567,
+            "text": "PE\t0\t00:36:24.874\tCore 1\t2025.10.03 08:30:08   ORB [USDJPY / 26021203] ORB|0|20251003 range high=147.774 low=147.574 server [2025.10.03 08:00,2025.10.03 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.10.03 09:40:28",
+            "line": 4599,
+            "text": "EL\t0\t00:36:24.874\tCore 1\t2025.10.03 09:40:28   ORB [USDJPY / 26021203] Close: original risk/session cannot be recovered safely position=86 comment=ORB|SAFETYCLOSE entry=147.544 exit=147.552 lots=0.03000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "USDJPY",
+          "position": "138",
+          "signal": {
+            "time": "2025.11.14 08:50:00",
+            "line": 7475,
+            "text": "HO\t0\t00:36:24.874\tCore 1\t2025.11.14 08:50:00   ORB [USDJPY / 26021203] ORB|0|20251114 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.11.14 08:50:01",
+          "accept_line": 7487,
+          "accept_text": "PP\t0\t00:36:24.874\tCore 1\t2025.11.14 08:50:01   ORB [USDJPY / 26021203] Accepted ORB|0|20251114 BUY entry=154.667 SL=154.429 TP=155.143 lots=0.03000000",
+          "entry_deal": {
+            "Time": "2025.11.14 08:50:01",
+            "Deal": "138",
+            "Symbol": "USDJPY",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.03",
+            "Price": "154.667",
+            "Order": "138",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "974.54",
+            "Comment": "ORB|0|20251114"
+          },
+          "entry_order": {
+            "Open Time": "2025.11.14 08:50:01",
+            "Order": "138",
+            "Symbol": "USDJPY",
+            "Type": "buy",
+            "Volume": "0.03 / 0.03",
+            "Price": "0.000",
+            "S / L": "154.429",
+            "T / P": "155.143",
+            "Time": "2025.11.14 08:50:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251114"
+          },
+          "native_fill": {
+            "deal": "138",
+            "order": "138",
+            "time": "2025.11.14 08:50:01",
+            "line": 7481,
+            "text": "CD\t0\t00:36:24.874\tCore 1\t2025.11.14 08:50:01   deal #138 buy 0.03 USDJPY at 154.667 done (based on order #138)"
+          },
+          "range": {
+            "line": 7465,
+            "text": "PI\t0\t00:36:24.874\tCore 1\t2025.11.14 08:30:00   ORB [USDJPY / 26021203] ORB|0|20251114 range high=154.555 low=154.429 server [2025.11.14 08:00,2025.11.14 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.11.14 08:50:02",
+            "line": 7497,
+            "text": "NH\t0\t00:36:24.874\tCore 1\t2025.11.14 08:50:02   ORB [USDJPY / 26021203] Close: original risk/session cannot be recovered safely position=138 comment=ORB|SAFETYCLOSE entry=154.667 exit=154.653 lots=0.03000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        },
+        {
+          "symbol": "USDJPY",
+          "position": "140",
+          "signal": {
+            "time": "2025.11.18 11:20:00",
+            "line": 7557,
+            "text": "OM\t0\t00:36:24.874\tCore 1\t2025.11.18 11:20:00   ORB [USDJPY / 26021203] ORB|0|20251118 confirmed close crossing LONG"
+          },
+          "accept_time": "2025.11.18 11:20:01",
+          "accept_line": 7569,
+          "accept_text": "LR\t0\t00:36:24.874\tCore 1\t2025.11.18 11:20:01   ORB [USDJPY / 26021203] Accepted ORB|0|20251118 BUY entry=155.232 SL=155.063 TP=155.570 lots=0.04000000",
+          "entry_deal": {
+            "Time": "2025.11.18 11:20:01",
+            "Deal": "140",
+            "Symbol": "USDJPY",
+            "Type": "buy",
+            "Direction": "in",
+            "Volume": "0.04",
+            "Price": "155.232",
+            "Order": "140",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Balance": "974.27",
+            "Comment": "ORB|0|20251118"
+          },
+          "entry_order": {
+            "Open Time": "2025.11.18 11:20:01",
+            "Order": "140",
+            "Symbol": "USDJPY",
+            "Type": "buy",
+            "Volume": "0.04 / 0.04",
+            "Price": "0.000",
+            "S / L": "155.063",
+            "T / P": "155.570",
+            "Time": "2025.11.18 11:20:01",
+            "State": "filled",
+            "Comment": "ORB|0|20251118"
+          },
+          "native_fill": {
+            "deal": "140",
+            "order": "140",
+            "time": "2025.11.18 11:20:01",
+            "line": 7563,
+            "text": "FF\t0\t00:36:24.874\tCore 1\t2025.11.18 11:20:01   deal #140 buy 0.04 USDJPY at 155.232 done (based on order #140)"
+          },
+          "range": {
+            "line": 7529,
+            "text": "JD\t0\t00:36:24.874\tCore 1\t2025.11.18 08:30:00   ORB [USDJPY / 26021203] ORB|0|20251118 range high=155.193 low=155.063 server [2025.11.18 08:00,2025.11.18 08:30)"
+          },
+          "recovered": [],
+          "open_notifications": [],
+          "close": {
+            "time": "2025.11.18 11:20:01",
+            "line": 7579,
+            "text": "QF\t0\t00:36:24.874\tCore 1\t2025.11.18 11:20:01   ORB [USDJPY / 26021203] Close: original risk/session cannot be recovered safely position=140 comment=ORB|SAFETYCLOSE entry=155.232 exit=155.218 lots=0.04000000 threshold=original risk/session cannot be recovered safely"
+          },
+          "signal_to_accept_seconds": 1.0
+        }
+      ]
+    }
+  },
+  "safety_event_count": 18,
+  "all_safety_accepted_after_signal": true,
+  "all_safety_missing_recovered": true,
+  "all_safety_missing_open_notification": true,
+  "all_safety_original_sl_positive": true,
+  "all_safety_range_previously_built": true,
+  "root_cause_status": "PROBABLE, not instrumented/reproduced by this read-only audit"
+}

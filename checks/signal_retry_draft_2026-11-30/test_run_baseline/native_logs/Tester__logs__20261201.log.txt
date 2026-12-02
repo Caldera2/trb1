@@ -1,0 +1,61 @@
+KE	0	00:31:22.126	Tester	Local network farm switched off
+KO	0	00:31:22.126	Tester	Cloud servers switched off
+FF	0	00:31:24.603	Tester	"ORB_Retry_Baseline_Control.ex5" X64
+HM	0	00:31:24.844	Tester	EURUSD: history data begins from 2023.10.16 00:00
+CK	0	00:31:24.940	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+HF	0	00:31:24.940	Tester	EURUSD: preliminary downloading of history ticks completed
+PP	0	00:31:24.940	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+QI	0	00:31:24.940	Tester	EURUSD: history data begins from 2023.10.16 00:00
+QN	0	00:31:24.940	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+FR	0	00:31:24.940	Tester	EURUSD: preliminary downloading of history ticks completed
+JK	0	00:31:24.940	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+EE	0	00:31:24.948	Core 1	agent process started on 127.0.0.1:3000
+LS	0	00:31:24.948	Core 1	connecting to 127.0.0.1:3000
+DD	0	00:31:25.464	Core 1	connected
+ME	0	00:31:25.477	Core 1	authorized (agent build 6230)
+HN	0	00:31:25.479	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_Retry_Baseline_Control.ex5 from 2025.07.01 00:00 to 2025.07.02 00:00
+RO	0	00:31:25.490	Core 1	common synchronization completed
+JI	0	00:31:27.509	Core 1	EURUSD: ticks synchronization started
+OQ	0	00:31:28.516	Core 1	EURUSD: ticks downloading completed
+DI	0	00:31:28.516	Core 1	EURUSD: ticks synchronized already [43 bytes]
+NS	0	00:31:28.593	Core 1	MetaTester 5 started on 127.0.0.1:3000
+RI	0	00:31:28.593	Core 1	cloud network mode is off
+OM	0	00:31:28.593	Core 1	initialization finished
+DH	0	00:31:28.593	Core 1	login (build 6230)
+DS	0	00:31:28.593	Core 1	22188 bytes of account info loaded
+CP	0	00:31:28.593	Core 1	1478 bytes of tester parameters loaded
+DD	0	00:31:28.593	Core 1	196 bytes of input parameters loaded
+PR	0	00:31:28.593	Core 1	1593 bytes of symbols list loaded (302 symbols)
+IR	0	00:31:28.593	Core 1	expert file added: Experts\ORB_Retry_Baseline_Control.ex5. 14338 bytes loaded
+ED	0	00:31:28.593	Core 1	7327 Mb available, 91 blocks set for ticks generating
+GE	0	00:31:28.593	Core 1	initial deposit 1000.00 USD, leverage 1:1000
+DO	0	00:31:28.593	Core 1	successfully initialized
+HP	0	00:31:28.593	Core 1	17 Kb of total initialization data received
+MS	0	00:31:28.593	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+OH	0	00:31:28.593	Core 1	EURUSD: symbol to be synchronized
+HL	0	00:31:28.593	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+RI	0	00:31:28.593	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+EF	0	00:31:28.593	Core 1	EURUSD: history synchronized from 2024.01.02 to 2025.12.31
+RO	0	00:31:28.593	Core 1	EURUSD: ticks synchronization started
+EH	0	00:31:28.593	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:03.016
+CL	0	00:31:28.593	Core 1	EURUSD: history ticks synchronized from 2025.07.01 to 2025.12.31
+JR	0	00:31:28.593	Core 1	EURUSD,M5: history cache allocated for 111775 bars and contains 111569 bars from 2024.01.02 00:05 to 2025.06.30 23:55
+MQ	0	00:31:28.593	Core 1	EURUSD,M5: history begins from 2024.01.02 00:05
+GE	0	00:31:28.593	Core 1	EURUSD,M5 (Headway-Demo): generating based on real ticks
+JP	0	00:31:28.593	Core 1	EURUSD,M5: testing of Experts\ORB_Retry_Baseline_Control.ex5 from 2025.07.01 00:00 to 2025.07.02 00:00 started
+KD	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS failed first data read causes no order
+IR	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_FAIL recovers same bar after unavailable rates
+NM	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_FAIL no duplicate after successful evaluation
+QH	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_FAIL retry survives temporarily unavailable bar time
+OF	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS no retry after freshness deadline
+IF	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS no replay at attach
+FO	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS normal new bar executes once
+HI	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS halt consumes pending retry
+ND	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_RESULT 8 checks; failures=3
+OP	3	00:31:28.593	Core 1	2025.07.01 00:00:00   ExpertRemove() function called
+LK	2	00:31:28.593	Core 1	removed itself within OnInit
+GN	2	00:31:28.593	Core 1	tester stopped because OnInit failed
+MF	0	00:31:28.621	Tester	automatic testing finished
+DP	2	00:31:28.621	Core 1	disconnected
+JI	0	00:31:28.622	Core 1	connection closed
+QG	0	00:31:28.634	Tester	automatic testing finished

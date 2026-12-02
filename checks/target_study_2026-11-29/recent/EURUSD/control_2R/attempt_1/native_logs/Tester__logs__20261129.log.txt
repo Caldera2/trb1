@@ -1,0 +1,17 @@
+ON	0	15:29:15.646	Tester	Local network farm switched off
+HS	0	15:29:15.647	Tester	Cloud servers switched off
+MJ	0	15:29:55.290	Tester	"ORB_EA.ex5" X64
+EO	0	15:29:55.561	Tester	EURUSD: history check started
+JD	0	15:29:55.882	Tester	EURUSD: preliminary downloading of M1 history started
+CP	0	15:29:55.992	Tester	EURUSD: preliminary downloading of M1 history completed in 0:00:00.640
+LP	0	15:29:56.071	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+OI	0	15:29:56.071	Tester	EURUSD: preliminary downloading of history ticks completed
+QE	0	15:29:56.071	Tester	EURUSD: ticks data begins from 2026.07.01 00:00
+LR	0	15:29:56.073	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+OO	0	15:29:56.073	Tester	EURUSD: preliminary downloading of history ticks completed
+EG	0	15:29:56.073	Tester	EURUSD: ticks data begins from 2026.07.01 00:00
+RQ	0	15:29:56.673	Core 1	agent process started on 127.0.0.1:3000
+GG	0	15:29:56.673	Core 1	connecting to 127.0.0.1:3000
+KO	0	15:29:57.191	Core 1	connected
+PI	0	15:29:57.207	Core 1	authorized (agent build 6230)
+KI	0	15:29:57.217	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.10.21 00:00 to 2026.11.26 00:00

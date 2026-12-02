@@ -3,3 +3,16 @@ checks/risk_study/research_terminal/
 *.ex5
 *.compile.log
 __pycache__/
+
+# Portable MT5 copies contain credentials, browser state and large caches.
+# Sanitized binaries/history are backed up separately as private release assets.
+**/terminal/
+**/*_terminal/
+**/EBWebView/
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+checks/github_backup_2026-12-02/state/

@@ -1,0 +1,66 @@
+{
+  "study_id": "direction_filter_2026-11-29",
+  "status": "preregistered_compiled_ready",
+  "hypothesis": "Blocking only new GBPUSD short entries may improve the frozen ORB's win rate and net expectancy. This hypothesis came from exploratory 2026-07-to-2026-11 direction results and requires genuinely unseen data.",
+  "candidate_filter": "Reject a new sell signal only on GBPUSD. Do not change position management, long entries, other symbols, sessions, stops, sizing, targets, or risk controls.",
+  "control_build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "frozen_inputs": "All 76 validated inputs from the frozen per-symbol .set files; 10-point buffer, 2R target, 0.5% risk, EMA and other validated filters unchanged.",
+  "candidate_build": "Separate research-only copy of the frozen source with one GBPUSD-short entry gate. Frozen source and installed EA remain untouched.",
+  "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "deposit_usd_each_symbol_run": 993,
+  "date_range_end_exclusive": [
+    "2026.01.05",
+    "2026.07.01"
+  ],
+  "subperiods_end_exclusive": [
+    [
+      "2026.01.05",
+      "2026.04.01"
+    ],
+    [
+      "2026.04.01",
+      "2026.07.01"
+    ]
+  ],
+  "period_selection_basis": "Earliest saved tester.ini in the project begins 2026.07.01. No saved tester run is recorded in this six-month interval. Period locked before any outcome from it is examined.",
+  "history_gate": "For every completed run: require MT5 History Quality 100% for one-minute price-data quality, and verify actual tick coverage separately in the native Tester Journal. The journal must show tick data begins on or before the requested test start and history ticks synchronize across the requested interval; the run must finish normally. History Quality is not itself a percentage of real ticks. If tick download is canceled or the tester logs no history data, score no strategy metrics and retry only the same locked period after history is available. If completed logs show the required interval is not covered or real-tick checks fail, mark INCONCLUSIVE; do not substitute generated-tick modeling or another period.",
+  "execution_and_costs": "Every tick based on real ticks; fixed 250 ms tester execution delay for both variants; historical bid/ask spread and symbol swap; Headway demo commission recorded as 0; additional $7 per standard lot round-trip cost stress applied to both variants.",
+  "preregistered_scoring_detail": {
+    "win_rate": "A winning trade is positive after broker-reported commission and swap plus the additional $7 per standard lot round-trip cost stress. The pooled win-rate criteria use this cost-adjusted definition.",
+    "order_error_comparison": "For each symbol and period, count EA journal events matching entry retcode rejection, close failure, partial-close failure, or SL-modification skipped/rejected. Also count explicit invalid-stops messages in native tester logs. Candidate counts must not exceed control counts in the full period or either subperiod. A deliberate RESEARCH FILTER blocked GBPUSD SHORT line is an intended skip, not an order error.",
+    "amendment_timing": "Clarification recorded on 2026-11-29 before any strategy result from the locked Jan-Jun period was produced, after the first tester attempt stopped during tick download.",
+    "history_quality_interpretation": "MT5 defines History Quality as correct versus incorrect one-minute price data, including history gaps. It is not the share of real ticks. Actual tick coverage is verified from the native Tester Journal lines \u201cticks data begins from\u201d and \u201chistory ticks synchronized from ... to ...\u201d; the run must complete normally and meet the 100% History Quality requirement.",
+    "interrupted_history_download": "A canceled pre-test tick download or \u201cno history data, stop testing\u201d is a technical interruption, not a strategy result. Preserve that attempt and retry the exact same locked symbol, period, model, and inputs once the data connection is available; do not score partial reports."
+  },
+  "pass_criteria": [
+    "At least 150 closed control trades across the three symbols in the full period; candidate retains at least 75% of control trades.",
+    "Candidate pooled win rate exceeds control by at least 3 percentage points on the full period and is not lower in either subperiod.",
+    "Candidate total net after the additional cost stress is positive and at least $25 higher than control on the full period; candidate after-cost net is not lower than control in either subperiod.",
+    "Native relative equity drawdown does not increase for any pair on the full period or either subperiod.",
+    "No increase in order-management errors, invalid stops, or rejected entries caused by the filter.",
+    "All input comparisons are identical except the single research filter, with no other source behavior difference; control report reproduces frozen baseline behavior on a previously validated window before interpreting candidate results."
+  ],
+  "deployment_gate": "If and only if every pass criterion is met, the candidate may be staged to the demo account first. Do not modify the live EA/account until the demo implementation is verified with the correct symbol mapping, risk inputs, and protections; any live rollout is a separate, explicitly logged deployment step.",
+  "no_deploy_before_pass": true,
+  "parity_check_before_primary_window": {
+    "period_end_exclusive": [
+      "2026.07.22",
+      "2026.10.21"
+    ],
+    "method": "At fixed 250 ms delay, run the frozen ORB_EA.ex5 and the research variant with InpResearchBlockGBPUSDShorts=false for all three symbols; compare normalized orders/deals and metrics. This checks that the extra false research flag leaves frozen behavior unchanged before interpreting the new-period comparison."
+  },
+  "paired_run_implementation": "For the primary A/B and its two subperiods, use the same separately compiled research variant binary in both arms; the only difference is InpResearchBlockGBPUSDShorts=false (control) versus true (candidate). All original 76 input values are identical.",
+  "candidate_build_source_sha256": "565cff5deddd0bccfdeaeb8533f9fe82389809e52f1a002c852adefd07c8070d",
+  "candidate_build_ex5_sha256": "5039bc5f6984514c3bb903b3439c87cf253c929e2efa0266b2aca02bf5883dbd",
+  "amendment_log": [
+    {
+      "date": "2026-11-29",
+      "reason": "The first holdout attempt stopped before strategy testing: native journal shows tick download canceled after a network disconnect. MT5 documentation defines History Quality as one-minute price-data quality, not real-tick coverage.",
+      "change": "Clarified that History Quality and actual tick coverage are separate gates; a canceled download is retryable on the same locked period and cannot produce performance metrics. No dates, strategy rules, input values, cost assumptions, or performance thresholds changed."
+    }
+  ]
+}

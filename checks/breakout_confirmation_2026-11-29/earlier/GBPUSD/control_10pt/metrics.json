@@ -1,0 +1,19 @@
+{
+  "symbol": "GBPUSD",
+  "variant": "control_10pt",
+  "window": "earlier",
+  "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\target_study_2026-11-29\\earlier\\GBPUSD\\control_2R\\report.htm",
+  "report_sha256": "a780b21ac8d2483f010e47c9281e769579d8f9f0455c357ba9b25d30de08bd63",
+  "reused_control": true,
+  "history_quality": "100% real ticks",
+  "bars": 18688,
+  "ticks": 8983900,
+  "trades": 49,
+  "wins": 11,
+  "losses": 30,
+  "net": -27.16,
+  "gross_wins": 96.78,
+  "gross_losses": 123.94,
+  "relative_equity_dd_pct": 5.58,
+  "net_after_extra_cost": -47.04
+}

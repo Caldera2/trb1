@@ -1,0 +1,28 @@
+RI	0	21:06:40.309	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\full\EURUSD\control\tester.ini"
+MH	0	21:06:40.373	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+IH	0	21:06:40.373	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 9 / 19 Gb memory, 7 / 237 Gb disk, UAC, GMT+1
+NK	0	21:06:40.373	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+CE	0	21:06:40.373	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\full\EURUSD\control\tester.ini
+CK	0	21:06:48.337	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 1089.21 ms, build 6230)
+KD	0	21:06:48.337	Network	'5636781': previous successful authorization performed from 102.90.80.209 on 2026.11.29 21:50:51
+HF	0	21:06:51.321	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+GH	0	21:06:51.321	Network	'5636781': trading has been enabled, demo account - hedging mode
+QM	0	21:06:51.321	Network	'5636781': balance management has been disabled - demo account
+NJ	0	21:06:51.486	Tester	automatic testing started
+IM	0	21:06:59.078	AutoTesting	EURUSD: preliminary downloading of M1 history started
+RR	0	21:07:21.459	AutoTesting	EURUSD: 80% history downloaded
+FJ	0	21:07:58.971	AutoTesting	EURUSD: 90% history downloaded
+EP	1	21:09:08.194	Network	'5636781': connection to Headway-Demo lost
+LG	0	21:09:18.701	Network	'5636781': authorized on Headway-Demo through UK-2101
+FN	0	21:09:18.701	Network	'5636781': previous successful authorization performed from 102.90.80.209 on 2026.11.29 22:06:40
+NL	0	21:09:21.262	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+MR	0	21:09:21.262	Network	'5636781': trading has been enabled, demo account - hedging mode
+CG	0	21:09:21.262	Network	'5636781': balance management has been disabled - demo account
+KJ	0	21:09:22.508	Tester	last test passed with result "some error after pass finished" in 0:00:00.000
+FP	0	21:09:22.887	Network	'5636781': scanning network for access points
+DE	0	21:09:22.931	Terminal	exit with code 0
+GS	2	21:09:22.937	Virtual Hosting	failed to get list of virtual hosts [1001]
+RD	0	21:09:22.938	Network	'5636781': disconnected from Headway-Demo
+KP	2	21:09:22.975	MQL5.community	authorization failed
+QH	0	21:09:22.996	Terminal	stopped with 0
+HL	0	21:09:23.007	Terminal	shutdown with 0

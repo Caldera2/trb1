@@ -1,0 +1,22 @@
+JG	0	20:44:08.111	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\direction_filter_2026-11-29\study\half1\EURUSD\research_true\tester.ini"
+MH	0	20:44:08.260	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+GK	0	20:44:08.262	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 9 / 19 Gb memory, 7 / 237 Gb disk, UAC, GMT+1
+LK	0	20:44:08.262	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+QJ	0	20:44:08.262	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\direction_filter_2026-11-29\study\half1\EURUSD\research_true\tester.ini
+CD	0	20:44:15.576	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 1089.21 ms, build 6230)
+GG	0	20:44:15.576	Network	'5636781': previous successful authorization performed from 102.90.80.209 on 2026.11.29 21:43:28
+JD	0	20:44:16.479	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+QK	0	20:44:16.479	Network	'5636781': trading has been enabled, demo account - hedging mode
+GL	0	20:44:16.479	Network	'5636781': balance management has been disabled - demo account
+OL	0	20:44:16.713	Tester	automatic testing started
+LO	1	20:44:17.348	Network	'5636781': connection to Headway-Demo lost
+EP	0	20:44:18.447	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 1089.21 ms, build 6230)
+PK	0	20:44:18.448	Network	'5636781': previous successful authorization performed from 102.90.80.209 on 2026.11.29 21:44:09
+KK	0	20:44:19.262	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+LG	0	20:44:19.262	Network	'5636781': trading has been enabled, demo account - hedging mode
+FH	0	20:44:19.262	Network	'5636781': balance management has been disabled - demo account
+CL	0	20:44:54.062	Tester	last test passed with result "successfully finished" in 0:00:18.634
+DR	0	20:44:54.677	Terminal	exit with code 0
+OM	0	20:44:54.686	Network	'5636781': disconnected from Headway-Demo
+OH	0	20:44:54.759	Terminal	stopped with 0
+RL	0	20:44:54.766	Terminal	shutdown with 0

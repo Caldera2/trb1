@@ -1,0 +1,22 @@
+FR	0	16:34:22.067	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\be_review_2026-11-30\study\development\USDJPY\range_filter\tester.ini"
+NG	0	16:34:22.098	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+NS	0	16:34:22.098	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 5 / 237 Gb disk, UAC, GMT+1
+QR	0	16:34:22.098	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+LN	0	16:34:22.098	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\be_review_2026-11-30\study\development\USDJPY\range_filter\tester.ini
+PR	0	16:34:24.285	Network	'5636781': authorized on Headway-Demo through UK-2101
+RH	0	16:34:24.285	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:34:08
+KH	0	16:34:24.631	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+DG	0	16:34:24.631	Network	'5636781': trading has been enabled, demo account - hedging mode
+NH	0	16:34:24.631	Network	'5636781': balance management has been disabled - demo account
+FP	0	16:34:24.694	Tester	automatic testing started
+JK	1	16:34:24.881	Network	'5636781': connection to Headway-Demo lost
+NR	0	16:34:25.598	Network	'5636781': authorized on Headway-Demo through UK-2101
+RH	0	16:34:25.598	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:34:24
+PK	0	16:34:25.941	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+OG	0	16:34:25.941	Network	'5636781': trading has been enabled, demo account - hedging mode
+IH	0	16:34:25.941	Network	'5636781': balance management has been disabled - demo account
+NL	0	16:34:36.892	Tester	last test passed with result "successfully finished" in 0:00:08.855
+HR	0	16:34:37.043	Terminal	exit with code 0
+CM	0	16:34:37.072	Network	'5636781': disconnected from Headway-Demo
+HH	0	16:34:37.160	Terminal	stopped with 0
+PL	0	16:34:37.163	Terminal	shutdown with 0

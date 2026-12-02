@@ -1,0 +1,117 @@
+{
+  "verified_UTC": "2026-11-23T11:39:16.186229+00:00",
+  "account": 6533241,
+  "server": "Headway-Demo",
+  "currency": "USC",
+  "read_only": true,
+  "monitor_PID": 24960,
+  "terminal_PID_unchanged": 14020,
+  "health": "OK",
+  "latest_age_seconds": 5.212407,
+  "chart_age_seconds": 50.193505,
+  "background_minute_samples": 4,
+  "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "BTC",
+    "ETH",
+    "SOL"
+  ],
+  "order_poll_seconds": 15,
+  "chart_refresh_seconds": 60,
+  "unit_tests_passed": 18,
+  "duplicate_start_test": "Existing PID reused; no second monitor",
+  "notification_API_submission": {
+    "UTC": "2026-11-23T11:36:14.203535+00:00",
+    "kind": "STARTED",
+    "returncode": 0,
+    "stdout": "{\"setting\":\"Enabled\",\"method\":\"Windows toast\",\"visibility\":\"Not independently observable\",\"submitted\":true}\n",
+    "stderr": ""
+  },
+  "human_visibility": "Awaiting optional user confirmation; API receipts do not prove display",
+  "protected_files": [
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+      "before": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+      "after": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27"
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+      "before": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+      "after": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837"
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.ex5",
+      "before": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384",
+      "after": "622e7f2ef08c697277b665a6932688e5b66f55b3c99e420e3148be40929d4384"
+    },
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_EURUSD_DEMO.set",
+      "before": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8",
+      "after": "bcbd0f02b33e484f7465d19e46185fa612a5ce06cfe0ac3280659bbe937ee7b8"
+    },
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_GBPUSD_DEMO.set",
+      "before": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256",
+      "after": "a524fad58fc41570548e8fd8ea76fdb9c5f0806e1a55a78d24e1432fd999f256"
+    },
+    {
+      "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_USDJPY_DEMO.set",
+      "before": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f",
+      "after": "40554f1adee60a2122ef72a952a6c24cbb478aa438e6de61d8547bcf196aa32f"
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+      "before": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c",
+      "after": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c"
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Margin.mqh",
+      "before": "71a47edd033c28b184cb10431615ba772c47c29029f2d0e8bbb243090b05e466",
+      "after": "71a47edd033c28b184cb10431615ba772c47c29029f2d0e8bbb243090b05e466"
+    },
+    {
+      "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+      "before": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be",
+      "after": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be"
+    }
+  ],
+  "monitor_files_SHA256": {
+    "config.json": "05db4898f61dbfe8ba81e3acd7640be28c49c04ddee8e84c4467ed4775a7361f",
+    "monitor.py": "4dc30549e4cbd9eb0b6130abb12eabdc020dbcf9b3a9d5eccdcfac90b79a4a96",
+    "notify.ps1": "31e1edb1d7a8654f9c03a0e508ff7e1da3994862e9e4418e1cdc7abf671160b0",
+    "README.txt": "f1a6672fb010f51336516aa605dac326b7f7e1bbe28e5562d7a6dbbe40020814",
+    "start.ps1": "8ad8325615596b3e774104cbd5d7bbc1f46bf9b50ae17883836c31154e35a944",
+    "stop.ps1": "eca7239f2c823016186ed0cd7d9cd36036d82be0342df77565ba4f8ac5de23de",
+    "test_monitor.py": "27889435eca75e9dfcc8eade3159d1991e4684ec9bb71eb4f785e6a21a60b91c"
+  },
+  "orders_now": [
+    {
+      "ticket": 1510640888,
+      "symbol": "EURUSD",
+      "SL": 1.09822,
+      "TP": 1.09565
+    },
+    {
+      "ticket": 1510677699,
+      "symbol": "GBPUSD",
+      "SL": 1.31238,
+      "TP": 1.3103500000000001
+    },
+    {
+      "ticket": 1510677715,
+      "symbol": "USDJPY",
+      "SL": 158.892,
+      "TP": 159.185
+    }
+  ],
+  "positions_now": [],
+  "autostart_installed": false,
+  "limitations": [
+    "Local Windows notifications only; no automatic Codex-chat or phone messages",
+    "PC/user session and monitor process must remain running",
+    "No new entry selection or trading commands",
+    "Account change pauses collection; no automatic account switch"
+  ]
+}

@@ -1,0 +1,143 @@
+AG L2 cause=own_magic_position broker_time=2026.11.18 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.778	ORB_EA (EURUSD,M5)	2026.11.18 11:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.781	ORB_EA (EURUSD,M5)	2026.11.18 11:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.783	ORB_EA (EURUSD,M5)	2026.11.18 11:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.785	ORB_EA (EURUSD,M5)	2026.11.18 11:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.787	ORB_EA (EURUSD,M5)	2026.11.18 11:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.789	ORB_EA (EURUSD,M5)	2026.11.18 11:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.790	ORB_EA (EURUSD,M5)	2026.11.18 11:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.792	ORB_EA (EURUSD,M5)	2026.11.18 11:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.795	ORB_EA (EURUSD,M5)	2026.11.18 11:40:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 11:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.796	Trade	2026.11.18 11:44:17   stop loss triggered #38 sell 0.05 EURUSD 1.09741 sl: 1.09741 tp: 1.09567 [#39 buy 0.05 EURUSD at 1.09741]
+CS	0	15:49:47.796	Trades	2026.11.18 11:44:17   deal #39 buy 0.05 EURUSD at 1.09743 done (based on order #39)
+CS	0	15:49:47.796	Trade	2026.11.18 11:44:17   deal performed [#39 buy 0.05 EURUSD at 1.09743]
+CS	0	15:49:47.796	Trade	2026.11.18 11:44:17   order performed buy 0.05 at 1.09743 [#39 buy 0.05 EURUSD at 1.09741]
+CS	0	15:49:47.796	ORB_EA (EURUSD,M5)	2026.11.18 11:44:17   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.09741 fill=1.09743 SL=1.09828 TP=1.09567 lots=0.05000000
+CS	0	15:49:47.836	ORB_EA (EURUSD,M5)	2026.11.19 00:00:03   ORB [EURUSD / 26021201] Broker day 20261119 equity baseline 988.42
+CS	0	15:49:47.858	ORB_EA (EURUSD,M5)	2026.11.19 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261119 range high=1.09681 low=1.09626 server [2026.11.19 08:00,2026.11.19 08:30)
+CS	0	15:49:47.861	ORB_EA (EURUSD,M5)	2026.11.19 09:15:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:47.861	ORB_EA (EURUSD,M5)	2026.11.19 09:15:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+CS	0	15:49:47.861	ORB_EA (EURUSD,M5)	2026.11.19 09:15:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	15:49:47.910	ORB_EA (EURUSD,M5)	2026.11.20 00:00:04   ORB [EURUSD / 26021201] Broker day 20261120 equity baseline 988.42
+CS	0	15:49:47.924	ORB_EA (EURUSD,M5)	2026.11.20 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261120 range high=1.09842 low=1.09765 server [2026.11.20 08:00,2026.11.20 08:30)
+CS	0	15:49:47.930	ORB_EA (EURUSD,M5)	2026.11.20 09:40:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:47.930	ORB_EA (EURUSD,M5)	2026.11.20 09:40:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+CS	0	15:49:47.930	ORB_EA (EURUSD,M5)	2026.11.20 09:40:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	15:49:47.930	ORB_EA (EURUSD,M5)	2026.11.20 09:50:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:47.930	ORB_EA (EURUSD,M5)	2026.11.20 09:50:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+CS	0	15:49:47.930	ORB_EA (EURUSD,M5)	2026.11.20 09:50:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	15:49:47.933	ORB_EA (EURUSD,M5)	2026.11.20 10:20:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:47.933	ORB_EA (EURUSD,M5)	2026.11.20 10:20:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+CS	0	15:49:47.933	ORB_EA (EURUSD,M5)	2026.11.20 10:20:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+CS	0	15:49:47.933	ORB_EA (EURUSD,M5)	2026.11.20 10:20:00   ORB [EURUSD / 26021201] ORB|0|20261120 confirmed close crossing SHORT
+CS	0	15:49:47.933	ORB_EA (EURUSD,M5)	2026.11.20 10:20:00   ORB [EURUSD / 26021201] SIZING budget=4.94210000 final_volume=0.05000000 native_SL_loss=4.90000000 entry=1.09744 SL=1.09842 currency=USD
+CS	0	15:49:47.933	Trade	2026.11.20 10:20:00   market sell 0.05 EURUSD sl: 1.09842 tp: 1.09548 (1.09744 / 1.09752)
+CS	0	15:49:47.933	Trades	2026.11.20 10:20:00   deal #40 sell 0.05 EURUSD at 1.09744 done (based on order #40)
+CS	0	15:49:47.933	Trade	2026.11.20 10:20:00   deal performed [#40 sell 0.05 EURUSD at 1.09744]
+CS	0	15:49:47.933	Trade	2026.11.20 10:20:00   order performed sell 0.05 at 1.09744 [#40 sell 0.05 EURUSD at 1.09744]
+CS	0	15:49:47.933	ORB_EA (EURUSD,M5)	2026.11.20 10:20:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261120 SELL entry=1.09744 SL=1.09842 TP=1.09548 lots=0.05000000
+CS	0	15:49:47.933	ORB_EA (EURUSD,M5)	2026.11.20 10:20:00   ORB [EURUSD / 26021201] Recovered position 40 original risk=0.00098
+CS	0	15:49:47.933	ORB_EA (EURUSD,M5)	2026.11.20 10:20:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.09744 fill=1.09744 SL=1.09842 TP=1.09548 lots=0.05000000
+CS	0	15:49:47.936	ORB_EA (EURUSD,M5)	2026.11.20 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.938	ORB_EA (EURUSD,M5)	2026.11.20 10:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.942	ORB_EA (EURUSD,M5)	2026.11.20 10:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.946	ORB_EA (EURUSD,M5)	2026.11.20 10:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.949	ORB_EA (EURUSD,M5)	2026.11.20 10:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.952	ORB_EA (EURUSD,M5)	2026.11.20 10:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.955	ORB_EA (EURUSD,M5)	2026.11.20 10:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.960	ORB_EA (EURUSD,M5)	2026.11.20 11:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.962	Trade	2026.11.20 11:02:11   position modified [#40 sell 0.05 EURUSD 1.09744 sl: 1.09744 tp: 1.09548]
+CS	0	15:49:47.962	ORB_EA (EURUSD,M5)	2026.11.20 11:02:11   ORB [EURUSD / 26021201] SL improved to 1.09744
+CS	0	15:49:47.964	ORB_EA (EURUSD,M5)	2026.11.20 11:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.969	ORB_EA (EURUSD,M5)	2026.11.20 11:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.972	ORB_EA (EURUSD,M5)	2026.11.20 11:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.975	ORB_EA (EURUSD,M5)	2026.11.20 11:20:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.978	ORB_EA (EURUSD,M5)	2026.11.20 11:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.980	ORB_EA (EURUSD,M5)	2026.11.20 11:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.982	ORB_EA (EURUSD,M5)	2026.11.20 11:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.984	ORB_EA (EURUSD,M5)	2026.11.20 11:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.986	ORB_EA (EURUSD,M5)	2026.11.20 11:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CS	0	15:49:47.986	Trade	2026.11.20 11:45:21   stop loss triggered #40 sell 0.05 EURUSD 1.09744 sl: 1.09744 tp: 1.09548 [#41 buy 0.05 EURUSD at 1.09744]
+CS	0	15:49:47.986	Trades	2026.11.20 11:45:21   deal #41 buy 0.05 EURUSD at 1.09744 done (based on order #41)
+CS	0	15:49:47.986	Trade	2026.11.20 11:45:21   deal performed [#41 buy 0.05 EURUSD at 1.09744]
+CS	0	15:49:47.986	Trade	2026.11.20 11:45:21   order performed buy 0.05 at 1.09744 [#41 buy 0.05 EURUSD at 1.09744]
+CS	0	15:49:47.986	ORB_EA (EURUSD,M5)	2026.11.20 11:45:21   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.09744 fill=1.09744 SL=1.09842 TP=1.09548 lots=0.05000000
+CS	0	15:49:48.018	ORB_EA (EURUSD,M5)	2026.11.23 00:00:28   ORB [EURUSD / 26021201] Broker day 20261123 equity baseline 988.42
+CS	0	15:49:48.035	ORB_EA (EURUSD,M5)	2026.11.23 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261123 range high=1.09964 low=1.09912 server [2026.11.23 08:00,2026.11.23 08:30)
+CS	0	15:49:48.036	ORB_EA (EURUSD,M5)	2026.11.23 08:45:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:48.037	ORB_EA (EURUSD,M5)	2026.11.23 08:45:00   ORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00
+CS	0	15:49:48.037	ORB_EA (EURUSD,M5)	2026.11.23 08:45:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	15:49:48.038	ORB_EA (EURUSD,M5)	2026.11.23 09:05:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:48.038	ORB_EA (EURUSD,M5)	2026.11.23 09:05:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+CS	0	15:49:48.038	ORB_EA (EURUSD,M5)	2026.11.23 09:05:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	15:49:48.038	ORB_EA (EURUSD,M5)	2026.11.23 09:20:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:48.038	ORB_EA (EURUSD,M5)	2026.11.23 09:20:00   ORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00
+CS	0	15:49:48.038	ORB_EA (EURUSD,M5)	2026.11.23 09:20:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	15:49:48.044	ORB_EA (EURUSD,M5)	2026.11.23 10:25:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:48.044	ORB_EA (EURUSD,M5)	2026.11.23 10:25:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+CS	0	15:49:48.044	ORB_EA (EURUSD,M5)	2026.11.23 10:25:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+CS	0	15:49:48.044	ORB_EA (EURUSD,M5)	2026.11.23 10:25:00   ORB [EURUSD / 26021201] ORB|0|20261123 confirmed close crossing SHORT
+CS	0	15:49:48.044	ORB_EA (EURUSD,M5)	2026.11.23 10:25:00   ORB [EURUSD / 26021201] SIZING budget=4.94210000 final_volume=0.06000000 native_SL_loss=4.68000000 entry=1.09886 SL=1.09964 currency=USD
+CS	0	15:49:48.044	Trade	2026.11.23 10:25:00   market sell 0.06 EURUSD sl: 1.09964 tp: 1.09730 (1.09886 / 1.09894)
+CS	0	15:49:48.044	Trades	2026.11.23 10:25:00   deal #42 sell 0.06 EURUSD at 1.09886 done (based on order #42)
+CS	0	15:49:48.044	Trade	2026.11.23 10:25:00   deal performed [#42 sell 0.06 EURUSD at 1.09886]
+CS	0	15:49:48.044	Trade	2026.11.23 10:25:00   order performed sell 0.06 at 1.09886 [#42 sell 0.06 EURUSD at 1.09886]
+CS	0	15:49:48.044	ORB_EA (EURUSD,M5)	2026.11.23 10:25:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261123 SELL entry=1.09886 SL=1.09964 TP=1.09730 lots=0.06000000
+CS	0	15:49:48.044	ORB_EA (EURUSD,M5)	2026.11.23 10:25:00   ORB [EURUSD / 26021201] Recovered position 42 original risk=0.00078
+CS	0	15:49:48.044	ORB_EA (EURUSD,M5)	2026.11.23 10:25:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.09886 fill=1.09886 SL=1.09964 TP=1.09730 lots=0.06000000
+CS	0	15:49:48.047	ORB_EA (EURUSD,M5)	2026.11.23 10:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.23 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.050	ORB_EA (EURUSD,M5)	2026.11.23 10:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.23 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.050	Trade	2026.11.23 10:36:52   stop loss triggered #42 sell 0.06 EURUSD 1.09886 sl: 1.09964 tp: 1.09730 [#43 buy 0.06 EURUSD at 1.09964]
+CS	0	15:49:48.050	Trades	2026.11.23 10:36:52   deal #43 buy 0.06 EURUSD at 1.09964 done (based on order #43)
+CS	0	15:49:48.050	Trade	2026.11.23 10:36:52   deal performed [#43 buy 0.06 EURUSD at 1.09964]
+CS	0	15:49:48.050	Trade	2026.11.23 10:36:52   order performed buy 0.06 at 1.09964 [#43 buy 0.06 EURUSD at 1.09964]
+CS	0	15:49:48.051	ORB_EA (EURUSD,M5)	2026.11.23 10:36:52   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.09886 fill=1.09964 SL=1.09964 TP=1.09730 lots=0.06000000
+CS	0	15:49:48.092	ORB_EA (EURUSD,M5)	2026.11.24 00:00:05   ORB [EURUSD / 26021201] Broker day 20261124 equity baseline 983.74
+CS	0	15:49:48.106	ORB_EA (EURUSD,M5)	2026.11.24 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261124 range high=1.09105 low=1.09065 server [2026.11.24 08:00,2026.11.24 08:30)
+CS	0	15:49:48.107	ORB_EA (EURUSD,M5)	2026.11.24 08:50:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:48.107	ORB_EA (EURUSD,M5)	2026.11.24 08:50:00   ORB [EURUSD / 26021201] PASS spread points actual=12.00 max=40.00
+CS	0	15:49:48.107	ORB_EA (EURUSD,M5)	2026.11.24 08:50:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+CS	0	15:49:48.107	ORB_EA (EURUSD,M5)	2026.11.24 08:50:00   ORB [EURUSD / 26021201] ORB|0|20261124 confirmed close crossing SHORT
+CS	0	15:49:48.107	ORB_EA (EURUSD,M5)	2026.11.24 08:50:00   ORB [EURUSD / 26021201] SIZING budget=4.91870000 final_volume=0.06000000 native_SL_loss=4.50000000 entry=1.09030 SL=1.09105 currency=USD
+CS	0	15:49:48.107	Trade	2026.11.24 08:50:00   market sell 0.06 EURUSD sl: 1.09105 tp: 1.08880 (1.09030 / 1.09042)
+CS	0	15:49:48.107	Trades	2026.11.24 08:50:00   deal #44 sell 0.06 EURUSD at 1.09030 done (based on order #44)
+CS	0	15:49:48.107	Trade	2026.11.24 08:50:00   deal performed [#44 sell 0.06 EURUSD at 1.09030]
+CS	0	15:49:48.107	Trade	2026.11.24 08:50:00   order performed sell 0.06 at 1.09030 [#44 sell 0.06 EURUSD at 1.09030]
+CS	0	15:49:48.107	ORB_EA (EURUSD,M5)	2026.11.24 08:50:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261124 SELL entry=1.09030 SL=1.09105 TP=1.08880 lots=0.06000000
+CS	0	15:49:48.107	ORB_EA (EURUSD,M5)	2026.11.24 08:50:00   ORB [EURUSD / 26021201] Recovered position 44 original risk=0.00075
+CS	0	15:49:48.107	ORB_EA (EURUSD,M5)	2026.11.24 08:50:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.09030 fill=1.09030 SL=1.09105 TP=1.08880 lots=0.06000000
+CS	0	15:49:48.108	ORB_EA (EURUSD,M5)	2026.11.24 08:55:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 08:55:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.109	ORB_EA (EURUSD,M5)	2026.11.24 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.112	ORB_EA (EURUSD,M5)	2026.11.24 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.114	ORB_EA (EURUSD,M5)	2026.11.24 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.115	ORB_EA (EURUSD,M5)	2026.11.24 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.117	ORB_EA (EURUSD,M5)	2026.11.24 09:20:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.119	ORB_EA (EURUSD,M5)	2026.11.24 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.120	ORB_EA (EURUSD,M5)	2026.11.24 09:30:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:30:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.122	ORB_EA (EURUSD,M5)	2026.11.24 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.124	ORB_EA (EURUSD,M5)	2026.11.24 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.125	ORB_EA (EURUSD,M5)	2026.11.24 09:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.128	ORB_EA (EURUSD,M5)	2026.11.24 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.131	ORB_EA (EURUSD,M5)	2026.11.24 09:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.132	ORB_EA (EURUSD,M5)	2026.11.24 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CS	0	15:49:48.134	Trade	2026.11.24 10:03:08   stop loss triggered #44 sell 0.06 EURUSD 1.09030 sl: 1.09105 tp: 1.08880 [#45 buy 0.06 EURUSD at 1.09105]
+CS	0	15:49:48.134	Trades	2026.11.24 10:03:08   deal #45 buy 0.06 EURUSD at 1.09106 done (based on order #45)
+CS	0	15:49:48.134	Trade	2026.11.24 10:03:08   deal performed [#45 buy 0.06 EURUSD at 1.09106]
+CS	0	15:49:48.134	Trade	2026.11.24 10:03:08   order performed buy 0.06 at 1.09106 [#45 buy 0.06 EURUSD at 1.09105]
+CS	0	15:49:48.134	ORB_EA (EURUSD,M5)	2026.11.24 10:03:08   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.09030 fill=1.09106 SL=1.09105 TP=1.08880 lots=0.06000000
+CS	0	15:49:48.171	ORB_EA (EURUSD,M5)	2026.11.25 00:00:02   ORB [EURUSD / 26021201] Broker day 20261125 equity baseline 979.18
+CS	0	15:49:48.186	ORB_EA (EURUSD,M5)	2026.11.25 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261125 range high=1.09422 low=1.09323 server [2026.11.25 08:00,2026.11.25 08:30)
+CS	0	15:49:48.193	ORB_EA (EURUSD,M5)	2026.11.25 10:50:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	15:49:48.193	ORB_EA (EURUSD,M5)	2026.11.25 10:50:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+CS	0	15:49:48.193	ORB_EA (EURUSD,M5)	2026.11.25 10:50:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	15:49:48.232	Tester	final balance 979.18 USD
+CS	0	15:49:48.244	Tester	EURUSD,M5: 2970345 ticks, 7432 bars generated. Environment synchronized in 0:00:09.077. Test passed in 0:00:03.044 (including ticks preprocessing 0:00:00.297).
+CS	0	15:49:48.244	Tester	EURUSD,M5: total time from login to stop testing 0:00:12.121 (including 0:00:09.077 for history data synchronization)
+CS	0	15:49:48.244	Tester	187 Mb memory used including 50 Mb of history data, 64 Mb of tick data
+CS	0	15:49:48.244	Tester	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261129.log" written
+CS	0	15:49:48.247	Tester	test Experts\ORB_EA.ex5 on EURUSD,M5 thread finished
+CS	0	15:49:48.341	127.0.0.1	tester forced to close
+CS	0	15:49:48.341	127.0.0.1	prepare for shutdown
+CS	0	15:49:48.341	127.0.0.1	stop immediately
+CS	0	15:49:48.341	127.0.0.1	shutdown finished
+CS	0	15:49:48.569	Server	MetaTester 5 stopped

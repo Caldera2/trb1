@@ -1,0 +1,579 @@
+CS	0	16:28:55.870	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	16:28:55.871	Startup	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 4 / 237 Gb disk, UAC, GMT+1
+CS	0	16:28:55.872	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	16:28:55.873	Startup	cloud network mode is off
+CS	0	16:28:55.873	Startup	initialization finished
+CS	0	16:28:56.153	127.0.0.1	login (build 6230)
+CS	0	16:28:56.165	Network	22188 bytes of account info loaded
+CS	0	16:28:56.165	Network	1478 bytes of tester parameters loaded
+CS	0	16:28:56.165	Network	43716 bytes of input parameters loaded
+CS	0	16:28:56.167	Network	1593 bytes of symbols list loaded (302 symbols)
+CS	0	16:28:56.167	Tester	expert file added: Experts\ORB_EA.ex5. 140824 bytes loaded
+CS	0	16:28:56.170	Tester	7187 Mb available, 89 blocks set for ticks generating
+CS	0	16:28:56.170	Tester	initial deposit 993.00 USD, leverage 1:1000
+CS	0	16:28:56.170	Tester	successfully initialized
+CS	0	16:28:56.170	Network	140 Kb of total initialization data received
+CS	0	16:28:56.171	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	16:28:56.175	Symbols	GBPUSD: symbol to be synchronized
+CS	0	16:28:56.176	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:28:56.178	History	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+CS	0	16:28:56.178	History	GBPUSD: history synchronized from 2025.01.02 to 2026.11.26
+CS	0	16:28:56.178	Ticks	GBPUSD: ticks synchronization started
+CS	0	16:28:56.178	Ticks	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	16:28:56.178	Ticks	GBPUSD: history ticks synchronized from 2026.07.01 to 2026.11.25
+CS	0	16:28:56.218	History	GBPUSD,M5: history cache allocated for 115219 bars and contains 111104 bars from 2025.01.02 00:00 to 2026.06.30 23:55
+CS	0	16:28:56.218	History	GBPUSD,M5: history begins from 2025.01.02 00:00
+CS	0	16:28:56.227	Tester	GBPUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	16:28:56.227	Tester	GBPUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.07.01 00:00 to 2026.07.21 00:00 started with inputs:
+CS	0	16:28:56.227	Tester	  01 Identity and signal=
+CS	0	16:28:56.227	Tester	  InpMagic=26021202
+CS	0	16:28:56.227	Tester	  InpSignalTF=5
+CS	0	16:28:56.227	Tester	  InpTouchEntry=false
+CS	0	16:28:56.227	Tester	  InpRangeMinutes=30
+CS	0	16:28:56.227	Tester	  InpMaxTrades=1
+CS	0	16:28:56.227	Tester	  InpBufferMode=0
+CS	0	16:28:56.227	Tester	  InpBufferPoints=20
+CS	0	16:28:56.227	Tester	  InpATRPeriod=14
+CS	0	16:28:56.227	Tester	  InpBufferATR=0.10
+CS	0	16:28:56.227	Tester	  02 Broker clock (explicit in live AND tester)=
+CS	0	16:28:56.227	Tester	  InpBrokerUTCMinutes=120
+CS	0	16:28:56.227	Tester	  InpBrokerDST=1
+CS	0	16:28:56.227	Tester	  03 Session A=
+CS	0	16:28:56.227	Tester	  InpSessionA=true
+CS	0	16:28:56.227	Tester	  InpZoneA=0
+CS	0	16:28:56.227	Tester	  InpStartA=08:00
+CS	0	16:28:56.227	Tester	  InpEndA=17:00
+CS	0	16:28:56.227	Tester	  InpCutoffA=12:00
+CS	0	16:28:56.227	Tester	  04 Session B (optional)=
+CS	0	16:28:56.227	Tester	  InpSessionB=false
+CS	0	16:28:56.227	Tester	  InpZoneB=3
+CS	0	16:28:56.227	Tester	  InpStartB=09:30
+CS	0	16:28:56.227	Tester	  InpEndB=16:00
+CS	0	16:28:56.227	Tester	  InpCutoffB=12:00
+CS	0	16:28:56.227	Tester	  05 Stops, targets and management=
+CS	0	16:28:56.227	Tester	  InpStopMode=0
+CS	0	16:28:56.227	Tester	  InpStopATR=1.5
+CS	0	16:28:56.227	Tester	  InpTargetMode=0
+CS	0	16:28:56.227	Tester	  InpTargetR=2.0
+CS	0	16:28:56.227	Tester	  InpTargetRange=2.0
+CS	0	16:28:56.227	Tester	  InpBreakEven=true
+CS	0	16:28:56.227	Tester	  InpBreakEvenR=1.0
+CS	0	16:28:56.227	Tester	  InpPartial=false
+CS	0	16:28:56.227	Tester	  InpPartialR=1.0
+CS	0	16:28:56.227	Tester	  InpPartialPercent=50.0
+CS	0	16:28:56.227	Tester	  InpTrailing=0
+CS	0	16:28:56.227	Tester	  InpTrailATR=1.0
+CS	0	16:28:56.227	Tester	  InpTrailRange=0.5
+CS	0	16:28:56.227	Tester	  InpHardExit=true
+CS	0	16:28:56.227	Tester	  InpExitTime=
+CS	0	16:28:56.227	Tester	  06 Risk and execution=
+CS	0	16:28:56.227	Tester	  InpSizing=0
+CS	0	16:28:56.227	Tester	  InpRiskPercent=0.5
+CS	0	16:28:56.227	Tester	  InpFixedLots=0.01
+CS	0	16:28:56.227	Tester	  InpMaxDailyLoss=2.0
+CS	0	16:28:56.227	Tester	  InpMaxConsecutiveLosses=3
+CS	0	16:28:56.227	Tester	  InpDeviationPoints=20
+CS	0	16:28:56.227	Tester	  InpRetries=2
+CS	0	16:28:56.227	Tester	  InpRetryDelayMs=200
+CS	0	16:28:56.227	Tester	  07 Trend, range and volatility filters=
+CS	0	16:28:56.227	Tester	  InpEMAFilter=true
+CS	0	16:28:56.227	Tester	  InpTrendTF=16385
+CS	0	16:28:56.227	Tester	  InpEMAPeriod=200
+CS	0	16:28:56.227	Tester	  InpVWAPFilter=false
+CS	0	16:28:56.227	Tester	  InpRangeFilter=false
+CS	0	16:28:56.227	Tester	  InpRangeMinATR=0.05
+CS	0	16:28:56.227	Tester	  InpRangeMaxATR=0.80
+CS	0	16:28:56.227	Tester	  InpVolatilityFilter=false
+CS	0	16:28:56.227	Tester	  InpVolatilityDays=60
+CS	0	16:28:56.227	Tester	  InpVolatilityLow=10
+CS	0	16:28:56.227	Tester	  InpVolatilityHigh=90
+CS	0	16:28:56.227	Tester	  08 Spread, news, weekday and gap filters=
+CS	0	16:28:56.227	Tester	  InpSpreadFilter=true
+CS	0	16:28:56.227	Tester	  InpMaxSpreadPoints=40
+CS	0	16:28:56.227	Tester	  InpNewsFilter=false
+CS	0	16:28:56.227	Tester	  InpNewsBeforeMinutes=30
+CS	0	16:28:56.227	Tester	  InpNewsAfterMinutes=30
+CS	0	16:28:56.227	Tester	  InpNewsCurrencies=
+CS	0	16:28:56.227	Tester	  InpManualBlackouts=
+CS	0	16:28:56.227	Tester	  InpWeekdayFilter=true
+CS	0	16:28:56.227	Tester	  InpMonday=true
+CS	0	16:28:56.227	Tester	  InpTuesday=true
+CS	0	16:28:56.227	Tester	  InpWednesday=true
+CS	0	16:28:56.227	Tester	  InpThursday=true
+CS	0	16:28:56.227	Tester	  InpFriday=true
+CS	0	16:28:56.227	Tester	  InpSaturday=false
+CS	0	16:28:56.227	Tester	  InpSunday=false
+CS	0	16:28:56.227	Tester	  InpGapFilter=false
+CS	0	16:28:56.227	Tester	  InpGapMaxATR=0.50
+CS	0	16:28:56.227	Tester	  09 Display and diagnostics=
+CS	0	16:28:56.227	Tester	  InpVerbosity=2
+CS	0	16:28:56.227	Tester	  InpPanel=true
+CS	0	16:28:56.227	Tester	  InpPush=false
+CS	0	16:28:56.227	Tester	  InpAlerts=false
+CS	0	16:28:56.271	History	GBPUSD,Daily: history cache allocated for 402 bars and contains 387 bars from 2025.01.02 00:00 to 2026.06.30 00:00
+CS	0	16:28:56.271	History	GBPUSD,Daily: history begins from 2025.01.02 00:00
+CS	0	16:28:56.304	History	GBPUSD,H1: history cache allocated for 9623 bars and contains 9280 bars from 2025.01.02 00:00 to 2026.06.30 23:00
+CS	0	16:28:56.304	History	GBPUSD,H1: history begins from 2025.01.02 00:00
+CS	0	16:28:56.304	ORB_EA (GBPUSD,M5)	2026.07.01 00:00:00   ORB [GBPUSD / 26021202] Broker day 20260701 equity baseline 993.00
+CS	0	16:28:56.305	ORB_EA (GBPUSD,M5)	2026.07.01 00:00:00   ORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	16:28:56.305	ORB_EA (GBPUSD,M5)	2026.07.01 00:00:00   ORB [GBPUSD / 26021202] News filter disabled by input
+CS	0	16:28:56.456	Ticks	GBPUSD : real ticks begin from 2026.07.01 00:00:00
+CS	0	16:28:56.552	History	GBPUSD,M1: history cache allocated for 573477 bars and contains 552905 bars from 2025.01.02 00:00 to 2026.06.30 23:59
+CS	0	16:28:56.566	History	GBPUSD,M1: 498 bars from 2026.07.01 00:05 to 2026.07.01 08:30 added
+CS	0	16:28:56.566	History	GBPUSD,M1: history begins from 2025.01.02 00:00
+CS	0	16:28:56.568	ORB_EA (GBPUSD,M5)	2026.07.01 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260701 range high=1.32434 low=1.32395 server [2026.07.01 08:00,2026.07.01 08:30)
+CS	0	16:28:56.570	ORB_EA (GBPUSD,M5)	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.570	ORB_EA (GBPUSD,M5)	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:56.570	ORB_EA (GBPUSD,M5)	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:56.570	ORB_EA (GBPUSD,M5)	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] ORB|0|20260701 confirmed close crossing SHORT
+CS	0	16:28:56.570	ORB_EA (GBPUSD,M5)	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] SIZING budget=4.96500000 final_volume=0.08000000 native_SL_loss=4.96000000 entry=1.32372 SL=1.32434 currency=USD
+CS	0	16:28:56.570	Trade	2026.07.01 09:30:00   market sell 0.08 GBPUSD sl: 1.32434 tp: 1.32248 (1.32372 / 1.32380)
+CS	0	16:28:56.570	Trades	2026.07.01 09:30:00   deal #2 sell 0.08 GBPUSD at 1.32372 done (based on order #2)
+CS	0	16:28:56.570	Trade	2026.07.01 09:30:00   deal performed [#2 sell 0.08 GBPUSD at 1.32372]
+CS	0	16:28:56.570	Trade	2026.07.01 09:30:00   order performed sell 0.08 at 1.32372 [#2 sell 0.08 GBPUSD at 1.32372]
+CS	0	16:28:56.570	ORB_EA (GBPUSD,M5)	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260701 SELL entry=1.32372 SL=1.32434 TP=1.32248 lots=0.08000000
+CS	0	16:28:56.570	ORB_EA (GBPUSD,M5)	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] Recovered position 2 original risk=0.00062
+CS	0	16:28:56.570	ORB_EA (GBPUSD,M5)	2026.07.01 09:30:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN SHORT entry=1.32372 fill=1.32372 SL=1.32434 TP=1.32248 lots=0.08000000
+CS	0	16:28:56.572	ORB_EA (GBPUSD,M5)	2026.07.01 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.01 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021202 lots=0.08000000
+CS	0	16:28:56.573	ORB_EA (GBPUSD,M5)	2026.07.01 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.01 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021202 lots=0.08000000
+CS	0	16:28:56.574	ORB_EA (GBPUSD,M5)	2026.07.01 09:45:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.01 09:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021202 lots=0.08000000
+CS	0	16:28:56.575	ORB_EA (GBPUSD,M5)	2026.07.01 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.01 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021202 lots=0.08000000
+CS	0	16:28:56.576	Trade	2026.07.01 09:54:50   stop loss triggered #2 sell 0.08 GBPUSD 1.32372 sl: 1.32434 tp: 1.32248 [#3 buy 0.08 GBPUSD at 1.32434]
+CS	0	16:28:56.576	Trades	2026.07.01 09:54:50   deal #3 buy 0.08 GBPUSD at 1.32435 done (based on order #3)
+CS	0	16:28:56.576	Trade	2026.07.01 09:54:50   deal performed [#3 buy 0.08 GBPUSD at 1.32435]
+CS	0	16:28:56.576	Trade	2026.07.01 09:54:50   order performed buy 0.08 at 1.32435 [#3 buy 0.08 GBPUSD at 1.32434]
+CS	0	16:28:56.576	ORB_EA (GBPUSD,M5)	2026.07.01 09:54:50   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE SHORT entry=1.32372 fill=1.32435 SL=1.32434 TP=1.32248 lots=0.08000000
+CS	0	16:28:56.610	ORB_EA (GBPUSD,M5)	2026.07.02 00:05:01   ORB [GBPUSD / 26021202] Broker day 20260702 equity baseline 987.96
+CS	0	16:28:56.621	ORB_EA (GBPUSD,M5)	2026.07.02 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260702 range high=1.32912 low=1.32876 server [2026.07.02 08:00,2026.07.02 08:30)
+CS	0	16:28:56.623	ORB_EA (GBPUSD,M5)	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.623	ORB_EA (GBPUSD,M5)	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] PASS spread points actual=7.00 max=40.00
+CS	0	16:28:56.623	ORB_EA (GBPUSD,M5)	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:56.623	ORB_EA (GBPUSD,M5)	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] ORB|0|20260702 confirmed close crossing LONG
+CS	0	16:28:56.623	ORB_EA (GBPUSD,M5)	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] SIZING budget=4.93980000 final_volume=0.06000000 native_SL_loss=4.80000000 entry=1.32956 SL=1.32876 currency=USD
+CS	0	16:28:56.623	Trade	2026.07.02 09:05:00   market buy 0.06 GBPUSD sl: 1.32876 tp: 1.33116 (1.32949 / 1.32956)
+CS	0	16:28:56.623	Trades	2026.07.02 09:05:00   deal #4 buy 0.06 GBPUSD at 1.32956 done (based on order #4)
+CS	0	16:28:56.623	Trade	2026.07.02 09:05:00   deal performed [#4 buy 0.06 GBPUSD at 1.32956]
+CS	0	16:28:56.623	Trade	2026.07.02 09:05:00   order performed buy 0.06 at 1.32956 [#4 buy 0.06 GBPUSD at 1.32956]
+CS	0	16:28:56.623	ORB_EA (GBPUSD,M5)	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260702 BUY entry=1.32956 SL=1.32876 TP=1.33116 lots=0.06000000
+CS	0	16:28:56.623	ORB_EA (GBPUSD,M5)	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] Recovered position 4 original risk=0.00080
+CS	0	16:28:56.623	ORB_EA (GBPUSD,M5)	2026.07.02 09:05:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.32956 fill=1.32956 SL=1.32876 TP=1.33116 lots=0.06000000
+CS	0	16:28:56.625	ORB_EA (GBPUSD,M5)	2026.07.02 09:10:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:56.628	ORB_EA (GBPUSD,M5)	2026.07.02 09:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:56.631	ORB_EA (GBPUSD,M5)	2026.07.02 09:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:56.633	ORB_EA (GBPUSD,M5)	2026.07.02 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:56.635	ORB_EA (GBPUSD,M5)	2026.07.02 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:56.637	ORB_EA (GBPUSD,M5)	2026.07.02 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:56.640	ORB_EA (GBPUSD,M5)	2026.07.02 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:56.643	ORB_EA (GBPUSD,M5)	2026.07.02 09:45:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.02 09:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:56.646	Trade	2026.07.02 09:48:49   position modified [#4 buy 0.06 GBPUSD 1.32956 sl: 1.32956 tp: 1.33116]
+CS	0	16:28:56.646	ORB_EA (GBPUSD,M5)	2026.07.02 09:48:49   ORB [GBPUSD / 26021202] SL improved to 1.32956
+CS	0	16:28:56.647	Trade	2026.07.02 09:49:43   take profit triggered #4 buy 0.06 GBPUSD 1.32956 sl: 1.32956 tp: 1.33116 [#5 sell 0.06 GBPUSD at 1.33116]
+CS	0	16:28:56.647	Trades	2026.07.02 09:49:43   deal #5 sell 0.06 GBPUSD at 1.33120 done (based on order #5)
+CS	0	16:28:56.647	Trade	2026.07.02 09:49:43   deal performed [#5 sell 0.06 GBPUSD at 1.33120]
+CS	0	16:28:56.647	Trade	2026.07.02 09:49:43   order performed sell 0.06 at 1.33120 [#5 sell 0.06 GBPUSD at 1.33116]
+CS	0	16:28:56.647	ORB_EA (GBPUSD,M5)	2026.07.02 09:49:43   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.32956 fill=1.33120 SL=1.32876 TP=1.33116 lots=0.06000000
+CS	0	16:28:56.683	ORB_EA (GBPUSD,M5)	2026.07.03 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260703 equity baseline 997.80
+CS	0	16:28:56.692	ORB_EA (GBPUSD,M5)	2026.07.03 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260703 range high=1.33774 low=1.33646 server [2026.07.03 08:00,2026.07.03 08:30)
+CS	0	16:28:56.697	ORB_EA (GBPUSD,M5)	2026.07.03 11:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.697	ORB_EA (GBPUSD,M5)	2026.07.03 11:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=9.00 max=40.00
+CS	0	16:28:56.697	ORB_EA (GBPUSD,M5)	2026.07.03 11:40:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:56.697	ORB_EA (GBPUSD,M5)	2026.07.03 11:50:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.697	ORB_EA (GBPUSD,M5)	2026.07.03 11:50:00   ORB [GBPUSD / 26021202] PASS spread points actual=9.00 max=40.00
+CS	0	16:28:56.697	ORB_EA (GBPUSD,M5)	2026.07.03 11:50:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:56.715	ORB_EA (GBPUSD,M5)	2026.07.06 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260706 equity baseline 997.80
+CS	0	16:28:56.725	ORB_EA (GBPUSD,M5)	2026.07.06 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260706 range high=1.33436 low=1.33375 server [2026.07.06 08:00,2026.07.06 08:30)
+CS	0	16:28:56.726	ORB_EA (GBPUSD,M5)	2026.07.06 09:20:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.726	ORB_EA (GBPUSD,M5)	2026.07.06 09:20:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:56.726	ORB_EA (GBPUSD,M5)	2026.07.06 09:20:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:56.727	ORB_EA (GBPUSD,M5)	2026.07.06 09:55:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.727	ORB_EA (GBPUSD,M5)	2026.07.06 09:55:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:56.727	ORB_EA (GBPUSD,M5)	2026.07.06 09:55:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:56.728	ORB_EA (GBPUSD,M5)	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.728	ORB_EA (GBPUSD,M5)	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:56.728	ORB_EA (GBPUSD,M5)	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:56.728	ORB_EA (GBPUSD,M5)	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] ORB|0|20260706 confirmed close crossing LONG
+CS	0	16:28:56.728	ORB_EA (GBPUSD,M5)	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] SIZING budget=4.98900000 final_volume=0.05000000 native_SL_loss=4.50000000 entry=1.33465 SL=1.33375 currency=USD
+CS	0	16:28:56.728	Trade	2026.07.06 10:50:00   market buy 0.05 GBPUSD sl: 1.33375 tp: 1.33645 (1.33457 / 1.33465)
+CS	0	16:28:56.728	Trades	2026.07.06 10:50:00   deal #6 buy 0.05 GBPUSD at 1.33465 done (based on order #6)
+CS	0	16:28:56.728	Trade	2026.07.06 10:50:00   deal performed [#6 buy 0.05 GBPUSD at 1.33465]
+CS	0	16:28:56.728	Trade	2026.07.06 10:50:00   order performed buy 0.05 at 1.33465 [#6 buy 0.05 GBPUSD at 1.33465]
+CS	0	16:28:56.728	ORB_EA (GBPUSD,M5)	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260706 BUY entry=1.33465 SL=1.33375 TP=1.33645 lots=0.05000000
+CS	0	16:28:56.728	ORB_EA (GBPUSD,M5)	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] Recovered position 6 original risk=0.00090
+CS	0	16:28:56.728	ORB_EA (GBPUSD,M5)	2026.07.06 10:50:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.33465 fill=1.33465 SL=1.33375 TP=1.33645 lots=0.05000000
+CS	0	16:28:56.729	ORB_EA (GBPUSD,M5)	2026.07.06 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.06 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:56.730	ORB_EA (GBPUSD,M5)	2026.07.06 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.06 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:56.731	ORB_EA (GBPUSD,M5)	2026.07.06 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.06 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:56.732	ORB_EA (GBPUSD,M5)	2026.07.06 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.06 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:56.733	Trade	2026.07.06 11:11:44   stop loss triggered #6 buy 0.05 GBPUSD 1.33465 sl: 1.33375 tp: 1.33645 [#7 sell 0.05 GBPUSD at 1.33375]
+CS	0	16:28:56.733	Trades	2026.07.06 11:11:44   deal #7 sell 0.05 GBPUSD at 1.33374 done (based on order #7)
+CS	0	16:28:56.733	Trade	2026.07.06 11:11:44   deal performed [#7 sell 0.05 GBPUSD at 1.33374]
+CS	0	16:28:56.733	Trade	2026.07.06 11:11:44   order performed sell 0.05 at 1.33374 [#7 sell 0.05 GBPUSD at 1.33375]
+CS	0	16:28:56.733	ORB_EA (GBPUSD,M5)	2026.07.06 11:11:44   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.33465 fill=1.33374 SL=1.33375 TP=1.33645 lots=0.05000000
+CS	0	16:28:56.754	ORB_EA (GBPUSD,M5)	2026.07.07 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260707 equity baseline 993.25
+CS	0	16:28:56.764	ORB_EA (GBPUSD,M5)	2026.07.07 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260707 range high=1.33898 low=1.33794 server [2026.07.07 08:00,2026.07.07 08:30)
+CS	0	16:28:56.765	ORB_EA (GBPUSD,M5)	2026.07.07 09:15:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.765	ORB_EA (GBPUSD,M5)	2026.07.07 09:15:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:56.765	ORB_EA (GBPUSD,M5)	2026.07.07 09:15:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:56.766	ORB_EA (GBPUSD,M5)	2026.07.07 10:05:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.766	ORB_EA (GBPUSD,M5)	2026.07.07 10:05:00   ORB [GBPUSD / 26021202] PASS spread points actual=7.00 max=40.00
+CS	0	16:28:56.766	ORB_EA (GBPUSD,M5)	2026.07.07 10:05:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:56.768	ORB_EA (GBPUSD,M5)	2026.07.07 11:00:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.768	ORB_EA (GBPUSD,M5)	2026.07.07 11:00:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:56.768	ORB_EA (GBPUSD,M5)	2026.07.07 11:00:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:56.769	ORB_EA (GBPUSD,M5)	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.769	ORB_EA (GBPUSD,M5)	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:56.769	ORB_EA (GBPUSD,M5)	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:56.769	ORB_EA (GBPUSD,M5)	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] ORB|0|20260707 confirmed close crossing LONG
+CS	0	16:28:56.769	ORB_EA (GBPUSD,M5)	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] SIZING budget=4.96625000 final_volume=0.03000000 native_SL_loss=4.38000000 entry=1.33940 SL=1.33794 currency=USD
+CS	0	16:28:56.769	Trade	2026.07.07 11:50:01   market buy 0.03 GBPUSD sl: 1.33794 tp: 1.34232 (1.33932 / 1.33940)
+CS	0	16:28:56.769	Trades	2026.07.07 11:50:01   deal #8 buy 0.03 GBPUSD at 1.33940 done (based on order #8)
+CS	0	16:28:56.769	Trade	2026.07.07 11:50:01   deal performed [#8 buy 0.03 GBPUSD at 1.33940]
+CS	0	16:28:56.769	Trade	2026.07.07 11:50:01   order performed buy 0.03 at 1.33940 [#8 buy 0.03 GBPUSD at 1.33940]
+CS	0	16:28:56.769	ORB_EA (GBPUSD,M5)	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] Accepted ORB|0|20260707 BUY entry=1.33940 SL=1.33794 TP=1.34232 lots=0.03000000
+CS	0	16:28:56.769	ORB_EA (GBPUSD,M5)	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] Recovered position 8 original risk=0.00146
+CS	0	16:28:56.769	ORB_EA (GBPUSD,M5)	2026.07.07 11:50:01   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.33940 fill=1.33940 SL=1.33794 TP=1.34232 lots=0.03000000
+CS	0	16:28:56.770	ORB_EA (GBPUSD,M5)	2026.07.07 11:55:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 11:55:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.772	ORB_EA (GBPUSD,M5)	2026.07.07 12:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.773	ORB_EA (GBPUSD,M5)	2026.07.07 12:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.774	ORB_EA (GBPUSD,M5)	2026.07.07 12:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.775	ORB_EA (GBPUSD,M5)	2026.07.07 12:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.776	ORB_EA (GBPUSD,M5)	2026.07.07 12:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.777	ORB_EA (GBPUSD,M5)	2026.07.07 12:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.778	ORB_EA (GBPUSD,M5)	2026.07.07 12:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.779	ORB_EA (GBPUSD,M5)	2026.07.07 12:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.780	ORB_EA (GBPUSD,M5)	2026.07.07 12:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.780	ORB_EA (GBPUSD,M5)	2026.07.07 12:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.781	ORB_EA (GBPUSD,M5)	2026.07.07 12:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.782	ORB_EA (GBPUSD,M5)	2026.07.07 12:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.783	ORB_EA (GBPUSD,M5)	2026.07.07 13:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.07 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.783	Trade	2026.07.07 13:00:05   stop loss triggered #8 buy 0.03 GBPUSD 1.33940 sl: 1.33794 tp: 1.34232 [#9 sell 0.03 GBPUSD at 1.33794]
+CS	0	16:28:56.783	Trades	2026.07.07 13:00:05   deal #9 sell 0.03 GBPUSD at 1.33794 done (based on order #9)
+CS	0	16:28:56.783	Trade	2026.07.07 13:00:05   deal performed [#9 sell 0.03 GBPUSD at 1.33794]
+CS	0	16:28:56.783	Trade	2026.07.07 13:00:05   order performed sell 0.03 at 1.33794 [#9 sell 0.03 GBPUSD at 1.33794]
+CS	0	16:28:56.783	ORB_EA (GBPUSD,M5)	2026.07.07 13:00:05   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.33940 fill=1.33794 SL=1.33794 TP=1.34232 lots=0.03000000
+CS	0	16:28:56.812	ORB_EA (GBPUSD,M5)	2026.07.08 00:05:20   ORB [GBPUSD / 26021202] Broker day 20260708 equity baseline 988.87
+CS	0	16:28:56.823	ORB_EA (GBPUSD,M5)	2026.07.08 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260708 range high=1.33587 low=1.33518 server [2026.07.08 08:00,2026.07.08 08:30)
+CS	0	16:28:56.825	ORB_EA (GBPUSD,M5)	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.825	ORB_EA (GBPUSD,M5)	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:56.825	ORB_EA (GBPUSD,M5)	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:56.825	ORB_EA (GBPUSD,M5)	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] ORB|0|20260708 confirmed close crossing LONG
+CS	0	16:28:56.825	ORB_EA (GBPUSD,M5)	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] SIZING budget=4.94435000 final_volume=0.03000000 native_SL_loss=3.81000000 entry=1.33645 SL=1.33518 currency=USD
+CS	0	16:28:56.825	Trade	2026.07.08 09:20:00   market buy 0.03 GBPUSD sl: 1.33518 tp: 1.33899 (1.33637 / 1.33645)
+CS	0	16:28:56.825	Trades	2026.07.08 09:20:00   deal #10 buy 0.03 GBPUSD at 1.33645 done (based on order #10)
+CS	0	16:28:56.825	Trade	2026.07.08 09:20:00   deal performed [#10 buy 0.03 GBPUSD at 1.33645]
+CS	0	16:28:56.825	Trade	2026.07.08 09:20:00   order performed buy 0.03 at 1.33645 [#10 buy 0.03 GBPUSD at 1.33645]
+CS	0	16:28:56.825	ORB_EA (GBPUSD,M5)	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260708 BUY entry=1.33645 SL=1.33518 TP=1.33899 lots=0.03000000
+CS	0	16:28:56.825	ORB_EA (GBPUSD,M5)	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] Recovered position 10 original risk=0.00127
+CS	0	16:28:56.825	ORB_EA (GBPUSD,M5)	2026.07.08 09:20:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.33645 fill=1.33645 SL=1.33518 TP=1.33899 lots=0.03000000
+CS	0	16:28:56.827	ORB_EA (GBPUSD,M5)	2026.07.08 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.829	ORB_EA (GBPUSD,M5)	2026.07.08 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.831	ORB_EA (GBPUSD,M5)	2026.07.08 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.833	ORB_EA (GBPUSD,M5)	2026.07.08 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.835	ORB_EA (GBPUSD,M5)	2026.07.08 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.838	ORB_EA (GBPUSD,M5)	2026.07.08 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.839	ORB_EA (GBPUSD,M5)	2026.07.08 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.840	ORB_EA (GBPUSD,M5)	2026.07.08 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.842	ORB_EA (GBPUSD,M5)	2026.07.08 10:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.844	ORB_EA (GBPUSD,M5)	2026.07.08 10:10:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.846	ORB_EA (GBPUSD,M5)	2026.07.08 10:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.847	ORB_EA (GBPUSD,M5)	2026.07.08 10:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.849	ORB_EA (GBPUSD,M5)	2026.07.08 10:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.851	ORB_EA (GBPUSD,M5)	2026.07.08 10:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.854	ORB_EA (GBPUSD,M5)	2026.07.08 10:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.855	ORB_EA (GBPUSD,M5)	2026.07.08 10:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.856	ORB_EA (GBPUSD,M5)	2026.07.08 10:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.858	ORB_EA (GBPUSD,M5)	2026.07.08 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.859	ORB_EA (GBPUSD,M5)	2026.07.08 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.860	ORB_EA (GBPUSD,M5)	2026.07.08 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.862	ORB_EA (GBPUSD,M5)	2026.07.08 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.863	ORB_EA (GBPUSD,M5)	2026.07.08 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.865	ORB_EA (GBPUSD,M5)	2026.07.08 11:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.08 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.867	Trade	2026.07.08 11:17:10   stop loss triggered #10 buy 0.03 GBPUSD 1.33645 sl: 1.33518 tp: 1.33899 [#11 sell 0.03 GBPUSD at 1.33518]
+CS	0	16:28:56.867	Trades	2026.07.08 11:17:10   deal #11 sell 0.03 GBPUSD at 1.33518 done (based on order #11)
+CS	0	16:28:56.867	Trade	2026.07.08 11:17:10   deal performed [#11 sell 0.03 GBPUSD at 1.33518]
+CS	0	16:28:56.867	Trade	2026.07.08 11:17:10   order performed sell 0.03 at 1.33518 [#11 sell 0.03 GBPUSD at 1.33518]
+CS	0	16:28:56.867	ORB_EA (GBPUSD,M5)	2026.07.08 11:17:10   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.33645 fill=1.33518 SL=1.33518 TP=1.33899 lots=0.03000000
+CS	0	16:28:56.912	ORB_EA (GBPUSD,M5)	2026.07.09 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260709 equity baseline 985.06
+CS	0	16:28:56.924	ORB_EA (GBPUSD,M5)	2026.07.09 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260709 range high=1.34083 low=1.33993 server [2026.07.09 08:00,2026.07.09 08:30)
+CS	0	16:28:56.927	ORB_EA (GBPUSD,M5)	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:56.927	ORB_EA (GBPUSD,M5)	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:56.927	ORB_EA (GBPUSD,M5)	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:56.927	ORB_EA (GBPUSD,M5)	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] ORB|0|20260709 confirmed close crossing LONG
+CS	0	16:28:56.927	ORB_EA (GBPUSD,M5)	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] SIZING budget=4.92530000 final_volume=0.03000000 native_SL_loss=3.99000000 entry=1.34126 SL=1.33993 currency=USD
+CS	0	16:28:56.927	Trade	2026.07.09 09:20:00   market buy 0.03 GBPUSD sl: 1.33993 tp: 1.34392 (1.34118 / 1.34126)
+CS	0	16:28:56.927	Trades	2026.07.09 09:20:00   deal #12 buy 0.03 GBPUSD at 1.34126 done (based on order #12)
+CS	0	16:28:56.927	Trade	2026.07.09 09:20:00   deal performed [#12 buy 0.03 GBPUSD at 1.34126]
+CS	0	16:28:56.927	Trade	2026.07.09 09:20:00   order performed buy 0.03 at 1.34126 [#12 buy 0.03 GBPUSD at 1.34126]
+CS	0	16:28:56.927	ORB_EA (GBPUSD,M5)	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260709 BUY entry=1.34126 SL=1.33993 TP=1.34392 lots=0.03000000
+CS	0	16:28:56.927	ORB_EA (GBPUSD,M5)	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] Recovered position 12 original risk=0.00133
+CS	0	16:28:56.927	ORB_EA (GBPUSD,M5)	2026.07.09 09:20:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34126 fill=1.34126 SL=1.33993 TP=1.34392 lots=0.03000000
+CS	0	16:28:56.929	Trade	2026.07.09 09:23:42   position modified [#12 buy 0.03 GBPUSD 1.34126 sl: 1.34126 tp: 1.34392]
+CS	0	16:28:56.929	ORB_EA (GBPUSD,M5)	2026.07.09 09:23:42   ORB [GBPUSD / 26021202] SL improved to 1.34126
+CS	0	16:28:56.931	ORB_EA (GBPUSD,M5)	2026.07.09 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.935	ORB_EA (GBPUSD,M5)	2026.07.09 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.939	ORB_EA (GBPUSD,M5)	2026.07.09 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.942	ORB_EA (GBPUSD,M5)	2026.07.09 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.944	ORB_EA (GBPUSD,M5)	2026.07.09 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.946	ORB_EA (GBPUSD,M5)	2026.07.09 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.947	ORB_EA (GBPUSD,M5)	2026.07.09 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.949	ORB_EA (GBPUSD,M5)	2026.07.09 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.952	ORB_EA (GBPUSD,M5)	2026.07.09 10:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.954	ORB_EA (GBPUSD,M5)	2026.07.09 10:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.956	ORB_EA (GBPUSD,M5)	2026.07.09 10:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.958	ORB_EA (GBPUSD,M5)	2026.07.09 10:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.959	ORB_EA (GBPUSD,M5)	2026.07.09 10:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.961	ORB_EA (GBPUSD,M5)	2026.07.09 10:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.962	ORB_EA (GBPUSD,M5)	2026.07.09 10:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.963	ORB_EA (GBPUSD,M5)	2026.07.09 10:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.965	ORB_EA (GBPUSD,M5)	2026.07.09 10:45:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.966	ORB_EA (GBPUSD,M5)	2026.07.09 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.968	ORB_EA (GBPUSD,M5)	2026.07.09 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.09 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021202 lots=0.03000000
+CS	0	16:28:56.968	Trade	2026.07.09 10:57:11   stop loss triggered #12 buy 0.03 GBPUSD 1.34126 sl: 1.34126 tp: 1.34392 [#13 sell 0.03 GBPUSD at 1.34126]
+CS	0	16:28:56.968	Trades	2026.07.09 10:57:11   deal #13 sell 0.03 GBPUSD at 1.34126 done (based on order #13)
+CS	0	16:28:56.968	Trade	2026.07.09 10:57:11   deal performed [#13 sell 0.03 GBPUSD at 1.34126]
+CS	0	16:28:56.968	Trade	2026.07.09 10:57:11   order performed sell 0.03 at 1.34126 [#13 sell 0.03 GBPUSD at 1.34126]
+CS	0	16:28:56.968	ORB_EA (GBPUSD,M5)	2026.07.09 10:57:11   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34126 fill=1.34126 SL=1.33993 TP=1.34392 lots=0.03000000
+CS	0	16:28:56.997	ORB_EA (GBPUSD,M5)	2026.07.10 00:16:32   ORB [GBPUSD / 26021202] Broker day 20260710 equity baseline 985.06
+CS	0	16:28:57.014	ORB_EA (GBPUSD,M5)	2026.07.10 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260710 range high=1.34335 low=1.34264 server [2026.07.10 08:00,2026.07.10 08:30)
+CS	0	16:28:57.014	ORB_EA (GBPUSD,M5)	2026.07.10 08:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.014	ORB_EA (GBPUSD,M5)	2026.07.10 08:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:57.014	ORB_EA (GBPUSD,M5)	2026.07.10 08:40:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:57.015	ORB_EA (GBPUSD,M5)	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.015	ORB_EA (GBPUSD,M5)	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:57.015	ORB_EA (GBPUSD,M5)	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:57.015	ORB_EA (GBPUSD,M5)	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] ORB|0|20260710 confirmed close crossing LONG
+CS	0	16:28:57.015	ORB_EA (GBPUSD,M5)	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] SIZING budget=4.92530000 final_volume=0.05000000 native_SL_loss=4.85000000 entry=1.34361 SL=1.34264 currency=USD
+CS	0	16:28:57.015	Trade	2026.07.10 09:20:00   market buy 0.05 GBPUSD sl: 1.34264 tp: 1.34555 (1.34353 / 1.34361)
+CS	0	16:28:57.015	Trades	2026.07.10 09:20:00   deal #14 buy 0.05 GBPUSD at 1.34361 done (based on order #14)
+CS	0	16:28:57.015	Trade	2026.07.10 09:20:00   deal performed [#14 buy 0.05 GBPUSD at 1.34361]
+CS	0	16:28:57.015	Trade	2026.07.10 09:20:00   order performed buy 0.05 at 1.34361 [#14 buy 0.05 GBPUSD at 1.34361]
+CS	0	16:28:57.015	ORB_EA (GBPUSD,M5)	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260710 BUY entry=1.34361 SL=1.34264 TP=1.34555 lots=0.05000000
+CS	0	16:28:57.015	ORB_EA (GBPUSD,M5)	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] Recovered position 14 original risk=0.00097
+CS	0	16:28:57.015	ORB_EA (GBPUSD,M5)	2026.07.10 09:20:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34361 fill=1.34361 SL=1.34264 TP=1.34555 lots=0.05000000
+CS	0	16:28:57.019	ORB_EA (GBPUSD,M5)	2026.07.10 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.023	ORB_EA (GBPUSD,M5)	2026.07.10 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.026	ORB_EA (GBPUSD,M5)	2026.07.10 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.030	ORB_EA (GBPUSD,M5)	2026.07.10 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.033	ORB_EA (GBPUSD,M5)	2026.07.10 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.10 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.034	Trade	2026.07.10 09:45:32   stop loss triggered #14 buy 0.05 GBPUSD 1.34361 sl: 1.34264 tp: 1.34555 [#15 sell 0.05 GBPUSD at 1.34264]
+CS	0	16:28:57.034	Trades	2026.07.10 09:45:32   deal #15 sell 0.05 GBPUSD at 1.34260 done (based on order #15)
+CS	0	16:28:57.034	Trade	2026.07.10 09:45:32   deal performed [#15 sell 0.05 GBPUSD at 1.34260]
+CS	0	16:28:57.034	Trade	2026.07.10 09:45:32   order performed sell 0.05 at 1.34260 [#15 sell 0.05 GBPUSD at 1.34264]
+CS	0	16:28:57.034	ORB_EA (GBPUSD,M5)	2026.07.10 09:45:32   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34361 fill=1.34260 SL=1.34264 TP=1.34555 lots=0.05000000
+CS	0	16:28:57.102	ORB_EA (GBPUSD,M5)	2026.07.13 00:05:02   ORB [GBPUSD / 26021202] Broker day 20260713 equity baseline 980.01
+CS	0	16:28:57.120	ORB_EA (GBPUSD,M5)	2026.07.13 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260713 range high=1.33884 low=1.33795 server [2026.07.13 08:00,2026.07.13 08:30)
+CS	0	16:28:57.124	ORB_EA (GBPUSD,M5)	2026.07.13 09:55:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.124	ORB_EA (GBPUSD,M5)	2026.07.13 09:55:00   ORB [GBPUSD / 26021202] PASS spread points actual=7.00 max=40.00
+CS	0	16:28:57.124	ORB_EA (GBPUSD,M5)	2026.07.13 09:55:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:57.126	ORB_EA (GBPUSD,M5)	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.126	ORB_EA (GBPUSD,M5)	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:57.126	ORB_EA (GBPUSD,M5)	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:57.126	ORB_EA (GBPUSD,M5)	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] ORB|0|20260713 confirmed close crossing LONG
+CS	0	16:28:57.126	ORB_EA (GBPUSD,M5)	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] SIZING budget=4.90005000 final_volume=0.04000000 native_SL_loss=4.80000000 entry=1.33915 SL=1.33795 currency=USD
+CS	0	16:28:57.126	Trade	2026.07.13 10:40:00   market buy 0.04 GBPUSD sl: 1.33795 tp: 1.34155 (1.33907 / 1.33915)
+CS	0	16:28:57.126	Trades	2026.07.13 10:40:00   deal #16 buy 0.04 GBPUSD at 1.33915 done (based on order #16)
+CS	0	16:28:57.126	Trade	2026.07.13 10:40:00   deal performed [#16 buy 0.04 GBPUSD at 1.33915]
+CS	0	16:28:57.126	Trade	2026.07.13 10:40:00   order performed buy 0.04 at 1.33915 [#16 buy 0.04 GBPUSD at 1.33915]
+CS	0	16:28:57.126	ORB_EA (GBPUSD,M5)	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260713 BUY entry=1.33915 SL=1.33795 TP=1.34155 lots=0.04000000
+CS	0	16:28:57.126	ORB_EA (GBPUSD,M5)	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] Recovered position 16 original risk=0.00120
+CS	0	16:28:57.126	ORB_EA (GBPUSD,M5)	2026.07.13 10:40:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.33915 fill=1.33915 SL=1.33795 TP=1.34155 lots=0.04000000
+CS	0	16:28:57.129	ORB_EA (GBPUSD,M5)	2026.07.13 10:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.132	ORB_EA (GBPUSD,M5)	2026.07.13 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.136	ORB_EA (GBPUSD,M5)	2026.07.13 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.139	ORB_EA (GBPUSD,M5)	2026.07.13 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.142	ORB_EA (GBPUSD,M5)	2026.07.13 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.146	ORB_EA (GBPUSD,M5)	2026.07.13 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.147	Trade	2026.07.13 11:11:02   position modified [#16 buy 0.04 GBPUSD 1.33915 sl: 1.33915 tp: 1.34155]
+CS	0	16:28:57.147	ORB_EA (GBPUSD,M5)	2026.07.13 11:11:02   ORB [GBPUSD / 26021202] SL improved to 1.33915
+CS	0	16:28:57.151	ORB_EA (GBPUSD,M5)	2026.07.13 11:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.156	ORB_EA (GBPUSD,M5)	2026.07.13 11:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.159	ORB_EA (GBPUSD,M5)	2026.07.13 11:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.162	ORB_EA (GBPUSD,M5)	2026.07.13 11:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.165	ORB_EA (GBPUSD,M5)	2026.07.13 11:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.167	ORB_EA (GBPUSD,M5)	2026.07.13 11:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.168	ORB_EA (GBPUSD,M5)	2026.07.13 11:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.170	ORB_EA (GBPUSD,M5)	2026.07.13 11:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.172	ORB_EA (GBPUSD,M5)	2026.07.13 11:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.174	ORB_EA (GBPUSD,M5)	2026.07.13 12:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.13 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.175	Trade	2026.07.13 12:00:41   stop loss triggered #16 buy 0.04 GBPUSD 1.33915 sl: 1.33915 tp: 1.34155 [#17 sell 0.04 GBPUSD at 1.33915]
+CS	0	16:28:57.175	Trades	2026.07.13 12:00:41   deal #17 sell 0.04 GBPUSD at 1.33915 done (based on order #17)
+CS	0	16:28:57.175	Trade	2026.07.13 12:00:41   deal performed [#17 sell 0.04 GBPUSD at 1.33915]
+CS	0	16:28:57.175	Trade	2026.07.13 12:00:41   order performed sell 0.04 at 1.33915 [#17 sell 0.04 GBPUSD at 1.33915]
+CS	0	16:28:57.175	ORB_EA (GBPUSD,M5)	2026.07.13 12:00:41   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.33915 fill=1.33915 SL=1.33795 TP=1.34155 lots=0.04000000
+CS	0	16:28:57.208	ORB_EA (GBPUSD,M5)	2026.07.14 00:05:01   ORB [GBPUSD / 26021202] Broker day 20260714 equity baseline 980.01
+CS	0	16:28:57.224	ORB_EA (GBPUSD,M5)	2026.07.14 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260714 range high=1.33666 low=1.33588 server [2026.07.14 08:00,2026.07.14 08:30)
+CS	0	16:28:57.226	ORB_EA (GBPUSD,M5)	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.226	ORB_EA (GBPUSD,M5)	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] PASS spread points actual=8.00 max=40.00
+CS	0	16:28:57.226	ORB_EA (GBPUSD,M5)	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:57.226	ORB_EA (GBPUSD,M5)	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] ORB|0|20260714 confirmed close crossing SHORT
+CS	0	16:28:57.226	ORB_EA (GBPUSD,M5)	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] SIZING budget=4.90005000 final_volume=0.04000000 native_SL_loss=3.96000000 entry=1.33567 SL=1.33666 currency=USD
+CS	0	16:28:57.226	Trade	2026.07.14 09:25:00   market sell 0.04 GBPUSD sl: 1.33666 tp: 1.33369 (1.33567 / 1.33575)
+CS	0	16:28:57.226	Trades	2026.07.14 09:25:00   deal #18 sell 0.04 GBPUSD at 1.33567 done (based on order #18)
+CS	0	16:28:57.226	Trade	2026.07.14 09:25:00   deal performed [#18 sell 0.04 GBPUSD at 1.33567]
+CS	0	16:28:57.226	Trade	2026.07.14 09:25:00   order performed sell 0.04 at 1.33567 [#18 sell 0.04 GBPUSD at 1.33567]
+CS	0	16:28:57.226	ORB_EA (GBPUSD,M5)	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260714 SELL entry=1.33567 SL=1.33666 TP=1.33369 lots=0.04000000
+CS	0	16:28:57.226	ORB_EA (GBPUSD,M5)	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] Recovered position 18 original risk=0.00099
+CS	0	16:28:57.226	ORB_EA (GBPUSD,M5)	2026.07.14 09:25:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN SHORT entry=1.33567 fill=1.33567 SL=1.33666 TP=1.33369 lots=0.04000000
+CS	0	16:28:57.229	ORB_EA (GBPUSD,M5)	2026.07.14 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.232	ORB_EA (GBPUSD,M5)	2026.07.14 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.235	ORB_EA (GBPUSD,M5)	2026.07.14 09:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.237	ORB_EA (GBPUSD,M5)	2026.07.14 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.239	ORB_EA (GBPUSD,M5)	2026.07.14 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.241	ORB_EA (GBPUSD,M5)	2026.07.14 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.243	ORB_EA (GBPUSD,M5)	2026.07.14 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.247	ORB_EA (GBPUSD,M5)	2026.07.14 10:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.249	ORB_EA (GBPUSD,M5)	2026.07.14 10:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.251	ORB_EA (GBPUSD,M5)	2026.07.14 10:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.253	ORB_EA (GBPUSD,M5)	2026.07.14 10:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.255	ORB_EA (GBPUSD,M5)	2026.07.14 10:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.258	ORB_EA (GBPUSD,M5)	2026.07.14 10:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.261	ORB_EA (GBPUSD,M5)	2026.07.14 10:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.263	ORB_EA (GBPUSD,M5)	2026.07.14 10:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.265	ORB_EA (GBPUSD,M5)	2026.07.14 10:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.268	ORB_EA (GBPUSD,M5)	2026.07.14 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.270	ORB_EA (GBPUSD,M5)	2026.07.14 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.273	ORB_EA (GBPUSD,M5)	2026.07.14 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.276	ORB_EA (GBPUSD,M5)	2026.07.14 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.278	ORB_EA (GBPUSD,M5)	2026.07.14 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.280	ORB_EA (GBPUSD,M5)	2026.07.14 11:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.282	ORB_EA (GBPUSD,M5)	2026.07.14 11:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.284	ORB_EA (GBPUSD,M5)	2026.07.14 11:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.287	ORB_EA (GBPUSD,M5)	2026.07.14 11:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.14 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021202 lots=0.04000000
+CS	0	16:28:57.288	Trade	2026.07.14 11:33:32   stop loss triggered #18 sell 0.04 GBPUSD 1.33567 sl: 1.33666 tp: 1.33369 [#19 buy 0.04 GBPUSD at 1.33666]
+CS	0	16:28:57.288	Trades	2026.07.14 11:33:32   deal #19 buy 0.04 GBPUSD at 1.33666 done (based on order #19)
+CS	0	16:28:57.288	Trade	2026.07.14 11:33:32   deal performed [#19 buy 0.04 GBPUSD at 1.33666]
+CS	0	16:28:57.288	Trade	2026.07.14 11:33:32   order performed buy 0.04 at 1.33666 [#19 buy 0.04 GBPUSD at 1.33666]
+CS	0	16:28:57.288	ORB_EA (GBPUSD,M5)	2026.07.14 11:33:32   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE SHORT entry=1.33567 fill=1.33666 SL=1.33666 TP=1.33369 lots=0.04000000
+CS	0	16:28:57.313	ORB_EA (GBPUSD,M5)	2026.07.15 00:00:00   ORB [GBPUSD / 26021202] Broker day 20260715 equity baseline 976.05
+CS	0	16:28:57.321	ORB_EA (GBPUSD,M5)	2026.07.15 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260715 range high=1.34056 low=1.34004 server [2026.07.15 08:00,2026.07.15 08:30)
+CS	0	16:28:57.321	ORB_EA (GBPUSD,M5)	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.321	ORB_EA (GBPUSD,M5)	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=11.00 max=40.00
+CS	0	16:28:57.321	ORB_EA (GBPUSD,M5)	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:57.321	ORB_EA (GBPUSD,M5)	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] ORB|0|20260715 confirmed close crossing LONG
+CS	0	16:28:57.321	ORB_EA (GBPUSD,M5)	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] SIZING budget=4.88025000 final_volume=0.05000000 native_SL_loss=4.55000000 entry=1.34095 SL=1.34004 currency=USD
+CS	0	16:28:57.321	Trade	2026.07.15 08:40:00   market buy 0.05 GBPUSD sl: 1.34004 tp: 1.34277 (1.34084 / 1.34095)
+CS	0	16:28:57.321	Trades	2026.07.15 08:40:00   deal #20 buy 0.05 GBPUSD at 1.34095 done (based on order #20)
+CS	0	16:28:57.321	Trade	2026.07.15 08:40:00   deal performed [#20 buy 0.05 GBPUSD at 1.34095]
+CS	0	16:28:57.321	Trade	2026.07.15 08:40:00   order performed buy 0.05 at 1.34095 [#20 buy 0.05 GBPUSD at 1.34095]
+CS	0	16:28:57.321	ORB_EA (GBPUSD,M5)	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260715 BUY entry=1.34095 SL=1.34004 TP=1.34277 lots=0.05000000
+CS	0	16:28:57.321	ORB_EA (GBPUSD,M5)	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] Recovered position 20 original risk=0.00091
+CS	0	16:28:57.321	ORB_EA (GBPUSD,M5)	2026.07.15 08:40:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34095 fill=1.34095 SL=1.34004 TP=1.34277 lots=0.05000000
+CS	0	16:28:57.322	ORB_EA (GBPUSD,M5)	2026.07.15 08:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.322	ORB_EA (GBPUSD,M5)	2026.07.15 08:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.323	ORB_EA (GBPUSD,M5)	2026.07.15 08:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.323	ORB_EA (GBPUSD,M5)	2026.07.15 09:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.324	ORB_EA (GBPUSD,M5)	2026.07.15 09:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.325	ORB_EA (GBPUSD,M5)	2026.07.15 09:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.326	ORB_EA (GBPUSD,M5)	2026.07.15 09:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.327	Trade	2026.07.15 09:19:06   position modified [#20 buy 0.05 GBPUSD 1.34095 sl: 1.34095 tp: 1.34277]
+CS	0	16:28:57.327	ORB_EA (GBPUSD,M5)	2026.07.15 09:19:06   ORB [GBPUSD / 26021202] SL improved to 1.34095
+CS	0	16:28:57.327	ORB_EA (GBPUSD,M5)	2026.07.15 09:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.329	ORB_EA (GBPUSD,M5)	2026.07.15 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.330	ORB_EA (GBPUSD,M5)	2026.07.15 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.331	ORB_EA (GBPUSD,M5)	2026.07.15 09:35:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:35:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.332	ORB_EA (GBPUSD,M5)	2026.07.15 09:40:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.333	ORB_EA (GBPUSD,M5)	2026.07.15 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.334	ORB_EA (GBPUSD,M5)	2026.07.15 09:50:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.336	ORB_EA (GBPUSD,M5)	2026.07.15 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.337	ORB_EA (GBPUSD,M5)	2026.07.15 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.15 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021202 lots=0.05000000
+CS	0	16:28:57.338	Trade	2026.07.15 10:01:50   stop loss triggered #20 buy 0.05 GBPUSD 1.34095 sl: 1.34095 tp: 1.34277 [#21 sell 0.05 GBPUSD at 1.34095]
+CS	0	16:28:57.338	Trades	2026.07.15 10:01:50   deal #21 sell 0.05 GBPUSD at 1.34093 done (based on order #21)
+CS	0	16:28:57.338	Trade	2026.07.15 10:01:50   deal performed [#21 sell 0.05 GBPUSD at 1.34093]
+CS	0	16:28:57.338	Trade	2026.07.15 10:01:50   order performed sell 0.05 at 1.34093 [#21 sell 0.05 GBPUSD at 1.34095]
+CS	0	16:28:57.338	ORB_EA (GBPUSD,M5)	2026.07.15 10:01:50   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34095 fill=1.34093 SL=1.34004 TP=1.34277 lots=0.05000000
+CS	0	16:28:57.364	ORB_EA (GBPUSD,M5)	2026.07.16 00:00:04   ORB [GBPUSD / 26021202] Broker day 20260716 equity baseline 975.95
+CS	0	16:28:57.373	ORB_EA (GBPUSD,M5)	2026.07.16 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260716 range high=1.35393 low=1.35338 server [2026.07.16 08:00,2026.07.16 08:30)
+CS	0	16:28:57.373	ORB_EA (GBPUSD,M5)	2026.07.16 09:00:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.373	ORB_EA (GBPUSD,M5)	2026.07.16 09:00:00   ORB [GBPUSD / 26021202] PASS spread points actual=15.00 max=40.00
+CS	0	16:28:57.373	ORB_EA (GBPUSD,M5)	2026.07.16 09:00:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:57.377	ORB_EA (GBPUSD,M5)	2026.07.16 11:05:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.377	ORB_EA (GBPUSD,M5)	2026.07.16 11:05:00   ORB [GBPUSD / 26021202] PASS spread points actual=9.00 max=40.00
+CS	0	16:28:57.377	ORB_EA (GBPUSD,M5)	2026.07.16 11:05:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:57.400	ORB_EA (GBPUSD,M5)	2026.07.17 00:00:00   ORB [GBPUSD / 26021202] Broker day 20260717 equity baseline 975.95
+CS	0	16:28:57.408	ORB_EA (GBPUSD,M5)	2026.07.17 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260717 range high=1.34616 low=1.34585 server [2026.07.17 08:00,2026.07.17 08:30)
+CS	0	16:28:57.408	ORB_EA (GBPUSD,M5)	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.408	ORB_EA (GBPUSD,M5)	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] PASS spread points actual=12.00 max=40.00
+CS	0	16:28:57.408	ORB_EA (GBPUSD,M5)	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:57.408	ORB_EA (GBPUSD,M5)	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] ORB|0|20260717 confirmed close crossing LONG
+CS	0	16:28:57.408	ORB_EA (GBPUSD,M5)	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] SIZING budget=4.87975000 final_volume=0.06000000 native_SL_loss=4.62000000 entry=1.34662 SL=1.34585 currency=USD
+CS	0	16:28:57.408	Trade	2026.07.17 08:40:00   market buy 0.06 GBPUSD sl: 1.34585 tp: 1.34816 (1.34650 / 1.34662)
+CS	0	16:28:57.408	Trades	2026.07.17 08:40:00   deal #22 buy 0.06 GBPUSD at 1.34662 done (based on order #22)
+CS	0	16:28:57.408	Trade	2026.07.17 08:40:00   deal performed [#22 buy 0.06 GBPUSD at 1.34662]
+CS	0	16:28:57.408	Trade	2026.07.17 08:40:00   order performed buy 0.06 at 1.34662 [#22 buy 0.06 GBPUSD at 1.34662]
+CS	0	16:28:57.408	ORB_EA (GBPUSD,M5)	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260717 BUY entry=1.34662 SL=1.34585 TP=1.34816 lots=0.06000000
+CS	0	16:28:57.408	ORB_EA (GBPUSD,M5)	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] Recovered position 22 original risk=0.00077
+CS	0	16:28:57.408	ORB_EA (GBPUSD,M5)	2026.07.17 08:40:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34662 fill=1.34662 SL=1.34585 TP=1.34816 lots=0.06000000
+CS	0	16:28:57.409	ORB_EA (GBPUSD,M5)	2026.07.17 08:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.410	ORB_EA (GBPUSD,M5)	2026.07.17 08:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.411	ORB_EA (GBPUSD,M5)	2026.07.17 08:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.411	ORB_EA (GBPUSD,M5)	2026.07.17 09:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.412	ORB_EA (GBPUSD,M5)	2026.07.17 09:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.413	ORB_EA (GBPUSD,M5)	2026.07.17 09:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.414	ORB_EA (GBPUSD,M5)	2026.07.17 09:15:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:15:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.416	ORB_EA (GBPUSD,M5)	2026.07.17 09:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.418	Trade	2026.07.17 09:23:18   position modified [#22 buy 0.06 GBPUSD 1.34662 sl: 1.34662 tp: 1.34816]
+CS	0	16:28:57.418	ORB_EA (GBPUSD,M5)	2026.07.17 09:23:18   ORB [GBPUSD / 26021202] SL improved to 1.34662
+CS	0	16:28:57.418	ORB_EA (GBPUSD,M5)	2026.07.17 09:25:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.420	ORB_EA (GBPUSD,M5)	2026.07.17 09:30:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.421	ORB_EA (GBPUSD,M5)	2026.07.17 09:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.422	ORB_EA (GBPUSD,M5)	2026.07.17 09:40:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.425	ORB_EA (GBPUSD,M5)	2026.07.17 09:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.428	ORB_EA (GBPUSD,M5)	2026.07.17 09:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.431	ORB_EA (GBPUSD,M5)	2026.07.17 09:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.432	ORB_EA (GBPUSD,M5)	2026.07.17 10:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.434	ORB_EA (GBPUSD,M5)	2026.07.17 10:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.436	ORB_EA (GBPUSD,M5)	2026.07.17 10:10:01   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 10:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.439	ORB_EA (GBPUSD,M5)	2026.07.17 10:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.17 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.440	Trade	2026.07.17 10:19:27   stop loss triggered #22 buy 0.06 GBPUSD 1.34662 sl: 1.34662 tp: 1.34816 [#23 sell 0.06 GBPUSD at 1.34662]
+CS	0	16:28:57.440	Trades	2026.07.17 10:19:27   deal #23 sell 0.06 GBPUSD at 1.34662 done (based on order #23)
+CS	0	16:28:57.440	Trade	2026.07.17 10:19:27   deal performed [#23 sell 0.06 GBPUSD at 1.34662]
+CS	0	16:28:57.440	Trade	2026.07.17 10:19:27   order performed sell 0.06 at 1.34662 [#23 sell 0.06 GBPUSD at 1.34662]
+CS	0	16:28:57.440	ORB_EA (GBPUSD,M5)	2026.07.17 10:19:27   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34662 fill=1.34662 SL=1.34585 TP=1.34816 lots=0.06000000
+CS	0	16:28:57.471	ORB_EA (GBPUSD,M5)	2026.07.20 00:00:06   ORB [GBPUSD / 26021202] Broker day 20260720 equity baseline 975.95
+CS	0	16:28:57.483	ORB_EA (GBPUSD,M5)	2026.07.20 08:30:00   ORB [GBPUSD / 26021202] ORB|0|20260720 range high=1.34676 low=1.34634 server [2026.07.20 08:00,2026.07.20 08:30)
+CS	0	16:28:57.484	ORB_EA (GBPUSD,M5)	2026.07.20 09:30:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.484	ORB_EA (GBPUSD,M5)	2026.07.20 09:30:00   ORB [GBPUSD / 26021202] PASS spread points actual=11.00 max=40.00
+CS	0	16:28:57.484	ORB_EA (GBPUSD,M5)	2026.07.20 09:30:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:57.485	ORB_EA (GBPUSD,M5)	2026.07.20 09:55:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.485	ORB_EA (GBPUSD,M5)	2026.07.20 09:55:00   ORB [GBPUSD / 26021202] PASS spread points actual=10.00 max=40.00
+CS	0	16:28:57.485	ORB_EA (GBPUSD,M5)	2026.07.20 09:55:00   ORB [GBPUSD / 26021202] BLOCK closed higher-timeframe EMA
+CS	0	16:28:57.486	ORB_EA (GBPUSD,M5)	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] PASS session weekday
+CS	0	16:28:57.486	ORB_EA (GBPUSD,M5)	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] PASS spread points actual=11.00 max=40.00
+CS	0	16:28:57.486	ORB_EA (GBPUSD,M5)	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] PASS closed higher-timeframe EMA
+CS	0	16:28:57.486	ORB_EA (GBPUSD,M5)	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] ORB|0|20260720 confirmed close crossing LONG
+CS	0	16:28:57.486	ORB_EA (GBPUSD,M5)	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] SIZING budget=4.87975000 final_volume=0.06000000 native_SL_loss=4.86000000 entry=1.34715 SL=1.34634 currency=USD
+CS	0	16:28:57.486	Trade	2026.07.20 10:30:00   market buy 0.06 GBPUSD sl: 1.34634 tp: 1.34877 (1.34704 / 1.34715)
+CS	0	16:28:57.486	Trades	2026.07.20 10:30:00   deal #24 buy 0.06 GBPUSD at 1.34715 done (based on order #24)
+CS	0	16:28:57.486	Trade	2026.07.20 10:30:00   deal performed [#24 buy 0.06 GBPUSD at 1.34715]
+CS	0	16:28:57.486	Trade	2026.07.20 10:30:00   order performed buy 0.06 at 1.34715 [#24 buy 0.06 GBPUSD at 1.34715]
+CS	0	16:28:57.486	ORB_EA (GBPUSD,M5)	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] Accepted ORB|0|20260720 BUY entry=1.34715 SL=1.34634 TP=1.34877 lots=0.06000000
+CS	0	16:28:57.486	ORB_EA (GBPUSD,M5)	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] Recovered position 24 original risk=0.00081
+CS	0	16:28:57.486	ORB_EA (GBPUSD,M5)	2026.07.20 10:30:00   ORB [GBPUSD / 26021202] ORB GBPUSD OPEN LONG entry=1.34715 fill=1.34715 SL=1.34634 TP=1.34877 lots=0.06000000
+CS	0	16:28:57.487	ORB_EA (GBPUSD,M5)	2026.07.20 10:35:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.488	Trade	2026.07.20 10:39:01   position modified [#24 buy 0.06 GBPUSD 1.34715 sl: 1.34715 tp: 1.34877]
+CS	0	16:28:57.488	ORB_EA (GBPUSD,M5)	2026.07.20 10:39:01   ORB [GBPUSD / 26021202] SL improved to 1.34715
+CS	0	16:28:57.489	ORB_EA (GBPUSD,M5)	2026.07.20 10:40:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.490	ORB_EA (GBPUSD,M5)	2026.07.20 10:45:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.492	ORB_EA (GBPUSD,M5)	2026.07.20 10:50:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.493	ORB_EA (GBPUSD,M5)	2026.07.20 10:55:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.495	ORB_EA (GBPUSD,M5)	2026.07.20 11:00:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.496	ORB_EA (GBPUSD,M5)	2026.07.20 11:05:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.497	ORB_EA (GBPUSD,M5)	2026.07.20 11:10:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.498	ORB_EA (GBPUSD,M5)	2026.07.20 11:15:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.499	ORB_EA (GBPUSD,M5)	2026.07.20 11:20:00   ORB [GBPUSD / 26021202] DIAG L2 cause=own_magic_position broker_time=2026.07.20 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021202 lots=0.06000000
+CS	0	16:28:57.499	Trade	2026.07.20 11:20:23   stop loss triggered #24 buy 0.06 GBPUSD 1.34715 sl: 1.34715 tp: 1.34877 [#25 sell 0.06 GBPUSD at 1.34715]
+CS	0	16:28:57.499	Trades	2026.07.20 11:20:23   deal #25 sell 0.06 GBPUSD at 1.34715 done (based on order #25)
+CS	0	16:28:57.499	Trade	2026.07.20 11:20:23   deal performed [#25 sell 0.06 GBPUSD at 1.34715]
+CS	0	16:28:57.499	Trade	2026.07.20 11:20:23   order performed sell 0.06 at 1.34715 [#25 sell 0.06 GBPUSD at 1.34715]
+CS	0	16:28:57.499	ORB_EA (GBPUSD,M5)	2026.07.20 11:20:23   ORB [GBPUSD / 26021202] ORB GBPUSD CLOSE LONG entry=1.34715 fill=1.34715 SL=1.34634 TP=1.34877 lots=0.06000000
+CS	0	16:28:57.517	Tester	final balance 975.95 USD
+CS	0	16:28:57.523	Tester	GBPUSD,M5: 2467802 ticks, 4016 bars generated. Environment synchronized in 0:00:00.017. Test passed in 0:00:01.352 (including ticks preprocessing 0:00:00.141).
+CS	0	16:28:57.523	Tester	GBPUSD,M5: total time from login to stop testing 0:00:01.369 (including 0:00:00.017 for history data synchronization)
+CS	0	16:28:57.523	Tester	191 Mb memory used including 41 Mb of history data, 64 Mb of tick data
+CS	0	16:28:57.523	Tester	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261129.log" written
+CS	0	16:28:57.524	Tester	test Experts\ORB_EA.ex5 on GBPUSD,M5 thread finished
+CS	0	16:28:57.582	127.0.0.1	tester forced to close
+CS	0	16:28:57.582	127.0.0.1	prepare for shutdown
+CS	0	16:28:57.582	127.0.0.1	stop immediately
+CS	0	16:28:57.582	127.0.0.1	shutdown finished
+CS	0	16:28:57.880	Server	MetaTester 5 stopped

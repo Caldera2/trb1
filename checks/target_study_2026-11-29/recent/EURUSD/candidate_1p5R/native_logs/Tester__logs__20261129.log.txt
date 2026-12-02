@@ -1,0 +1,1047 @@
+HO	0	15:35:33.068	Tester	Local network farm switched off
+OD	0	15:35:33.069	Tester	Cloud servers switched off
+NK	0	15:35:41.675	Tester	"ORB_EA.ex5" X64
+RP	0	15:35:41.926	Tester	EURUSD: history check started
+CG	0	15:35:44.532	Tester	EURUSD: history data begins from 2024.11.08 00:00
+QM	0	15:35:44.535	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+FL	0	15:35:44.535	Tester	EURUSD: preliminary downloading of history ticks completed
+DJ	0	15:35:44.535	Tester	EURUSD: ticks data begins from 2026.07.01 00:00
+QS	0	15:35:44.541	Tester	EURUSD: history data begins from 2024.11.08 00:00
+JP	0	15:35:44.541	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+MH	0	15:35:44.541	Tester	EURUSD: preliminary downloading of history ticks completed
+OE	0	15:35:44.541	Tester	EURUSD: ticks data begins from 2026.07.01 00:00
+LN	0	15:35:44.556	Core 1	agent process started on 127.0.0.1:3000
+MI	0	15:35:44.556	Core 1	connecting to 127.0.0.1:3000
+ON	0	15:35:45.087	Core 1	connected
+MO	0	15:35:45.101	Core 1	authorized (agent build 6230)
+OK	0	15:35:45.103	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.10.21 00:00 to 2026.11.26 00:00
+NG	0	15:35:45.115	Core 1	common synchronization completed
+MQ	0	15:35:47.144	Core 1	EURUSD: ticks synchronization started
+QI	0	15:36:03.286	Core 1	EURUSD: ticks downloading completed
+NQ	0	15:36:03.286	Core 1	EURUSD: ticks synchronized already [43 bytes]
+PK	0	15:36:03.287	Core 1	MetaTester 5 started on 127.0.0.1:3000
+PQ	0	15:36:03.287	Core 1	cloud network mode is off
+QJ	0	15:36:03.287	Core 1	initialization finished
+FP	0	15:36:03.287	Core 1	login (build 6230)
+JL	0	15:36:03.287	Core 1	22188 bytes of account info loaded
+EH	0	15:36:03.287	Core 1	1478 bytes of tester parameters loaded
+IL	0	15:36:03.287	Core 1	43716 bytes of input parameters loaded
+FJ	0	15:36:03.287	Core 1	1593 bytes of symbols list loaded (302 symbols)
+IK	0	15:36:03.287	Core 1	expert file added: Experts\ORB_EA.ex5. 140824 bytes loaded
+IQ	0	15:36:03.287	Core 1	7550 Mb available, 93 blocks set for ticks generating
+IK	0	15:36:03.287	Core 1	initial deposit 993.00 USD, leverage 1:1000
+FQ	0	15:36:03.287	Core 1	successfully initialized
+CH	0	15:36:03.287	Core 1	140 Kb of total initialization data received
+MN	0	15:36:03.287	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+OF	0	15:36:03.287	Core 1	EURUSD: symbol to be synchronized
+HS	0	15:36:03.287	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+OL	0	15:36:03.287	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+HK	0	15:36:03.287	Core 1	EURUSD: history synchronized from 2025.01.02 to 2026.11.26
+RE	0	15:36:03.287	Core 1	EURUSD: ticks synchronization started
+KR	0	15:36:06.085	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:18.156
+EI	0	15:36:06.085	Core 1	EURUSD: history ticks synchronized from 2026.07.22 to 2026.11.25
+DM	0	15:36:06.085	Core 1	EURUSD,M5: history cache allocated for 141582 bars and contains 134176 bars from 2025.01.02 00:00 to 2026.10.20 23:55
+NJ	0	15:36:06.085	Core 1	EURUSD,M5: history begins from 2025.01.02 00:00
+DS	0	15:36:06.085	Core 1	EURUSD,M5 (Headway-Demo): generating based on real ticks
+MK	0	15:36:06.085	Core 1	EURUSD,M5: testing of Experts\ORB_EA.ex5 from 2026.10.21 00:00 to 2026.11.26 00:00 started with inputs:
+GJ	0	15:36:06.085	Core 1	  01 Identity and signal=
+OR	0	15:36:06.085	Core 1	  InpMagic=26021201
+GE	0	15:36:06.085	Core 1	  InpSignalTF=5
+HE	0	15:36:06.085	Core 1	  InpTouchEntry=false
+KQ	0	15:36:06.085	Core 1	  InpRangeMinutes=30
+RJ	0	15:36:06.085	Core 1	  InpMaxTrades=1
+II	0	15:36:06.085	Core 1	  InpBufferMode=0
+FQ	0	15:36:06.085	Core 1	  InpBufferPoints=10
+GI	0	15:36:06.085	Core 1	  InpATRPeriod=14
+FR	0	15:36:06.085	Core 1	  InpBufferATR=0.10
+PL	0	15:36:06.085	Core 1	  02 Broker clock (explicit in live AND tester)=
+MJ	0	15:36:06.085	Core 1	  InpBrokerUTCMinutes=120
+ON	0	15:36:06.085	Core 1	  InpBrokerDST=1
+CJ	0	15:36:06.085	Core 1	  03 Session A=
+QM	0	15:36:06.085	Core 1	  InpSessionA=true
+IO	0	15:36:06.085	Core 1	  InpZoneA=0
+OE	0	15:36:06.085	Core 1	  InpStartA=08:00
+HN	0	15:36:06.085	Core 1	  InpEndA=17:00
+IM	0	15:36:06.085	Core 1	  InpCutoffA=12:00
+HH	0	15:36:06.085	Core 1	  04 Session B (optional)=
+QQ	0	15:36:06.085	Core 1	  InpSessionB=false
+ON	0	15:36:06.085	Core 1	  InpZoneB=3
+FJ	0	15:36:06.085	Core 1	  InpStartB=09:30
+LL	0	15:36:06.085	Core 1	  InpEndB=16:00
+FO	0	15:36:06.085	Core 1	  InpCutoffB=12:00
+CJ	0	15:36:06.085	Core 1	  05 Stops, targets and management=
+KS	0	15:36:06.085	Core 1	  InpStopMode=0
+MJ	0	15:36:06.085	Core 1	  InpStopATR=1.5
+JH	0	15:36:06.085	Core 1	  InpTargetMode=0
+GL	0	15:36:06.085	Core 1	  InpTargetR=1.5
+LK	0	15:36:06.085	Core 1	  InpTargetRange=2.0
+KR	0	15:36:06.085	Core 1	  InpBreakEven=true
+JR	0	15:36:06.085	Core 1	  InpBreakEvenR=1.0
+RD	0	15:36:06.085	Core 1	  InpPartial=false
+HN	0	15:36:06.085	Core 1	  InpPartialR=1.0
+CR	0	15:36:06.085	Core 1	  InpPartialPercent=50.0
+NI	0	15:36:06.085	Core 1	  InpTrailing=0
+RM	0	15:36:06.085	Core 1	  InpTrailATR=1.0
+NF	0	15:36:06.085	Core 1	  InpTrailRange=0.5
+KH	0	15:36:06.085	Core 1	  InpHardExit=true
+QO	0	15:36:06.085	Core 1	  InpExitTime=
+QI	0	15:36:06.085	Core 1	  06 Risk and execution=
+FJ	0	15:36:06.085	Core 1	  InpSizing=0
+CS	0	15:36:06.085	Core 1	  InpRiskPercent=0.5
+OJ	0	15:36:06.085	Core 1	  InpFixedLots=0.01
+JJ	0	15:36:06.085	Core 1	  InpMaxDailyLoss=2.0
+NQ	0	15:36:06.085	Core 1	  InpMaxConsecutiveLosses=3
+JF	0	15:36:06.085	Core 1	  InpDeviationPoints=20
+LP	0	15:36:06.085	Core 1	  InpRetries=2
+IS	0	15:36:06.085	Core 1	  InpRetryDelayMs=200
+GG	0	15:36:06.085	Core 1	  07 Trend, range and volatility filters=
+CL	0	15:36:06.085	Core 1	  InpEMAFilter=true
+DH	0	15:36:06.085	Core 1	  InpTrendTF=16385
+NQ	0	15:36:06.085	Core 1	  InpEMAPeriod=200
+EN	0	15:36:06.085	Core 1	  InpVWAPFilter=false
+PH	0	15:36:06.085	Core 1	  InpRangeFilter=false
+CR	0	15:36:06.085	Core 1	  InpRangeMinATR=0.05
+FI	0	15:36:06.085	Core 1	  InpRangeMaxATR=0.80
+HE	0	15:36:06.085	Core 1	  InpVolatilityFilter=false
+HS	0	15:36:06.085	Core 1	  InpVolatilityDays=60
+NF	0	15:36:06.085	Core 1	  InpVolatilityLow=10
+LO	0	15:36:06.085	Core 1	  InpVolatilityHigh=90
+IK	0	15:36:06.085	Core 1	  08 Spread, news, weekday and gap filters=
+ML	0	15:36:06.085	Core 1	  InpSpreadFilter=true
+DO	0	15:36:06.085	Core 1	  InpMaxSpreadPoints=40
+LG	0	15:36:06.085	Core 1	  InpNewsFilter=false
+FR	0	15:36:06.085	Core 1	  InpNewsBeforeMinutes=30
+IG	0	15:36:06.085	Core 1	  InpNewsAfterMinutes=30
+JM	0	15:36:06.085	Core 1	  InpNewsCurrencies=
+RM	0	15:36:06.085	Core 1	  InpManualBlackouts=
+LF	0	15:36:06.085	Core 1	  InpWeekdayFilter=true
+PM	0	15:36:06.085	Core 1	  InpMonday=true
+OO	0	15:36:06.085	Core 1	  InpTuesday=true
+PD	0	15:36:06.085	Core 1	  InpWednesday=true
+RL	0	15:36:06.085	Core 1	  InpThursday=true
+CF	0	15:36:06.085	Core 1	  InpFriday=true
+PG	0	15:36:06.085	Core 1	  InpSaturday=false
+KR	0	15:36:06.085	Core 1	  InpSunday=false
+ED	0	15:36:06.085	Core 1	  InpGapFilter=false
+DG	0	15:36:06.085	Core 1	  InpGapMaxATR=0.50
+KR	0	15:36:06.085	Core 1	  09 Display and diagnostics=
+MH	0	15:36:06.085	Core 1	  InpVerbosity=2
+LP	0	15:36:06.085	Core 1	  InpPanel=true
+IO	0	15:36:06.085	Core 1	  InpPush=false
+DJ	0	15:36:06.085	Core 1	  InpAlerts=false
+PP	0	15:36:06.085	Core 1	EURUSD,Daily: history cache allocated for 493 bars and contains 467 bars from 2025.01.02 00:00 to 2026.10.20 00:00
+MR	0	15:36:06.085	Core 1	EURUSD,Daily: history begins from 2025.01.02 00:00
+JG	0	15:36:06.085	Core 1	EURUSD,H1: history cache allocated for 11817 bars and contains 11200 bars from 2025.01.02 00:00 to 2026.10.20 23:00
+CD	0	15:36:06.085	Core 1	EURUSD,H1: history begins from 2025.01.02 00:00
+DL	0	15:36:06.085	Core 1	2026.10.21 00:00:00   ORB [EURUSD / 26021201] Broker day 20261021 equity baseline 993.00
+RQ	0	15:36:06.085	Core 1	2026.10.21 00:00:00   ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+HO	0	15:36:06.085	Core 1	2026.10.21 00:00:00   ORB [EURUSD / 26021201] News filter disabled by input
+FQ	0	15:36:06.085	Core 1	EURUSD : real ticks begin from 2026.07.22 00:00:00
+LG	0	15:36:06.085	Core 1	EURUSD,M1: history cache allocated for 704322 bars and contains 667293 bars from 2025.01.02 00:00 to 2026.10.20 23:59
+QD	0	15:36:06.085	Core 1	EURUSD,M1: 496 bars from 2026.10.21 00:00 to 2026.10.21 08:30 added
+LH	0	15:36:06.085	Core 1	EURUSD,M1: history begins from 2025.01.02 00:00
+LN	0	15:36:06.085	Core 1	2026.10.21 08:30:05   ORB [EURUSD / 26021201] ORB|0|20261021 range high=1.12262 low=1.12219 server [2026.10.21 08:00,2026.10.21 08:30)
+KS	0	15:36:06.085	Core 1	2026.10.21 09:10:00   ORB [EURUSD / 26021201] PASS session weekday
+JR	0	15:36:06.085	Core 1	2026.10.21 09:10:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+HN	0	15:36:06.085	Core 1	2026.10.21 09:10:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+JH	0	15:36:06.085	Core 1	2026.10.21 09:10:00   ORB [EURUSD / 26021201] ORB|0|20261021 confirmed close crossing SHORT
+FH	0	15:36:06.085	Core 1	2026.10.21 09:10:00   ORB [EURUSD / 26021201] SIZING budget=4.96500000 final_volume=0.06000000 native_SL_loss=4.38000000 entry=1.12189 SL=1.12262 currency=USD
+KL	0	15:36:06.085	Core 1	2026.10.21 09:10:00   market sell 0.06 EURUSD sl: 1.12262 tp: 1.12079 (1.12189 / 1.12196)
+PP	0	15:36:06.085	Core 1	2026.10.21 09:10:00   deal #2 sell 0.06 EURUSD at 1.12189 done (based on order #2)
+NL	0	15:36:06.085	Core 1	2026.10.21 09:10:00   deal performed [#2 sell 0.06 EURUSD at 1.12189]
+QE	0	15:36:06.085	Core 1	2026.10.21 09:10:00   order performed sell 0.06 at 1.12189 [#2 sell 0.06 EURUSD at 1.12189]
+MG	0	15:36:06.085	Core 1	2026.10.21 09:10:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261021 SELL entry=1.12189 SL=1.12262 TP=1.12079 lots=0.06000000
+QE	0	15:36:06.085	Core 1	2026.10.21 09:10:00   ORB [EURUSD / 26021201] Recovered position 2 original risk=0.00073
+LD	0	15:36:06.085	Core 1	2026.10.21 09:10:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.12189 fill=1.12189 SL=1.12262 TP=1.12079 lots=0.06000000
+OM	0	15:36:06.085	Core 1	2026.10.21 09:15:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:15:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+MO	0	15:36:06.085	Core 1	2026.10.21 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CQ	0	15:36:06.085	Core 1	2026.10.21 09:25:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:25:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+QP	0	15:36:06.085	Core 1	2026.10.21 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+GR	0	15:36:06.085	Core 1	2026.10.21 09:35:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:35:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+ED	0	15:36:06.085	Core 1	2026.10.21 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+KG	0	15:36:06.085	Core 1	2026.10.21 09:45:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:45:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+II	0	15:36:06.085	Core 1	2026.10.21 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+OH	0	15:36:06.085	Core 1	2026.10.21 09:55:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 09:55:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+MJ	0	15:36:06.085	Core 1	2026.10.21 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CL	0	15:36:06.085	Core 1	2026.10.21 10:05:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:05:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+QO	0	15:36:06.085	Core 1	2026.10.21 10:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+GQ	0	15:36:06.085	Core 1	2026.10.21 10:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+ES	0	15:36:06.085	Core 1	2026.10.21 10:20:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:20:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+KR	0	15:36:06.085	Core 1	2026.10.21 10:25:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.21 10:25:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CI	0	15:36:06.085	Core 1	2026.10.21 10:29:33   stop loss triggered #2 sell 0.06 EURUSD 1.12189 sl: 1.12262 tp: 1.12079 [#3 buy 0.06 EURUSD at 1.12262]
+JH	0	15:36:06.085	Core 1	2026.10.21 10:29:33   deal #3 buy 0.06 EURUSD at 1.12262 done (based on order #3)
+IJ	0	15:36:06.085	Core 1	2026.10.21 10:29:33   deal performed [#3 buy 0.06 EURUSD at 1.12262]
+NL	0	15:36:06.085	Core 1	2026.10.21 10:29:33   order performed buy 0.06 at 1.12262 [#3 buy 0.06 EURUSD at 1.12262]
+PQ	0	15:36:06.085	Core 1	2026.10.21 10:29:33   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.12189 fill=1.12262 SL=1.12262 TP=1.12079 lots=0.06000000
+DK	0	15:36:06.085	Core 1	2026.10.22 00:00:04   ORB [EURUSD / 26021201] Broker day 20261022 equity baseline 988.62
+MS	0	15:36:06.085	Core 1	2026.10.22 08:30:01   ORB [EURUSD / 26021201] ORB|0|20261022 range high=1.12438 low=1.12404 server [2026.10.22 08:00,2026.10.22 08:30)
+RF	0	15:36:06.085	Core 1	2026.10.22 08:55:00   ORB [EURUSD / 26021201] PASS session weekday
+JO	0	15:36:06.085	Core 1	2026.10.22 08:55:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+MS	0	15:36:06.085	Core 1	2026.10.22 08:55:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+NR	0	15:36:06.085	Core 1	2026.10.22 08:55:00   ORB [EURUSD / 26021201] ORB|0|20261022 confirmed close crossing LONG
+KM	0	15:36:06.085	Core 1	2026.10.22 08:55:00   ORB [EURUSD / 26021201] SIZING budget=4.94310000 final_volume=0.07000000 native_SL_loss=4.55000000 entry=1.12469 SL=1.12404 currency=USD
+IP	0	15:36:06.085	Core 1	2026.10.22 08:55:00   market buy 0.07 EURUSD sl: 1.12404 tp: 1.12567 (1.12461 / 1.12469)
+GQ	0	15:36:06.085	Core 1	2026.10.22 08:55:00   deal #4 buy 0.07 EURUSD at 1.12469 done (based on order #4)
+EP	0	15:36:06.085	Core 1	2026.10.22 08:55:00   deal performed [#4 buy 0.07 EURUSD at 1.12469]
+JF	0	15:36:06.085	Core 1	2026.10.22 08:55:00   order performed buy 0.07 at 1.12469 [#4 buy 0.07 EURUSD at 1.12469]
+GD	0	15:36:06.085	Core 1	2026.10.22 08:55:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261022 BUY entry=1.12469 SL=1.12404 TP=1.12567 lots=0.07000000
+QS	0	15:36:06.085	Core 1	2026.10.22 08:55:00   ORB [EURUSD / 26021201] Recovered position 4 original risk=0.00065
+DJ	0	15:36:06.085	Core 1	2026.10.22 08:55:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN LONG entry=1.12469 fill=1.12469 SL=1.12404 TP=1.12567 lots=0.07000000
+LO	0	15:36:06.085	Core 1	2026.10.22 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.22 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021201 lots=0.07000000
+JQ	0	15:36:06.085	Core 1	2026.10.22 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.22 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021201 lots=0.07000000
+PP	0	15:36:06.085	Core 1	2026.10.22 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.22 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021201 lots=0.07000000
+NR	0	15:36:06.085	Core 1	2026.10.22 09:15:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.22 09:15:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021201 lots=0.07000000
+DD	0	15:36:06.085	Core 1	2026.10.22 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.22 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021201 lots=0.07000000
+RG	0	15:36:06.085	Core 1	2026.10.22 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.22 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021201 lots=0.07000000
+HI	0	15:36:06.085	Core 1	2026.10.22 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.22 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021201 lots=0.07000000
+FK	0	15:36:06.085	Core 1	2026.10.22 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.22 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021201 lots=0.07000000
+LJ	0	15:36:06.085	Core 1	2026.10.22 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.22 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=4 position=4 exposure_magic=26021201 lots=0.07000000
+EQ	0	15:36:06.085	Core 1	2026.10.22 09:43:37   stop loss triggered #4 buy 0.07 EURUSD 1.12469 sl: 1.12404 tp: 1.12567 [#5 sell 0.07 EURUSD at 1.12404]
+NO	0	15:36:06.085	Core 1	2026.10.22 09:43:37   deal #5 sell 0.07 EURUSD at 1.12404 done (based on order #5)
+QM	0	15:36:06.085	Core 1	2026.10.22 09:43:37   deal performed [#5 sell 0.07 EURUSD at 1.12404]
+MD	0	15:36:06.085	Core 1	2026.10.22 09:43:37   order performed sell 0.07 at 1.12404 [#5 sell 0.07 EURUSD at 1.12404]
+QD	0	15:36:06.085	Core 1	2026.10.22 09:43:37   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.12469 fill=1.12404 SL=1.12404 TP=1.12567 lots=0.07000000
+GS	0	15:36:06.085	Core 1	2026.10.23 00:00:04   ORB [EURUSD / 26021201] Broker day 20261023 equity baseline 984.07
+JK	0	15:36:06.085	Core 1	2026.10.23 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261023 range high=1.12110 low=1.12072 server [2026.10.23 08:00,2026.10.23 08:30)
+JO	0	15:36:06.085	Core 1	2026.10.23 09:20:00   ORB [EURUSD / 26021201] PASS session weekday
+ED	0	15:36:06.085	Core 1	2026.10.23 09:20:00   ORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00
+KF	0	15:36:06.085	Core 1	2026.10.23 09:20:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+EF	0	15:36:06.085	Core 1	2026.10.23 09:40:01   ORB [EURUSD / 26021201] PASS session weekday
+FO	0	15:36:06.085	Core 1	2026.10.23 09:40:01   ORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00
+DN	0	15:36:06.085	Core 1	2026.10.23 09:40:01   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+GM	0	15:36:06.085	Core 1	2026.10.23 09:50:00   ORB [EURUSD / 26021201] PASS session weekday
+JE	0	15:36:06.085	Core 1	2026.10.23 09:50:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+DI	0	15:36:06.085	Core 1	2026.10.23 09:50:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+PD	0	15:36:06.085	Core 1	2026.10.23 10:15:00   ORB [EURUSD / 26021201] PASS session weekday
+DR	0	15:36:06.085	Core 1	2026.10.23 10:15:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+CM	0	15:36:06.085	Core 1	2026.10.23 10:15:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+GI	0	15:36:06.085	Core 1	2026.10.23 10:15:00   ORB [EURUSD / 26021201] ORB|0|20261023 confirmed close crossing SHORT
+OH	0	15:36:06.085	Core 1	2026.10.23 10:15:00   ORB [EURUSD / 26021201] SIZING budget=4.92035000 final_volume=0.07000000 native_SL_loss=4.90000000 entry=1.12040 SL=1.12110 currency=USD
+QM	0	15:36:06.085	Core 1	2026.10.23 10:15:00   market sell 0.07 EURUSD sl: 1.12110 tp: 1.11935 (1.12040 / 1.12048)
+PP	0	15:36:06.085	Core 1	2026.10.23 10:15:00   deal #6 sell 0.07 EURUSD at 1.12040 done (based on order #6)
+NM	0	15:36:06.085	Core 1	2026.10.23 10:15:00   deal performed [#6 sell 0.07 EURUSD at 1.12040]
+ND	0	15:36:06.085	Core 1	2026.10.23 10:15:00   order performed sell 0.07 at 1.12040 [#6 sell 0.07 EURUSD at 1.12040]
+CG	0	15:36:06.085	Core 1	2026.10.23 10:15:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261023 SELL entry=1.12040 SL=1.12110 TP=1.11935 lots=0.07000000
+OD	0	15:36:06.085	Core 1	2026.10.23 10:15:00   ORB [EURUSD / 26021201] Recovered position 6 original risk=0.00070
+HD	0	15:36:06.085	Core 1	2026.10.23 10:15:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.12040 fill=1.12040 SL=1.12110 TP=1.11935 lots=0.07000000
+IQ	0	15:36:06.085	Core 1	2026.10.23 10:18:51   position modified [#6 sell 0.07 EURUSD 1.12040 sl: 1.12040 tp: 1.11935]
+LM	0	15:36:06.085	Core 1	2026.10.23 10:18:51   ORB [EURUSD / 26021201] SL improved to 1.12040
+DI	0	15:36:06.085	Core 1	2026.10.23 10:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.23 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021201 lots=0.07000000
+RH	0	15:36:06.085	Core 1	2026.10.23 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.23 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=6 position=6 exposure_magic=26021201 lots=0.07000000
+DF	0	15:36:06.085	Core 1	2026.10.23 10:25:05   take profit triggered #6 sell 0.07 EURUSD 1.12040 sl: 1.12040 tp: 1.11935 [#7 buy 0.07 EURUSD at 1.11935]
+RN	0	15:36:06.085	Core 1	2026.10.23 10:25:05   deal #7 buy 0.07 EURUSD at 1.11933 done (based on order #7)
+MS	0	15:36:06.085	Core 1	2026.10.23 10:25:05   deal performed [#7 buy 0.07 EURUSD at 1.11933]
+KE	0	15:36:06.085	Core 1	2026.10.23 10:25:05   order performed buy 0.07 at 1.11933 [#7 buy 0.07 EURUSD at 1.11935]
+DG	0	15:36:06.085	Core 1	2026.10.23 10:25:05   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.12040 fill=1.11933 SL=1.12110 TP=1.11935 lots=0.07000000
+EE	0	15:36:06.085	Core 1	2026.10.26 00:00:02   ORB [EURUSD / 26021201] Broker day 20261026 equity baseline 991.56
+HI	0	15:36:06.085	Core 1	2026.10.26 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261026 range high=1.12200 low=1.12137 server [2026.10.26 08:00,2026.10.26 08:30)
+DM	0	15:36:06.085	Core 1	2026.10.26 09:10:00   ORB [EURUSD / 26021201] PASS session weekday
+EE	0	15:36:06.085	Core 1	2026.10.26 09:10:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+GE	0	15:36:06.085	Core 1	2026.10.26 09:10:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+HQ	0	15:36:06.085	Core 1	2026.10.26 09:10:00   ORB [EURUSD / 26021201] ORB|0|20261026 confirmed close crossing SHORT
+OS	0	15:36:06.085	Core 1	2026.10.26 09:10:00   ORB [EURUSD / 26021201] SIZING budget=4.95780000 final_volume=0.05000000 native_SL_loss=4.60000000 entry=1.12108 SL=1.12200 currency=USD
+RE	0	15:36:06.085	Core 1	2026.10.26 09:10:00   market sell 0.05 EURUSD sl: 1.12200 tp: 1.11970 (1.12108 / 1.12115)
+IG	0	15:36:06.085	Core 1	2026.10.26 09:10:00   deal #8 sell 0.05 EURUSD at 1.12108 done (based on order #8)
+QE	0	15:36:06.085	Core 1	2026.10.26 09:10:00   deal performed [#8 sell 0.05 EURUSD at 1.12108]
+DL	0	15:36:06.085	Core 1	2026.10.26 09:10:00   order performed sell 0.05 at 1.12108 [#8 sell 0.05 EURUSD at 1.12108]
+HP	0	15:36:06.085	Core 1	2026.10.26 09:10:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261026 SELL entry=1.12108 SL=1.12200 TP=1.11970 lots=0.05000000
+ML	0	15:36:06.085	Core 1	2026.10.26 09:10:00   ORB [EURUSD / 26021201] Recovered position 8 original risk=0.00092
+KO	0	15:36:06.085	Core 1	2026.10.26 09:10:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.12108 fill=1.12108 SL=1.12200 TP=1.11970 lots=0.05000000
+DG	0	15:36:06.085	Core 1	2026.10.26 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+NF	0	15:36:06.085	Core 1	2026.10.26 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+HH	0	15:36:06.085	Core 1	2026.10.26 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+RK	0	15:36:06.085	Core 1	2026.10.26 09:30:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:30:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+LM	0	15:36:06.085	Core 1	2026.10.26 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+FO	0	15:36:06.085	Core 1	2026.10.26 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+PN	0	15:36:06.085	Core 1	2026.10.26 09:45:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+JP	0	15:36:06.085	Core 1	2026.10.26 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+DR	0	15:36:06.085	Core 1	2026.10.26 09:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+NE	0	15:36:06.085	Core 1	2026.10.26 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+HG	0	15:36:06.085	Core 1	2026.10.26 10:05:03   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:05:03 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+RF	0	15:36:06.085	Core 1	2026.10.26 10:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+LH	0	15:36:06.085	Core 1	2026.10.26 10:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+FJ	0	15:36:06.085	Core 1	2026.10.26 10:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+PM	0	15:36:06.085	Core 1	2026.10.26 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+JO	0	15:36:06.085	Core 1	2026.10.26 10:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+DQ	0	15:36:06.085	Core 1	2026.10.26 10:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+NP	0	15:36:06.085	Core 1	2026.10.26 10:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+HR	0	15:36:06.085	Core 1	2026.10.26 10:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+RE	0	15:36:06.085	Core 1	2026.10.26 10:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+LG	0	15:36:06.085	Core 1	2026.10.26 10:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+FI	0	15:36:06.085	Core 1	2026.10.26 11:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+PH	0	15:36:06.085	Core 1	2026.10.26 11:05:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:05:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+JJ	0	15:36:06.085	Core 1	2026.10.26 11:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+DL	0	15:36:06.085	Core 1	2026.10.26 11:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+NO	0	15:36:06.085	Core 1	2026.10.26 11:20:04   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:20:04 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+HQ	0	15:36:06.085	Core 1	2026.10.26 11:25:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:25:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+RP	0	15:36:06.085	Core 1	2026.10.26 11:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+LR	0	15:36:06.085	Core 1	2026.10.26 11:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+FD	0	15:36:06.085	Core 1	2026.10.26 11:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+PG	0	15:36:06.085	Core 1	2026.10.26 11:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+JI	0	15:36:06.085	Core 1	2026.10.26 11:50:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+DK	0	15:36:06.085	Core 1	2026.10.26 11:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+NJ	0	15:36:06.085	Core 1	2026.10.26 12:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+HL	0	15:36:06.085	Core 1	2026.10.26 12:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+DR	0	15:36:06.085	Core 1	2026.10.26 12:09:30   position modified [#8 sell 0.05 EURUSD 1.12108 sl: 1.12108 tp: 1.11970]
+QL	0	15:36:06.085	Core 1	2026.10.26 12:09:30   ORB [EURUSD / 26021201] SL improved to 1.12108
+PH	0	15:36:06.085	Core 1	2026.10.26 12:10:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:10:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+JJ	0	15:36:06.085	Core 1	2026.10.26 12:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+DL	0	15:36:06.085	Core 1	2026.10.26 12:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+NO	0	15:36:06.085	Core 1	2026.10.26 12:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+HQ	0	15:36:06.085	Core 1	2026.10.26 12:30:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:30:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+RP	0	15:36:06.085	Core 1	2026.10.26 12:35:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:35:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+LR	0	15:36:06.085	Core 1	2026.10.26 12:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+FD	0	15:36:06.085	Core 1	2026.10.26 12:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+PG	0	15:36:06.085	Core 1	2026.10.26 12:50:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+JI	0	15:36:06.085	Core 1	2026.10.26 12:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+DK	0	15:36:06.085	Core 1	2026.10.26 13:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+NJ	0	15:36:06.085	Core 1	2026.10.26 13:05:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:05:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+HL	0	15:36:06.085	Core 1	2026.10.26 13:10:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.26 13:10:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=8 position=8 exposure_magic=26021201 lots=0.05000000
+QS	0	15:36:06.085	Core 1	2026.10.26 13:11:21   take profit triggered #8 sell 0.05 EURUSD 1.12108 sl: 1.12108 tp: 1.11970 [#9 buy 0.05 EURUSD at 1.11970]
+PR	0	15:36:06.085	Core 1	2026.10.26 13:11:21   deal #9 buy 0.05 EURUSD at 1.11969 done (based on order #9)
+IP	0	15:36:06.085	Core 1	2026.10.26 13:11:21   deal performed [#9 buy 0.05 EURUSD at 1.11969]
+JF	0	15:36:06.085	Core 1	2026.10.26 13:11:21   order performed buy 0.05 at 1.11969 [#9 buy 0.05 EURUSD at 1.11970]
+PK	0	15:36:06.085	Core 1	2026.10.26 13:11:21   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.12108 fill=1.11969 SL=1.12200 TP=1.11970 lots=0.05000000
+JQ	0	15:36:06.085	Core 1	2026.10.27 00:00:01   ORB [EURUSD / 26021201] Broker day 20261027 equity baseline 998.51
+DM	0	15:36:06.085	Core 1	2026.10.27 08:30:02   ORB [EURUSD / 26021201] ORB|0|20261027 range high=1.11679 low=1.11643 server [2026.10.27 08:00,2026.10.27 08:30)
+QP	0	15:36:06.085	Core 1	2026.10.27 08:35:00   ORB [EURUSD / 26021201] PASS session weekday
+PQ	0	15:36:06.085	Core 1	2026.10.27 08:35:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+NI	0	15:36:06.085	Core 1	2026.10.27 08:35:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+NE	0	15:36:06.085	Core 1	2026.10.27 08:35:00   ORB [EURUSD / 26021201] ORB|0|20261027 confirmed close crossing SHORT
+NG	0	15:36:06.085	Core 1	2026.10.27 08:35:00   ORB [EURUSD / 26021201] SIZING budget=4.99255000 final_volume=0.09000000 native_SL_loss=4.59000000 entry=1.11628 SL=1.11679 currency=USD
+MQ	0	15:36:06.085	Core 1	2026.10.27 08:35:00   market sell 0.09 EURUSD sl: 1.11679 tp: 1.11551 (1.11628 / 1.11635)
+FD	0	15:36:06.085	Core 1	2026.10.27 08:35:00   deal #10 sell 0.09 EURUSD at 1.11628 done (based on order #10)
+QJ	0	15:36:06.085	Core 1	2026.10.27 08:35:00   deal performed [#10 sell 0.09 EURUSD at 1.11628]
+PK	0	15:36:06.085	Core 1	2026.10.27 08:35:00   order performed sell 0.09 at 1.11628 [#10 sell 0.09 EURUSD at 1.11628]
+RD	0	15:36:06.085	Core 1	2026.10.27 08:35:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261027 SELL entry=1.11628 SL=1.11679 TP=1.11551 lots=0.09000000
+NK	0	15:36:06.085	Core 1	2026.10.27 08:35:00   ORB [EURUSD / 26021201] Recovered position 10 original risk=0.00051
+FK	0	15:36:06.085	Core 1	2026.10.27 08:35:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.11628 fill=1.11628 SL=1.11679 TP=1.11551 lots=0.09000000
+RK	0	15:36:06.085	Core 1	2026.10.27 08:40:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.27 08:40:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021201 lots=0.09000000
+PM	0	15:36:06.085	Core 1	2026.10.27 08:45:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.27 08:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021201 lots=0.09000000
+FL	0	15:36:06.085	Core 1	2026.10.27 08:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.27 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021201 lots=0.09000000
+DN	0	15:36:06.085	Core 1	2026.10.27 08:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.27 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021201 lots=0.09000000
+JP	0	15:36:06.085	Core 1	2026.10.27 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.27 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=10 position=10 exposure_magic=26021201 lots=0.09000000
+ML	0	15:36:06.085	Core 1	2026.10.27 09:02:15   position modified [#10 sell 0.09 EURUSD 1.11628 sl: 1.11628 tp: 1.11551]
+NS	0	15:36:06.085	Core 1	2026.10.27 09:02:15   ORB [EURUSD / 26021201] SL improved to 1.11628
+OS	0	15:36:06.085	Core 1	2026.10.27 09:04:18   take profit triggered #10 sell 0.09 EURUSD 1.11628 sl: 1.11628 tp: 1.11551 [#11 buy 0.09 EURUSD at 1.11551]
+DR	0	15:36:06.085	Core 1	2026.10.27 09:04:18   deal #11 buy 0.09 EURUSD at 1.11550 done (based on order #11)
+JS	0	15:36:06.085	Core 1	2026.10.27 09:04:18   deal performed [#11 buy 0.09 EURUSD at 1.11550]
+JE	0	15:36:06.085	Core 1	2026.10.27 09:04:18   order performed buy 0.09 at 1.11550 [#11 buy 0.09 EURUSD at 1.11551]
+HK	0	15:36:06.085	Core 1	2026.10.27 09:04:18   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.11628 fill=1.11550 SL=1.11679 TP=1.11551 lots=0.09000000
+OR	0	15:36:06.085	Core 1	2026.10.28 00:00:02   ORB [EURUSD / 26021201] Broker day 20261028 equity baseline 1005.53
+DM	0	15:36:06.085	Core 1	2026.10.28 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261028 range high=1.11204 low=1.11162 server [2026.10.28 08:00,2026.10.28 08:30)
+LQ	0	15:36:06.085	Core 1	2026.10.28 08:40:02   ORB [EURUSD / 26021201] PASS session weekday
+HQ	0	15:36:06.085	Core 1	2026.10.28 08:40:02   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+OI	0	15:36:06.085	Core 1	2026.10.28 08:40:02   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+FE	0	15:36:06.085	Core 1	2026.10.28 08:40:02   ORB [EURUSD / 26021201] ORB|0|20261028 confirmed close crossing SHORT
+RG	0	15:36:06.085	Core 1	2026.10.28 08:40:02   ORB [EURUSD / 26021201] SIZING budget=5.02765000 final_volume=0.08000000 native_SL_loss=4.80000000 entry=1.11144 SL=1.11204 currency=USD
+LQ	0	15:36:06.085	Core 1	2026.10.28 08:40:02   market sell 0.08 EURUSD sl: 1.11204 tp: 1.11054 (1.11144 / 1.11152)
+KS	0	15:36:06.085	Core 1	2026.10.28 08:40:02   deal #12 sell 0.08 EURUSD at 1.11144 done (based on order #12)
+JI	0	15:36:06.085	Core 1	2026.10.28 08:40:02   deal performed [#12 sell 0.08 EURUSD at 1.11144]
+KH	0	15:36:06.085	Core 1	2026.10.28 08:40:02   order performed sell 0.08 at 1.11144 [#12 sell 0.08 EURUSD at 1.11144]
+HE	0	15:36:06.085	Core 1	2026.10.28 08:40:02   ORB [EURUSD / 26021201] Accepted ORB|0|20261028 SELL entry=1.11144 SL=1.11204 TP=1.11054 lots=0.08000000
+OD	0	15:36:06.085	Core 1	2026.10.28 08:40:02   ORB [EURUSD / 26021201] Recovered position 12 original risk=0.00060
+NK	0	15:36:06.085	Core 1	2026.10.28 08:40:02   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.11144 fill=1.11144 SL=1.11204 TP=1.11054 lots=0.08000000
+IK	0	15:36:06.085	Core 1	2026.10.28 08:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+GM	0	15:36:06.085	Core 1	2026.10.28 08:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+MO	0	15:36:06.085	Core 1	2026.10.28 08:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+KQ	0	15:36:06.085	Core 1	2026.10.28 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+QS	0	15:36:06.085	Core 1	2026.10.28 09:05:07   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:05:07 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+OE	0	15:36:06.085	Core 1	2026.10.28 09:10:05   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:10:05 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+ED	0	15:36:06.085	Core 1	2026.10.28 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+CF	0	15:36:06.085	Core 1	2026.10.28 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+IH	0	15:36:06.085	Core 1	2026.10.28 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+GJ	0	15:36:06.085	Core 1	2026.10.28 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+ML	0	15:36:06.085	Core 1	2026.10.28 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.28 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=12 position=12 exposure_magic=26021201 lots=0.08000000
+MS	0	15:36:06.085	Core 1	2026.10.28 09:38:27   stop loss triggered #12 sell 0.08 EURUSD 1.11144 sl: 1.11204 tp: 1.11054 [#13 buy 0.08 EURUSD at 1.11204]
+ER	0	15:36:06.085	Core 1	2026.10.28 09:38:27   deal #13 buy 0.08 EURUSD at 1.11204 done (based on order #13)
+IL	0	15:36:06.085	Core 1	2026.10.28 09:38:27   deal performed [#13 buy 0.08 EURUSD at 1.11204]
+CR	0	15:36:06.085	Core 1	2026.10.28 09:38:27   order performed buy 0.08 at 1.11204 [#13 buy 0.08 EURUSD at 1.11204]
+HK	0	15:36:06.085	Core 1	2026.10.28 09:38:27   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.11144 fill=1.11204 SL=1.11204 TP=1.11054 lots=0.08000000
+ER	0	15:36:06.085	Core 1	2026.10.29 00:00:03   ORB [EURUSD / 26021201] Broker day 20261029 equity baseline 1000.73
+FL	0	15:36:06.085	Core 1	2026.10.29 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261029 range high=1.11370 low=1.11296 server [2026.10.29 08:00,2026.10.29 08:30)
+IQ	0	15:36:06.085	Core 1	2026.10.29 09:10:00   ORB [EURUSD / 26021201] PASS session weekday
+NP	0	15:36:06.085	Core 1	2026.10.29 09:10:00   ORB [EURUSD / 26021201] PASS spread points actual=9.00 max=40.00
+NE	0	15:36:06.085	Core 1	2026.10.29 09:10:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+EH	0	15:36:06.085	Core 1	2026.10.29 09:50:00   ORB [EURUSD / 26021201] PASS session weekday
+QI	0	15:36:06.085	Core 1	2026.10.29 09:50:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+RL	0	15:36:06.085	Core 1	2026.10.29 09:50:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+KO	0	15:36:06.085	Core 1	2026.10.29 10:25:00   ORB [EURUSD / 26021201] PASS session weekday
+NF	0	15:36:06.085	Core 1	2026.10.29 10:25:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+HG	0	15:36:06.085	Core 1	2026.10.29 10:25:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+LF	0	15:36:06.085	Core 1	2026.10.29 11:25:00   ORB [EURUSD / 26021201] PASS session weekday
+HO	0	15:36:06.085	Core 1	2026.10.29 11:25:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+OS	0	15:36:06.085	Core 1	2026.10.29 11:25:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+EO	0	15:36:06.085	Core 1	2026.10.29 11:25:00   ORB [EURUSD / 26021201] ORB|0|20261029 confirmed close crossing SHORT
+JM	0	15:36:06.085	Core 1	2026.10.29 11:25:00   ORB [EURUSD / 26021201] SIZING budget=5.00365000 final_volume=0.05000000 native_SL_loss=4.95000000 entry=1.11271 SL=1.11370 currency=USD
+LO	0	15:36:06.085	Core 1	2026.10.29 11:25:00   market sell 0.05 EURUSD sl: 1.11370 tp: 1.11122 (1.11271 / 1.11279)
+CN	0	15:36:06.085	Core 1	2026.10.29 11:25:00   deal #14 sell 0.05 EURUSD at 1.11271 done (based on order #14)
+LL	0	15:36:06.085	Core 1	2026.10.29 11:25:00   deal performed [#14 sell 0.05 EURUSD at 1.11271]
+QE	0	15:36:06.085	Core 1	2026.10.29 11:25:00   order performed sell 0.05 at 1.11271 [#14 sell 0.05 EURUSD at 1.11271]
+QJ	0	15:36:06.085	Core 1	2026.10.29 11:25:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261029 SELL entry=1.11271 SL=1.11370 TP=1.11122 lots=0.05000000
+OQ	0	15:36:06.085	Core 1	2026.10.29 11:25:00   ORB [EURUSD / 26021201] Recovered position 14 original risk=0.00099
+GQ	0	15:36:06.085	Core 1	2026.10.29 11:25:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.11271 fill=1.11271 SL=1.11370 TP=1.11122 lots=0.05000000
+FQ	0	15:36:06.085	Core 1	2026.10.29 11:30:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.29 11:30:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021201 lots=0.05000000
+DS	0	15:36:06.085	Core 1	2026.10.29 11:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.29 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021201 lots=0.05000000
+RR	0	15:36:06.085	Core 1	2026.10.29 11:40:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.29 11:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021201 lots=0.05000000
+PD	0	15:36:06.085	Core 1	2026.10.29 11:45:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.29 11:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021201 lots=0.05000000
+NF	0	15:36:06.085	Core 1	2026.10.29 11:50:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.29 11:50:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021201 lots=0.05000000
+LH	0	15:36:06.085	Core 1	2026.10.29 11:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.29 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021201 lots=0.05000000
+JJ	0	15:36:06.085	Core 1	2026.10.29 12:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.29 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021201 lots=0.05000000
+HL	0	15:36:06.085	Core 1	2026.10.29 12:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.29 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021201 lots=0.05000000
+FN	0	15:36:06.085	Core 1	2026.10.29 12:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.29 12:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=14 position=14 exposure_magic=26021201 lots=0.05000000
+NM	0	15:36:06.085	Core 1	2026.10.29 12:11:36   stop loss triggered #14 sell 0.05 EURUSD 1.11271 sl: 1.11370 tp: 1.11122 [#15 buy 0.05 EURUSD at 1.11370]
+DD	0	15:36:06.085	Core 1	2026.10.29 12:11:36   deal #15 buy 0.05 EURUSD at 1.11370 done (based on order #15)
+NN	0	15:36:06.085	Core 1	2026.10.29 12:11:36   deal performed [#15 buy 0.05 EURUSD at 1.11370]
+EP	0	15:36:06.085	Core 1	2026.10.29 12:11:36   order performed buy 0.05 at 1.11370 [#15 buy 0.05 EURUSD at 1.11370]
+LM	0	15:36:06.085	Core 1	2026.10.29 12:11:36   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.11271 fill=1.11370 SL=1.11370 TP=1.11122 lots=0.05000000
+QO	0	15:36:06.085	Core 1	2026.10.30 00:00:04   ORB [EURUSD / 26021201] Broker day 20261030 equity baseline 995.78
+HN	0	15:36:06.085	Core 1	2026.10.30 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261030 range high=1.11893 low=1.11830 server [2026.10.30 08:00,2026.10.30 08:30)
+HS	0	15:36:06.085	Core 1	2026.10.30 08:45:00   ORB [EURUSD / 26021201] PASS session weekday
+PS	0	15:36:06.085	Core 1	2026.10.30 08:45:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+KR	0	15:36:06.085	Core 1	2026.10.30 08:45:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+KJ	0	15:36:06.085	Core 1	2026.10.30 10:05:00   ORB [EURUSD / 26021201] PASS session weekday
+LK	0	15:36:06.085	Core 1	2026.10.30 10:05:00   ORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00
+FG	0	15:36:06.085	Core 1	2026.10.30 10:05:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+PN	0	15:36:06.085	Core 1	2026.10.30 10:05:00   ORB [EURUSD / 26021201] ORB|0|20261030 confirmed close crossing LONG
+NN	0	15:36:06.085	Core 1	2026.10.30 10:05:00   ORB [EURUSD / 26021201] SIZING budget=4.97890000 final_volume=0.03000000 native_SL_loss=4.53000000 entry=1.11981 SL=1.11830 currency=USD
+IE	0	15:36:06.085	Core 1	2026.10.30 10:05:00   market buy 0.03 EURUSD sl: 1.11830 tp: 1.12208 (1.11971 / 1.11981)
+LE	0	15:36:06.085	Core 1	2026.10.30 10:05:00   deal #16 buy 0.03 EURUSD at 1.11981 done (based on order #16)
+CO	0	15:36:06.085	Core 1	2026.10.30 10:05:00   deal performed [#16 buy 0.03 EURUSD at 1.11981]
+NQ	0	15:36:06.085	Core 1	2026.10.30 10:05:00   order performed buy 0.03 at 1.11981 [#16 buy 0.03 EURUSD at 1.11981]
+CP	0	15:36:06.085	Core 1	2026.10.30 10:05:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261030 BUY entry=1.11981 SL=1.11830 TP=1.12208 lots=0.03000000
+IL	0	15:36:06.085	Core 1	2026.10.30 10:05:00   ORB [EURUSD / 26021201] Recovered position 16 original risk=0.00151
+CO	0	15:36:06.085	Core 1	2026.10.30 10:05:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN LONG entry=1.11981 fill=1.11981 SL=1.11830 TP=1.12208 lots=0.03000000
+LS	0	15:36:06.085	Core 1	2026.10.30 10:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+NE	0	15:36:06.085	Core 1	2026.10.30 10:15:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:15:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+PG	0	15:36:06.085	Core 1	2026.10.30 10:20:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+RI	0	15:36:06.085	Core 1	2026.10.30 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+DK	0	15:36:06.085	Core 1	2026.10.30 10:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+FM	0	15:36:06.085	Core 1	2026.10.30 10:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+HO	0	15:36:06.085	Core 1	2026.10.30 10:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+JQ	0	15:36:06.085	Core 1	2026.10.30 10:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+LP	0	15:36:06.085	Core 1	2026.10.30 10:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+NR	0	15:36:06.085	Core 1	2026.10.30 10:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+PD	0	15:36:06.085	Core 1	2026.10.30 11:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+RF	0	15:36:06.085	Core 1	2026.10.30 11:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+DH	0	15:36:06.085	Core 1	2026.10.30 11:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+FJ	0	15:36:06.085	Core 1	2026.10.30 11:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+HL	0	15:36:06.085	Core 1	2026.10.30 11:20:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+JN	0	15:36:06.085	Core 1	2026.10.30 11:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+LQ	0	15:36:06.085	Core 1	2026.10.30 11:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+NS	0	15:36:06.085	Core 1	2026.10.30 11:35:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:35:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+PE	0	15:36:06.085	Core 1	2026.10.30 11:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+RG	0	15:36:06.085	Core 1	2026.10.30 11:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+DI	0	15:36:06.085	Core 1	2026.10.30 11:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+FK	0	15:36:06.085	Core 1	2026.10.30 11:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+HM	0	15:36:06.085	Core 1	2026.10.30 12:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+JO	0	15:36:06.085	Core 1	2026.10.30 12:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+LN	0	15:36:06.085	Core 1	2026.10.30 12:10:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+NP	0	15:36:06.085	Core 1	2026.10.30 12:15:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:15:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+PR	0	15:36:06.085	Core 1	2026.10.30 12:20:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+RD	0	15:36:06.085	Core 1	2026.10.30 12:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+DF	0	15:36:06.085	Core 1	2026.10.30 12:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+FH	0	15:36:06.085	Core 1	2026.10.30 12:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+HJ	0	15:36:06.085	Core 1	2026.10.30 12:40:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:40:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+JL	0	15:36:06.085	Core 1	2026.10.30 12:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+LO	0	15:36:06.085	Core 1	2026.10.30 12:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+NQ	0	15:36:06.085	Core 1	2026.10.30 12:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+PS	0	15:36:06.085	Core 1	2026.10.30 13:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+RE	0	15:36:06.085	Core 1	2026.10.30 13:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+DG	0	15:36:06.085	Core 1	2026.10.30 13:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+FI	0	15:36:06.085	Core 1	2026.10.30 13:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+HK	0	15:36:06.085	Core 1	2026.10.30 13:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+JM	0	15:36:06.085	Core 1	2026.10.30 13:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+LL	0	15:36:06.085	Core 1	2026.10.30 13:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+NN	0	15:36:06.085	Core 1	2026.10.30 13:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+PP	0	15:36:06.085	Core 1	2026.10.30 13:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+RR	0	15:36:06.085	Core 1	2026.10.30 13:45:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+DD	0	15:36:06.085	Core 1	2026.10.30 13:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+FF	0	15:36:06.085	Core 1	2026.10.30 13:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 13:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+HH	0	15:36:06.085	Core 1	2026.10.30 14:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 14:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+JJ	0	15:36:06.085	Core 1	2026.10.30 14:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 14:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+LM	0	15:36:06.085	Core 1	2026.10.30 14:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 14:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+NO	0	15:36:06.085	Core 1	2026.10.30 14:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 14:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+PQ	0	15:36:06.085	Core 1	2026.10.30 14:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 14:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+RS	0	15:36:06.085	Core 1	2026.10.30 14:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 14:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+DE	0	15:36:06.085	Core 1	2026.10.30 14:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 14:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+FG	0	15:36:06.085	Core 1	2026.10.30 14:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.10.30 14:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=16 position=16 exposure_magic=26021201 lots=0.03000000
+JD	0	15:36:06.085	Core 1	2026.10.30 14:39:56   stop loss triggered #16 buy 0.03 EURUSD 1.11981 sl: 1.11830 tp: 1.12208 [#17 sell 0.03 EURUSD at 1.11830]
+KD	0	15:36:06.085	Core 1	2026.10.30 14:39:56   deal #17 sell 0.03 EURUSD at 1.11829 done (based on order #17)
+IJ	0	15:36:06.085	Core 1	2026.10.30 14:39:56   deal performed [#17 sell 0.03 EURUSD at 1.11829]
+OK	0	15:36:06.085	Core 1	2026.10.30 14:39:56   order performed sell 0.03 at 1.11829 [#17 sell 0.03 EURUSD at 1.11830]
+RH	0	15:36:06.085	Core 1	2026.10.30 14:39:56   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.11981 fill=1.11829 SL=1.11830 TP=1.12208 lots=0.03000000
+MG	0	15:36:06.085	Core 1	2026.11.02 00:05:06   ORB [EURUSD / 26021201] Broker day 20261102 equity baseline 991.22
+LG	0	15:36:06.085	Core 1	2026.11.02 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261102 range high=1.11852 low=1.11772 server [2026.11.02 08:00,2026.11.02 08:30)
+PJ	0	15:36:06.085	Core 1	2026.11.02 08:55:01   ORB [EURUSD / 26021201] PASS session weekday
+MK	0	15:36:06.085	Core 1	2026.11.02 08:55:01   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+KG	0	15:36:06.085	Core 1	2026.11.02 08:55:01   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+MN	0	15:36:06.085	Core 1	2026.11.02 08:55:01   ORB [EURUSD / 26021201] ORB|0|20261102 confirmed close crossing LONG
+OQ	0	15:36:06.085	Core 1	2026.11.02 08:55:01   ORB [EURUSD / 26021201] SIZING budget=4.95610000 final_volume=0.04000000 native_SL_loss=4.04000000 entry=1.11873 SL=1.11772 currency=USD
+LD	0	15:36:06.085	Core 1	2026.11.02 08:55:01   market buy 0.04 EURUSD sl: 1.11772 tp: 1.12025 (1.11866 / 1.11873)
+DE	0	15:36:06.085	Core 1	2026.11.02 08:55:01   deal #18 buy 0.04 EURUSD at 1.11873 done (based on order #18)
+QO	0	15:36:06.085	Core 1	2026.11.02 08:55:01   deal performed [#18 buy 0.04 EURUSD at 1.11873]
+QQ	0	15:36:06.085	Core 1	2026.11.02 08:55:01   order performed buy 0.04 at 1.11873 [#18 buy 0.04 EURUSD at 1.11873]
+KS	0	15:36:06.085	Core 1	2026.11.02 08:55:01   ORB [EURUSD / 26021201] Accepted ORB|0|20261102 BUY entry=1.11873 SL=1.11772 TP=1.12025 lots=0.04000000
+MM	0	15:36:06.085	Core 1	2026.11.02 08:55:01   ORB [EURUSD / 26021201] Recovered position 18 original risk=0.00101
+GO	0	15:36:06.085	Core 1	2026.11.02 08:55:01   ORB [EURUSD / 26021201] ORB EURUSD OPEN LONG entry=1.11873 fill=1.11873 SL=1.11772 TP=1.12025 lots=0.04000000
+GR	0	15:36:06.085	Core 1	2026.11.02 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+ED	0	15:36:06.085	Core 1	2026.11.02 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+CF	0	15:36:06.085	Core 1	2026.11.02 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+QI	0	15:36:06.085	Core 1	2026.11.02 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+OK	0	15:36:06.085	Core 1	2026.11.02 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+MM	0	15:36:06.085	Core 1	2026.11.02 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+KO	0	15:36:06.085	Core 1	2026.11.02 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+IQ	0	15:36:06.085	Core 1	2026.11.02 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+GS	0	15:36:06.085	Core 1	2026.11.02 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+EE	0	15:36:06.085	Core 1	2026.11.02 09:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+CG	0	15:36:06.085	Core 1	2026.11.02 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+QF	0	15:36:06.085	Core 1	2026.11.02 09:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+OH	0	15:36:06.085	Core 1	2026.11.02 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+MJ	0	15:36:06.085	Core 1	2026.11.02 10:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+KL	0	15:36:06.085	Core 1	2026.11.02 10:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+GO	0	15:36:06.085	Core 1	2026.11.02 10:11:11   position modified [#18 buy 0.04 EURUSD 1.11873 sl: 1.11873 tp: 1.12025]
+RO	0	15:36:06.085	Core 1	2026.11.02 10:11:11   ORB [EURUSD / 26021201] SL improved to 1.11873
+GK	0	15:36:06.085	Core 1	2026.11.02 10:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+EM	0	15:36:06.085	Core 1	2026.11.02 10:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+CO	0	15:36:06.085	Core 1	2026.11.02 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.02 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=18 position=18 exposure_magic=26021201 lots=0.04000000
+FR	0	15:36:06.085	Core 1	2026.11.02 10:29:32   take profit triggered #18 buy 0.04 EURUSD 1.11873 sl: 1.11873 tp: 1.12025 [#19 sell 0.04 EURUSD at 1.12025]
+RL	0	15:36:06.085	Core 1	2026.11.02 10:29:32   deal #19 sell 0.04 EURUSD at 1.12025 done (based on order #19)
+RR	0	15:36:06.085	Core 1	2026.11.02 10:29:32   deal performed [#19 sell 0.04 EURUSD at 1.12025]
+PS	0	15:36:06.085	Core 1	2026.11.02 10:29:32   order performed sell 0.04 at 1.12025 [#19 sell 0.04 EURUSD at 1.12025]
+CP	0	15:36:06.085	Core 1	2026.11.02 10:29:32   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.11873 fill=1.12025 SL=1.11772 TP=1.12025 lots=0.04000000
+RO	0	15:36:06.085	Core 1	2026.11.03 00:00:03   ORB [EURUSD / 26021201] Broker day 20261103 equity baseline 997.30
+NO	0	15:36:06.085	Core 1	2026.11.03 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261103 range high=1.11949 low=1.11902 server [2026.11.03 08:00,2026.11.03 08:30)
+OR	0	15:36:06.085	Core 1	2026.11.03 08:45:00   ORB [EURUSD / 26021201] PASS session weekday
+GS	0	15:36:06.085	Core 1	2026.11.03 08:45:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+DR	0	15:36:06.085	Core 1	2026.11.03 08:45:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+QI	0	15:36:06.085	Core 1	2026.11.03 09:20:00   ORB [EURUSD / 26021201] PASS session weekday
+LH	0	15:36:06.085	Core 1	2026.11.03 09:20:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+NP	0	15:36:06.085	Core 1	2026.11.03 09:20:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+KO	0	15:36:06.085	Core 1	2026.11.03 09:20:00   ORB [EURUSD / 26021201] ORB|0|20261103 confirmed close crossing LONG
+IN	0	15:36:06.085	Core 1	2026.11.03 09:20:00   ORB [EURUSD / 26021201] SIZING budget=4.98650000 final_volume=0.06000000 native_SL_loss=4.62000000 entry=1.11979 SL=1.11902 currency=USD
+HE	0	15:36:06.085	Core 1	2026.11.03 09:20:00   market buy 0.06 EURUSD sl: 1.11902 tp: 1.12095 (1.11972 / 1.11979)
+ND	0	15:36:06.085	Core 1	2026.11.03 09:20:00   deal #20 buy 0.06 EURUSD at 1.11979 done (based on order #20)
+RN	0	15:36:06.085	Core 1	2026.11.03 09:20:00   deal performed [#20 buy 0.06 EURUSD at 1.11979]
+IP	0	15:36:06.085	Core 1	2026.11.03 09:20:00   order performed buy 0.06 at 1.11979 [#20 buy 0.06 EURUSD at 1.11979]
+DP	0	15:36:06.085	Core 1	2026.11.03 09:20:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261103 BUY entry=1.11979 SL=1.11902 TP=1.12095 lots=0.06000000
+EL	0	15:36:06.085	Core 1	2026.11.03 09:20:00   ORB [EURUSD / 26021201] Recovered position 20 original risk=0.00077
+JN	0	15:36:06.085	Core 1	2026.11.03 09:20:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN LONG entry=1.11979 fill=1.11979 SL=1.11902 TP=1.12095 lots=0.06000000
+IS	0	15:36:06.085	Core 1	2026.11.03 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+CE	0	15:36:06.085	Core 1	2026.11.03 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+EG	0	15:36:06.085	Core 1	2026.11.03 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+OF	0	15:36:06.085	Core 1	2026.11.03 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+QH	0	15:36:06.085	Core 1	2026.11.03 09:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+KJ	0	15:36:06.085	Core 1	2026.11.03 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+ML	0	15:36:06.085	Core 1	2026.11.03 09:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+GN	0	15:36:06.085	Core 1	2026.11.03 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+IP	0	15:36:06.085	Core 1	2026.11.03 10:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+CR	0	15:36:06.085	Core 1	2026.11.03 10:10:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+ED	0	15:36:06.085	Core 1	2026.11.03 10:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+OG	0	15:36:06.085	Core 1	2026.11.03 10:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+QI	0	15:36:06.085	Core 1	2026.11.03 10:25:03   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:25:03 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+KK	0	15:36:06.085	Core 1	2026.11.03 10:30:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:30:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+MM	0	15:36:06.085	Core 1	2026.11.03 10:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+GO	0	15:36:06.085	Core 1	2026.11.03 10:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+IQ	0	15:36:06.085	Core 1	2026.11.03 10:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.03 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=20 position=20 exposure_magic=26021201 lots=0.06000000
+MN	0	15:36:06.085	Core 1	2026.11.03 10:47:03   stop loss triggered #20 buy 0.06 EURUSD 1.11979 sl: 1.11902 tp: 1.12095 [#21 sell 0.06 EURUSD at 1.11902]
+LJ	0	15:36:06.085	Core 1	2026.11.03 10:47:03   deal #21 sell 0.06 EURUSD at 1.11902 done (based on order #21)
+EP	0	15:36:06.085	Core 1	2026.11.03 10:47:03   deal performed [#21 sell 0.06 EURUSD at 1.11902]
+PQ	0	15:36:06.085	Core 1	2026.11.03 10:47:03   order performed sell 0.06 at 1.11902 [#21 sell 0.06 EURUSD at 1.11902]
+RR	0	15:36:06.085	Core 1	2026.11.03 10:47:03   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.11979 fill=1.11902 SL=1.11902 TP=1.12095 lots=0.06000000
+JM	0	15:36:06.085	Core 1	2026.11.04 00:00:03   ORB [EURUSD / 26021201] Broker day 20261104 equity baseline 992.68
+HQ	0	15:36:06.085	Core 1	2026.11.04 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261104 range high=1.12389 low=1.12254 server [2026.11.04 08:00,2026.11.04 08:30)
+QD	0	15:36:06.085	Core 1	2026.11.04 09:05:00   ORB [EURUSD / 26021201] PASS session weekday
+LM	0	15:36:06.085	Core 1	2026.11.04 09:05:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+FP	0	15:36:06.085	Core 1	2026.11.04 09:05:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+RK	0	15:36:06.085	Core 1	2026.11.04 09:15:00   ORB [EURUSD / 26021201] PASS session weekday
+KJ	0	15:36:06.085	Core 1	2026.11.04 09:15:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+EK	0	15:36:06.085	Core 1	2026.11.04 09:15:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+PR	0	15:36:06.085	Core 1	2026.11.04 09:40:02   ORB [EURUSD / 26021201] PASS session weekday
+MS	0	15:36:06.085	Core 1	2026.11.04 09:40:02   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+KO	0	15:36:06.085	Core 1	2026.11.04 09:40:02   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+OF	0	15:36:06.085	Core 1	2026.11.04 09:40:02   ORB [EURUSD / 26021201] ORB|0|20261104 confirmed close crossing LONG
+JI	0	15:36:06.085	Core 1	2026.11.04 09:40:02   ORB [EURUSD / 26021201] SIZING budget=4.96340000 final_volume=0.03000000 native_SL_loss=4.77000000 entry=1.12413 SL=1.12254 currency=USD
+ML	0	15:36:06.085	Core 1	2026.11.04 09:40:02   market buy 0.03 EURUSD sl: 1.12254 tp: 1.12652 (1.12406 / 1.12413)
+RM	0	15:36:06.085	Core 1	2026.11.04 09:40:02   deal #22 buy 0.03 EURUSD at 1.12413 done (based on order #22)
+LG	0	15:36:06.085	Core 1	2026.11.04 09:40:02   deal performed [#22 buy 0.03 EURUSD at 1.12413]
+JI	0	15:36:06.085	Core 1	2026.11.04 09:40:02   order performed buy 0.03 at 1.12413 [#22 buy 0.03 EURUSD at 1.12413]
+GK	0	15:36:06.085	Core 1	2026.11.04 09:40:02   ORB [EURUSD / 26021201] Accepted ORB|0|20261104 BUY entry=1.12413 SL=1.12254 TP=1.12652 lots=0.03000000
+QE	0	15:36:06.085	Core 1	2026.11.04 09:40:02   ORB [EURUSD / 26021201] Recovered position 22 original risk=0.00159
+JG	0	15:36:06.085	Core 1	2026.11.04 09:40:02   ORB [EURUSD / 26021201] ORB EURUSD OPEN LONG entry=1.12413 fill=1.12413 SL=1.12254 TP=1.12652 lots=0.03000000
+FJ	0	15:36:06.085	Core 1	2026.11.04 09:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+HL	0	15:36:06.085	Core 1	2026.11.04 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+JN	0	15:36:06.085	Core 1	2026.11.04 09:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+LQ	0	15:36:06.085	Core 1	2026.11.04 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+NS	0	15:36:06.085	Core 1	2026.11.04 10:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+PE	0	15:36:06.085	Core 1	2026.11.04 10:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+RG	0	15:36:06.085	Core 1	2026.11.04 10:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+DI	0	15:36:06.085	Core 1	2026.11.04 10:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+FK	0	15:36:06.085	Core 1	2026.11.04 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+HM	0	15:36:06.085	Core 1	2026.11.04 10:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+JO	0	15:36:06.085	Core 1	2026.11.04 10:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+LN	0	15:36:06.085	Core 1	2026.11.04 10:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+NP	0	15:36:06.085	Core 1	2026.11.04 10:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+PS	0	15:36:06.085	Core 1	2026.11.04 10:49:17   position modified [#22 buy 0.03 EURUSD 1.12413 sl: 1.12413 tp: 1.12652]
+JS	0	15:36:06.085	Core 1	2026.11.04 10:49:17   ORB [EURUSD / 26021201] SL improved to 1.12413
+RO	0	15:36:06.085	Core 1	2026.11.04 10:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+DQ	0	15:36:06.085	Core 1	2026.11.04 10:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+FS	0	15:36:06.085	Core 1	2026.11.04 11:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+HE	0	15:36:06.085	Core 1	2026.11.04 11:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+JG	0	15:36:06.085	Core 1	2026.11.04 11:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+LF	0	15:36:06.085	Core 1	2026.11.04 11:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+NH	0	15:36:06.085	Core 1	2026.11.04 11:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+PJ	0	15:36:06.085	Core 1	2026.11.04 11:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+RL	0	15:36:06.085	Core 1	2026.11.04 11:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+DN	0	15:36:06.085	Core 1	2026.11.04 11:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+FP	0	15:36:06.085	Core 1	2026.11.04 11:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+HR	0	15:36:06.085	Core 1	2026.11.04 11:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+JD	0	15:36:06.085	Core 1	2026.11.04 11:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+LG	0	15:36:06.085	Core 1	2026.11.04 11:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+NI	0	15:36:06.085	Core 1	2026.11.04 12:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+PK	0	15:36:06.085	Core 1	2026.11.04 12:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+RM	0	15:36:06.085	Core 1	2026.11.04 12:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+DO	0	15:36:06.085	Core 1	2026.11.04 12:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+FQ	0	15:36:06.085	Core 1	2026.11.04 12:20:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+HS	0	15:36:06.085	Core 1	2026.11.04 12:25:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:25:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+JE	0	15:36:06.085	Core 1	2026.11.04 12:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+LD	0	15:36:06.085	Core 1	2026.11.04 12:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+NF	0	15:36:06.085	Core 1	2026.11.04 12:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+PH	0	15:36:06.085	Core 1	2026.11.04 12:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+RJ	0	15:36:06.085	Core 1	2026.11.04 12:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+DL	0	15:36:06.085	Core 1	2026.11.04 12:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+FN	0	15:36:06.085	Core 1	2026.11.04 13:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+HP	0	15:36:06.085	Core 1	2026.11.04 13:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.04 13:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=22 position=22 exposure_magic=26021201 lots=0.03000000
+FO	0	15:36:06.085	Core 1	2026.11.04 13:07:07   stop loss triggered #22 buy 0.03 EURUSD 1.12413 sl: 1.12413 tp: 1.12652 [#23 sell 0.03 EURUSD at 1.12413]
+HI	0	15:36:06.085	Core 1	2026.11.04 13:07:07   deal #23 sell 0.03 EURUSD at 1.12403 done (based on order #23)
+KG	0	15:36:06.085	Core 1	2026.11.04 13:07:07   deal performed [#23 sell 0.03 EURUSD at 1.12403]
+KN	0	15:36:06.085	Core 1	2026.11.04 13:07:07   order performed sell 0.03 at 1.12403 [#23 sell 0.03 EURUSD at 1.12413]
+FS	0	15:36:06.085	Core 1	2026.11.04 13:07:07   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.12413 fill=1.12403 SL=1.12254 TP=1.12652 lots=0.03000000
+CL	0	15:36:06.085	Core 1	2026.11.05 00:00:03   ORB [EURUSD / 26021201] Broker day 20261105 equity baseline 992.38
+JP	0	15:36:06.085	Core 1	2026.11.05 08:30:03   ORB [EURUSD / 26021201] ORB|0|20261105 range high=1.12644 low=1.12585 server [2026.11.05 08:00,2026.11.05 08:30)
+OE	0	15:36:06.085	Core 1	2026.11.05 09:15:00   ORB [EURUSD / 26021201] PASS session weekday
+RL	0	15:36:06.085	Core 1	2026.11.05 09:15:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+DQ	0	15:36:06.085	Core 1	2026.11.05 09:15:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+KS	0	15:36:06.085	Core 1	2026.11.06 00:00:03   ORB [EURUSD / 26021201] Broker day 20261106 equity baseline 992.38
+IK	0	15:36:06.085	Core 1	2026.11.06 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261106 range high=1.11975 low=1.11906 server [2026.11.06 08:00,2026.11.06 08:30)
+FO	0	15:36:06.085	Core 1	2026.11.06 08:45:00   ORB [EURUSD / 26021201] PASS session weekday
+RG	0	15:36:06.085	Core 1	2026.11.06 08:45:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+IK	0	15:36:06.085	Core 1	2026.11.06 08:45:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+GG	0	15:36:06.085	Core 1	2026.11.06 08:45:00   ORB [EURUSD / 26021201] ORB|0|20261106 confirmed close crossing SHORT
+LE	0	15:36:06.085	Core 1	2026.11.06 08:45:00   ORB [EURUSD / 26021201] SIZING budget=4.96190000 final_volume=0.04000000 native_SL_loss=4.08000000 entry=1.11873 SL=1.11975 currency=USD
+OG	0	15:36:06.085	Core 1	2026.11.06 08:45:00   market sell 0.04 EURUSD sl: 1.11975 tp: 1.11720 (1.11873 / 1.11881)
+FE	0	15:36:06.085	Core 1	2026.11.06 08:45:00   deal #24 sell 0.04 EURUSD at 1.11873 done (based on order #24)
+LK	0	15:36:06.085	Core 1	2026.11.06 08:45:00   deal performed [#24 sell 0.04 EURUSD at 1.11873]
+JJ	0	15:36:06.085	Core 1	2026.11.06 08:45:00   order performed sell 0.04 at 1.11873 [#24 sell 0.04 EURUSD at 1.11873]
+MS	0	15:36:06.085	Core 1	2026.11.06 08:45:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261106 SELL entry=1.11873 SL=1.11975 TP=1.11720 lots=0.04000000
+IJ	0	15:36:06.085	Core 1	2026.11.06 08:45:00   ORB [EURUSD / 26021201] Recovered position 24 original risk=0.00102
+GI	0	15:36:06.085	Core 1	2026.11.06 08:45:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.11873 fill=1.11873 SL=1.11975 TP=1.11720 lots=0.04000000
+MI	0	15:36:06.085	Core 1	2026.11.06 08:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.06 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021201 lots=0.04000000
+KK	0	15:36:06.085	Core 1	2026.11.06 08:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.06 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021201 lots=0.04000000
+IM	0	15:36:06.085	Core 1	2026.11.06 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021201 lots=0.04000000
+GO	0	15:36:06.085	Core 1	2026.11.06 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021201 lots=0.04000000
+EQ	0	15:36:06.085	Core 1	2026.11.06 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021201 lots=0.04000000
+CS	0	15:36:06.085	Core 1	2026.11.06 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021201 lots=0.04000000
+QR	0	15:36:06.085	Core 1	2026.11.06 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021201 lots=0.04000000
+OD	0	15:36:06.085	Core 1	2026.11.06 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021201 lots=0.04000000
+OH	0	15:36:06.085	Core 1	2026.11.06 09:29:05   position modified [#24 sell 0.04 EURUSD 1.11873 sl: 1.11873 tp: 1.11720]
+JG	0	15:36:06.085	Core 1	2026.11.06 09:29:05   ORB [EURUSD / 26021201] SL improved to 1.11873
+MS	0	15:36:06.085	Core 1	2026.11.06 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.06 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=24 position=24 exposure_magic=26021201 lots=0.04000000
+II	0	15:36:06.085	Core 1	2026.11.06 09:32:04   take profit triggered #24 sell 0.04 EURUSD 1.11873 sl: 1.11873 tp: 1.11720 [#25 buy 0.04 EURUSD at 1.11720]
+LH	0	15:36:06.085	Core 1	2026.11.06 09:32:04   deal #25 buy 0.04 EURUSD at 1.11719 done (based on order #25)
+KI	0	15:36:06.085	Core 1	2026.11.06 09:32:04   deal performed [#25 buy 0.04 EURUSD at 1.11719]
+DO	0	15:36:06.085	Core 1	2026.11.06 09:32:04   order performed buy 0.04 at 1.11719 [#25 buy 0.04 EURUSD at 1.11720]
+MQ	0	15:36:06.085	Core 1	2026.11.06 09:32:04   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.11873 fill=1.11719 SL=1.11975 TP=1.11720 lots=0.04000000
+IK	0	15:36:06.085	Core 1	2026.11.09 00:03:11   ORB [EURUSD / 26021201] Broker day 20261109 equity baseline 998.54
+LS	0	15:36:06.085	Core 1	2026.11.09 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261109 range high=1.11628 low=1.11566 server [2026.11.09 08:00,2026.11.09 08:30)
+FF	0	15:36:06.085	Core 1	2026.11.09 08:55:00   ORB [EURUSD / 26021201] PASS session weekday
+KL	0	15:36:06.085	Core 1	2026.11.09 08:55:00   ORB [EURUSD / 26021201] PASS spread points actual=12.00 max=40.00
+CN	0	15:36:06.085	Core 1	2026.11.09 08:55:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+LN	0	15:36:06.085	Core 1	2026.11.09 09:05:00   ORB [EURUSD / 26021201] PASS session weekday
+GD	0	15:36:06.085	Core 1	2026.11.09 09:05:00   ORB [EURUSD / 26021201] PASS spread points actual=9.00 max=40.00
+GI	0	15:36:06.085	Core 1	2026.11.09 09:05:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+NE	0	15:36:06.085	Core 1	2026.11.09 09:25:00   ORB [EURUSD / 26021201] PASS session weekday
+QN	0	15:36:06.085	Core 1	2026.11.09 09:25:00   ORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00
+GP	0	15:36:06.085	Core 1	2026.11.09 09:25:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+GS	0	15:36:06.085	Core 1	2026.11.10 00:00:05   ORB [EURUSD / 26021201] Broker day 20261110 equity baseline 998.54
+JK	0	15:36:06.085	Core 1	2026.11.10 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261110 range high=1.12322 low=1.12246 server [2026.11.10 08:00,2026.11.10 08:30)
+LN	0	15:36:06.085	Core 1	2026.11.10 09:25:00   ORB [EURUSD / 26021201] PASS session weekday
+DG	0	15:36:06.085	Core 1	2026.11.10 09:25:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+OK	0	15:36:06.085	Core 1	2026.11.10 09:25:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+PJ	0	15:36:06.085	Core 1	2026.11.10 09:25:00   ORB [EURUSD / 26021201] ORB|0|20261110 confirmed close crossing LONG
+GE	0	15:36:06.085	Core 1	2026.11.10 09:25:00   ORB [EURUSD / 26021201] SIZING budget=4.99270000 final_volume=0.04000000 native_SL_loss=4.52000000 entry=1.12359 SL=1.12246 currency=USD
+LH	0	15:36:06.085	Core 1	2026.11.10 09:25:00   market buy 0.04 EURUSD sl: 1.12246 tp: 1.12529 (1.12351 / 1.12359)
+HI	0	15:36:06.085	Core 1	2026.11.10 09:25:00   deal #26 buy 0.04 EURUSD at 1.12359 done (based on order #26)
+JK	0	15:36:06.085	Core 1	2026.11.10 09:25:00   deal performed [#26 buy 0.04 EURUSD at 1.12359]
+JM	0	15:36:06.085	Core 1	2026.11.10 09:25:00   order performed buy 0.04 at 1.12359 [#26 buy 0.04 EURUSD at 1.12359]
+JO	0	15:36:06.085	Core 1	2026.11.10 09:25:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261110 BUY entry=1.12359 SL=1.12246 TP=1.12529 lots=0.04000000
+CI	0	15:36:06.085	Core 1	2026.11.10 09:25:00   ORB [EURUSD / 26021201] Recovered position 26 original risk=0.00113
+KS	0	15:36:06.085	Core 1	2026.11.10 09:25:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN LONG entry=1.12359 fill=1.12359 SL=1.12246 TP=1.12529 lots=0.04000000
+GF	0	15:36:06.085	Core 1	2026.11.10 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+EH	0	15:36:06.085	Core 1	2026.11.10 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+CJ	0	15:36:06.085	Core 1	2026.11.10 09:40:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+QM	0	15:36:06.085	Core 1	2026.11.10 09:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+OO	0	15:36:06.085	Core 1	2026.11.10 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+MQ	0	15:36:06.085	Core 1	2026.11.10 09:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+KS	0	15:36:06.085	Core 1	2026.11.10 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+ED	0	15:36:06.085	Core 1	2026.11.10 10:02:03   position modified [#26 buy 0.04 EURUSD 1.12359 sl: 1.12359 tp: 1.12529]
+PR	0	15:36:06.085	Core 1	2026.11.10 10:02:03   ORB [EURUSD / 26021201] SL improved to 1.12359
+GN	0	15:36:06.085	Core 1	2026.11.10 10:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+EP	0	15:36:06.085	Core 1	2026.11.10 10:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+CR	0	15:36:06.085	Core 1	2026.11.10 10:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+QE	0	15:36:06.085	Core 1	2026.11.10 10:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+OG	0	15:36:06.085	Core 1	2026.11.10 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+MI	0	15:36:06.085	Core 1	2026.11.10 10:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+KK	0	15:36:06.085	Core 1	2026.11.10 10:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+IM	0	15:36:06.085	Core 1	2026.11.10 10:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+GO	0	15:36:06.085	Core 1	2026.11.10 10:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+EQ	0	15:36:06.085	Core 1	2026.11.10 10:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+CS	0	15:36:06.085	Core 1	2026.11.10 10:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+QR	0	15:36:06.085	Core 1	2026.11.10 11:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.10 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=26 position=26 exposure_magic=26021201 lots=0.04000000
+PI	0	15:36:06.085	Core 1	2026.11.10 11:00:12   stop loss triggered #26 buy 0.04 EURUSD 1.12359 sl: 1.12359 tp: 1.12529 [#27 sell 0.04 EURUSD at 1.12359]
+IF	0	15:36:06.085	Core 1	2026.11.10 11:00:12   deal #27 sell 0.04 EURUSD at 1.12355 done (based on order #27)
+JE	0	15:36:06.085	Core 1	2026.11.10 11:00:12   deal performed [#27 sell 0.04 EURUSD at 1.12355]
+DM	0	15:36:06.085	Core 1	2026.11.10 11:00:12   order performed sell 0.04 at 1.12355 [#27 sell 0.04 EURUSD at 1.12359]
+PM	0	15:36:06.085	Core 1	2026.11.10 11:00:12   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.12359 fill=1.12355 SL=1.12246 TP=1.12529 lots=0.04000000
+FJ	0	15:36:06.085	Core 1	2026.11.11 00:00:06   ORB [EURUSD / 26021201] Broker day 20261111 equity baseline 998.38
+EE	0	15:36:06.085	Core 1	2026.11.11 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261111 range high=1.11583 low=1.11543 server [2026.11.11 08:00,2026.11.11 08:30)
+JH	0	15:36:06.085	Core 1	2026.11.11 08:35:01   ORB [EURUSD / 26021201] PASS session weekday
+FM	0	15:36:06.085	Core 1	2026.11.11 08:35:01   ORB [EURUSD / 26021201] PASS spread points actual=11.00 max=40.00
+KQ	0	15:36:06.085	Core 1	2026.11.11 08:35:01   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+KM	0	15:36:06.085	Core 1	2026.11.11 08:35:01   ORB [EURUSD / 26021201] ORB|0|20261111 confirmed close crossing SHORT
+PO	0	15:36:06.085	Core 1	2026.11.11 08:35:01   ORB [EURUSD / 26021201] SIZING budget=4.99190000 final_volume=0.08000000 native_SL_loss=4.80000000 entry=1.11523 SL=1.11583 currency=USD
+DI	0	15:36:06.085	Core 1	2026.11.11 08:35:01   market sell 0.08 EURUSD sl: 1.11583 tp: 1.11433 (1.11523 / 1.11534)
+LL	0	15:36:06.085	Core 1	2026.11.11 08:35:01   deal #28 sell 0.08 EURUSD at 1.11523 done (based on order #28)
+NR	0	15:36:06.085	Core 1	2026.11.11 08:35:01   deal performed [#28 sell 0.08 EURUSD at 1.11523]
+HS	0	15:36:06.085	Core 1	2026.11.11 08:35:01   order performed sell 0.08 at 1.11523 [#28 sell 0.08 EURUSD at 1.11523]
+IL	0	15:36:06.085	Core 1	2026.11.11 08:35:01   ORB [EURUSD / 26021201] Accepted ORB|0|20261111 SELL entry=1.11523 SL=1.11583 TP=1.11433 lots=0.08000000
+DS	0	15:36:06.085	Core 1	2026.11.11 08:35:01   ORB [EURUSD / 26021201] Recovered position 28 original risk=0.00060
+ES	0	15:36:06.085	Core 1	2026.11.11 08:35:01   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.11523 fill=1.11523 SL=1.11583 TP=1.11433 lots=0.08000000
+OS	0	15:36:06.085	Core 1	2026.11.11 08:40:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:40:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021201 lots=0.08000000
+ER	0	15:36:06.085	Core 1	2026.11.11 08:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021201 lots=0.08000000
+CD	0	15:36:06.085	Core 1	2026.11.11 08:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021201 lots=0.08000000
+IF	0	15:36:06.085	Core 1	2026.11.11 08:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021201 lots=0.08000000
+GH	0	15:36:06.085	Core 1	2026.11.11 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021201 lots=0.08000000
+MJ	0	15:36:06.085	Core 1	2026.11.11 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021201 lots=0.08000000
+KL	0	15:36:06.085	Core 1	2026.11.11 09:10:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 09:10:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021201 lots=0.08000000
+QN	0	15:36:06.085	Core 1	2026.11.11 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.11 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=28 position=28 exposure_magic=26021201 lots=0.08000000
+NM	0	15:36:06.085	Core 1	2026.11.11 09:18:18   stop loss triggered #28 sell 0.08 EURUSD 1.11523 sl: 1.11583 tp: 1.11433 [#29 buy 0.08 EURUSD at 1.11583]
+FD	0	15:36:06.085	Core 1	2026.11.11 09:18:18   deal #29 buy 0.08 EURUSD at 1.11583 done (based on order #29)
+IN	0	15:36:06.085	Core 1	2026.11.11 09:18:18   deal performed [#29 buy 0.08 EURUSD at 1.11583]
+KP	0	15:36:06.085	Core 1	2026.11.11 09:18:18   order performed buy 0.08 at 1.11583 [#29 buy 0.08 EURUSD at 1.11583]
+GM	0	15:36:06.085	Core 1	2026.11.11 09:18:18   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.11523 fill=1.11583 SL=1.11583 TP=1.11433 lots=0.08000000
+NO	0	15:36:06.085	Core 1	2026.11.12 00:00:05   ORB [EURUSD / 26021201] Broker day 20261112 equity baseline 993.58
+PN	0	15:36:06.085	Core 1	2026.11.12 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261112 range high=1.10799 low=1.10732 server [2026.11.12 08:00,2026.11.12 08:30)
+HS	0	15:36:06.085	Core 1	2026.11.12 08:55:00   ORB [EURUSD / 26021201] PASS session weekday
+IP	0	15:36:06.085	Core 1	2026.11.12 08:55:00   ORB [EURUSD / 26021201] PASS spread points actual=12.00 max=40.00
+QN	0	15:36:06.085	Core 1	2026.11.12 08:55:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+LH	0	15:36:06.085	Core 1	2026.11.12 08:55:00   ORB [EURUSD / 26021201] ORB|0|20261112 confirmed close crossing SHORT
+CI	0	15:36:06.085	Core 1	2026.11.12 08:55:00   ORB [EURUSD / 26021201] SIZING budget=4.96790000 final_volume=0.05000000 native_SL_loss=4.60000000 entry=1.10707 SL=1.10799 currency=USD
+GL	0	15:36:06.085	Core 1	2026.11.12 08:55:00   market sell 0.05 EURUSD sl: 1.10799 tp: 1.10569 (1.10707 / 1.10719)
+JQ	0	15:36:06.085	Core 1	2026.11.12 08:55:00   deal #30 sell 0.05 EURUSD at 1.10707 done (based on order #30)
+CO	0	15:36:06.085	Core 1	2026.11.12 08:55:00   deal performed [#30 sell 0.05 EURUSD at 1.10707]
+MF	0	15:36:06.085	Core 1	2026.11.12 08:55:00   order performed sell 0.05 at 1.10707 [#30 sell 0.05 EURUSD at 1.10707]
+CG	0	15:36:06.085	Core 1	2026.11.12 08:55:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261112 SELL entry=1.10707 SL=1.10799 TP=1.10569 lots=0.05000000
+FF	0	15:36:06.085	Core 1	2026.11.12 08:55:00   ORB [EURUSD / 26021201] Recovered position 30 original risk=0.00092
+QD	0	15:36:06.085	Core 1	2026.11.12 08:55:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.10707 fill=1.10707 SL=1.10799 TP=1.10569 lots=0.05000000
+RM	0	15:36:06.085	Core 1	2026.11.12 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021201 lots=0.05000000
+PO	0	15:36:06.085	Core 1	2026.11.12 09:05:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:05:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021201 lots=0.05000000
+NQ	0	15:36:06.085	Core 1	2026.11.12 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021201 lots=0.05000000
+LS	0	15:36:06.085	Core 1	2026.11.12 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021201 lots=0.05000000
+JE	0	15:36:06.085	Core 1	2026.11.12 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021201 lots=0.05000000
+HG	0	15:36:06.085	Core 1	2026.11.12 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021201 lots=0.05000000
+FI	0	15:36:06.085	Core 1	2026.11.12 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021201 lots=0.05000000
+DK	0	15:36:06.085	Core 1	2026.11.12 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021201 lots=0.05000000
+RJ	0	15:36:06.085	Core 1	2026.11.12 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.12 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=30 position=30 exposure_magic=26021201 lots=0.05000000
+LQ	0	15:36:06.085	Core 1	2026.11.12 09:41:02   stop loss triggered #30 sell 0.05 EURUSD 1.10707 sl: 1.10799 tp: 1.10569 [#31 buy 0.05 EURUSD at 1.10799]
+IQ	0	15:36:06.085	Core 1	2026.11.12 09:41:02   deal #31 buy 0.05 EURUSD at 1.10799 done (based on order #31)
+ER	0	15:36:06.085	Core 1	2026.11.12 09:41:02   deal performed [#31 buy 0.05 EURUSD at 1.10799]
+LD	0	15:36:06.085	Core 1	2026.11.12 09:41:02   order performed buy 0.05 at 1.10799 [#31 buy 0.05 EURUSD at 1.10799]
+NH	0	15:36:06.085	Core 1	2026.11.12 09:41:02   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.10707 fill=1.10799 SL=1.10799 TP=1.10569 lots=0.05000000
+GR	0	15:36:06.085	Core 1	2026.11.13 00:00:00   ORB [EURUSD / 26021201] Broker day 20261113 equity baseline 988.98
+NJ	0	15:36:06.085	Core 1	2026.11.13 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261113 range high=1.10597 low=1.10550 server [2026.11.13 08:00,2026.11.13 08:30)
+OO	0	15:36:06.085	Core 1	2026.11.13 08:40:00   ORB [EURUSD / 26021201] PASS session weekday
+HE	0	15:36:06.085	Core 1	2026.11.13 08:40:00   ORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00
+RG	0	15:36:06.085	Core 1	2026.11.13 08:40:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+JG	0	15:36:06.085	Core 1	2026.11.13 09:00:00   ORB [EURUSD / 26021201] PASS session weekday
+NO	0	15:36:06.085	Core 1	2026.11.13 09:00:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+MN	0	15:36:06.085	Core 1	2026.11.13 09:00:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+NN	0	15:36:06.085	Core 1	2026.11.13 10:15:00   ORB [EURUSD / 26021201] PASS session weekday
+JD	0	15:36:06.085	Core 1	2026.11.13 10:15:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+II	0	15:36:06.085	Core 1	2026.11.13 10:15:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+NE	0	15:36:06.085	Core 1	2026.11.13 11:05:00   ORB [EURUSD / 26021201] PASS session weekday
+JM	0	15:36:06.085	Core 1	2026.11.13 11:05:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+IP	0	15:36:06.085	Core 1	2026.11.13 11:05:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+RL	0	15:36:06.085	Core 1	2026.11.13 11:45:00   ORB [EURUSD / 26021201] PASS session weekday
+MI	0	15:36:06.085	Core 1	2026.11.13 11:45:00   ORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00
+KF	0	15:36:06.085	Core 1	2026.11.13 11:45:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+EQ	0	15:36:06.085	Core 1	2026.11.13 11:45:00   ORB [EURUSD / 26021201] ORB|0|20261113 confirmed close crossing SHORT
+MP	0	15:36:06.085	Core 1	2026.11.13 11:45:00   ORB [EURUSD / 26021201] SIZING budget=4.94490000 final_volume=0.07000000 native_SL_loss=4.69000000 entry=1.10530 SL=1.10597 currency=USD
+DD	0	15:36:06.085	Core 1	2026.11.13 11:45:00   market sell 0.07 EURUSD sl: 1.10597 tp: 1.10429 (1.10530 / 1.10540)
+HH	0	15:36:06.085	Core 1	2026.11.13 11:45:00   deal #32 sell 0.07 EURUSD at 1.10530 done (based on order #32)
+OF	0	15:36:06.085	Core 1	2026.11.13 11:45:00   deal performed [#32 sell 0.07 EURUSD at 1.10530]
+QO	0	15:36:06.085	Core 1	2026.11.13 11:45:00   order performed sell 0.07 at 1.10530 [#32 sell 0.07 EURUSD at 1.10530]
+IP	0	15:36:06.085	Core 1	2026.11.13 11:45:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261113 SELL entry=1.10530 SL=1.10597 TP=1.10429 lots=0.07000000
+PO	0	15:36:06.085	Core 1	2026.11.13 11:45:00   ORB [EURUSD / 26021201] Recovered position 32 original risk=0.00067
+FL	0	15:36:06.085	Core 1	2026.11.13 11:45:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.10530 fill=1.10530 SL=1.10597 TP=1.10429 lots=0.07000000
+RD	0	15:36:06.085	Core 1	2026.11.13 11:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 11:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+LF	0	15:36:06.085	Core 1	2026.11.13 11:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 11:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+NH	0	15:36:06.085	Core 1	2026.11.13 12:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+HJ	0	15:36:06.085	Core 1	2026.11.13 12:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+JL	0	15:36:06.085	Core 1	2026.11.13 12:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+DN	0	15:36:06.085	Core 1	2026.11.13 12:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+FP	0	15:36:06.085	Core 1	2026.11.13 12:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+PS	0	15:36:06.085	Core 1	2026.11.13 12:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+RE	0	15:36:06.085	Core 1	2026.11.13 12:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+LG	0	15:36:06.085	Core 1	2026.11.13 12:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+NI	0	15:36:06.085	Core 1	2026.11.13 12:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+HK	0	15:36:06.085	Core 1	2026.11.13 12:45:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+IS	0	15:36:06.085	Core 1	2026.11.13 12:49:35   position modified [#32 sell 0.07 EURUSD 1.10530 sl: 1.10530 tp: 1.10429]
+PJ	0	15:36:06.085	Core 1	2026.11.13 12:49:35   ORB [EURUSD / 26021201] SL improved to 1.10530
+JF	0	15:36:06.085	Core 1	2026.11.13 12:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+DH	0	15:36:06.085	Core 1	2026.11.13 12:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 12:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+FJ	0	15:36:06.085	Core 1	2026.11.13 13:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 13:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+PM	0	15:36:06.085	Core 1	2026.11.13 13:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 13:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+RO	0	15:36:06.085	Core 1	2026.11.13 13:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 13:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+LQ	0	15:36:06.085	Core 1	2026.11.13 13:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 13:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+NS	0	15:36:06.085	Core 1	2026.11.13 13:20:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 13:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+HE	0	15:36:06.085	Core 1	2026.11.13 13:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.13 13:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.07000000
+HJ	0	15:36:06.085	Core 1	2026.11.13 13:29:32   stop loss triggered #32 sell 0.07 EURUSD 1.10530 sl: 1.10530 tp: 1.10429 [#33 buy 0.07 EURUSD at 1.10530]
+NI	0	15:36:06.085	Core 1	2026.11.13 13:29:32   deal #33 buy 0.07 EURUSD at 1.10531 done (based on order #33)
+PK	0	15:36:06.085	Core 1	2026.11.13 13:29:32   deal performed [#33 buy 0.07 EURUSD at 1.10531]
+HM	0	15:36:06.085	Core 1	2026.11.13 13:29:32   order performed buy 0.07 at 1.10531 [#33 buy 0.07 EURUSD at 1.10530]
+LP	0	15:36:06.085	Core 1	2026.11.13 13:29:32   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.10530 fill=1.10531 SL=1.10597 TP=1.10429 lots=0.07000000
+IJ	0	15:36:06.085	Core 1	2026.11.16 00:00:03   ORB [EURUSD / 26021201] Broker day 20261116 equity baseline 988.91
+ME	0	15:36:06.085	Core 1	2026.11.16 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261116 range high=1.10214 low=1.10140 server [2026.11.16 08:00,2026.11.16 08:30)
+FH	0	15:36:06.085	Core 1	2026.11.16 08:35:00   ORB [EURUSD / 26021201] PASS session weekday
+OI	0	15:36:06.085	Core 1	2026.11.16 08:35:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+QQ	0	15:36:06.085	Core 1	2026.11.16 08:35:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+LM	0	15:36:06.085	Core 1	2026.11.16 08:35:00   ORB [EURUSD / 26021201] ORB|0|20261116 confirmed close crossing SHORT
+LO	0	15:36:06.085	Core 1	2026.11.16 08:35:00   ORB [EURUSD / 26021201] SIZING budget=4.94455000 final_volume=0.04000000 native_SL_loss=4.08000000 entry=1.10112 SL=1.10214 currency=USD
+II	0	15:36:06.085	Core 1	2026.11.16 08:35:00   market sell 0.04 EURUSD sl: 1.10214 tp: 1.09959 (1.10112 / 1.10119)
+GL	0	15:36:06.085	Core 1	2026.11.16 08:35:00   deal #34 sell 0.04 EURUSD at 1.10112 done (based on order #34)
+NR	0	15:36:06.085	Core 1	2026.11.16 08:35:00   deal performed [#34 sell 0.04 EURUSD at 1.10112]
+QS	0	15:36:06.085	Core 1	2026.11.16 08:35:00   order performed sell 0.04 at 1.10112 [#34 sell 0.04 EURUSD at 1.10112]
+OL	0	15:36:06.085	Core 1	2026.11.16 08:35:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261116 SELL entry=1.10112 SL=1.10214 TP=1.09959 lots=0.04000000
+RS	0	15:36:06.085	Core 1	2026.11.16 08:35:00   ORB [EURUSD / 26021201] Recovered position 34 original risk=0.00102
+KS	0	15:36:06.085	Core 1	2026.11.16 08:35:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.10112 fill=1.10112 SL=1.10214 TP=1.09959 lots=0.04000000
+CS	0	15:36:06.085	Core 1	2026.11.16 08:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 08:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+QR	0	15:36:06.085	Core 1	2026.11.16 08:45:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 08:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+OD	0	15:36:06.085	Core 1	2026.11.16 08:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+MF	0	15:36:06.085	Core 1	2026.11.16 08:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+KH	0	15:36:06.085	Core 1	2026.11.16 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+IJ	0	15:36:06.085	Core 1	2026.11.16 09:05:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:05:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+GL	0	15:36:06.085	Core 1	2026.11.16 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+EN	0	15:36:06.085	Core 1	2026.11.16 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+CP	0	15:36:06.085	Core 1	2026.11.16 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+QS	0	15:36:06.085	Core 1	2026.11.16 09:25:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:25:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+OE	0	15:36:06.085	Core 1	2026.11.16 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+MG	0	15:36:06.085	Core 1	2026.11.16 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+KI	0	15:36:06.085	Core 1	2026.11.16 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.16 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=34 position=34 exposure_magic=26021201 lots=0.04000000
+HF	0	15:36:06.085	Core 1	2026.11.16 09:41:14   stop loss triggered #34 sell 0.04 EURUSD 1.10112 sl: 1.10214 tp: 1.09959 [#35 buy 0.04 EURUSD at 1.10214]
+OM	0	15:36:06.085	Core 1	2026.11.16 09:41:14   deal #35 buy 0.04 EURUSD at 1.10216 done (based on order #35)
+OG	0	15:36:06.085	Core 1	2026.11.16 09:41:14   deal performed [#35 buy 0.04 EURUSD at 1.10216]
+II	0	15:36:06.085	Core 1	2026.11.16 09:41:14   order performed buy 0.04 at 1.10216 [#35 buy 0.04 EURUSD at 1.10214]
+KG	0	15:36:06.085	Core 1	2026.11.16 09:41:14   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.10112 fill=1.10216 SL=1.10214 TP=1.09959 lots=0.04000000
+KE	0	15:36:06.085	Core 1	2026.11.17 00:00:05   ORB [EURUSD / 26021201] Broker day 20261117 equity baseline 984.75
+QI	0	15:36:06.085	Core 1	2026.11.17 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261117 range high=1.10100 low=1.10027 server [2026.11.17 08:00,2026.11.17 08:30)
+RL	0	15:36:06.085	Core 1	2026.11.17 09:40:00   ORB [EURUSD / 26021201] PASS session weekday
+FE	0	15:36:06.085	Core 1	2026.11.17 09:40:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+ME	0	15:36:06.085	Core 1	2026.11.17 09:40:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+KQ	0	15:36:06.085	Core 1	2026.11.17 09:40:00   ORB [EURUSD / 26021201] ORB|0|20261117 confirmed close crossing SHORT
+CS	0	15:36:06.085	Core 1	2026.11.17 09:40:00   ORB [EURUSD / 26021201] SIZING budget=4.92375000 final_volume=0.05000000 native_SL_loss=4.40000000 entry=1.10012 SL=1.10100 currency=USD
+ME	0	15:36:06.085	Core 1	2026.11.17 09:40:00   market sell 0.05 EURUSD sl: 1.10100 tp: 1.09880 (1.10012 / 1.10020)
+CH	0	15:36:06.085	Core 1	2026.11.17 09:40:00   deal #36 sell 0.05 EURUSD at 1.10012 done (based on order #36)
+LF	0	15:36:06.085	Core 1	2026.11.17 09:40:00   deal performed [#36 sell 0.05 EURUSD at 1.10012]
+KO	0	15:36:06.085	Core 1	2026.11.17 09:40:00   order performed sell 0.05 at 1.10012 [#36 sell 0.05 EURUSD at 1.10012]
+QP	0	15:36:06.085	Core 1	2026.11.17 09:40:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261117 SELL entry=1.10012 SL=1.10100 TP=1.09880 lots=0.05000000
+MO	0	15:36:06.085	Core 1	2026.11.17 09:40:00   ORB [EURUSD / 26021201] Recovered position 36 original risk=0.00088
+QO	0	15:36:06.085	Core 1	2026.11.17 09:40:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.10012 fill=1.10012 SL=1.10100 TP=1.09880 lots=0.05000000
+FG	0	15:36:06.085	Core 1	2026.11.17 09:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021201 lots=0.05000000
+DI	0	15:36:06.085	Core 1	2026.11.17 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021201 lots=0.05000000
+RH	0	15:36:06.085	Core 1	2026.11.17 09:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.17 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021201 lots=0.05000000
+PJ	0	15:36:06.085	Core 1	2026.11.17 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021201 lots=0.05000000
+IR	0	15:36:06.085	Core 1	2026.11.17 10:03:10   position modified [#36 sell 0.05 EURUSD 1.10012 sl: 1.10012 tp: 1.09880]
+PM	0	15:36:06.085	Core 1	2026.11.17 10:03:10   ORB [EURUSD / 26021201] SL improved to 1.10012
+NI	0	15:36:06.085	Core 1	2026.11.17 10:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021201 lots=0.05000000
+LK	0	15:36:06.085	Core 1	2026.11.17 10:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021201 lots=0.05000000
+JM	0	15:36:06.085	Core 1	2026.11.17 10:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021201 lots=0.05000000
+HO	0	15:36:06.085	Core 1	2026.11.17 10:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021201 lots=0.05000000
+FQ	0	15:36:06.085	Core 1	2026.11.17 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.17 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=36 position=36 exposure_magic=26021201 lots=0.05000000
+HN	0	15:36:06.085	Core 1	2026.11.17 10:28:54   stop loss triggered #36 sell 0.05 EURUSD 1.10012 sl: 1.10012 tp: 1.09880 [#37 buy 0.05 EURUSD at 1.10012]
+FE	0	15:36:06.085	Core 1	2026.11.17 10:28:54   deal #37 buy 0.05 EURUSD at 1.10016 done (based on order #37)
+LO	0	15:36:06.085	Core 1	2026.11.17 10:28:54   deal performed [#37 buy 0.05 EURUSD at 1.10016]
+IQ	0	15:36:06.085	Core 1	2026.11.17 10:28:54   order performed buy 0.05 at 1.10016 [#37 buy 0.05 EURUSD at 1.10012]
+DL	0	15:36:06.085	Core 1	2026.11.17 10:28:54   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.10012 fill=1.10016 SL=1.10100 TP=1.09880 lots=0.05000000
+DN	0	15:36:06.085	Core 1	2026.11.18 00:00:04   ORB [EURUSD / 26021201] Broker day 20261118 equity baseline 984.55
+LQ	0	15:36:06.085	Core 1	2026.11.18 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261118 range high=1.09828 low=1.09777 server [2026.11.18 08:00,2026.11.18 08:30)
+ND	0	15:36:06.085	Core 1	2026.11.18 08:40:00   ORB [EURUSD / 26021201] PASS session weekday
+FR	0	15:36:06.085	Core 1	2026.11.18 08:40:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+QN	0	15:36:06.085	Core 1	2026.11.18 08:40:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+RI	0	15:36:06.085	Core 1	2026.11.18 08:40:00   ORB [EURUSD / 26021201] ORB|0|20261118 confirmed close crossing SHORT
+QH	0	15:36:06.085	Core 1	2026.11.18 08:40:00   ORB [EURUSD / 26021201] SIZING budget=4.92275000 final_volume=0.08000000 native_SL_loss=4.88000000 entry=1.09767 SL=1.09828 currency=USD
+QL	0	15:36:06.085	Core 1	2026.11.18 08:40:00   market sell 0.08 EURUSD sl: 1.09828 tp: 1.09675 (1.09767 / 1.09775)
+GP	0	15:36:06.085	Core 1	2026.11.18 08:40:00   deal #38 sell 0.08 EURUSD at 1.09767 done (based on order #38)
+JN	0	15:36:06.085	Core 1	2026.11.18 08:40:00   deal performed [#38 sell 0.08 EURUSD at 1.09767]
+EG	0	15:36:06.085	Core 1	2026.11.18 08:40:00   order performed sell 0.08 at 1.09767 [#38 sell 0.08 EURUSD at 1.09767]
+QH	0	15:36:06.085	Core 1	2026.11.18 08:40:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261118 SELL entry=1.09767 SL=1.09828 TP=1.09675 lots=0.08000000
+JG	0	15:36:06.085	Core 1	2026.11.18 08:40:00   ORB [EURUSD / 26021201] Recovered position 38 original risk=0.00061
+KD	0	15:36:06.085	Core 1	2026.11.18 08:40:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.09767 fill=1.09767 SL=1.09828 TP=1.09675 lots=0.08000000
+CL	0	15:36:06.085	Core 1	2026.11.18 08:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 08:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+IN	0	15:36:06.085	Core 1	2026.11.18 08:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 08:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+GP	0	15:36:06.085	Core 1	2026.11.18 08:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+MR	0	15:36:06.085	Core 1	2026.11.18 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+KD	0	15:36:06.085	Core 1	2026.11.18 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+QF	0	15:36:06.085	Core 1	2026.11.18 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+OH	0	15:36:06.085	Core 1	2026.11.18 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+EK	0	15:36:06.085	Core 1	2026.11.18 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+CM	0	15:36:06.085	Core 1	2026.11.18 09:25:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:25:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+IO	0	15:36:06.085	Core 1	2026.11.18 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+GQ	0	15:36:06.085	Core 1	2026.11.18 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+MS	0	15:36:06.085	Core 1	2026.11.18 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+KE	0	15:36:06.085	Core 1	2026.11.18 09:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+QG	0	15:36:06.085	Core 1	2026.11.18 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+MG	0	15:36:06.085	Core 1	2026.11.18 09:51:22   position modified [#38 sell 0.08 EURUSD 1.09767 sl: 1.09767 tp: 1.09675]
+RF	0	15:36:06.085	Core 1	2026.11.18 09:51:22   ORB [EURUSD / 26021201] SL improved to 1.09767
+OR	0	15:36:06.085	Core 1	2026.11.18 09:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+EE	0	15:36:06.085	Core 1	2026.11.18 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.18 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=38 position=38 exposure_magic=26021201 lots=0.08000000
+CJ	0	15:36:06.085	Core 1	2026.11.18 10:02:42   stop loss triggered #38 sell 0.08 EURUSD 1.09767 sl: 1.09767 tp: 1.09675 [#39 buy 0.08 EURUSD at 1.09767]
+FJ	0	15:36:06.085	Core 1	2026.11.18 10:02:42   deal #39 buy 0.08 EURUSD at 1.09767 done (based on order #39)
+RK	0	15:36:06.085	Core 1	2026.11.18 10:02:42   deal performed [#39 buy 0.08 EURUSD at 1.09767]
+CM	0	15:36:06.085	Core 1	2026.11.18 10:02:42   order performed buy 0.08 at 1.09767 [#39 buy 0.08 EURUSD at 1.09767]
+NS	0	15:36:06.085	Core 1	2026.11.18 10:02:42   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.09767 fill=1.09767 SL=1.09828 TP=1.09675 lots=0.08000000
+MI	0	15:36:06.085	Core 1	2026.11.19 00:00:03   ORB [EURUSD / 26021201] Broker day 20261119 equity baseline 984.55
+PE	0	15:36:06.085	Core 1	2026.11.19 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261119 range high=1.09681 low=1.09626 server [2026.11.19 08:00,2026.11.19 08:30)
+IH	0	15:36:06.085	Core 1	2026.11.19 09:05:00   ORB [EURUSD / 26021201] PASS session weekday
+II	0	15:36:06.085	Core 1	2026.11.19 09:05:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+FL	0	15:36:06.085	Core 1	2026.11.19 09:05:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+JO	0	15:36:06.085	Core 1	2026.11.19 09:15:00   ORB [EURUSD / 26021201] PASS session weekday
+JF	0	15:36:06.085	Core 1	2026.11.19 09:15:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+EG	0	15:36:06.085	Core 1	2026.11.19 09:15:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+HI	0	15:36:06.085	Core 1	2026.11.20 00:00:04   ORB [EURUSD / 26021201] Broker day 20261120 equity baseline 984.55
+ED	0	15:36:06.085	Core 1	2026.11.20 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261120 range high=1.09842 low=1.09765 server [2026.11.20 08:00,2026.11.20 08:30)
+II	0	15:36:06.085	Core 1	2026.11.20 08:35:00   ORB [EURUSD / 26021201] PASS session weekday
+IH	0	15:36:06.085	Core 1	2026.11.20 08:35:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+FM	0	15:36:06.085	Core 1	2026.11.20 08:35:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+DP	0	15:36:06.085	Core 1	2026.11.20 08:45:00   ORB [EURUSD / 26021201] PASS session weekday
+DQ	0	15:36:06.085	Core 1	2026.11.20 08:45:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+GD	0	15:36:06.085	Core 1	2026.11.20 08:45:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+JG	0	15:36:06.085	Core 1	2026.11.20 09:35:00   ORB [EURUSD / 26021201] PASS session weekday
+KN	0	15:36:06.085	Core 1	2026.11.20 09:35:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+EO	0	15:36:06.085	Core 1	2026.11.20 09:35:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+GN	0	15:36:06.085	Core 1	2026.11.20 09:50:00   ORB [EURUSD / 26021201] PASS session weekday
+NG	0	15:36:06.085	Core 1	2026.11.20 09:50:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+DF	0	15:36:06.085	Core 1	2026.11.20 09:50:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+PE	0	15:36:06.085	Core 1	2026.11.20 10:15:00   ORB [EURUSD / 26021201] PASS session weekday
+PL	0	15:36:06.085	Core 1	2026.11.20 10:15:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+CL	0	15:36:06.085	Core 1	2026.11.20 10:15:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+EN	0	15:36:06.085	Core 1	2026.11.20 10:15:00   ORB [EURUSD / 26021201] ORB|0|20261120 confirmed close crossing SHORT
+QJ	0	15:36:06.085	Core 1	2026.11.20 10:15:00   ORB [EURUSD / 26021201] SIZING budget=4.92275000 final_volume=0.05000000 native_SL_loss=4.65000000 entry=1.09749 SL=1.09842 currency=USD
+IN	0	15:36:06.085	Core 1	2026.11.20 10:15:00   market sell 0.05 EURUSD sl: 1.09842 tp: 1.09609 (1.09749 / 1.09757)
+NO	0	15:36:06.085	Core 1	2026.11.20 10:15:00   deal #40 sell 0.05 EURUSD at 1.09749 done (based on order #40)
+JM	0	15:36:06.085	Core 1	2026.11.20 10:15:00   deal performed [#40 sell 0.05 EURUSD at 1.09749]
+FD	0	15:36:06.085	Core 1	2026.11.20 10:15:00   order performed sell 0.05 at 1.09749 [#40 sell 0.05 EURUSD at 1.09749]
+PI	0	15:36:06.085	Core 1	2026.11.20 10:15:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261120 SELL entry=1.09749 SL=1.09842 TP=1.09609 lots=0.05000000
+NP	0	15:36:06.085	Core 1	2026.11.20 10:15:00   ORB [EURUSD / 26021201] Recovered position 40 original risk=0.00093
+OF	0	15:36:06.085	Core 1	2026.11.20 10:15:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.09749 fill=1.09749 SL=1.09842 TP=1.09609 lots=0.05000000
+DN	0	15:36:06.085	Core 1	2026.11.20 10:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+RQ	0	15:36:06.085	Core 1	2026.11.20 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+PS	0	15:36:06.085	Core 1	2026.11.20 10:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+NE	0	15:36:06.085	Core 1	2026.11.20 10:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+LG	0	15:36:06.085	Core 1	2026.11.20 10:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+JI	0	15:36:06.085	Core 1	2026.11.20 10:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+CE	0	15:36:06.085	Core 1	2026.11.20 10:47:12   position modified [#40 sell 0.05 EURUSD 1.09749 sl: 1.09749 tp: 1.09609]
+CH	0	15:36:06.085	Core 1	2026.11.20 10:47:12   ORB [EURUSD / 26021201] SL improved to 1.09749
+HD	0	15:36:06.085	Core 1	2026.11.20 10:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+FF	0	15:36:06.085	Core 1	2026.11.20 10:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 10:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+DH	0	15:36:06.085	Core 1	2026.11.20 11:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+RK	0	15:36:06.085	Core 1	2026.11.20 11:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+PM	0	15:36:06.085	Core 1	2026.11.20 11:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+NO	0	15:36:06.085	Core 1	2026.11.20 11:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+LQ	0	15:36:06.085	Core 1	2026.11.20 11:20:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+JS	0	15:36:06.085	Core 1	2026.11.20 11:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+HE	0	15:36:06.085	Core 1	2026.11.20 11:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+FG	0	15:36:06.085	Core 1	2026.11.20 11:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+DI	0	15:36:06.085	Core 1	2026.11.20 11:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+RH	0	15:36:06.085	Core 1	2026.11.20 11:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.20 11:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=40 position=40 exposure_magic=26021201 lots=0.05000000
+FG	0	15:36:06.085	Core 1	2026.11.20 11:45:29   stop loss triggered #40 sell 0.05 EURUSD 1.09749 sl: 1.09749 tp: 1.09609 [#41 buy 0.05 EURUSD at 1.09749]
+IO	0	15:36:06.085	Core 1	2026.11.20 11:45:29   deal #41 buy 0.05 EURUSD at 1.09749 done (based on order #41)
+HP	0	15:36:06.085	Core 1	2026.11.20 11:45:29   deal performed [#41 buy 0.05 EURUSD at 1.09749]
+NF	0	15:36:06.085	Core 1	2026.11.20 11:45:29   order performed buy 0.05 at 1.09749 [#41 buy 0.05 EURUSD at 1.09749]
+HF	0	15:36:06.085	Core 1	2026.11.20 11:45:29   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.09749 fill=1.09749 SL=1.09842 TP=1.09609 lots=0.05000000
+FD	0	15:36:06.085	Core 1	2026.11.23 00:00:28   ORB [EURUSD / 26021201] Broker day 20261123 equity baseline 984.55
+DH	0	15:36:06.085	Core 1	2026.11.23 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261123 range high=1.09964 low=1.09912 server [2026.11.23 08:00,2026.11.23 08:30)
+RM	0	15:36:06.085	Core 1	2026.11.23 08:40:00   ORB [EURUSD / 26021201] PASS session weekday
+RD	0	15:36:06.085	Core 1	2026.11.23 08:40:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+MI	0	15:36:06.085	Core 1	2026.11.23 08:40:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+RD	0	15:36:06.085	Core 1	2026.11.23 09:05:00   ORB [EURUSD / 26021201] PASS session weekday
+RM	0	15:36:06.085	Core 1	2026.11.23 09:05:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+MP	0	15:36:06.085	Core 1	2026.11.23 09:05:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CK	0	15:36:06.085	Core 1	2026.11.23 10:20:00   ORB [EURUSD / 26021201] PASS session weekday
+CJ	0	15:36:06.085	Core 1	2026.11.23 10:20:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+PF	0	15:36:06.085	Core 1	2026.11.23 10:20:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+OP	0	15:36:06.085	Core 1	2026.11.23 10:20:00   ORB [EURUSD / 26021201] ORB|0|20261123 confirmed close crossing SHORT
+MP	0	15:36:06.085	Core 1	2026.11.23 10:20:00   ORB [EURUSD / 26021201] SIZING budget=4.92275000 final_volume=0.06000000 native_SL_loss=4.26000000 entry=1.09893 SL=1.09964 currency=USD
+QD	0	15:36:06.085	Core 1	2026.11.23 10:20:00   market sell 0.06 EURUSD sl: 1.09964 tp: 1.09786 (1.09893 / 1.09901)
+PH	0	15:36:06.085	Core 1	2026.11.23 10:20:00   deal #42 sell 0.06 EURUSD at 1.09893 done (based on order #42)
+FF	0	15:36:06.085	Core 1	2026.11.23 10:20:00   deal performed [#42 sell 0.06 EURUSD at 1.09893]
+OO	0	15:36:06.085	Core 1	2026.11.23 10:20:00   order performed sell 0.06 at 1.09893 [#42 sell 0.06 EURUSD at 1.09893]
+NP	0	15:36:06.085	Core 1	2026.11.23 10:20:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261123 SELL entry=1.09893 SL=1.09964 TP=1.09786 lots=0.06000000
+KO	0	15:36:06.085	Core 1	2026.11.23 10:20:00   ORB [EURUSD / 26021201] Recovered position 42 original risk=0.00071
+DL	0	15:36:06.085	Core 1	2026.11.23 10:20:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.09893 fill=1.09893 SL=1.09964 TP=1.09786 lots=0.06000000
+MD	0	15:36:06.085	Core 1	2026.11.23 10:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.23 10:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021201 lots=0.06000000
+GF	0	15:36:06.085	Core 1	2026.11.23 10:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.23 10:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021201 lots=0.06000000
+IH	0	15:36:06.085	Core 1	2026.11.23 10:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.23 10:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=42 position=42 exposure_magic=26021201 lots=0.06000000
+LG	0	15:36:06.085	Core 1	2026.11.23 10:36:52   stop loss triggered #42 sell 0.06 EURUSD 1.09893 sl: 1.09964 tp: 1.09786 [#43 buy 0.06 EURUSD at 1.09964]
+KN	0	15:36:06.085	Core 1	2026.11.23 10:36:52   deal #43 buy 0.06 EURUSD at 1.09964 done (based on order #43)
+DP	0	15:36:06.085	Core 1	2026.11.23 10:36:52   deal performed [#43 buy 0.06 EURUSD at 1.09964]
+PF	0	15:36:06.085	Core 1	2026.11.23 10:36:52   order performed buy 0.06 at 1.09964 [#43 buy 0.06 EURUSD at 1.09964]
+OG	0	15:36:06.085	Core 1	2026.11.23 10:36:52   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.09893 fill=1.09964 SL=1.09964 TP=1.09786 lots=0.06000000
+LE	0	15:36:06.085	Core 1	2026.11.24 00:00:05   ORB [EURUSD / 26021201] Broker day 20261124 equity baseline 980.29
+LH	0	15:36:06.085	Core 1	2026.11.24 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261124 range high=1.09105 low=1.09065 server [2026.11.24 08:00,2026.11.24 08:30)
+FM	0	15:36:06.085	Core 1	2026.11.24 08:50:00   ORB [EURUSD / 26021201] PASS session weekday
+GF	0	15:36:06.085	Core 1	2026.11.24 08:50:00   ORB [EURUSD / 26021201] PASS spread points actual=12.00 max=40.00
+OD	0	15:36:06.085	Core 1	2026.11.24 08:50:00   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+MF	0	15:36:06.085	Core 1	2026.11.24 08:50:00   ORB [EURUSD / 26021201] ORB|0|20261124 confirmed close crossing SHORT
+IR	0	15:36:06.085	Core 1	2026.11.24 08:50:00   ORB [EURUSD / 26021201] SIZING budget=4.90145000 final_volume=0.06000000 native_SL_loss=4.50000000 entry=1.09030 SL=1.09105 currency=USD
+KF	0	15:36:06.085	Core 1	2026.11.24 08:50:00   market sell 0.06 EURUSD sl: 1.09105 tp: 1.08917 (1.09030 / 1.09042)
+PG	0	15:36:06.085	Core 1	2026.11.24 08:50:00   deal #44 sell 0.06 EURUSD at 1.09030 done (based on order #44)
+HE	0	15:36:06.085	Core 1	2026.11.24 08:50:00   deal performed [#44 sell 0.06 EURUSD at 1.09030]
+NL	0	15:36:06.085	Core 1	2026.11.24 08:50:00   order performed sell 0.06 at 1.09030 [#44 sell 0.06 EURUSD at 1.09030]
+GQ	0	15:36:06.085	Core 1	2026.11.24 08:50:00   ORB [EURUSD / 26021201] Accepted ORB|0|20261124 SELL entry=1.09030 SL=1.09105 TP=1.08917 lots=0.06000000
+NH	0	15:36:06.085	Core 1	2026.11.24 08:50:00   ORB [EURUSD / 26021201] Recovered position 44 original risk=0.00075
+KN	0	15:36:06.085	Core 1	2026.11.24 08:50:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.09030 fill=1.09030 SL=1.09105 TP=1.08917 lots=0.06000000
+EF	0	15:36:06.085	Core 1	2026.11.24 08:55:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 08:55:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+OI	0	15:36:06.085	Core 1	2026.11.24 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+QK	0	15:36:06.085	Core 1	2026.11.24 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+KM	0	15:36:06.085	Core 1	2026.11.24 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+MO	0	15:36:06.085	Core 1	2026.11.24 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+GQ	0	15:36:06.085	Core 1	2026.11.24 09:20:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:20:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+IS	0	15:36:06.085	Core 1	2026.11.24 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+CE	0	15:36:06.085	Core 1	2026.11.24 09:30:02   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:30:02 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+EG	0	15:36:06.085	Core 1	2026.11.24 09:35:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:35:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+OF	0	15:36:06.085	Core 1	2026.11.24 09:40:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:40:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+QH	0	15:36:06.085	Core 1	2026.11.24 09:45:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:45:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+KJ	0	15:36:06.085	Core 1	2026.11.24 09:50:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:50:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+ML	0	15:36:06.085	Core 1	2026.11.24 09:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 09:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+GN	0	15:36:06.085	Core 1	2026.11.24 10:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2026.11.24 10:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=44 position=44 exposure_magic=26021201 lots=0.06000000
+JM	0	15:36:06.085	Core 1	2026.11.24 10:03:08   stop loss triggered #44 sell 0.06 EURUSD 1.09030 sl: 1.09105 tp: 1.08917 [#45 buy 0.06 EURUSD at 1.09105]
+GD	0	15:36:06.085	Core 1	2026.11.24 10:03:08   deal #45 buy 0.06 EURUSD at 1.09106 done (based on order #45)
+FN	0	15:36:06.085	Core 1	2026.11.24 10:03:08   deal performed [#45 buy 0.06 EURUSD at 1.09106]
+CP	0	15:36:06.085	Core 1	2026.11.24 10:03:08   order performed buy 0.06 at 1.09106 [#45 buy 0.06 EURUSD at 1.09105]
+HM	0	15:36:06.085	Core 1	2026.11.24 10:03:08   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.09030 fill=1.09106 SL=1.09105 TP=1.08917 lots=0.06000000
+LO	0	15:36:06.085	Core 1	2026.11.25 00:00:02   ORB [EURUSD / 26021201] Broker day 20261125 equity baseline 975.73
+QN	0	15:36:06.085	Core 1	2026.11.25 08:30:00   ORB [EURUSD / 26021201] ORB|0|20261125 range high=1.09422 low=1.09323 server [2026.11.25 08:00,2026.11.25 08:30)
+GS	0	15:36:06.085	Core 1	2026.11.25 09:55:00   ORB [EURUSD / 26021201] PASS session weekday
+GR	0	15:36:06.085	Core 1	2026.11.25 09:55:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+DS	0	15:36:06.085	Core 1	2026.11.25 09:55:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+PJ	0	15:36:06.085	Core 1	2026.11.25 10:45:00   ORB [EURUSD / 26021201] PASS session weekday
+EK	0	15:36:06.085	Core 1	2026.11.25 10:45:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+KJ	0	15:36:06.085	Core 1	2026.11.25 10:45:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+KQ	0	15:36:06.085	Core 1	final balance 975.73 USD
+LE	0	15:36:06.085	Core 1	EURUSD,M5: 2970345 ticks, 7432 bars generated. Environment synchronized in 0:00:18.177. Test passed in 0:00:02.805 (including ticks preprocessing 0:00:00.359).
+GQ	0	15:36:06.085	Core 1	EURUSD,M5: total time from login to stop testing 0:00:20.982 (including 0:00:18.177 for history data synchronization)
+GM	0	15:36:06.085	Core 1	186 Mb memory used including 50 Mb of history data, 64 Mb of tick data
+KL	0	15:36:06.085	Core 1	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261129.log" written
+PO	0	15:36:06.155	Tester	automatic testing finished
+EJ	0	15:36:06.156	Core 1	connection closed

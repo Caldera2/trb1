@@ -1,0 +1,10 @@
+{
+  "reason": "original launcher handed config to MT5 updater; report completed under replacement child",
+  "captured_utc": "2026-12-01T06:29:16.485772+00:00",
+  "source_log": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\detail_terminal\\Tester\\logs\\20261201.log",
+  "source_log_sha256": "0f09a7c817625e6f86bf3a57628fd10d0f68ba704fe9bb25d4084a266b9b110d",
+  "start_line_one_based": 2837,
+  "segment_sha256": "0d2127950e18def652ea33868970c4e05fac056f14ff374d4089b978821bce6a",
+  "report_sha256": "a6f9f0c8ee4ee56278da21ffb6fe645b3f6e5b58a172c976e149838bd96b61a4",
+  "case_was_not_rerun": true
+}

@@ -1,0 +1,12 @@
+{
+  "control": {
+    "counts_add_up": true,
+    "pair_net_reconciles": true,
+    "stress_reconciles": true
+  },
+  "london_anchor": {
+    "counts_add_up": true,
+    "pair_net_reconciles": true,
+    "stress_reconciles": true
+  }
+}

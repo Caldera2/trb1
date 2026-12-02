@@ -1,0 +1,4 @@
+GR	0	15:42:00.611	Tester	"ORB_EA.ex5" X64
+OS	0	15:42:01.778	Tester	USDJPY,M5 (Headway-Demo): testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00
+KS	0	15:42:08.924	Core 1	expert file added: Experts\ORB_EA.ex5. 140824 bytes loaded
+NS	0	15:42:08.924	Core 1	USDJPY,M5: testing of Experts\ORB_EA.ex5 from 2026.07.22 00:00 to 2026.10.21 00:00 started with inputs:

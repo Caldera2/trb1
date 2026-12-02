@@ -1,0 +1,17 @@
+{
+  "window": "earlier",
+  "symbol": "USDJPY",
+  "variant": "control_2R",
+  "history_quality": "100% real ticks",
+  "bars": 17940,
+  "ticks": 18511959,
+  "trades": 41,
+  "wins": 16,
+  "losses": 20,
+  "net": 61.24,
+  "gross_wins": 148.87,
+  "gross_losses": 87.63,
+  "profit_factor": 1.7,
+  "relative_equity_dd_pct": 4.01,
+  "net_after_extra_cost": 41.43
+}

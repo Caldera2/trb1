@@ -1,0 +1,28 @@
+{
+  "study_id": "entry_quality_2026-11-30",
+  "reference_build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "reference_source_sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+  "symbols": ["EURUSD", "GBPUSD", "USDJPY"],
+  "development_end_exclusive": ["2025.07.01", "2026.01.01"],
+  "untouched_future_end_exclusive": ["2026.12.01", "2027.06.01"],
+  "deposit_each": 993,
+  "delay_ms": 250,
+  "extra_round_trip_cost_per_lot": 7,
+  "variants": {
+    "control": {"InpResearchSpreadStop": "false"},
+    "spread_stop_15pct": {"InpResearchSpreadStop": "true"},
+    "cutoff_10_server": {"InpResearchSpreadStop": "false", "InpCutoffA": "10:00"}
+  },
+  "acceptance": {
+    "minimum_control_trades": 150,
+    "minimum_retention_pct": 75,
+    "minimum_stressed_winrate_gain_pp": 3,
+    "minimum_stressed_net_gain": 25,
+    "require_positive_stressed_net": true,
+    "no_pair_dd_increase": true,
+    "no_pooled_average_stressed_loss_increase": true,
+    "no_error_increase": true,
+    "require_frozen_deal_order_parity": true
+  },
+  "status": "preregistered_exploratory_not_validation_no_deployment"
+}

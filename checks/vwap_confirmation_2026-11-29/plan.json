@@ -1,0 +1,49 @@
+{
+  "study_id": "vwap_confirmation_2026-11-29",
+  "registered_utc_date": "2026-11-29",
+  "hypothesis": "The existing session VWAP direction filter may improve ORB breakout quality by requiring the signal close to be on the correct side of M1 tick-volume VWAP.",
+  "candidate": "InpVWAPFilter=true",
+  "control": "InpVWAPFilter=false",
+  "only_input_difference": "InpVWAPFilter",
+  "build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "source_sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+  "symbols": ["EURUSD", "GBPUSD", "USDJPY"],
+  "deposit_usd_per_independent_run": 993,
+  "risk_percent": 0.5,
+  "date_ranges_end_exclusive": {
+    "full": ["2025.01.06", "2025.07.01"],
+    "half1": ["2025.01.06", "2025.04.01"],
+    "half2": ["2025.04.01", "2025.07.01"]
+  },
+  "execution": "M5, every tick based on real ticks, 250 ms delay, original spread/swap/commission, plus 7 USD per standard lot round-trip cost stress",
+  "history_download_retry_rule": "Preserve interrupted attempts. The user requested resumption on 2026-11-30; permit one additional exact retry of the unfinished EURUSD control with the same dates, build and inputs. Subsequent planned cases use the registered settings. No replacement period or changed criteria. If history coverage is incomplete, the study remains INCONCLUSIVE.",
+  "pass_criteria": [
+    "At least 150 pooled control trades in full period.",
+    "Candidate retains at least 75% of control trades in full period and both halves.",
+    "Cost-adjusted pooled win rate improves by >=3 percentage points in full period and is not lower in either half.",
+    "At least 2 of 3 pairs improve full-period cost-adjusted win rate; no pair declines by more than 2 percentage points.",
+    "Candidate pooled net after cost stress is positive and >=25 USD above control in full period; candidate is not below control in either half.",
+    "No pair has higher native relative equity drawdown in full period or either half.",
+    "No increase in order-management errors, rejected orders or invalid stops.",
+    "All runs have 100% History Quality, complete native tick coverage, identical A/B bar and tick counts, >=3000 bars per pair full period and >=1200 per pair in each half.",
+    "Native tester input audit confirms InpVWAPFilter is the sole A/B input difference."
+  ],
+  "deployment": "Research only. No demo or live changes, even if this candidate passes, without a separate decision.",
+  "amendment_log": [
+    {
+      "date": "2026-11-29",
+      "reason": "The first EURUSD control attempt stopped before strategy testing: Headway disconnected during the M1 history download after 90%, then the tester reported a history timeout and no history data.",
+      "change": "Allow one exact retry after reauthorization, preserving the interrupted attempt. No symbol, date, input, cost assumption, pass threshold, or strategy metric from that attempt is changed or scored."
+    },
+    {
+      "date": "2026-11-29",
+      "reason": "The first retry also stopped before strategy testing: tick download reached 60%, then the Headway connection dropped and MT5 canceled the download. The user explicitly requested another retry.",
+      "change": "Allow one additional exact retry of the same full EURUSD control period, preserving both prior attempts. No symbol, date, input, cost assumption, pass threshold, or strategy metric is changed or scored."
+    },
+    {
+      "date": "2026-11-30",
+      "reason": "The additional retry stopped before strategy testing after the connection dropped during the tick download. The user requested the next step: finish downloading history and run the comparison.",
+      "change": "Permit one exact additional retry of the unfinished EURUSD control after the existing session guard permits a launch. Preserve earlier attempts. No dates, inputs, costs, or pass criteria change."
+    }
+  ]
+}

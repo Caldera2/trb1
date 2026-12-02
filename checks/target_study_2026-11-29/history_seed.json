@@ -1,0 +1,32 @@
+[
+  {
+    "file": "ticks/EURUSD/202610.tkc",
+    "sha256": "31e55e15e9634c4f75891fdcf57a61968bb1ea60bd24b460ea3bce00ab1fa1b6",
+    "bytes": 14395951
+  },
+  {
+    "file": "ticks/EURUSD/202611.tkc",
+    "sha256": "edce1de384ca49dd6ab8c6bb7c0cb097ac8644212f1760cf306cae58eb87efa1",
+    "bytes": 12371711
+  },
+  {
+    "file": "ticks/GBPUSD/202610.tkc",
+    "sha256": "5e3aa6135decc5957742f9b214fbdfa5e8cbefb39c58c71e92c3fdc8715a9c1a",
+    "bytes": 12323299
+  },
+  {
+    "file": "ticks/GBPUSD/202611.tkc",
+    "sha256": "d8ed114ab5c1128239a8e0a94827cf47247b05b8225a8e335396eeb625032182",
+    "bytes": 11766627
+  },
+  {
+    "file": "ticks/USDJPY/202610.tkc",
+    "sha256": "5e9d0537e7e580205401e0f97bd4dc7f52d765c5f0e4a4905811a618f1becd69",
+    "bytes": 33061932
+  },
+  {
+    "file": "ticks/USDJPY/202611.tkc",
+    "sha256": "24cfe741dac86203eeb6a2cd735ee4e2cc5c14212834b5deeeb2fe70ebffe8aa",
+    "bytes": 16110666
+  }
+]

@@ -1,0 +1,25 @@
+OR	0	22:01:13.730	Terminal	updating C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal\MQL5 folder
+JG	0	22:01:13.730	Terminal	191 files updated
+ER	0	22:01:13.773	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\study\development\EURUSD\control\tester.ini"
+GK	0	22:01:13.805	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+HO	0	22:01:13.805	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 4 / 237 Gb disk, UAC, GMT+1
+KH	0	22:01:13.805	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal
+QM	0	22:01:13.805	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\study\development\EURUSD\control\tester.ini
+CJ	3	22:01:13.807	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+JH	0	22:01:13.808	Compiler	full recompilation has been started
+EL	2	22:01:26.551	Network	'5636781': no connection to Headway-Demo
+RG	2	22:02:03.130	Tester	not synchronized with trade server
+NL	2	22:02:03.192	Tester	terminal is not synchronized with the trade server before start automatic testing [1]
+JO	0	22:02:03.215	Tester	automatic testing started
+PF	0	22:02:19.213	Network	'5636781': authorized on Headway-Demo through DE-2103
+NM	0	22:02:19.213	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 22:52:30
+LL	0	22:02:19.869	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+KR	0	22:02:19.869	Network	'5636781': trading has been enabled, demo account - hedging mode
+EG	0	22:02:19.869	Network	'5636781': balance management has been disabled - demo account
+MG	0	22:02:21.210	Network	'5636781': scanning network for access points
+IO	0	22:02:35.933	Compiler	full recompilation has been finished:  131 file(s) compiled
+JE	0	22:04:06.194	Tester	last test passed with result "successfully finished" in 0:00:07.434
+HK	0	22:04:06.364	Terminal	exit with code 0
+DD	0	22:04:06.376	Network	'5636781': disconnected from Headway-Demo
+JQ	0	22:04:06.452	Terminal	stopped with 0
+RE	0	22:04:09.690	Terminal	shutdown with 0

@@ -1,0 +1,19 @@
+{
+  "symbol": "GBPUSD",
+  "variant": "candidate_20pt",
+  "window": "holdout",
+  "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\breakout_confirmation_2026-11-29\\holdout\\GBPUSD\\candidate_20pt\\report.htm",
+  "report_sha256": "060adee41fd284c8f9b71ff24be2b9530837c29ec361c0dd9eb6cf0eab0fc993",
+  "reused_control": false,
+  "history_quality": "100% real ticks",
+  "bars": 4016,
+  "ticks": 2467802,
+  "trades": 12,
+  "wins": 1,
+  "losses": 7,
+  "net": -17.05,
+  "gross_wins": 9.84,
+  "gross_losses": 26.89,
+  "relative_equity_dd_pct": 2.57,
+  "net_after_extra_cost": -21.11
+}

@@ -1,0 +1,702 @@
+[
+  {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\logs\\20261123.log",
+    "sha256_at_capture": "c6627cbccb02bc4e198b18fa1eb1a0a92577bbad01e0222cae5f9805af51f3ff",
+    "bytes": 114268,
+    "excerpt": [
+      {
+        "line": 13,
+        "text": "GG\t0\t09:47:54.349\tExperts\texpert Equity_Logger (USDCAD,M5) loaded successfully"
+      },
+      {
+        "line": 14,
+        "text": "QO\t0\t09:47:58.675\tNetwork\t'5636781': authorized on Headway-Demo through UK-2100 (ping: 145.88 ms, build 6230)"
+      },
+      {
+        "line": 16,
+        "text": "JO\t0\t09:48:48.944\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads"
+      },
+      {
+        "line": 24,
+        "text": "LQ\t0\t09:50:13.017\tNetwork\t'5636781': authorized on Headway-Demo through DE-2103 (ping: 213.22 ms, build 6230)"
+      },
+      {
+        "line": 26,
+        "text": "NN\t0\t09:50:23.335\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads"
+      },
+      {
+        "line": 33,
+        "text": "ED\t0\t09:52:10.750\tNetwork\t'5636781': authorized on Headway-Demo through UK-2101 (ping: 167.96 ms, build 6230)"
+      },
+      {
+        "line": 35,
+        "text": "EJ\t0\t09:52:12.495\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 301 symbols, 0 spreads"
+      },
+      {
+        "line": 57,
+        "text": "QP\t0\t11:26:41.619\tNetwork\t'5636781': disconnected from Headway-Demo"
+      },
+      {
+        "line": 58,
+        "text": "IJ\t0\t11:26:42.355\tExperts\texpert Equity_Logger (USDCAD,M5) removed"
+      },
+      {
+        "line": 59,
+        "text": "IQ\t0\t11:26:42.412\tExperts\texpert Equity_Logger (USDCAD,M5) loaded successfully"
+      },
+      {
+        "line": 66,
+        "text": "IL\t2\t11:26:42.624\tExperts\tinitializing of Equity_Logger (USDCAD,M5) failed with code 1"
+      },
+      {
+        "line": 67,
+        "text": "CJ\t0\t11:26:42.643\tExperts\texpert Equity_Logger (USDCAD,M5) removed"
+      },
+      {
+        "line": 68,
+        "text": "CM\t3\t11:26:42.873\tExperts\tautomated trading is disabled because the account has been changed"
+      },
+      {
+        "line": 69,
+        "text": "RK\t2\t11:26:44.634\tNetwork\t'6533241': authorization on Headway-Demo failed (Invalid account)"
+      },
+      {
+        "line": 78,
+        "text": "RM\t0\t11:28:07.449\tNetwork\t'6533241': authorized on Headway-Demo through DE-2103"
+      },
+      {
+        "line": 79,
+        "text": "IJ\t0\t11:28:08.666\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 320 symbols, 0 spreads"
+      },
+      {
+        "line": 87,
+        "text": "LQ\t0\t11:29:04.045\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100 (ping: 151.23 ms, build 6230)"
+      },
+      {
+        "line": 89,
+        "text": "GI\t0\t11:29:13.223\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 320 symbols, 0 spreads"
+      },
+      {
+        "line": 104,
+        "text": "GH\t0\t13:01:43.858\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101 (ping: 159.77 ms, build 6230)"
+      },
+      {
+        "line": 106,
+        "text": "OJ\t0\t13:02:45.977\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100 (ping: 154.23 ms, build 6230)"
+      },
+      {
+        "line": 108,
+        "text": "DP\t0\t13:02:46.624\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 3 orders, 320 symbols, 0 spreads"
+      },
+      {
+        "line": 115,
+        "text": "JN\t0\t14:10:31.655\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100 (ping: 160.94 ms, build 6230)"
+      },
+      {
+        "line": 117,
+        "text": "OL\t0\t14:10:33.074\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 1 positions, 2 orders, 320 symbols, 0 spreads"
+      },
+      {
+        "line": 124,
+        "text": "DR\t0\t14:11:08.842\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101 (ping: 160.69 ms, build 6230)"
+      },
+      {
+        "line": 126,
+        "text": "NI\t0\t14:11:09.332\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 1 positions, 2 orders, 320 symbols, 0 spreads"
+      },
+      {
+        "line": 131,
+        "text": "OF\t0\t15:28:53.161\tNetwork\t'6533241': authorized on Headway-Demo through NY-2102 (ping: 287.52 ms, build 6230)"
+      },
+      {
+        "line": 133,
+        "text": "ID\t0\t15:28:55.062\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 320 symbols, 0 spreads"
+      },
+      {
+        "line": 140,
+        "text": "EJ\t0\t15:29:32.803\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100 (ping: 154.86 ms, build 6230)"
+      },
+      {
+        "line": 142,
+        "text": "HQ\t0\t15:29:33.419\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 320 symbols, 0 spreads"
+      },
+      {
+        "line": 151,
+        "text": "KH\t0\t15:37:40.782\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100 (ping: 154.86 ms, build 6230)"
+      },
+      {
+        "line": 153,
+        "text": "HF\t0\t15:37:42.479\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 1 positions, 2 orders, 320 symbols, 0 spreads"
+      },
+      {
+        "line": 371,
+        "text": "MI\t0\t16:56:12.089\tNetwork\t'6533241': authorized on Headway-Demo through DE-2103 (ping: 218.04 ms, build 6230)"
+      },
+      {
+        "line": 373,
+        "text": "JG\t0\t16:56:13.388\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 4 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 397,
+        "text": "GR\t0\t17:21:26.966\tNetwork\t'6533241': authorized on Headway-Demo through DE-2103 (ping: 230.13 ms, build 6230)"
+      },
+      {
+        "line": 399,
+        "text": "GK\t0\t17:21:29.202\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 405,
+        "text": "EI\t0\t17:54:24.347\tNetwork\t'6533241': authorized on Headway-Demo through DE-2103"
+      },
+      {
+        "line": 407,
+        "text": "PF\t0\t17:54:25.562\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 411,
+        "text": "HF\t0\t18:13:25.709\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100"
+      },
+      {
+        "line": 413,
+        "text": "FO\t0\t18:13:26.565\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 420,
+        "text": "HS\t0\t18:14:05.341\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101 (ping: 176.22 ms, build 6230)"
+      },
+      {
+        "line": 422,
+        "text": "HH\t0\t18:14:05.682\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 426,
+        "text": "IE\t0\t18:30:43.453\tNetwork\t'6533241': authorized on Headway-Demo through NY-2102 (ping: 288.72 ms, build 6230)"
+      },
+      {
+        "line": 428,
+        "text": "OE\t0\t18:30:52.542\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 435,
+        "text": "OI\t0\t18:31:44.609\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100 (ping: 152.12 ms, build 6230)"
+      },
+      {
+        "line": 437,
+        "text": "FQ\t0\t18:31:45.672\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 453,
+        "text": "OK\t0\t19:58:24.654\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100 (ping: 152.12 ms, build 6230)"
+      },
+      {
+        "line": 455,
+        "text": "GS\t0\t19:58:25.378\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 463,
+        "text": "KQ\t0\t20:01:12.807\tNetwork\t'6533241': authorized on Headway-Demo through NY-2102 (ping: 315.62 ms, build 6230)"
+      },
+      {
+        "line": 465,
+        "text": "GN\t0\t20:01:14.677\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 472,
+        "text": "PE\t0\t20:02:14.724\tNetwork\t'6533241': authorized on Headway-Demo through DE-2103 (ping: 233.11 ms, build 6230)"
+      },
+      {
+        "line": 474,
+        "text": "JJ\t0\t20:02:16.936\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 478,
+        "text": "MJ\t0\t20:14:59.611\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100"
+      },
+      {
+        "line": 480,
+        "text": "MS\t0\t20:15:01.474\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 487,
+        "text": "CO\t0\t20:16:23.023\tNetwork\t'6533241': authorized on Headway-Demo through NY-2102 (ping: 593.39 ms, build 6230)"
+      },
+      {
+        "line": 489,
+        "text": "KL\t0\t20:16:25.028\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 496,
+        "text": "ER\t0\t20:17:41.919\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101 (ping: 157.98 ms, build 6230)"
+      },
+      {
+        "line": 498,
+        "text": "RH\t0\t20:17:51.076\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 504,
+        "text": "QI\t0\t20:27:04.557\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101"
+      },
+      {
+        "line": 506,
+        "text": "IG\t0\t20:27:15.201\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 511,
+        "text": "KL\t0\t20:30:42.936\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100"
+      },
+      {
+        "line": 513,
+        "text": "QE\t0\t20:30:44.265\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 519,
+        "text": "CJ\t0\t20:39:47.265\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101"
+      },
+      {
+        "line": 521,
+        "text": "QP\t0\t20:40:06.118\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 528,
+        "text": "QQ\t0\t20:42:11.050\tNetwork\t'6533241': authorized on Headway-Demo through DE-2103"
+      },
+      {
+        "line": 530,
+        "text": "KI\t0\t20:42:12.111\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 537,
+        "text": "ME\t0\t20:43:01.703\tNetwork\t'6533241': authorized on Headway-Demo through UK-2100 (ping: 135.04 ms, build 6230)"
+      },
+      {
+        "line": 539,
+        "text": "EJ\t0\t20:43:02.737\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 543,
+        "text": "FH\t0\t21:14:14.547\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101 (ping: 259.75 ms, build 6230)"
+      },
+      {
+        "line": 545,
+        "text": "NG\t0\t21:14:21.493\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 551,
+        "text": "LI\t0\t21:18:19.263\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101 (ping: 254.90 ms, build 6230)"
+      },
+      {
+        "line": 553,
+        "text": "IQ\t0\t21:18:20.323\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 557,
+        "text": "FL\t0\t21:34:05.585\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101 (ping: 254.90 ms, build 6230)"
+      },
+      {
+        "line": 559,
+        "text": "JR\t0\t21:34:10.194\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 563,
+        "text": "LO\t0\t22:04:53.552\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101 (ping: 178.05 ms, build 6230)"
+      },
+      {
+        "line": 565,
+        "text": "OO\t0\t22:05:00.869\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 573,
+        "text": "NG\t0\t22:07:34.551\tNetwork\t'6533241': authorized on Headway-Demo through UK-2101"
+      },
+      {
+        "line": 575,
+        "text": "PM\t0\t22:13:40.650\tNetwork\t'6533241': authorized on Headway-Demo through NY-2102"
+      },
+      {
+        "line": 577,
+        "text": "QJ\t0\t22:14:04.908\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 584,
+        "text": "MJ\t0\t22:15:38.489\tNetwork\t'6533241': authorized on Headway-Demo through NY-2102"
+      },
+      {
+        "line": 586,
+        "text": "FP\t0\t22:15:46.742\tNetwork\t'6533241': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 2 orders, 322 symbols, 0 spreads"
+      },
+      {
+        "line": 594,
+        "text": "EQ\t0\t22:19:51.344\tNetwork\t'6533241': disconnected from Headway-Demo"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261123.log",
+    "sha256_at_capture": "0f70f907fd16db3b9043ec0b115158eecb2ef894d4f21f93e3afe2e0d3f77ffc",
+    "bytes": 94922,
+    "excerpt": [
+      {
+        "line": 1,
+        "text": "PM\t0\t09:48:00.132\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261121 equity baseline 1105.54"
+      },
+      {
+        "line": 3,
+        "text": "JG\t0\t09:48:00.345\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 4,
+        "text": "IH\t0\t09:48:00.345\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261121 equity baseline 1105.54"
+      },
+      {
+        "line": 7,
+        "text": "DQ\t0\t09:48:00.538\tEquity_Logger (USDCAD,M5)\tEQUITY_LOGGER init account=5636781 server=Headway-Demo currency=USD UTC=2026.11.23 08:48:00 broker=2026.11.23 08:48:00 interval_seconds=60"
+      },
+      {
+        "line": 8,
+        "text": "RG\t0\t09:48:00.539\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 10,
+        "text": "FE\t0\t09:48:00.541\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261121 equity baseline 1105.54"
+      },
+      {
+        "line": 12,
+        "text": "MN\t0\t09:48:00.678\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 14,
+        "text": "HL\t0\t09:48:00.691\tEquity_Logger (USDCAD,M5)\tEQUITY_LOGGER file=equity_log_2026-11.csv restored_peak=1116.26000000 last_UTC_minute=29920974"
+      },
+      {
+        "line": 15,
+        "text": "GQ\t0\t09:48:00.691\tEquity_Logger (USDCAD,M5)\tEQUITY_LOGGER ready path=C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\equity_log_2026-11.csv peak=1116.26000000 monitoring_only=true"
+      },
+      {
+        "line": 16,
+        "text": "FJ\t0\t09:51:12.606\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261123 equity baseline 1105.54"
+      },
+      {
+        "line": 17,
+        "text": "MI\t0\t09:51:12.611\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261123 equity baseline 1105.54"
+      },
+      {
+        "line": 20,
+        "text": "DJ\t0\t09:51:12.719\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261123 equity baseline 1105.54"
+      },
+      {
+        "line": 60,
+        "text": "JH\t0\t11:26:42.309\tEquity_Logger (USDCAD,M5)\tEQUITY_LOGGER deinit reason=6 UTC=2026.11.23 10:26:42 final_recorded_peak=1125.78000000"
+      },
+      {
+        "line": 61,
+        "text": "MF\t0\t11:26:42.624\tEquity_Logger (USDCAD,M5)\tEQUITY_LOGGER init account=6533241 server=Headway-Demo currency= UTC=2026.11.23 10:26:42 broker=2026.11.23 12:26:42 interval_seconds=60"
+      },
+      {
+        "line": 62,
+        "text": "JM\t0\t11:26:42.624\tEquity_Logger (USDCAD,M5)\tEQUITY_LOGGER ERROR account identity unavailable or contains CSV delimiters last_error=0"
+      },
+      {
+        "line": 63,
+        "text": "NS\t0\t11:26:42.624\tEquity_Logger (USDCAD,M5)\tEQUITY_LOGGER deinit reason=8 UTC=2026.11.23 10:26:42 final_recorded_peak=0.00000000"
+      },
+      {
+        "line": 64,
+        "text": "RQ\t0\t11:26:42.676\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20240823 equity baseline 1125.78"
+      },
+      {
+        "line": 65,
+        "text": "IL\t0\t11:26:42.726\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20240823 equity baseline 1125.78"
+      },
+      {
+        "line": 66,
+        "text": "QK\t0\t11:26:42.729\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20240823 equity baseline 1125.78"
+      },
+      {
+        "line": 67,
+        "text": "CE\t3\t11:26:42.873\tExperts\tautomated trading is disabled because the account has been changed"
+      },
+      {
+        "line": 68,
+        "text": "ON\t0\t11:26:43.007\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 70,
+        "text": "QS\t0\t11:26:43.044\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 72,
+        "text": "QD\t0\t11:27:04.397\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 74,
+        "text": "GE\t0\t11:28:06.766\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20240823 equity baseline 1125.78"
+      },
+      {
+        "line": 75,
+        "text": "GP\t0\t11:28:06.772\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20240823 equity baseline 1125.78"
+      },
+      {
+        "line": 76,
+        "text": "DO\t0\t11:28:06.786\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20240823 equity baseline 1125.78"
+      },
+      {
+        "line": 77,
+        "text": "QF\t0\t11:28:06.875\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 79,
+        "text": "NK\t0\t11:28:06.875\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 81,
+        "text": "QL\t0\t11:28:06.891\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 83,
+        "text": "HN\t0\t11:28:08.912\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261123 equity baseline 100.00"
+      },
+      {
+        "line": 85,
+        "text": "MN\t0\t11:28:09.314\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261123 equity baseline 100.00"
+      },
+      {
+        "line": 87,
+        "text": "RN\t0\t11:28:11.801\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261123 equity baseline 100.00"
+      },
+      {
+        "line": 217,
+        "text": "LS\t0\t19:58:32.704\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261123 equity baseline 100.00"
+      },
+      {
+        "line": 218,
+        "text": "LL\t0\t19:58:32.705\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261123 equity baseline 100.00"
+      },
+      {
+        "line": 219,
+        "text": "NI\t0\t19:58:32.756\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261123 equity baseline 100.00"
+      },
+      {
+        "line": 220,
+        "text": "QE\t0\t19:58:32.830\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 222,
+        "text": "LN\t0\t19:58:32.900\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 224,
+        "text": "MP\t0\t19:58:34.233\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\logs\\20261130.log",
+    "sha256_at_capture": "35e3643a9ed131d6a72b114cd6422753253f89dcf296e9edd8e1bc79fdda4860",
+    "bytes": 28824,
+    "excerpt": [
+      {
+        "line": 10,
+        "text": "FO\t0\t13:54:39.168\tNetwork\t'5636781': authorized on Headway-Demo through UK-2100"
+      },
+      {
+        "line": 15,
+        "text": "EP\t0\t13:54:39.823\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 22,
+        "text": "RJ\t0\t14:00:13.237\tNetwork\t'5636781': authorized on Headway-Demo through UK-2101 (ping: 145.11 ms, build 6230)"
+      },
+      {
+        "line": 24,
+        "text": "IP\t0\t14:00:14.589\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 31,
+        "text": "GN\t0\t14:00:45.075\tNetwork\t'5636781': authorized on Headway-Demo through UK-2100 (ping: 168.91 ms, build 6230)"
+      },
+      {
+        "line": 33,
+        "text": "RM\t0\t14:00:45.542\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 38,
+        "text": "JQ\t0\t15:32:30.259\tNetwork\t'5636781': authorized on Headway-Demo through NY-2102 (ping: 277.98 ms, build 6230)"
+      },
+      {
+        "line": 40,
+        "text": "JN\t0\t15:32:33.877\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 47,
+        "text": "RD\t0\t15:33:03.341\tNetwork\t'5636781': authorized on Headway-Demo through UK-2100 (ping: 136.07 ms, build 6230)"
+      },
+      {
+        "line": 49,
+        "text": "NJ\t0\t15:33:03.936\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 53,
+        "text": "JG\t0\t16:51:33.468\tNetwork\t'5636781': authorized on Headway-Demo through UK-2100 (ping: 136.07 ms, build 6230)"
+      },
+      {
+        "line": 55,
+        "text": "GG\t0\t16:51:34.132\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 74,
+        "text": "RF\t0\t20:50:21.257\tNetwork\t'5636781': authorized on Headway-Demo through DE-2103 (ping: 201.56 ms, build 6230)"
+      },
+      {
+        "line": 76,
+        "text": "CD\t0\t20:50:27.338\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 84,
+        "text": "RI\t0\t20:52:00.446\tNetwork\t'5636781': authorized on Headway-Demo through UK-2101 (ping: 920.65 ms, build 6230)"
+      },
+      {
+        "line": 86,
+        "text": "HF\t0\t20:52:02.486\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 92,
+        "text": "PF\t0\t20:57:57.492\tNetwork\t'5636781': authorized on Headway-Demo through UK-2101"
+      },
+      {
+        "line": 94,
+        "text": "LL\t0\t20:58:12.469\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 98,
+        "text": "IL\t0\t21:21:42.268\tNetwork\t'5636781': authorized on Headway-Demo through UK-2101"
+      },
+      {
+        "line": 100,
+        "text": "CE\t0\t21:21:44.354\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 104,
+        "text": "KE\t0\t21:35:11.384\tNetwork\t'5636781': authorized on Headway-Demo through NY-2102"
+      },
+      {
+        "line": 106,
+        "text": "LR\t0\t21:35:19.147\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 112,
+        "text": "LM\t0\t21:52:29.834\tNetwork\t'5636781': authorized on Headway-Demo through UK-2100 (ping: 1293.50 ms, build 6230)"
+      },
+      {
+        "line": 114,
+        "text": "MM\t0\t21:52:30.241\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 120,
+        "text": "QO\t0\t22:07:36.840\tNetwork\t'5636781': authorized on Headway-Demo through UK-2100 (ping: 194.14 ms, build 6230)"
+      },
+      {
+        "line": 122,
+        "text": "OO\t0\t22:07:37.300\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 126,
+        "text": "QR\t0\t22:11:48.516\tNetwork\t'5636781': authorized on Headway-Demo through UK-2100 (ping: 194.14 ms, build 6230)"
+      },
+      {
+        "line": 128,
+        "text": "DH\t0\t22:11:50.383\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 133,
+        "text": "ER\t0\t22:25:24.944\tNetwork\t'5636781': authorized on Headway-Demo through NY-2102"
+      },
+      {
+        "line": 135,
+        "text": "NH\t0\t22:25:26.666\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 141,
+        "text": "MI\t0\t22:40:57.006\tNetwork\t'5636781': authorized on Headway-Demo through UK-2101"
+      },
+      {
+        "line": 143,
+        "text": "HF\t0\t22:41:02.107\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      },
+      {
+        "line": 149,
+        "text": "KG\t0\t23:04:38.838\tNetwork\t'5636781': authorized on Headway-Demo through UK-2100"
+      },
+      {
+        "line": 151,
+        "text": "HM\t0\t23:04:45.649\tNetwork\t'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Logs\\20261130.log",
+    "sha256_at_capture": "959535dd11aa2a90e0e71d90fdfbd226cc6e0b74d60a4a6bfa7ba11d81188c72",
+    "bytes": 5384,
+    "excerpt": [
+      {
+        "line": 1,
+        "text": "CM\t0\t13:54:41.980\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261130 equity baseline 1125.78"
+      },
+      {
+        "line": 2,
+        "text": "JH\t0\t13:54:41.993\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261130 equity baseline 1125.78"
+      },
+      {
+        "line": 3,
+        "text": "FG\t0\t13:54:42.039\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261130 equity baseline 1125.78"
+      },
+      {
+        "line": 5,
+        "text": "OK\t0\t13:54:42.265\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 9,
+        "text": "EJ\t0\t13:54:42.721\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 11,
+        "text": "JO\t0\t13:54:42.721\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 13,
+        "text": "OM\t0\t20:50:00.247\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261130 equity baseline 1125.78"
+      },
+      {
+        "line": 14,
+        "text": "DK\t0\t20:50:00.311\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261130 equity baseline 1125.78"
+      },
+      {
+        "line": 15,
+        "text": "EJ\t0\t20:50:00.371\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 17,
+        "text": "OS\t0\t20:50:00.395\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261130 equity baseline 1125.78"
+      },
+      {
+        "line": 18,
+        "text": "CR\t0\t20:50:00.433\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 20,
+        "text": "IG\t0\t20:50:00.513\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Initialized: explicit broker offset 120 minutes, ORB_DST_EU"
+      },
+      {
+        "line": 22,
+        "text": "ME\t0\t23:00:04.958\tORB_EA (EURUSD,M5)\tORB [EURUSD / 26021201] Broker day 20261201 equity baseline 1125.78"
+      },
+      {
+        "line": 23,
+        "text": "GS\t0\t23:05:06.727\tORB_EA (GBPUSD,M5)\tORB [GBPUSD / 26021202] Broker day 20261201 equity baseline 1125.78"
+      },
+      {
+        "line": 24,
+        "text": "FN\t0\t23:05:21.216\tORB_EA (USDJPY,M5)\tORB [USDJPY / 26021203] Broker day 20261201 equity baseline 1125.78"
+      }
+    ]
+  }
+]

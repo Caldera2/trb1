@@ -1,0 +1,23 @@
+{
+  "peer_summary_path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\signal_retry_draft_2026-11-30\\dedicated_results\\summary.json",
+  "peer_summary_sha256": "3096194fc4cc704c26707ed3560b7c1e30084eb5a621afa0619226028422c723",
+  "independent_report_checks": {
+    "logger_13_no_failures": true,
+    "orders_equal": true,
+    "deals_equal": true,
+    "bars_ticks_equal": true,
+    "same_period": true,
+    "same_deposit": true,
+    "sixteen_trades_both": true,
+    "net_equal": true,
+    "reported_real_ticks": true
+  },
+  "scanner_resumed_reported": true,
+  "scanner_pid": 17364,
+  "limits": [
+    "One pair, one month, current worktree baseline versus retry draft; not full frozen regression",
+    "Mock logger lifecycle does not exercise actual account switch or CSV durability",
+    "Scanner original terminal selection not restored or independently confirmed",
+    "No installation or profitability evidence"
+  ]
+}

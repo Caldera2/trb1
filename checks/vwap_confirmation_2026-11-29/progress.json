@@ -1,0 +1,235 @@
+{
+  "plan_sha256": "82a5a94fef5fccffb79140cce8ffe3e02b8d6906a6e7f4da832f27363476ebf0",
+  "state": "running",
+  "completed_case": "half2/USDJPY/candidate",
+  "partial_results": {
+    "full": {
+      "control": {
+        "trades": 293,
+        "wins_after_cost": 74,
+        "win_rate_after_cost_pct": 25.256,
+        "net_after_cost": -162.98
+      },
+      "candidate": {
+        "trades": 292,
+        "wins_after_cost": 73,
+        "win_rate_after_cost_pct": 25.0,
+        "net_after_cost": -168.17
+      },
+      "candidate_trade_retention_pct": 99.66,
+      "win_rate_delta_pp": -0.256,
+      "net_delta_after_cost": -5.19,
+      "pairs": {
+        "EURUSD": {
+          "control_trades": 97,
+          "candidate_trades": 97,
+          "control_win_rate_after_cost_pct": 24.7423,
+          "candidate_win_rate_after_cost_pct": 24.7423,
+          "win_rate_delta_pp": 0.0,
+          "control_net_after_cost": -79.26,
+          "candidate_net_after_cost": -79.26,
+          "drawdown_delta_pp": 0.0,
+          "order_error_delta": {
+            "partial_close_failures": 0,
+            "entry_retcode_rejections": 0,
+            "explicit_invalid_stops": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "close_failures": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "same_history": true
+        },
+        "GBPUSD": {
+          "control_trades": 104,
+          "candidate_trades": 104,
+          "control_win_rate_after_cost_pct": 31.7308,
+          "candidate_win_rate_after_cost_pct": 31.7308,
+          "win_rate_delta_pp": 0.0,
+          "control_net_after_cost": 35.46,
+          "candidate_net_after_cost": 35.46,
+          "drawdown_delta_pp": 0.0,
+          "order_error_delta": {
+            "partial_close_failures": 0,
+            "entry_retcode_rejections": 0,
+            "explicit_invalid_stops": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "close_failures": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "same_history": true
+        },
+        "USDJPY": {
+          "control_trades": 92,
+          "candidate_trades": 91,
+          "control_win_rate_after_cost_pct": 18.4783,
+          "candidate_win_rate_after_cost_pct": 17.5824,
+          "win_rate_delta_pp": -0.8959,
+          "control_net_after_cost": -119.18,
+          "candidate_net_after_cost": -124.37,
+          "drawdown_delta_pp": 0.26,
+          "order_error_delta": {
+            "partial_close_failures": 0,
+            "entry_retcode_rejections": 0,
+            "explicit_invalid_stops": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "close_failures": 0,
+            "vwap_m1_coverage_failures": 1
+          },
+          "same_history": true
+        }
+      }
+    },
+    "half1": {
+      "control": {
+        "trades": 133,
+        "wins_after_cost": 38,
+        "win_rate_after_cost_pct": 28.5714,
+        "net_after_cost": -22.21
+      },
+      "candidate": {
+        "trades": 132,
+        "wins_after_cost": 37,
+        "win_rate_after_cost_pct": 28.0303,
+        "net_after_cost": -26.67
+      },
+      "candidate_trade_retention_pct": 99.25,
+      "win_rate_delta_pp": -0.5411,
+      "net_delta_after_cost": -4.46,
+      "pairs": {
+        "EURUSD": {
+          "control_trades": 42,
+          "candidate_trades": 42,
+          "control_win_rate_after_cost_pct": 35.7143,
+          "candidate_win_rate_after_cost_pct": 35.7143,
+          "win_rate_delta_pp": 0.0,
+          "control_net_after_cost": 23.08,
+          "candidate_net_after_cost": 23.08,
+          "drawdown_delta_pp": 0.0,
+          "order_error_delta": {
+            "partial_close_failures": 0,
+            "entry_retcode_rejections": 0,
+            "explicit_invalid_stops": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "close_failures": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "same_history": true
+        },
+        "GBPUSD": {
+          "control_trades": 48,
+          "candidate_trades": 48,
+          "control_win_rate_after_cost_pct": 33.3333,
+          "candidate_win_rate_after_cost_pct": 33.3333,
+          "win_rate_delta_pp": 0.0,
+          "control_net_after_cost": 31.42,
+          "candidate_net_after_cost": 31.42,
+          "drawdown_delta_pp": 0.0,
+          "order_error_delta": {
+            "partial_close_failures": 0,
+            "entry_retcode_rejections": 0,
+            "explicit_invalid_stops": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "close_failures": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "same_history": true
+        },
+        "USDJPY": {
+          "control_trades": 43,
+          "candidate_trades": 42,
+          "control_win_rate_after_cost_pct": 16.2791,
+          "candidate_win_rate_after_cost_pct": 14.2857,
+          "win_rate_delta_pp": -1.9934,
+          "control_net_after_cost": -76.71,
+          "candidate_net_after_cost": -81.17,
+          "drawdown_delta_pp": 0.45,
+          "order_error_delta": {
+            "partial_close_failures": 0,
+            "entry_retcode_rejections": 0,
+            "explicit_invalid_stops": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "close_failures": 0,
+            "vwap_m1_coverage_failures": 1
+          },
+          "same_history": true
+        }
+      }
+    },
+    "half2": {
+      "control": {
+        "trades": 160,
+        "wins_after_cost": 36,
+        "win_rate_after_cost_pct": 22.5,
+        "net_after_cost": -136.68
+      },
+      "candidate": {
+        "trades": 160,
+        "wins_after_cost": 36,
+        "win_rate_after_cost_pct": 22.5,
+        "net_after_cost": -136.68
+      },
+      "candidate_trade_retention_pct": 100.0,
+      "win_rate_delta_pp": 0.0,
+      "net_delta_after_cost": 0.0,
+      "pairs": {
+        "EURUSD": {
+          "control_trades": 55,
+          "candidate_trades": 55,
+          "control_win_rate_after_cost_pct": 16.3636,
+          "candidate_win_rate_after_cost_pct": 16.3636,
+          "win_rate_delta_pp": 0.0,
+          "control_net_after_cost": -97.5,
+          "candidate_net_after_cost": -97.5,
+          "drawdown_delta_pp": 0.0,
+          "order_error_delta": {
+            "partial_close_failures": 0,
+            "entry_retcode_rejections": 0,
+            "explicit_invalid_stops": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "close_failures": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "same_history": true
+        },
+        "GBPUSD": {
+          "control_trades": 56,
+          "candidate_trades": 56,
+          "control_win_rate_after_cost_pct": 30.3571,
+          "candidate_win_rate_after_cost_pct": 30.3571,
+          "win_rate_delta_pp": 0.0,
+          "control_net_after_cost": 11.6,
+          "candidate_net_after_cost": 11.6,
+          "drawdown_delta_pp": 0.0,
+          "order_error_delta": {
+            "partial_close_failures": 0,
+            "entry_retcode_rejections": 0,
+            "explicit_invalid_stops": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "close_failures": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "same_history": true
+        },
+        "USDJPY": {
+          "control_trades": 49,
+          "candidate_trades": 49,
+          "control_win_rate_after_cost_pct": 20.4082,
+          "candidate_win_rate_after_cost_pct": 20.4082,
+          "win_rate_delta_pp": 0.0,
+          "control_net_after_cost": -50.78,
+          "candidate_net_after_cost": -50.78,
+          "drawdown_delta_pp": 0.0,
+          "order_error_delta": {
+            "partial_close_failures": 0,
+            "entry_retcode_rejections": 0,
+            "explicit_invalid_stops": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "close_failures": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "same_history": true
+        }
+      }
+    }
+  }
+}

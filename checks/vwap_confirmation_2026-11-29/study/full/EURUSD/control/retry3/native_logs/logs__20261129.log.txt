@@ -1,0 +1,20 @@
+IP	0	21:37:39.842	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\full\EURUSD\control\retry3\tester.ini"
+QG	0	21:37:39.878	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+ER	0	21:37:39.878	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 9 / 19 Gb memory, 7 / 237 Gb disk, UAC, GMT+1
+RR	0	21:37:39.878	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+FO	0	21:37:39.878	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\full\EURUSD\control\retry3\tester.ini
+FS	0	21:37:42.798	Network	'5636781': authorized on Headway-Demo through UK-2101
+NJ	0	21:37:42.798	Network	'5636781': previous successful authorization performed from 102.90.80.209 on 2026.11.29 22:17:42
+OI	0	21:37:43.213	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+PF	0	21:37:43.213	Network	'5636781': trading has been enabled, demo account - hedging mode
+JJ	0	21:37:43.213	Network	'5636781': balance management has been disabled - demo account
+NS	0	21:37:43.267	Tester	automatic testing started
+OE	0	21:42:46.984	AutoTesting	history download 69 %
+IR	0	21:50:25.608	AutoTesting	history download 75 %
+HK	0	21:55:27.055	AutoTesting	history download 79 %
+CQ	0	22:02:04.182	AutoTesting	history download 82 %
+PO	1	22:05:22.372	Network	'5636781': connection to Headway-Demo lost
+ES	0	22:05:24.013	Tester	last test passed with result "some error after pass finished" in 0:00:00.000
+GF	0	22:05:24.140	Terminal	exit with code 0
+PL	0	22:05:24.187	Terminal	stopped with 0
+GO	0	22:05:24.189	Terminal	shutdown with 0

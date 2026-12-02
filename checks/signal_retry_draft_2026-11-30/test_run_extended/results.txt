@@ -1,0 +1,26 @@
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS failed first data read causes no order
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS recovers same bar after unavailable rates
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS no duplicate after successful evaluation
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS retry survives temporarily unavailable bar time
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS no retry after freshness deadline
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS no replay at attach
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS normal new bar executes once
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS halt consumes pending retry
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS busy symbol consumes pending retry
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS filter rejection consumes pending retry
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS no retry at entry deadline
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS new bar supersedes pending stale signal
+CS	0	00:31:16.965	ORB_Retry_Extended_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_RESULT 12 checks; failures=0
+OR	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS failed first data read causes no order
+FR	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS recovers same bar after unavailable rates
+CD	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS no duplicate after successful evaluation
+NK	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS retry survives temporarily unavailable bar time
+KQ	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS no retry after freshness deadline
+OQ	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS no replay at attach
+FD	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS normal new bar executes once
+RM	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS halt consumes pending retry
+JR	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS busy symbol consumes pending retry
+JJ	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS filter rejection consumes pending retry
+GK	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS no retry at entry deadline
+OO	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_PASS new bar supersedes pending stale signal
+NR	0	00:31:16.966	Core 1	2025.07.01 00:00:00   RETRY_RESULT 12 checks; failures=0

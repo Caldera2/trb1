@@ -1,0 +1,16 @@
+{
+  "status": "history_download_interrupted",
+  "strategy_metrics_not_scored": true,
+  "tester_success_signature": false,
+  "report_sha256": "3aa20048a2ebb35f36f99731206a02e40ed8f49cc8fb199a41e2327678011d2f",
+  "plan_sha256": "1ad1a96a83a03f76bd98c88881b793d1a83e83b8a839a6908df907a09c55f642",
+  "candidate_ex5_sha256": "5039bc5f6984514c3bb903b3439c87cf253c929e2efa0266b2aca02bf5883dbd",
+  "diagnostic_log_lines": [
+    "JM\t0\t18:37:29.622\tTester\tlast test passed with result \"some error after pass finished\" in 0:00:00.000",
+    "EE\t0\t18:31:12.666\tTester\tGBPUSD: history data begins from 2024.11.12 00:00",
+    "RS\t0\t18:31:12.669\tTester\tGBPUSD: preliminary downloading of history ticks started, it may take quite a long time",
+    "PF\t0\t18:34:19.085\tTester\tGBPUSD: 53% ticks downloaded (46.43 Kb/sec)",
+    "DN\t0\t18:37:28.526\tTester\tGBPUSD: preliminary downloading of history ticks canceled",
+    "MP\t3\t18:37:28.526\tTester\tno history data, stop testing"
+  ]
+}

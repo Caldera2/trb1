@@ -1,0 +1,20 @@
+IP	0	22:09:40.720	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\study\development\GBPUSD\spread_stop_15pct\tester.ini"
+II	0	22:09:40.751	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+GI	0	22:09:40.752	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 4 / 237 Gb disk, UAC, GMT+1
+PJ	0	22:09:40.752	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\terminal
+HJ	0	22:09:40.752	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\entry_quality_2026-11-30\study\development\GBPUSD\spread_stop_15pct\tester.ini
+IG	3	22:09:40.753	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+RD	0	22:09:54.610	Network	'5636781': authorized on Headway-Demo through UK-2101 (ping: 251.57 ms, build 6230)
+GK	0	22:09:54.610	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 23:07:37
+DK	0	22:09:56.982	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+KD	0	22:09:56.982	Network	'5636781': trading has been enabled, demo account - hedging mode
+EI	0	22:09:56.982	Network	'5636781': balance management has been disabled - demo account
+DQ	0	22:09:57.053	Tester	automatic testing started
+OD	0	22:09:59.014	Network	'5636781': scanning network for access points
+NR	0	22:10:57.136	Network	'5636781': scanning network finished
+NK	0	22:10:57.136	Network	'5636781': auto connecting to better point was skipped due tester is working
+HH	0	22:13:08.795	Tester	last test passed with result "successfully finished" in 0:00:08.757
+DN	0	22:13:08.908	Terminal	exit with code 0
+JI	0	22:13:08.932	Network	'5636781': disconnected from Headway-Demo
+RL	0	22:13:08.968	Terminal	stopped with 0
+RH	0	22:13:08.972	Terminal	shutdown with 0

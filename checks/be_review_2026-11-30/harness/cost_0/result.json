@@ -1,0 +1,13 @@
+{
+  "cost_points": 0.0,
+  "checks": 25,
+  "failures": 0,
+  "native_order_requests": 0,
+  "harness_sha256": "9aeeec2cf996d9acc3075842775cacfced06201e5c781d3cdf344f12ae94485c",
+  "live_pids_before": [
+    12924
+  ],
+  "live_pids_after": [
+    12924
+  ]
+}

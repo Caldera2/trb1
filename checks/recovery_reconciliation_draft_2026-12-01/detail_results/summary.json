@@ -1,0 +1,261 @@
+{
+  "scanner": {
+    "pid": 17364,
+    "create_time": 1796068182.4312346,
+    "path": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_autonomous_demo_forward.py"
+  },
+  "cases": {
+    "ea_baseline": {
+      "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\detail_results\\ea_baseline\\report.htm",
+      "bars": "288",
+      "ticks": "140575",
+      "history_quality": "100% real ticks",
+      "orders": [
+        {
+          "Open Time": "2025.07.25 08:40:03",
+          "Order": "2",
+          "Symbol": "EURUSD",
+          "Type": "buy",
+          "Volume": "0.06 / 0.06",
+          "Price": "0.00000",
+          "S / L": "1.17373",
+          "T / P": "1.17592",
+          "Time": "2025.07.25 08:40:03",
+          "State": "filled",
+          "Comment": "ORB|0|20250725"
+        },
+        {
+          "Open Time": "2025.07.25 08:40:16",
+          "Order": "3",
+          "Symbol": "EURUSD",
+          "Type": "sell",
+          "Volume": "0.06 / 0.06",
+          "Price": "0.00000",
+          "S / L": "",
+          "T / P": "",
+          "Time": "2025.07.25 08:40:16",
+          "State": "filled",
+          "Comment": "ORB|SAFETYCLOSE"
+        }
+      ],
+      "deals": [
+        {
+          "Time": "2025.07.25 00:00:00",
+          "Deal": "1",
+          "Symbol": "",
+          "Type": "balance",
+          "Direction": "",
+          "Volume": "",
+          "Price": "",
+          "Order": "",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "993.00",
+          "Balance": "993.00",
+          "Comment": ""
+        },
+        {
+          "Time": "2025.07.25 08:40:03",
+          "Deal": "2",
+          "Symbol": "EURUSD",
+          "Type": "buy",
+          "Direction": "in",
+          "Volume": "0.06",
+          "Price": "1.17446",
+          "Order": "2",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "0.00",
+          "Balance": "993.00",
+          "Comment": "ORB|0|20250725"
+        },
+        {
+          "Time": "2025.07.25 08:40:16",
+          "Deal": "3",
+          "Symbol": "EURUSD",
+          "Type": "sell",
+          "Direction": "out",
+          "Volume": "0.06",
+          "Price": "1.17447",
+          "Order": "3",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "0.06",
+          "Balance": "993.06",
+          "Comment": "ORB|SAFETYCLOSE"
+        }
+      ]
+    },
+    "ea_detail": {
+      "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\detail_results\\ea_detail\\report.htm",
+      "bars": "288",
+      "ticks": "140575",
+      "history_quality": "100% real ticks",
+      "orders": [
+        {
+          "Open Time": "2025.07.25 08:40:03",
+          "Order": "2",
+          "Symbol": "EURUSD",
+          "Type": "buy",
+          "Volume": "0.06 / 0.06",
+          "Price": "0.00000",
+          "S / L": "1.17373",
+          "T / P": "1.17592",
+          "Time": "2025.07.25 08:40:03",
+          "State": "filled",
+          "Comment": "ORB|0|20250725"
+        },
+        {
+          "Open Time": "2025.07.25 08:40:16",
+          "Order": "3",
+          "Symbol": "EURUSD",
+          "Type": "sell",
+          "Volume": "0.06 / 0.06",
+          "Price": "0.00000",
+          "S / L": "",
+          "T / P": "",
+          "Time": "2025.07.25 08:40:16",
+          "State": "filled",
+          "Comment": "ORB|SAFETYCLOSE"
+        }
+      ],
+      "deals": [
+        {
+          "Time": "2025.07.25 00:00:00",
+          "Deal": "1",
+          "Symbol": "",
+          "Type": "balance",
+          "Direction": "",
+          "Volume": "",
+          "Price": "",
+          "Order": "",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "993.00",
+          "Balance": "993.00",
+          "Comment": ""
+        },
+        {
+          "Time": "2025.07.25 08:40:03",
+          "Deal": "2",
+          "Symbol": "EURUSD",
+          "Type": "buy",
+          "Direction": "in",
+          "Volume": "0.06",
+          "Price": "1.17446",
+          "Order": "2",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "0.00",
+          "Balance": "993.00",
+          "Comment": "ORB|0|20250725"
+        },
+        {
+          "Time": "2025.07.25 08:40:16",
+          "Deal": "3",
+          "Symbol": "EURUSD",
+          "Type": "sell",
+          "Direction": "out",
+          "Volume": "0.06",
+          "Price": "1.17447",
+          "Order": "3",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "0.06",
+          "Balance": "993.06",
+          "Comment": "ORB|SAFETYCLOSE"
+        }
+      ]
+    },
+    "ea_combined": {
+      "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\detail_results\\ea_combined\\report.htm",
+      "bars": "288",
+      "ticks": "140575",
+      "history_quality": "100% real ticks",
+      "orders": [
+        {
+          "Open Time": "2025.07.25 08:40:03",
+          "Order": "2",
+          "Symbol": "EURUSD",
+          "Type": "buy",
+          "Volume": "0.06 / 0.06",
+          "Price": "0.00000",
+          "S / L": "1.17373",
+          "T / P": "1.17592",
+          "Time": "2025.07.25 08:40:03",
+          "State": "filled",
+          "Comment": "ORB|0|20250725"
+        },
+        {
+          "Open Time": "2025.07.25 09:10:32",
+          "Order": "3",
+          "Symbol": "EURUSD",
+          "Type": "sell",
+          "Volume": "0.06 / 0.06",
+          "Price": "0.00000",
+          "S / L": "",
+          "T / P": "",
+          "Time": "2025.07.25 09:10:32",
+          "State": "filled",
+          "Comment": "sl 1.17446"
+        }
+      ],
+      "deals": [
+        {
+          "Time": "2025.07.25 00:00:00",
+          "Deal": "1",
+          "Symbol": "",
+          "Type": "balance",
+          "Direction": "",
+          "Volume": "",
+          "Price": "",
+          "Order": "",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "993.00",
+          "Balance": "993.00",
+          "Comment": ""
+        },
+        {
+          "Time": "2025.07.25 08:40:03",
+          "Deal": "2",
+          "Symbol": "EURUSD",
+          "Type": "buy",
+          "Direction": "in",
+          "Volume": "0.06",
+          "Price": "1.17446",
+          "Order": "2",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "0.00",
+          "Balance": "993.00",
+          "Comment": "ORB|0|20250725"
+        },
+        {
+          "Time": "2025.07.25 09:10:32",
+          "Deal": "3",
+          "Symbol": "EURUSD",
+          "Type": "sell",
+          "Direction": "out",
+          "Volume": "0.06",
+          "Price": "1.17445",
+          "Order": "3",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "-0.06",
+          "Balance": "992.94",
+          "Comment": "sl 1.17446"
+        }
+      ]
+    }
+  },
+  "scanner_resumed": true,
+  "status": "passed",
+  "parity": {
+    "bars_ticks_equal": true,
+    "history_quality": true,
+    "orders_equal": true,
+    "deals_equal": true,
+    "trade_deals": 1
+  }
+}

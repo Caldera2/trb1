@@ -1,0 +1,15 @@
+PR	2	20:47:04.337	Terminal	terminal process already started
+QG	0	20:47:04.337	Terminal	exit with code 0
+CL	0	20:47:04.337	Terminal	stopped with 0
+PH	0	20:47:04.450	Terminal	shutdown with 0
+QI	0	20:47:11.504	Network	'5636781': authorized on Headway-Demo through UK-2100 (ping: 1089.21 ms, build 6230)
+IR	0	20:47:11.504	Network	'5636781': previous successful authorization performed from 102.90.80.209 on 2026.11.29 21:46:21
+JP	0	20:47:13.066	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+IN	0	20:47:13.066	Network	'5636781': trading has been enabled, demo account - hedging mode
+OS	0	20:47:13.066	Network	'5636781': balance management has been disabled - demo account
+JH	0	20:47:13.316	Tester	automatic testing started
+CL	0	20:47:40.411	Tester	last test passed with result "successfully finished" in 0:00:23.421
+OR	0	20:47:41.026	Terminal	exit with code 0
+NN	0	20:47:41.033	Network	'5636781': disconnected from Headway-Demo
+RH	0	20:47:41.117	Terminal	stopped with 0
+OS	0	20:47:41.128	Terminal	shutdown with 0

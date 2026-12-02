@@ -1,0 +1,84 @@
+{
+  "checks": {
+    "all_nine_cases_complete": true,
+    "all_reported_quality_100_and_matching_ticks": true,
+    "all_parities_passed": true,
+    "zero_order_error_events": true,
+    "plan_unchanged": true,
+    "preregistration_unchanged": true,
+    "worktree_EA_preserved": true,
+    "worktree_README_preserved": true,
+    "installed_EA_hash_preserved": true,
+    "preexisting_research_binary_preserved": true,
+    "main_terminal_PID_preserved": true,
+    "preexisting_research_terminal_PID_preserved": true
+  },
+  "all_passed": true,
+  "tick_counts": {
+    "EURUSD": {
+      "control": [
+        37685,
+        12007328
+      ],
+      "spread_stop_15pct": [
+        37685,
+        12007328
+      ],
+      "cutoff_10_server": [
+        37685,
+        12007328
+      ]
+    },
+    "GBPUSD": {
+      "control": [
+        37629,
+        17086932
+      ],
+      "spread_stop_15pct": [
+        37629,
+        17086932
+      ],
+      "cutoff_10_server": [
+        37629,
+        17086932
+      ]
+    },
+    "USDJPY": {
+      "control": [
+        37569,
+        18442799
+      ],
+      "spread_stop_15pct": [
+        37569,
+        18442799
+      ],
+      "cutoff_10_server": [
+        37569,
+        18442799
+      ]
+    }
+  },
+  "terminal_processes_at_finish": [
+    {
+      "name": "terminal64.exe",
+      "exe": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+      "pid": 4852
+    },
+    {
+      "name": "terminal64.exe",
+      "exe": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+      "pid": 15612
+    }
+  ],
+  "main_terminal_pids_before_after": {
+    "before": [
+      4852
+    ],
+    "after": [
+      4852
+    ]
+  },
+  "other_background_jobs_not_stopped": true,
+  "direct_account_orders_or_UI_actions": 0,
+  "note": "Other project execution/monitor processes were observed; this task did not stop or change them. Preserved PIDs are not proof of unchanged account state if another actor trades."
+}

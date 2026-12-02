@@ -1,0 +1,28 @@
+{
+  "binary_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "windows_end_exclusive": {
+    "recent": [
+      "2026.10.21",
+      "2026.11.26"
+    ],
+    "earlier": [
+      "2026.07.22",
+      "2026.10.21"
+    ]
+  },
+  "input": "InpTargetR",
+  "targets": {
+    "control_2R": "2.0",
+    "candidate_1p5R": "1.5"
+  },
+  "deposit_usd_per_symbol": 993,
+  "tester": "M5, real ticks, zero added execution delay, 1:1000",
+  "hypothetical_incremental_cost_usd_per_round_trip_lot": "7.00",
+  "scope": "One candidate, two previously studied windows; screening only.",
+  "pass_rule": "Require matching history quality, bars and ticks for each A/B pair. In each window, the candidate must increase the pooled net-positive-trade rate and net P&L, finish positive after the extra cost stress, and avoid increasing the native relative equity drawdown percentage on any pair."
+}

@@ -1,0 +1,21 @@
+GQ	0	00:50:59.384	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\signal_retry_draft_2026-11-30\dedicated_results\logger\tester.ini"
+KQ	0	00:50:59.414	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+RP	0	00:50:59.414	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 2 / 237 Gb disk, UAC, GMT+1
+JR	0	00:50:59.414	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\signal_retry_draft_2026-11-30\isolated_terminal
+MO	0	00:50:59.414	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\signal_retry_draft_2026-11-30\dedicated_results\logger\tester.ini
+GO	3	00:50:59.418	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+GJ	3	00:50:59.418	Compiler	Please update your MetaEditor to the latest version
+KL	0	00:51:01.308	LiveUpdate	new version build 6230 (IDE: 6230, Tester: 6230) is available
+DK	0	00:51:01.703	Network	'5636781': authorized on Headway-Demo through UK-2101
+KF	0	00:51:01.703	Network	'5636781': previous successful authorization performed from 102.88.109.4 on 2026.12.01 01:37:21
+MQ	0	00:51:02.031	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+NN	0	00:51:02.031	Network	'5636781': trading has been enabled, demo account - hedging mode
+DR	0	00:51:02.031	Network	'5636781': balance management has been disabled - demo account
+JK	0	00:51:02.083	Tester	automatic testing started
+NO	0	00:51:02.412	AutoTesting	EURUSD: preliminary downloading of M1 history started
+OF	0	00:51:06.889	AutoTesting	EURUSD: preliminary downloading of M1 history completed in 0:00:04.813
+MG	0	00:51:10.855	Tester	last test passed with result "some error after pass finished" in 0:00:00.000
+NK	0	00:51:11.032	Terminal	exit with code 0
+DE	0	00:51:11.048	Network	'5636781': disconnected from Headway-Demo
+MQ	0	00:51:11.132	Terminal	stopped with 0
+ID	0	00:51:11.135	Terminal	shutdown with 0

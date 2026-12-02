@@ -1,0 +1,20 @@
+{
+  "study_id": "be_entry_screen_2026-11-30",
+  "build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "development_end_exclusive": ["2025.07.01", "2026.01.01"],
+  "final_untouched_end_exclusive": ["2026.12.01", "2027.06.01"],
+  "future_holdout_status": "not yet available; no strategy conclusions or trading deployment",
+  "symbols": ["EURUSD", "GBPUSD", "USDJPY"],
+  "deposit_usd_per_symbol": 993,
+  "execution_delay_ms": 250,
+  "additional_hypothetical_usd_per_round_trip_lot": 7,
+  "variants": {
+    "be_off": {"InpBreakEven": "false"},
+    "baseline_1R": {},
+    "be_0p5R": {"InpBreakEvenR": "0.5"},
+    "be_1p5R": {"InpBreakEvenR": "1.5"},
+    "range_filter": {"InpRangeFilter": "true"}
+  },
+  "all_other_inputs": "Frozen per-symbol preset; 76 inputs; 0.5 percent risk, EMA on, 2 percent daily guard, one entry per session",
+  "decision": "Development screen only. Criteria and attribution rules are in RESEARCH_PLAN.md. Do not select solely by win rate. A final untouched prospective period is unavailable until 2027."
+}

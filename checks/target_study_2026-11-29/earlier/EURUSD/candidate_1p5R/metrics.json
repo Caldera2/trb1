@@ -1,0 +1,17 @@
+{
+  "window": "earlier",
+  "symbol": "EURUSD",
+  "variant": "candidate_1p5R",
+  "history_quality": "100% real ticks",
+  "bars": 18706,
+  "ticks": 6803321,
+  "trades": 47,
+  "wins": 19,
+  "losses": 25,
+  "net": 22.6,
+  "gross_wins": 136.01,
+  "gross_losses": 113.41,
+  "profit_factor": 1.2,
+  "relative_equity_dd_pct": 4.26,
+  "net_after_extra_cost": -2.53
+}

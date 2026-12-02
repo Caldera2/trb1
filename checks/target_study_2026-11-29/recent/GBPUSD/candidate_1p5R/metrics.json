@@ -1,0 +1,17 @@
+{
+  "window": "recent",
+  "symbol": "GBPUSD",
+  "variant": "candidate_1p5R",
+  "history_quality": "100% real ticks",
+  "bars": 7423,
+  "ticks": 3250630,
+  "trades": 21,
+  "wins": 6,
+  "losses": 14,
+  "net": -26.27,
+  "gross_wins": 35.2,
+  "gross_losses": 61.47,
+  "profit_factor": 0.57,
+  "relative_equity_dd_pct": 4.27,
+  "net_after_extra_cost": -33.06
+}

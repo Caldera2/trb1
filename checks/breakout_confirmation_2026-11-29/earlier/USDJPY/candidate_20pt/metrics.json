@@ -1,0 +1,19 @@
+{
+  "symbol": "USDJPY",
+  "variant": "candidate_20pt",
+  "window": "earlier",
+  "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\breakout_confirmation_2026-11-29\\earlier\\USDJPY\\candidate_20pt\\report.htm",
+  "report_sha256": "a07376f8b7bc8e8d1af450a3ae8a02038ec23fea549c6b0b19f9a2d1fe95fd10",
+  "reused_control": false,
+  "history_quality": "100% real ticks",
+  "bars": 17940,
+  "ticks": 18511959,
+  "trades": 38,
+  "wins": 16,
+  "losses": 18,
+  "net": 70.67,
+  "gross_wins": 138.0,
+  "gross_losses": 67.33,
+  "relative_equity_dd_pct": 3.04,
+  "net_after_extra_cost": 53.94
+}

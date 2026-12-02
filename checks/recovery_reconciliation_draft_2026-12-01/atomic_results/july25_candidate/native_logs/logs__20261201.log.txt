@@ -1,0 +1,25 @@
+DF	0	07:17:13.356	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\atomic_results\july25_candidate\tester.ini"
+QR	0	07:17:13.380	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+IQ	0	07:17:13.380	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 8 / 19 Gb memory, 2 / 237 Gb disk, UAC, GMT+1
+QL	0	07:17:13.380	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\atomic_terminal
+GM	0	07:17:13.380	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\atomic_results\july25_candidate\tester.ini
+QL	3	07:17:13.382	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+QI	3	07:17:13.382	Compiler	Please update your MetaEditor to the latest version
+ES	0	07:17:15.207	LiveUpdate	new version build 6230 (IDE: 6230, Tester: 6230) is available
+LN	0	07:17:15.594	Network	'5636781': authorized on Headway-Demo through UK-2101
+LD	0	07:17:15.594	Network	'5636781': previous successful authorization performed from 102.90.164.239 on 2026.12.01 08:16:42
+JD	0	07:17:15.941	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+IK	0	07:17:15.941	Network	'5636781': trading has been enabled, demo account - hedging mode
+OO	0	07:17:15.941	Network	'5636781': balance management has been disabled - demo account
+KL	0	07:17:15.997	Tester	automatic testing started
+PO	1	07:17:16.186	Network	'5636781': connection to Headway-Demo lost
+ON	0	07:17:16.934	Network	'5636781': authorized on Headway-Demo through UK-2101
+RD	0	07:17:16.934	Network	'5636781': previous successful authorization performed from 102.90.164.239 on 2026.12.01 08:17:15
+LD	0	07:17:17.257	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+KK	0	07:17:17.257	Network	'5636781': trading has been enabled, demo account - hedging mode
+EO	0	07:17:17.257	Network	'5636781': balance management has been disabled - demo account
+HQ	0	07:17:23.472	Tester	last test passed with result "successfully finished" in 0:00:00.274
+QG	0	07:17:23.617	Terminal	exit with code 0
+LQ	0	07:17:23.653	Network	'5636781': disconnected from Headway-Demo
+KE	0	07:17:23.688	Terminal	stopped with 0
+GP	0	07:17:23.809	Terminal	shutdown with 0

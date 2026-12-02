@@ -1,0 +1,86 @@
+{
+  "plan_sha256": "a34c5ed6c5e9f17a3e6d096c53a6c885af080703c9bf1dee4571bfe0fb825956",
+  "windows": {
+    "recent": {
+      "control": {
+        "trades": 64,
+        "wins": 13,
+        "losses": 46,
+        "flat": 5,
+        "win_rate_pct": 20.3125,
+        "net_usd": -66.48,
+        "profit_factor": 0.6101,
+        "net_after_extra_cost_usd": -88.6
+      },
+      "candidate": {
+        "trades": 64,
+        "wins": 16,
+        "losses": 44,
+        "flat": 4,
+        "win_rate_pct": 25.0,
+        "net_usd": -69.03,
+        "profit_factor": 0.593,
+        "net_after_extra_cost_usd": -91.01
+      },
+      "checks": {
+        "comparable_history": true,
+        "higher_win_rate": true,
+        "higher_net": false,
+        "positive_after_cost": false,
+        "no_drawdown_increase": false
+      },
+      "matched_data_by_symbol": {
+        "EURUSD": true,
+        "GBPUSD": true,
+        "USDJPY": true
+      },
+      "drawdown_change_percentage_points_by_symbol": {
+        "EURUSD": -0.39,
+        "GBPUSD": -0.42,
+        "USDJPY": 0.42
+      },
+      "pass": false
+    },
+    "earlier": {
+      "control": {
+        "trades": 137,
+        "wins": 45,
+        "losses": 76,
+        "flat": 16,
+        "win_rate_pct": 32.8467,
+        "net_usd": 84.23,
+        "profit_factor": 1.2582,
+        "net_after_extra_cost_usd": 19.13
+      },
+      "candidate": {
+        "trades": 137,
+        "wins": 49,
+        "losses": 74,
+        "flat": 14,
+        "win_rate_pct": 35.7664,
+        "net_usd": 25.64,
+        "profit_factor": 1.08,
+        "net_after_extra_cost_usd": -38.76
+      },
+      "checks": {
+        "comparable_history": true,
+        "higher_win_rate": true,
+        "higher_net": false,
+        "positive_after_cost": false,
+        "no_drawdown_increase": false
+      },
+      "matched_data_by_symbol": {
+        "EURUSD": true,
+        "GBPUSD": true,
+        "USDJPY": true
+      },
+      "drawdown_change_percentage_points_by_symbol": {
+        "EURUSD": -0.24,
+        "GBPUSD": -0.33,
+        "USDJPY": 0.2
+      },
+      "pass": false
+    }
+  },
+  "pass": false
+}

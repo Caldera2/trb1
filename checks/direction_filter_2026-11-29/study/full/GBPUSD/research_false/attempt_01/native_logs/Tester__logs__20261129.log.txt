@@ -1,0 +1,11 @@
+FJ	0	18:31:07.170	Tester	Local network farm switched off
+NO	0	18:31:07.170	Tester	Cloud servers switched off
+IJ	0	18:31:11.333	Tester	"ORB_EA_FilterResearch.ex5" X64
+RL	0	18:31:11.572	Tester	GBPUSD: history check started
+EE	0	18:31:12.666	Tester	GBPUSD: history data begins from 2024.11.12 00:00
+RS	0	18:31:12.669	Tester	GBPUSD: preliminary downloading of history ticks started, it may take quite a long time
+KM	0	18:32:35.247	Tester	GBPUSD: "bases\Headway-Demo\ticks\GBPUSD\202606.tkc" download (53.19 Kb/sec)
+PF	0	18:34:19.085	Tester	GBPUSD: 53% ticks downloaded (46.43 Kb/sec)
+DN	0	18:37:28.526	Tester	GBPUSD: preliminary downloading of history ticks canceled
+MP	3	18:37:28.526	Tester	no history data, stop testing
+KM	0	18:37:28.549	Tester	automatic testing finished

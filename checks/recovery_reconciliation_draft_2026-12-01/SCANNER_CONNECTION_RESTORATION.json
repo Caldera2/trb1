@@ -1,0 +1,30 @@
+{
+  "started_utc": "2026-12-01T06:20:54.504585+00:00",
+  "old_scanner": {
+    "pid": 10944,
+    "created": 1796104968.2257297,
+    "cmdline": [
+      "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_autonomous_demo_forward.py"
+    ],
+    "cwd": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot"
+  },
+  "original_terminal": {
+    "pid": 15712,
+    "created": 1796104975.4910283,
+    "path": "C:\\Program Files\\MetaTrader 5",
+    "account": 5636781,
+    "server": "Headway-Demo",
+    "positions": 0,
+    "orders": 0
+  },
+  "old_source_sha256": "b3fbe018d50343ca01773fddc3bd00dc60c9ab4cd8b028747aa457d62e631f46",
+  "new_source_sha256": "c04de096e40b7449bde7873cca2a139e1edd4fd6273743f88957269435537f73",
+  "purpose": "bind the research-only scanner to the original terminal; strategy/execution configuration unchanged",
+  "natural_outcome_monitor_rearmed": false,
+  "new_scanner": {
+    "pid": 26468,
+    "created": 1796106054.5251727
+  },
+  "status": "RESTARTED_AWAITING_REPORT"
+}

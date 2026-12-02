@@ -1,0 +1,21 @@
+NR	0	01:11:43.044	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\isolated_results\baseline_fault\tester.ini"
+FG	0	01:11:43.111	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+HR	0	01:11:43.111	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 6 / 19 Gb memory, 2 / 237 Gb disk, UAC, GMT+1
+RS	0	01:11:43.111	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\isolated_terminal
+CS	0	01:11:43.111	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\isolated_results\baseline_fault\tester.ini
+QI	3	01:11:43.129	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+ID	3	01:11:43.130	Compiler	Please update your MetaEditor to the latest version
+IF	0	01:11:49.439	LiveUpdate	new version build 6230 (IDE: 6230, Tester: 6230) is available
+GM	0	01:11:50.727	Network	'5636781': authorized on Headway-Demo through UK-2101
+QK	0	01:11:50.727	Network	'5636781': previous successful authorization performed from 102.88.109.4 on 2026.12.01 02:10:28
+QK	0	01:11:51.689	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+RD	0	01:11:51.689	Network	'5636781': trading has been enabled, demo account - hedging mode
+HH	0	01:11:51.689	Network	'5636781': balance management has been disabled - demo account
+GQ	0	01:11:51.779	Tester	automatic testing started
+RI	0	01:11:51.992	AutoTesting	EURUSD: preliminary downloading of M1 history started
+RL	0	01:11:55.894	AutoTesting	EURUSD: preliminary downloading of M1 history completed in 0:00:04.109
+LQ	0	01:11:59.656	Tester	last test passed with result "some error after pass finished" in 0:00:00.000
+KE	0	01:11:59.832	Terminal	exit with code 0
+RO	0	01:11:59.841	Network	'5636781': disconnected from Headway-Demo
+FK	0	01:11:59.893	Terminal	stopped with 0
+MR	0	01:11:59.895	Terminal	shutdown with 0

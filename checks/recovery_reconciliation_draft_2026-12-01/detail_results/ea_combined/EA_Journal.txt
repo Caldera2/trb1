@@ -1,0 +1,29 @@
+CS	0	01:16:55.135	Tester	expert file added: Experts\ORB_EA_Combined_Detail.ex5. 147198 bytes loaded
+CS	0	01:17:12.364	Tester	EURUSD,M5: testing of Experts\ORB_EA_Combined_Detail.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00 started with inputs:
+CS	0	01:17:12.435	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Broker day 20250725 equity baseline 993.00
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Protected losing positions held through EA exits: true
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Daily equity loss limit: 2.00%
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Session entry count limit: 1
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] News filter disabled by input
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:30:01   ORB [EURUSD / 26021201] ORB|0|20250725 range high=1.17424 low=1.17373 server [2025.07.25 08:00,2025.07.25 08:30)
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] ORB|0|20250725 confirmed close crossing LONG
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] SIZING budget=4.96500000 final_volume=0.06000000 native_SL_loss=4.38000000 entry=1.17446 SL=1.17373 currency=USD
+CS	0	01:17:12.534	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:03   ORB [EURUSD / 26021201] Accepted ORB|0|20250725 BUY entry=1.17446 SL=1.17373 TP=1.17592 lots=0.06000000
+CS	0	01:17:12.534	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:08   ORB [EURUSD / 26021201] Recovered position 2 original risk=0.00073
+CS	0	01:17:12.534	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:45:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 08:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.535	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:50:03   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 08:50:03 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.535	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.537	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.539	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.539	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:05:48   ORB [EURUSD / 26021201] SL improved to 1.17446
+CS	0	01:17:12.540	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.540	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:10:32   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.17446 fill=1.17445 SL=1.17373 TP=1.17592 lots=0.06000000
+CS	0	01:17:12.573	Tester	test Experts\ORB_EA_Combined_Detail.ex5 on EURUSD,M5 thread finished
+CP	0	01:16:52.872	Tester	"ORB_EA_Combined_Detail.ex5" X64
+CI	0	01:16:55.129	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_EA_Combined_Detail.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00
+FI	0	01:17:12.311	Core 1	expert file added: Experts\ORB_EA_Combined_Detail.ex5. 147198 bytes loaded
+FD	0	01:17:12.574	Core 1	EURUSD,M5: testing of Experts\ORB_EA_Combined_Detail.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00 started with inputs:

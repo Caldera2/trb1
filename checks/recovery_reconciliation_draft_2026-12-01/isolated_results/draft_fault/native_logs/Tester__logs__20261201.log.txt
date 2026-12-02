@@ -1,0 +1,60 @@
+FQ	0	01:12:04.206	Tester	Local network farm switched off
+NJ	0	01:12:04.206	Tester	Cloud servers switched off
+RM	0	01:12:06.592	Tester	"History_Reconcile_Draft.ex5" X64
+KH	0	01:12:06.829	Tester	EURUSD: history check started
+JO	0	01:12:07.046	Tester	EURUSD: history data begins from 2023.10.20 00:00
+ND	0	01:12:07.139	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+ID	0	01:12:07.139	Tester	EURUSD: preliminary downloading of history ticks completed
+FQ	0	01:12:07.139	Tester	EURUSD: ticks data begins from 2025.07.01 00:00
+KK	0	01:12:07.139	Tester	EURUSD: history data begins from 2023.10.20 00:00
+FH	0	01:12:07.140	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+IQ	0	01:12:07.140	Tester	EURUSD: preliminary downloading of history ticks completed
+JM	0	01:12:07.140	Tester	EURUSD: ticks data begins from 2025.07.01 00:00
+JG	0	01:12:07.151	Core 1	agent process started on 127.0.0.1:3000
+GP	0	01:12:07.151	Core 1	connecting to 127.0.0.1:3000
+OE	0	01:12:07.676	Core 1	connected
+MG	0	01:12:07.686	Core 1	authorized (agent build 6230)
+KN	0	01:12:07.691	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\History_Reconcile_Draft.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00
+FL	0	01:12:07.698	Core 1	common synchronization completed
+EK	0	01:12:09.719	Core 1	EURUSD: ticks synchronization started
+FS	0	01:12:10.729	Core 1	EURUSD: ticks downloading completed
+QK	0	01:12:10.729	Core 1	EURUSD: ticks synchronized already [43 bytes]
+NQ	0	01:12:10.853	Core 1	MetaTester 5 started on 127.0.0.1:3000
+NK	0	01:12:10.853	Core 1	cloud network mode is off
+KL	0	01:12:10.853	Core 1	initialization finished
+PI	0	01:12:10.853	Core 1	login (build 6230)
+DR	0	01:12:10.853	Core 1	22188 bytes of account info loaded
+GF	0	01:12:10.853	Core 1	1478 bytes of tester parameters loaded
+DR	0	01:12:10.853	Core 1	196 bytes of input parameters loaded
+LD	0	01:12:10.853	Core 1	1593 bytes of symbols list loaded (302 symbols)
+FO	0	01:12:10.853	Core 1	expert file added: Experts\History_Reconcile_Draft.ex5. 17575 bytes loaded
+IE	0	01:12:10.853	Core 1	7212 Mb available, 89 blocks set for ticks generating
+OG	0	01:12:10.853	Core 1	initial deposit 993.00 USD, leverage 1:1000
+LN	0	01:12:10.853	Core 1	successfully initialized
+PG	0	01:12:10.853	Core 1	20 Kb of total initialization data received
+QS	0	01:12:10.853	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+KK	0	01:12:10.853	Core 1	EURUSD: symbol to be synchronized
+DL	0	01:12:10.853	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CH	0	01:12:10.853	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+IF	0	01:12:10.853	Core 1	EURUSD: history synchronized from 2024.01.02 to 2025.12.31
+JN	0	01:12:10.853	Core 1	EURUSD: ticks synchronization started
+MI	0	01:12:10.853	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:03.016
+CL	0	01:12:10.853	Core 1	EURUSD: history ticks synchronized from 2025.07.01 to 2025.07.31
+JQ	0	01:12:10.853	Core 1	EURUSD,M5: history cache allocated for 116955 bars and contains 116749 bars from 2024.01.02 00:05 to 2025.07.24 23:55
+EN	0	01:12:10.853	Core 1	EURUSD,M5: history begins from 2024.01.02 00:05
+OD	0	01:12:10.853	Core 1	EURUSD,M5 (Headway-Demo): generating based on real ticks
+GR	0	01:12:10.853	Core 1	testing with execution delay 250 milliseconds
+IQ	0	01:12:10.853	Core 1	EURUSD,M5: testing of Experts\History_Reconcile_Draft.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00 started
+KN	0	01:12:10.853	Core 1	2025.07.25 00:00:00   RECOVERY_PASS deal outside history window remains dirty
+NH	0	01:12:10.853	Core 1	2025.07.25 00:00:00   RECOVERY_PASS next tick reconciles previously unseen deal
+KF	0	01:12:10.853	Core 1	2025.07.25 00:00:00   RECOVERY_PASS visible deal is reconciled immediately
+OJ	0	01:12:10.853	Core 1	2025.07.25 00:00:00   RECOVERY_PASS history selection failure stays dirty
+JS	0	01:12:10.853	Core 1	2025.07.25 00:00:00   RECOVERY_PASS unrelated transaction does not mark dirty
+CS	0	01:12:10.853	Core 1	2025.07.25 00:00:00   RECONCILE_RESULT 5 checks; failures=0
+EG	3	01:12:10.853	Core 1	2025.07.25 00:00:00   ExpertRemove() function called
+HP	2	01:12:10.853	Core 1	removed itself within OnInit
+OG	2	01:12:10.853	Core 1	tester stopped because OnInit failed
+PO	0	01:12:10.887	Tester	automatic testing finished
+MG	2	01:12:10.887	Core 1	disconnected
+FQ	0	01:12:10.887	Core 1	connection closed
+FL	0	01:12:10.900	Tester	automatic testing finished

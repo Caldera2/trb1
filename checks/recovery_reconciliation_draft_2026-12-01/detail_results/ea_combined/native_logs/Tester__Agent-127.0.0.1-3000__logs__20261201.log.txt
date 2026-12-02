@@ -1,0 +1,165 @@
+CS	0	01:16:54.809	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	01:16:54.809	Startup	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 4 / 237 Gb disk, UAC, GMT+1
+CS	0	01:16:54.810	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	01:16:54.812	Startup	cloud network mode is off
+CS	0	01:16:54.812	Startup	initialization finished
+CS	0	01:16:55.112	127.0.0.1	login (build 6230)
+CS	0	01:16:55.134	Network	22188 bytes of account info loaded
+CS	0	01:16:55.134	Network	1478 bytes of tester parameters loaded
+CS	0	01:16:55.134	Network	44740 bytes of input parameters loaded
+CS	0	01:16:55.135	Network	1593 bytes of symbols list loaded (302 symbols)
+CS	0	01:16:55.135	Tester	expert file added: Experts\ORB_EA_Combined_Detail.ex5. 147198 bytes loaded
+CS	0	01:16:55.139	Tester	7446 Mb available, 92 blocks set for ticks generating
+CS	0	01:16:55.139	Tester	initial deposit 993.00 USD, leverage 1:1000
+CS	0	01:16:55.139	Tester	successfully initialized
+CS	0	01:16:55.139	Network	148 Kb of total initialization data received
+CS	0	01:16:55.139	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	01:16:55.144	Symbols	EURUSD: symbol to be synchronized
+CS	0	01:16:55.145	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	01:16:55.146	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+CS	0	01:16:55.146	History	EURUSD: history synchronized from 2024.01.02 to 2025.12.31
+CS	0	01:16:55.146	Ticks	EURUSD: ticks synchronization started
+CS	0	01:17:12.310	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:17.172
+CS	0	01:17:12.310	Ticks	EURUSD: history ticks synchronized from 2025.07.01 to 2025.07.31
+CS	0	01:17:12.350	History	EURUSD,M5: history cache allocated for 116955 bars and contains 116749 bars from 2024.01.02 00:05 to 2025.07.24 23:55
+CS	0	01:17:12.350	History	EURUSD,M5: history begins from 2024.01.02 00:05
+CS	0	01:17:12.364	Tester	EURUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	01:17:12.364	Tester	testing with execution delay 250 milliseconds
+CS	0	01:17:12.364	Tester	EURUSD,M5: testing of Experts\ORB_EA_Combined_Detail.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00 started with inputs:
+CS	0	01:17:12.364	Tester	  01 Identity and signal=
+CS	0	01:17:12.364	Tester	  InpMagic=26021201
+CS	0	01:17:12.364	Tester	  InpSignalTF=5
+CS	0	01:17:12.364	Tester	  InpTouchEntry=false
+CS	0	01:17:12.364	Tester	  InpRangeMinutes=30
+CS	0	01:17:12.364	Tester	  InpMaxTrades=1
+CS	0	01:17:12.364	Tester	  InpBufferMode=0
+CS	0	01:17:12.364	Tester	  InpBufferPoints=10
+CS	0	01:17:12.364	Tester	  InpATRPeriod=14
+CS	0	01:17:12.364	Tester	  InpBufferATR=0.10
+CS	0	01:17:12.364	Tester	  02 Broker clock (explicit in live AND tester)=
+CS	0	01:17:12.364	Tester	  InpBrokerUTCMinutes=120
+CS	0	01:17:12.364	Tester	  InpBrokerDST=1
+CS	0	01:17:12.364	Tester	  03 Session A=
+CS	0	01:17:12.364	Tester	  InpSessionA=true
+CS	0	01:17:12.364	Tester	  InpZoneA=0
+CS	0	01:17:12.364	Tester	  InpStartA=08:00
+CS	0	01:17:12.364	Tester	  InpEndA=17:00
+CS	0	01:17:12.364	Tester	  InpCutoffA=12:00
+CS	0	01:17:12.364	Tester	  04 Session B (optional)=
+CS	0	01:17:12.364	Tester	  InpSessionB=false
+CS	0	01:17:12.364	Tester	  InpZoneB=3
+CS	0	01:17:12.364	Tester	  InpStartB=09:30
+CS	0	01:17:12.364	Tester	  InpEndB=16:00
+CS	0	01:17:12.364	Tester	  InpCutoffB=12:00
+CS	0	01:17:12.364	Tester	  05 Stops, targets and management=
+CS	0	01:17:12.364	Tester	  InpStopMode=0
+CS	0	01:17:12.364	Tester	  InpStopATR=1.5
+CS	0	01:17:12.364	Tester	  InpTargetMode=0
+CS	0	01:17:12.364	Tester	  InpTargetR=2.0
+CS	0	01:17:12.364	Tester	  InpTargetRange=2.0
+CS	0	01:17:12.364	Tester	  InpBreakEven=true
+CS	0	01:17:12.364	Tester	  InpBreakEvenR=1.0
+CS	0	01:17:12.364	Tester	  InpBreakEvenCostPoints=0.0
+CS	0	01:17:12.364	Tester	  InpPartial=false
+CS	0	01:17:12.364	Tester	  InpPartialR=1.0
+CS	0	01:17:12.364	Tester	  InpPartialPercent=50.0
+CS	0	01:17:12.364	Tester	  InpTrailing=0
+CS	0	01:17:12.364	Tester	  InpTrailATR=1.0
+CS	0	01:17:12.364	Tester	  InpTrailRange=0.5
+CS	0	01:17:12.364	Tester	  InpHardExit=true
+CS	0	01:17:12.364	Tester	  InpExitTime=
+CS	0	01:17:12.364	Tester	  InpHoldLosingToSL=true
+CS	0	01:17:12.364	Tester	  06 Risk and execution=
+CS	0	01:17:12.364	Tester	  InpSizing=0
+CS	0	01:17:12.364	Tester	  InpRiskPercent=0.5
+CS	0	01:17:12.364	Tester	  InpFixedLots=0.01
+CS	0	01:17:12.364	Tester	  InpMaxDailyLoss=2.0
+CS	0	01:17:12.364	Tester	  InpMaxConsecutiveLosses=3
+CS	0	01:17:12.364	Tester	  InpDeviationPoints=20
+CS	0	01:17:12.364	Tester	  InpRetries=2
+CS	0	01:17:12.364	Tester	  InpRetryDelayMs=200
+CS	0	01:17:12.364	Tester	  07 Trend, range and volatility filters=
+CS	0	01:17:12.364	Tester	  InpEMAFilter=true
+CS	0	01:17:12.364	Tester	  InpTrendTF=16385
+CS	0	01:17:12.364	Tester	  InpEMAPeriod=200
+CS	0	01:17:12.364	Tester	  InpVWAPFilter=false
+CS	0	01:17:12.364	Tester	  InpRangeFilter=false
+CS	0	01:17:12.364	Tester	  InpRangeMinATR=0.05
+CS	0	01:17:12.364	Tester	  InpRangeMaxATR=0.80
+CS	0	01:17:12.364	Tester	  InpVolatilityFilter=false
+CS	0	01:17:12.364	Tester	  InpVolatilityDays=60
+CS	0	01:17:12.364	Tester	  InpVolatilityLow=10
+CS	0	01:17:12.364	Tester	  InpVolatilityHigh=90
+CS	0	01:17:12.364	Tester	  08 Spread, news, weekday and gap filters=
+CS	0	01:17:12.364	Tester	  InpSpreadFilter=true
+CS	0	01:17:12.364	Tester	  InpMaxSpreadPoints=40
+CS	0	01:17:12.364	Tester	  InpNewsFilter=false
+CS	0	01:17:12.364	Tester	  InpNewsBeforeMinutes=30
+CS	0	01:17:12.364	Tester	  InpNewsAfterMinutes=30
+CS	0	01:17:12.364	Tester	  InpNewsCurrencies=
+CS	0	01:17:12.364	Tester	  InpManualBlackouts=
+CS	0	01:17:12.364	Tester	  InpWeekdayFilter=true
+CS	0	01:17:12.364	Tester	  InpMonday=true
+CS	0	01:17:12.364	Tester	  InpTuesday=true
+CS	0	01:17:12.364	Tester	  InpWednesday=true
+CS	0	01:17:12.364	Tester	  InpThursday=true
+CS	0	01:17:12.364	Tester	  InpFriday=true
+CS	0	01:17:12.364	Tester	  InpSaturday=false
+CS	0	01:17:12.364	Tester	  InpSunday=false
+CS	0	01:17:12.364	Tester	  InpGapFilter=false
+CS	0	01:17:12.364	Tester	  InpGapMaxATR=0.50
+CS	0	01:17:12.364	Tester	  09 Display and diagnostics=
+CS	0	01:17:12.364	Tester	  InpVerbosity=2
+CS	0	01:17:12.364	Tester	  InpPanel=true
+CS	0	01:17:12.364	Tester	  InpPush=false
+CS	0	01:17:12.364	Tester	  InpAlerts=false
+CS	0	01:17:12.403	History	EURUSD,Daily: history cache allocated for 407 bars and contains 406 bars from 2024.01.02 00:00 to 2025.07.24 00:00
+CS	0	01:17:12.403	History	EURUSD,Daily: history begins from 2024.01.02 00:00
+CS	0	01:17:12.435	History	EURUSD,H1: history cache allocated for 9752 bars and contains 9735 bars from 2024.01.02 00:00 to 2025.07.24 23:00
+CS	0	01:17:12.435	History	EURUSD,H1: history begins from 2024.01.02 00:00
+CS	0	01:17:12.435	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Broker day 20250725 equity baseline 993.00
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Protected losing positions held through EA exits: true
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Daily equity loss limit: 2.00%
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Session entry count limit: 1
+CS	0	01:17:12.436	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] News filter disabled by input
+CS	0	01:17:12.453	Ticks	EURUSD : real ticks begin from 2025.07.01 00:00:00
+CS	0	01:17:12.521	History	EURUSD,M1: history cache allocated for 582261 bars and contains 581232 bars from 2024.01.02 00:05 to 2025.07.24 23:59
+CS	0	01:17:12.531	History	EURUSD,M1: 505 bars from 2025.07.25 00:00 to 2025.07.25 08:30 added
+CS	0	01:17:12.532	History	EURUSD,M1: history begins from 2024.01.02 00:05
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:30:01   ORB [EURUSD / 26021201] ORB|0|20250725 range high=1.17424 low=1.17373 server [2025.07.25 08:00,2025.07.25 08:30)
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] ORB|0|20250725 confirmed close crossing LONG
+CS	0	01:17:12.533	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] SIZING budget=4.96500000 final_volume=0.06000000 native_SL_loss=4.38000000 entry=1.17446 SL=1.17373 currency=USD
+CS	0	01:17:12.534	Trade	2025.07.25 08:40:03   market buy 0.06 EURUSD sl: 1.17373 tp: 1.17592 (1.17439 / 1.17446)
+CS	0	01:17:12.534	Trades	2025.07.25 08:40:03   deal #2 buy 0.06 EURUSD at 1.17446 done (based on order #2)
+CS	0	01:17:12.534	Trade	2025.07.25 08:40:03   deal performed [#2 buy 0.06 EURUSD at 1.17446]
+CS	0	01:17:12.534	Trade	2025.07.25 08:40:03   order performed buy 0.06 at 1.17446 [#2 buy 0.06 EURUSD at 1.17446]
+CS	0	01:17:12.534	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:03   ORB [EURUSD / 26021201] Accepted ORB|0|20250725 BUY entry=1.17446 SL=1.17373 TP=1.17592 lots=0.06000000
+CS	0	01:17:12.534	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:40:08   ORB [EURUSD / 26021201] Recovered position 2 original risk=0.00073
+CS	0	01:17:12.534	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:45:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 08:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.535	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:50:03   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 08:50:03 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.535	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 08:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.537	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.539	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.539	Trade	2025.07.25 09:05:48   position modified [#2 buy 0.06 EURUSD 1.17446 sl: 1.17446 tp: 1.17592]
+CS	0	01:17:12.539	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:05:48   ORB [EURUSD / 26021201] SL improved to 1.17446
+CS	0	01:17:12.540	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	01:17:12.540	Trade	2025.07.25 09:10:32   stop loss triggered #2 buy 0.06 EURUSD 1.17446 sl: 1.17446 tp: 1.17592 [#3 sell 0.06 EURUSD at 1.17446]
+CS	0	01:17:12.540	Trades	2025.07.25 09:10:32   deal #3 sell 0.06 EURUSD at 1.17445 done (based on order #3)
+CS	0	01:17:12.540	Trade	2025.07.25 09:10:32   deal performed [#3 sell 0.06 EURUSD at 1.17445]
+CS	0	01:17:12.540	Trade	2025.07.25 09:10:32   order performed sell 0.06 at 1.17445 [#3 sell 0.06 EURUSD at 1.17446]
+CS	0	01:17:12.540	ORB_EA_Combined_Detail (EURUSD,M5)	2025.07.25 09:10:32   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.17446 fill=1.17445 SL=1.17373 TP=1.17592 lots=0.06000000
+CS	0	01:17:12.567	Tester	final balance 992.94 USD
+CS	0	01:17:12.573	Tester	EURUSD,M5: 140575 ticks, 288 bars generated. Environment synchronized in 0:00:17.192. Test passed in 0:00:00.268 (including ticks preprocessing 0:00:00.015).
+CS	0	01:17:12.573	Tester	EURUSD,M5: total time from login to stop testing 0:00:17.460 (including 0:00:17.192 for history data synchronization)
+CS	0	01:17:12.573	Tester	115 Mb memory used including 42 Mb of history data, 64 Mb of tick data
+CS	0	01:17:12.573	Tester	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\detail_terminal\Tester\Agent-127.0.0.1-3000\logs\20261201.log" written
+CS	0	01:17:12.573	Tester	test Experts\ORB_EA_Combined_Detail.ex5 on EURUSD,M5 thread finished
+CS	0	01:17:12.610	127.0.0.1	tester forced to close
+CS	0	01:17:12.610	127.0.0.1	prepare for shutdown
+CS	0	01:17:12.610	127.0.0.1	stop immediately
+CS	0	01:17:12.610	127.0.0.1	shutdown finished
+CS	0	01:17:12.888	Server	MetaTester 5 stopped

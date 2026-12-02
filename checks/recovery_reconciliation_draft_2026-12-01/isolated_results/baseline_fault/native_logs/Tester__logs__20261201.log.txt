@@ -1,0 +1,59 @@
+PN	0	01:11:46.937	Tester	Local network farm switched off
+HS	0	01:11:46.937	Tester	Cloud servers switched off
+FH	0	01:11:51.751	Tester	"History_Reconcile_Baseline.ex5" X64
+HS	0	01:11:51.992	Tester	EURUSD: preliminary downloading of M1 history started
+RK	0	01:11:55.894	Tester	EURUSD: preliminary downloading of M1 history completed in 0:00:04.109
+DH	0	01:11:55.894	Tester	EURUSD: history data begins from 2023.12.12 00:00
+IM	0	01:11:55.895	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+FL	0	01:11:55.895	Tester	EURUSD: preliminary downloading of history ticks completed
+DJ	0	01:11:55.896	Tester	EURUSD: ticks data begins from 2025.07.01 00:00
+LS	0	01:11:55.896	Tester	EURUSD: history data begins from 2023.12.12 00:00
+RQ	0	01:11:55.896	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+MH	0	01:11:55.896	Tester	EURUSD: preliminary downloading of history ticks completed
+JF	0	01:11:55.896	Tester	EURUSD: ticks data begins from 2025.07.01 00:00
+NN	0	01:11:56.264	Core 1	agent process started on 127.0.0.1:3000
+CI	0	01:11:56.264	Core 1	connecting to 127.0.0.1:3000
+EN	0	01:11:57.306	Core 1	connected
+RO	0	01:11:57.331	Core 1	authorized (agent build 6230)
+CI	0	01:11:57.334	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\History_Reconcile_Baseline.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00
+OE	0	01:11:57.349	Core 1	common synchronization completed
+JR	0	01:11:58.385	Core 1	EURUSD: ticks synchronized already [43 bytes]
+EN	0	01:11:58.480	Core 1	MetaTester 5 started on 127.0.0.1:3000
+ED	0	01:11:58.480	Core 1	cloud network mode is off
+DG	0	01:11:58.480	Core 1	initialization finished
+OO	0	01:11:58.480	Core 1	login (build 6230)
+KI	0	01:11:58.480	Core 1	22188 bytes of account info loaded
+PM	0	01:11:58.480	Core 1	1478 bytes of tester parameters loaded
+CI	0	01:11:58.480	Core 1	196 bytes of input parameters loaded
+CO	0	01:11:58.480	Core 1	1593 bytes of symbols list loaded (302 symbols)
+II	0	01:11:58.480	Core 1	expert file added: Experts\History_Reconcile_Baseline.ex5. 17926 bytes loaded
+GJ	0	01:11:58.480	Core 1	7063 Mb available, 88 blocks set for ticks generating
+NL	0	01:11:58.480	Core 1	initial deposit 993.00 USD, leverage 1:1000
+QD	0	01:11:58.480	Core 1	successfully initialized
+RN	0	01:11:58.480	Core 1	21 Kb of total initialization data received
+HI	0	01:11:58.480	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+FM	0	01:11:58.480	Core 1	EURUSD: symbol to be synchronized
+MF	0	01:11:58.480	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+FS	0	01:11:58.480	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+PL	0	01:11:58.480	Core 1	EURUSD: history synchronized from 2024.01.02 to 2025.12.31
+CH	0	01:11:58.480	Core 1	EURUSD: ticks synchronization started
+RO	0	01:11:58.480	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:01.016
+NR	0	01:11:58.480	Core 1	EURUSD: history ticks synchronized from 2025.07.01 to 2025.07.31
+CH	0	01:11:58.480	Core 1	EURUSD,M5: history cache allocated for 116955 bars and contains 116749 bars from 2024.01.02 00:05 to 2025.07.24 23:55
+HG	0	01:11:58.480	Core 1	EURUSD,M5: history begins from 2024.01.02 00:05
+NN	0	01:11:58.480	Core 1	EURUSD,M5 (Headway-Demo): generating based on real ticks
+RL	0	01:11:58.480	Core 1	testing with execution delay 250 milliseconds
+FD	0	01:11:58.480	Core 1	EURUSD,M5: testing of Experts\History_Reconcile_Baseline.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00 started
+IE	0	01:11:58.480	Core 1	2025.07.25 00:00:00   RECOVERY_FAIL deal outside history window remains dirty
+HG	0	01:11:58.480	Core 1	2025.07.25 00:00:00   RECOVERY_FAIL next tick reconciles previously unseen deal
+HP	0	01:11:58.480	Core 1	2025.07.25 00:00:00   RECOVERY_PASS visible deal is reconciled immediately
+DP	0	01:11:58.480	Core 1	2025.07.25 00:00:00   RECOVERY_PASS history selection failure stays dirty
+MI	0	01:11:58.480	Core 1	2025.07.25 00:00:00   RECOVERY_PASS unrelated transaction does not mark dirty
+RE	0	01:11:58.480	Core 1	2025.07.25 00:00:00   RECONCILE_RESULT 5 checks; failures=2
+RM	3	01:11:58.480	Core 1	2025.07.25 00:00:00   ExpertRemove() function called
+KN	2	01:11:58.480	Core 1	removed itself within OnInit
+DM	2	01:11:58.480	Core 1	tester stopped because OnInit failed
+IE	0	01:11:58.517	Tester	automatic testing finished
+DM	2	01:11:58.517	Core 1	disconnected
+KK	0	01:11:58.517	Core 1	connection closed
+NR	0	01:11:58.529	Tester	automatic testing finished

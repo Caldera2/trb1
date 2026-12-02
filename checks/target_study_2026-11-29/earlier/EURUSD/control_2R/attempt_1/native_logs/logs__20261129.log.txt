@@ -1,0 +1,15 @@
+MD	0	15:32:25.301	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\target_study_2026-11-29\earlier\EURUSD\control_2R\tester.ini"
+RM	0	15:32:25.366	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+KE	0	15:32:25.366	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 2 / 237 Gb disk, UAC, GMT+1
+EH	0	15:32:25.366	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+NG	0	15:32:25.366	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\target_study_2026-11-29\earlier\EURUSD\control_2R\tester.ini
+PF	3	15:32:25.368	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+MR	0	15:32:42.847	Network	'5636781': authorized on Headway-Demo through NY-2102 (ping: 315.74 ms, build 6230)
+LJ	0	15:32:42.847	Network	'5636781': previous successful authorization performed from 102.88.111.77 on 2026.11.29 16:30:48
+EH	0	15:32:44.599	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+NG	0	15:32:44.599	Network	'5636781': trading has been enabled, demo account - hedging mode
+DK	0	15:32:44.599	Network	'5636781': balance management has been disabled - demo account
+DP	0	15:32:44.741	Tester	automatic testing started
+IJ	0	15:32:45.620	Network	'5636781': scanning network for access points
+JL	0	15:33:26.115	Network	'5636781': scanning network finished
+JE	0	15:33:26.115	Network	'5636781': auto connecting to better point was skipped due tester is working

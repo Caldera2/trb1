@@ -1,0 +1,11 @@
+{
+  "reference_source_sha256": "1a9d3e0b6f9fe0e120b357cd4e158c604b5d3688150daa4b9ea3761762912837",
+  "reference_build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "research_source_sha256": "014accad45e304da196de75edde61ac0bc02a471e877f39fe5a85bc9e28576b3",
+  "build_sha256": "f4393fc7d2418c36b012e93135ed0fbf6b3b9d19c0af1dbc8b5483b442ca54a9",
+  "compile_result": "0 errors, 0 warnings",
+  "plan_sha256": "b7a1b825038bdd21ae5235c6fed33937b376f871dd6391c4e2abc0bc38528d41",
+  "preregistration_sha256": "d10e78e70fe6649d66ce8c0b2da9bb4290cfbaadb0bb656beb6399d1316f947f",
+  "registered_utc": "2026-11-30T23:33:48.571242+00:00",
+  "reuses_unchanged_tester_build": true
+}

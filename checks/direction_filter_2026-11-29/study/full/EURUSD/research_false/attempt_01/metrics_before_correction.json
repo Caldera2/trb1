@@ -1,0 +1,10 @@
+{
+  "status": "inconclusive_history",
+  "history_quality": "54%",
+  "report_sha256": "09315008da66f17f632343e720e4f3d40f57e3df85ccbe7008ce31ae3516a1c4",
+  "plan_sha256": "c26db4806cc8a416557d96b44ec70a26c405dcdfa745eb907077b4a6b39d7073",
+  "candidate_ex5_sha256": "5039bc5f6984514c3bb903b3439c87cf253c929e2efa0266b2aca02bf5883dbd",
+  "native_tester_passed": true,
+  "strategy_metrics_not_scored": true,
+  "reason": "The requested January-June 2026 real-tick history did not meet the preregistered 100% real-tick gate."
+}

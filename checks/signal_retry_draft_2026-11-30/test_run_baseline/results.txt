@@ -1,0 +1,18 @@
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS failed first data read causes no order
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_FAIL recovers same bar after unavailable rates
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_FAIL no duplicate after successful evaluation
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_FAIL retry survives temporarily unavailable bar time
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS no retry after freshness deadline
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS no replay at attach
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS normal new bar executes once
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS halt consumes pending retry
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_RESULT 8 checks; failures=3
+KD	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS failed first data read causes no order
+IR	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_FAIL recovers same bar after unavailable rates
+NM	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_FAIL no duplicate after successful evaluation
+QH	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_FAIL retry survives temporarily unavailable bar time
+OF	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS no retry after freshness deadline
+IF	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS no replay at attach
+FO	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS normal new bar executes once
+HI	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_PASS halt consumes pending retry
+ND	0	00:31:28.593	Core 1	2025.07.01 00:00:00   BASELINE_RESULT 8 checks; failures=3

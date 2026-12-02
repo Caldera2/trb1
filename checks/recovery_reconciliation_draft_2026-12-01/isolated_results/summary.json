@@ -1,0 +1,23 @@
+{
+  "scanner_pid": 17364,
+  "scanner_created": 1796068182.4312346,
+  "cases": {
+    "baseline_fault": {
+      "evidence": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\isolated_results\\baseline_fault\\evidence.txt",
+      "lines": 2,
+      "report_exists": true
+    },
+    "draft_fault": {
+      "evidence": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\isolated_results\\draft_fault\\evidence.txt",
+      "lines": 2,
+      "report_exists": true
+    },
+    "native_audit": {
+      "evidence": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\recovery_reconciliation_draft_2026-12-01\\isolated_results\\native_audit\\evidence.txt",
+      "lines": 24,
+      "report_exists": true
+    }
+  },
+  "scanner_resumed": true,
+  "status": "complete"
+}

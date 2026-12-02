@@ -1,0 +1,70 @@
+LS	0	07:16:41.027	Tester	Local network farm switched off
+DH	0	07:16:41.027	Tester	Cloud servers switched off
+HO	0	07:16:42.993	Tester	"Atomic_Snapshot_NoSend.ex5" X64
+GF	0	07:16:43.229	Tester	EURUSD: history data begins from 2023.10.20 00:00
+ML	0	07:16:43.301	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+JM	0	07:16:43.301	Tester	EURUSD: preliminary downloading of history ticks completed
+II	0	07:16:43.301	Tester	EURUSD: ticks data begins from 2025.07.01 00:00
+HR	0	07:16:43.301	Tester	EURUSD: history data begins from 2023.10.20 00:00
+CG	0	07:16:43.301	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+PI	0	07:16:43.301	Tester	EURUSD: preliminary downloading of history ticks completed
+KD	0	07:16:43.301	Tester	EURUSD: ticks data begins from 2025.07.01 00:00
+QO	0	07:16:43.554	Core 1	agent process started on 127.0.0.1:3000
+PH	0	07:16:43.554	Core 1	connecting to 127.0.0.1:3000
+CM	0	07:16:44.077	Core 1	connected
+HL	0	07:16:44.084	Core 1	authorized (agent build 6230)
+LJ	0	07:16:44.090	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\Atomic_Snapshot_NoSend.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00
+ED	0	07:16:44.096	Core 1	common synchronization completed
+RP	0	07:16:46.117	Core 1	EURUSD: ticks synchronization started
+GH	0	07:17:10.271	Core 1	EURUSD: ticks downloading completed
+DP	0	07:17:10.271	Core 1	EURUSD: ticks synchronized already [43 bytes]
+HH	0	07:17:10.272	Core 1	MetaTester 5 started on 127.0.0.1:3000
+HR	0	07:17:10.272	Core 1	cloud network mode is off
+IE	0	07:17:10.272	Core 1	initialization finished
+NQ	0	07:17:10.272	Core 1	login (build 6230)
+RK	0	07:17:10.272	Core 1	22188 bytes of account info loaded
+MO	0	07:17:10.272	Core 1	1478 bytes of tester parameters loaded
+JK	0	07:17:10.272	Core 1	196 bytes of input parameters loaded
+JM	0	07:17:10.272	Core 1	1593 bytes of symbols list loaded (302 symbols)
+OI	0	07:17:10.272	Core 1	expert file added: Experts\Atomic_Snapshot_NoSend.ex5. 34156 bytes loaded
+RO	0	07:17:10.272	Core 1	8676 Mb available, 108 blocks set for ticks generating
+EN	0	07:17:10.272	Core 1	initial deposit 993.00 USD, leverage 1:1000
+RF	0	07:17:10.272	Core 1	successfully initialized
+HH	0	07:17:10.272	Core 1	37 Kb of total initialization data received
+KK	0	07:17:10.272	Core 1	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+QP	0	07:17:10.272	Core 1	EURUSD: symbol to be synchronized
+JD	0	07:17:10.272	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+RQ	0	07:17:10.272	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+CN	0	07:17:10.272	Core 1	EURUSD: history synchronized from 2024.01.02 to 2025.12.31
+LG	0	07:17:10.272	Core 1	EURUSD: ticks synchronization started
+EP	0	07:17:10.336	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:26.171
+JD	0	07:17:10.336	Core 1	EURUSD: history ticks synchronized from 2025.07.01 to 2025.07.31
+CJ	0	07:17:10.336	Core 1	EURUSD,M5: history cache allocated for 116955 bars and contains 116749 bars from 2024.01.02 00:05 to 2025.07.24 23:55
+HI	0	07:17:10.336	Core 1	EURUSD,M5: history begins from 2024.01.02 00:05
+FM	0	07:17:10.336	Core 1	EURUSD,M5 (Headway-Demo): generating based on real ticks
+FJ	0	07:17:10.336	Core 1	testing with execution delay 250 milliseconds
+OD	0	07:17:10.336	Core 1	EURUSD,M5: testing of Experts\Atomic_Snapshot_NoSend.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00 started
+CH	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS winning profit getter failure rejects snapshot
+DL	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS failed snapshot preserves prior ledger and streak
+FN	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS failed winning getter cannot persist false loss halt
+MS	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS next complete snapshot reconciles
+OL	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS retry commits actual net and winning streak reset
+FN	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS complete losses cannot commit halt before missing queued close reconciles
+DO	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS validated three-loss snapshot persists real halt
+CQ	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS entry stays queued until actual recovery succeeds
+RN	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS visible entry waits for original order stop history
+CS	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS late entry recovers and emits OPEN once
+JK	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS repeated deal notification is idempotent
+CE	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS pending tickets restore from persisted names
+KE	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS restored entry and close replay chronologically
+NI	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS unowned same-symbol event is discarded
+OO	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS adaptive retry waits until scheduled clock
+OL	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_PASS adaptive retry becomes due at boundary
+QM	0	07:17:10.336	Core 1	2025.07.25 00:00:00   HISTORY_SNAPSHOT_RESULT 16 checks; failures=0
+LE	3	07:17:10.336	Core 1	2025.07.25 00:00:00   ExpertRemove() function called
+QF	2	07:17:10.336	Core 1	removed itself within OnInit
+JE	2	07:17:10.336	Core 1	tester stopped because OnInit failed
+PM	0	07:17:10.361	Tester	automatic testing finished
+LE	2	07:17:10.362	Core 1	disconnected
+CS	0	07:17:10.362	Core 1	connection closed
+PJ	0	07:17:10.370	Tester	automatic testing finished

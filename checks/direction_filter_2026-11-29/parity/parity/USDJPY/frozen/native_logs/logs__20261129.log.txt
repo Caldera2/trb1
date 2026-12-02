@@ -1,0 +1,16 @@
+QD	0	17:24:20.574	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\direction_filter_2026-11-29\parity\parity\USDJPY\frozen\tester.ini"
+KM	0	17:24:20.606	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+KE	0	17:24:20.606	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 5 / 237 Gb disk, UAC, GMT+1
+PH	0	17:24:20.606	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+OH	0	17:24:20.606	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\direction_filter_2026-11-29\parity\parity\USDJPY\frozen\tester.ini
+EE	0	17:24:23.238	Network	'5636781': authorized on Headway-Demo through NY-2102 (ping: 292.27 ms, build 6230)
+LJ	0	17:24:23.238	Network	'5636781': previous successful authorization performed from 102.89.47.15 on 2026.11.29 18:24:11
+DE	0	17:24:23.743	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+KJ	0	17:24:23.743	Network	'5636781': trading has been enabled, demo account - hedging mode
+EN	0	17:24:23.743	Network	'5636781': balance management has been disabled - demo account
+KO	0	17:24:23.805	Tester	automatic testing started
+LI	0	17:24:33.086	Tester	last test passed with result "successfully finished" in 0:00:07.232
+EN	0	17:24:33.332	Terminal	exit with code 0
+OI	0	17:24:33.348	Network	'5636781': disconnected from Headway-Demo
+KM	0	17:24:33.770	Terminal	stopped with 0
+LH	0	17:24:33.879	Terminal	shutdown with 0

@@ -1,0 +1,18 @@
+OJ	0	15:52:42.697	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\breakout_confirmation_2026-11-29\holdout\EURUSD\candidate_20pt\tester.ini"
+CM	0	15:52:42.748	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+GE	0	15:52:42.748	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 1 / 237 Gb disk, UAC, GMT+1
+PH	0	15:52:42.748	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+HF	0	15:52:42.748	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\breakout_confirmation_2026-11-29\holdout\EURUSD\candidate_20pt\tester.ini
+RD	3	15:52:42.750	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+KQ	0	15:52:47.697	Network	'5636781': authorized on Headway-Demo through NY-2102 (ping: 292.27 ms, build 6230)
+MM	0	15:52:47.697	Network	'5636781': previous successful authorization performed from 102.88.111.77 on 2026.11.29 16:52:14
+FN	0	15:52:49.076	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+EQ	0	15:52:49.076	Network	'5636781': trading has been enabled, demo account - hedging mode
+KE	0	15:52:49.076	Network	'5636781': balance management has been disabled - demo account
+JR	0	15:52:49.188	Tester	automatic testing started
+MJ	2	15:53:02.939	MQL5.community	authorization failed
+ML	0	15:53:14.646	Tester	last test passed with result "successfully finished" in 0:00:01.652
+IR	0	15:53:14.931	Terminal	exit with code 0
+QM	0	15:53:14.936	Network	'5636781': disconnected from Headway-Demo
+LH	0	15:53:14.972	Terminal	stopped with 0
+IL	0	15:53:14.976	Terminal	shutdown with 0

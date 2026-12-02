@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "clients": [
+    {
+      "pid": 10944,
+      "created": 1796104968.2257297,
+      "script": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_autonomous_demo_forward.py"
+    },
+    {
+      "pid": 14156,
+      "created": 1796104968.2257216,
+      "script": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\agents\\mt5-execution\\consumer.py"
+    },
+    {
+      "pid": 16204,
+      "created": 1796104956.3270545,
+      "script": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\agents\\mt5-agent\\agent.py"
+    },
+    {
+      "pid": 21780,
+      "created": 1796104968.2257059,
+      "script": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_natural_outcome_test.py"
+    }
+  ],
+  "original_terminal_before": {
+    "pid": 15712,
+    "created": 1796104975.4910283,
+    "path": "C:\\Program Files\\MetaTrader 5",
+    "account": 5636781,
+    "server": "Headway-Demo",
+    "positions": 0,
+    "orders": 0
+  },
+  "cases": {
+    "snapshot_harness": {
+      "status": "passed",
+      "checks": 16,
+      "binary_sha256": "4983b80224c581e7088806b8abc2fe5724ed6ea68b0ea9d2cc5d742f6fdad267"
+    },
+    "july25_candidate": {
+      "bars": "288",
+      "ticks": "140575",
+      "quality": "100% real ticks",
+      "orders": [
+        {
+          "Open Time": "2025.07.25 08:40:03",
+          "Order": "2",
+          "Symbol": "EURUSD",
+          "Type": "buy",
+          "Volume": "0.06 / 0.06",
+          "Price": "0.00000",
+          "S / L": "1.17373",
+          "T / P": "1.17592",
+          "Time": "2025.07.25 08:40:03",
+          "State": "filled",
+          "Comment": "ORB|0|20250725"
+        },
+        {
+          "Open Time": "2025.07.25 09:10:32",
+          "Order": "3",
+          "Symbol": "EURUSD",
+          "Type": "sell",
+          "Volume": "0.06 / 0.06",
+          "Price": "0.00000",
+          "S / L": "",
+          "T / P": "",
+          "Time": "2025.07.25 09:10:32",
+          "State": "filled",
+          "Comment": "sl 1.17446"
+        }
+      ],
+      "deals": [
+        {
+          "Time": "2025.07.25 00:00:00",
+          "Deal": "1",
+          "Symbol": "",
+          "Type": "balance",
+          "Direction": "",
+          "Volume": "",
+          "Price": "",
+          "Order": "",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "993.00",
+          "Balance": "993.00",
+          "Comment": ""
+        },
+        {
+          "Time": "2025.07.25 08:40:03",
+          "Deal": "2",
+          "Symbol": "EURUSD",
+          "Type": "buy",
+          "Direction": "in",
+          "Volume": "0.06",
+          "Price": "1.17446",
+          "Order": "2",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "0.00",
+          "Balance": "993.00",
+          "Comment": "ORB|0|20250725"
+        },
+        {
+          "Time": "2025.07.25 09:10:32",
+          "Deal": "3",
+          "Symbol": "EURUSD",
+          "Type": "sell",
+          "Direction": "out",
+          "Volume": "0.06",
+          "Price": "1.17445",
+          "Order": "3",
+          "Commission": "0.00",
+          "Swap": "0.00",
+          "Profit": "-0.06",
+          "Balance": "992.94",
+          "Comment": "sl 1.17446"
+        }
+      ],
+      "binary_sha256": "b728b31143ffffe490106252b440576088c0a95b9e86112272d59e228a8d3aeb"
+    }
+  },
+  "resumed": [
+    21780,
+    16204,
+    14156,
+    10944
+  ],
+  "original_terminal_after": {
+    "pid": 15712,
+    "created": 1796104975.4910283,
+    "path": "C:\\Program Files\\MetaTrader 5",
+    "account": 5636781,
+    "server": "Headway-Demo",
+    "positions": 0,
+    "orders": 0
+  },
+  "original_identity_preserved": true,
+  "all_clients_resumed": true
+}

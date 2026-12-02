@@ -34,7 +34,7 @@ Ranges require every M1 bar in the opening interval. Missing bars, zero ranges, 
 
 All orders that open exposure carry a broker SL. Invalid stops/freeze distances are **skipped**, without widening risk. Tick-size rounding is directional; position volume rounds down. Percentage sizing estimates volume from a large `OrderCalcProfit` reference, then verifies native SL loss at the final volume and reduces it by one volume step until within budget. `OrderCalcMargin` checks free margin before each opening attempt. Sizes below the minimum lot are skipped. Verbosity 2 logs the budget, final volume and native SL loss. Risk excludes slippage, gaps, commission and swap; fixed-lot mode bypasses the percentage budget.
 
-Break-even uses the actual fill and the original SL distance; it does not include transaction costs. Partial exit sizes use original volume. A partial is skipped when the broker's step/minimum cannot leave a valid remaining position. Trailing starts only after break-even is installed at the broker. ATR trailing uses the last closed signal ATR; range trailing uses the original range width. Stops only tighten.
+Break-even uses the actual fill and the original SL distance. `InpBreakEvenCostPoints` optionally offsets the requested stop by a user-supplied estimate in broker points; zero preserves the entry-price stop. A positive offset is rounded away from entry to a valid tick. The EA does not calculate commission or future swap from this input: estimate and configure them for the instrument and account. Entry spread is already reflected in the actual fill and the Bid/Ask exit-side quote; avoid counting it twice when estimating the offset. Gaps, stop slippage, swap, commission or fees can still produce a net loss. Broker stops/freeze rules can delay or reject the modification; the original broker SL remains in place. Partial exit sizes use original volume. A partial is skipped when the broker's step/minimum cannot leave a valid remaining position. Trailing starts only after break-even is installed at the broker. ATR trailing uses the last closed signal ATR; range trailing uses the original range width. Stops only tighten.
 
 Daily equity loss is measured against account equity saved at the first observed tick of the broker day. A 2% default breach closes **this symbol and magic's positions** and latches entry off until the next broker day. Consecutive losses count completed round trips in final-close order, including their entry/exit fees and partial exits; a flat or profitable round trip resets the streak. Once the threshold is reached, the day's halt remains latched. Partial losses alone do not count as finished losing trades.
 
@@ -72,6 +72,7 @@ Times are strict `HH:MM`; enums appear as dropdowns in MT5. Numerical optimizati
 | `InpTargetRange` | 2.0 | Positive original range width multiplier. |
 | `InpBreakEven` | true | Move SL to actual fill price. |
 | `InpBreakEvenR` | 1.0 | Positive initial R trigger. |
+| `InpBreakEvenCostPoints` | 0.0 | Optional estimated cost buffer in broker points beyond the fill; nonnegative. Zero preserves the existing entry-price stop. |
 | `InpPartial` | false | Enable one partial exit. |
 | `InpPartialR` | 1.0 | Positive initial R trigger for partial. |
 | `InpPartialPercent` | 50.0 | Percentage of original volume, strictly between 0 and 100. |

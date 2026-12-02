@@ -1,0 +1,16 @@
+GM	0	16:27:00.894	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\be_review_2026-11-30\harness\cost_0\tester.ini"
+GG	0	16:27:00.929	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+JR	0	16:27:00.929	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 6 / 237 Gb disk, UAC, GMT+1
+HR	0	16:27:00.929	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+NO	0	16:27:00.929	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\be_review_2026-11-30\harness\cost_0\tester.ini
+PL	0	16:27:07.891	Network	'5636781': authorized on Headway-Demo through UK-2101
+MJ	0	16:27:07.891	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:26:06
+RE	0	16:27:10.831	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+QE	0	16:27:10.831	Network	'5636781': trading has been enabled, demo account - hedging mode
+GN	0	16:27:10.831	Network	'5636781': balance management has been disabled - demo account
+KO	0	16:27:10.889	Tester	automatic testing started
+EI	0	16:27:19.963	Tester	last test passed with result "successfully finished" in 0:00:00.111
+QO	0	16:27:20.132	Terminal	exit with code 0
+HI	0	16:27:20.158	Network	'5636781': disconnected from Headway-Demo
+QM	0	16:27:20.213	Terminal	stopped with 0
+HH	0	16:27:20.761	Terminal	shutdown with 0

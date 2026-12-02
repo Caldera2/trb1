@@ -1,0 +1,22 @@
+[
+  {
+    "pid": 10944,
+    "created": 1796104968.2257297,
+    "script": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_autonomous_demo_forward.py"
+  },
+  {
+    "pid": 14156,
+    "created": 1796104968.2257216,
+    "script": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\agents\\mt5-execution\\consumer.py"
+  },
+  {
+    "pid": 16204,
+    "created": 1796104956.3270545,
+    "script": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\agents\\mt5-agent\\agent.py"
+  },
+  {
+    "pid": 21780,
+    "created": 1796104968.2257059,
+    "script": "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_natural_outcome_test.py"
+  }
+]

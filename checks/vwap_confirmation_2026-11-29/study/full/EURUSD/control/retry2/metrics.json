@@ -1,0 +1,15 @@
+{
+  "status": "history_download_interrupted",
+  "strategy_metrics_not_scored": true,
+  "plan_sha256": "e54725442da780592fdebeb20328b9aee0512d050bffd6b3890adfb6d7d7666f",
+  "build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "relevant_logs": [
+    "JH\t0\t21:29:47.632\tTester\tlast test passed with result \"some error after pass finished\" in 0:00:00.000",
+    "LR\t0\t21:18:42.061\tTester\tEURUSD: history data begins from 2023.12.22 00:00",
+    "HG\t0\t21:18:42.068\tTester\tEURUSD: preliminary downloading of history ticks started, it may take quite a long time",
+    "IH\t0\t21:22:23.990\tTester\tEURUSD: 54% ticks downloaded (38.06 Kb/sec)",
+    "MG\t0\t21:27:26.431\tTester\tEURUSD: 60% ticks downloaded (32.09 Kb/sec)",
+    "LR\t0\t21:29:46.506\tTester\tEURUSD: preliminary downloading of history ticks canceled",
+    "HE\t3\t21:29:46.506\tTester\tno history data, stop testing"
+  ]
+}

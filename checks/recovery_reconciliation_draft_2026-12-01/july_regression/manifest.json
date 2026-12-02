@@ -1,0 +1,9 @@
+{
+  "registered_plan_sha256": "0fc925295f9364e02791549ba8040c8dd70a9eaedf71473c2622d6f776dd9c47",
+  "baseline_sha256": "03c444ad041a64f74fcf3f054c5b82db30bad88c13e669a557133632af3bd8c2",
+  "candidate_sha256": "b728b31143ffffe490106252b440576088c0a95b9e86112272d59e228a8d3aeb",
+  "started_utc": "2026-12-01T06:22:55.791740+00:00",
+  "status": "running",
+  "cases": {},
+  "clients_paused": false
+}

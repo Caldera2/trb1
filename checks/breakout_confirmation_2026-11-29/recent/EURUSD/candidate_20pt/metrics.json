@@ -1,0 +1,19 @@
+{
+  "symbol": "EURUSD",
+  "variant": "candidate_20pt",
+  "window": "recent",
+  "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\breakout_confirmation_2026-11-29\\recent\\EURUSD\\candidate_20pt\\report.htm",
+  "report_sha256": "06da6d7c653f078a50cfa78feb506ab5e3b157fb79b8ba3e36c8759cca918a13",
+  "reused_control": false,
+  "history_quality": "100% real ticks",
+  "bars": 7432,
+  "ticks": 2970345,
+  "trades": 22,
+  "wins": 4,
+  "losses": 14,
+  "net": -13.82,
+  "gross_wins": 36.87,
+  "gross_losses": 50.69,
+  "relative_equity_dd_pct": 3.15,
+  "net_after_extra_cost": -21.8
+}

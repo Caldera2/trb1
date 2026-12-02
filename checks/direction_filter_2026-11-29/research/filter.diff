@@ -1,0 +1,23 @@
+--- ORB_EA.mq5 (frozen research copy)
++++ ORB_EA_FilterResearch.mq5 (one-filter variant)
+@@ -23,6 +23,7 @@
+ input double InpBufferPoints=10;               // [0..100, step 5] broker points, not pips
+ input int InpATRPeriod=14;                     // [7..28, step 7] signal and daily ATR
+ input double InpBufferATR=0.10;                // [0..0.5, step .05] closed signal ATR
++input bool InpResearchBlockGBPUSDShorts=false;  // Research-only candidate filter
+ 
+ input group "02 Broker clock (explicit in live AND tester)"
+ input int InpBrokerUTCMinutes=120;             // STANDARD offset [ -720..840 ], minutes
+@@ -794,6 +795,12 @@
+       if(busy || direction==0 || g_sessions[i].attempt_bar==current_bar) continue;
+       g_sessions[i].attempt_bar=current_bar; Save("A"+g_sessions[i].tag,(double)current_bar);
+       if(!EntryFilters(g_sessions[i],direction,price,now)) continue;
++      if(InpResearchBlockGBPUSDShorts && direction<0)
++      {
++         string research_symbol=_Symbol; StringToUpper(research_symbol);
++         if(StringFind(research_symbol,"GBPUSD")==0)
++         { Log(1,"RESEARCH FILTER blocked GBPUSD SHORT"); continue; }
++      }
+       Log(1,g_sessions[i].tag+(touch ? " touch crossing " : " confirmed close crossing ")+(direction>0 ? "LONG" : "SHORT"));
+       OpenTrade(g_sessions[i],direction,now);
+       if(SymbolBusy()) return;

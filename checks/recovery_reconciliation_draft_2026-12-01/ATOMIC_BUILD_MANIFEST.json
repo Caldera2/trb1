@@ -1,0 +1,118 @@
+{
+  "captured_utc": "2026-12-01T06:16:13.057108+00:00",
+  "status": "ISOLATED_REPAIR_PARTIALLY_VALIDATED_NOT_DEPLOYED",
+  "native_candidate_runtime": "July25 reproduction and July EURUSD operational screen passed; GBPUSD data invalid; USDJPY incomplete after guarded history-download stop",
+  "native_harness_runtime": "PASSED_16_OF_16_IN_NATIVE_TESTER",
+  "files": {
+    "ORB_EA_reconciliation_queue_draft.mq5": {
+      "sha256": "ccc4bfbb59cf04ac97f6985105058a632101805b9649880820a25dff178861e1",
+      "bytes": 79263
+    },
+    "ORB_EA_reconciliation_queue_draft.ex5": {
+      "sha256": "b728b31143ffffe490106252b440576088c0a95b9e86112272d59e228a8d3aeb",
+      "bytes": 158674
+    },
+    "ORB_RecoveryGrace.mqh": {
+      "sha256": "e45823f80c24899d3363045011a56fad27b76b50091f7ab7ceb98730a79105cf",
+      "bytes": 547
+    },
+    "ORB_ReconciliationClock.mqh": {
+      "sha256": "098780a398042ce564b453b841dfea8d636d150d866b96ce798b97cec0b2d4f3",
+      "bytes": 365
+    },
+    "HistorySnapshot_Queue_NoSend_Test.mq5": {
+      "sha256": "c7a6deeca10042b39b5b152eb8295f445095f1a212da4bb22023318eaf405854",
+      "bytes": 26939
+    },
+    "HistorySnapshot_Queue_NoSend_Test.ex5": {
+      "sha256": "4983b80224c581e7088806b8abc2fe5724ed6ea68b0ea9d2cc5d742f6fdad267",
+      "bytes": 34118
+    },
+    "run_atomic_validation.py": {
+      "sha256": "c25ffbe4cee53c52887085eccc1608f9c87f27e16666d0ab24d83ff8a62b2e0e",
+      "bytes": 11464
+    },
+    "resume_clients_watchdog.py": {
+      "sha256": "f22a3497d01e2b0ea8b4a54f4fa3d06b2ba9684afd0434b3ded1fce92325ff3e",
+      "bytes": 819
+    }
+  },
+  "production_snapshot": {
+    "ORB_EA.mq5": "7a24afb6c52d80717ac6db0886ddac3681ca1681edfc862ff6fa84f22f82f519",
+    "README.md": "d07f21ce613d947ed2235e6aba6ce741cc371fbed728fa763ffcfad1a953854d"
+  },
+  "compile_results": {
+    "ORB_EA_reconciliation_queue_atomic.compile.log": {
+      "zero_errors_warnings": true,
+      "sha256": "3af5b0e866429343b906e4d82d8b8c9626ca168f0c1c731abb47275d3d6e610e"
+    },
+    "HistorySnapshot_Queue_NoSend_Test.compile.log": {
+      "zero_errors_warnings": true,
+      "sha256": "288e7a36535405bcee897a20cf457a48280dc597bf105f536e686994643c1d56"
+    }
+  },
+  "processes": [
+    {
+      "pid": 10944,
+      "create_time": 1796104968.2257297,
+      "name": "python.exe",
+      "ppid": 15672,
+      "exe": "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_autonomous_demo_forward.py"
+      ]
+    },
+    {
+      "pid": 14156,
+      "create_time": 1796104968.2257216,
+      "name": "python.exe",
+      "ppid": 8640,
+      "exe": "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\agents\\mt5-execution\\consumer.py"
+      ]
+    },
+    {
+      "pid": 15712,
+      "create_time": 1796104975.4910283,
+      "name": "terminal64.exe",
+      "ppid": 10944,
+      "exe": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+      "cmdline": [
+        "C:\\Program Files\\MetaTrader 5\\terminal64.exe"
+      ]
+    },
+    {
+      "pid": 16204,
+      "create_time": 1796104956.3270545,
+      "name": "python.exe",
+      "ppid": 2952,
+      "exe": "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\agents\\mt5-agent\\agent.py",
+        "--start-source",
+        "WINDOWS_TASK_SCHEDULER"
+      ]
+    },
+    {
+      "pid": 21780,
+      "create_time": 1796104968.2257059,
+      "name": "python.exe",
+      "ppid": 29064,
+      "exe": "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "cmdline": [
+        "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "C:\\Users\\HP\\OneDrive\\Desktop\\trading bot\\scripts\\run_natural_outcome_test.py",
+        "--wait"
+      ]
+    }
+  ],
+  "scope_limits": "Harness uses actual ledger/queue functions with stubbed API, positions, recovery and notification. It does not exercise actual OnTick/ManagePositions/callback failure injection or real terminal restart.",
+  "final_disk_free_gib": 2.12,
+  "observed_final_utc": "2026-12-01T06:36:48.971673+00:00",
+  "no_active_tester_worker": true,
+  "production_snapshot_preserved": true
+}

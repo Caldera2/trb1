@@ -1,0 +1,23 @@
+EM	0	15:49:53.188	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\breakout_confirmation_2026-11-29\recent\GBPUSD\candidate_20pt\tester.ini"
+OE	0	15:49:53.249	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+CM	0	15:49:53.250	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 1 / 237 Gb disk, UAC, GMT+1
+HP	0	15:49:53.250	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+KQ	0	15:49:53.250	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\breakout_confirmation_2026-11-29\recent\GBPUSD\candidate_20pt\tester.ini
+IL	3	15:49:53.252	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+MI	0	15:50:00.340	Network	'5636781': authorized on Headway-Demo through NY-2102 (ping: 315.74 ms, build 6230)
+RE	0	15:50:00.340	Network	'5636781': previous successful authorization performed from 102.88.111.77 on 2026.11.29 16:49:33
+JF	0	15:50:00.943	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+QI	0	15:50:00.943	Network	'5636781': trading has been enabled, demo account - hedging mode
+GR	0	15:50:00.943	Network	'5636781': balance management has been disabled - demo account
+KJ	0	15:50:01.051	Tester	automatic testing started
+RM	1	15:50:01.418	Network	'5636781': connection to Headway-Demo lost
+LE	0	15:50:02.668	Network	'5636781': authorized on Headway-Demo through NY-2102 (ping: 315.74 ms, build 6230)
+HI	0	15:50:02.668	Network	'5636781': previous successful authorization performed from 102.88.111.77 on 2026.11.29 16:49:58
+FE	0	15:50:03.267	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+MJ	0	15:50:03.267	Network	'5636781': trading has been enabled, demo account - hedging mode
+CN	0	15:50:03.267	Network	'5636781': balance management has been disabled - demo account
+NR	0	15:50:09.282	Tester	last test passed with result "successfully finished" in 0:00:03.771
+JD	0	15:50:09.603	Terminal	exit with code 0
+OO	0	15:50:09.607	Network	'5636781': disconnected from Headway-Demo
+NJ	0	15:50:09.661	Terminal	stopped with 0
+QR	0	15:50:09.780	Terminal	shutdown with 0

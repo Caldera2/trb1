@@ -1,0 +1,36 @@
+formed sell 0.03 at 1.15409 [#32 sell 0.03 EURUSD at 1.15409]
+CS	0	07:23:19.209	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.30 09:05:00   ORB [EURUSD / 26021201] Accepted ORB|0|20250730 SELL entry=1.15409 SL=1.15564 TP=1.15096 lots=0.03000000
+CS	0	07:23:19.210	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.30 09:05:00   ORB [EURUSD / 26021201] Recovered position 32 original risk=0.00155
+CS	0	07:23:19.210	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.30 09:05:00   ORB [EURUSD / 26021201] ORB EURUSD OPEN SHORT entry=1.15409 fill=1.15409 SL=1.15564 TP=1.15096 lots=0.03000000
+CS	0	07:23:19.211	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.30 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.30 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.03000000
+CS	0	07:23:19.213	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.30 09:15:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.30 09:15:00 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.03000000
+CS	0	07:23:19.214	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.30 09:20:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.30 09:20:00 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.03000000
+CS	0	07:23:19.215	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.30 09:25:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.30 09:25:00 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.03000000
+CS	0	07:23:19.217	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.30 09:30:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.30 09:30:00 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=32 position=32 exposure_magic=26021201 lots=0.03000000
+CS	0	07:23:19.218	Trade	2025.07.30 09:31:17   stop loss triggered #32 sell 0.03 EURUSD 1.15409 sl: 1.15564 tp: 1.15096 [#33 buy 0.03 EURUSD at 1.15564]
+CS	0	07:23:19.218	Trades	2025.07.30 09:31:17   deal #33 buy 0.03 EURUSD at 1.15564 done (based on order #33)
+CS	0	07:23:19.218	Trade	2025.07.30 09:31:17   deal performed [#33 buy 0.03 EURUSD at 1.15564]
+CS	0	07:23:19.218	Trade	2025.07.30 09:31:17   order performed buy 0.03 at 1.15564 [#33 buy 0.03 EURUSD at 1.15564]
+CS	0	07:23:19.218	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.30 09:31:17   ORB [EURUSD / 26021201] ORB EURUSD CLOSE SHORT entry=1.15409 fill=1.15564 SL=1.15564 TP=1.15096 lots=0.03000000
+CS	0	07:23:19.252	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 00:00:11   ORB [EURUSD / 26021201] Broker day 20250731 equity baseline 978.44
+CS	0	07:23:19.263	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 08:30:00   ORB [EURUSD / 26021201] ORB|0|20250731 range high=1.14425 low=1.14326 server [2025.07.31 08:00,2025.07.31 08:30)
+CS	0	07:23:19.264	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 09:20:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	07:23:19.265	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 09:20:00   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+CS	0	07:23:19.265	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 09:20:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	07:23:19.268	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 11:00:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	07:23:19.268	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 11:00:00   ORB [EURUSD / 26021201] PASS spread points actual=8.00 max=40.00
+CS	0	07:23:19.268	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 11:00:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	07:23:19.269	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 11:35:00   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	07:23:19.269	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 11:35:00   ORB [EURUSD / 26021201] PASS spread points actual=10.00 max=40.00
+CS	0	07:23:19.269	ORB_July_Atomic_EURUSD_candidate (EURUSD,M5)	2025.07.31 11:35:00   ORB [EURUSD / 26021201] BLOCK closed higher-timeframe EMA
+CS	0	07:23:19.299	Tester	final balance 978.44 USD
+CS	0	07:23:19.306	Tester	EURUSD,M5: 3211198 ticks, 6620 bars generated. Environment synchronized in 0:00:03.043. Test passed in 0:00:01.577 (including ticks preprocessing 0:00:00.187).
+CS	0	07:23:19.306	Tester	EURUSD,M5: total time from login to stop testing 0:00:04.620 (including 0:00:03.043 for history data synchronization)
+CS	0	07:23:19.306	Tester	184 Mb memory used including 42 Mb of history data, 128 Mb of tick data
+CS	0	07:23:19.306	Tester	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\detail_terminal\Tester\Agent-127.0.0.1-3000\logs\20261201.log" written
+CS	0	07:23:19.307	Tester	test Experts\ORB_July_Atomic_EURUSD_candidate.ex5 on EURUSD,M5 thread finished
+CS	0	07:23:19.339	127.0.0.1	tester forced to close
+CS	0	07:23:19.339	127.0.0.1	prepare for shutdown
+CS	0	07:23:19.339	127.0.0.1	stop immediately
+CS	0	07:23:19.339	127.0.0.1	shutdown finished
+CS	0	07:23:19.639	Server	MetaTester 5 stopped

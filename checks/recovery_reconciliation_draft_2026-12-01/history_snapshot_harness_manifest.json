@@ -1,0 +1,19 @@
+{
+  "source_sha256": "ccc4bfbb59cf04ac97f6985105058a632101805b9649880820a25dff178861e1",
+  "harness_sha256": "c7a6deeca10042b39b5b152eb8295f445095f1a212da4bb22023318eaf405854",
+  "extracted_functions": [
+    "queue and reconciliation functions",
+    "RefreshHistory and checked ledger helpers"
+  ],
+  "stubs": [
+    "history API",
+    "terminal globals",
+    "position access",
+    "RecoverPosition",
+    "Notify",
+    "clock"
+  ],
+  "scope": "compiled native MQL harness; no trade API; must be run separately in a dedicated tester",
+  "runtime_status": "PASSED_16_OF_16_IN_NATIVE_TESTER",
+  "runtime_evidence": "atomic_results/snapshot_harness/evidence.txt"
+}

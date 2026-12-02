@@ -1,0 +1,22 @@
+KD	0	16:34:04.765	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\be_review_2026-11-30\study\development\USDJPY\be_1p5R\tester.ini"
+RO	0	16:34:04.799	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+CK	0	16:34:04.800	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 5 / 237 Gb disk, UAC, GMT+1
+DJ	0	16:34:04.800	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+KK	0	16:34:04.800	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\be_review_2026-11-30\study\development\USDJPY\be_1p5R\tester.ini
+KJ	0	16:34:06.983	Network	'5636781': authorized on Headway-Demo through UK-2101
+EP	0	16:34:06.983	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:33:52
+FS	0	16:34:07.314	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+ML	0	16:34:07.314	Network	'5636781': trading has been enabled, demo account - hedging mode
+CP	0	16:34:07.314	Network	'5636781': balance management has been disabled - demo account
+HI	0	16:34:07.370	Tester	automatic testing started
+KS	1	16:34:07.531	Network	'5636781': connection to Headway-Demo lost
+JE	0	16:34:08.492	Network	'5636781': authorized on Headway-Demo through UK-2101
+FP	0	16:34:08.492	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:34:06
+JS	0	16:34:08.809	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+IL	0	16:34:08.809	Network	'5636781': trading has been enabled, demo account - hedging mode
+OP	0	16:34:08.809	Network	'5636781': balance management has been disabled - demo account
+QD	0	16:34:19.957	Tester	last test passed with result "successfully finished" in 0:00:09.122
+RJ	0	16:34:20.113	Terminal	exit with code 0
+MF	0	16:34:20.144	Network	'5636781': disconnected from Headway-Demo
+CP	0	16:34:20.194	Terminal	stopped with 0
+MK	0	16:34:20.386	Terminal	shutdown with 0

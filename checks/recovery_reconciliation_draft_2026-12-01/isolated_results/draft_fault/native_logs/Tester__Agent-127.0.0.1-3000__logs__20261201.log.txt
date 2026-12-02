@@ -1,0 +1,43 @@
+CS	0	01:12:07.497	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	01:12:07.498	Startup	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+CS	0	01:12:07.500	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	01:12:07.502	Startup	cloud network mode is off
+CS	0	01:12:07.502	Startup	initialization finished
+CS	0	01:12:07.684	127.0.0.1	login (build 6230)
+CS	0	01:12:07.691	Network	22188 bytes of account info loaded
+CS	0	01:12:07.691	Network	1478 bytes of tester parameters loaded
+CS	0	01:12:07.691	Network	196 bytes of input parameters loaded
+CS	0	01:12:07.691	Network	1593 bytes of symbols list loaded (302 symbols)
+CS	0	01:12:07.693	Tester	expert file added: Experts\History_Reconcile_Draft.ex5. 17575 bytes loaded
+CS	0	01:12:07.697	Tester	7212 Mb available, 89 blocks set for ticks generating
+CS	0	01:12:07.697	Tester	initial deposit 993.00 USD, leverage 1:1000
+CS	0	01:12:07.697	Tester	successfully initialized
+CS	0	01:12:07.697	Network	20 Kb of total initialization data received
+CS	0	01:12:07.697	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	01:12:07.703	Symbols	EURUSD: symbol to be synchronized
+CS	0	01:12:07.703	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	01:12:07.705	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+CS	0	01:12:07.705	History	EURUSD: history synchronized from 2024.01.02 to 2025.12.31
+CS	0	01:12:07.706	Ticks	EURUSD: ticks synchronization started
+CS	0	01:12:10.728	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:03.016
+CS	0	01:12:10.728	Ticks	EURUSD: history ticks synchronized from 2025.07.01 to 2025.07.31
+CS	0	01:12:10.811	History	EURUSD,M5: history cache allocated for 116955 bars and contains 116749 bars from 2024.01.02 00:05 to 2025.07.24 23:55
+CS	0	01:12:10.811	History	EURUSD,M5: history begins from 2024.01.02 00:05
+CS	0	01:12:10.837	Tester	EURUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	01:12:10.837	Tester	testing with execution delay 250 milliseconds
+CS	0	01:12:10.837	Tester	EURUSD,M5: testing of Experts\History_Reconcile_Draft.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00 started
+CS	0	01:12:10.852	History_Reconcile_Draft (EURUSD,M5)	2025.07.25 00:00:00   RECOVERY_PASS deal outside history window remains dirty
+CS	0	01:12:10.852	History_Reconcile_Draft (EURUSD,M5)	2025.07.25 00:00:00   RECOVERY_PASS next tick reconciles previously unseen deal
+CS	0	01:12:10.852	History_Reconcile_Draft (EURUSD,M5)	2025.07.25 00:00:00   RECOVERY_PASS visible deal is reconciled immediately
+CS	0	01:12:10.852	History_Reconcile_Draft (EURUSD,M5)	2025.07.25 00:00:00   RECOVERY_PASS history selection failure stays dirty
+CS	0	01:12:10.852	History_Reconcile_Draft (EURUSD,M5)	2025.07.25 00:00:00   RECOVERY_PASS unrelated transaction does not mark dirty
+CS	0	01:12:10.852	History_Reconcile_Draft (EURUSD,M5)	2025.07.25 00:00:00   RECONCILE_RESULT 5 checks; failures=0
+CS	3	01:12:10.852	History_Reconcile_Draft (EURUSD,M5)	2025.07.25 00:00:00   ExpertRemove() function called
+CS	2	01:12:10.852	Tester	removed itself within OnInit
+CS	2	01:12:10.852	Tester	tester stopped because OnInit failed
+CS	0	01:12:10.852	Tester	test Experts\History_Reconcile_Draft.ex5 on EURUSD,M5 thread finished
+CS	0	01:12:10.886	127.0.0.1	tester forced to close
+CS	0	01:12:10.887	127.0.0.1	prepare for shutdown
+CS	0	01:12:10.887	127.0.0.1	stop immediately
+CS	0	01:12:10.887	127.0.0.1	shutdown finished
+CS	0	01:12:11.123	Server	MetaTester 5 stopped

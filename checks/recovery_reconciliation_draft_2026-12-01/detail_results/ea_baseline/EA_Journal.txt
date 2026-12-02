@@ -1,0 +1,23 @@
+CS	0	01:16:26.729	Tester	expert file added: Experts\ORB_EA_Baseline_Detail.ex5. 147084 bytes loaded
+CS	0	01:16:32.850	Tester	EURUSD,M5: testing of Experts\ORB_EA_Baseline_Detail.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00 started with inputs:
+CS	0	01:16:32.929	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Broker day 20250725 equity baseline 993.00
+CS	0	01:16:32.930	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	01:16:32.930	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Protected losing positions held through EA exits: true
+CS	0	01:16:32.930	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Daily equity loss limit: 2.00%
+CS	0	01:16:32.930	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Session entry count limit: 1
+CS	0	01:16:32.930	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] News filter disabled by input
+CS	0	01:16:33.037	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:30:01   ORB [EURUSD / 26021201] ORB|0|20250725 range high=1.17424 low=1.17373 server [2025.07.25 08:00,2025.07.25 08:30)
+CS	0	01:16:33.037	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	01:16:33.037	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+CS	0	01:16:33.037	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+CS	0	01:16:33.037	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] ORB|0|20250725 confirmed close crossing LONG
+CS	0	01:16:33.037	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] SIZING budget=4.96500000 final_volume=0.06000000 native_SL_loss=4.38000000 entry=1.17446 SL=1.17373 currency=USD
+CS	0	01:16:33.037	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:40:03   ORB [EURUSD / 26021201] Accepted ORB|0|20250725 BUY entry=1.17446 SL=1.17373 TP=1.17592 lots=0.06000000
+CS	0	01:16:33.037	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:40:08   ORB [EURUSD / 26021201] DIAG EXIT_HOLD cause=original risk/session cannot be recovered safely losing protected position broker_time=2025.07.25 08:40:08 position=2 ticket=2 entry=1.17446 bid=1.17441 ask=1.17448 SL=1.17373 TP=1.17592 floating=-0.30; broker SL/TP retained
+CS	0	01:16:33.037	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:40:16   ORB [EURUSD / 26021201] Close: original risk/session cannot be recovered safely position=2 comment=ORB|SAFETYCLOSE entry=1.17446 exit=1.17447 lots=0.06000000 threshold=original risk/session cannot be recovered safely
+CS	0	01:16:33.038	ORB_EA_Baseline_Detail (EURUSD,M5)	2025.07.25 08:40:16   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.17446 fill=1.17447 SL=1.17373 TP=1.17592 lots=0.06000000
+CS	0	01:16:33.079	Tester	test Experts\ORB_EA_Baseline_Detail.ex5 on EURUSD,M5 thread finished
+GJ	0	01:16:20.958	Tester	"ORB_EA_Baseline_Detail.ex5" X64
+OR	0	01:16:26.725	Tester	EURUSD,M5 (Headway-Demo): testing of Experts\ORB_EA_Baseline_Detail.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00
+MR	0	01:16:33.079	Core 1	expert file added: Experts\ORB_EA_Baseline_Detail.ex5. 147084 bytes loaded
+NO	0	01:16:33.079	Core 1	EURUSD,M5: testing of Experts\ORB_EA_Baseline_Detail.ex5 from 2025.07.25 00:00 to 2025.07.26 00:00 started with inputs:

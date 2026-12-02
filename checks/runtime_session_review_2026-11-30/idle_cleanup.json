@@ -1,0 +1,12 @@
+[
+  {
+    "pid": 26440,
+    "exe": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\coordinated_entry_research_2026-11-30\\terminal\\terminal64.exe",
+    "cmdline": [
+      "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\coordinated_entry_research_2026-11-30\\terminal\\terminal64.exe",
+      "/portable"
+    ],
+    "action": "terminate idle isolated research terminal after native tester exit",
+    "closed": true
+  }
+]

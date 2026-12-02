@@ -1,0 +1,48 @@
+{
+  "created": "2026-11-30T15:45:11.344730+01:00",
+  "note": "Cache seeding only; file presence/hash does not establish tick coverage. Native tester coverage gate required.",
+  "files": [
+    {
+      "name": "202501.tkc",
+      "action": "copied_to_research",
+      "source_sha256": "7af80bc8f424ed80702109052ee60b18c44a331a716a80bad4dd52b86be35492",
+      "prior_sha256": null,
+      "bytes": 13736179
+    },
+    {
+      "name": "202502.tkc",
+      "action": "copied_to_research",
+      "source_sha256": "e6d72f2ad0f9a0ea432cf4fd3dc05130e558181d81864cf3bb97bc5f65f24acf",
+      "prior_sha256": null,
+      "bytes": 11743673
+    },
+    {
+      "name": "202503.tkc",
+      "action": "copied_to_research",
+      "source_sha256": "5790b1e02c4ee959e7f53085685ad08a3cd28371dccb853cb98ee69eb948a017",
+      "prior_sha256": null,
+      "bytes": 6733836
+    },
+    {
+      "name": "202504.tkc",
+      "action": "copied_to_research",
+      "source_sha256": "7c2da20a3580eea869abdeddfcd92d8a59b63285821ea1b675292d8bd1748e40",
+      "prior_sha256": "e4ac82b76a6cd0639f7622de5c7568b386b93353367bff54ded760c588e93a12",
+      "bytes": 2128147
+    },
+    {
+      "name": "202505.tkc",
+      "action": "copied_to_research",
+      "source_sha256": "49cc3a57ecdbcebfebe1ff54ecf1c9f096a0e3221c5111aea31eaa906b29130c",
+      "prior_sha256": "d1e3095f6732aa7f3d84afcdfcae1c7fc009a92f986fd73b3beb4494308be911",
+      "bytes": 14494098
+    },
+    {
+      "name": "202506.tkc",
+      "action": "copied_to_research",
+      "source_sha256": "91e9114dff58031a1425ffbd8df4d899c77c91852be2265458f7d98a258d26f0",
+      "prior_sha256": "e422bdbaefd40faa348a4d8c65d4a826eaf8bd6d1c91effbee5724787c947e86",
+      "bytes": 12122056
+    }
+  ]
+}

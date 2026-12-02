@@ -1,0 +1,75 @@
+atilityHigh=90
+CS	0	07:17:22.142	Tester	  08 Spread, news, weekday and gap filters=
+CS	0	07:17:22.142	Tester	  InpSpreadFilter=true
+CS	0	07:17:22.142	Tester	  InpMaxSpreadPoints=40
+CS	0	07:17:22.142	Tester	  InpNewsFilter=false
+CS	0	07:17:22.142	Tester	  InpNewsBeforeMinutes=30
+CS	0	07:17:22.142	Tester	  InpNewsAfterMinutes=30
+CS	0	07:17:22.142	Tester	  InpNewsCurrencies=
+CS	0	07:17:22.142	Tester	  InpManualBlackouts=
+CS	0	07:17:22.142	Tester	  InpWeekdayFilter=true
+CS	0	07:17:22.142	Tester	  InpMonday=true
+CS	0	07:17:22.142	Tester	  InpTuesday=true
+CS	0	07:17:22.142	Tester	  InpWednesday=true
+CS	0	07:17:22.142	Tester	  InpThursday=true
+CS	0	07:17:22.142	Tester	  InpFriday=true
+CS	0	07:17:22.142	Tester	  InpSaturday=false
+CS	0	07:17:22.142	Tester	  InpSunday=false
+CS	0	07:17:22.142	Tester	  InpGapFilter=false
+CS	0	07:17:22.142	Tester	  InpGapMaxATR=0.50
+CS	0	07:17:22.142	Tester	  09 Display and diagnostics=
+CS	0	07:17:22.142	Tester	  InpVerbosity=2
+CS	0	07:17:22.142	Tester	  InpPanel=true
+CS	0	07:17:22.142	Tester	  InpPush=false
+CS	0	07:17:22.142	Tester	  InpAlerts=true
+CS	0	07:17:22.181	History	EURUSD,Daily: history cache allocated for 407 bars and contains 406 bars from 2024.01.02 00:00 to 2025.07.24 00:00
+CS	0	07:17:22.181	History	EURUSD,Daily: history begins from 2024.01.02 00:00
+CS	0	07:17:22.213	History	EURUSD,H1: history cache allocated for 9752 bars and contains 9735 bars from 2024.01.02 00:00 to 2025.07.24 23:00
+CS	0	07:17:22.213	History	EURUSD,H1: history begins from 2024.01.02 00:00
+CS	0	07:17:22.213	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Broker day 20250725 equity baseline 993.00
+CS	0	07:17:22.214	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Initialized: explicit broker offset 120 minutes, ORB_DST_EU
+CS	0	07:17:22.214	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Protected losing positions held through EA exits: true
+CS	0	07:17:22.214	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Daily equity loss limit: 2.00%
+CS	0	07:17:22.214	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] Session entry count limit: 1
+CS	0	07:17:22.214	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 00:00:00   ORB [EURUSD / 26021201] News filter disabled by input
+CS	0	07:17:22.229	Ticks	EURUSD : real ticks begin from 2025.07.01 00:00:00
+CS	0	07:17:22.306	History	EURUSD,M1: history cache allocated for 582261 bars and contains 581232 bars from 2024.01.02 00:05 to 2025.07.24 23:59
+CS	0	07:17:22.316	History	EURUSD,M1: 505 bars from 2025.07.25 00:00 to 2025.07.25 08:30 added
+CS	0	07:17:22.316	History	EURUSD,M1: history begins from 2024.01.02 00:05
+CS	0	07:17:22.317	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:30:01   ORB [EURUSD / 26021201] ORB|0|20250725 range high=1.17424 low=1.17373 server [2025.07.25 08:00,2025.07.25 08:30)
+CS	0	07:17:22.318	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS session weekday
+CS	0	07:17:22.318	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS spread points actual=7.00 max=40.00
+CS	0	07:17:22.318	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] PASS closed higher-timeframe EMA
+CS	0	07:17:22.318	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] ORB|0|20250725 confirmed close crossing LONG
+CS	0	07:17:22.318	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:40:02   ORB [EURUSD / 26021201] SIZING budget=4.96500000 final_volume=0.06000000 native_SL_loss=4.38000000 entry=1.17446 SL=1.17373 currency=USD
+CS	0	07:17:22.318	Trade	2025.07.25 08:40:03   market buy 0.06 EURUSD sl: 1.17373 tp: 1.17592 (1.17439 / 1.17446)
+CS	0	07:17:22.318	Trades	2025.07.25 08:40:03   deal #2 buy 0.06 EURUSD at 1.17446 done (based on order #2)
+CS	0	07:17:22.318	Trade	2025.07.25 08:40:03   deal performed [#2 buy 0.06 EURUSD at 1.17446]
+CS	0	07:17:22.318	Trade	2025.07.25 08:40:03   order performed buy 0.06 at 1.17446 [#2 buy 0.06 EURUSD at 1.17446]
+CS	0	07:17:22.318	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:40:03   ORB [EURUSD / 26021201] Accepted ORB|0|20250725 BUY entry=1.17446 SL=1.17373 TP=1.17592 lots=0.06000000
+CS	0	07:17:22.318	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:40:08   ORB [EURUSD / 26021201] Recovered position 2 original risk=0.00073
+CS	0	07:17:22.318	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:40:08   ORB [EURUSD / 26021201] ORB EURUSD OPEN LONG entry=1.17446 fill=1.17446 SL=1.17373 TP=1.17592 lots=0.06000000
+CS	0	07:17:22.319	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:45:01   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 08:45:01 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	07:17:22.319	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:50:03   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 08:50:03 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	07:17:22.320	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 08:55:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 08:55:00 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	07:17:22.322	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 09:00:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 09:00:00 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	07:17:22.323	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 09:05:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 09:05:00 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	07:17:22.323	Trade	2025.07.25 09:05:48   position modified [#2 buy 0.06 EURUSD 1.17446 sl: 1.17446 tp: 1.17592]
+CS	0	07:17:22.323	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 09:05:48   ORB [EURUSD / 26021201] SL improved to 1.17446
+CS	0	07:17:22.325	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 09:10:00   ORB [EURUSD / 26021201] DIAG L2 cause=own_magic_position broker_time=2025.07.25 09:10:00 stage=evaluate halt=false halt_cause=0 history_ok=true history_dirty=false symbol_busy=true ticket=2 position=2 exposure_magic=26021201 lots=0.06000000
+CS	0	07:17:22.325	Trade	2025.07.25 09:10:32   stop loss triggered #2 buy 0.06 EURUSD 1.17446 sl: 1.17446 tp: 1.17592 [#3 sell 0.06 EURUSD at 1.17446]
+CS	0	07:17:22.325	Trades	2025.07.25 09:10:32   deal #3 sell 0.06 EURUSD at 1.17445 done (based on order #3)
+CS	0	07:17:22.325	Trade	2025.07.25 09:10:32   deal performed [#3 sell 0.06 EURUSD at 1.17445]
+CS	0	07:17:22.325	Trade	2025.07.25 09:10:32   order performed sell 0.06 at 1.17445 [#3 sell 0.06 EURUSD at 1.17446]
+CS	0	07:17:22.325	ORB_Atomic_July25 (EURUSD,M5)	2025.07.25 09:10:32   ORB [EURUSD / 26021201] ORB EURUSD CLOSE LONG entry=1.17446 fill=1.17445 SL=1.17373 TP=1.17592 lots=0.06000000
+CS	0	07:17:22.348	Tester	final balance 992.94 USD
+CS	0	07:17:22.353	Tester	EURUSD,M5: 140575 ticks, 288 bars generated. Environment synchronized in 0:00:04.045. Test passed in 0:00:00.274 (including ticks preprocessing 0:00:00.016).
+CS	0	07:17:22.353	Tester	EURUSD,M5: total time from login to stop testing 0:00:04.319 (including 0:00:04.045 for history data synchronization)
+CS	0	07:17:22.353	Tester	116 Mb memory used including 42 Mb of history data, 64 Mb of tick data
+CS	0	07:17:22.353	Tester	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\recovery_reconciliation_draft_2026-12-01\atomic_terminal\Tester\Agent-127.0.0.1-3000\logs\20261201.log" written
+CS	0	07:17:22.353	Tester	test Experts\ORB_Atomic_July25.ex5 on EURUSD,M5 thread finished
+CS	0	07:17:22.382	127.0.0.1	tester forced to close
+CS	0	07:17:22.382	127.0.0.1	prepare for shutdown
+CS	0	07:17:22.382	127.0.0.1	stop immediately
+CS	0	07:17:22.382	127.0.0.1	shutdown finished
+CS	0	07:17:22.656	Server	MetaTester 5 stopped

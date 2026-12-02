@@ -1,0 +1,16 @@
+JN	0	15:29:12.776	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\target_study_2026-11-29\recent\EURUSD\control_2R\tester.ini"
+FR	0	15:29:12.946	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+GQ	0	15:29:12.946	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 2 / 237 Gb disk, UAC, GMT+1
+EM	0	15:29:12.946	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+OE	0	15:29:12.946	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\target_study_2026-11-29\recent\EURUSD\control_2R\tester.ini
+JR	3	15:29:12.948	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+MO	2	15:29:17.697	Network	'5636781': authorization on Headway-Demo failed (Service is not available)
+RR	0	15:29:53.646	Network	'5636781': authorized on Headway-Demo through NY-2102 (ping: 315.74 ms, build 6230)
+QJ	0	15:29:53.646	Network	'5636781': previous successful authorization performed from 102.88.111.77 on 2026.11.29 16:28:43
+CH	0	15:29:55.148	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+LG	0	15:29:55.148	Network	'5636781': trading has been enabled, demo account - hedging mode
+FK	0	15:29:55.148	Network	'5636781': balance management has been disabled - demo account
+MP	0	15:29:55.333	Tester	automatic testing started
+GJ	0	15:29:55.591	Network	'5636781': scanning network for access points
+PN	0	15:29:55.882	AutoTesting	EURUSD: preliminary downloading of M1 history started
+CF	0	15:29:55.992	AutoTesting	EURUSD: preliminary downloading of M1 history completed in 0:00:00.640

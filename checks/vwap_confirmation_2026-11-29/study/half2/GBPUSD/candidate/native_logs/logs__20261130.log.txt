@@ -1,0 +1,22 @@
+RE	0	16:16:28.680	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\half2\GBPUSD\candidate\tester.ini"
+GR	0	16:16:28.712	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+JF	0	16:16:28.712	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 6 / 237 Gb disk, UAC, GMT+1
+DM	0	16:16:28.712	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal
+PI	0	16:16:28.712	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\vwap_confirmation_2026-11-29\study\half2\GBPUSD\candidate\tester.ini
+JO	0	16:16:31.883	Network	'5636781': authorized on Headway-Demo through UK-2101
+PE	0	16:16:31.883	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:16:15
+HE	0	16:16:32.387	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+OJ	0	16:16:32.387	Network	'5636781': trading has been enabled, demo account - hedging mode
+IO	0	16:16:32.387	Network	'5636781': balance management has been disabled - demo account
+GO	0	16:16:32.449	Tester	automatic testing started
+RH	1	16:16:32.639	Network	'5636781': connection to Headway-Demo lost
+MO	0	16:16:33.365	Network	'5636781': authorized on Headway-Demo through UK-2101
+IE	0	16:16:33.365	Network	'5636781': previous successful authorization performed from 102.89.47.21 on 2026.11.30 17:16:31
+KD	0	16:16:33.804	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+LJ	0	16:16:33.804	Network	'5636781': trading has been enabled, demo account - hedging mode
+FO	0	16:16:33.804	Network	'5636781': balance management has been disabled - demo account
+MQ	0	16:16:44.390	Tester	last test passed with result "successfully finished" in 0:00:08.502
+HG	0	16:16:44.515	Terminal	exit with code 0
+DP	0	16:16:44.530	Network	'5636781': disconnected from Headway-Demo
+CE	0	16:16:44.576	Terminal	stopped with 0
+DQ	0	16:16:44.578	Terminal	shutdown with 0

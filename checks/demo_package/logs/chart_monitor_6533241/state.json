@@ -1,0 +1,52 @@
+{
+  "seen_deals": [
+    "1298986886",
+    "1299539971",
+    "1299876721",
+    "1300173234",
+    "1300310464",
+    "1300310513",
+    "1300310786",
+    "1300310860",
+    "1300396963",
+    "1300397026",
+    "1300397284",
+    "1300397510"
+  ],
+  "terminal_orders": {
+    "1510677715": "FILLED"
+  },
+  "flags": {
+    "stale_quote:EURUSD": false,
+    "stale_quote:GBPUSD": false,
+    "stale_quote:USDJPY": false,
+    "stale_quote:BTC": false,
+    "stale_quote:ETH": false,
+    "stale_quote:SOL": false,
+    "algo_off": false,
+    "missing_sl:1510677715": false,
+    "missing_tp:1510677715": false,
+    "missing_sl:1511993213": false,
+    "missing_tp:1511993213": false,
+    "missing_sl:1512475283": false,
+    "missing_tp:1512475283": false,
+    "missing_sl:1512475337": false,
+    "missing_tp:1512475337": false,
+    "missing_sl:1512475684": false,
+    "missing_tp:1512475684": false,
+    "missing_sl:1512475764": false,
+    "missing_tp:1512475764": false
+  },
+  "pending_target_alerted": [
+    "1510640888",
+    "1510677699"
+  ],
+  "tracked_orders": [
+    1510640888,
+    1510677699,
+    1510677715
+  ],
+  "health": "OK",
+  "last_check_UTC": "2026-11-23T17:35:13.824020+00:00",
+  "monitor_PID": 24960
+}

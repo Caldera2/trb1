@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "all_nine_complete": true,
+    "all_history_and_pair_ticks_matched": true,
+    "plan_preserved": true,
+    "preregistration_preserved": true,
+    "all_control_parity": true,
+    "feature_audits_complete": true,
+    "feature_data_missing_zero": true,
+    "zero_order_errors_complete_tester_logs": true,
+    "source_worktree_preserved": true,
+    "readme_worktree_preserved": true,
+    "installed_frozen_ex5_preserved": true,
+    "shared_research_frozen_ex5_preserved": true,
+    "research_source_hash_preserved": true,
+    "research_binary_hash_preserved": true,
+    "existing_terminal_PIDs_preserved": true
+  },
+  "all_passed": true,
+  "native_tick_bar_counts": {
+    "EURUSD": {
+      "control": {
+        "bars": 37685,
+        "ticks": 12007328
+      },
+      "candle_quality": {
+        "bars": 37685,
+        "ticks": 12007328
+      },
+      "ema_slope": {
+        "bars": 37685,
+        "ticks": 12007328
+      }
+    },
+    "GBPUSD": {
+      "control": {
+        "bars": 37629,
+        "ticks": 17086932
+      },
+      "candle_quality": {
+        "bars": 37629,
+        "ticks": 17086932
+      },
+      "ema_slope": {
+        "bars": 37629,
+        "ticks": 17086932
+      }
+    },
+    "USDJPY": {
+      "control": {
+        "bars": 37569,
+        "ticks": 18442799
+      },
+      "candle_quality": {
+        "bars": 37569,
+        "ticks": 18442799
+      },
+      "ema_slope": {
+        "bars": 37569,
+        "ticks": 18442799
+      }
+    }
+  },
+  "terminal_processes": [
+    {
+      "exe": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+      "name": "terminal64.exe",
+      "pid": 4852
+    },
+    {
+      "exe": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\risk_study\\research_terminal\\terminal64.exe",
+      "name": "terminal64.exe",
+      "pid": 15612
+    }
+  ],
+  "main_PIDs_before_after": {
+    "before": [
+      4852
+    ],
+    "after": [
+      4852
+    ]
+  },
+  "account_order_requests_or_UI_actions_by_this_task": 0,
+  "physical_missing_data_branches": "not exercised by historical cases; explicit source guard paths reviewed",
+  "agent_log_rotation": "complete Tester/core logs used for all cases; original raw captures preserved"
+}

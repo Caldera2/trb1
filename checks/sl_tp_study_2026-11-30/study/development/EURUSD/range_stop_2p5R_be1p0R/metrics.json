@@ -1,0 +1,1901 @@
+{
+  "status": "complete",
+  "study": "sl_tp_study_2026-11-30",
+  "window": "development",
+  "symbol": "EURUSD",
+  "variant": "range_stop_2p5R_be1p0R",
+  "expert": "ORB_EA",
+  "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\sl_tp_study_2026-11-30\\study\\development\\EURUSD\\range_stop_2p5R_be1p0R\\report.htm",
+  "report_sha256": "d14d90254958c042e18422d931746f18834f5e7084be805fd820f5b4ae9bcbac",
+  "preset_sha256": "120e4f770816d0a2c726327ef18ecc7b9b86c8ed2e7d6ac8daab5c7965a494b0",
+  "history_quality": "100% real ticks",
+  "bars": 37685,
+  "ticks": 12007328,
+  "relative_equity_dd_pct": 8.33,
+  "ticks_data_begins_from": "2025.01.02",
+  "history_ticks_synchronized_spans": [
+    [
+      "2025.01.06",
+      "2026.11.25"
+    ],
+    [
+      "2025.01.06",
+      "2026.11.25"
+    ]
+  ],
+  "order_error_events": {
+    "entry_retcode_rejections": 0,
+    "close_failures": 0,
+    "partial_close_failures": 0,
+    "sl_modification_skipped_or_rejected": 0,
+    "explicit_invalid_stops": 0,
+    "vwap_m1_coverage_failures": 0
+  },
+  "order_error_total": 0,
+  "plan_sha256": "de657ffb7be62916feddc0783b0012a978707de8d010dcf6ac129344dabfdbd6",
+  "build_sha256": "4df0ad173a64c3b506bf6715d0540a2ca2407cfa5c7f5d24f9710965f93f6d27",
+  "metrics": {
+    "trades": 99,
+    "wins": 18,
+    "losses": 70,
+    "flat": 11,
+    "win_rate_pct": 18.1818,
+    "wins_after_extra_cost": 18,
+    "win_rate_after_extra_cost_pct": 18.1818,
+    "net": -41.78,
+    "net_after_extra_cost": -77.55,
+    "extra_cost_stress": 35.77,
+    "gross_wins": 185.46,
+    "gross_losses": 227.24,
+    "profit_factor": 0.8161,
+    "average_win": 10.3,
+    "average_loss": -3.25,
+    "lots_round_trip": 5.11
+  },
+  "trade_rows": [
+    {
+      "entry_time": "2025.07.01 11:35:00",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.17942",
+      "entry_comment": "ORB|0|20250701",
+      "cash": "0.00",
+      "exit_time": "2025.07.01 12:31:03",
+      "exit_price": "1.18230",
+      "exit_comment": "tp 1.18227",
+      "net": 11.52
+    },
+    {
+      "entry_time": "2025.07.03 08:50:02",
+      "side": "BUY",
+      "volume": "0.07",
+      "entry_price": "1.17944",
+      "entry_comment": "ORB|0|20250703",
+      "cash": "0.00",
+      "exit_time": "2025.07.03 09:23:37",
+      "exit_price": "1.17943",
+      "exit_comment": "sl 1.17944",
+      "net": -0.07
+    },
+    {
+      "entry_time": "2025.07.07 08:50:00",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.17724",
+      "entry_comment": "ORB|0|20250707",
+      "cash": "0.00",
+      "exit_time": "2025.07.07 09:26:29",
+      "exit_price": "1.17637",
+      "exit_comment": "sl 1.17637",
+      "net": -4.35
+    },
+    {
+      "entry_time": "2025.07.08 10:05:00",
+      "side": "BUY",
+      "volume": "0.03",
+      "entry_price": "1.17489",
+      "entry_comment": "ORB|0|20250708",
+      "cash": "0.00",
+      "exit_time": "2025.07.08 11:45:04",
+      "exit_price": "1.17488",
+      "exit_comment": "sl 1.17489",
+      "net": -0.03
+    },
+    {
+      "entry_time": "2025.07.09 10:40:00",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.17091",
+      "entry_comment": "ORB|0|20250709",
+      "cash": "0.00",
+      "exit_time": "2025.07.09 11:34:16",
+      "exit_price": "1.17175",
+      "exit_comment": "sl 1.17175",
+      "net": -5.04
+    },
+    {
+      "entry_time": "2025.07.10 09:20:01",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.17433",
+      "entry_comment": "ORB|0|20250710",
+      "cash": "0.00",
+      "exit_time": "2025.07.10 09:34:26",
+      "exit_price": "1.17347",
+      "exit_comment": "sl 1.17348",
+      "net": -4.3
+    },
+    {
+      "entry_time": "2025.07.14 08:40:00",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.16687",
+      "entry_comment": "ORB|0|20250714",
+      "cash": "0.00",
+      "exit_time": "2025.07.14 10:09:50",
+      "exit_price": "1.16689",
+      "exit_comment": "sl 1.16687",
+      "net": -0.1
+    },
+    {
+      "entry_time": "2025.07.15 10:05:00",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.16740",
+      "entry_comment": "ORB|0|20250715",
+      "cash": "0.00",
+      "exit_time": "2025.07.15 10:21:04",
+      "exit_price": "1.16827",
+      "exit_comment": "sl 1.16826",
+      "net": -4.35
+    },
+    {
+      "entry_time": "2025.07.16 08:40:00",
+      "side": "SELL",
+      "volume": "0.09",
+      "entry_price": "1.16150",
+      "entry_comment": "ORB|0|20250716",
+      "cash": "0.00",
+      "exit_time": "2025.07.16 08:49:40",
+      "exit_price": "1.16203",
+      "exit_comment": "sl 1.16203",
+      "net": -4.77
+    },
+    {
+      "entry_time": "2025.07.17 09:00:00",
+      "side": "SELL",
+      "volume": "0.04",
+      "entry_price": "1.16169",
+      "entry_comment": "ORB|0|20250717",
+      "cash": "0.00",
+      "exit_time": "2025.07.17 09:22:59",
+      "exit_price": "1.15905",
+      "exit_comment": "tp 1.15905",
+      "net": 10.56
+    },
+    {
+      "entry_time": "2025.07.18 08:35:02",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.16132",
+      "entry_comment": "ORB|0|20250718",
+      "cash": "0.00",
+      "exit_time": "2025.07.18 08:50:14",
+      "exit_price": "1.16206",
+      "exit_comment": "sl 1.16206",
+      "net": -4.44
+    },
+    {
+      "entry_time": "2025.07.22 11:35:00",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.16976",
+      "entry_comment": "ORB|0|20250722",
+      "cash": "0.00",
+      "exit_time": "2025.07.22 15:45:55",
+      "exit_price": "1.16853",
+      "exit_comment": "sl 1.16855",
+      "net": -4.92
+    },
+    {
+      "entry_time": "2025.07.23 10:00:00",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.17427",
+      "entry_comment": "ORB|0|20250723",
+      "cash": "0.00",
+      "exit_time": "2025.07.23 11:36:52",
+      "exit_price": "1.17311",
+      "exit_comment": "sl 1.17313",
+      "net": -4.64
+    },
+    {
+      "entry_time": "2025.07.25 08:40:03",
+      "side": "BUY",
+      "volume": "0.06",
+      "entry_price": "1.17446",
+      "entry_comment": "ORB|0|20250725",
+      "cash": "0.00",
+      "exit_time": "2025.07.25 08:40:08",
+      "exit_price": "1.17441",
+      "exit_comment": "ORB|SAFETYCLOSE",
+      "net": -0.3
+    },
+    {
+      "entry_time": "2025.07.29 08:55:00",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.15790",
+      "entry_comment": "ORB|0|20250729",
+      "cash": "0.00",
+      "exit_time": "2025.07.29 09:34:46",
+      "exit_price": "1.15552",
+      "exit_comment": "tp 1.15552",
+      "net": 11.9
+    },
+    {
+      "entry_time": "2025.07.30 09:05:00",
+      "side": "SELL",
+      "volume": "0.03",
+      "entry_price": "1.15409",
+      "entry_comment": "ORB|0|20250730",
+      "cash": "0.00",
+      "exit_time": "2025.07.30 09:31:17",
+      "exit_price": "1.15564",
+      "exit_comment": "sl 1.15564",
+      "net": -4.65
+    },
+    {
+      "entry_time": "2025.08.01 10:55:00",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.14137",
+      "entry_comment": "ORB|0|20250801",
+      "cash": "0.00",
+      "exit_time": "2025.08.01 13:32:30",
+      "exit_price": "1.14137",
+      "exit_comment": "sl 1.14137",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.08.04 09:30:00",
+      "side": "SELL",
+      "volume": "0.03",
+      "entry_price": "1.15677",
+      "entry_comment": "ORB|0|20250804",
+      "cash": "0.00",
+      "exit_time": "2025.08.04 12:10:58",
+      "exit_price": "1.15678",
+      "exit_comment": "sl 1.15677",
+      "net": -0.03
+    },
+    {
+      "entry_time": "2025.08.05 08:35:00",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.15496",
+      "entry_comment": "ORB|0|20250805",
+      "cash": "0.00",
+      "exit_time": "2025.08.05 09:25:32",
+      "exit_price": "1.15586",
+      "exit_comment": "sl 1.15582",
+      "net": -4.5
+    },
+    {
+      "entry_time": "2025.08.06 09:30:00",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.15852",
+      "entry_comment": "ORB|0|20250806",
+      "cash": "0.00",
+      "exit_time": "2025.08.06 10:00:57",
+      "exit_price": "1.15765",
+      "exit_comment": "sl 1.15766",
+      "net": -4.35
+    },
+    {
+      "entry_time": "2025.08.07 09:30:00",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.16768",
+      "entry_comment": "ORB|0|20250807",
+      "cash": "0.00",
+      "exit_time": "2025.08.07 11:04:34",
+      "exit_price": "1.16974",
+      "exit_comment": "tp 1.16973",
+      "net": 10.3
+    },
+    {
+      "entry_time": "2025.08.08 10:40:00",
+      "side": "BUY",
+      "volume": "0.02",
+      "entry_price": "1.16645",
+      "entry_comment": "ORB|0|20250808",
+      "cash": "0.00",
+      "exit_time": "2025.08.08 11:46:57",
+      "exit_price": "1.16433",
+      "exit_comment": "sl 1.16433",
+      "net": -4.24
+    },
+    {
+      "entry_time": "2025.08.13 09:40:00",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.16916",
+      "entry_comment": "ORB|0|20250813",
+      "cash": "0.00",
+      "exit_time": "2025.08.13 11:18:59",
+      "exit_price": "1.17172",
+      "exit_comment": "tp 1.17169",
+      "net": 10.24
+    },
+    {
+      "entry_time": "2025.08.14 09:15:00",
+      "side": "BUY",
+      "volume": "0.06",
+      "entry_price": "1.17069",
+      "entry_comment": "ORB|0|20250814",
+      "cash": "0.00",
+      "exit_time": "2025.08.14 09:22:02",
+      "exit_price": "1.16990",
+      "exit_comment": "sl 1.16990",
+      "net": -4.74
+    },
+    {
+      "entry_time": "2025.08.15 08:40:12",
+      "side": "BUY",
+      "volume": "0.09",
+      "entry_price": "1.16664",
+      "entry_comment": "ORB|0|20250815",
+      "cash": "0.00",
+      "exit_time": "2025.08.15 09:25:27",
+      "exit_price": "1.16664",
+      "exit_comment": "sl 1.16664",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.08.19 08:50:00",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.16578",
+      "entry_comment": "ORB|0|20250819",
+      "cash": "0.00",
+      "exit_time": "2025.08.19 09:43:13",
+      "exit_price": "1.16655",
+      "exit_comment": "sl 1.16655",
+      "net": -4.62
+    },
+    {
+      "entry_time": "2025.08.20 09:10:00",
+      "side": "SELL",
+      "volume": "0.03",
+      "entry_price": "1.16234",
+      "entry_comment": "ORB|0|20250820",
+      "cash": "0.00",
+      "exit_time": "2025.08.20 09:45:33",
+      "exit_price": "1.16380",
+      "exit_comment": "sl 1.16379",
+      "net": -4.38
+    },
+    {
+      "entry_time": "2025.08.21 09:25:00",
+      "side": "SELL",
+      "volume": "0.04",
+      "entry_price": "1.16363",
+      "entry_comment": "ORB|0|20250821",
+      "cash": "0.00",
+      "exit_time": "2025.08.21 10:30:06",
+      "exit_price": "1.16482",
+      "exit_comment": "sl 1.16481",
+      "net": -4.76
+    },
+    {
+      "entry_time": "2025.08.25 09:10:00",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.17100",
+      "entry_comment": "ORB|0|20250825",
+      "cash": "0.00",
+      "exit_time": "2025.08.25 10:37:42",
+      "exit_price": "1.17099",
+      "exit_comment": "sl 1.17100",
+      "net": -0.05
+    },
+    {
+      "entry_time": "2025.08.26 09:20:00",
+      "side": "SELL",
+      "volume": "0.04",
+      "entry_price": "1.16224",
+      "entry_comment": "ORB|0|20250826",
+      "cash": "0.00",
+      "exit_time": "2025.08.26 10:31:16",
+      "exit_price": "1.16227",
+      "exit_comment": "sl 1.16224",
+      "net": -0.12
+    },
+    {
+      "entry_time": "2025.08.27 10:15:00",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.16104",
+      "entry_comment": "ORB|0|20250827",
+      "cash": "0.00",
+      "exit_time": "2025.08.27 11:13:09",
+      "exit_price": "1.15924",
+      "exit_comment": "tp 1.15929",
+      "net": 10.8
+    },
+    {
+      "entry_time": "2025.08.28 08:45:00",
+      "side": "SELL",
+      "volume": "0.12",
+      "entry_price": "1.16371",
+      "entry_comment": "ORB|0|20250828",
+      "cash": "0.00",
+      "exit_time": "2025.08.28 09:03:50",
+      "exit_price": "1.16411",
+      "exit_comment": "sl 1.16411",
+      "net": -4.8
+    },
+    {
+      "entry_time": "2025.08.29 09:00:00",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.16709",
+      "entry_comment": "ORB|0|20250829",
+      "cash": "0.00",
+      "exit_time": "2025.08.29 09:50:51",
+      "exit_price": "1.16615",
+      "exit_comment": "sl 1.16615",
+      "net": -4.7
+    },
+    {
+      "entry_time": "2025.09.01 08:40:00",
+      "side": "BUY",
+      "volume": "0.06",
+      "entry_price": "1.17163",
+      "entry_comment": "ORB|0|20250901",
+      "cash": "0.00",
+      "exit_time": "2025.09.01 10:35:57",
+      "exit_price": "1.17163",
+      "exit_comment": "sl 1.17163",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.09.02 09:05:00",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.16994",
+      "entry_comment": "ORB|0|20250902",
+      "cash": "0.00",
+      "exit_time": "2025.09.02 10:14:32",
+      "exit_price": "1.16880",
+      "exit_comment": "sl 1.16880",
+      "net": -4.56
+    },
+    {
+      "entry_time": "2025.09.03 08:50:00",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.16247",
+      "entry_comment": "ORB|0|20250903",
+      "cash": "0.00",
+      "exit_time": "2025.09.03 09:16:19",
+      "exit_price": "1.16327",
+      "exit_comment": "sl 1.16326",
+      "net": -4.8
+    },
+    {
+      "entry_time": "2025.09.04 10:25:01",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.16477",
+      "entry_comment": "ORB|0|20250904",
+      "cash": "0.00",
+      "exit_time": "2025.09.04 10:28:47",
+      "exit_price": "1.16550",
+      "exit_comment": "sl 1.16550",
+      "net": -4.38
+    },
+    {
+      "entry_time": "2025.09.05 08:40:00",
+      "side": "BUY",
+      "volume": "0.07",
+      "entry_price": "1.16731",
+      "entry_comment": "ORB|0|20250905",
+      "cash": "0.00",
+      "exit_time": "2025.09.05 09:24:29",
+      "exit_price": "1.16666",
+      "exit_comment": "sl 1.16666",
+      "net": -4.55
+    },
+    {
+      "entry_time": "2025.09.08 09:15:00",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.17241",
+      "entry_comment": "ORB|0|20250908",
+      "cash": "0.00",
+      "exit_time": "2025.09.08 09:21:48",
+      "exit_price": "1.17130",
+      "exit_comment": "sl 1.17130",
+      "net": -4.44
+    },
+    {
+      "entry_time": "2025.09.09 08:55:00",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.17804",
+      "entry_comment": "ORB|0|20250909",
+      "cash": "0.00",
+      "exit_time": "2025.09.09 09:06:03",
+      "exit_price": "1.17722",
+      "exit_comment": "sl 1.17723",
+      "net": -4.1
+    },
+    {
+      "entry_time": "2025.09.10 09:20:00",
+      "side": "BUY",
+      "volume": "0.08",
+      "entry_price": "1.17177",
+      "entry_comment": "ORB|0|20250910",
+      "cash": "0.00",
+      "exit_time": "2025.09.10 09:31:59",
+      "exit_price": "1.17120",
+      "exit_comment": "sl 1.17120",
+      "net": -4.56
+    },
+    {
+      "entry_time": "2025.09.11 08:55:00",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.16918",
+      "entry_comment": "ORB|0|20250911",
+      "cash": "0.00",
+      "exit_time": "2025.09.11 09:23:10",
+      "exit_price": "1.16920",
+      "exit_comment": "sl 1.16918",
+      "net": -0.12
+    },
+    {
+      "entry_time": "2025.09.12 08:35:01",
+      "side": "BUY",
+      "volume": "0.07",
+      "entry_price": "1.17302",
+      "entry_comment": "ORB|0|20250912",
+      "cash": "0.00",
+      "exit_time": "2025.09.12 09:05:58",
+      "exit_price": "1.17241",
+      "exit_comment": "sl 1.17242",
+      "net": -4.27
+    },
+    {
+      "entry_time": "2025.09.15 10:20:00",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.17380",
+      "entry_comment": "ORB|0|20250915",
+      "cash": "0.00",
+      "exit_time": "2025.09.15 13:24:39",
+      "exit_price": "1.17585",
+      "exit_comment": "tp 1.17584",
+      "net": 10.25
+    },
+    {
+      "entry_time": "2025.09.16 09:15:00",
+      "side": "BUY",
+      "volume": "0.06",
+      "entry_price": "1.17841",
+      "entry_comment": "ORB|0|20250916",
+      "cash": "0.00",
+      "exit_time": "2025.09.16 09:40:04",
+      "exit_price": "1.17841",
+      "exit_comment": "sl 1.17841",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.09.18 10:05:00",
+      "side": "BUY",
+      "volume": "0.03",
+      "entry_price": "1.18046",
+      "entry_comment": "ORB|0|20250918",
+      "cash": "0.00",
+      "exit_time": "2025.09.18 12:15:08",
+      "exit_price": "1.18396",
+      "exit_comment": "tp 1.18396",
+      "net": 10.5
+    },
+    {
+      "entry_time": "2025.09.23 08:35:01",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.18053",
+      "entry_comment": "ORB|0|20250923",
+      "cash": "0.00",
+      "exit_time": "2025.09.23 08:35:01",
+      "exit_price": "1.18044",
+      "exit_comment": "ORB|SAFETYCLOSE",
+      "net": -0.36
+    },
+    {
+      "entry_time": "2025.09.25 08:35:00",
+      "side": "SELL",
+      "volume": "0.04",
+      "entry_price": "1.17413",
+      "entry_comment": "ORB|0|20250925",
+      "cash": "0.00",
+      "exit_time": "2025.09.25 09:18:27",
+      "exit_price": "1.17520",
+      "exit_comment": "sl 1.17516",
+      "net": -4.28
+    },
+    {
+      "entry_time": "2025.09.26 09:45:00",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.16741",
+      "entry_comment": "ORB|0|20250926",
+      "cash": "0.00",
+      "exit_time": "2025.09.26 10:01:29",
+      "exit_price": "1.16829",
+      "exit_comment": "sl 1.16814",
+      "net": -5.28
+    },
+    {
+      "entry_time": "2025.09.29 08:50:00",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.17245",
+      "entry_comment": "ORB|0|20250929",
+      "cash": "0.00",
+      "exit_time": "2025.09.29 10:16:03",
+      "exit_price": "1.17336",
+      "exit_comment": "sl 1.17336",
+      "net": -4.55
+    },
+    {
+      "entry_time": "2025.09.30 09:25:02",
+      "side": "BUY",
+      "volume": "0.03",
+      "entry_price": "1.17397",
+      "entry_comment": "ORB|0|20250930",
+      "cash": "0.00",
+      "exit_time": "2025.09.30 14:13:04",
+      "exit_price": "1.17396",
+      "exit_comment": "sl 1.17397",
+      "net": -0.03
+    },
+    {
+      "entry_time": "2025.10.01 09:45:00",
+      "side": "BUY",
+      "volume": "0.02",
+      "entry_price": "1.17729",
+      "entry_comment": "ORB|0|20251001",
+      "cash": "0.00",
+      "exit_time": "2025.10.01 10:28:18",
+      "exit_price": "1.17559",
+      "exit_comment": "sl 1.17559",
+      "net": -3.4
+    },
+    {
+      "entry_time": "2025.10.02 09:05:01",
+      "side": "BUY",
+      "volume": "0.03",
+      "entry_price": "1.17426",
+      "entry_comment": "ORB|0|20251002",
+      "cash": "0.00",
+      "exit_time": "2025.10.02 09:05:06",
+      "exit_price": "1.17419",
+      "exit_comment": "ORB|SAFETYCLOSE",
+      "net": -0.21
+    },
+    {
+      "entry_time": "2025.10.06 09:10:00",
+      "side": "SELL",
+      "volume": "0.03",
+      "entry_price": "1.17122",
+      "entry_comment": "ORB|0|20251006",
+      "cash": "0.00",
+      "exit_time": "2025.10.06 10:38:17",
+      "exit_price": "1.17123",
+      "exit_comment": "sl 1.17122",
+      "net": -0.03
+    },
+    {
+      "entry_time": "2025.10.07 09:05:00",
+      "side": "SELL",
+      "volume": "0.03",
+      "entry_price": "1.16860",
+      "entry_comment": "ORB|0|20251007",
+      "cash": "0.00",
+      "exit_time": "2025.10.07 17:00:00",
+      "exit_price": "1.16598",
+      "exit_comment": "ORB|TIMEEXIT",
+      "net": 7.86
+    },
+    {
+      "entry_time": "2025.10.08 09:20:00",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.16090",
+      "entry_comment": "ORB|0|20251008",
+      "cash": "0.00",
+      "exit_time": "2025.10.08 10:00:05",
+      "exit_price": "1.16181",
+      "exit_comment": "sl 1.16181",
+      "net": -4.55
+    },
+    {
+      "entry_time": "2025.10.09 08:50:01",
+      "side": "SELL",
+      "volume": "0.07",
+      "entry_price": "1.16417",
+      "entry_comment": "ORB|0|20251009",
+      "cash": "0.00",
+      "exit_time": "2025.10.09 09:27:03",
+      "exit_price": "1.16249",
+      "exit_comment": "tp 1.16254",
+      "net": 11.76
+    },
+    {
+      "entry_time": "2025.10.10 09:00:00",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.15695",
+      "entry_comment": "ORB|0|20251010",
+      "cash": "0.00",
+      "exit_time": "2025.10.10 09:53:13",
+      "exit_price": "1.15695",
+      "exit_comment": "sl 1.15695",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.10.13 08:55:00",
+      "side": "SELL",
+      "volume": "0.04",
+      "entry_price": "1.16140",
+      "entry_comment": "ORB|0|20251013",
+      "cash": "0.00",
+      "exit_time": "2025.10.13 09:13:38",
+      "exit_price": "1.16244",
+      "exit_comment": "sl 1.16241",
+      "net": -4.16
+    },
+    {
+      "entry_time": "2025.10.14 09:25:00",
+      "side": "SELL",
+      "volume": "0.03",
+      "entry_price": "1.15763",
+      "entry_comment": "ORB|0|20251014",
+      "cash": "0.00",
+      "exit_time": "2025.10.14 16:25:31",
+      "exit_price": "1.15764",
+      "exit_comment": "sl 1.15763",
+      "net": -0.03
+    },
+    {
+      "entry_time": "2025.10.15 09:15:00",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.16309",
+      "entry_comment": "ORB|0|20251015",
+      "cash": "0.00",
+      "exit_time": "2025.10.15 12:18:16",
+      "exit_price": "1.16309",
+      "exit_comment": "sl 1.16309",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.10.16 08:50:02",
+      "side": "BUY",
+      "volume": "0.07",
+      "entry_price": "1.16598",
+      "entry_comment": "ORB|0|20251016",
+      "cash": "0.00",
+      "exit_time": "2025.10.16 09:25:42",
+      "exit_price": "1.16598",
+      "exit_comment": "sl 1.16598",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.10.17 08:40:01",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.17202",
+      "entry_comment": "ORB|0|20251017",
+      "cash": "0.00",
+      "exit_time": "2025.10.17 09:49:06",
+      "exit_price": "1.17104",
+      "exit_comment": "sl 1.17104",
+      "net": -3.92
+    },
+    {
+      "entry_time": "2025.10.21 08:40:00",
+      "side": "SELL",
+      "volume": "0.04",
+      "entry_price": "1.16274",
+      "entry_comment": "ORB|0|20251021",
+      "cash": "0.00",
+      "exit_time": "2025.10.21 12:34:49",
+      "exit_price": "1.16275",
+      "exit_comment": "sl 1.16274",
+      "net": -0.04
+    },
+    {
+      "entry_time": "2025.10.22 09:05:02",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.16073",
+      "entry_comment": "ORB|0|20251022",
+      "cash": "0.00",
+      "exit_time": "2025.10.22 09:37:22",
+      "exit_price": "1.16150",
+      "exit_comment": "sl 1.16146",
+      "net": -4.62
+    },
+    {
+      "entry_time": "2025.10.23 09:40:00",
+      "side": "SELL",
+      "volume": "0.08",
+      "entry_price": "1.15942",
+      "entry_comment": "ORB|0|20251023",
+      "cash": "0.00",
+      "exit_time": "2025.10.23 10:22:05",
+      "exit_price": "1.16001",
+      "exit_comment": "sl 1.15997",
+      "net": -4.72
+    },
+    {
+      "entry_time": "2025.10.27 09:10:01",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.16237",
+      "entry_comment": "ORB|0|20251027",
+      "cash": "0.00",
+      "exit_time": "2025.10.27 10:43:56",
+      "exit_price": "1.16318",
+      "exit_comment": "sl 1.16318",
+      "net": -4.05
+    },
+    {
+      "entry_time": "2025.10.29 11:00:00",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.16222",
+      "entry_comment": "ORB|0|20251029",
+      "cash": "0.00",
+      "exit_time": "2025.10.29 11:32:52",
+      "exit_price": "1.16319",
+      "exit_comment": "sl 1.16318",
+      "net": -4.85
+    },
+    {
+      "entry_time": "2025.10.30 08:40:01",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.16215",
+      "entry_comment": "ORB|0|20251030",
+      "cash": "0.00",
+      "exit_time": "2025.10.30 08:40:01",
+      "exit_price": "1.16223",
+      "exit_comment": "ORB|SAFETYCLOSE",
+      "net": -0.4
+    },
+    {
+      "entry_time": "2025.10.31 08:55:06",
+      "side": "SELL",
+      "volume": "0.04",
+      "entry_price": "1.15636",
+      "entry_comment": "ORB|0|20251031",
+      "cash": "0.00",
+      "exit_time": "2025.10.31 11:12:09",
+      "exit_price": "1.15739",
+      "exit_comment": "sl 1.15738",
+      "net": -4.12
+    },
+    {
+      "entry_time": "2025.11.03 10:10:02",
+      "side": "SELL",
+      "volume": "0.07",
+      "entry_price": "1.15307",
+      "entry_comment": "ORB|0|20251103",
+      "cash": "0.00",
+      "exit_time": "2025.11.03 10:46:00",
+      "exit_price": "1.15144",
+      "exit_comment": "tp 1.15146",
+      "net": 11.41
+    },
+    {
+      "entry_time": "2025.11.04 11:25:00",
+      "side": "SELL",
+      "volume": "0.02",
+      "entry_price": "1.15098",
+      "entry_comment": "ORB|0|20251104",
+      "cash": "0.00",
+      "exit_time": "2025.11.04 17:00:00",
+      "exit_price": "1.14806",
+      "exit_comment": "ORB|TIMEEXIT",
+      "net": 5.84
+    },
+    {
+      "entry_time": "2025.11.05 08:35:01",
+      "side": "SELL",
+      "volume": "0.07",
+      "entry_price": "1.14875",
+      "entry_comment": "ORB|0|20251105",
+      "cash": "0.00",
+      "exit_time": "2025.11.05 08:35:02",
+      "exit_price": "1.14889",
+      "exit_comment": "ORB|SAFETYCLOSE",
+      "net": -0.98
+    },
+    {
+      "entry_time": "2025.11.06 08:50:00",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.15065",
+      "entry_comment": "ORB|0|20251106",
+      "cash": "0.00",
+      "exit_time": "2025.11.06 09:25:26",
+      "exit_price": "1.15139",
+      "exit_comment": "sl 1.15139",
+      "net": -4.44
+    },
+    {
+      "entry_time": "2025.11.10 09:35:04",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.15671",
+      "entry_comment": "ORB|0|20251110",
+      "cash": "0.00",
+      "exit_time": "2025.11.10 09:35:05",
+      "exit_price": "1.15663",
+      "exit_comment": "ORB|SAFETYCLOSE",
+      "net": -0.4
+    },
+    {
+      "entry_time": "2025.11.11 10:10:00",
+      "side": "BUY",
+      "volume": "0.07",
+      "entry_price": "1.15653",
+      "entry_comment": "ORB|0|20251111",
+      "cash": "0.00",
+      "exit_time": "2025.11.11 10:14:33",
+      "exit_price": "1.15591",
+      "exit_comment": "sl 1.15594",
+      "net": -4.34
+    },
+    {
+      "entry_time": "2025.11.12 08:55:03",
+      "side": "BUY",
+      "volume": "0.06",
+      "entry_price": "1.15816",
+      "entry_comment": "ORB|0|20251112",
+      "cash": "0.00",
+      "exit_time": "2025.11.12 11:00:48",
+      "exit_price": "1.15748",
+      "exit_comment": "sl 1.15749",
+      "net": -4.08
+    },
+    {
+      "entry_time": "2025.11.13 09:15:01",
+      "side": "BUY",
+      "volume": "0.06",
+      "entry_price": "1.15885",
+      "entry_comment": "ORB|0|20251113",
+      "cash": "0.00",
+      "exit_time": "2025.11.13 09:46:50",
+      "exit_price": "1.16055",
+      "exit_comment": "tp 1.16055",
+      "net": 10.2
+    },
+    {
+      "entry_time": "2025.11.17 08:40:01",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.16041",
+      "entry_comment": "ORB|0|20251117",
+      "cash": "0.00",
+      "exit_time": "2025.11.17 10:25:35",
+      "exit_price": "1.16041",
+      "exit_comment": "sl 1.16041",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.11.18 10:05:01",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.16016",
+      "entry_comment": "ORB|0|20251118",
+      "cash": "0.00",
+      "exit_time": "2025.11.18 10:38:58",
+      "exit_price": "1.15931",
+      "exit_comment": "sl 1.15931",
+      "net": -4.25
+    },
+    {
+      "entry_time": "2025.11.19 09:00:00",
+      "side": "SELL",
+      "volume": "0.09",
+      "entry_price": "1.15868",
+      "entry_comment": "ORB|0|20251119",
+      "cash": "0.00",
+      "exit_time": "2025.11.19 09:32:20",
+      "exit_price": "1.15916",
+      "exit_comment": "sl 1.15916",
+      "net": -4.32
+    },
+    {
+      "entry_time": "2025.11.21 11:50:00",
+      "side": "SELL",
+      "volume": "0.03",
+      "entry_price": "1.15334",
+      "entry_comment": "ORB|0|20251121",
+      "cash": "0.00",
+      "exit_time": "2025.11.21 14:21:51",
+      "exit_price": "1.15005",
+      "exit_comment": "tp 1.15006",
+      "net": 9.87
+    },
+    {
+      "entry_time": "2025.11.24 09:00:00",
+      "side": "SELL",
+      "volume": "0.07",
+      "entry_price": "1.15202",
+      "entry_comment": "ORB|0|20251124",
+      "cash": "0.00",
+      "exit_time": "2025.11.24 10:04:58",
+      "exit_price": "1.15202",
+      "exit_comment": "sl 1.15202",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.12.01 09:20:03",
+      "side": "BUY",
+      "volume": "0.03",
+      "entry_price": "1.16038",
+      "entry_comment": "ORB|0|20251201",
+      "cash": "0.00",
+      "exit_time": "2025.12.01 14:20:31",
+      "exit_price": "1.16343",
+      "exit_comment": "tp 1.16343",
+      "net": 9.15
+    },
+    {
+      "entry_time": "2025.12.02 09:10:00",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.16125",
+      "entry_comment": "ORB|0|20251202",
+      "cash": "0.00",
+      "exit_time": "2025.12.02 11:26:59",
+      "exit_price": "1.16032",
+      "exit_comment": "sl 1.16032",
+      "net": -4.65
+    },
+    {
+      "entry_time": "2025.12.03 09:10:00",
+      "side": "BUY",
+      "volume": "0.06",
+      "entry_price": "1.16518",
+      "entry_comment": "ORB|0|20251203",
+      "cash": "0.00",
+      "exit_time": "2025.12.03 09:37:34",
+      "exit_price": "1.16446",
+      "exit_comment": "sl 1.16446",
+      "net": -4.32
+    },
+    {
+      "entry_time": "2025.12.04 09:55:02",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.16638",
+      "entry_comment": "ORB|0|20251204",
+      "cash": "0.00",
+      "exit_time": "2025.12.04 09:55:02",
+      "exit_price": "1.16630",
+      "exit_comment": "ORB|SAFETYCLOSE",
+      "net": -0.32
+    },
+    {
+      "entry_time": "2025.12.05 08:40:01",
+      "side": "BUY",
+      "volume": "0.07",
+      "entry_price": "1.16612",
+      "entry_comment": "ORB|0|20251205",
+      "cash": "0.00",
+      "exit_time": "2025.12.05 10:00:44",
+      "exit_price": "1.16612",
+      "exit_comment": "sl 1.16612",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.12.09 11:45:00",
+      "side": "BUY",
+      "volume": "0.03",
+      "entry_price": "1.16558",
+      "entry_comment": "ORB|0|20251209",
+      "cash": "0.00",
+      "exit_time": "2025.12.09 12:40:01",
+      "exit_price": "1.16426",
+      "exit_comment": "sl 1.16427",
+      "net": -3.96
+    },
+    {
+      "entry_time": "2025.12.10 08:50:00",
+      "side": "BUY",
+      "volume": "0.06",
+      "entry_price": "1.16356",
+      "entry_comment": "ORB|0|20251210",
+      "cash": "0.00",
+      "exit_time": "2025.12.10 10:33:47",
+      "exit_price": "1.16535",
+      "exit_comment": "tp 1.16533",
+      "net": 10.74
+    },
+    {
+      "entry_time": "2025.12.11 09:00:00",
+      "side": "BUY",
+      "volume": "0.06",
+      "entry_price": "1.16895",
+      "entry_comment": "ORB|0|20251211",
+      "cash": "0.00",
+      "exit_time": "2025.12.11 11:11:26",
+      "exit_price": "1.16894",
+      "exit_comment": "sl 1.16895",
+      "net": -0.06
+    },
+    {
+      "entry_time": "2025.12.15 10:35:00",
+      "side": "BUY",
+      "volume": "0.05",
+      "entry_price": "1.17382",
+      "entry_comment": "ORB|0|20251215",
+      "cash": "0.00",
+      "exit_time": "2025.12.15 16:55:53",
+      "exit_price": "1.17619",
+      "exit_comment": "tp 1.17618",
+      "net": 11.85
+    },
+    {
+      "entry_time": "2025.12.16 10:05:00",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.17593",
+      "entry_comment": "ORB|0|20251216",
+      "cash": "0.00",
+      "exit_time": "2025.12.16 10:38:53",
+      "exit_price": "1.17483",
+      "exit_comment": "sl 1.17483",
+      "net": -4.4
+    },
+    {
+      "entry_time": "2025.12.18 09:05:00",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.17504",
+      "entry_comment": "ORB|0|20251218",
+      "cash": "0.00",
+      "exit_time": "2025.12.18 09:55:22",
+      "exit_price": "1.17386",
+      "exit_comment": "sl 1.17392",
+      "net": -4.72
+    },
+    {
+      "entry_time": "2025.12.19 09:10:02",
+      "side": "SELL",
+      "volume": "0.05",
+      "entry_price": "1.17123",
+      "entry_comment": "ORB|0|20251219",
+      "cash": "0.00",
+      "exit_time": "2025.12.19 10:14:55",
+      "exit_price": "1.17124",
+      "exit_comment": "sl 1.17123",
+      "net": -0.05
+    },
+    {
+      "entry_time": "2025.12.22 08:55:00",
+      "side": "SELL",
+      "volume": "0.08",
+      "entry_price": "1.17125",
+      "entry_comment": "ORB|0|20251222",
+      "cash": "0.00",
+      "exit_time": "2025.12.22 09:00:27",
+      "exit_price": "1.17186",
+      "exit_comment": "sl 1.17182",
+      "net": -4.88
+    },
+    {
+      "entry_time": "2025.12.23 09:50:04",
+      "side": "BUY",
+      "volume": "0.07",
+      "entry_price": "1.17779",
+      "entry_comment": "ORB|0|20251223",
+      "cash": "0.00",
+      "exit_time": "2025.12.23 12:00:48",
+      "exit_price": "1.17932",
+      "exit_comment": "tp 1.17932",
+      "net": 10.71
+    },
+    {
+      "entry_time": "2025.12.29 08:55:01",
+      "side": "BUY",
+      "volume": "0.04",
+      "entry_price": "1.17643",
+      "entry_comment": "ORB|0|20251229",
+      "cash": "0.00",
+      "exit_time": "2025.12.29 13:00:15",
+      "exit_price": "1.17643",
+      "exit_comment": "sl 1.17643",
+      "net": 0.0
+    },
+    {
+      "entry_time": "2025.12.31 09:30:01",
+      "side": "SELL",
+      "volume": "0.06",
+      "entry_price": "1.17300",
+      "entry_comment": "ORB|0|20251231",
+      "cash": "0.00",
+      "exit_time": "2025.12.31 09:43:17",
+      "exit_price": "1.17374",
+      "exit_comment": "sl 1.17371",
+      "net": -4.44
+    }
+  ],
+  "retry_of_interrupted_attempt": "",
+  "minimum_lot_risk_rejections": 0,
+  "broker_stop_distance_skips": 0,
+  "atr_unavailable_skips": 0,
+  "quote_vs_fill_R": {
+    "matched": 92,
+    "median_quote_R": 2.50397,
+    "median_fill_R": 2.50468,
+    "fill_R_below_quote_R_pct": 15.22,
+    "observations": [
+      {
+        "date": "2025.07.01",
+        "side": "LONG",
+        "quote_R": 2.500000000000195,
+        "fill_R": 2.500000000000195,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.07.03",
+        "side": "LONG",
+        "quote_R": 2.4999999999994955,
+        "fill_R": 2.4999999999994955,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.07.07",
+        "side": "LONG",
+        "quote_R": 2.50574712643618,
+        "fill_R": 2.50574712643618,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.07.08",
+        "side": "LONG",
+        "quote_R": 2.5037593984961815,
+        "fill_R": 2.5037593984961815,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.07.09",
+        "side": "SHORT",
+        "quote_R": 2.506329113923951,
+        "fill_R": 2.2976190476185567,
+        "adverse_entry_slippage_price": 5.0000000000105516e-05
+      },
+      {
+        "date": "2025.07.10",
+        "side": "LONG",
+        "quote_R": 2.5000000000005165,
+        "fill_R": 2.5411764705881126,
+        "adverse_entry_slippage_price": -9.999999999843467e-06
+      },
+      {
+        "date": "2025.07.14",
+        "side": "SHORT",
+        "quote_R": 2.505154639175635,
+        "fill_R": 2.505154639175635,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.07.15",
+        "side": "SHORT",
+        "quote_R": 2.4999999999998708,
+        "fill_R": 2.4999999999998708,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.07.16",
+        "side": "SHORT",
+        "quote_R": 2.5094339622646333,
+        "fill_R": 2.5094339622646333,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.07.17",
+        "side": "SHORT",
+        "quote_R": 2.5047619047620415,
+        "fill_R": 2.5384615384611444,
+        "adverse_entry_slippage_price": -9.999999999843467e-06
+      },
+      {
+        "date": "2025.07.18",
+        "side": "SHORT",
+        "quote_R": 2.50666666666671,
+        "fill_R": 2.5540540540533443,
+        "adverse_entry_slippage_price": -9.999999999843467e-06
+      },
+      {
+        "date": "2025.07.22",
+        "side": "LONG",
+        "quote_R": 2.5041322314051695,
+        "fill_R": 2.5041322314051695,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.07.23",
+        "side": "LONG",
+        "quote_R": 2.5042735042738173,
+        "fill_R": 2.596491228070425,
+        "adverse_entry_slippage_price": -2.999999999997449e-05
+      },
+      {
+        "date": "2025.07.29",
+        "side": "SHORT",
+        "quote_R": 2.5,
+        "fill_R": 2.6153846153845217,
+        "adverse_entry_slippage_price": -2.999999999997449e-05
+      },
+      {
+        "date": "2025.07.30",
+        "side": "SHORT",
+        "quote_R": 2.5,
+        "fill_R": 2.522580645161439,
+        "adverse_entry_slippage_price": -1.0000000000065512e-05
+      },
+      {
+        "date": "2025.08.01",
+        "side": "SHORT",
+        "quote_R": 2.505747126437075,
+        "fill_R": 2.505747126437075,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.04",
+        "side": "SHORT",
+        "quote_R": 2.5033557046980084,
+        "fill_R": 2.625000000000289,
+        "adverse_entry_slippage_price": -5.0000000000105516e-05
+      },
+      {
+        "date": "2025.08.05",
+        "side": "SHORT",
+        "quote_R": 2.4999999999998708,
+        "fill_R": 2.4999999999998708,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.06",
+        "side": "LONG",
+        "quote_R": 2.505617977527877,
+        "fill_R": 2.6279069767438497,
+        "adverse_entry_slippage_price": -2.999999999997449e-05
+      },
+      {
+        "date": "2025.08.07",
+        "side": "LONG",
+        "quote_R": 2.499999999999729,
+        "fill_R": 2.499999999999729,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.08",
+        "side": "LONG",
+        "quote_R": 2.500000000000157,
+        "fill_R": 2.500000000000157,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.13",
+        "side": "LONG",
+        "quote_R": 2.504950495049538,
+        "fill_R": 2.504950495049538,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.14",
+        "side": "LONG",
+        "quote_R": 2.506329113923951,
+        "fill_R": 2.506329113923951,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.15",
+        "side": "LONG",
+        "quote_R": 2.500000000000854,
+        "fill_R": 2.500000000000854,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.19",
+        "side": "SHORT",
+        "quote_R": 2.506493506493694,
+        "fill_R": 2.506493506493694,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.20",
+        "side": "SHORT",
+        "quote_R": 2.499999999999609,
+        "fill_R": 2.427586206896239,
+        "adverse_entry_slippage_price": 2.999999999997449e-05
+      },
+      {
+        "date": "2025.08.21",
+        "side": "SHORT",
+        "quote_R": 2.504132231404986,
+        "fill_R": 2.593220338983006,
+        "adverse_entry_slippage_price": -2.999999999997449e-05
+      },
+      {
+        "date": "2025.08.25",
+        "side": "LONG",
+        "quote_R": 2.5052631578947713,
+        "fill_R": 2.5052631578947713,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.26",
+        "side": "SHORT",
+        "quote_R": 2.499999999999708,
+        "fill_R": 2.499999999999708,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.27",
+        "side": "SHORT",
+        "quote_R": 2.5000000000004756,
+        "fill_R": 2.5000000000004756,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.08.28",
+        "side": "SHORT",
+        "quote_R": 2.5121951219507572,
+        "fill_R": 2.600000000000111,
+        "adverse_entry_slippage_price": -1.0000000000065512e-05
+      },
+      {
+        "date": "2025.08.29",
+        "side": "LONG",
+        "quote_R": 2.499999999999879,
+        "fill_R": 2.425531914893833,
+        "adverse_entry_slippage_price": 1.999999999990898e-05
+      },
+      {
+        "date": "2025.09.01",
+        "side": "LONG",
+        "quote_R": 2.506493506493694,
+        "fill_R": 2.506493506493694,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.02",
+        "side": "LONG",
+        "quote_R": 2.500000000000195,
+        "fill_R": 2.500000000000195,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.03",
+        "side": "SHORT",
+        "quote_R": 2.4999999999998574,
+        "fill_R": 2.4556962025312186,
+        "adverse_entry_slippage_price": 1.0000000000065512e-05
+      },
+      {
+        "date": "2025.09.04",
+        "side": "SHORT",
+        "quote_R": 2.5,
+        "fill_R": 2.547945205479773,
+        "adverse_entry_slippage_price": -1.0000000000065512e-05
+      },
+      {
+        "date": "2025.09.05",
+        "side": "LONG",
+        "quote_R": 2.508196721311529,
+        "fill_R": 2.29230769230754,
+        "adverse_entry_slippage_price": 4.0000000000040004e-05
+      },
+      {
+        "date": "2025.09.08",
+        "side": "LONG",
+        "quote_R": 2.5045045045046344,
+        "fill_R": 2.5045045045046344,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.09",
+        "side": "LONG",
+        "quote_R": 2.5061728395062133,
+        "fill_R": 2.5061728395062133,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.10",
+        "side": "LONG",
+        "quote_R": 2.5087719298248143,
+        "fill_R": 2.5087719298248143,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.11",
+        "side": "SHORT",
+        "quote_R": 2.5000000000004756,
+        "fill_R": 2.5000000000004756,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.12",
+        "side": "LONG",
+        "quote_R": 2.50000000000037,
+        "fill_R": 2.50000000000037,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.15",
+        "side": "LONG",
+        "quote_R": 2.500000000000677,
+        "fill_R": 2.4578313253015915,
+        "adverse_entry_slippage_price": 1.0000000000065512e-05
+      },
+      {
+        "date": "2025.09.16",
+        "side": "LONG",
+        "quote_R": 2.5000000000004383,
+        "fill_R": 2.4545454545455856,
+        "adverse_entry_slippage_price": 1.0000000000065512e-05
+      },
+      {
+        "date": "2025.09.18",
+        "side": "LONG",
+        "quote_R": 2.499999999999762,
+        "fill_R": 2.499999999999762,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.25",
+        "side": "SHORT",
+        "quote_R": 2.504854368931639,
+        "fill_R": 2.504854368931639,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.26",
+        "side": "SHORT",
+        "quote_R": 2.507042253521017,
+        "fill_R": 2.4109589041099055,
+        "adverse_entry_slippage_price": 1.999999999990898e-05
+      },
+      {
+        "date": "2025.09.29",
+        "side": "SHORT",
+        "quote_R": 2.5054945054946636,
+        "fill_R": 2.5054945054946636,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.09.30",
+        "side": "LONG",
+        "quote_R": 2.4999999999997224,
+        "fill_R": 2.5294117647057948,
+        "adverse_entry_slippage_price": -1.0000000000065512e-05
+      },
+      {
+        "date": "2025.10.01",
+        "side": "LONG",
+        "quote_R": 2.5,
+        "fill_R": 2.5,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.06",
+        "side": "SHORT",
+        "quote_R": 2.5000000000002562,
+        "fill_R": 2.5271317829455695,
+        "adverse_entry_slippage_price": -9.999999999843467e-06
+      },
+      {
+        "date": "2025.10.07",
+        "side": "SHORT",
+        "quote_R": 2.503496503496915,
+        "fill_R": 2.503496503496915,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.08",
+        "side": "SHORT",
+        "quote_R": 2.5054945054946636,
+        "fill_R": 2.5054945054946636,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.09",
+        "side": "SHORT",
+        "quote_R": 2.507692307692187,
+        "fill_R": 2.507692307692187,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.10",
+        "side": "SHORT",
+        "quote_R": 2.506666666666414,
+        "fill_R": 2.506666666666414,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.13",
+        "side": "SHORT",
+        "quote_R": 2.504950495049538,
+        "fill_R": 2.504950495049538,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.14",
+        "side": "SHORT",
+        "quote_R": 2.5032258064517774,
+        "fill_R": 2.4585987261145217,
+        "adverse_entry_slippage_price": 2.0000000000131024e-05
+      },
+      {
+        "date": "2025.10.15",
+        "side": "LONG",
+        "quote_R": 2.499999999999895,
+        "fill_R": 2.499999999999895,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.16",
+        "side": "LONG",
+        "quote_R": 2.508196721311529,
+        "fill_R": 2.508196721311529,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.17",
+        "side": "LONG",
+        "quote_R": 2.4999999999998868,
+        "fill_R": 2.4999999999998868,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.21",
+        "side": "SHORT",
+        "quote_R": 2.5000000000004188,
+        "fill_R": 2.5000000000004188,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.22",
+        "side": "SHORT",
+        "quote_R": 2.500000000000617,
+        "fill_R": 2.4520547945208353,
+        "adverse_entry_slippage_price": 1.0000000000065512e-05
+      },
+      {
+        "date": "2025.10.23",
+        "side": "SHORT",
+        "quote_R": 2.509090909090564,
+        "fill_R": 2.509090909090564,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.27",
+        "side": "SHORT",
+        "quote_R": 2.5061728395055263,
+        "fill_R": 2.5061728395055263,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.10.29",
+        "side": "SHORT",
+        "quote_R": 2.505376344085698,
+        "fill_R": 2.395833333333121,
+        "adverse_entry_slippage_price": 2.999999999997449e-05
+      },
+      {
+        "date": "2025.10.31",
+        "side": "SHORT",
+        "quote_R": 2.5,
+        "fill_R": 2.5,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.11.03",
+        "side": "SHORT",
+        "quote_R": 2.500000000000673,
+        "fill_R": 2.3000000000004124,
+        "adverse_entry_slippage_price": 4.0000000000040004e-05
+      },
+      {
+        "date": "2025.11.04",
+        "side": "SHORT",
+        "quote_R": 2.5031847133760294,
+        "fill_R": 2.5256410256409088,
+        "adverse_entry_slippage_price": -9.999999999843467e-06
+      },
+      {
+        "date": "2025.11.06",
+        "side": "SHORT",
+        "quote_R": 2.5,
+        "fill_R": 2.5,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.11.11",
+        "side": "LONG",
+        "quote_R": 2.508474576270676,
+        "fill_R": 2.508474576270676,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.11.12",
+        "side": "LONG",
+        "quote_R": 2.5,
+        "fill_R": 2.5522388059693184,
+        "adverse_entry_slippage_price": -9.999999999843467e-06
+      },
+      {
+        "date": "2025.11.13",
+        "side": "LONG",
+        "quote_R": 2.5,
+        "fill_R": 2.5,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.11.17",
+        "side": "LONG",
+        "quote_R": 2.5054945054946636,
+        "fill_R": 2.5054945054946636,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.11.18",
+        "side": "LONG",
+        "quote_R": 2.505882352941084,
+        "fill_R": 2.505882352941084,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.11.19",
+        "side": "SHORT",
+        "quote_R": 2.510204081633402,
+        "fill_R": 2.583333333332948,
+        "adverse_entry_slippage_price": -9.999999999843467e-06
+      },
+      {
+        "date": "2025.11.21",
+        "side": "SHORT",
+        "quote_R": 2.5038167938932396,
+        "fill_R": 2.5038167938932396,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.11.24",
+        "side": "SHORT",
+        "quote_R": 2.5000000000001736,
+        "fill_R": 2.5000000000001736,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.01",
+        "side": "LONG",
+        "quote_R": 2.5,
+        "fill_R": 2.5,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.02",
+        "side": "LONG",
+        "quote_R": 2.505376344086535,
+        "fill_R": 2.505376344086535,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.03",
+        "side": "LONG",
+        "quote_R": 2.4999999999995373,
+        "fill_R": 2.4999999999995373,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.05",
+        "side": "LONG",
+        "quote_R": 2.508474576270676,
+        "fill_R": 2.508474576270676,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.09",
+        "side": "LONG",
+        "quote_R": 2.5038167938928155,
+        "fill_R": 2.5038167938928155,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.10",
+        "side": "LONG",
+        "quote_R": 2.507042253521017,
+        "fill_R": 2.4583333333339756,
+        "adverse_entry_slippage_price": 9.999999999843467e-06
+      },
+      {
+        "date": "2025.12.11",
+        "side": "LONG",
+        "quote_R": 2.50666666666671,
+        "fill_R": 2.50666666666671,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.15",
+        "side": "LONG",
+        "quote_R": 2.505376344085698,
+        "fill_R": 2.622222222221773,
+        "adverse_entry_slippage_price": -2.999999999997449e-05
+      },
+      {
+        "date": "2025.12.16",
+        "side": "LONG",
+        "quote_R": 2.504587155963129,
+        "fill_R": 2.4727272727275955,
+        "adverse_entry_slippage_price": 9.999999999843467e-06
+      },
+      {
+        "date": "2025.12.18",
+        "side": "LONG",
+        "quote_R": 2.499999999999901,
+        "fill_R": 2.499999999999901,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.19",
+        "side": "SHORT",
+        "quote_R": 2.499999999999879,
+        "fill_R": 2.499999999999879,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.22",
+        "side": "SHORT",
+        "quote_R": 2.5087719298234474,
+        "fill_R": 2.5087719298234474,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.23",
+        "side": "LONG",
+        "quote_R": 2.508196721311529,
+        "fill_R": 2.508196721311529,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.29",
+        "side": "LONG",
+        "quote_R": 2.504424778760796,
+        "fill_R": 2.504424778760796,
+        "adverse_entry_slippage_price": 0.0
+      },
+      {
+        "date": "2025.12.31",
+        "side": "SHORT",
+        "quote_R": 2.5070422535213295,
+        "fill_R": 2.5070422535213295,
+        "adverse_entry_slippage_price": 0.0
+      }
+    ]
+  }
+}

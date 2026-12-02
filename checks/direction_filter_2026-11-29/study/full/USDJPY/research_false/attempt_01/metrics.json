@@ -1,0 +1,16 @@
+{
+  "status": "history_download_interrupted",
+  "strategy_metrics_not_scored": true,
+  "tester_success_signature": false,
+  "report_sha256": "0d289b2188ff2de6d21b7cdb9f3f3dfff188beb0f4a16961cb219f2a0f0add56",
+  "plan_sha256": "1ad1a96a83a03f76bd98c88881b793d1a83e83b8a839a6908df907a09c55f642",
+  "candidate_ex5_sha256": "5039bc5f6984514c3bb903b3439c87cf253c929e2efa0266b2aca02bf5883dbd",
+  "diagnostic_log_lines": [
+    "CI\t0\t19:38:33.992\tTester\tlast test passed with result \"some error after pass finished\" in 0:00:00.000",
+    "HJ\t0\t19:31:26.247\tTester\tUSDJPY: history data begins from 2024.11.18 00:00",
+    "MO\t0\t19:31:26.251\tTester\tUSDJPY: preliminary downloading of history ticks started, it may take quite a long time",
+    "DO\t0\t19:36:54.016\tTester\tUSDJPY: 46% ticks downloaded (27.06 Kb/sec)",
+    "MG\t0\t19:38:32.881\tTester\tUSDJPY: preliminary downloading of history ticks canceled",
+    "JI\t3\t19:38:32.881\tTester\tno history data, stop testing"
+  ]
+}

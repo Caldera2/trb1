@@ -1,0 +1,18 @@
+CS	0	00:24:44.589	ORB_Retry_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS failed first data read causes no order
+CS	0	00:24:44.589	ORB_Retry_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS recovers same bar after unavailable rates
+CS	0	00:24:44.589	ORB_Retry_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS no duplicate after successful evaluation
+CS	0	00:24:44.589	ORB_Retry_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS retry survives temporarily unavailable bar time
+CS	0	00:24:44.589	ORB_Retry_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS no retry after freshness deadline
+CS	0	00:24:44.589	ORB_Retry_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS no replay at attach
+CS	0	00:24:44.589	ORB_Retry_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS normal new bar executes once
+CS	0	00:24:44.589	ORB_Retry_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_PASS halt consumes pending retry
+CS	0	00:24:44.589	ORB_Retry_NoSend_Test (EURUSD,M5)	2025.07.01 00:00:00   RETRY_RESULT 8 checks; failures=0
+GD	0	00:24:44.590	Core 1	2025.07.01 00:00:00   RETRY_PASS failed first data read causes no order
+FK	0	00:24:44.590	Core 1	2025.07.01 00:00:00   RETRY_PASS recovers same bar after unavailable rates
+GM	0	00:24:44.590	Core 1	2025.07.01 00:00:00   RETRY_PASS no duplicate after successful evaluation
+RP	0	00:24:44.590	Core 1	2025.07.01 00:00:00   RETRY_PASS retry survives temporarily unavailable bar time
+KH	0	00:24:44.590	Core 1	2025.07.01 00:00:00   RETRY_PASS no retry after freshness deadline
+KH	0	00:24:44.590	Core 1	2025.07.01 00:00:00   RETRY_PASS no replay at attach
+FM	0	00:24:44.590	Core 1	2025.07.01 00:00:00   RETRY_PASS normal new bar executes once
+RR	0	00:24:44.590	Core 1	2025.07.01 00:00:00   RETRY_PASS halt consumes pending retry
+CK	0	00:24:44.590	Core 1	2025.07.01 00:00:00   RETRY_RESULT 8 checks; failures=0

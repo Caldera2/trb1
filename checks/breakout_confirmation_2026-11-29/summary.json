@@ -1,0 +1,88 @@
+{
+  "plan_sha256": "ca8f82af6dc57b3e73f518dca8d71b7860c66d8cc12b41b30e74cfdac1261fe6",
+  "windows": {
+    "recent": {
+      "control": {
+        "trades": 64,
+        "wins": 13,
+        "losses": 46,
+        "flat": 5,
+        "win_rate_pct": 20.3125,
+        "net_usd": -66.48,
+        "profit_factor": 0.6101,
+        "net_after_extra_cost_usd": -88.6
+      },
+      "candidate": {
+        "trades": 63,
+        "wins": 13,
+        "losses": 41,
+        "flat": 9,
+        "win_rate_pct": 20.6349,
+        "net_usd": -57.62,
+        "profit_factor": 0.6396,
+        "net_after_extra_cost_usd": -77.71
+      },
+      "comparability": {
+        "EURUSD": true,
+        "GBPUSD": true,
+        "USDJPY": true
+      },
+      "drawdown_change_pp": {
+        "EURUSD": -0.39,
+        "GBPUSD": -0.12,
+        "USDJPY": -0.65
+      },
+      "checks": {
+        "comparable_data": true,
+        "higher_win_rate": true,
+        "higher_net": true,
+        "positive_after_cost": false,
+        "no_drawdown_increase": true,
+        "retains_75_percent_of_trades": true
+      },
+      "pass": false
+    },
+    "earlier": {
+      "control": {
+        "trades": 137,
+        "wins": 45,
+        "losses": 76,
+        "flat": 16,
+        "win_rate_pct": 32.8467,
+        "net_usd": 84.23,
+        "profit_factor": 1.2582,
+        "net_after_extra_cost_usd": 19.13
+      },
+      "candidate": {
+        "trades": 126,
+        "wins": 41,
+        "losses": 67,
+        "flat": 18,
+        "win_rate_pct": 32.5397,
+        "net_usd": 88.55,
+        "profit_factor": 1.3269,
+        "net_after_extra_cost_usd": 36.26
+      },
+      "comparability": {
+        "EURUSD": true,
+        "GBPUSD": true,
+        "USDJPY": true
+      },
+      "drawdown_change_pp": {
+        "EURUSD": -1.02,
+        "GBPUSD": 0.03,
+        "USDJPY": -0.97
+      },
+      "checks": {
+        "comparable_data": true,
+        "higher_win_rate": false,
+        "higher_net": true,
+        "positive_after_cost": true,
+        "no_drawdown_increase": false,
+        "retains_75_percent_of_trades": true
+      },
+      "pass": false
+    }
+  },
+  "pass": false
+}

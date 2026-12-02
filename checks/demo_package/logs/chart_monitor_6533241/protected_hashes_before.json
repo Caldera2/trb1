@@ -1,0 +1,38 @@
+[
+  {
+    "Path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.ex5",
+    "Hash": "4DF0AD173A64C3B506BF6715D0540A2CA2407CFA5C7F5D24F9710965F93F6D27"
+  },
+  {
+    "Path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\ORB_EA.mq5",
+    "Hash": "1A9D3E0B6F9FE0E120B357CD4E158C604B5D3688150DAA4B9EA3761762912837"
+  },
+  {
+    "Path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\Equity_Logger.ex5",
+    "Hash": "622E7F2EF08C697277B665A6932688E5B66F55B3C99E420E3148BE40929D4384"
+  },
+  {
+    "Path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_EURUSD_DEMO.set",
+    "Hash": "BCBD0F02B33E484F7465D19E46185FA612A5CE06CFE0AC3280659BBE937EE7B8"
+  },
+  {
+    "Path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_GBPUSD_DEMO.set",
+    "Hash": "A524FAD58FC41570548E8FD8EA76FDB9C5F0806E1A55A78D24E1432FD999F256"
+  },
+  {
+    "Path": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\demo_package\\settings\\ORB_USDJPY_DEMO.set",
+    "Hash": "40554F1ADEE60A2122EF72A952A6C24CBB478AA438E6DE61D8547BCF196AA32F"
+  },
+  {
+    "Path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Common.mqh",
+    "Hash": "E72D408F9F50B2CE989FA5E03064A542022CF1F26A7D2D2A30CCC15DC43AC81C"
+  },
+  {
+    "Path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Margin.mqh",
+    "Hash": "71A47EDD033C28B184CB10431615BA772C47C29029F2D0E8BBB243090B05E466"
+  },
+  {
+    "Path": "C:\\Users\\HP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Include\\ORB_Sizing.mqh",
+    "Hash": "0D7CE3723D94F77522266148751BB6B3480F94FA3E38C76878B01480690842BE"
+  }
+]

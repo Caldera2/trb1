@@ -1,0 +1,19 @@
+{
+  "symbol": "USDJPY",
+  "variant": "control_10pt",
+  "window": "recent",
+  "report": "C:\\Users\\HP\\OneDrive\\Desktop\\trb1\\checks\\target_study_2026-11-29\\recent\\USDJPY\\control_2R\\report.htm",
+  "report_sha256": "cc5e567a9a2e8c096ab2ee18da14e7f50fe6c6fb72f2f30469b7604743ca98cf",
+  "reused_control": true,
+  "history_quality": "100% real ticks",
+  "bars": 7155,
+  "ticks": 6129136,
+  "trades": 21,
+  "wins": 4,
+  "losses": 15,
+  "net": -22.99,
+  "gross_wins": 34.98,
+  "gross_losses": 57.97,
+  "relative_equity_dd_pct": 4.08,
+  "net_after_extra_cost": -29.57
+}

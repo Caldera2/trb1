@@ -1,0 +1,17 @@
+{
+  "window": "earlier",
+  "symbol": "USDJPY",
+  "variant": "candidate_1p5R",
+  "history_quality": "100% real ticks",
+  "bars": 17940,
+  "ticks": 18511959,
+  "trades": 41,
+  "wins": 17,
+  "losses": 20,
+  "net": 38.66,
+  "gross_wins": 123.91,
+  "gross_losses": 85.25,
+  "profit_factor": 1.45,
+  "relative_equity_dd_pct": 4.21,
+  "net_after_extra_cost": 18.99
+}

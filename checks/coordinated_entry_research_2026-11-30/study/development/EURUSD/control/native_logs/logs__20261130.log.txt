@@ -1,0 +1,26 @@
+MN	0	22:46:32.359	Terminal	updating C:\Users\HP\OneDrive\Desktop\trb1\checks\coordinated_entry_research_2026-11-30\terminal\MQL5 folder
+EQ	0	22:46:32.359	Terminal	191 files updated
+KL	0	22:46:32.398	Startup	successfully initialized from start config "C:\Users\HP\OneDrive\Desktop\trb1\checks\coordinated_entry_research_2026-11-30\study\development\EURUSD\control\tester.ini"
+MH	0	22:46:32.430	Terminal	MetaTrader 5 x64 build 6230 started for MetaQuotes Ltd.
+OH	0	22:46:32.430	Terminal	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+FI	0	22:46:32.430	Terminal	C:\Users\HP\OneDrive\Desktop\trb1\checks\coordinated_entry_research_2026-11-30\terminal
+ND	0	22:46:32.430	Terminal	launched with C:\Users\HP\OneDrive\Desktop\trb1\checks\coordinated_entry_research_2026-11-30\study\development\EURUSD\control\tester.ini
+ED	3	22:46:32.432	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+NO	0	22:46:32.433	Compiler	full recompilation has been started
+LK	2	22:46:44.656	Network	'5636781': no connection to Headway-Demo
+MQ	2	22:47:20.971	Tester	not synchronized with trade server
+CK	2	22:47:21.008	Tester	terminal is not synchronized with the trade server before start automatic testing [1]
+LD	0	22:47:21.023	Tester	automatic testing started
+GJ	0	22:47:54.483	Compiler	full recompilation has been finished:  131 file(s) compiled
+HE	2	22:48:22.770	MQL5.community	authorization failed
+QN	0	22:49:23.209	Network	'5636781': authorized on Headway-Demo through DE-2103
+RE	0	22:49:23.209	Network	'5636781': previous successful authorization performed from 102.90.98.65 on 2026.11.30 23:49:23
+IE	0	22:49:23.918	Network	'5636781': terminal synchronized with Jarocel (Pty) Ltd: 0 positions, 0 orders, 302 symbols, 0 spreads
+RJ	0	22:49:23.918	Network	'5636781': trading has been enabled, demo account - hedging mode
+HO	0	22:49:23.918	Network	'5636781': balance management has been disabled - demo account
+KL	0	22:49:25.613	Network	'5636781': scanning network for access points
+QK	0	22:49:43.907	Tester	last test passed with result "successfully finished" in 0:00:12.493
+GM	0	22:49:44.137	Terminal	exit with code 0
+IG	0	22:49:44.141	Network	'5636781': disconnected from Headway-Demo
+HS	0	22:49:44.217	Terminal	stopped with 0
+JJ	0	22:49:45.091	Terminal	shutdown with 0

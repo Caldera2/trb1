@@ -1,0 +1,214 @@
+{
+  "run_status": "incomplete_resource_abort",
+  "pairs": {
+    "EURUSD": {
+      "same_bars_ticks": true,
+      "same_inputs": true,
+      "native_history_quality": [
+        "100% real ticks",
+        "100% real ticks"
+      ],
+      "reported_real_tick_gate": true,
+      "arms": {
+        "baseline": {
+          "trades": "16",
+          "net": "-14.44",
+          "entry_deals": 16,
+          "exit_deals": 16,
+          "accepted_log": 16,
+          "open_notifications": 15,
+          "close_notifications": 16,
+          "recoveries": 15,
+          "break_even_stop_changes": 6,
+          "safety_closes": 1,
+          "safety_events": [
+            "DM\t0\t07:23:07.930\tCore 1\t2025.07.25 08:40:16   ORB [EURUSD / 26021201] Close: original risk/session cannot be recovered safely position=28 comment=ORB|SAFETYCLOSE entry=1.17446 exit=1.17447 lots=0.06000000 threshold=original risk/session cannot be recovered safely"
+          ],
+          "errors": [],
+          "full_entry_log_coverage": true,
+          "recorded_test_pass": true,
+          "incomplete_range_messages": 0,
+          "history_clock_notes": "test clock uses simulated broker seconds; 500ms delays resolve on available simulated ticks"
+        },
+        "candidate": {
+          "trades": "16",
+          "net": "-14.56",
+          "entry_deals": 16,
+          "exit_deals": 16,
+          "accepted_log": 16,
+          "open_notifications": 16,
+          "close_notifications": 16,
+          "recoveries": 16,
+          "break_even_stop_changes": 7,
+          "safety_closes": 0,
+          "safety_events": [],
+          "errors": [],
+          "full_entry_log_coverage": true,
+          "recorded_test_pass": true,
+          "incomplete_range_messages": 0,
+          "history_clock_notes": "test clock uses simulated broker seconds; 500ms delays resolve on available simulated ticks"
+        }
+      },
+      "entry_differences": [],
+      "deal_differences": [
+        {
+          "index": 27,
+          "baseline": {
+            "Time": "2025.07.25 08:40:16",
+            "Symbol": "EURUSD",
+            "Type": "sell",
+            "Direction": "out",
+            "Volume": "0.06",
+            "Price": "1.17447",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.06",
+            "Comment": "ORB|SAFETYCLOSE"
+          },
+          "candidate": {
+            "Time": "2025.07.25 09:10:32",
+            "Symbol": "EURUSD",
+            "Type": "sell",
+            "Direction": "out",
+            "Volume": "0.06",
+            "Price": "1.17445",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "-0.06",
+            "Comment": "sl 1.17446"
+          }
+        }
+      ],
+      "screen_passed": true
+    },
+    "GBPUSD": {
+      "same_bars_ticks": false,
+      "same_inputs": true,
+      "native_history_quality": [
+        "0% real ticks",
+        "3% real ticks"
+      ],
+      "reported_real_tick_gate": false,
+      "arms": {
+        "baseline": {
+          "trades": "15",
+          "net": "-6.40",
+          "entry_deals": 15,
+          "exit_deals": 15,
+          "accepted_log": 15,
+          "open_notifications": 15,
+          "close_notifications": 15,
+          "recoveries": 15,
+          "break_even_stop_changes": 6,
+          "safety_closes": 0,
+          "safety_events": [],
+          "errors": [],
+          "full_entry_log_coverage": true,
+          "recorded_test_pass": true,
+          "incomplete_range_messages": 0,
+          "history_clock_notes": "test clock uses simulated broker seconds; 500ms delays resolve on available simulated ticks"
+        },
+        "candidate": {
+          "trades": "15",
+          "net": "-6.25",
+          "entry_deals": 15,
+          "exit_deals": 15,
+          "accepted_log": 15,
+          "open_notifications": 15,
+          "close_notifications": 15,
+          "recoveries": 15,
+          "break_even_stop_changes": 6,
+          "safety_closes": 0,
+          "safety_events": [],
+          "errors": [],
+          "full_entry_log_coverage": true,
+          "recorded_test_pass": true,
+          "incomplete_range_messages": 0,
+          "history_clock_notes": "test clock uses simulated broker seconds; 500ms delays resolve on available simulated ticks"
+        }
+      },
+      "entry_differences": [
+        {
+          "index": 14,
+          "baseline": {
+            "Time": "2025.07.31 09:00:00",
+            "Symbol": "GBPUSD",
+            "Type": "sell",
+            "Volume": "0.05",
+            "Price": "1.32632",
+            "Comment": "ORB|0|20250731"
+          },
+          "candidate": {
+            "Time": "2025.07.31 09:00:00",
+            "Symbol": "GBPUSD",
+            "Type": "sell",
+            "Volume": "0.05",
+            "Price": "1.32634",
+            "Comment": "ORB|0|20250731"
+          }
+        }
+      ],
+      "deal_differences": [
+        {
+          "index": 28,
+          "baseline": {
+            "Time": "2025.07.31 09:00:00",
+            "Symbol": "GBPUSD",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.05",
+            "Price": "1.32632",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Comment": "ORB|0|20250731"
+          },
+          "candidate": {
+            "Time": "2025.07.31 09:00:00",
+            "Symbol": "GBPUSD",
+            "Type": "sell",
+            "Direction": "in",
+            "Volume": "0.05",
+            "Price": "1.32634",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "0.00",
+            "Comment": "ORB|0|20250731"
+          }
+        },
+        {
+          "index": 29,
+          "baseline": {
+            "Time": "2025.07.31 09:17:40",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Direction": "out",
+            "Volume": "0.05",
+            "Price": "1.32721",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "-4.45",
+            "Comment": "sl 1.32720"
+          },
+          "candidate": {
+            "Time": "2025.07.31 09:17:26",
+            "Symbol": "GBPUSD",
+            "Type": "buy",
+            "Direction": "out",
+            "Volume": "0.05",
+            "Price": "1.32720",
+            "Commission": "0.00",
+            "Swap": "0.00",
+            "Profit": "-4.30",
+            "Comment": "sl 1.32720"
+          }
+        }
+      ],
+      "screen_passed": false
+    }
+  },
+  "log_source": "coverage-checked forwarded native Tester log; Agent byte-offset fragments may be rotated/incomplete",
+  "scope": "July 2025 worktree-baseline vs isolated repair; no profitability or broad restart certification",
+  "all_three_pairs_complete": false,
+  "all_available_screens_passed": false
+}

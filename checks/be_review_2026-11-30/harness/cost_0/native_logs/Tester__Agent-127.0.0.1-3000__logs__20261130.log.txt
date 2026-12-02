@@ -1,0 +1,160 @@
+CS	0	16:27:13.386	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	16:27:13.387	Startup	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 6 / 237 Gb disk, UAC, GMT+1
+CS	0	16:27:13.388	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	16:27:13.389	Startup	cloud network mode is off
+CS	0	16:27:13.389	Startup	initialization finished
+CS	0	16:27:13.698	127.0.0.1	login (build 6230)
+CS	0	16:27:13.719	Network	22188 bytes of account info loaded
+CS	0	16:27:13.719	Network	1478 bytes of tester parameters loaded
+CS	0	16:27:13.719	Network	44740 bytes of input parameters loaded
+CS	0	16:27:13.719	Network	1593 bytes of symbols list loaded (302 symbols)
+CS	0	16:27:13.719	Tester	expert file added: Experts\ORB_BreakEven_Research.ex5. 86876 bytes loaded
+CS	0	16:27:13.723	Tester	7605 Mb available, 94 blocks set for ticks generating
+CS	0	16:27:13.723	Tester	initial deposit 1000.00 USD, leverage 1:1000
+CS	0	16:27:13.723	Tester	successfully initialized
+CS	0	16:27:13.723	Network	88 Kb of total initialization data received
+CS	0	16:27:13.723	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	16:27:13.728	Symbols	EURUSD: symbol to be synchronized
+CS	0	16:27:13.729	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:27:13.734	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.000
+CS	0	16:27:13.734	History	EURUSD: history synchronized from 2024.01.02 to 2026.11.26
+CS	0	16:27:13.734	Ticks	EURUSD: ticks synchronization started
+CS	0	16:27:18.770	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:05.031
+CS	0	16:27:18.770	Ticks	EURUSD: history ticks synchronized from 2025.01.06 to 2026.11.25
+CS	0	16:27:18.819	History	EURUSD,M5: history cache allocated for 132942 bars and contains 132736 bars from 2025.01.02 00:00 to 2026.10.13 23:55
+CS	0	16:27:18.819	History	EURUSD,M5: history begins from 2025.01.02 00:00
+CS	0	16:27:18.834	Tester	EURUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	16:27:18.834	Tester	EURUSD,M5: testing of Experts\ORB_BreakEven_Research.ex5 from 2026.10.14 00:00 to 2026.10.15 00:00 started with inputs:
+CS	0	16:27:18.834	Tester	  01 Identity and signal=
+CS	0	16:27:18.834	Tester	  InpMagic=26021001
+CS	0	16:27:18.834	Tester	  InpSignalTF=5
+CS	0	16:27:18.834	Tester	  InpTouchEntry=false
+CS	0	16:27:18.834	Tester	  InpRangeMinutes=30
+CS	0	16:27:18.834	Tester	  InpMaxTrades=0
+CS	0	16:27:18.834	Tester	  InpBufferMode=0
+CS	0	16:27:18.834	Tester	  InpBufferPoints=10.0
+CS	0	16:27:18.834	Tester	  InpATRPeriod=14
+CS	0	16:27:18.834	Tester	  InpBufferATR=0.1
+CS	0	16:27:18.834	Tester	  02 Broker clock (explicit in live AND tester)=
+CS	0	16:27:18.834	Tester	  InpBrokerUTCMinutes=120
+CS	0	16:27:18.834	Tester	  InpBrokerDST=1
+CS	0	16:27:18.834	Tester	  03 Session A=
+CS	0	16:27:18.834	Tester	  InpSessionA=true
+CS	0	16:27:18.834	Tester	  InpZoneA=0
+CS	0	16:27:18.834	Tester	  InpStartA=08:00
+CS	0	16:27:18.834	Tester	  InpEndA=17:00
+CS	0	16:27:18.834	Tester	  InpCutoffA=12:00
+CS	0	16:27:18.834	Tester	  04 Session B (optional)=
+CS	0	16:27:18.834	Tester	  InpSessionB=false
+CS	0	16:27:18.834	Tester	  InpZoneB=3
+CS	0	16:27:18.834	Tester	  InpStartB=09:30
+CS	0	16:27:18.834	Tester	  InpEndB=16:00
+CS	0	16:27:18.834	Tester	  InpCutoffB=12:00
+CS	0	16:27:18.834	Tester	  05 Stops, targets and management=
+CS	0	16:27:18.834	Tester	  InpStopMode=0
+CS	0	16:27:18.834	Tester	  InpStopATR=1.5
+CS	0	16:27:18.834	Tester	  InpTargetMode=0
+CS	0	16:27:18.834	Tester	  InpTargetR=2.0
+CS	0	16:27:18.834	Tester	  InpTargetRange=2.0
+CS	0	16:27:18.834	Tester	  InpBreakEven=true
+CS	0	16:27:18.834	Tester	  InpBreakEvenR=1.0
+CS	0	16:27:18.834	Tester	  InpBreakEvenCostPoints=0.0
+CS	0	16:27:18.834	Tester	  InpPartial=false
+CS	0	16:27:18.834	Tester	  InpPartialR=1.0
+CS	0	16:27:18.834	Tester	  InpPartialPercent=50.0
+CS	0	16:27:18.834	Tester	  InpTrailing=0
+CS	0	16:27:18.834	Tester	  InpTrailATR=1.0
+CS	0	16:27:18.834	Tester	  InpTrailRange=0.5
+CS	0	16:27:18.834	Tester	  InpHardExit=true
+CS	0	16:27:18.834	Tester	  InpExitTime=
+CS	0	16:27:18.834	Tester	  InpHoldLosingToSL=true
+CS	0	16:27:18.834	Tester	  06 Risk and execution=
+CS	0	16:27:18.834	Tester	  InpSizing=0
+CS	0	16:27:18.834	Tester	  InpRiskPercent=0.5
+CS	0	16:27:18.834	Tester	  InpFixedLots=0.01
+CS	0	16:27:18.834	Tester	  InpMaxDailyLoss=0.0
+CS	0	16:27:18.834	Tester	  InpMaxConsecutiveLosses=3
+CS	0	16:27:18.834	Tester	  InpDeviationPoints=20
+CS	0	16:27:18.834	Tester	  InpRetries=2
+CS	0	16:27:18.834	Tester	  InpRetryDelayMs=200
+CS	0	16:27:18.834	Tester	  07 Trend, range and volatility filters=
+CS	0	16:27:18.834	Tester	  InpEMAFilter=true
+CS	0	16:27:18.834	Tester	  InpTrendTF=16385
+CS	0	16:27:18.834	Tester	  InpEMAPeriod=200
+CS	0	16:27:18.834	Tester	  InpVWAPFilter=false
+CS	0	16:27:18.834	Tester	  InpRangeFilter=false
+CS	0	16:27:18.834	Tester	  InpRangeMinATR=0.05
+CS	0	16:27:18.834	Tester	  InpRangeMaxATR=0.8
+CS	0	16:27:18.834	Tester	  InpVolatilityFilter=false
+CS	0	16:27:18.834	Tester	  InpVolatilityDays=60
+CS	0	16:27:18.834	Tester	  InpVolatilityLow=10.0
+CS	0	16:27:18.834	Tester	  InpVolatilityHigh=90.0
+CS	0	16:27:18.834	Tester	  08 Spread, news, weekday and gap filters=
+CS	0	16:27:18.834	Tester	  InpSpreadFilter=true
+CS	0	16:27:18.834	Tester	  InpMaxSpreadPoints=40.0
+CS	0	16:27:18.834	Tester	  InpNewsFilter=false
+CS	0	16:27:18.834	Tester	  InpNewsBeforeMinutes=30
+CS	0	16:27:18.834	Tester	  InpNewsAfterMinutes=30
+CS	0	16:27:18.834	Tester	  InpNewsCurrencies=
+CS	0	16:27:18.834	Tester	  InpManualBlackouts=
+CS	0	16:27:18.834	Tester	  InpWeekdayFilter=true
+CS	0	16:27:18.834	Tester	  InpMonday=true
+CS	0	16:27:18.834	Tester	  InpTuesday=true
+CS	0	16:27:18.834	Tester	  InpWednesday=true
+CS	0	16:27:18.834	Tester	  InpThursday=true
+CS	0	16:27:18.834	Tester	  InpFriday=true
+CS	0	16:27:18.834	Tester	  InpSaturday=false
+CS	0	16:27:18.834	Tester	  InpSunday=false
+CS	0	16:27:18.834	Tester	  InpGapFilter=false
+CS	0	16:27:18.834	Tester	  InpGapMaxATR=0.5
+CS	0	16:27:18.834	Tester	  09 Display and diagnostics=
+CS	0	16:27:18.834	Tester	  InpVerbosity=1
+CS	0	16:27:18.834	Tester	  InpPanel=true
+CS	0	16:27:18.834	Tester	  InpPush=false
+CS	0	16:27:18.834	Tester	  InpAlerts=false
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS expected symbol and tick size
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy below threshold
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy exact threshold
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy above threshold
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy zero cost preserves fill
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy cost offset rounded outward
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy uses executable close-side quote
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   CTrade::BESend: modify position #9000000000001 EURUSD (sl: 1.10000, tp: 1.12000) [invalid stops]
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   ORB [EURUSD / 26021001] SL modification skipped/rejected: invalid stops
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy rejection leaves trigger persisted
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy rejection preserves original stop
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   CTrade::BESend: modify position #9000000000001 EURUSD (sl: 1.10000, tp: 1.12000) [done]
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   ORB [EURUSD / 26021001] SL improved to 1.10000
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy retry after simulated restart
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy no duplicate accepted break-even
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy never loosens better stop
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS buy missing quote preserves original stop
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell below threshold
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell exact threshold
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell above threshold
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell zero cost preserves fill
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell cost offset rounded outward
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell uses executable close-side quote
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   CTrade::BESend: modify position #9000000000003 EURUSD (sl: 1.10000, tp: 1.08000) [invalid stops]
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   ORB [EURUSD / 26021001] SL modification skipped/rejected: invalid stops
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell rejection leaves trigger persisted
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell rejection preserves original stop
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   CTrade::BESend: modify position #9000000000003 EURUSD (sl: 1.10000, tp: 1.08000) [done]
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   ORB [EURUSD / 26021001] SL improved to 1.10000
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell retry after simulated restart
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell no duplicate accepted break-even
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell never loosens better stop
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_PASS sell missing quote preserves original stop
+CS	0	16:27:18.841	ORB_BreakEven_Research (EURUSD,M5)	2026.10.14 00:00:00   BE_RESEARCH_RESULT checks=25 failures=0 cost_points=0.00 native_order_requests=0
+CS	0	16:27:18.853	Ticks	EURUSD : real ticks begin from 2025.01.06 00:00:00
+CS	0	16:27:18.865	Tester	final balance 1000.00 USD
+CS	0	16:27:18.870	Tester	EURUSD,M5: 116031 ticks, 288 bars generated. Environment synchronized in 0:00:05.061. Test passed in 0:00:00.111.
+CS	0	16:27:18.870	Tester	EURUSD,M5: total time from login to stop testing 0:00:05.172 (including 0:00:05.061 for history data synchronization)
+CS	0	16:27:18.870	Tester	66 Mb memory used including 7 Mb of history data, 64 Mb of tick data
+CS	0	16:27:18.870	Tester	log file "C:\Users\HP\OneDrive\Desktop\trb1\checks\risk_study\research_terminal\Tester\Agent-127.0.0.1-3000\logs\20261130.log" written
+CS	0	16:27:18.870	Tester	test Experts\ORB_BreakEven_Research.ex5 on EURUSD,M5 thread finished
+CS	0	16:27:18.895	127.0.0.1	tester forced to close
+CS	0	16:27:18.895	127.0.0.1	prepare for shutdown
+CS	0	16:27:18.895	127.0.0.1	stop immediately
+CS	0	16:27:18.895	127.0.0.1	shutdown finished
+CS	0	16:27:19.115	Server	MetaTester 5 stopped

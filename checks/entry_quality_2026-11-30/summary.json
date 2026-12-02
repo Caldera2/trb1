@@ -1,0 +1,1731 @@
+{
+  "plan_sha256": "ff2afb4b277861529ae49791e0aa5e212f6eeaacdb338403ea83ea1efd1511b6",
+  "status": "exploratory_complete",
+  "variants": {
+    "control": {
+      "performance": {
+        "native": {
+          "trades": 287,
+          "wins": 66,
+          "losses": 196,
+          "flats": 25,
+          "win_rate_pct": 22.99651567944251,
+          "average_win": 8.094090909090909,
+          "average_loss": -3.3830612244897957,
+          "net": -128.87,
+          "expectancy": -0.44902439024390245,
+          "profit_factor": 0.8056493937383121
+        },
+        "stress": {
+          "trades": 287,
+          "wins": 66,
+          "losses": 221,
+          "flats": 0,
+          "win_rate_pct": 22.99651567944251,
+          "average_win": 7.783333333333333,
+          "average_loss": -3.325972850678733,
+          "net": -221.34,
+          "expectancy": -0.771219512195122,
+          "profit_factor": 0.6988735306922073
+        },
+        "round_trip_lots": 13.21
+      },
+      "pairs": {
+        "EURUSD": {
+          "performance": {
+            "native": {
+              "trades": 99,
+              "wins": 23,
+              "losses": 68,
+              "flats": 8,
+              "win_rate_pct": 23.232323232323232,
+              "average_win": 8.710434782608695,
+              "average_loss": -3.3436764705882354,
+              "net": -27.03,
+              "expectancy": -0.273030303030303,
+              "profit_factor": 0.8811188811188811
+            },
+            "stress": {
+              "trades": 99,
+              "wins": 23,
+              "losses": 76,
+              "flats": 0,
+              "win_rate_pct": 23.232323232323232,
+              "average_win": 8.375652173913043,
+              "average_loss": -3.3619736842105263,
+              "net": -62.87,
+              "expectancy": -0.6350505050505051,
+              "profit_factor": 0.7539430942037494
+            },
+            "round_trip_lots": 5.12
+          },
+          "native_equity_dd_pct": 7.26,
+          "error_total": 0,
+          "errors": {
+            "entry_retcode_rejections": 0,
+            "close_failures": 0,
+            "partial_close_failures": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "explicit_invalid_stops": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "filter_ratio_rejections": 0,
+          "minimum_lot_rejections": 0,
+          "broker_distance_rejections": 0,
+          "ema_rejections": 145,
+          "signal_attribution": {
+            "same_signal_trades": 99,
+            "baseline_trades_absent": 0,
+            "baseline_native_losers_avoided": 0,
+            "baseline_native_winners_missed": 0,
+            "baseline_native_flat_omitted": 0,
+            "baseline_stressed_losers_avoided": 0,
+            "baseline_stressed_winners_missed": 0,
+            "new_replacement_trades": 0,
+            "omitted_baseline_stressed_net": 0.0,
+            "omitted_baseline_signals": [],
+            "new_replacement_signals": []
+          }
+        },
+        "GBPUSD": {
+          "performance": {
+            "native": {
+              "trades": 98,
+              "wins": 21,
+              "losses": 71,
+              "flats": 6,
+              "win_rate_pct": 21.428571428571427,
+              "average_win": 8.513333333333334,
+              "average_loss": -3.565774647887324,
+              "net": -74.39,
+              "expectancy": -0.7590816326530613,
+              "profit_factor": 0.7061658174349251
+            },
+            "stress": {
+              "trades": 98,
+              "wins": 21,
+              "losses": 77,
+              "flats": 0,
+              "win_rate_pct": 21.428571428571427,
+              "average_win": 8.196666666666667,
+              "average_loss": -3.597012987012987,
+              "net": -104.84,
+              "expectancy": -1.0697959183673469,
+              "profit_factor": 0.6214752500270787
+            },
+            "round_trip_lots": 4.35
+          },
+          "native_equity_dd_pct": 8.33,
+          "error_total": 0,
+          "errors": {
+            "entry_retcode_rejections": 0,
+            "close_failures": 0,
+            "partial_close_failures": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "explicit_invalid_stops": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "filter_ratio_rejections": 0,
+          "minimum_lot_rejections": 0,
+          "broker_distance_rejections": 0,
+          "ema_rejections": 135,
+          "signal_attribution": {
+            "same_signal_trades": 98,
+            "baseline_trades_absent": 0,
+            "baseline_native_losers_avoided": 0,
+            "baseline_native_winners_missed": 0,
+            "baseline_native_flat_omitted": 0,
+            "baseline_stressed_losers_avoided": 0,
+            "baseline_stressed_winners_missed": 0,
+            "new_replacement_trades": 0,
+            "omitted_baseline_stressed_net": 0.0,
+            "omitted_baseline_signals": [],
+            "new_replacement_signals": []
+          }
+        },
+        "USDJPY": {
+          "performance": {
+            "native": {
+              "trades": 90,
+              "wins": 22,
+              "losses": 57,
+              "flats": 11,
+              "win_rate_pct": 24.444444444444443,
+              "average_win": 7.049545454545455,
+              "average_loss": -3.2024561403508773,
+              "net": -27.45,
+              "expectancy": -0.305,
+              "profit_factor": 0.8496220006573901
+            },
+            "stress": {
+              "trades": 90,
+              "wins": 22,
+              "losses": 68,
+              "flats": 0,
+              "win_rate_pct": 24.444444444444443,
+              "average_win": 6.7695454545454545,
+              "average_loss": -2.978823529411765,
+              "net": -53.63,
+              "expectancy": -0.5958888888888889,
+              "profit_factor": 0.7352389415481833
+            },
+            "round_trip_lots": 3.74
+          },
+          "native_equity_dd_pct": 4.75,
+          "error_total": 0,
+          "errors": {
+            "entry_retcode_rejections": 0,
+            "close_failures": 0,
+            "partial_close_failures": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "explicit_invalid_stops": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "filter_ratio_rejections": 0,
+          "minimum_lot_rejections": 0,
+          "broker_distance_rejections": 0,
+          "ema_rejections": 173,
+          "signal_attribution": {
+            "same_signal_trades": 90,
+            "baseline_trades_absent": 0,
+            "baseline_native_losers_avoided": 0,
+            "baseline_native_winners_missed": 0,
+            "baseline_native_flat_omitted": 0,
+            "baseline_stressed_losers_avoided": 0,
+            "baseline_stressed_winners_missed": 0,
+            "new_replacement_trades": 0,
+            "omitted_baseline_stressed_net": 0.0,
+            "omitted_baseline_signals": [],
+            "new_replacement_signals": []
+          }
+        }
+      },
+      "largest_single_pair_native_dd_pct": 8.33
+    },
+    "spread_stop_15pct": {
+      "performance": {
+        "native": {
+          "trades": 279,
+          "wins": 63,
+          "losses": 193,
+          "flats": 23,
+          "win_rate_pct": 22.580645161290324,
+          "average_win": 7.928412698412698,
+          "average_loss": -3.3217098445595856,
+          "net": -141.6,
+          "expectancy": -0.5075268817204301,
+          "profit_factor": 0.7791261757319565
+        },
+        "stress": {
+          "trades": 279,
+          "wins": 63,
+          "losses": 216,
+          "flats": 0,
+          "win_rate_pct": 22.580645161290324,
+          "average_win": 7.630634920634921,
+          "average_loss": -3.286574074074074,
+          "net": -229.17,
+          "expectancy": -0.8213978494623656,
+          "profit_factor": 0.6771798844907734
+        },
+        "round_trip_lots": 12.51
+      },
+      "pairs": {
+        "EURUSD": {
+          "performance": {
+            "native": {
+              "trades": 97,
+              "wins": 22,
+              "losses": 68,
+              "flats": 7,
+              "win_rate_pct": 22.68041237113402,
+              "average_win": 8.545454545454545,
+              "average_loss": -3.3858823529411763,
+              "net": -42.24,
+              "expectancy": -0.4354639175257732,
+              "profit_factor": 0.8165392633773454
+            },
+            "stress": {
+              "trades": 97,
+              "wins": 22,
+              "losses": 75,
+              "flats": 0,
+              "win_rate_pct": 22.68041237113402,
+              "average_win": 8.22090909090909,
+              "average_loss": -3.4292,
+              "net": -76.33,
+              "expectancy": -0.7869072164948454,
+              "profit_factor": 0.703215521598818
+            },
+            "round_trip_lots": 4.87
+          },
+          "native_equity_dd_pct": 8.42,
+          "error_total": 0,
+          "errors": {
+            "entry_retcode_rejections": 0,
+            "close_failures": 0,
+            "partial_close_failures": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "explicit_invalid_stops": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "filter_ratio_rejections": 13,
+          "minimum_lot_rejections": 0,
+          "broker_distance_rejections": 0,
+          "ema_rejections": 154,
+          "signal_attribution": {
+            "same_signal_trades": 91,
+            "baseline_trades_absent": 8,
+            "baseline_native_losers_avoided": 6,
+            "baseline_native_winners_missed": 1,
+            "baseline_native_flat_omitted": 1,
+            "baseline_stressed_losers_avoided": 7,
+            "baseline_stressed_winners_missed": 1,
+            "new_replacement_trades": 6,
+            "omitted_baseline_stressed_net": -19.36,
+            "omitted_baseline_signals": [
+              {
+                "entry_time": "2025.07.16 08:40:00",
+                "side": "SELL",
+                "volume": "0.09",
+                "entry_price": "1.16150",
+                "entry_comment": "ORB|0|20250716",
+                "cash": "0.00",
+                "exit_time": "2025.07.16 08:49:40",
+                "exit_price": "1.16203",
+                "exit_comment": "sl 1.16203",
+                "net": -4.77
+              },
+              {
+                "entry_time": "2025.08.28 08:45:00",
+                "side": "SELL",
+                "volume": "0.11",
+                "entry_price": "1.16371",
+                "entry_comment": "ORB|0|20250828",
+                "cash": "0.00",
+                "exit_time": "2025.08.28 09:03:50",
+                "exit_price": "1.16411",
+                "exit_comment": "sl 1.16411",
+                "net": -4.4
+              },
+              {
+                "entry_time": "2025.09.05 08:40:00",
+                "side": "BUY",
+                "volume": "0.07",
+                "entry_price": "1.16731",
+                "entry_comment": "ORB|0|20250905",
+                "cash": "0.00",
+                "exit_time": "2025.09.05 09:24:29",
+                "exit_price": "1.16666",
+                "exit_comment": "sl 1.16666",
+                "net": -4.55
+              },
+              {
+                "entry_time": "2025.10.09 08:50:01",
+                "side": "SELL",
+                "volume": "0.07",
+                "entry_price": "1.16417",
+                "entry_comment": "ORB|0|20251009",
+                "cash": "0.00",
+                "exit_time": "2025.10.09 09:14:09",
+                "exit_price": "1.16286",
+                "exit_comment": "tp 1.16287",
+                "net": 9.17
+              },
+              {
+                "entry_time": "2025.11.05 08:35:01",
+                "side": "SELL",
+                "volume": "0.07",
+                "entry_price": "1.14875",
+                "entry_comment": "ORB|0|20251105",
+                "cash": "0.00",
+                "exit_time": "2025.11.05 08:35:02",
+                "exit_price": "1.14889",
+                "exit_comment": "ORB|SAFETYCLOSE",
+                "net": -0.98
+              },
+              {
+                "entry_time": "2025.11.11 10:10:00",
+                "side": "BUY",
+                "volume": "0.08",
+                "entry_price": "1.15653",
+                "entry_comment": "ORB|0|20251111",
+                "cash": "0.00",
+                "exit_time": "2025.11.11 10:14:33",
+                "exit_price": "1.15591",
+                "exit_comment": "sl 1.15594",
+                "net": -4.96
+              },
+              {
+                "entry_time": "2025.11.19 09:00:00",
+                "side": "SELL",
+                "volume": "0.09",
+                "entry_price": "1.15868",
+                "entry_comment": "ORB|0|20251119",
+                "cash": "0.00",
+                "exit_time": "2025.11.19 09:32:20",
+                "exit_price": "1.15916",
+                "exit_comment": "sl 1.15916",
+                "net": -4.32
+              },
+              {
+                "entry_time": "2025.11.24 09:00:00",
+                "side": "SELL",
+                "volume": "0.07",
+                "entry_price": "1.15202",
+                "entry_comment": "ORB|0|20251124",
+                "cash": "0.00",
+                "exit_time": "2025.11.24 10:04:58",
+                "exit_price": "1.15202",
+                "exit_comment": "sl 1.15202",
+                "net": 0.0
+              }
+            ],
+            "new_replacement_signals": [
+              {
+                "entry_time": "2025.07.16 10:50:00",
+                "side": "SELL",
+                "volume": "0.07",
+                "entry_price": "1.16139",
+                "entry_comment": "ORB|0|20250716",
+                "cash": "0.00",
+                "exit_time": "2025.07.16 11:01:21",
+                "exit_price": "1.16203",
+                "exit_comment": "sl 1.16203",
+                "net": -4.48
+              },
+              {
+                "entry_time": "2025.08.28 11:30:00",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "1.16329",
+                "entry_comment": "ORB|0|20250828",
+                "cash": "0.00",
+                "exit_time": "2025.08.28 11:41:31",
+                "exit_price": "1.16411",
+                "exit_comment": "sl 1.16411",
+                "net": -4.1
+              },
+              {
+                "entry_time": "2025.09.05 09:30:00",
+                "side": "BUY",
+                "volume": "0.08",
+                "entry_price": "1.16722",
+                "entry_comment": "ORB|0|20250905",
+                "cash": "0.00",
+                "exit_time": "2025.09.05 10:05:33",
+                "exit_price": "1.16666",
+                "exit_comment": "sl 1.16666",
+                "net": -4.48
+              },
+              {
+                "entry_time": "2025.11.05 09:45:00",
+                "side": "SELL",
+                "volume": "0.08",
+                "entry_price": "1.14885",
+                "entry_comment": "ORB|0|20251105",
+                "cash": "0.00",
+                "exit_time": "2025.11.05 10:07:00",
+                "exit_price": "1.14942",
+                "exit_comment": "sl 1.14941",
+                "net": -4.56
+              },
+              {
+                "entry_time": "2025.11.11 10:25:00",
+                "side": "BUY",
+                "volume": "0.06",
+                "entry_price": "1.15672",
+                "entry_comment": "ORB|0|20251111",
+                "cash": "0.00",
+                "exit_time": "2025.11.11 10:35:34",
+                "exit_price": "1.15594",
+                "exit_comment": "sl 1.15594",
+                "net": -4.68
+              },
+              {
+                "entry_time": "2025.11.19 09:35:00",
+                "side": "BUY",
+                "volume": "0.07",
+                "entry_price": "1.15949",
+                "entry_comment": "ORB|0|20251119",
+                "cash": "0.00",
+                "exit_time": "2025.11.19 09:54:57",
+                "exit_price": "1.15884",
+                "exit_comment": "sl 1.15885",
+                "net": -4.55
+              }
+            ]
+          }
+        },
+        "GBPUSD": {
+          "performance": {
+            "native": {
+              "trades": 92,
+              "wins": 19,
+              "losses": 68,
+              "flats": 5,
+              "win_rate_pct": 20.652173913043477,
+              "average_win": 8.250526315789473,
+              "average_loss": -3.3575,
+              "net": -71.55,
+              "expectancy": -0.7777173913043478,
+              "profit_factor": 0.6866103105426832
+            },
+            "stress": {
+              "trades": 92,
+              "wins": 19,
+              "losses": 73,
+              "flats": 0,
+              "win_rate_pct": 20.652173913043477,
+              "average_win": 7.963157894736842,
+              "average_loss": -3.4267123287671235,
+              "net": -98.85,
+              "expectancy": -1.0744565217391304,
+              "profit_factor": 0.6048370977413552
+            },
+            "round_trip_lots": 3.9
+          },
+          "native_equity_dd_pct": 7.27,
+          "error_total": 0,
+          "errors": {
+            "entry_retcode_rejections": 0,
+            "close_failures": 0,
+            "partial_close_failures": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "explicit_invalid_stops": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "filter_ratio_rejections": 14,
+          "minimum_lot_rejections": 0,
+          "broker_distance_rejections": 0,
+          "ema_rejections": 145,
+          "signal_attribution": {
+            "same_signal_trades": 86,
+            "baseline_trades_absent": 12,
+            "baseline_native_losers_avoided": 7,
+            "baseline_native_winners_missed": 3,
+            "baseline_native_flat_omitted": 2,
+            "baseline_stressed_losers_avoided": 9,
+            "baseline_stressed_winners_missed": 3,
+            "new_replacement_trades": 6,
+            "omitted_baseline_stressed_net": -12.82,
+            "omitted_baseline_signals": [
+              {
+                "entry_time": "2025.07.17 09:20:00",
+                "side": "SELL",
+                "volume": "0.08",
+                "entry_price": "1.33908",
+                "entry_comment": "ORB|0|20250717",
+                "cash": "0.00",
+                "exit_time": "2025.07.17 09:29:57",
+                "exit_price": "1.33791",
+                "exit_comment": "tp 1.33792",
+                "net": 9.36
+              },
+              {
+                "entry_time": "2025.08.13 09:05:00",
+                "side": "BUY",
+                "volume": "0.07",
+                "entry_price": "1.35099",
+                "entry_comment": "ORB|0|20250813",
+                "cash": "0.00",
+                "exit_time": "2025.08.13 10:08:00",
+                "exit_price": "1.35234",
+                "exit_comment": "tp 1.35233",
+                "net": 9.45
+              },
+              {
+                "entry_time": "2025.08.15 08:55:01",
+                "side": "BUY",
+                "volume": "0.08",
+                "entry_price": "1.35509",
+                "entry_comment": "ORB|0|20250815",
+                "cash": "0.00",
+                "exit_time": "2025.08.15 09:25:02",
+                "exit_price": "1.35453",
+                "exit_comment": "sl 1.35454",
+                "net": -4.48
+              },
+              {
+                "entry_time": "2025.08.21 09:25:00",
+                "side": "SELL",
+                "volume": "0.08",
+                "entry_price": "1.34472",
+                "entry_comment": "ORB|0|20250821",
+                "cash": "0.00",
+                "exit_time": "2025.08.21 10:13:09",
+                "exit_price": "1.34472",
+                "exit_comment": "sl 1.34472",
+                "net": 0.0
+              },
+              {
+                "entry_time": "2025.09.03 08:35:00",
+                "side": "SELL",
+                "volume": "0.06",
+                "entry_price": "1.33656",
+                "entry_comment": "ORB|0|20250903",
+                "cash": "0.00",
+                "exit_time": "2025.09.03 09:16:43",
+                "exit_price": "1.33732",
+                "exit_comment": "sl 1.33731",
+                "net": -4.56
+              },
+              {
+                "entry_time": "2025.09.17 09:00:01",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "1.36590",
+                "entry_comment": "ORB|0|20250917",
+                "cash": "0.00",
+                "exit_time": "2025.09.17 09:00:01",
+                "exit_price": "1.36458",
+                "exit_comment": "ORB|SAFETYCLOSE",
+                "net": -6.6
+              },
+              {
+                "entry_time": "2025.09.29 11:45:00",
+                "side": "SELL",
+                "volume": "0.07",
+                "entry_price": "1.34342",
+                "entry_comment": "ORB|0|20250929",
+                "cash": "0.00",
+                "exit_time": "2025.09.29 12:13:10",
+                "exit_price": "1.34410",
+                "exit_comment": "sl 1.34409",
+                "net": -4.76
+              },
+              {
+                "entry_time": "2025.11.05 09:20:00",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "1.30192",
+                "entry_comment": "ORB|0|20251105",
+                "cash": "0.00",
+                "exit_time": "2025.11.05 09:50:20",
+                "exit_price": "1.30283",
+                "exit_comment": "sl 1.30283",
+                "net": -4.55
+              },
+              {
+                "entry_time": "2025.11.07 09:00:00",
+                "side": "SELL",
+                "volume": "0.07",
+                "entry_price": "1.31138",
+                "entry_comment": "ORB|0|20251107",
+                "cash": "0.00",
+                "exit_time": "2025.11.07 09:19:05",
+                "exit_price": "1.31209",
+                "exit_comment": "sl 1.31205",
+                "net": -4.97
+              },
+              {
+                "entry_time": "2025.12.10 09:00:00",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "1.33146",
+                "entry_comment": "ORB|0|20251210",
+                "cash": "0.00",
+                "exit_time": "2025.12.10 11:03:00",
+                "exit_price": "1.33146",
+                "exit_comment": "sl 1.33146",
+                "net": 0.0
+              },
+              {
+                "entry_time": "2025.12.19 08:50:01",
+                "side": "BUY",
+                "volume": "0.06",
+                "entry_price": "1.33814",
+                "entry_comment": "ORB|0|20251219",
+                "cash": "0.00",
+                "exit_time": "2025.12.19 09:26:17",
+                "exit_price": "1.33740",
+                "exit_comment": "sl 1.33741",
+                "net": -4.44
+              },
+              {
+                "entry_time": "2025.12.23 09:35:00",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "1.34936",
+                "entry_comment": "ORB|0|20251223",
+                "cash": "0.00",
+                "exit_time": "2025.12.23 10:05:06",
+                "exit_price": "1.35097",
+                "exit_comment": "tp 1.35090",
+                "net": 8.05
+              }
+            ],
+            "new_replacement_signals": [
+              {
+                "entry_time": "2025.07.17 10:40:01",
+                "side": "SELL",
+                "volume": "0.07",
+                "entry_price": "1.33905",
+                "entry_comment": "ORB|0|20250717",
+                "cash": "0.00",
+                "exit_time": "2025.07.17 10:40:01",
+                "exit_price": "1.33915",
+                "exit_comment": "ORB|SAFETYCLOSE",
+                "net": -0.7
+              },
+              {
+                "entry_time": "2025.08.15 09:35:01",
+                "side": "BUY",
+                "volume": "0.06",
+                "entry_price": "1.35533",
+                "entry_comment": "ORB|0|20250815",
+                "cash": "0.00",
+                "exit_time": "2025.08.15 13:26:31",
+                "exit_price": "1.35531",
+                "exit_comment": "sl 1.35533",
+                "net": -0.12
+              },
+              {
+                "entry_time": "2025.09.03 10:15:00",
+                "side": "SELL",
+                "volume": "0.04",
+                "entry_price": "1.33631",
+                "entry_comment": "ORB|0|20250903",
+                "cash": "0.00",
+                "exit_time": "2025.09.03 10:18:36",
+                "exit_price": "1.33428",
+                "exit_comment": "tp 1.33431",
+                "net": 8.12
+              },
+              {
+                "entry_time": "2025.11.07 10:30:00",
+                "side": "SELL",
+                "volume": "0.04",
+                "entry_price": "1.31090",
+                "entry_comment": "ORB|0|20251107",
+                "cash": "0.00",
+                "exit_time": "2025.11.07 12:38:43",
+                "exit_price": "1.31090",
+                "exit_comment": "sl 1.31090",
+                "net": 0.0
+              },
+              {
+                "entry_time": "2025.12.10 11:30:00",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "1.33142",
+                "entry_comment": "ORB|0|20251210",
+                "cash": "0.00",
+                "exit_time": "2025.12.10 13:37:53",
+                "exit_price": "1.33053",
+                "exit_comment": "sl 1.33053",
+                "net": -4.45
+              },
+              {
+                "entry_time": "2025.12.19 09:15:00",
+                "side": "BUY",
+                "volume": "0.06",
+                "entry_price": "1.33814",
+                "entry_comment": "ORB|0|20251219",
+                "cash": "0.00",
+                "exit_time": "2025.12.19 09:26:17",
+                "exit_price": "1.33740",
+                "exit_comment": "sl 1.33741",
+                "net": -4.44
+              }
+            ]
+          }
+        },
+        "USDJPY": {
+          "performance": {
+            "native": {
+              "trades": 90,
+              "wins": 22,
+              "losses": 57,
+              "flats": 11,
+              "win_rate_pct": 24.444444444444443,
+              "average_win": 7.033181818181818,
+              "average_loss": -3.2024561403508773,
+              "net": -27.81,
+              "expectancy": -0.309,
+              "profit_factor": 0.8476498301742084
+            },
+            "stress": {
+              "trades": 90,
+              "wins": 22,
+              "losses": 68,
+              "flats": 0,
+              "win_rate_pct": 24.444444444444443,
+              "average_win": 6.753181818181818,
+              "average_loss": -2.978823529411765,
+              "net": -53.99,
+              "expectancy": -0.5998888888888889,
+              "profit_factor": 0.7334616903633492
+            },
+            "round_trip_lots": 3.74
+          },
+          "native_equity_dd_pct": 4.75,
+          "error_total": 0,
+          "errors": {
+            "entry_retcode_rejections": 0,
+            "close_failures": 0,
+            "partial_close_failures": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "explicit_invalid_stops": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "filter_ratio_rejections": 1,
+          "minimum_lot_rejections": 0,
+          "broker_distance_rejections": 0,
+          "ema_rejections": 173,
+          "signal_attribution": {
+            "same_signal_trades": 89,
+            "baseline_trades_absent": 1,
+            "baseline_native_losers_avoided": 0,
+            "baseline_native_winners_missed": 1,
+            "baseline_native_flat_omitted": 0,
+            "baseline_stressed_losers_avoided": 0,
+            "baseline_stressed_winners_missed": 1,
+            "new_replacement_trades": 1,
+            "omitted_baseline_stressed_net": 8.29,
+            "omitted_baseline_signals": [
+              {
+                "entry_time": "2025.11.19 08:55:00",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "155.461",
+                "entry_comment": "ORB|0|20251119",
+                "cash": "0.00",
+                "exit_time": "2025.11.19 11:38:01",
+                "exit_price": "155.730",
+                "exit_comment": "tp 155.727",
+                "net": 8.64
+              }
+            ],
+            "new_replacement_signals": [
+              {
+                "entry_time": "2025.11.19 09:40:00",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "155.455",
+                "entry_comment": "ORB|0|20251119",
+                "cash": "0.00",
+                "exit_time": "2025.11.19 11:37:59",
+                "exit_price": "155.713",
+                "exit_comment": "tp 155.709",
+                "net": 8.28
+              }
+            ]
+          }
+        }
+      },
+      "largest_single_pair_native_dd_pct": 8.42,
+      "criteria": {
+        "minimum_baseline_sample": true,
+        "retention": true,
+        "stressed_winrate_gain_3pp": false,
+        "positive_stressed_net_and_gain_25": false,
+        "no_pair_native_dd_increase": false,
+        "average_stressed_loss_not_worse": true,
+        "no_error_increase": true,
+        "parity": true
+      },
+      "passed": false,
+      "retention_pct": 97.21254355400697
+    },
+    "cutoff_10_server": {
+      "performance": {
+        "native": {
+          "trades": 230,
+          "wins": 51,
+          "losses": 158,
+          "flats": 21,
+          "win_rate_pct": 22.17391304347826,
+          "average_win": 8.011372549019608,
+          "average_loss": -3.343101265822785,
+          "net": -119.63,
+          "expectancy": -0.5201304347826087,
+          "profit_factor": 0.7735181083281271
+        },
+        "stress": {
+          "trades": 230,
+          "wins": 51,
+          "losses": 179,
+          "flats": 0,
+          "win_rate_pct": 22.17391304347826,
+          "average_win": 7.699803921568628,
+          "average_loss": -3.282905027932961,
+          "net": -194.95,
+          "expectancy": -0.8476086956521739,
+          "profit_factor": 0.6682492682594786
+        },
+        "round_trip_lots": 10.76
+      },
+      "pairs": {
+        "EURUSD": {
+          "performance": {
+            "native": {
+              "trades": 78,
+              "wins": 14,
+              "losses": 56,
+              "flats": 8,
+              "win_rate_pct": 17.94871794871795,
+              "average_win": 8.673571428571428,
+              "average_loss": -3.150357142857143,
+              "net": -54.99,
+              "expectancy": -0.705,
+              "profit_factor": 0.6883006461852398
+            },
+            "stress": {
+              "trades": 78,
+              "wins": 14,
+              "losses": 64,
+              "flats": 0,
+              "win_rate_pct": 17.94871794871795,
+              "average_win": 8.32857142857143,
+              "average_loss": -3.135,
+              "net": -84.04,
+              "expectancy": -1.0774358974358975,
+              "profit_factor": 0.581140350877193
+            },
+            "round_trip_lots": 4.15
+          },
+          "native_equity_dd_pct": 8.46,
+          "error_total": 0,
+          "errors": {
+            "entry_retcode_rejections": 0,
+            "close_failures": 0,
+            "partial_close_failures": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "explicit_invalid_stops": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "filter_ratio_rejections": 0,
+          "minimum_lot_rejections": 0,
+          "broker_distance_rejections": 0,
+          "ema_rejections": 106,
+          "signal_attribution": {
+            "same_signal_trades": 78,
+            "baseline_trades_absent": 21,
+            "baseline_native_losers_avoided": 12,
+            "baseline_native_winners_missed": 9,
+            "baseline_native_flat_omitted": 0,
+            "baseline_stressed_losers_avoided": 12,
+            "baseline_stressed_winners_missed": 9,
+            "new_replacement_trades": 0,
+            "omitted_baseline_stressed_net": 22.17,
+            "omitted_baseline_signals": [
+              {
+                "entry_time": "2025.07.01 11:35:00",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "1.17942",
+                "entry_comment": "ORB|0|20250701",
+                "cash": "0.00",
+                "exit_time": "2025.07.01 11:54:31",
+                "exit_price": "1.18170",
+                "exit_comment": "tp 1.18170",
+                "net": 9.12
+              },
+              {
+                "entry_time": "2025.07.08 10:05:00",
+                "side": "BUY",
+                "volume": "0.03",
+                "entry_price": "1.17489",
+                "entry_comment": "ORB|0|20250708",
+                "cash": "0.00",
+                "exit_time": "2025.07.08 11:45:04",
+                "exit_price": "1.17488",
+                "exit_comment": "sl 1.17489",
+                "net": -0.03
+              },
+              {
+                "entry_time": "2025.07.09 10:40:00",
+                "side": "SELL",
+                "volume": "0.06",
+                "entry_price": "1.17091",
+                "entry_comment": "ORB|0|20250709",
+                "cash": "0.00",
+                "exit_time": "2025.07.09 11:34:16",
+                "exit_price": "1.17175",
+                "exit_comment": "sl 1.17175",
+                "net": -5.04
+              },
+              {
+                "entry_time": "2025.07.15 10:05:00",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "1.16740",
+                "entry_comment": "ORB|0|20250715",
+                "cash": "0.00",
+                "exit_time": "2025.07.15 10:21:04",
+                "exit_price": "1.16827",
+                "exit_comment": "sl 1.16826",
+                "net": -4.35
+              },
+              {
+                "entry_time": "2025.07.22 11:35:00",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "1.16976",
+                "entry_comment": "ORB|0|20250722",
+                "cash": "0.00",
+                "exit_time": "2025.07.22 15:45:55",
+                "exit_price": "1.16853",
+                "exit_comment": "sl 1.16855",
+                "net": -4.92
+              },
+              {
+                "entry_time": "2025.07.23 10:00:00",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "1.17427",
+                "entry_comment": "ORB|0|20250723",
+                "cash": "0.00",
+                "exit_time": "2025.07.23 11:36:52",
+                "exit_price": "1.17311",
+                "exit_comment": "sl 1.17313",
+                "net": -4.64
+              },
+              {
+                "entry_time": "2025.08.01 10:55:00",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "1.14137",
+                "entry_comment": "ORB|0|20250801",
+                "cash": "0.00",
+                "exit_time": "2025.08.01 12:46:49",
+                "exit_price": "1.13960",
+                "exit_comment": "tp 1.13963",
+                "net": 8.85
+              },
+              {
+                "entry_time": "2025.08.08 10:40:00",
+                "side": "BUY",
+                "volume": "0.02",
+                "entry_price": "1.16645",
+                "entry_comment": "ORB|0|20250808",
+                "cash": "0.00",
+                "exit_time": "2025.08.08 11:46:57",
+                "exit_price": "1.16433",
+                "exit_comment": "sl 1.16433",
+                "net": -4.24
+              },
+              {
+                "entry_time": "2025.08.27 10:15:00",
+                "side": "SELL",
+                "volume": "0.06",
+                "entry_price": "1.16104",
+                "entry_comment": "ORB|0|20250827",
+                "cash": "0.00",
+                "exit_time": "2025.08.27 11:08:59",
+                "exit_price": "1.15961",
+                "exit_comment": "tp 1.15964",
+                "net": 8.58
+              },
+              {
+                "entry_time": "2025.09.04 10:25:01",
+                "side": "SELL",
+                "volume": "0.06",
+                "entry_price": "1.16477",
+                "entry_comment": "ORB|0|20250904",
+                "cash": "0.00",
+                "exit_time": "2025.09.04 10:28:47",
+                "exit_price": "1.16550",
+                "exit_comment": "sl 1.16550",
+                "net": -4.38
+              },
+              {
+                "entry_time": "2025.09.15 10:20:00",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "1.17380",
+                "entry_comment": "ORB|0|20250915",
+                "cash": "0.00",
+                "exit_time": "2025.09.15 13:21:18",
+                "exit_price": "1.17543",
+                "exit_comment": "tp 1.17543",
+                "net": 8.15
+              },
+              {
+                "entry_time": "2025.09.18 10:05:00",
+                "side": "BUY",
+                "volume": "0.03",
+                "entry_price": "1.18046",
+                "entry_comment": "ORB|0|20250918",
+                "cash": "0.00",
+                "exit_time": "2025.09.18 10:40:54",
+                "exit_price": "1.18326",
+                "exit_comment": "tp 1.18326",
+                "net": 8.4
+              },
+              {
+                "entry_time": "2025.10.29 11:00:00",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "1.16222",
+                "entry_comment": "ORB|0|20251029",
+                "cash": "0.00",
+                "exit_time": "2025.10.29 11:32:52",
+                "exit_price": "1.16319",
+                "exit_comment": "sl 1.16318",
+                "net": -4.85
+              },
+              {
+                "entry_time": "2025.11.03 10:10:02",
+                "side": "SELL",
+                "volume": "0.07",
+                "entry_price": "1.15307",
+                "entry_comment": "ORB|0|20251103",
+                "cash": "0.00",
+                "exit_time": "2025.11.03 10:39:16",
+                "exit_price": "1.15179",
+                "exit_comment": "tp 1.15179",
+                "net": 8.96
+              },
+              {
+                "entry_time": "2025.11.04 11:25:00",
+                "side": "SELL",
+                "volume": "0.03",
+                "entry_price": "1.15098",
+                "entry_comment": "ORB|0|20251104",
+                "cash": "0.00",
+                "exit_time": "2025.11.04 14:34:14",
+                "exit_price": "1.14781",
+                "exit_comment": "tp 1.14783",
+                "net": 9.51
+              },
+              {
+                "entry_time": "2025.11.11 10:10:00",
+                "side": "BUY",
+                "volume": "0.08",
+                "entry_price": "1.15653",
+                "entry_comment": "ORB|0|20251111",
+                "cash": "0.00",
+                "exit_time": "2025.11.11 10:14:33",
+                "exit_price": "1.15591",
+                "exit_comment": "sl 1.15594",
+                "net": -4.96
+              },
+              {
+                "entry_time": "2025.11.18 10:05:01",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "1.16016",
+                "entry_comment": "ORB|0|20251118",
+                "cash": "0.00",
+                "exit_time": "2025.11.18 10:38:58",
+                "exit_price": "1.15931",
+                "exit_comment": "sl 1.15931",
+                "net": -4.25
+              },
+              {
+                "entry_time": "2025.11.21 11:50:00",
+                "side": "SELL",
+                "volume": "0.03",
+                "entry_price": "1.15334",
+                "entry_comment": "ORB|0|20251121",
+                "cash": "0.00",
+                "exit_time": "2025.11.21 13:53:25",
+                "exit_price": "1.15071",
+                "exit_comment": "tp 1.15072",
+                "net": 7.89
+              },
+              {
+                "entry_time": "2025.12.09 11:45:00",
+                "side": "BUY",
+                "volume": "0.03",
+                "entry_price": "1.16558",
+                "entry_comment": "ORB|0|20251209",
+                "cash": "0.00",
+                "exit_time": "2025.12.09 12:40:01",
+                "exit_price": "1.16426",
+                "exit_comment": "sl 1.16427",
+                "net": -3.96
+              },
+              {
+                "entry_time": "2025.12.15 10:35:00",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "1.17382",
+                "entry_comment": "ORB|0|20251215",
+                "cash": "0.00",
+                "exit_time": "2025.12.15 14:46:38",
+                "exit_price": "1.17571",
+                "exit_comment": "tp 1.17571",
+                "net": 9.45
+              },
+              {
+                "entry_time": "2025.12.16 10:05:00",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "1.17593",
+                "entry_comment": "ORB|0|20251216",
+                "cash": "0.00",
+                "exit_time": "2025.12.16 10:38:53",
+                "exit_price": "1.17483",
+                "exit_comment": "sl 1.17483",
+                "net": -4.4
+              }
+            ],
+            "new_replacement_signals": []
+          }
+        },
+        "GBPUSD": {
+          "performance": {
+            "native": {
+              "trades": 78,
+              "wins": 17,
+              "losses": 56,
+              "flats": 5,
+              "win_rate_pct": 21.794871794871796,
+              "average_win": 8.253529411764706,
+              "average_loss": -3.650714285714286,
+              "net": -64.13,
+              "expectancy": -0.8221794871794872,
+              "profit_factor": 0.6863138329094111
+            },
+            "stress": {
+              "trades": 78,
+              "wins": 17,
+              "losses": 61,
+              "flats": 0,
+              "win_rate_pct": 21.794871794871796,
+              "average_win": 7.932352941176471,
+              "average_loss": -3.6624590163934427,
+              "net": -88.56,
+              "expectancy": -1.1353846153846154,
+              "profit_factor": 0.603598764603196
+            },
+            "round_trip_lots": 3.49
+          },
+          "native_equity_dd_pct": 8.62,
+          "error_total": 0,
+          "errors": {
+            "entry_retcode_rejections": 0,
+            "close_failures": 0,
+            "partial_close_failures": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "explicit_invalid_stops": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "filter_ratio_rejections": 0,
+          "minimum_lot_rejections": 0,
+          "broker_distance_rejections": 0,
+          "ema_rejections": 109,
+          "signal_attribution": {
+            "same_signal_trades": 78,
+            "baseline_trades_absent": 20,
+            "baseline_native_losers_avoided": 15,
+            "baseline_native_winners_missed": 4,
+            "baseline_native_flat_omitted": 1,
+            "baseline_stressed_losers_avoided": 16,
+            "baseline_stressed_winners_missed": 4,
+            "new_replacement_trades": 0,
+            "omitted_baseline_stressed_net": -17.51,
+            "omitted_baseline_signals": [
+              {
+                "entry_time": "2025.07.15 10:10:00",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "1.34294",
+                "entry_comment": "ORB|0|20250715",
+                "cash": "0.00",
+                "exit_time": "2025.07.15 10:22:12",
+                "exit_price": "1.34387",
+                "exit_comment": "sl 1.34387",
+                "net": -4.65
+              },
+              {
+                "entry_time": "2025.07.23 10:00:00",
+                "side": "BUY",
+                "volume": "0.06",
+                "entry_price": "1.35336",
+                "entry_comment": "ORB|0|20250723",
+                "cash": "0.00",
+                "exit_time": "2025.07.23 14:00:18",
+                "exit_price": "1.35335",
+                "exit_comment": "sl 1.35336",
+                "net": -0.06
+              },
+              {
+                "entry_time": "2025.07.25 10:10:00",
+                "side": "SELL",
+                "volume": "0.04",
+                "entry_price": "1.34860",
+                "entry_comment": "ORB|0|20250725",
+                "cash": "0.00",
+                "exit_time": "2025.07.25 11:10:15",
+                "exit_price": "1.34650",
+                "exit_comment": "tp 1.34650",
+                "net": 8.4
+              },
+              {
+                "entry_time": "2025.08.01 10:55:00",
+                "side": "SELL",
+                "volume": "0.03",
+                "entry_price": "1.31871",
+                "entry_comment": "ORB|0|20250801",
+                "cash": "0.00",
+                "exit_time": "2025.08.01 12:17:45",
+                "exit_price": "1.31576",
+                "exit_comment": "tp 1.31576",
+                "net": 8.85
+              },
+              {
+                "entry_time": "2025.08.06 10:00:00",
+                "side": "SELL",
+                "volume": "0.04",
+                "entry_price": "1.33017",
+                "entry_comment": "ORB|0|20250806",
+                "cash": "0.00",
+                "exit_time": "2025.08.06 10:53:04",
+                "exit_price": "1.33020",
+                "exit_comment": "sl 1.33017",
+                "net": -0.12
+              },
+              {
+                "entry_time": "2025.08.08 10:10:00",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "1.34384",
+                "entry_comment": "ORB|0|20250808",
+                "cash": "0.00",
+                "exit_time": "2025.08.08 11:30:28",
+                "exit_price": "1.34381",
+                "exit_comment": "sl 1.34384",
+                "net": -0.12
+              },
+              {
+                "entry_time": "2025.08.27 10:50:00",
+                "side": "SELL",
+                "volume": "0.06",
+                "entry_price": "1.34455",
+                "entry_comment": "ORB|0|20250827",
+                "cash": "0.00",
+                "exit_time": "2025.08.27 10:53:59",
+                "exit_price": "1.34532",
+                "exit_comment": "sl 1.34530",
+                "net": -4.62
+              },
+              {
+                "entry_time": "2025.09.04 10:25:00",
+                "side": "SELL",
+                "volume": "0.03",
+                "entry_price": "1.34167",
+                "entry_comment": "ORB|0|20250904",
+                "cash": "0.00",
+                "exit_time": "2025.09.04 10:29:36",
+                "exit_price": "1.34292",
+                "exit_comment": "sl 1.34291",
+                "net": -3.75
+              },
+              {
+                "entry_time": "2025.09.15 10:10:00",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "1.35726",
+                "entry_comment": "ORB|0|20250915",
+                "cash": "0.00",
+                "exit_time": "2025.09.15 10:37:02",
+                "exit_price": "1.35912",
+                "exit_comment": "tp 1.35910",
+                "net": 9.3
+              },
+              {
+                "entry_time": "2025.09.18 10:10:00",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "1.36135",
+                "entry_comment": "ORB|0|20250918",
+                "cash": "0.00",
+                "exit_time": "2025.09.18 10:46:10",
+                "exit_price": "1.36351",
+                "exit_comment": "tp 1.36350",
+                "net": 8.64
+              },
+              {
+                "entry_time": "2025.09.23 11:35:00",
+                "side": "SELL",
+                "volume": "0.02",
+                "entry_price": "1.34912",
+                "entry_comment": "ORB|0|20250923",
+                "cash": "0.00",
+                "exit_time": "2025.09.23 12:22:08",
+                "exit_price": "1.35128",
+                "exit_comment": "sl 1.35123",
+                "net": -4.32
+              },
+              {
+                "entry_time": "2025.09.26 10:25:04",
+                "side": "SELL",
+                "volume": "0.06",
+                "entry_price": "1.33494",
+                "entry_comment": "ORB|0|20250926",
+                "cash": "0.00",
+                "exit_time": "2025.09.26 10:35:02",
+                "exit_price": "1.33570",
+                "exit_comment": "sl 1.33569",
+                "net": -4.56
+              },
+              {
+                "entry_time": "2025.09.29 11:45:00",
+                "side": "SELL",
+                "volume": "0.07",
+                "entry_price": "1.34342",
+                "entry_comment": "ORB|0|20250929",
+                "cash": "0.00",
+                "exit_time": "2025.09.29 12:13:10",
+                "exit_price": "1.34410",
+                "exit_comment": "sl 1.34409",
+                "net": -4.76
+              },
+              {
+                "entry_time": "2025.10.15 10:25:00",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "1.33452",
+                "entry_comment": "ORB|0|20251015",
+                "cash": "0.00",
+                "exit_time": "2025.10.15 10:43:45",
+                "exit_price": "1.33536",
+                "exit_comment": "sl 1.33535",
+                "net": -4.2
+              },
+              {
+                "entry_time": "2025.11.04 10:05:00",
+                "side": "SELL",
+                "volume": "0.03",
+                "entry_price": "1.31111",
+                "entry_comment": "ORB|0|20251104",
+                "cash": "0.00",
+                "exit_time": "2025.11.04 10:36:13",
+                "exit_price": "1.31119",
+                "exit_comment": "sl 1.31111",
+                "net": -0.24
+              },
+              {
+                "entry_time": "2025.11.12 10:55:00",
+                "side": "SELL",
+                "volume": "0.02",
+                "entry_price": "1.31230",
+                "entry_comment": "ORB|0|20251112",
+                "cash": "0.00",
+                "exit_time": "2025.11.12 13:59:28",
+                "exit_price": "1.31390",
+                "exit_comment": "sl 1.31389",
+                "net": -3.2
+              },
+              {
+                "entry_time": "2025.12.09 10:35:05",
+                "side": "BUY",
+                "volume": "0.03",
+                "entry_price": "1.33405",
+                "entry_comment": "ORB|0|20251209",
+                "cash": "0.00",
+                "exit_time": "2025.12.09 12:23:35",
+                "exit_price": "1.33405",
+                "exit_comment": "sl 1.33405",
+                "net": 0.0
+              },
+              {
+                "entry_time": "2025.12.24 11:15:10",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "1.35267",
+                "entry_comment": "ORB|0|20251224",
+                "cash": "0.00",
+                "exit_time": "2025.12.24 12:45:01",
+                "exit_price": "1.35159",
+                "exit_comment": "sl 1.35160",
+                "net": -4.32
+              },
+              {
+                "entry_time": "2025.12.29 10:55:00",
+                "side": "BUY",
+                "volume": "0.03",
+                "entry_price": "1.34988",
+                "entry_comment": "ORB|0|20251229",
+                "cash": "0.00",
+                "exit_time": "2025.12.29 10:56:00",
+                "exit_price": "1.34869",
+                "exit_comment": "sl 1.34869",
+                "net": -3.57
+              },
+              {
+                "entry_time": "2025.12.31 10:05:00",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "1.34636",
+                "entry_comment": "ORB|0|20251231",
+                "cash": "0.00",
+                "exit_time": "2025.12.31 10:24:37",
+                "exit_price": "1.34526",
+                "exit_comment": "sl 1.34526",
+                "net": -4.4
+              }
+            ],
+            "new_replacement_signals": []
+          }
+        },
+        "USDJPY": {
+          "performance": {
+            "native": {
+              "trades": 74,
+              "wins": 20,
+              "losses": 46,
+              "flats": 8,
+              "win_rate_pct": 27.027027027027028,
+              "average_win": 7.342,
+              "average_loss": -3.2032608695652174,
+              "net": -0.51,
+              "expectancy": -0.006891891891891892,
+              "profit_factor": 0.9965388530709196
+            },
+            "stress": {
+              "trades": 74,
+              "wins": 20,
+              "losses": 54,
+              "flats": 0,
+              "win_rate_pct": 27.027027027027028,
+              "average_win": 7.062,
+              "average_loss": -3.0294444444444446,
+              "net": -22.35,
+              "expectancy": -0.30202702702702705,
+              "profit_factor": 0.8633779570878416
+            },
+            "round_trip_lots": 3.12
+          },
+          "native_equity_dd_pct": 4.09,
+          "error_total": 0,
+          "errors": {
+            "entry_retcode_rejections": 0,
+            "close_failures": 0,
+            "partial_close_failures": 0,
+            "sl_modification_skipped_or_rejected": 0,
+            "explicit_invalid_stops": 0,
+            "vwap_m1_coverage_failures": 0
+          },
+          "filter_ratio_rejections": 0,
+          "minimum_lot_rejections": 0,
+          "broker_distance_rejections": 0,
+          "ema_rejections": 119,
+          "signal_attribution": {
+            "same_signal_trades": 74,
+            "baseline_trades_absent": 16,
+            "baseline_native_losers_avoided": 11,
+            "baseline_native_winners_missed": 2,
+            "baseline_native_flat_omitted": 3,
+            "baseline_stressed_losers_avoided": 14,
+            "baseline_stressed_winners_missed": 2,
+            "new_replacement_trades": 0,
+            "omitted_baseline_stressed_net": -31.58,
+            "omitted_baseline_signals": [
+              {
+                "entry_time": "2025.07.10 10:45:00",
+                "side": "BUY",
+                "volume": "0.03",
+                "entry_price": "146.373",
+                "entry_comment": "ORB|0|20250710",
+                "cash": "0.00",
+                "exit_time": "2025.07.10 12:54:18",
+                "exit_price": "146.173",
+                "exit_comment": "sl 146.173",
+                "net": -4.1
+              },
+              {
+                "entry_time": "2025.08.11 10:45:01",
+                "side": "SELL",
+                "volume": "0.06",
+                "entry_price": "147.412",
+                "entry_comment": "ORB|0|20250811",
+                "cash": "0.00",
+                "exit_time": "2025.08.11 11:46:00",
+                "exit_price": "147.520",
+                "exit_comment": "sl 147.520",
+                "net": -4.39
+              },
+              {
+                "entry_time": "2025.08.12 11:40:07",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "148.437",
+                "entry_comment": "ORB|0|20250812",
+                "cash": "0.00",
+                "exit_time": "2025.08.12 15:30:01",
+                "exit_price": "148.214",
+                "exit_comment": "sl 148.280",
+                "net": -6.02
+              },
+              {
+                "entry_time": "2025.08.15 11:00:00",
+                "side": "SELL",
+                "volume": "0.04",
+                "entry_price": "147.013",
+                "entry_comment": "ORB|0|20250815",
+                "cash": "0.00",
+                "exit_time": "2025.08.15 14:35:17",
+                "exit_price": "147.013",
+                "exit_comment": "sl 147.013",
+                "net": 0.0
+              },
+              {
+                "entry_time": "2025.08.18 10:10:00",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "147.284",
+                "entry_comment": "ORB|0|20250818",
+                "cash": "0.00",
+                "exit_time": "2025.08.18 10:26:37",
+                "exit_price": "147.284",
+                "exit_comment": "sl 147.284",
+                "net": 0.0
+              },
+              {
+                "entry_time": "2025.08.29 11:40:00",
+                "side": "SELL",
+                "volume": "0.06",
+                "entry_price": "146.886",
+                "entry_comment": "ORB|0|20250829",
+                "cash": "0.00",
+                "exit_time": "2025.08.29 12:07:33",
+                "exit_price": "146.995",
+                "exit_comment": "sl 146.995",
+                "net": -4.45
+              },
+              {
+                "entry_time": "2025.09.03 10:05:00",
+                "side": "BUY",
+                "volume": "0.03",
+                "entry_price": "148.723",
+                "entry_comment": "ORB|0|20250903",
+                "cash": "0.00",
+                "exit_time": "2025.09.03 10:48:15",
+                "exit_price": "148.723",
+                "exit_comment": "sl 148.723",
+                "net": 0.0
+              },
+              {
+                "entry_time": "2025.09.04 10:20:00",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "148.391",
+                "entry_comment": "ORB|0|20250904",
+                "cash": "0.00",
+                "exit_time": "2025.09.04 11:40:11",
+                "exit_price": "148.256",
+                "exit_comment": "sl 148.264",
+                "net": -4.55
+              },
+              {
+                "entry_time": "2025.10.28 11:25:00",
+                "side": "BUY",
+                "volume": "0.02",
+                "entry_price": "152.073",
+                "entry_comment": "ORB|0|20251028",
+                "cash": "0.00",
+                "exit_time": "2025.10.28 16:22:27",
+                "exit_price": "152.072",
+                "exit_comment": "sl 152.073",
+                "net": -0.01
+              },
+              {
+                "entry_time": "2025.11.12 11:15:00",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "154.822",
+                "entry_comment": "ORB|0|20251112",
+                "cash": "0.00",
+                "exit_time": "2025.11.12 17:00:00",
+                "exit_price": "154.874",
+                "exit_comment": "ORB|TIMEEXIT",
+                "net": 1.34
+              },
+              {
+                "entry_time": "2025.11.18 11:20:01",
+                "side": "BUY",
+                "volume": "0.04",
+                "entry_price": "155.232",
+                "entry_comment": "ORB|0|20251118",
+                "cash": "0.00",
+                "exit_time": "2025.11.18 11:20:01",
+                "exit_price": "155.218",
+                "exit_comment": "ORB|SAFETYCLOSE",
+                "net": -0.36
+              },
+              {
+                "entry_time": "2025.12.04 10:05:00",
+                "side": "SELL",
+                "volume": "0.02",
+                "entry_price": "155.058",
+                "entry_comment": "ORB|0|20251204",
+                "cash": "0.00",
+                "exit_time": "2025.12.04 15:30:03",
+                "exit_price": "155.066",
+                "exit_comment": "sl 155.058",
+                "net": -0.1
+              },
+              {
+                "entry_time": "2025.12.10 11:25:00",
+                "side": "BUY",
+                "volume": "0.05",
+                "entry_price": "156.821",
+                "entry_comment": "ORB|0|20251210",
+                "cash": "0.00",
+                "exit_time": "2025.12.10 13:05:59",
+                "exit_price": "156.690",
+                "exit_comment": "sl 156.693",
+                "net": -4.18
+              },
+              {
+                "entry_time": "2025.12.15 11:35:01",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "154.967",
+                "entry_comment": "ORB|0|20251215",
+                "cash": "0.00",
+                "exit_time": "2025.12.15 12:29:46",
+                "exit_price": "155.120",
+                "exit_comment": "sl 155.120",
+                "net": -4.93
+              },
+              {
+                "entry_time": "2025.12.16 11:40:00",
+                "side": "SELL",
+                "volume": "0.05",
+                "entry_price": "154.795",
+                "entry_comment": "ORB|0|20251216",
+                "cash": "0.00",
+                "exit_time": "2025.12.16 15:30:06",
+                "exit_price": "154.506",
+                "exit_comment": "tp 154.514",
+                "net": 9.35
+              },
+              {
+                "entry_time": "2025.12.30 10:25:00",
+                "side": "SELL",
+                "volume": "0.04",
+                "entry_price": "155.888",
+                "entry_comment": "ORB|0|20251230",
+                "cash": "0.00",
+                "exit_time": "2025.12.30 15:10:05",
+                "exit_price": "156.063",
+                "exit_comment": "sl 156.058",
+                "net": -4.49
+              }
+            ],
+            "new_replacement_signals": []
+          }
+        }
+      },
+      "largest_single_pair_native_dd_pct": 8.62,
+      "criteria": {
+        "minimum_baseline_sample": true,
+        "retention": true,
+        "stressed_winrate_gain_3pp": false,
+        "positive_stressed_net_and_gain_25": false,
+        "no_pair_native_dd_increase": false,
+        "average_stressed_loss_not_worse": true,
+        "no_error_increase": true,
+        "parity": true
+      },
+      "passed": false,
+      "retention_pct": 80.13937282229965
+    }
+  }
+}

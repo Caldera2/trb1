@@ -1,0 +1,45 @@
+CS	0	00:31:25.238	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	00:31:25.239	Startup	Windows 11 build 26300, 8 x 11th Gen Intel Core i5-1135G7 @ 2.40GHz, AVX2, 7 / 19 Gb memory, 3 / 237 Gb disk, UAC, GMT+1
+CS	0	00:31:25.240	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	00:31:25.242	Startup	cloud network mode is off
+CS	0	00:31:25.242	Startup	initialization finished
+CS	0	00:31:25.473	127.0.0.1	login (build 6230)
+CS	0	00:31:25.480	Network	22188 bytes of account info loaded
+CS	0	00:31:25.480	Network	1478 bytes of tester parameters loaded
+CS	0	00:31:25.480	Network	196 bytes of input parameters loaded
+CS	0	00:31:25.480	Network	1593 bytes of symbols list loaded (302 symbols)
+CS	0	00:31:25.480	Tester	expert file added: Experts\ORB_Retry_Baseline_Control.ex5. 14338 bytes loaded
+CS	0	00:31:25.487	Tester	7327 Mb available, 91 blocks set for ticks generating
+CS	0	00:31:25.487	Tester	initial deposit 1000.00 USD, leverage 1:1000
+CS	0	00:31:25.487	Tester	successfully initialized
+CS	0	00:31:25.487	Network	17 Kb of total initialization data received
+CS	0	00:31:25.487	Tester	11th Gen Intel Core i5-1135G7 @ 2.40GHz, 20208 MB
+CS	0	00:31:25.492	Symbols	EURUSD: symbol to be synchronized
+CS	0	00:31:25.492	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	00:31:25.498	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+CS	0	00:31:25.498	History	EURUSD: history synchronized from 2024.01.02 to 2025.12.31
+CS	0	00:31:25.501	Ticks	EURUSD: ticks synchronization started
+CS	0	00:31:28.516	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:03.016
+CS	0	00:31:28.516	Ticks	EURUSD: history ticks synchronized from 2025.07.01 to 2025.12.31
+CS	0	00:31:28.575	History	EURUSD,M5: history cache allocated for 111775 bars and contains 111569 bars from 2024.01.02 00:05 to 2025.06.30 23:55
+CS	0	00:31:28.575	History	EURUSD,M5: history begins from 2024.01.02 00:05
+CS	0	00:31:28.586	Tester	EURUSD,M5 (Headway-Demo): generating based on real ticks
+CS	0	00:31:28.586	Tester	EURUSD,M5: testing of Experts\ORB_Retry_Baseline_Control.ex5 from 2025.07.01 00:00 to 2025.07.02 00:00 started
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS failed first data read causes no order
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_FAIL recovers same bar after unavailable rates
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_FAIL no duplicate after successful evaluation
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_FAIL retry survives temporarily unavailable bar time
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS no retry after freshness deadline
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS no replay at attach
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS normal new bar executes once
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_PASS halt consumes pending retry
+CS	0	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   BASELINE_RESULT 8 checks; failures=3
+CS	3	00:31:28.592	ORB_Retry_Baseline_Control (EURUSD,M5)	2025.07.01 00:00:00   ExpertRemove() function called
+CS	2	00:31:28.592	Tester	removed itself within OnInit
+CS	2	00:31:28.592	Tester	tester stopped because OnInit failed
+CS	0	00:31:28.592	Tester	test Experts\ORB_Retry_Baseline_Control.ex5 on EURUSD,M5 thread finished
+CS	0	00:31:28.621	127.0.0.1	tester forced to close
+CS	0	00:31:28.621	127.0.0.1	prepare for shutdown
+CS	0	00:31:28.621	127.0.0.1	stop immediately
+CS	0	00:31:28.621	127.0.0.1	shutdown finished
+CS	0	00:31:28.859	Server	MetaTester 5 stopped
