@@ -89,7 +89,19 @@ def session():
 
 
 def api(s, method, url, **kwargs):
-    response = s.request(method, url, timeout=(30, 600), **kwargs)
+    # urllib3 also uses this socket timeout while sending the request body.
+    # Large release parts can take several minutes over a phone hotspot.
+    if method == "POST" and url.startswith("https://uploads.github.com/"):
+        # A file-like body lets urllib3 send small blocks instead of one huge
+        # SSL sendall, and a fresh connection avoids stale upload keep-alives.
+        body = kwargs.pop("data")
+        headers = dict(kwargs.pop("headers", {}))
+        headers.update({"Connection": "close", "Content-Length": str(len(body))})
+        with type(s)() as fresh:
+            fresh.headers.update(s.headers)
+            response = fresh.request(method, url, data=io.BytesIO(body), headers=headers, timeout=(600, 600), **kwargs)
+    else:
+        response = s.request(method, url, timeout=(600, 600), **kwargs)
     if not response.ok:
         raise RuntimeError(f"GitHub {method} failed: HTTP {response.status_code}, {response.text[:300]}")
     return response.json()
