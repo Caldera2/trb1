@@ -1,5 +1,5 @@
 #property strict
-#property version "1.04"
+#property version "1.05"
 #property description "Opening Range Breakout; closed-bar signals, bounded risk and restart recovery."
 #include <Trade/Trade.mqh>
 #include <ORB_Common.mqh>
@@ -10,7 +10,7 @@ enum ORB_STOP { STOP_RANGE=0, STOP_MIDPOINT=1, STOP_ATR=2 };
 enum ORB_TARGET { TARGET_R=0, TARGET_RANGE=1, TARGET_SESSION=2 };
 enum ORB_TRAIL { TRAIL_OFF=0, TRAIL_ATR=1, TRAIL_RANGE=2 };
 enum ORB_SIZE { SIZE_EQUITY=0, SIZE_FIXED=1 };
-enum ORB_ENTRY_MODEL { ENTRY_BASELINE=0, ENTRY_MOMENTUM=1, ENTRY_RETEST=2 };
+enum ORB_ENTRY_MODEL { ENTRY_BASELINE=0, ENTRY_MOMENTUM=1, ENTRY_RETEST=2, ENTRY_MULTI=3 };
 enum ORB_STATE { WAITING=0, BUILDING=1, ARMED=2, IN_TRADE=3, DONE=4 };
 enum ORB_HALT_CAUSE { HALT_UNKNOWN=0, HALT_DAILY_LOSS=1, HALT_CONSECUTIVE=2 };
 
@@ -121,6 +121,30 @@ input bool InpFailedBreakoutExit=false;         // Opt-in; overrides hold-losing
 input int InpFailureBars=2;                     // Consecutive full post-entry closed candles
 input double InpFailureToleranceATR=0.0;       // Close beyond boundary into range; 0=strict crossing
 
+input group "11 Parallel SMC / ICT research models (ENTRY_MULTI only)"
+input bool InpMultiBaseline=true;
+input bool InpMultiMomentum=true;
+input bool InpMultiRetest=true;
+input bool InpMultiContinuation=true;
+input bool InpMultiFVG=true;
+input bool InpMultiOrderBlock=true;
+input bool InpMultiOTE=true;
+input bool InpMultiSweepMSS=true;
+input bool InpMultiSilverBullet=true;
+input bool InpMultiIFVG=true;
+input int InpICTStructureBars=8;                // Prior closed bars, excludes displacement
+input int InpICTSetupBars=12;                   // Maximum age of displacement
+input double InpICTDisplacementATR=0.8;         // Directional body / pre-displacement ATR
+input double InpICTMinGapATR=0.05;
+input double InpICTSweepATR=0.05;               // Minimum penetration of reference liquidity
+input bool InpICTStructuralStop=false;         // Model swing/zone invalidation
+input double InpICTStopPadATR=0.10;
+input bool InpICTLiquidityTarget=false;         // Nearest known prior-day/swing liquidity
+input double InpICTMinTargetR=1.5;
+input bool InpICTRequireHTFBias=false;          // Closed H1 higher highs/lows bias
+input bool InpICTRequireKillzone=false;         // NY-local 02-05 or 07-11 only
+input int InpICTMinAgreement=1;                 // 1 permits independent setups
+
 // ---------------- Logger ----------------
 void Log(const int level,const string message)
 { if(level<=InpVerbosity) Print("ORB [",_Symbol," / ",InpMagic,"] ",message); }
@@ -207,7 +231,7 @@ Blackout g_blackouts[];
 int g_start[2],g_end[2],g_cutoff[2],g_exit=-1;
 int g_atr_handle=INVALID_HANDLE,g_daily_handle=INVALID_HANDLE,g_ema_handle=INVALID_HANDLE;
 double g_atr=0,g_daily_atr=0,g_realized=0,g_baseline=0;
-datetime g_day=0,g_bar=0,g_minute=0;
+datetime g_day=0,g_bar=0,g_minute=0,g_attach_bar=0;
 datetime g_news_expiry=0;
 bool g_halt=false,g_history_ok=false,g_dirty=true,g_news_ok=false;
 int g_streak=0;
@@ -690,7 +714,7 @@ void DiagnosticEntry(const string stage,const datetime now,const datetime deadli
       Diagnostic("L2","deadline",context+" deadline="+TimeToString(deadline,TIME_DATE|TIME_SECONDS));
 }
 
-bool CalculateOrder(const Session &s,const int direction,double &entry,double &sl,double &tp,double &lots,const double signal_buffer=0)
+bool CalculateOrder(const Session &s,const int direction,double &entry,double &sl,double &tp,double &lots,const double signal_buffer=0,const double structural_sl=0,const double liquidity_tp=0)
 {
    MqlTick tick; if(!SymbolInfoTick(_Symbol,tick) || tick.ask<=0 || tick.bid<=0) return Filter(false,"invalid quotes");
    if(InpSpreadFilter && (tick.ask-tick.bid)/_Point>InpMaxSpreadPoints)
@@ -711,6 +735,7 @@ bool CalculateOrder(const Session &s,const int direction,double &entry,double &s
       if(g_atr<=0) return Filter(false,"stop ATR unavailable");
       sl=entry-direction*g_atr*InpStopATR;
    }
+   if(InpEntryModel==ENTRY_MULTI && InpICTStructuralStop && structural_sl>0) sl=structural_sl;
    sl=(direction>0 ? PriceFloor(sl) : PriceCeil(sl));
    if(direction*(entry-sl)<=0) return Filter(false,"SL on wrong side of entry");
    double risk=MathAbs(entry-sl);
@@ -719,6 +744,11 @@ bool CalculateOrder(const Session &s,const int direction,double &entry,double &s
    {
       double reward=(InpTargetMode==TARGET_R ? risk*InpTargetR : (s.high-s.low)*InpTargetRange);
       tp=(direction>0 ? PriceCeil(entry+reward) : PriceFloor(entry-reward));
+   }
+   if(InpEntryModel==ENTRY_MULTI && InpICTLiquidityTarget && liquidity_tp>0)
+   {
+      tp=(direction>0 ? PriceFloor(liquidity_tp) : PriceCeil(liquidity_tp));
+      if(direction*(tp-entry)<InpICTMinTargetR*risk) return Filter(false,"ICT liquidity target below minimum R");
    }
    if(!StopsValid(direction,sl,tp,tick)) return Filter(false,"SL/TP violates broker stops/freeze distance; order skipped");
    double minimum=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN),maximum=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MAX);
@@ -757,7 +787,7 @@ void ReserveTrade(Session &s,const bool uncertain)
    Save("C"+s.tag,s.trades); GlobalVariablesFlush(); g_dirty=true;
 }
 
-void OpenTrade(Session &s,const int direction,const datetime now,const double signal_buffer=0)
+void OpenTrade(Session &s,const int direction,const datetime now,const double signal_buffer=0,const double structural_sl=0,const double liquidity_tp=0,const int model_mask=0)
 {
    if(g_halt || !g_history_ok || SymbolBusy() || SessionEntryBlocked(s) || now>=EntryDeadline(s))
    { DiagnosticEntry("open",now,EntryDeadline(s)); return; }
@@ -770,10 +800,12 @@ void OpenTrade(Session &s,const int direction,const datetime now,const double si
       if(SymbolBusy() || SessionEntryBlocked(s) || TimeCurrent()>=EntryDeadline(s) || g_halt)
       { DiagnosticEntry("retry",TimeCurrent(),EntryDeadline(s)); return; }
       double entry=0,sl=0,tp=0,lots=0;
-      if(!CalculateOrder(s,direction,entry,sl,tp,lots,signal_buffer)) return;
+      if(!CalculateOrder(s,direction,entry,sl,tp,lots,signal_buffer,structural_sl,liquidity_tp)) return;
       // Crash-safe reservation before the request can reach the server.
       Save("C"+s.tag,s.trades+1); GlobalVariablesFlush();
-      bool sent=g_trade.PositionOpen(_Symbol,direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,lots,entry,sl,tp,s.tag);
+      string comment=s.tag;
+      if(model_mask>0) comment+="|M"+IntegerToString(model_mask);
+      bool sent=g_trade.PositionOpen(_Symbol,direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,lots,entry,sl,tp,comment);
       if(sent && TradeDone())
       {
          ReserveTrade(s,false);
@@ -865,6 +897,258 @@ int RetestSignal(Session &s,const MqlRates &bar,const int fresh,const double buf
    return 0;
 }
 
+// Deterministic ORB-anchored approximations of discretionary SMC/ICT models.
+// Every detector emits only a fresh closed-bar confirmation. Bitmask records
+// confluence; it does not multiply orders or lot size.
+enum ORB_MODEL_BIT
+{
+   MODEL_BASE=1, MODEL_MOMENTUM=2, MODEL_RETEST=4, MODEL_CONTINUATION=8,
+   MODEL_FVG=16, MODEL_OB=32, MODEL_OTE=64, MODEL_SWEEP=128,
+   MODEL_SILVER=256, MODEL_IFVG=512
+};
+
+int ModelCount(int mask)
+{
+   int count=0;
+   while(mask>0) { count+=mask&1; mask=mask>>1; }
+   return count;
+}
+
+bool ICTGap(const MqlRates &older,const MqlRates &newer,const int direction,
+            const double min_width,double &lo,double &hi)
+{
+   if(direction==1) { lo=older.high; hi=newer.low; }
+   else if(direction==-1) { lo=newer.high; hi=older.low; }
+   else return false;
+   return lo>0 && hi>lo && hi-lo>=min_width;
+}
+
+bool ICTZoneReject(const MqlRates &bar,const int direction,const double lo,const double hi)
+{
+   if(hi<=lo || lo<=0 || bar.low>hi || bar.high<lo) return false;
+   if(direction==1) return bar.close>hi && bar.close>bar.open && bar.low>=lo;
+   if(direction==-1) return bar.close<lo && bar.close<bar.open && bar.high<=hi;
+   return false;
+}
+
+bool ICTSweep(const MqlRates &bar,const int direction,const double level,const double min_depth)
+{
+   if(direction==1) return bar.low<level-min_depth && bar.close>level;
+   if(direction==-1) return bar.high>level+min_depth && bar.close<level;
+   return false;
+}
+
+bool ICTOTE(const int direction,const double origin,const double extreme,double &lo,double &hi)
+{
+   double span=direction*(extreme-origin);
+   if((direction!=1 && direction!=-1) || span<=0) return false;
+   double a=extreme-direction*0.62*span,b=extreme-direction*0.79*span;
+   lo=MathMin(a,b); hi=MathMax(a,b);
+   return lo>0 && hi>lo;
+}
+
+bool ICTNYWindow(const datetime server,const bool silver)
+{
+   MqlDateTime ny;
+   TimeToStruct(ORB_LocalNow(server,ORB_NEW_YORK,InpBrokerUTCMinutes,InpBrokerDST),ny);
+   int m=ny.hour*60+ny.min;
+   if(silver) return (m>=180 && m<240)||(m>=600 && m<660)||(m>=840 && m<900);
+   return (m>=120 && m<300)||(m>=420 && m<660);
+}
+
+bool ICTBias(const int direction)
+{
+   MqlRates h[]; ArraySetAsSeries(h,true);
+   if(CopyRates(_Symbol,PERIOD_H1,1,2,h)!=2 || h[0].time-h[1].time!=3600) return false;
+   return direction*(h[0].high-h[1].high)>0 && direction*(h[0].low-h[1].low)>0;
+}
+
+bool ICTZoneIntact(const MqlRates &bars[],const int start,const int direction,const double lo,const double hi)
+{
+   for(int j=start;j>=2;j--)
+      if(direction==1 ? bars[j].low<lo : bars[j].high>hi) return false;
+   return true;
+}
+
+bool ICTFirstZoneTouch(const MqlRates &bars[],const int start,const double lo,const double hi)
+{
+   for(int j=start;j>=2;j--)
+      if(bars[j].low<=hi && bars[j].high>=lo) return false;
+   return true;
+}
+
+double ICTLiquidityTarget(const MqlRates &bars[],const int direction,const double reference)
+{
+   double best=0;
+   MqlRates daily[]; ArraySetAsSeries(daily,true);
+   if(CopyRates(_Symbol,PERIOD_D1,1,1,daily)==1)
+   {
+      double p=(direction>0 ? daily[0].high : daily[0].low);
+      if(direction*(p-reference)>0) best=p;
+   }
+   // Confirmed 1-left/1-right pivot, excluding signal and live candles.
+   for(int j=3;j<MathMin(ArraySize(bars)-1,InpICTStructureBars+3);j++)
+   {
+      double p=(direction>0 ? bars[j].high : bars[j].low);
+      bool pivot=(direction>0 ? p>bars[j-1].high && p>bars[j+1].high :
+                                p<bars[j-1].low && p<bars[j+1].low);
+      if(pivot && direction*(p-reference)>0 && (best==0 || direction*(p-best)<0)) best=p;
+   }
+   return best;
+}
+
+// One directional candidate from all enabled detectors. Range anchor and
+// common guards remain mandatory. Prior ATR at displacement is read by shift;
+// no unclosed data or future swing confirmation is used.
+int ICTSignals(Session &s,const MqlRates &bars[],const int fresh,const double buffer,
+               const datetime now,double &execution_buffer,double &structural_sl,double &liquidity_tp,int &mask)
+{
+   mask=0; structural_sl=0; liquidity_tp=0;
+   int seconds=PeriodSeconds(InpSignalTF);
+   int n=ArraySize(bars);
+   if(n<3 || bars[1].time<s.w.range_end || bars[1].time<g_attach_bar ||
+      bars[1].time+seconds!=bars[0].time || bars[2].time+seconds!=bars[1].time ||
+      now<bars[0].time || now-bars[0].time>=60)
+   { ResetRetest(s); return 0; }
+
+   int retest=0;
+   double retest_buffer=(s.pending_direction!=0 ? s.pending_buffer : buffer);
+   if(InpMultiRetest) retest=RetestSignal(s,bars[1],fresh,buffer);
+   else ResetRetest(s);
+   int direction=(bars[1].close>s.high+buffer ? 1 : (bars[1].close<s.low-buffer ? -1 : 0));
+   // A retest retains its original buffered threshold.
+   if(direction==0 && retest!=0 && retest*(bars[1].close-(retest>0 ? s.high : s.low))>retest_buffer)
+   { direction=retest; execution_buffer=retest_buffer; }
+   if(direction==0) return 0;
+   double boundary=(direction>0 ? s.high : s.low);
+   if(InpICTRequireKillzone && !ICTNYWindow(now,false)) return 0;
+   if(InpICTRequireHTFBias && !ICTBias(direction)) return 0;
+   if(InpMultiBaseline && fresh==direction) mask|=MODEL_BASE;
+   if(InpMultiMomentum && fresh==direction &&
+      MomentumCandle(bars[1],direction,InpMomentumBody,InpMomentumClose)) mask|=MODEL_MOMENTUM;
+   if(InpMultiRetest && retest==direction)
+   {
+      mask|=MODEL_RETEST;
+      execution_buffer=MathMax(execution_buffer,retest_buffer);
+      if(g_atr>0) structural_sl=(direction>0 ? bars[1].low : bars[1].high)-direction*g_atr*InpICTStopPadATR;
+   }
+
+   // Scan already-closed impulses, youngest first. A fresh signal must be
+   // today's first rejection of that zone; stale/history-gapped patterns fail.
+   for(int k=2;k<=InpICTSetupBars+1 && k+InpICTStructureBars<n;k++)
+   {
+      if(bars[k].time<s.w.range_end || bars[k].time<g_attach_bar) break;
+      bool contiguous=true;
+      for(int j=1;j<k+InpICTStructureBars;j++)
+         if(bars[j].time-bars[j+1].time!=seconds) { contiguous=false; break; }
+      if(!contiguous) continue;
+      double atr=0;
+      if(!BufferValue(g_atr_handle,k+1,atr) || atr<=0) continue;
+      double prior_hi=-DBL_MAX,prior_lo=DBL_MAX;
+      for(int j=k+1;j<=k+InpICTStructureBars;j++)
+      { prior_hi=MathMax(prior_hi,bars[j].high); prior_lo=MathMin(prior_lo,bars[j].low); }
+      double prior=(direction>0 ? prior_hi : prior_lo);
+      bool displacement=MomentumCandle(bars[k],direction,InpMomentumBody,InpMomentumClose) &&
+                        direction*(bars[k].close-bars[k].open)>=InpICTDisplacementATR*atr &&
+                        direction*(bars[k].close-prior)>0 &&
+                        direction*(bars[k].close-boundary)>buffer;
+      if(!displacement) continue;
+
+      // Require the impulse to originate at a fresh ORB breakout, not an
+      // unrelated trend occurring long after the opening range was broken.
+      bool orb_origin=direction*(bars[k+1].close-boundary)<=buffer;
+      if(!orb_origin && k+2<n)
+         orb_origin=direction*(bars[k+2].close-boundary)<=buffer && direction*(bars[k+1].close-boundary)>buffer;
+      if(!orb_origin) continue;
+      int local=0;
+      double stop=(direction>0 ? bars[1].low : bars[1].high);
+      double gap_lo=0,gap_hi=0;
+      bool gap=k>=3 && ICTGap(bars[k+1],bars[k-1],direction,InpICTMinGapATR*atr,gap_lo,gap_hi);
+      bool fvg=gap && ICTZoneIntact(bars,k-2,direction,gap_lo,gap_hi) &&
+               ICTFirstZoneTouch(bars,k-2,gap_lo,gap_hi) && ICTZoneReject(bars[1],direction,gap_lo,gap_hi);
+      if(InpMultiFVG && fvg)
+      { local|=MODEL_FVG; stop=(direction>0 ? MathMin(stop,gap_lo) : MathMax(stop,gap_hi)); }
+
+      // Compact consolidation after impulse, followed by a new high/low.
+      if(InpMultiContinuation && k>=3 && k<=5)
+      {
+         double hi=-DBL_MAX,lo=DBL_MAX; bool outside=true;
+         for(int j=k-1;j>=2;j--)
+         {
+            hi=MathMax(hi,bars[j].high); lo=MathMin(lo,bars[j].low);
+            if(direction*(bars[j].close-boundary)<=0) outside=false;
+         }
+         double trigger=(direction>0 ? hi : lo);
+         if(outside && hi-lo<=atr && direction*(bars[1].close-trigger)>0 &&
+            MomentumCandle(bars[1],direction,InpMomentumBody,InpMomentumClose))
+         { local|=MODEL_CONTINUATION; stop=(direction>0 ? MathMin(stop,lo) : MathMax(stop,hi)); }
+      }
+
+      // Last opposing candle immediately before displacement (bounded search).
+      int ob=0;
+      for(int j=k+1;j<=MathMin(k+3,n-1);j++)
+         if(direction*(bars[j].close-bars[j].open)<0) { ob=j; break; }
+      if(InpMultiOrderBlock && ob>0 && ICTZoneIntact(bars,k-1,direction,bars[ob].low,bars[ob].high) &&
+         ICTFirstZoneTouch(bars,k-1,bars[ob].low,bars[ob].high) &&
+         ICTZoneReject(bars[1],direction,bars[ob].low,bars[ob].high))
+      { local|=MODEL_OB; stop=(direction>0 ? MathMin(stop,bars[ob].low) : MathMax(stop,bars[ob].high)); }
+
+      double origin=(direction>0 ? MathMin(bars[k+1].low,bars[k].low) : MathMax(bars[k+1].high,bars[k].high));
+      double extreme=(direction>0 ? bars[k].high : bars[k].low);
+      double ote_lo=0,ote_hi=0;
+      if(InpMultiOTE && ICTOTE(direction,origin,extreme,ote_lo,ote_hi) &&
+         ICTZoneIntact(bars,k-1,direction,ote_lo,ote_hi) && ICTFirstZoneTouch(bars,k-1,ote_lo,ote_hi) &&
+         ICTZoneReject(bars[1],direction,ote_lo,ote_hi))
+      { local|=MODEL_OTE; stop=(direction>0 ? MathMin(stop,origin) : MathMax(stop,origin)); }
+
+      // Sweep of opposite ORB boundary or earlier rolling liquidity, followed
+      // by directional structure break/displacement and FVG retest.
+      bool swept=false; double sweep_extreme=0;
+      for(int j=k+1;j<=MathMin(k+4,n-InpICTStructureBars-1);j++)
+      {
+         if(bars[j].time<s.w.range_end || bars[j].time<g_attach_bar) break;
+         double level=(direction>0 ? s.low : s.high);
+         double rolling=(direction>0 ? DBL_MAX : -DBL_MAX);
+         for(int q=j+1;q<=j+InpICTStructureBars;q++)
+            rolling=(direction>0 ? MathMin(rolling,bars[q].low) : MathMax(rolling,bars[q].high));
+         if(ICTSweep(bars[j],direction,level,InpICTSweepATR*atr) ||
+            ICTSweep(bars[j],direction,rolling,InpICTSweepATR*atr))
+         { swept=true; sweep_extreme=(direction>0 ? bars[j].low : bars[j].high); break; }
+      }
+      if(InpMultiSweepMSS && swept && fvg)
+      { local|=MODEL_SWEEP; stop=(direction>0 ? MathMin(stop,sweep_extreme) : MathMax(stop,sweep_extreme)); }
+      if(InpMultiSilverBullet && swept && fvg && ICTNYWindow(bars[k].time,true) && ICTNYWindow(bars[1].time,true))
+      { local|=MODEL_SILVER; stop=(direction>0 ? MathMin(stop,sweep_extreme) : MathMax(stop,sweep_extreme)); }
+
+      // Inversion FVG: a pre-existing opposing gap is closed through by the
+      // structure-breaking impulse, then first retested from the new side.
+      if(InpMultiIFVG)
+      {
+         for(int j=k+1;j<=MathMin(k+4,n-3);j++)
+         {
+            double il=0,ih=0;
+            if(!ICTGap(bars[j+2],bars[j],-direction,InpICTMinGapATR*atr,il,ih)) continue;
+            double edge=(direction>0 ? ih : il);
+            if(direction*(bars[k].close-edge)<=0 || direction*(bars[k+1].close-edge)>0) continue;
+            if(ICTZoneIntact(bars,k-1,direction,il,ih) && ICTFirstZoneTouch(bars,k-1,il,ih) &&
+               ICTZoneReject(bars[1],direction,il,ih))
+            { local|=MODEL_IFVG; stop=(direction>0 ? MathMin(stop,il) : MathMax(stop,ih)); break; }
+         }
+      }
+      if(local!=0)
+      {
+         // Youngest matching impulse owns the structure stop; other models
+         // add attribution only. No arbitrary risk multiplier from agreement.
+         if((mask & (MODEL_CONTINUATION|MODEL_FVG|MODEL_OB|MODEL_OTE|MODEL_SWEEP|MODEL_SILVER|MODEL_IFVG))==0)
+            structural_sl=stop-direction*atr*InpICTStopPadATR;
+         mask|=local;
+      }
+   }
+   if(ModelCount(mask)<InpICTMinAgreement || direction*(bars[1].close-boundary)<=execution_buffer) return 0;
+   if(InpICTLiquidityTarget) liquidity_tp=ICTLiquidityTarget(bars,direction,bars[1].close);
+   return direction;
+}
+
 void Evaluate(const datetime now,const bool touch)
 {
    if(g_halt || !g_history_ok)
@@ -885,7 +1169,8 @@ void Evaluate(const datetime now,const bool touch)
       return;
    }
    MqlRates bars[]; ArraySetAsSeries(bars,true);
-   if(!touch && CopyRates(_Symbol,InpSignalTF,0,3,bars)!=3)
+   int requested=(InpEntryModel==ENTRY_MULTI ? InpICTSetupBars+2*InpICTStructureBars+9 : 3);
+   if(!touch && CopyRates(_Symbol,InpSignalTF,0,requested,bars)!=requested)
    {
       for(int i=0;i<4;i++) ResetRetest(g_sessions[i]);
       Diagnostic("L1","confirmation_bars_unavailable",StringFormat("timeframe=%d requested=3 array_size=%d last_error=%d",(int)InpSignalTF,ArraySize(bars),GetLastError())); return;
@@ -899,7 +1184,8 @@ void Evaluate(const datetime now,const bool touch)
       if(!g_sessions[i].valid || !g_sessions[i].ready || now<g_sessions[i].w.range_end ||
          now>=EntryDeadline(g_sessions[i]) || SessionEntryBlocked(g_sessions[i])) continue;
       int direction=0;
-      double execution_buffer=buffer;
+      double execution_buffer=buffer,structural_sl=0,liquidity_tp=0;
+      int model_mask=0;
       double price=(touch ? tick.bid : bars[1].close);
       if(touch)
       {
@@ -910,6 +1196,8 @@ void Evaluate(const datetime now,const bool touch)
       else
       {
          direction=ClosedDirection(g_sessions[i],bars[1],bars[2],bars[0].time,now,buffer);
+         if(InpEntryModel==ENTRY_MULTI)
+            direction=ICTSignals(g_sessions[i],bars,direction,buffer,now,execution_buffer,structural_sl,liquidity_tp,model_mask);
          if(InpEntryModel==ENTRY_MOMENTUM && direction!=0 &&
             !MomentumCandle(bars[1],direction,InpMomentumBody,InpMomentumClose))
          { Filter(false,"V2 weak directional breakout candle"); direction=0; }
@@ -929,8 +1217,10 @@ void Evaluate(const datetime now,const bool touch)
       g_sessions[i].attempt_bar=current_bar; Save("A"+g_sessions[i].tag,(double)current_bar);
       if(!EntryFilters(g_sessions[i],direction,price,now)) continue;
       Log(1,g_sessions[i].tag+(touch ? " touch crossing " : " confirmed close crossing ")+(direction>0 ? "LONG" : "SHORT"));
-      OpenTrade(g_sessions[i],direction,now,execution_buffer);
-      if(SymbolBusy() || (InpEntryModel==ENTRY_RETEST && Saved("U"+g_sessions[i].tag)>0))
+      if(InpEntryModel==ENTRY_MULTI)
+         Log(1,StringFormat("%s ICT models mask=%d count=%d structural_sl=%s liquidity_tp=%s",g_sessions[i].tag,model_mask,ModelCount(model_mask),DoubleToString(structural_sl,_Digits),DoubleToString(liquidity_tp,_Digits)));
+      OpenTrade(g_sessions[i],direction,now,execution_buffer,structural_sl,liquidity_tp,model_mask);
+      if(SymbolBusy() || ((InpEntryModel==ENTRY_RETEST || InpEntryModel==ENTRY_MULTI) && Saved("U"+g_sessions[i].tag)>0))
       {
          for(int j=0;j<4;j++) ResetRetest(g_sessions[j]);
          return;
@@ -1317,7 +1607,7 @@ bool ValidateInputs()
       InpVolatilityLow>=InpVolatilityHigh || InpMaxSpreadPoints<=0 || InpNewsBeforeMinutes<0 ||
       InpNewsAfterMinutes<0 || InpNewsBeforeMinutes>1440 || InpNewsAfterMinutes>1440 || InpGapMaxATR<=0 ||
       InpVerbosity<0 || InpVerbosity>2) return false;
-   if(InpEntryModel<ENTRY_BASELINE || InpEntryModel>ENTRY_RETEST ||
+   if(InpEntryModel<ENTRY_BASELINE || InpEntryModel>ENTRY_MULTI ||
       (InpEntryModel!=ENTRY_BASELINE && InpTouchEntry) ||
       !MathIsValidNumber(InpMomentumBody) || InpMomentumBody<=0 || InpMomentumBody>1 ||
       !MathIsValidNumber(InpMomentumClose) || InpMomentumClose<0.5 || InpMomentumClose>1 ||
@@ -1326,6 +1616,15 @@ bool ValidateInputs()
       !MathIsValidNumber(InpMaxEntryExtensionATR) || InpMaxEntryExtensionATR<0 ||
       InpFailureBars<1 || InpFailureBars>20 ||
       !MathIsValidNumber(InpFailureToleranceATR) || InpFailureToleranceATR<0) return false;
+   if(InpICTStructureBars<2 || InpICTStructureBars>60 || InpICTSetupBars<3 || InpICTSetupBars>60 ||
+      !MathIsValidNumber(InpICTDisplacementATR) || InpICTDisplacementATR<=0 ||
+      !MathIsValidNumber(InpICTMinGapATR) || InpICTMinGapATR<0 ||
+      !MathIsValidNumber(InpICTSweepATR) || InpICTSweepATR<0 ||
+      !MathIsValidNumber(InpICTStopPadATR) || InpICTStopPadATR<0 ||
+      !MathIsValidNumber(InpICTMinTargetR) || InpICTMinTargetR<=0 ||
+      InpICTMinAgreement<1 || InpICTMinAgreement>10) return false;
+   if(InpEntryModel==ENTRY_MULTI && !(InpMultiBaseline || InpMultiMomentum || InpMultiRetest || InpMultiContinuation ||
+      InpMultiFVG || InpMultiOrderBlock || InpMultiOTE || InpMultiSweepMSS || InpMultiSilverBullet || InpMultiIFVG)) return false;
    if(InpEMAFilter && PeriodSeconds(InpTrendTF)<=PeriodSeconds(InpSignalTF)) return false;
    if(InpTrailing!=TRAIL_OFF && !InpBreakEven) { Log(0,"Trailing requires break-even enabled"); return false; }
    if(InpExitTime!="" && !ORB_HHMM(InpExitTime,g_exit)) return false;
@@ -1382,6 +1681,7 @@ int OnInit()
    if(date.year<2007) { Log(0,"Only dates from 2007 onward are supported by DST rules"); return INIT_FAILED; }
    DailyReset(now); RefreshHistory(now); UpdateIndicators(); UpdateSessions(now);
    g_bar=iTime(_Symbol,InpSignalTF,0); // Never act on a confirmation that pre-dates attachment.
+   g_attach_bar=g_bar;
    g_minute=now/60; DrawPanel();
    Log(1,"Initialized: explicit broker offset "+IntegerToString(InpBrokerUTCMinutes)+" minutes, "+EnumToString(InpBrokerDST));
    Log(1,"Protected losing positions held through EA exits: "+(string)InpHoldLosingToSL);
