@@ -723,6 +723,9 @@ bool CalculateOrder(const Session &s,const int direction,double &entry,double &s
       return Filter(false,StringFormat("spread recheck points actual=%.2f max=%.2f",(tick.ask-tick.bid)/_Point,InpMaxSpreadPoints));
    entry=(direction>0 ? tick.ask : tick.bid);
    double boundary=(direction>0 ? s.high : s.low);
+   if(InpEntryModel==ENTRY_MULTI &&
+      (tick.time<=0 || TimeCurrent()<tick.time || TimeCurrent()-tick.time>=60))
+      return Filter(false,"ICT executable quote stale");
    if(InpEntryModel!=ENTRY_BASELINE || InpMaxEntryExtensionATR>0)
    {
       if(tick.ask<tick.bid || direction*(tick.bid-boundary)<=signal_buffer)
