@@ -132,6 +132,8 @@ input bool InpMultiOTE=true;
 input bool InpMultiSweepMSS=true;
 input bool InpMultiSilverBullet=true;
 input bool InpMultiIFVG=true;
+input bool InpMultiBreaker=true;
+input bool InpMultiPO3=true;
 input int InpICTStructureBars=8;                // Prior closed bars, excludes displacement
 input int InpICTSetupBars=12;                   // Maximum age of displacement
 input double InpICTDisplacementATR=0.8;         // Directional body / pre-displacement ATR
@@ -904,7 +906,7 @@ enum ORB_MODEL_BIT
 {
    MODEL_BASE=1, MODEL_MOMENTUM=2, MODEL_RETEST=4, MODEL_CONTINUATION=8,
    MODEL_FVG=16, MODEL_OB=32, MODEL_OTE=64, MODEL_SWEEP=128,
-   MODEL_SILVER=256, MODEL_IFVG=512
+   MODEL_SILVER=256, MODEL_IFVG=512, MODEL_BREAKER=1024, MODEL_PO3=2048
 };
 
 int ModelCount(int mask)
@@ -1033,13 +1035,34 @@ int ICTSignals(Session &s,const MqlRates &bars[],const int fresh,const double bu
       if(g_atr>0) structural_sl=(direction>0 ? bars[1].low : bars[1].high)-direction*g_atr*InpICTStopPadATR;
    }
 
+   // PO3 approximation: opening range accumulation, an observed raid of
+   // the opposite boundary, then a fresh directional displacement breakout.
+   double po3_atr=0;
+   if(InpMultiPO3 && fresh==direction && BufferValue(g_atr_handle,2,po3_atr) && po3_atr>0 &&
+      MomentumCandle(bars[1],direction,InpMomentumBody,InpMomentumClose) &&
+      direction*(bars[1].close-bars[1].open)>=InpICTDisplacementATR*po3_atr)
+   {
+      double level=(direction>0 ? s.low : s.high);
+      for(int j=2;j<=MathMin(InpICTSetupBars+1,n-1);j++)
+      {
+         if(bars[j].time<s.w.range_end || bars[j].time<g_attach_bar ||
+            bars[j-1].time-bars[j].time!=seconds) break;
+         if(ICTSweep(bars[j],direction,level,InpICTSweepATR*po3_atr))
+         {
+            mask|=MODEL_PO3;
+            structural_sl=(direction>0 ? bars[j].low : bars[j].high)-direction*po3_atr*InpICTStopPadATR;
+            break;
+         }
+      }
+   }
+
    // Scan already-closed impulses, youngest first. A fresh signal must be
    // today's first rejection of that zone; stale/history-gapped patterns fail.
    for(int k=2;k<=InpICTSetupBars+1 && k+InpICTStructureBars<n;k++)
    {
       if(bars[k].time<s.w.range_end || bars[k].time<g_attach_bar) break;
       bool contiguous=true;
-      for(int j=1;j<k+InpICTStructureBars;j++)
+      for(int j=1;j<MathMin(n-1,k+InpICTStructureBars+5);j++)
          if(bars[j].time-bars[j+1].time!=seconds) { contiguous=false; break; }
       if(!contiguous) continue;
       double atr=0;
@@ -1117,7 +1140,7 @@ int ICTSignals(Session &s,const MqlRates &bars[],const int fresh,const double bu
       }
       if(InpMultiSweepMSS && swept && fvg)
       { local|=MODEL_SWEEP; stop=(direction>0 ? MathMin(stop,sweep_extreme) : MathMax(stop,sweep_extreme)); }
-      if(InpMultiSilverBullet && swept && fvg && ICTNYWindow(bars[k].time,true) && ICTNYWindow(bars[1].time,true))
+      if(InpMultiSilverBullet && swept && fvg && ICTNYWindow(bars[k].time,true) && ICTNYWindow(bars[1].time,true) && ICTNYWindow(now,true))
       { local|=MODEL_SILVER; stop=(direction>0 ? MathMin(stop,sweep_extreme) : MathMax(stop,sweep_extreme)); }
 
       // Inversion FVG: a pre-existing opposing gap is closed through by the
@@ -1135,11 +1158,29 @@ int ICTSignals(Session &s,const MqlRates &bars[],const int fresh,const double bu
             { local|=MODEL_IFVG; stop=(direction>0 ? MathMin(stop,il) : MathMax(stop,ih)); break; }
          }
       }
+      // Breaker approximation: locate a prior opposing order-block candle
+      // that supported an opposing displacement, then was broken by the
+      // current structure shift and receives its first rejection as a flip.
+      if(InpMultiBreaker)
+      {
+         for(int j=k+2;j<=MathMin(k+5,n-2);j++)
+         {
+            if(direction*(bars[j].close-bars[j].open)<=0 ||
+               !MomentumCandle(bars[j-1],-direction,InpMomentumBody,InpMomentumClose) ||
+               direction*(bars[j-1].close-(direction>0 ? bars[j].low : bars[j].high))>=0) continue;
+            double bl=bars[j].low,bh=bars[j].high;
+            double edge=(direction>0 ? bh : bl);
+            if(direction*(bars[k].close-edge)<=0 || direction*(bars[k+1].close-edge)>0) continue;
+            if(ICTZoneIntact(bars,k-1,direction,bl,bh) && ICTFirstZoneTouch(bars,k-1,bl,bh) &&
+               ICTZoneReject(bars[1],direction,bl,bh))
+            { local|=MODEL_BREAKER; stop=(direction>0 ? MathMin(stop,bl) : MathMax(stop,bh)); break; }
+         }
+      }
       if(local!=0)
       {
          // Youngest matching impulse owns the structure stop; other models
          // add attribution only. No arbitrary risk multiplier from agreement.
-         if((mask & (MODEL_CONTINUATION|MODEL_FVG|MODEL_OB|MODEL_OTE|MODEL_SWEEP|MODEL_SILVER|MODEL_IFVG))==0)
+         if((mask & (MODEL_CONTINUATION|MODEL_FVG|MODEL_OB|MODEL_OTE|MODEL_SWEEP|MODEL_SILVER|MODEL_IFVG|MODEL_BREAKER))==0)
             structural_sl=stop-direction*atr*InpICTStopPadATR;
          mask|=local;
       }
@@ -1155,6 +1196,21 @@ void Evaluate(const datetime now,const bool touch)
    {
       for(int i=0;i<4;i++) ResetRetest(g_sessions[i]);
       return;
+   }
+   // An ambiguous prior submission on either session is a symbol-wide
+   // entry block in multi mode; do not use a different model to bypass it.
+   if(InpEntryModel==ENTRY_MULTI)
+   {
+      for(int j=0;j<4;j++)
+      {
+         if(!g_sessions[j].valid) continue;
+         if(Saved("U"+g_sessions[j].tag)>0 ||
+            Saved("C"+g_sessions[j].tag)>ConfirmedSessionTrades(g_sessions[j]))
+         {
+            for(int q=0;q<4;q++) ResetRetest(g_sessions[q]);
+            DiagnosticEntry("multi uncertain/reserved order",now); return;
+         }
+      }
    }
    bool busy=SymbolBusy();
    if(busy && !touch)
@@ -1173,7 +1229,7 @@ void Evaluate(const datetime now,const bool touch)
    if(!touch && CopyRates(_Symbol,InpSignalTF,0,requested,bars)!=requested)
    {
       for(int i=0;i<4;i++) ResetRetest(g_sessions[i]);
-      Diagnostic("L1","confirmation_bars_unavailable",StringFormat("timeframe=%d requested=3 array_size=%d last_error=%d",(int)InpSignalTF,ArraySize(bars),GetLastError())); return;
+      Diagnostic("L1","confirmation_bars_unavailable",StringFormat("timeframe=%d requested=%d array_size=%d last_error=%d",(int)InpSignalTF,requested,ArraySize(bars),GetLastError())); return;
    }
    MqlTick tick; if(touch && !SymbolInfoTick(_Symbol,tick)) return;
    datetime current_bar=iTime(_Symbol,InpSignalTF,0);
@@ -1622,9 +1678,13 @@ bool ValidateInputs()
       !MathIsValidNumber(InpICTSweepATR) || InpICTSweepATR<0 ||
       !MathIsValidNumber(InpICTStopPadATR) || InpICTStopPadATR<0 ||
       !MathIsValidNumber(InpICTMinTargetR) || InpICTMinTargetR<=0 ||
-      InpICTMinAgreement<1 || InpICTMinAgreement>10) return false;
+      InpICTMinAgreement<1 || InpICTMinAgreement>12) return false;
    if(InpEntryModel==ENTRY_MULTI && !(InpMultiBaseline || InpMultiMomentum || InpMultiRetest || InpMultiContinuation ||
-      InpMultiFVG || InpMultiOrderBlock || InpMultiOTE || InpMultiSweepMSS || InpMultiSilverBullet || InpMultiIFVG)) return false;
+      InpMultiFVG || InpMultiOrderBlock || InpMultiOTE || InpMultiSweepMSS || InpMultiSilverBullet || InpMultiIFVG || InpMultiBreaker || InpMultiPO3)) return false;
+   int enabled_models=(int)InpMultiBaseline+(int)InpMultiMomentum+(int)InpMultiRetest+(int)InpMultiContinuation+
+      (int)InpMultiFVG+(int)InpMultiOrderBlock+(int)InpMultiOTE+(int)InpMultiSweepMSS+(int)InpMultiSilverBullet+
+      (int)InpMultiIFVG+(int)InpMultiBreaker+(int)InpMultiPO3;
+   if(InpEntryModel==ENTRY_MULTI && InpICTMinAgreement>enabled_models) return false;
    if(InpEMAFilter && PeriodSeconds(InpTrendTF)<=PeriodSeconds(InpSignalTF)) return false;
    if(InpTrailing!=TRAIL_OFF && !InpBreakEven) { Log(0,"Trailing requires break-even enabled"); return false; }
    if(InpExitTime!="" && !ORB_HHMM(InpExitTime,g_exit)) return false;
