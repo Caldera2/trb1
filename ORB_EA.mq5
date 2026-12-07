@@ -186,7 +186,7 @@ struct Session
    int trades,touch_side;
    datetime attempt_bar;
    int pending_direction;
-   datetime pending_bar;
+   datetime pending_bar,pending_last_bar;
    double pending_tolerance,pending_buffer;
    ORB_STATE state;
 };
@@ -836,7 +836,7 @@ bool FailureClose(const double close,const int direction,const double boundary,c
 { return (direction==1 || direction==-1) && direction*(close-boundary)<-tolerance; }
 
 void ResetRetest(Session &s)
-{ s.pending_direction=0; s.pending_bar=0; s.pending_tolerance=0; s.pending_buffer=0; }
+{ s.pending_direction=0; s.pending_bar=0; s.pending_last_bar=0; s.pending_tolerance=0; s.pending_buffer=0; }
 
 int RetestSignal(Session &s,const MqlRates &bar,const int fresh,const double buffer)
 {
@@ -845,9 +845,10 @@ int RetestSignal(Session &s,const MqlRates &bar,const int fresh,const double buf
    {
       long elapsed=bar.time-s.pending_bar;
       if(elapsed<=0) return 0;
-      if(elapsed>InpRetestBars*seconds || elapsed%seconds!=0) ResetRetest(s);
+      if(elapsed>InpRetestBars*seconds || elapsed%seconds!=0 || bar.time-s.pending_last_bar!=seconds) ResetRetest(s);
       else
       {
+         s.pending_last_bar=bar.time;
          int direction=s.pending_direction;
          double boundary=(direction>0 ? s.high : s.low);
          int decision=RetestDecision(bar,direction,boundary,s.pending_tolerance,s.pending_buffer);
@@ -857,7 +858,7 @@ int RetestSignal(Session &s,const MqlRates &bar,const int fresh,const double buf
    }
    if(fresh!=0 && s.pending_direction==0 && g_atr>0)
    {
-      s.pending_direction=fresh; s.pending_bar=bar.time;
+      s.pending_direction=fresh; s.pending_bar=bar.time; s.pending_last_bar=bar.time;
       s.pending_tolerance=InpRetestToleranceATR*g_atr; s.pending_buffer=buffer;
       Log(1,s.tag+" V2 retest armed");
    }
@@ -866,7 +867,11 @@ int RetestSignal(Session &s,const MqlRates &bar,const int fresh,const double buf
 
 void Evaluate(const datetime now,const bool touch)
 {
-   if(g_halt || !g_history_ok) return;
+   if(g_halt || !g_history_ok)
+   {
+      for(int i=0;i<4;i++) ResetRetest(g_sessions[i]);
+      return;
+   }
    bool busy=SymbolBusy();
    if(busy && !touch)
    {
@@ -874,10 +879,17 @@ void Evaluate(const datetime now,const bool touch)
       DiagnosticEntry("evaluate",now); return;
    }
    double buffer=(InpBufferMode==BUFFER_POINTS ? InpBufferPoints*_Point : g_atr*InpBufferATR);
-   if(InpBufferMode==BUFFER_ATR && g_atr<=0) return;
+   if(InpBufferMode==BUFFER_ATR && g_atr<=0)
+   {
+      for(int i=0;i<4;i++) ResetRetest(g_sessions[i]);
+      return;
+   }
    MqlRates bars[]; ArraySetAsSeries(bars,true);
    if(!touch && CopyRates(_Symbol,InpSignalTF,0,3,bars)!=3)
-   { Diagnostic("L1","confirmation_bars_unavailable",StringFormat("timeframe=%d requested=3 array_size=%d last_error=%d",(int)InpSignalTF,ArraySize(bars),GetLastError())); return; }
+   {
+      for(int i=0;i<4;i++) ResetRetest(g_sessions[i]);
+      Diagnostic("L1","confirmation_bars_unavailable",StringFormat("timeframe=%d requested=3 array_size=%d last_error=%d",(int)InpSignalTF,ArraySize(bars),GetLastError())); return;
+   }
    MqlTick tick; if(touch && !SymbolInfoTick(_Symbol,tick)) return;
    datetime current_bar=iTime(_Symbol,InpSignalTF,0);
    if(current_bar<=0)
@@ -918,7 +930,11 @@ void Evaluate(const datetime now,const bool touch)
       if(!EntryFilters(g_sessions[i],direction,price,now)) continue;
       Log(1,g_sessions[i].tag+(touch ? " touch crossing " : " confirmed close crossing ")+(direction>0 ? "LONG" : "SHORT"));
       OpenTrade(g_sessions[i],direction,now,execution_buffer);
-      if(SymbolBusy()) return;
+      if(SymbolBusy() || (InpEntryModel==ENTRY_RETEST && Saved("U"+g_sessions[i].tag)>0))
+      {
+         for(int j=0;j<4;j++) ResetRetest(g_sessions[j]);
+         return;
+      }
    }
 }
 
@@ -1028,7 +1044,8 @@ bool RecoverPosition(const ulong ticket)
             if(StringFind(tag,expected)!=0 && !(StringFind(tag,"ORB|")!=0 && opened>=w.range_end && opened<w.cutoff)) continue;
             double hi=0,lo=0; int n=0; string why="";
             if(!ORB_Range(_Symbol,w.start,w.range_end,hi,lo,n,why)) continue;
-            Save(PositionKey(id,"W"),hi-lo);
+            if(InpFailedBreakoutExit && StringFind(tag,expected)==0) Save(PositionKey(id,"FB"),PositionGetInteger(POSITION_TYPE)==POSITION_TYPE_BUY ? hi : lo);
+             Save(PositionKey(id,"W"),hi-lo);
             Save(PositionKey(id,"E"),(double)(InpHardExit ? w.exit_time : w.end));
             found=true;
          }
@@ -1037,6 +1054,8 @@ bool RecoverPosition(const ulong ticket)
    }
    else
    {
+      if(InpFailedBreakoutExit && StringFind(tag,g_sessions[s].tag)==0)
+         Save(PositionKey(id,"FB"),PositionGetInteger(POSITION_TYPE)==POSITION_TYPE_BUY ? g_sessions[s].high : g_sessions[s].low);
       Save(PositionKey(id,"W"),g_sessions[s].high-g_sessions[s].low);
       Save(PositionKey(id,"E"),(double)(InpHardExit ? g_sessions[s].w.exit_time : g_sessions[s].w.end));
    }
