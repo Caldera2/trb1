@@ -47,9 +47,11 @@ struct V3Signal
    V32Mode mode;
    V32Exit policy;
    ulong id,order;
+   long decision_msc;
    datetime origin,expiry,end;
    double trigger,reference,entry,invalidation,stop,liquidity,target,first_r,second_r,trail_r;
    double displacement,zone_quality,trail_atr,scale_pct,progress_r;
+   double decision_bid,decision_ask,decision_atr,decision_min_distance;
    double eligible_target,zone_center,planned_entry,spread_r,spread_reward,raid_price,raid_depth_r;
    bool structure,swept;
    int stagnation;

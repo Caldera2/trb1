@@ -39,7 +39,8 @@ def money(row: dict, field: str) -> float:
 
 
 def average(rows: list[dict], field: str) -> float | str:
-    return round(mean(money(row, field) for row in rows), 6) if rows else ""
+    values = [float(row[field]) for row in rows if row.get(field) not in ("", None)]
+    return round(mean(values), 6) if values else ""
 
 
 def csv_output(path: Path, rows: list[dict], headings: tuple[str, ...] = ()) -> None:
@@ -187,7 +188,8 @@ def paired_results(symbol: str, window: str, schedule: str, positions: dict[str,
     return result
 
 
-def dashboard(path: Path, rows: list[dict]) -> None:
+def dashboard(path: Path, rows: list[dict], *, title: str = "TRB1 V3.2 research results",
+              description: str = "Compare completed position outcomes on the March and August 2026 Headway tick samples.") -> None:
     filters = ("window","symbol","treatment","strategy","direction","regime","session")
     columns = (
         ("window","Window"), ("symbol","Instrument"), ("treatment","Treatment"),
@@ -212,7 +214,7 @@ def dashboard(path: Path, rows: list[dict]) -> None:
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
-<title>TRB1 V3.2 research results</title>
+<title>{escape(title)}</title>
 <style>
 body {{ margin: 2rem auto; padding: 0 1rem; max-width: 1500px; color: #14283a; background: #f4f7fa;
         font: 14px system-ui, sans-serif }}
@@ -228,8 +230,8 @@ th {{ background: #dbe9f4; position: sticky; top: 0 }}
 th:nth-child(-n+7),td:nth-child(-n+7) {{ text-align: left }}
 tbody tr:nth-child(even) {{ background: #f5f8fb }}
 </style>
-<h1>TRB1 V3.2 research results</h1>
-<p>Compare completed position outcomes on the March and August 2026 Headway tick samples.
+<h1>{escape(title)}</h1>
+<p>{escape(description)}
 Each treatment is a separate simulation. Drawdown uses closed outcomes in the selected group.
 R intervals use days as bootstrap blocks and require at least five distinct broker days.</p>
 <div class="controls">{controls}</div>

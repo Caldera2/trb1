@@ -1,0 +1,22 @@
+{
+  "matrix_cases": 42,
+  "reconciled_matrix_cases": 39,
+  "direct_runs": 24,
+  "errors": [
+    {
+      "study": "v33hist",
+      "symbol": "GBPUSD",
+      "arm": "matrix",
+      "window": "long",
+      "error": "The tester did not export its optimization report"
+    },
+    {
+      "study": "v33hist",
+      "symbol": "USDJPY",
+      "arm": "matrix",
+      "window": "long",
+      "error": "The tester did not export its optimization report"
+    }
+  ],
+  "holdout": "2026-12 through 2027-05, excluded"
+}

@@ -1,0 +1,73 @@
+window,symbol,treatment,months_with_trades,profitable_months,losing_months,flat_months,best_month,best_month_net,worst_month,worst_month_net
+V3.2 august,EURUSD,adaptive,1,1,0,0,2026.08,15.97,2026.08,15.97
+V3.2 august,EURUSD,liquidity,1,1,0,0,2026.08,19.34,2026.08,19.34
+V3.2 august,EURUSD,volatility_trail,1,1,0,0,2026.08,25.28,2026.08,25.28
+V3.2 august,GBPUSD,adaptive,1,0,1,0,2026.08,-11.72,2026.08,-11.72
+V3.2 august,GBPUSD,liquidity,1,0,1,0,2026.08,-3.6,2026.08,-3.6
+V3.2 august,GBPUSD,volatility_trail,1,0,1,0,2026.08,-3.6,2026.08,-3.6
+V3.2 august,USDJPY,adaptive,1,0,1,0,2026.08,-18.35,2026.08,-18.35
+V3.2 august,USDJPY,liquidity,1,1,0,0,2026.08,7.32,2026.08,7.32
+V3.2 august,USDJPY,volatility_trail,1,1,0,0,2026.08,7.32,2026.08,7.32
+V3.2 march,EURUSD,adaptive,1,1,0,0,2026.03,4.99,2026.03,4.99
+V3.2 march,EURUSD,liquidity,1,1,0,0,2026.03,20.09,2026.03,20.09
+V3.2 march,EURUSD,volatility_trail,1,1,0,0,2026.03,20.09,2026.03,20.09
+V3.2 march,GBPUSD,adaptive,1,0,1,0,2026.03,-8.13,2026.03,-8.13
+V3.2 march,GBPUSD,liquidity,1,1,0,0,2026.03,36.5,2026.03,36.5
+V3.2 march,GBPUSD,volatility_trail,1,1,0,0,2026.03,36.5,2026.03,36.5
+V3.2 march,USDJPY,adaptive,1,0,1,0,2026.03,-12.24,2026.03,-12.24
+V3.2 march,USDJPY,liquidity,1,0,1,0,2026.03,-16.85,2026.03,-16.85
+V3.2 march,USDJPY,volatility_trail,1,0,1,0,2026.03,-5.68,2026.03,-5.68
+V3.2 march extended,EURUSD,adaptive,1,1,0,0,2026.03,4.12,2026.03,4.12
+V3.2 march extended,EURUSD,liquidity,1,1,0,0,2026.03,10.01,2026.03,10.01
+V3.2 march extended,EURUSD,volatility_trail,1,0,1,0,2026.03,-15.19,2026.03,-15.19
+cached,EURUSD,adaptive,11,4,7,0,2026.08,17.13,2026.10,-26.71
+cached,EURUSD,liquidity,11,4,7,0,2026.07,23.49,2026.10,-31.92
+cached,EURUSD,volatility_trail,11,4,7,0,2026.08,26.6,2026.10,-31.38
+cached,GBPUSD,adaptive,11,2,9,0,2026.07,22.04,2026.01,-25.4
+cached,GBPUSD,liquidity,11,7,4,0,2026.07,39.97,2026.01,-39.4
+cached,GBPUSD,volatility_trail,11,6,5,0,2026.03,34.19,2026.01,-39.4
+cached,USDJPY,adaptive,11,1,10,0,2026.09,17.7,2026.10,-26.34
+cached,USDJPY,liquidity,11,3,8,0,2026.09,37.73,2026.11,-36.87
+cached,USDJPY,volatility_trail,11,2,9,0,2026.09,24.56,2026.11,-35.45
+delayed,EURUSD,adaptive,1,1,0,0,2026.03,5.0,2026.03,5.0
+delayed,EURUSD,liquidity,1,1,0,0,2026.03,19.78,2026.03,19.78
+delayed,EURUSD,volatility_trail,1,1,0,0,2026.03,19.78,2026.03,19.78
+delayed,GBPUSD,adaptive,1,0,1,0,2026.03,-8.5,2026.03,-8.5
+delayed,GBPUSD,liquidity,1,1,0,0,2026.03,35.63,2026.03,35.63
+delayed,GBPUSD,volatility_trail,1,1,0,0,2026.03,35.63,2026.03,35.63
+delayed,USDJPY,adaptive,1,0,1,0,2026.03,-10.7,2026.03,-10.7
+delayed,USDJPY,liquidity,1,0,1,0,2026.03,-15.34,2026.03,-15.34
+delayed,USDJPY,volatility_trail,1,0,1,0,2026.03,-4.17,2026.03,-4.17
+may,EURUSD,adaptive,1,0,1,0,2026.05,-3.67,2026.05,-3.67
+may,EURUSD,legacy,1,1,0,0,2026.05,8.69,2026.05,8.69
+may,EURUSD,liquidity,1,0,1,0,2026.05,-3.91,2026.05,-3.91
+may,EURUSD,v105multi,1,0,1,0,2026.05,-4.09,2026.05,-4.09
+may,EURUSD,v3_frozen_30,1,0,1,0,2026.05,-7.54,2026.05,-7.54
+may,EURUSD,v3_frozen_31,1,0,1,0,2026.05,-8.5,2026.05,-8.5
+may,EURUSD,volatility_trail,1,0,1,0,2026.05,-3.91,2026.05,-3.91
+may,GBPUSD,adaptive,1,0,1,0,2026.05,-3.55,2026.05,-3.55
+may,GBPUSD,legacy,1,0,1,0,2026.05,-1.52,2026.05,-1.52
+may,GBPUSD,liquidity,1,1,0,0,2026.05,5.33,2026.05,5.33
+may,GBPUSD,v105multi,1,0,1,0,2026.05,-3.57,2026.05,-3.57
+may,GBPUSD,v3_frozen_30,1,0,1,0,2026.05,-0.41,2026.05,-0.41
+may,GBPUSD,v3_frozen_31,1,0,1,0,2026.05,-5.73,2026.05,-5.73
+may,GBPUSD,volatility_trail,1,0,1,0,2026.05,-7.87,2026.05,-7.87
+may,USDJPY,adaptive,1,0,1,0,2026.05,-18.19,2026.05,-18.19
+may,USDJPY,legacy,1,0,1,0,2026.05,-13.88,2026.05,-13.88
+may,USDJPY,liquidity,1,0,1,0,2026.05,-28.6,2026.05,-28.6
+may,USDJPY,v105multi,1,0,1,0,2026.05,-35.82,2026.05,-35.82
+may,USDJPY,v3_frozen_30,1,0,1,0,2026.05,-24.48,2026.05,-24.48
+may,USDJPY,v3_frozen_31,1,0,1,0,2026.05,-23.02,2026.05,-23.02
+may,USDJPY,volatility_trail,1,0,1,0,2026.05,-28.6,2026.05,-28.6
+retrospective,EURUSD,adaptive,2,1,1,0,2025.11,6.65,2025.12,-7.82
+retrospective,EURUSD,liquidity,2,1,1,0,2025.11,5.42,2025.12,-23.32
+retrospective,EURUSD,volatility_trail,2,1,1,0,2025.11,10.37,2025.12,-23.87
+retrospective,GBPUSD,adaptive,2,1,1,0,2025.12,7.74,2025.11,-32.39
+retrospective,GBPUSD,liquidity,2,1,1,0,2025.12,2.52,2025.11,-19.58
+retrospective,GBPUSD,volatility_trail,2,0,2,0,2025.12,-11.39,2025.11,-23.16
+retrospective,USDJPY,adaptive,2,0,2,0,2025.12,-6.24,2025.11,-33.56
+retrospective,USDJPY,liquidity,2,0,2,0,2025.12,-18.37,2025.11,-28.39
+retrospective,USDJPY,volatility_trail,2,0,2,0,2025.12,-18.37,2025.11,-20.09
+wide,EURUSD,adaptive,1,1,0,0,2026.03,4.12,2026.03,4.12
+wide,EURUSD,liquidity,1,1,0,0,2026.03,10.01,2026.03,10.01
+wide,EURUSD,volatility_trail,1,0,1,0,2026.03,-15.19,2026.03,-15.19

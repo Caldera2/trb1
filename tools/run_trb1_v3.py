@@ -54,19 +54,68 @@ def processes(exe: Path) -> list[psutil.Process]:
     return result
 
 
-def stop_tester_launch(exe: Path, config: Path, launch: subprocess.Popen) -> None:
+def tester_session(exe: Path, config: Path, report: Path, timeout: int) -> None:
+    """Run and reap the owned portable launch, including any same-config relaunch."""
+    if processes(exe):
+        raise RuntimeError(f"The dedicated tester is already running: {exe}")
+    startup = subprocess.STARTUPINFO()
+    startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    startup.wShowWindow = 0
     expected = f"/config:{config}".casefold()
-    terminated = []
-    for process in processes(exe):
-        try:
-            if any(arg.casefold() == expected for arg in process.cmdline()):
-                process.terminate()
-                terminated.append(process)
-        except psutil.NoSuchProcess:
-            continue
-    if launch.poll() is None:
-        launch.terminate()
-    psutil.wait_procs(terminated, timeout=8)
+    launched_at = time.time()
+    launch = subprocess.Popen([str(exe), "/portable", "/skipupdate", f"/config:{config}"],
+                              cwd=exe.parent, startupinfo=startup)
+
+    def owned_processes() -> list[psutil.Process]:
+        owned = []
+        for process in processes(exe):
+            try:
+                if process.pid == launch.pid and launch.poll() is None:
+                    owned.append(process)
+                elif process.create_time() >= launched_at - 1 and any(
+                    arg.casefold() == expected for arg in process.cmdline()
+                ):
+                    owned.append(process)
+            except (psutil.NoSuchProcess, psutil.AccessDenied):
+                continue
+        return owned
+
+    try:
+        deadline = time.monotonic() + timeout
+        inactive_since = None
+        while time.monotonic() < deadline:
+            if launch.poll() is None or owned_processes():
+                inactive_since = None
+            elif report.is_file():
+                return
+            else:
+                inactive_since = inactive_since or time.monotonic()
+                if time.monotonic() - inactive_since >= 6:
+                    return
+            time.sleep(1)
+    finally:
+        # Waiting for each shutdown avoids handing a failed run's terminal to the next case.
+        for _ in range(2):
+            owned = owned_processes()
+            if not owned:
+                break
+            for process in owned:
+                try:
+                    process.terminate()
+                except psutil.NoSuchProcess:
+                    continue
+            _, active = psutil.wait_procs(owned, timeout=6)
+            for process in active:
+                try:
+                    process.kill()
+                except psutil.NoSuchProcess:
+                    continue
+            psutil.wait_procs(active, timeout=4)
+        if launch.poll() is None:
+            launch.kill()
+        launch.wait(timeout=5)
+        if owned_processes():
+            raise RuntimeError(f"Owned tester launch failed to exit for {config.parent.name}")
 
 
 def agent_journals(terminal: Path, name: str) -> list[Path]:
@@ -193,7 +242,7 @@ ExpertParameters={preset.name}
 Symbol={symbol}
 Period=M5
 Model=4
-ExecutionMode=250
+ExecutionMode={getattr(args, "delay_ms", 250)}
 Optimization=0
 FromDate={start}
 ToDate={end}
@@ -211,50 +260,53 @@ ShutdownTerminal=1
 """, encoding="ascii",
     )
     print(f"START {alias}", flush=True)
-    logs = {path: path.stat().st_size for path in (terminal / "Tester").glob("Agent-*/logs/*.log")}
-    startup = subprocess.STARTUPINFO()
-    startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
-    startup.wShowWindow = 0
-    with subprocess.Popen([str(exe), "/portable", "/skipupdate", f"/config:{config}"],
-                          cwd=terminal, startupinfo=startup) as launch:
-        deadline = time.monotonic() + args.timeout
-        while time.monotonic() < deadline:
-            if report.is_file() and not processes(exe):
-                break
-            time.sleep(1)
-        else:
-            stop_tester_launch(exe, config, launch)
+    tester = terminal / "Tester"
+
+    def log_files():
+        return sorted([*tester.glob("logs/*.log"), *tester.glob("Agent-*/logs/*.log")])
+
+    logs = {path: path.stat().st_size for path in log_files()}
+    tester_session(exe, config, report, args.timeout)
     for journal in agent_journals(terminal, alias):
         shutil.copy2(journal, case / "journal.csv")
-    for path in (terminal / "Tester").glob("Agent-*/logs/*.log"):
+    log_text = {"terminal": [], "agent": []}
+    for path in log_files():
         with path.open("rb") as stream:
             stream.seek(logs.get(path, 0))
             content = stream.read()
         if content:
-            (case / "agent.log").write_text(content.decode("utf-16-le", errors="replace").lstrip("\ufeff"),
-                                            encoding="utf-8")
+            kind = "terminal" if path.parent == tester / "logs" else "agent"
+            log_text[kind].append(content.decode("utf-16-le", errors="replace").lstrip("\ufeff"))
+    if log_text["terminal"] or log_text["agent"]:
+        (case / "agent.log").write_text("\n".join(log_text["terminal"] or log_text["agent"]), encoding="utf-8")
     if not report.is_file():
         raise RuntimeError(f"MT5 did not produce a report for {alias}. Inspect the portable tester logs.")
+    result = collect_native_report(case,expert,symbol,arm,period,score)
+    serializable = {key: value for key, value in result.items() if key not in {"orders", "deals"}}
+    print("DONE "+json.dumps(serializable), flush=True)
+    return result
+
+
+def collect_native_report(case: Path, expert: Path, symbol: str, arm: str, period: str,
+                          score: int | None = None) -> dict:
     sys.path.insert(0, str(ROOT / "checks/risk_study"))
     from analyze import parsed_report
-    fields, orders, deals = parsed_report(report)
+    fields, orders, deals = parsed_report(case / "report.htm")
     core = (case / "agent.log").read_text(encoding="utf-8") if (case / "agent.log").exists() else ""
     selected_fields = ("History Quality", "Bars", "Ticks", "Total Trades", "Total Net Profit",
                        "Profit Factor", "Expected Payoff", "Equity Drawdown Maximal")
     money = fields.get("Total Net Profit", "0")
     result = dict(symbol=symbol, arm=arm, period=period, score=score, folders=str(case),
                   binary_sha256=digest(expert), properties={key: fields.get(key) for key in selected_fields},
-                  real_ticks="real ticks" in core.lower(), net=float(re.sub(r"[^\d.-]", "", money)),
+                  real_ticks=fields.get("History Quality")=="100% real ticks", net=float(re.sub(r"[^\d.-]", "", money)),
                   trades=int(fields.get("Total Trades", "0").replace(" ", "")), orders=orders, deals=deals)
-    if (not result["real_ticks"] or not result["properties"]["Ticks"] or
-            result["properties"]["History Quality"] != "100% real ticks"):
-        raise RuntimeError(f"Real-tick execution was not verified for {alias}")
+    if not result["real_ticks"] or not int((result["properties"]["Ticks"] or "0").replace(" ","")):
+        quality=result["properties"]["History Quality"] or "unreported quality"
+        raise RuntimeError(f"Real-tick execution was not verified for {case.name} ({quality})")
     if arm.startswith("v3"):
         if not (case / "journal.csv").is_file():
-            raise RuntimeError(f"V3 strategy journal is missing for {alias}")
+            raise RuntimeError(f"V3 strategy journal is missing for {case.name}")
         result["audit"] = audit_v3(case, orders, core, result["net"])
-    serializable = {key: value for key, value in result.items() if key not in {"orders", "deals"}}
-    print("DONE "+json.dumps(serializable), flush=True)
     return result
 
 

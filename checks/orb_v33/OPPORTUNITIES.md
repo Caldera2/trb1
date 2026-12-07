@@ -1,0 +1,21 @@
+# V3.3 entry opportunity analysis
+
+Every detector has a row in the opportunity summary, including detectors that emitted zero setups. The paths file keeps the original eligibility mode and disposition for each emitted proposal, including Active, Shadow, rejected and occupied cases. When millisecond decision and Bid/Ask are present, the replay verifies them against the Headway tape before evaluating an entry. A V3.2 journal has second-resolution time, so those exploratory samples wait through the decision second and model the additional 250 ms execution delay.
+
+The March tapes contain about 3.81 million EURUSD ticks, 4.54 million GBPUSD ticks and 3.90 million USDJPY ticks, with one, two and two missing export chunks respectively. The GBPUSD candidate journal came from the verified 250 ms full-close acknowledgement case. The USDJPY V3.3 candidate journal came from the 1,000 ms run. A separate frozen USDJPY sample records the standard 250 ms strategy's dispositions. The standalone counterfactual delay is 250 ms on every sample. [Quote coverage and hashes](results/quote_coverage.json)
+
+| V3.3 March sample | Emitted | Replay fills | Complete paths | Reached 0.5R | Reached 1R | Reached 2R | Reached 3R |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| EURUSD | 664 | 150 | 147 | 84 | 62 | 44 | 32 |
+| GBPUSD | 658 | 175 | 175 | 110 | 95 | 53 | 40 |
+| USDJPY | 649 | 129 | 129 | 76 | 60 | 33 | 17 |
+
+The replay excluded 21 GBPUSD and 18 USDJPY proposals outside usable quote coverage. The EURUSD breakout sample had 29 trigger reversals before 1R among 38 classified simulated breakout fills. Each outcome is conditional on the replay rules and its observed tape.
+
+Entries use Ask for buys and Bid for sells. Sales and purchases to close use the opposing quote. A market simulation requires a quote within five seconds of its delayed decision and applies available chase and structure information. A limit simulation requires feasible placement, observes expiration, checks spread at placement and on later quotes, and fills conservatively at the limit when it is touched. The replay keeps the recorded initial bracket, checks minimum executable lot against the $993 reference budget, enforces the point and risk-based spread protection, and charges $7 per lot round trip as a sensitivity assumption. Each opportunity is evaluated independently. Portfolio margin, order priority, account-level occupancy and successive balance changes are not simulated by the standalone counterfactual. The original occupancy disposition remains in the output.
+
+Milestone probabilities are measured among filled replay paths whose original stop was observed or whose full evaluation horizon was covered. Horizons end at the earlier of four hours after fill and the observed session end. Stops take priority before any later target. Each threshold from 0.5R through 3R has its own path indicator and time from fill. A material quote gap censors the path after the gap. The path statistics can continue past the planned TP to measure later available movement before the original stop. The separate hypothetical net R column stops at the original TP, original SL or time cutoff. Its Bid/Ask fill already reflects spread, so the net calculation subtracts commission and does not charge the displayed spread again.
+
+Structural padding measures the difference between the detector's invalidation and the initial broker stop, divided by initial price risk. The false-breakout measure counts a breakout crossing its recorded trigger against the position before reaching 1R. These fields require V3.3 evidence. Actual realized position giveback uses the native MFE less realized gross R, and can include the effect of early partials. Hypothetical giveback uses the replay's own quote peak before its bracket exit. The two outputs keep separate denominators and ledgers.
+
+The occupied-opportunity analysis pairs a later candidate with a realized incumbent only when the V3.3 journal has a unique position interval covering the decision timestamp. Candidate scores and replayed path outcomes help characterize missed opportunities. Neither establishes how a different multi-trade portfolio would have performed. [Opportunity paths](results/opportunity_paths.csv) · [Opportunity summary](results/opportunity_summary.csv) · [Realized trades](results/realized_positions.csv)

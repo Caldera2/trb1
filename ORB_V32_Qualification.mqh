@@ -93,6 +93,8 @@ V32Mode V32ModeFor(const V3Model model,const bool enabled)
 }
 V32Exit V32ExitFor(const V3Model model)
 {
+   if(InpV33ExitCase==1) return V32_LIQUIDITY;
+   if(InpV33ExitCase==2) return V32_VOLATILITY_TRAIL;
    if(InpV32ResearchCase>=V32_EXIT_FIRST && InpV32ResearchCase<=V32_EXIT_LAST)
       return (V32Exit)(1+InpV32ResearchCase-V32_EXIT_FIRST);
    return g_v32_policies[model];

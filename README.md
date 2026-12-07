@@ -8,7 +8,7 @@ The default setup builds 08:00–08:30 in **broker server time**, then waits for
 
 ## TRB1 V3 research
 
-V3 adds independent strategy signals, multi-timeframe market context, quality scoring, market and limit execution, strategy-specific exits, portfolio entry limits and a performance journal. Select ENTRY_V3 (4) to test it. The legacy opening-range settings remain the default. [V3 setup, research presets and tester tools](checks/orb_v3/README.md) [V3.1 corrections and research](checks/orb_v31/README.md) [V3.2 qualification, metals presets and validation](checks/orb_v32/README.md)
+V3 adds independent strategy signals, multi-timeframe market context, quality scoring, market and limit execution, strategy-specific exits, portfolio entry limits and a performance journal. Select ENTRY_V3 (4) to test it. The legacy opening-range settings remain the default. [V3 setup, research presets and tester tools](checks/orb_v3/README.md) [V3.1 corrections and research](checks/orb_v31/README.md) [V3.2 qualification, metals presets and validation](checks/orb_v32/README.md) [V3.3 trading edge validation](checks/orb_v33/README.md)
 
 ## Install and check
 

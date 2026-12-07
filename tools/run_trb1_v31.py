@@ -10,11 +10,9 @@ import os
 from pathlib import Path
 import re
 import shutil
-import subprocess
-import time
 import xml.etree.ElementTree as ET
 
-from run_trb1_v3 import ROOT, SYMBOLS, PERIODS, digest, native_run, processes, research_input, stop_tester_launch
+from run_trb1_v3 import ROOT, SYMBOLS, PERIODS, digest, native_run, processes, research_input, tester_session
 
 CHECKS = ROOT / "checks/orb_v31"
 MODELS = ("ORB", "Momentum", "Retest", "Continuation", "FVG", "OrderBlock", "OTE", "SweepMSS",
@@ -137,7 +135,7 @@ ExpertParameters={preset.name}
 Symbol={symbol}
 Period=M5
 Model=4
-ExecutionMode=250
+ExecutionMode={getattr(args, "delay_ms", 250)}
 Optimization=1
 OptimizationCriterion=0
 FromDate={start}
@@ -159,19 +157,8 @@ ShutdownTerminal=1
         return list((tester / "logs").glob("*.log")) + list(tester.glob("Agent-*/logs/*.log"))
 
     starts = {file: file.stat().st_size for file in log_files()}
-    startup = subprocess.STARTUPINFO()
-    startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
-    startup.wShowWindow = 0
     print(f"START {symbol} matrix ({len(treatments)} treatments)", flush=True)
-    with subprocess.Popen([str(executable), "/portable", "/skipupdate", f"/config:{config}"],
-                          cwd=terminal,startupinfo=startup) as launch:
-        deadline = time.monotonic() + args.timeout
-        while time.monotonic() < deadline:
-            if report.is_file() and not processes(executable):
-                break
-            time.sleep(2)
-        else:
-            stop_tester_launch(executable, config, launch)
+    tester_session(executable, config, report, args.timeout)
     lines = []
     for path in sorted(log_files()):
         with path.open("rb") as stream:

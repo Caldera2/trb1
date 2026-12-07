@@ -36,6 +36,9 @@ bool V3Validate()
        !V32DemoIdentity(AccountInfoInteger(ACCOUNT_TRADE_MODE)==ACCOUNT_TRADE_MODE_DEMO,
                         AccountInfoInteger(ACCOUNT_LOGIN),AccountInfoString(ACCOUNT_SERVER),
                         InpV32DemoLogin,InpV32DemoServer))) return false;
+   if(InpV33ExitCase<0 || InpV33ExitCase>2 ||
+      (InpV33ExitCase!=0 && (!MQLInfoInteger(MQL_TESTER) || InpV31ResearchCase!=0 || InpV32ResearchCase!=0)))
+      return false;
    return V32ParseSettings();
 }
 bool V3Init()
@@ -60,9 +63,9 @@ bool V3Init()
       if(!(ch>='a' && ch<='z') && !(ch>='A' && ch<='Z') && !(ch>='0' && ch<='9') && ch!='_' && ch!='-')
          return false;
    }
-   if(MQLInfoInteger(MQL_OPTIMIZATION)) run+="_p"+IntegerToString(InpV31ResearchCase>0 ?
-                    InpV31ResearchCase : InpV32ResearchCase);
-   g_v3_file="TRB1_"+Key("")+"v32_"+run+".csv";
+   if(MQLInfoInteger(MQL_OPTIMIZATION)) run+="_p"+IntegerToString(
+      InpV31ResearchCase>0 ? InpV31ResearchCase : MathMax(InpV32ResearchCase,InpV33ExitCase));
+   g_v3_file="TRB1_"+Key("")+"v33_"+run+".csv";
    if(InpV3SMTSymbol!="" && !SymbolSelect(InpV3SMTSymbol,true))
    { Log(0,"V3 cannot select configured SMT comparison symbol"); return false; }
    if(!V3JournalOpen())
@@ -164,6 +167,11 @@ void V3Arbitrate(V3Signal &signals[],const MqlTick &tick,const datetime now)
    {
       V3SessionLevels(signals[i].session,levels);
       signals[i].occupant_score=occupied_score;
+      signals[i].decision_msc=tick.time_msc;
+      signals[i].decision_bid=tick.bid;
+      signals[i].decision_ask=tick.ask;
+      signals[i].decision_atr=g_v3_context.atr;
+      signals[i].decision_min_distance=MinStopDistance();
       string rejected=V3Quality(signals[i],g_v3_context,levels,tick);
       if(rejected!="") status[i]=rejected;
       else if(GlobalVariableCheck(V3PlanKey(signals[i].id,"z"))) status[i]="duplicate_setup";

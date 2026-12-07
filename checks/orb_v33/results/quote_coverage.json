@@ -1,0 +1,53 @@
+[
+  {
+    "symbol": "EURUSD",
+    "from": "2026.03.02",
+    "to_exclusive": "2026.04.01",
+    "server": "Headway-Demo",
+    "source": "MT5 script CopyTicksRange",
+    "price_currency": "USD",
+    "point": 1e-05,
+    "minimum_lot": 0.01,
+    "contract": 100000.0,
+    "stop_points": 0,
+    "missing_chunks": 1,
+    "sha256": "29253f0b4748a3053836234bcb0193c3bf2488fd761b918c3b824db77a9f9fee",
+    "ticks": 3811519,
+    "first_msc": 1772424000429,
+    "last_msc": 1775001596203
+  },
+  {
+    "symbol": "GBPUSD",
+    "from": "2026.03.02",
+    "to_exclusive": "2026.04.01",
+    "server": "Headway-Demo",
+    "source": "MT5 script CopyTicksRange",
+    "price_currency": "USD",
+    "point": 1e-05,
+    "minimum_lot": 0.01,
+    "contract": 100000.0,
+    "stop_points": 0,
+    "missing_chunks": 2,
+    "sha256": "67d9afbd7a5a3eade4fc51175ba39f5ceaadf7cfa16e79ad395e0d2e260153b6",
+    "ticks": 4535347,
+    "first_msc": 1772452800047,
+    "last_msc": 1775001598110
+  },
+  {
+    "symbol": "USDJPY",
+    "from": "2026.03.02",
+    "to_exclusive": "2026.04.01",
+    "server": "Headway-Demo",
+    "source": "MT5 script CopyTicksRange",
+    "price_currency": "JPY",
+    "point": 0.001,
+    "minimum_lot": 0.01,
+    "contract": 100000.0,
+    "stop_points": 0,
+    "missing_chunks": 2,
+    "sha256": "e3b70a51b96d1f583c1c5682e6482d07a1056600ec12df8d2e43b770c6c2a508",
+    "ticks": 3902441,
+    "first_msc": 1772452800047,
+    "last_msc": 1775001597706
+  }
+]

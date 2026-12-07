@@ -129,13 +129,16 @@ bool V3JournalOpen()
                 "gross","net","initial_risk","net_r","volume","exit_reason","order","first_r","second_r","trail_r",
                 "exit_price","mfe_r","mae_r","study_case","v32_case","qualification","exit_policy","session_id",
                 "planned_entry","eligibility_target","spread_to_risk","spread_to_reward","slippage_points",
-                "occupant_score","raid_price","raid_kind","raid_depth_atr","observations","cost");
+                "occupant_score","raid_price","raid_kind","raid_depth_atr","observations","cost",
+                "decision_msc","decision_bid","decision_ask","decision_atr","min_stop_distance","origin",
+                "session_end","reference","trigger","structural_stop","opened_msc","closed_msc","v33_exit_case");
    return FileSeek(g_v3_journal,0,SEEK_END);
 }
 void V3Audit(const string event,const datetime now,const V3Signal &s,const string status,
              const ulong position=0,const double gross=0,const double net=0,const double risk=0,
              const double volume=0,const string exit_reason="",const double exit_price=0,
-             const double mfe=0,const double mae=0,const long observations=0)
+             const double mfe=0,const double mae=0,const long observations=0,const long opened_msc=0,
+             const long closed_msc=0)
 {
    if(!V3JournalOpen()) return;
    FileWrite(g_v3_journal,event,TimeToString(now,TIME_DATE|TIME_SECONDS),_Symbol,(string)InpMagic,
@@ -148,7 +151,9 @@ void V3Audit(const string event,const datetime now,const V3Signal &s,const strin
              V32_MODE_NAMES[s.mode],V32_EXIT_NAMES[s.policy],s.session_id==0 ? "A" : "B",
              DoubleToString(s.planned_entry,_Digits),DoubleToString(s.eligible_target,_Digits),s.spread_r,
              s.spread_reward,event=="closed" && s.planned_entry>0 ? s.direction*(s.entry-s.planned_entry)/_Point : 0,
-             s.occupant_score,DoubleToString(s.raid_price,_Digits),s.raid_kind,s.raid_depth_r,observations,gross-net);
+             s.occupant_score,DoubleToString(s.raid_price,_Digits),s.raid_kind,s.raid_depth_r,observations,gross-net,
+             s.decision_msc,s.decision_bid,s.decision_ask,s.decision_atr,s.decision_min_distance,
+             (long)s.origin,(long)s.end,s.reference,s.trigger,s.invalidation,opened_msc,closed_msc,InpV33ExitCase);
 }
 void V31StartExcursion(const TradeRecord &r,const V3Signal &s);
 void V32ClosedExcursion(const TradeRecord &r,const V3Signal &s,double &mfe,double &mae,long &samples);
@@ -175,7 +180,8 @@ void V3Outcomes()
       double mfe=0,mae=0;
       long samples=0;
       V32ClosedExcursion(r,s,mfe,mae,samples);
-      V3Audit("closed",r.closed,s,"realized",r.id,r.gross,r.net,risk,r.vin,r.exit_reason,r.exit_price,mfe,mae,samples);
+      V3Audit("closed",r.closed,s,"realized",r.id,r.gross,r.net,risk,r.vin,r.exit_reason,r.exit_price,
+              mfe,mae,samples,r.opened_msc,r.closed_msc);
       V31StartExcursion(r,s);
       FileFlush(g_v3_journal);
       Save(PositionKey(r.id,"V3Logged"),1);

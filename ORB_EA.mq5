@@ -1,5 +1,5 @@
 #property strict
-#property version "3.20"
+#property version "3.30"
 #property description "Opening Range Breakout and TRB1 V3 strategy research."
 #include <Trade/Trade.mqh>
 #include <ORB_Common.mqh>
@@ -186,6 +186,7 @@ input int InpV32ResearchCase=0;                   // Tester-only treatment
 input bool InpV32JournalTrace=false;              // Detailed diagnostics and post-cancellation quotes
 input long InpV32DemoLogin=0;                     // Dedicated demo login for V3 execution
 input string InpV32DemoServer="";                 // Dedicated demo server for V3 execution
+input int InpV33ExitCase=0;                       // Tester: 0 preset, 1 liquidity, 2 volatility trail
 
 // ---------------- Logger ----------------
 void Log(const int level,const string message)
