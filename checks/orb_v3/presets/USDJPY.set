@@ -1,0 +1,16 @@
+; TRB1 V3 research settings for USDJPY M5
+InpEntryModel=4
+InpSignalTF=5
+InpTouchEntry=false
+InpMaxTrades=1
+InpRiskPercent=0.5
+InpMaxDailyLoss=2.0
+InpEMAFilter=false
+InpNewsFilter=false
+InpICTMinAgreement=1
+InpV3Score=65
+InpV3AdvancedMask=511
+InpV3SMTSymbol=EURUSD
+InpV3SMTInverse=true
+InpV3AllowDemo=false
+InpV3JournalRun=forward_USDJPY

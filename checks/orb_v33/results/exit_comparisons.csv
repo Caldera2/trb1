@@ -1,0 +1,922 @@
+window,symbol,strategy,treatment,control,matched,control_unmatched,treatment_unmatched,mean_delta_r,delta_ci_low,delta_ci_high,days,median_delta_r,three_largest_share_of_gross_gain,mean_r_without_three_largest_improvements
+V3.2 august,EURUSD,All,liquidity,adaptive,4,0,0,0.127279,,,4,-0.040577,1.0,-1.146135
+V3.2 august,EURUSD,Momentum,liquidity,adaptive,1,0,0,-1.144444,,,1,-1.144444,,-1.144444
+V3.2 august,EURUSD,ORB,liquidity,adaptive,1,0,0,1.738095,,,1,1.738095,1.0,
+V3.2 august,EURUSD,RejectionBlock,liquidity,adaptive,1,0,0,-1.147826,,,1,-1.147826,,-1.147826
+V3.2 august,EURUSD,SweepMSS,liquidity,adaptive,1,0,0,1.063291,,,1,1.063291,1.0,
+V3.2 august,EURUSD,All,volatility_trail,adaptive,4,0,0,0.484422,,,4,0.948312,1.0,-1.147826
+V3.2 august,EURUSD,Momentum,volatility_trail,adaptive,1,0,0,1.188889,,,1,1.188889,1.0,
+V3.2 august,EURUSD,ORB,volatility_trail,adaptive,1,0,0,0.833333,,,1,0.833333,1.0,
+V3.2 august,EURUSD,RejectionBlock,volatility_trail,adaptive,1,0,0,-1.147826,,,1,-1.147826,,-1.147826
+V3.2 august,EURUSD,SweepMSS,volatility_trail,adaptive,1,0,0,1.063291,,,1,1.063291,1.0,
+V3.2 august,EURUSD,All,volatility_trail,liquidity,4,0,0,0.357143,,,4,0.0,1.0,-0.301587
+V3.2 august,EURUSD,Momentum,volatility_trail,liquidity,1,0,0,2.333333,,,1,2.333333,1.0,
+V3.2 august,EURUSD,ORB,volatility_trail,liquidity,1,0,0,-0.904762,,,1,-0.904762,,-0.904762
+V3.2 august,EURUSD,RejectionBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,EURUSD,SweepMSS,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,GBPUSD,All,liquidity,adaptive,4,3,3,0.035601,,,4,-0.18705,1.0,-0.256236
+V3.2 august,GBPUSD,Judas,liquidity,adaptive,0,1,1,,,,0,,,
+V3.2 august,GBPUSD,MMSM,liquidity,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+V3.2 august,GBPUSD,Momentum,liquidity,adaptive,2,0,0,-0.384354,,,2,-0.384354,,-0.384354
+V3.2 august,GBPUSD,ORB,liquidity,adaptive,1,1,1,0.0,,,1,0.0,,0.0
+V3.2 august,GBPUSD,SMT,liquidity,adaptive,0,1,1,,,,0,,,
+V3.2 august,GBPUSD,All,volatility_trail,adaptive,4,3,3,0.035601,,,4,-0.18705,1.0,-0.256236
+V3.2 august,GBPUSD,Judas,volatility_trail,adaptive,0,1,1,,,,0,,,
+V3.2 august,GBPUSD,MMSM,volatility_trail,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+V3.2 august,GBPUSD,Momentum,volatility_trail,adaptive,2,0,0,-0.384354,,,2,-0.384354,,-0.384354
+V3.2 august,GBPUSD,ORB,volatility_trail,adaptive,1,1,1,0.0,,,1,0.0,,0.0
+V3.2 august,GBPUSD,SMT,volatility_trail,adaptive,0,1,1,,,,0,,,
+V3.2 august,GBPUSD,All,volatility_trail,liquidity,7,0,0,0.0,0.0,0.0,7,0.0,,0.0
+V3.2 august,GBPUSD,Judas,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,GBPUSD,MMSM,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,GBPUSD,Momentum,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 august,GBPUSD,ORB,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 august,GBPUSD,SMT,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,USDJPY,All,liquidity,adaptive,5,1,1,1.168357,-0.064253,2.400967,5,0.0,1.0,-0.053544
+V3.2 august,USDJPY,Momentum,liquidity,adaptive,0,1,1,,,,0,,,
+V3.2 august,USDJPY,ORB,liquidity,adaptive,4,0,0,1.460446,,,4,1.321029,1.0,-0.080317
+V3.2 august,USDJPY,RejectionBlock,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,USDJPY,All,volatility_trail,adaptive,5,1,1,1.168357,-0.064253,2.400967,5,0.0,1.0,-0.053544
+V3.2 august,USDJPY,Momentum,volatility_trail,adaptive,0,1,1,,,,0,,,
+V3.2 august,USDJPY,ORB,volatility_trail,adaptive,4,0,0,1.460446,,,4,1.321029,1.0,-0.080317
+V3.2 august,USDJPY,RejectionBlock,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,USDJPY,All,volatility_trail,liquidity,6,0,0,0.0,0.0,0.0,6,0.0,,0.0
+V3.2 august,USDJPY,Momentum,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,USDJPY,ORB,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+V3.2 august,USDJPY,RejectionBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,All,liquidity,adaptive,17,1,1,0.167424,-0.074166,0.408868,17,0.0,0.748359,-0.007868
+V3.2 march,EURUSD,Continuation,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,FVG,liquidity,adaptive,0,1,1,,,,0,,,
+V3.2 march,EURUSD,Judas,liquidity,adaptive,3,0,0,-0.368085,,,3,0.0,,-0.368085
+V3.2 march,EURUSD,Momentum,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,ORB,liquidity,adaptive,5,0,0,0.436097,0.126531,0.77736,5,0.632653,1.0,0.0
+V3.2 march,EURUSD,OTE,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,PowerOfThree,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,RejectionBlock,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,Retest,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,EURUSD,SMT,liquidity,adaptive,1,0,0,1.408537,,,1,1.408537,1.0,
+V3.2 march,EURUSD,SweepMSS,liquidity,adaptive,1,0,0,0.361446,,,1,0.361446,1.0,
+V3.2 march,EURUSD,All,volatility_trail,adaptive,17,1,1,0.167424,-0.074166,0.408868,17,0.0,0.748359,-0.007868
+V3.2 march,EURUSD,Continuation,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,FVG,volatility_trail,adaptive,0,1,1,,,,0,,,
+V3.2 march,EURUSD,Judas,volatility_trail,adaptive,3,0,0,-0.368085,,,3,0.0,,-0.368085
+V3.2 march,EURUSD,Momentum,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,ORB,volatility_trail,adaptive,5,0,0,0.436097,0.126531,0.77736,5,0.632653,1.0,0.0
+V3.2 march,EURUSD,OTE,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,PowerOfThree,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,RejectionBlock,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,Retest,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,EURUSD,SMT,volatility_trail,adaptive,1,0,0,1.408537,,,1,1.408537,1.0,
+V3.2 march,EURUSD,SweepMSS,volatility_trail,adaptive,1,0,0,0.361446,,,1,0.361446,1.0,
+V3.2 march,EURUSD,All,volatility_trail,liquidity,18,0,0,0.0,0.0,0.0,18,0.0,,0.0
+V3.2 march,EURUSD,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,Judas,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+V3.2 march,EURUSD,Momentum,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,ORB,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+V3.2 march,EURUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,PowerOfThree,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,RejectionBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,Retest,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,EURUSD,SMT,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,EURUSD,SweepMSS,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,GBPUSD,All,liquidity,adaptive,14,3,3,0.664687,-0.051075,1.517588,14,0.0,0.789049,-0.023947
+V3.2 march,GBPUSD,Judas,liquidity,adaptive,0,1,1,,,,0,,,
+V3.2 march,GBPUSD,Momentum,liquidity,adaptive,3,0,0,1.291228,,,3,0.522105,1.0,0.0
+V3.2 march,GBPUSD,ORB,liquidity,adaptive,4,0,0,-0.70542,,,4,-0.91084,,-0.70542
+V3.2 march,GBPUSD,OTE,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,GBPUSD,RejectionBlock,liquidity,adaptive,3,2,2,1.654605,,,3,1.746032,1.0,
+V3.2 march,GBPUSD,Retest,liquidity,adaptive,1,0,0,3.289796,,,1,3.289796,1.0,
+V3.2 march,GBPUSD,SMT,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,GBPUSD,All,volatility_trail,adaptive,14,3,3,0.664687,-0.051075,1.517588,14,0.0,0.789049,-0.023947
+V3.2 march,GBPUSD,Judas,volatility_trail,adaptive,0,1,1,,,,0,,,
+V3.2 march,GBPUSD,Momentum,volatility_trail,adaptive,3,0,0,1.291228,,,3,0.522105,1.0,0.0
+V3.2 march,GBPUSD,ORB,volatility_trail,adaptive,4,0,0,-0.70542,,,4,-0.91084,,-0.70542
+V3.2 march,GBPUSD,OTE,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,GBPUSD,RejectionBlock,volatility_trail,adaptive,3,2,2,1.654605,,,3,1.746032,1.0,
+V3.2 march,GBPUSD,Retest,volatility_trail,adaptive,1,0,0,3.289796,,,1,3.289796,1.0,
+V3.2 march,GBPUSD,SMT,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,GBPUSD,All,volatility_trail,liquidity,17,0,0,0.0,0.0,0.0,17,0.0,,0.0
+V3.2 march,GBPUSD,Judas,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,GBPUSD,Momentum,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+V3.2 march,GBPUSD,ORB,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+V3.2 march,GBPUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,GBPUSD,RejectionBlock,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+V3.2 march,GBPUSD,Retest,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,GBPUSD,SMT,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,USDJPY,All,liquidity,adaptive,11,0,0,-0.099811,-0.488423,0.25672,11,0.0,1.0,-0.278876
+V3.2 march,USDJPY,Continuation,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,USDJPY,Momentum,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,USDJPY,ORB,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,USDJPY,RejectionBlock,liquidity,adaptive,4,0,0,-0.045902,,,4,0.0,1.0,-0.390102
+V3.2 march,USDJPY,Retest,liquidity,adaptive,1,0,0,0.425263,,,1,0.425263,1.0,
+V3.2 march,USDJPY,SMT,liquidity,adaptive,2,0,0,-0.669789,,,2,-0.669789,,-0.669789
+V3.2 march,USDJPY,All,volatility_trail,adaptive,11,0,0,0.138,-0.258545,0.488783,11,0.0,1.0,-0.146288
+V3.2 march,USDJPY,Continuation,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,USDJPY,Momentum,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,USDJPY,ORB,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,USDJPY,RejectionBlock,volatility_trail,adaptive,4,0,0,-0.045902,,,4,0.0,1.0,-0.390102
+V3.2 march,USDJPY,Retest,volatility_trail,adaptive,1,0,0,0.425263,,,1,0.425263,1.0,
+V3.2 march,USDJPY,SMT,volatility_trail,adaptive,2,0,0,0.638173,,,2,0.638173,1.0,0.0
+V3.2 march,USDJPY,All,volatility_trail,liquidity,11,0,0,0.237811,0.0,0.713434,11,0.0,1.0,0.0
+V3.2 march,USDJPY,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,USDJPY,Momentum,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,USDJPY,ORB,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,USDJPY,RejectionBlock,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+V3.2 march,USDJPY,Retest,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,USDJPY,SMT,volatility_trail,liquidity,2,0,0,1.307963,,,2,1.307963,1.0,0.0
+V3.2 march extended,EURUSD,All,liquidity,adaptive,30,1,1,0.047974,-0.188233,0.283728,21,0.0,0.60377,-0.115312
+V3.2 march extended,EURUSD,Continuation,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,FVG,liquidity,adaptive,2,0,0,-0.311756,,,2,-0.311756,1.0,-1.075893
+V3.2 march extended,EURUSD,Judas,liquidity,adaptive,3,0,0,-0.368085,,,3,0.0,,-0.368085
+V3.2 march extended,EURUSD,Momentum,liquidity,adaptive,2,0,0,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,ORB,liquidity,adaptive,8,0,0,0.19084,-0.033697,0.415878,6,0.177427,0.860037,-0.130753
+V3.2 march extended,EURUSD,OTE,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,PowerOfThree,liquidity,adaptive,2,0,0,-0.352459,,,2,-0.352459,,-0.352459
+V3.2 march extended,EURUSD,RejectionBlock,liquidity,adaptive,7,0,0,-0.09483,-0.735821,0.51455,6,0.0,1.0,-0.36791
+V3.2 march extended,EURUSD,Retest,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march extended,EURUSD,SMT,liquidity,adaptive,2,0,0,1.504497,,,2,1.504497,1.0,
+V3.2 march extended,EURUSD,SweepMSS,liquidity,adaptive,0,1,1,,,,0,,,
+V3.2 march extended,EURUSD,All,volatility_trail,adaptive,28,3,3,-0.206775,-0.51288,0.102099,20,0.0,0.74961,-0.349843
+V3.2 march extended,EURUSD,Continuation,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,FVG,volatility_trail,adaptive,1,1,1,-1.075893,,,1,-1.075893,,-1.075893
+V3.2 march extended,EURUSD,Judas,volatility_trail,adaptive,3,0,0,-0.368085,,,3,0.0,,-0.368085
+V3.2 march extended,EURUSD,Momentum,volatility_trail,adaptive,2,0,0,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,ORB,volatility_trail,adaptive,8,0,0,0.19084,-0.033697,0.415878,6,0.177427,0.860037,-0.130753
+V3.2 march extended,EURUSD,OTE,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,PowerOfThree,volatility_trail,adaptive,2,0,0,-0.352459,,,2,-0.352459,,-0.352459
+V3.2 march extended,EURUSD,RejectionBlock,volatility_trail,adaptive,6,1,1,-0.36791,-0.886591,0.0,5,0.0,,-0.36791
+V3.2 march extended,EURUSD,Retest,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march extended,EURUSD,SMT,volatility_trail,adaptive,2,0,0,-1.111942,,,2,-1.111942,1.0,-3.63242
+V3.2 march extended,EURUSD,SweepMSS,volatility_trail,adaptive,0,1,1,,,,0,,,
+V3.2 march extended,EURUSD,All,volatility_trail,liquidity,29,2,2,-0.180444,-0.541332,0.0,20,0.0,,-0.180444
+V3.2 march extended,EURUSD,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,FVG,volatility_trail,liquidity,1,1,1,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,Judas,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+V3.2 march extended,EURUSD,Momentum,volatility_trail,liquidity,2,0,0,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,ORB,volatility_trail,liquidity,8,0,0,0.0,0.0,0.0,6,0.0,,0.0
+V3.2 march extended,EURUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march extended,EURUSD,PowerOfThree,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march extended,EURUSD,RejectionBlock,volatility_trail,liquidity,6,1,1,0.0,0.0,0.0,5,0.0,,0.0
+V3.2 march extended,EURUSD,Retest,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march extended,EURUSD,SMT,volatility_trail,liquidity,2,0,0,-2.616438,,,2,-2.616438,,-2.616438
+V3.2 march extended,EURUSD,SweepMSS,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,EURUSD,All,liquidity,adaptive,66,44,44,0.17101,-0.05631,0.438344,66,0.0,0.495092,0.001234
+cached,EURUSD,Continuation,liquidity,adaptive,3,2,2,0.0,,,3,0.0,,0.0
+cached,EURUSD,FVG,liquidity,adaptive,1,0,0,0.258503,,,1,0.258503,1.0,
+cached,EURUSD,Judas,liquidity,adaptive,4,5,5,0.291327,,,4,0.0,1.0,-0.368085
+cached,EURUSD,Momentum,liquidity,adaptive,19,8,8,0.1459,-0.332865,0.738724,19,0.0,0.910167,-0.253295
+cached,EURUSD,ORB,liquidity,adaptive,19,11,11,-0.020301,-0.267357,0.214338,19,0.0,0.662042,-0.158482
+cached,EURUSD,OTE,liquidity,adaptive,0,1,1,,,,0,,,
+cached,EURUSD,PowerOfThree,liquidity,adaptive,6,2,2,0.399086,-0.525236,1.919852,6,-0.278208,1.0,-0.377915
+cached,EURUSD,RejectionBlock,liquidity,adaptive,6,6,6,0.057787,0.0,0.173362,6,0.0,1.0,0.0
+cached,EURUSD,Retest,liquidity,adaptive,2,1,1,0.0,,,2,0.0,,0.0
+cached,EURUSD,SMT,liquidity,adaptive,2,3,3,1.835965,,,2,1.835965,1.0,
+cached,EURUSD,SweepMSS,liquidity,adaptive,4,5,5,0.265823,,,4,0.0,1.0,0.0
+cached,EURUSD,All,volatility_trail,adaptive,74,36,36,0.135942,-0.063974,0.349767,74,0.0,0.443932,-0.001715
+cached,EURUSD,Continuation,volatility_trail,adaptive,3,2,2,0.0,,,3,0.0,,0.0
+cached,EURUSD,FVG,volatility_trail,adaptive,1,0,0,0.258503,,,1,0.258503,1.0,
+cached,EURUSD,Judas,volatility_trail,adaptive,4,5,5,0.291327,,,4,0.0,1.0,-0.368085
+cached,EURUSD,Momentum,volatility_trail,adaptive,22,5,5,0.105731,-0.246494,0.614021,22,0.0,0.881946,-0.219188
+cached,EURUSD,ORB,volatility_trail,adaptive,20,10,10,-0.022627,-0.245274,0.196569,20,0.0,0.662042,-0.15309
+cached,EURUSD,OTE,volatility_trail,adaptive,0,1,1,,,,0,,,
+cached,EURUSD,PowerOfThree,volatility_trail,adaptive,6,2,2,0.399086,-0.525236,1.919852,6,-0.278208,1.0,-0.377915
+cached,EURUSD,RejectionBlock,volatility_trail,adaptive,8,4,4,-0.100138,-0.430435,0.130021,8,0.0,1.0,-0.163975
+cached,EURUSD,Retest,volatility_trail,adaptive,3,0,0,0.0,,,3,0.0,,0.0
+cached,EURUSD,SMT,volatility_trail,adaptive,2,3,3,1.835965,,,2,1.835965,1.0,
+cached,EURUSD,SweepMSS,volatility_trail,adaptive,5,4,4,0.299405,0.0,0.724722,5,0.0,1.0,0.0
+cached,EURUSD,All,volatility_trail,liquidity,102,8,8,-0.024318,-0.097065,0.046569,102,0.0,1.0,-0.047661
+cached,EURUSD,Continuation,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+cached,EURUSD,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,EURUSD,Judas,volatility_trail,liquidity,9,0,0,0.0,0.0,0.0,9,0.0,,0.0
+cached,EURUSD,Momentum,volatility_trail,liquidity,24,3,3,-0.065652,-0.350374,0.197917,24,0.0,1.0,-0.169955
+cached,EURUSD,ORB,volatility_trail,liquidity,29,1,1,-0.031199,-0.093596,0.0,29,0.0,,-0.031199
+cached,EURUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,EURUSD,PowerOfThree,volatility_trail,liquidity,8,0,0,0.0,0.0,0.0,8,0.0,,0.0
+cached,EURUSD,RejectionBlock,volatility_trail,liquidity,10,2,2,0.0,0.0,0.0,10,0.0,,0.0
+cached,EURUSD,Retest,volatility_trail,liquidity,2,1,1,0.0,,,2,0.0,,0.0
+cached,EURUSD,SMT,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+cached,EURUSD,SweepMSS,volatility_trail,liquidity,8,1,1,0.0,0.0,0.0,8,0.0,,0.0
+cached | 2026 exploratory,EURUSD,All,liquidity,adaptive,49,35,35,0.18417,-0.124314,0.549572,49,0.0,0.612151,-0.047491
+cached | 2026 exploratory,EURUSD,Continuation,liquidity,adaptive,3,2,2,0.0,,,3,0.0,,0.0
+cached | 2026 exploratory,EURUSD,FVG,liquidity,adaptive,1,0,0,0.258503,,,1,0.258503,1.0,
+cached | 2026 exploratory,EURUSD,Judas,liquidity,adaptive,4,2,2,0.291327,,,4,0.0,1.0,-0.368085
+cached | 2026 exploratory,EURUSD,Momentum,liquidity,adaptive,15,6,6,0.168256,-0.395839,0.98036,15,0.0,1.0,-0.348208
+cached | 2026 exploratory,EURUSD,ORB,liquidity,adaptive,15,10,10,-0.110374,-0.400429,0.153637,15,0.0,1.0,-0.30277
+cached | 2026 exploratory,EURUSD,OTE,liquidity,adaptive,0,1,1,,,,0,,,
+cached | 2026 exploratory,EURUSD,PowerOfThree,liquidity,adaptive,3,2,2,1.304574,,,3,0.0,1.0,-0.185185
+cached | 2026 exploratory,EURUSD,RejectionBlock,liquidity,adaptive,4,5,5,0.086681,,,4,0.0,1.0,0.0
+cached | 2026 exploratory,EURUSD,Retest,liquidity,adaptive,1,1,1,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,EURUSD,SMT,liquidity,adaptive,1,3,3,1.408537,,,1,1.408537,1.0,
+cached | 2026 exploratory,EURUSD,SweepMSS,liquidity,adaptive,2,3,3,0.531646,,,2,0.531646,1.0,0.0
+cached | 2026 exploratory,EURUSD,All,volatility_trail,adaptive,56,28,28,0.150517,-0.093417,0.480035,56,0.0,0.538536,-0.033067
+cached | 2026 exploratory,EURUSD,Continuation,volatility_trail,adaptive,3,2,2,0.0,,,3,0.0,,0.0
+cached | 2026 exploratory,EURUSD,FVG,volatility_trail,adaptive,1,0,0,0.258503,,,1,0.258503,1.0,
+cached | 2026 exploratory,EURUSD,Judas,volatility_trail,adaptive,4,2,2,0.291327,,,4,0.0,1.0,-0.368085
+cached | 2026 exploratory,EURUSD,Momentum,volatility_trail,adaptive,17,4,4,0.159376,-0.259598,0.731918,17,0.0,0.945633,-0.27009
+cached | 2026 exploratory,EURUSD,ORB,volatility_trail,adaptive,16,9,9,-0.107651,-0.360533,0.139653,16,0.0,1.0,-0.28462
+cached | 2026 exploratory,EURUSD,OTE,volatility_trail,adaptive,0,1,1,,,,0,,,
+cached | 2026 exploratory,EURUSD,PowerOfThree,volatility_trail,adaptive,3,2,2,1.304574,,,3,0.0,1.0,-0.185185
+cached | 2026 exploratory,EURUSD,RejectionBlock,volatility_trail,adaptive,6,3,3,-0.133517,-0.573913,0.173362,6,0.0,1.0,-0.229565
+cached | 2026 exploratory,EURUSD,Retest,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 exploratory,EURUSD,SMT,volatility_trail,adaptive,1,3,3,1.408537,,,1,1.408537,1.0,
+cached | 2026 exploratory,EURUSD,SweepMSS,volatility_trail,adaptive,3,2,2,0.499009,,,3,0.433735,1.0,0.0
+cached | 2026 exploratory,EURUSD,All,volatility_trail,liquidity,77,7,7,-0.024011,-0.116883,0.077566,77,0.0,1.0,-0.055028
+cached | 2026 exploratory,EURUSD,Continuation,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+cached | 2026 exploratory,EURUSD,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,EURUSD,Judas,volatility_trail,liquidity,6,0,0,0.0,0.0,0.0,6,0.0,,0.0
+cached | 2026 exploratory,EURUSD,Momentum,volatility_trail,liquidity,19,2,2,-0.049688,-0.399063,0.368421,19,0.0,1.0,-0.182078
+cached | 2026 exploratory,EURUSD,ORB,volatility_trail,liquidity,24,1,1,-0.037698,-0.113095,0.0,24,0.0,,-0.037698
+cached | 2026 exploratory,EURUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,EURUSD,PowerOfThree,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+cached | 2026 exploratory,EURUSD,RejectionBlock,volatility_trail,liquidity,7,2,2,0.0,0.0,0.0,7,0.0,,0.0
+cached | 2026 exploratory,EURUSD,Retest,volatility_trail,liquidity,1,1,1,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,EURUSD,SMT,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+cached | 2026 exploratory,EURUSD,SweepMSS,volatility_trail,liquidity,4,1,1,0.0,,,4,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,All,liquidity,adaptive,17,9,9,0.133079,-0.128832,0.482005,17,0.0,0.816119,-0.090781
+cached | 2026 previously uninspected months,EURUSD,Judas,liquidity,adaptive,0,3,3,,,,0,,,
+cached | 2026 previously uninspected months,EURUSD,Momentum,liquidity,adaptive,4,2,2,0.062066,,,4,0.150219,1.0,-0.273913
+cached | 2026 previously uninspected months,EURUSD,ORB,liquidity,adaptive,4,1,1,0.317473,,,4,0.313187,1.0,0.0
+cached | 2026 previously uninspected months,EURUSD,PowerOfThree,liquidity,adaptive,3,0,0,-0.506402,,,3,-0.626016,,-0.506402
+cached | 2026 previously uninspected months,EURUSD,RejectionBlock,liquidity,adaptive,2,1,1,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,Retest,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,SMT,liquidity,adaptive,1,0,0,2.263393,,,1,2.263393,1.0,
+cached | 2026 previously uninspected months,EURUSD,SweepMSS,liquidity,adaptive,2,2,2,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,All,volatility_trail,adaptive,18,8,8,0.090598,-0.183477,0.444188,18,0.0,0.876977,-0.126835
+cached | 2026 previously uninspected months,EURUSD,Judas,volatility_trail,adaptive,0,3,3,,,,0,,,
+cached | 2026 previously uninspected months,EURUSD,Momentum,volatility_trail,adaptive,5,1,1,-0.076663,-0.394924,0.231163,5,0.0,1.0,-0.219742
+cached | 2026 previously uninspected months,EURUSD,ORB,volatility_trail,adaptive,4,1,1,0.317473,,,4,0.313187,1.0,0.0
+cached | 2026 previously uninspected months,EURUSD,PowerOfThree,volatility_trail,adaptive,3,0,0,-0.506402,,,3,-0.626016,,-0.506402
+cached | 2026 previously uninspected months,EURUSD,RejectionBlock,volatility_trail,adaptive,2,1,1,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,Retest,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,SMT,volatility_trail,adaptive,1,0,0,2.263393,,,1,2.263393,1.0,
+cached | 2026 previously uninspected months,EURUSD,SweepMSS,volatility_trail,adaptive,2,2,2,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,All,volatility_trail,liquidity,25,1,1,-0.025263,-0.075789,0.0,25,0.0,,-0.025263
+cached | 2026 previously uninspected months,EURUSD,Judas,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,Momentum,volatility_trail,liquidity,5,1,1,-0.126316,-0.378947,0.0,5,0.0,,-0.126316
+cached | 2026 previously uninspected months,EURUSD,ORB,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,PowerOfThree,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,RejectionBlock,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,Retest,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,SMT,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,EURUSD,SweepMSS,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+cached,GBPUSD,All,liquidity,adaptive,88,48,48,0.175247,-0.034731,0.408191,88,0.0,0.25247,0.06917
+cached,GBPUSD,Continuation,liquidity,adaptive,3,0,0,-0.375758,,,3,0.0,,-0.375758
+cached,GBPUSD,IFVG,liquidity,adaptive,0,1,1,,,,0,,,
+cached,GBPUSD,Judas,liquidity,adaptive,5,6,6,0.051701,0.0,0.155102,5,0.0,1.0,0.0
+cached,GBPUSD,MMSM,liquidity,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+cached,GBPUSD,MitigationBlock,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached,GBPUSD,Momentum,liquidity,adaptive,17,9,9,0.191367,-0.205323,0.716126,17,0.0,0.809204,-0.177691
+cached,GBPUSD,ORB,liquidity,adaptive,22,11,11,0.075744,-0.347659,0.518501,22,0.0,0.824593,-0.270176
+cached,GBPUSD,OTE,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached,GBPUSD,PowerOfThree,liquidity,adaptive,4,1,1,0.733824,,,4,0.678363,1.0,0.0
+cached,GBPUSD,RejectionBlock,liquidity,adaptive,14,8,8,0.488555,-0.054377,1.124508,14,0.0,0.776723,-0.022136
+cached,GBPUSD,Retest,liquidity,adaptive,2,1,1,1.631519,,,2,1.631519,1.0,0.0
+cached,GBPUSD,SMT,liquidity,adaptive,9,8,8,-0.413041,-0.822715,-0.070703,9,0.0,1.0,-0.493937
+cached,GBPUSD,SweepMSS,liquidity,adaptive,9,3,3,0.126566,-0.678514,1.012716,9,0.0,1.0,-0.765749
+cached,GBPUSD,All,volatility_trail,adaptive,105,31,31,0.123208,-0.033915,0.298377,105,0.0,0.237685,0.040575
+cached,GBPUSD,Continuation,volatility_trail,adaptive,2,1,1,-0.563636,,,2,-0.563636,,-0.563636
+cached,GBPUSD,IFVG,volatility_trail,adaptive,0,1,1,,,,0,,,
+cached,GBPUSD,Judas,volatility_trail,adaptive,7,4,4,0.104156,0.0,0.23861,7,0.0,1.0,0.0
+cached,GBPUSD,MMSM,volatility_trail,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+cached,GBPUSD,MitigationBlock,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached,GBPUSD,Momentum,volatility_trail,adaptive,21,5,5,0.044685,-0.255266,0.452031,21,0.0,0.849255,-0.225467
+cached,GBPUSD,ORB,volatility_trail,adaptive,24,9,9,-0.099799,-0.375839,0.17883,24,0.0,0.745949,-0.275281
+cached,GBPUSD,OTE,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached,GBPUSD,PowerOfThree,volatility_trail,adaptive,4,1,1,0.121857,,,4,0.0,1.0,-0.05
+cached,GBPUSD,RejectionBlock,volatility_trail,adaptive,18,4,4,0.52594,0.057647,1.01917,18,0.145062,0.577716,0.178716
+cached,GBPUSD,Retest,volatility_trail,adaptive,3,0,0,0.742441,,,3,0.0,1.0,-0.517857
+cached,GBPUSD,SMT,volatility_trail,adaptive,12,5,5,-0.126,-0.55022,0.337727,12,0.0,1.0,-0.441186
+cached,GBPUSD,SweepMSS,volatility_trail,adaptive,11,1,1,0.291905,-0.360918,0.935589,11,0.0,0.788348,-0.273408
+cached,GBPUSD,All,volatility_trail,liquidity,114,22,22,-0.049195,-0.155081,0.066572,114,0.0,0.992886,-0.119739
+cached,GBPUSD,Continuation,volatility_trail,liquidity,2,1,1,0.0,,,2,0.0,,0.0
+cached,GBPUSD,IFVG,volatility_trail,liquidity,0,1,1,,,,0,,,
+cached,GBPUSD,Judas,volatility_trail,liquidity,9,2,2,0.0,0.0,0.0,9,0.0,,0.0
+cached,GBPUSD,MMSM,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,GBPUSD,MitigationBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,GBPUSD,Momentum,volatility_trail,liquidity,20,6,6,0.071567,-0.15248,0.414681,20,0.0,1.0,-0.080253
+cached,GBPUSD,ORB,volatility_trail,liquidity,31,2,2,-0.254734,-0.541765,-0.032258,31,0.0,,-0.254734
+cached,GBPUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,GBPUSD,PowerOfThree,volatility_trail,liquidity,5,0,0,-0.489574,-1.181003,0.0,5,0.0,,-0.489574
+cached,GBPUSD,RejectionBlock,volatility_trail,liquidity,18,4,4,-0.060345,-0.181034,0.0,18,0.0,,-0.060345
+cached,GBPUSD,Retest,volatility_trail,liquidity,2,1,1,0.0,,,2,0.0,,0.0
+cached,GBPUSD,SMT,volatility_trail,liquidity,14,3,3,0.196765,0.0,0.590296,14,0.0,1.0,0.0
+cached,GBPUSD,SweepMSS,volatility_trail,liquidity,10,2,2,0.16366,-0.078082,0.591589,10,0.0,1.0,-0.048801
+cached | 2026 exploratory,GBPUSD,All,liquidity,adaptive,60,35,35,0.21762,-0.070772,0.503442,60,0.0,0.340649,0.061666
+cached | 2026 exploratory,GBPUSD,Continuation,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,IFVG,liquidity,adaptive,0,1,1,,,,0,,,
+cached | 2026 exploratory,GBPUSD,Judas,liquidity,adaptive,4,4,4,0.064626,,,4,0.0,1.0,0.0
+cached | 2026 exploratory,GBPUSD,MMSM,liquidity,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+cached | 2026 exploratory,GBPUSD,MitigationBlock,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,Momentum,liquidity,adaptive,12,5,5,0.287595,-0.286934,0.97957,12,0.0,0.939805,-0.249435
+cached | 2026 exploratory,GBPUSD,ORB,liquidity,adaptive,15,10,10,-0.025734,-0.515096,0.605403,15,0.0,1.0,-0.507664
+cached | 2026 exploratory,GBPUSD,OTE,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,PowerOfThree,liquidity,adaptive,3,1,1,0.978432,,,3,1.356725,1.0,0.0
+cached | 2026 exploratory,GBPUSD,RejectionBlock,liquidity,adaptive,8,4,4,0.475946,-0.252797,1.422942,8,0.0,1.0,-0.23125
+cached | 2026 exploratory,GBPUSD,Retest,liquidity,adaptive,2,1,1,1.631519,,,2,1.631519,1.0,0.0
+cached | 2026 exploratory,GBPUSD,SMT,liquidity,adaptive,5,7,7,-0.336118,-0.871602,0.0,5,0.0,,-0.336118
+cached | 2026 exploratory,GBPUSD,SweepMSS,liquidity,adaptive,6,2,2,0.082863,-0.906065,1.127435,6,-0.478972,1.0,-0.854059
+cached | 2026 exploratory,GBPUSD,All,volatility_trail,adaptive,75,20,20,0.150028,-0.04053,0.359915,75,0.0,0.308208,0.034083
+cached | 2026 exploratory,GBPUSD,Continuation,volatility_trail,adaptive,1,1,1,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,IFVG,volatility_trail,adaptive,0,1,1,,,,0,,,
+cached | 2026 exploratory,GBPUSD,Judas,volatility_trail,adaptive,6,2,2,0.121515,0.0,0.278378,6,0.0,1.0,0.0
+cached | 2026 exploratory,GBPUSD,MMSM,volatility_trail,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+cached | 2026 exploratory,GBPUSD,MitigationBlock,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,Momentum,volatility_trail,adaptive,15,2,2,0.139086,-0.265589,0.610939,15,0.0,0.93138,-0.238803
+cached | 2026 exploratory,GBPUSD,ORB,volatility_trail,adaptive,17,8,8,-0.154477,-0.484416,0.224931,17,0.0,0.8863,-0.429417
+cached | 2026 exploratory,GBPUSD,OTE,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,PowerOfThree,volatility_trail,adaptive,3,1,1,0.162476,,,3,0.0,1.0,-0.075
+cached | 2026 exploratory,GBPUSD,RejectionBlock,volatility_trail,adaptive,11,1,1,0.64526,0.057814,1.376167,11,0.290123,0.758496,0.104644
+cached | 2026 exploratory,GBPUSD,Retest,volatility_trail,adaptive,3,0,0,0.742441,,,3,0.0,1.0,-0.517857
+cached | 2026 exploratory,GBPUSD,SMT,volatility_trail,adaptive,8,4,4,-0.278741,-0.686823,0.134743,8,0.0,1.0,-0.402452
+cached | 2026 exploratory,GBPUSD,SweepMSS,volatility_trail,adaptive,8,0,0,0.32113,-0.571287,1.10028,8,0.217634,0.91342,-0.404605
+cached | 2026 exploratory,GBPUSD,All,volatility_trail,liquidity,75,20,20,-0.010002,-0.11482,0.109518,75,0.0,1.0,-0.079629
+cached | 2026 exploratory,GBPUSD,Continuation,volatility_trail,liquidity,1,1,1,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,IFVG,volatility_trail,liquidity,0,1,1,,,,0,,,
+cached | 2026 exploratory,GBPUSD,Judas,volatility_trail,liquidity,6,2,2,0.0,0.0,0.0,6,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,MMSM,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,MitigationBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,Momentum,volatility_trail,liquidity,12,5,5,0.198445,-0.143701,0.739035,12,0.0,1.0,-0.052255
+cached | 2026 exploratory,GBPUSD,ORB,volatility_trail,liquidity,23,2,2,-0.100879,-0.280899,0.0,23,0.0,,-0.100879
+cached | 2026 exploratory,GBPUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,PowerOfThree,volatility_trail,liquidity,4,0,0,-0.611967,,,4,-0.359649,,-0.611967
+cached | 2026 exploratory,GBPUSD,RejectionBlock,volatility_trail,liquidity,9,3,3,0.0,0.0,0.0,9,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,Retest,volatility_trail,liquidity,2,1,1,0.0,,,2,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,SMT,volatility_trail,liquidity,9,3,3,0.0,0.0,0.0,9,0.0,,0.0
+cached | 2026 exploratory,GBPUSD,SweepMSS,volatility_trail,liquidity,6,2,2,0.272766,-0.195205,0.985981,6,0.0,1.0,-0.097603
+cached | 2026 previously uninspected months,GBPUSD,All,liquidity,adaptive,28,13,13,0.084448,-0.264489,0.469002,28,0.0,0.68438,-0.17325
+cached | 2026 previously uninspected months,GBPUSD,Continuation,liquidity,adaptive,1,0,0,-1.127273,,,1,-1.127273,,-1.127273
+cached | 2026 previously uninspected months,GBPUSD,Judas,liquidity,adaptive,1,2,2,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,GBPUSD,Momentum,liquidity,adaptive,5,4,4,-0.03958,-0.458919,0.413452,5,0.0,1.0,-0.410511
+cached | 2026 previously uninspected months,GBPUSD,ORB,liquidity,adaptive,7,1,1,0.293196,-0.209059,1.088648,7,0.0,1.0,-0.081301
+cached | 2026 previously uninspected months,GBPUSD,PowerOfThree,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,GBPUSD,RejectionBlock,liquidity,adaptive,6,4,4,0.505367,-0.374468,1.396767,6,0.0,1.0,-0.280851
+cached | 2026 previously uninspected months,GBPUSD,SMT,liquidity,adaptive,4,1,1,-0.509196,,,4,-0.5587,1.0,-0.75697
+cached | 2026 previously uninspected months,GBPUSD,SweepMSS,liquidity,adaptive,3,1,1,0.213972,,,3,0.0,1.0,-0.58913
+cached | 2026 previously uninspected months,GBPUSD,All,volatility_trail,adaptive,30,11,11,0.056156,-0.197021,0.380717,30,0.0,0.657629,-0.1439
+cached | 2026 previously uninspected months,GBPUSD,Continuation,volatility_trail,adaptive,1,0,0,-1.127273,,,1,-1.127273,,-1.127273
+cached | 2026 previously uninspected months,GBPUSD,Judas,volatility_trail,adaptive,1,2,2,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,GBPUSD,Momentum,volatility_trail,adaptive,6,3,3,-0.191317,-0.519144,0.188988,6,-0.241667,1.0,-0.342973
+cached | 2026 previously uninspected months,GBPUSD,ORB,volatility_trail,adaptive,7,1,1,0.032992,-0.209059,0.271341,7,0.0,1.0,-0.081301
+cached | 2026 previously uninspected months,GBPUSD,PowerOfThree,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,GBPUSD,RejectionBlock,volatility_trail,adaptive,7,3,3,0.338438,-0.320973,1.042057,7,0.0,1.0,-0.280851
+cached | 2026 previously uninspected months,GBPUSD,SMT,volatility_trail,adaptive,4,1,1,0.179484,,,4,0.117063,1.0,-0.576754
+cached | 2026 previously uninspected months,GBPUSD,SweepMSS,volatility_trail,adaptive,3,1,1,0.213972,,,3,0.0,1.0,-0.58913
+cached | 2026 previously uninspected months,GBPUSD,All,volatility_trail,liquidity,39,2,2,-0.124565,-0.398059,0.094564,39,0.0,1.0,-0.200335
+cached | 2026 previously uninspected months,GBPUSD,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,GBPUSD,Judas,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+cached | 2026 previously uninspected months,GBPUSD,Momentum,volatility_trail,liquidity,8,1,1,-0.11875,-0.35625,0.0,8,0.0,,-0.11875
+cached | 2026 previously uninspected months,GBPUSD,ORB,volatility_trail,liquidity,8,0,0,-0.697066,-1.635842,0.0,8,0.0,,-0.697066
+cached | 2026 previously uninspected months,GBPUSD,PowerOfThree,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,GBPUSD,RejectionBlock,volatility_trail,liquidity,9,1,1,-0.12069,-0.362069,0.0,9,0.0,,-0.12069
+cached | 2026 previously uninspected months,GBPUSD,SMT,volatility_trail,liquidity,5,0,0,0.550943,0.0,1.65283,5,0.0,1.0,0.0
+cached | 2026 previously uninspected months,GBPUSD,SweepMSS,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+cached,USDJPY,All,liquidity,adaptive,87,24,24,0.061043,-0.122546,0.296986,87,0.0,0.332149,-0.051622
+cached,USDJPY,Continuation,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached,USDJPY,FVG,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached,USDJPY,Judas,liquidity,adaptive,7,3,3,0.409744,-0.631314,1.544353,7,0.0,1.0,-0.634256
+cached,USDJPY,Momentum,liquidity,adaptive,14,2,2,-0.073022,-0.412958,0.371418,14,0.0,0.940485,-0.339664
+cached,USDJPY,ORB,liquidity,adaptive,19,3,3,0.217697,-0.250316,0.843981,19,0.0,0.9589,-0.233321
+cached,USDJPY,OTE,liquidity,adaptive,2,0,0,-0.592841,,,2,-0.592841,,-0.592841
+cached,USDJPY,PowerOfThree,liquidity,adaptive,3,0,0,0.612671,,,3,0.160671,1.0,-0.710256
+cached,USDJPY,RejectionBlock,liquidity,adaptive,26,10,10,-0.016528,-0.386443,0.421943,26,0.0,0.81275,-0.314839
+cached,USDJPY,Retest,liquidity,adaptive,2,2,2,-0.58592,,,2,-0.58592,,-0.58592
+cached,USDJPY,SMT,liquidity,adaptive,8,4,4,0.034732,-0.46761,0.606538,8,0.0,1.0,-0.191368
+cached,USDJPY,SweepMSS,liquidity,adaptive,3,0,0,0.0,,,3,0.0,,0.0
+cached,USDJPY,All,volatility_trail,adaptive,92,19,20,0.082694,-0.109134,0.273664,92,0.0,0.266685,-0.005926
+cached,USDJPY,Continuation,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached,USDJPY,FVG,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached,USDJPY,Judas,volatility_trail,adaptive,6,4,4,-0.288555,-1.046816,0.631305,6,-0.555825,1.0,-0.924069
+cached,USDJPY,Momentum,volatility_trail,adaptive,16,0,0,-0.131659,-0.481102,0.315866,16,0.0,0.952879,-0.429197
+cached,USDJPY,ORB,volatility_trail,adaptive,18,4,5,0.348757,-0.125232,0.873754,18,0.0,0.853514,-0.064892
+cached,USDJPY,OTE,volatility_trail,adaptive,1,1,1,0.0,,,1,0.0,,0.0
+cached,USDJPY,PowerOfThree,volatility_trail,adaptive,3,0,0,1.651323,,,3,2.189448,1.0,
+cached,USDJPY,RejectionBlock,volatility_trail,adaptive,30,6,6,-0.064435,-0.379712,0.262862,30,0.0,0.673983,-0.274462
+cached,USDJPY,Retest,volatility_trail,adaptive,4,0,0,-0.186644,,,4,-0.263666,1.0,-0.390613
+cached,USDJPY,SMT,volatility_trail,adaptive,9,3,3,0.321531,0.0,0.784879,9,0.0,1.0,0.0
+cached,USDJPY,SweepMSS,volatility_trail,adaptive,2,1,1,0.0,,,2,0.0,,0.0
+cached,USDJPY,All,volatility_trail,liquidity,92,19,20,0.001025,-0.10968,0.110315,92,0.0,0.703491,-0.068598
+cached,USDJPY,Continuation,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+cached,USDJPY,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,USDJPY,Judas,volatility_trail,liquidity,7,3,3,-0.370664,-0.863408,0.0,7,0.0,,-0.370664
+cached,USDJPY,Momentum,volatility_trail,liquidity,14,2,2,0.054216,-0.110098,0.326962,14,0.0,1.0,-0.058984
+cached,USDJPY,ORB,volatility_trail,liquidity,21,1,2,0.044593,-0.058894,0.222122,21,0.0,1.0,-0.03092
+cached,USDJPY,OTE,volatility_trail,liquidity,1,1,1,0.0,,,1,0.0,,0.0
+cached,USDJPY,PowerOfThree,volatility_trail,liquidity,3,0,0,1.038652,,,3,1.087179,1.0,0.0
+cached,USDJPY,RejectionBlock,volatility_trail,liquidity,28,8,8,-0.094362,-0.23137,0.0,28,0.0,,-0.094362
+cached,USDJPY,Retest,volatility_trail,liquidity,2,2,2,0.0,,,2,0.0,,0.0
+cached,USDJPY,SMT,volatility_trail,liquidity,11,1,1,0.04724,-0.571713,0.713434,11,0.0,1.0,-0.209628
+cached,USDJPY,SweepMSS,volatility_trail,liquidity,2,1,1,0.0,,,2,0.0,,0.0
+cached | 2026 exploratory,USDJPY,All,liquidity,adaptive,68,21,21,0.086364,-0.170158,0.356786,68,0.0,0.370588,-0.058065
+cached | 2026 exploratory,USDJPY,Continuation,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 exploratory,USDJPY,FVG,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,USDJPY,Judas,liquidity,adaptive,5,2,2,0.474107,-1.014809,2.035931,5,0.0,1.0,-0.845675
+cached | 2026 exploratory,USDJPY,Momentum,liquidity,adaptive,12,2,2,-0.085192,-0.534978,0.372877,12,0.0,0.940485,-0.415144
+cached | 2026 exploratory,USDJPY,ORB,liquidity,adaptive,15,3,3,0.151266,-0.325417,0.725944,15,0.0,1.0,-0.28523
+cached | 2026 exploratory,USDJPY,OTE,liquidity,adaptive,2,0,0,-0.592841,,,2,-0.592841,,-0.592841
+cached | 2026 exploratory,USDJPY,PowerOfThree,liquidity,adaptive,3,0,0,0.612671,,,3,0.160671,1.0,-0.710256
+cached | 2026 exploratory,USDJPY,RejectionBlock,liquidity,adaptive,18,8,8,0.102927,-0.41186,0.720492,18,0.0,0.81275,-0.330592
+cached | 2026 exploratory,USDJPY,Retest,liquidity,adaptive,1,2,2,-0.527331,,,1,-0.527331,,-0.527331
+cached | 2026 exploratory,USDJPY,SMT,liquidity,adaptive,6,4,4,0.046309,-0.669789,0.808717,6,0.0,1.0,-0.267916
+cached | 2026 exploratory,USDJPY,SweepMSS,liquidity,adaptive,3,0,0,0.0,,,3,0.0,,0.0
+cached | 2026 exploratory,USDJPY,All,volatility_trail,adaptive,74,15,15,0.097749,-0.116233,0.311655,74,0.0,0.29905,-0.012702
+cached | 2026 exploratory,USDJPY,Continuation,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 exploratory,USDJPY,FVG,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,USDJPY,Judas,volatility_trail,adaptive,4,3,3,-0.557251,,,4,-1.135451,1.0,-1.232091
+cached | 2026 exploratory,USDJPY,Momentum,volatility_trail,adaptive,14,0,0,-0.150467,-0.550981,0.313495,14,0.0,0.952879,-0.507233
+cached | 2026 exploratory,USDJPY,ORB,volatility_trail,adaptive,14,4,4,0.248136,-0.220926,0.936898,14,0.0,1.0,-0.201622
+cached | 2026 exploratory,USDJPY,OTE,volatility_trail,adaptive,1,1,1,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,USDJPY,PowerOfThree,volatility_trail,adaptive,3,0,0,1.651323,,,3,2.189448,1.0,
+cached | 2026 exploratory,USDJPY,RejectionBlock,volatility_trail,adaptive,23,3,3,0.01519,-0.378734,0.405633,23,0.0,0.673983,-0.256403
+cached | 2026 exploratory,USDJPY,Retest,volatility_trail,adaptive,3,0,0,-0.034023,,,3,0.0,1.0,-0.263666
+cached | 2026 exploratory,USDJPY,SMT,volatility_trail,adaptive,7,3,3,0.413397,0.0,0.924248,7,0.0,1.0,0.0
+cached | 2026 exploratory,USDJPY,SweepMSS,volatility_trail,adaptive,2,1,1,0.0,,,2,0.0,,0.0
+cached | 2026 exploratory,USDJPY,All,volatility_trail,liquidity,71,18,18,-0.011862,-0.152347,0.141173,71,0.0,0.850203,-0.103128
+cached | 2026 exploratory,USDJPY,Continuation,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 exploratory,USDJPY,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,USDJPY,Judas,volatility_trail,liquidity,4,3,3,-0.648662,,,4,-0.435022,,-0.648662
+cached | 2026 exploratory,USDJPY,Momentum,volatility_trail,liquidity,12,2,2,0.063252,-0.1917,0.381455,12,0.0,1.0,-0.069709
+cached | 2026 exploratory,USDJPY,ORB,volatility_trail,liquidity,17,1,1,0.0,0.0,0.0,17,0.0,,0.0
+cached | 2026 exploratory,USDJPY,OTE,volatility_trail,liquidity,1,1,1,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,USDJPY,PowerOfThree,volatility_trail,liquidity,3,0,0,1.038652,,,3,1.087179,1.0,0.0
+cached | 2026 exploratory,USDJPY,RejectionBlock,volatility_trail,liquidity,19,7,7,-0.13906,-0.363362,0.0,19,0.0,,-0.13906
+cached | 2026 exploratory,USDJPY,Retest,volatility_trail,liquidity,1,2,2,0.0,,,1,0.0,,0.0
+cached | 2026 exploratory,USDJPY,SMT,volatility_trail,liquidity,9,1,1,0.057738,-0.69876,0.871975,9,0.0,1.0,-0.262035
+cached | 2026 exploratory,USDJPY,SweepMSS,volatility_trail,liquidity,2,1,1,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,USDJPY,All,liquidity,adaptive,19,3,3,-0.029578,-0.318123,0.33105,19,0.0,1.0,-0.210271
+cached | 2026 previously uninspected months,USDJPY,Judas,liquidity,adaptive,2,1,1,0.248837,,,2,0.248837,1.0,0.0
+cached | 2026 previously uninspected months,USDJPY,Momentum,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,USDJPY,ORB,liquidity,adaptive,4,0,0,0.466816,,,4,0.0,1.0,-0.215893
+cached | 2026 previously uninspected months,USDJPY,RejectionBlock,liquidity,adaptive,8,2,2,-0.285302,-0.700819,0.0,8,0.0,,-0.285302
+cached | 2026 previously uninspected months,USDJPY,Retest,liquidity,adaptive,1,0,0,-0.644509,,,1,-0.644509,,-0.644509
+cached | 2026 previously uninspected months,USDJPY,SMT,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,USDJPY,All,volatility_trail,adaptive,18,4,5,0.020804,-0.285723,0.349844,18,0.0,1.0,-0.195128
+cached | 2026 previously uninspected months,USDJPY,Judas,volatility_trail,adaptive,2,1,1,0.248837,,,2,0.248837,1.0,0.0
+cached | 2026 previously uninspected months,USDJPY,Momentum,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,USDJPY,ORB,volatility_trail,adaptive,4,0,1,0.700931,,,4,0.453586,1.0,0.0
+cached | 2026 previously uninspected months,USDJPY,RejectionBlock,volatility_trail,adaptive,7,3,3,-0.326059,-0.810411,0.0,7,0.0,,-0.326059
+cached | 2026 previously uninspected months,USDJPY,Retest,volatility_trail,adaptive,1,0,0,-0.644509,,,1,-0.644509,,-0.644509
+cached | 2026 previously uninspected months,USDJPY,SMT,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,USDJPY,All,volatility_trail,liquidity,21,1,2,0.044593,-0.088342,0.222122,21,0.0,1.0,-0.03092
+cached | 2026 previously uninspected months,USDJPY,Judas,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+cached | 2026 previously uninspected months,USDJPY,Momentum,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+cached | 2026 previously uninspected months,USDJPY,ORB,volatility_trail,liquidity,4,0,1,0.234115,,,4,0.0,1.0,-0.20613
+cached | 2026 previously uninspected months,USDJPY,RejectionBlock,volatility_trail,liquidity,9,1,1,0.0,0.0,0.0,9,0.0,,0.0
+cached | 2026 previously uninspected months,USDJPY,Retest,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached | 2026 previously uninspected months,USDJPY,SMT,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+delayed,EURUSD,All,liquidity,adaptive,17,1,1,0.164427,-0.070943,0.404142,17,0.0,0.750042,-0.008041
+delayed,EURUSD,Continuation,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,FVG,liquidity,adaptive,0,1,1,,,,0,,,
+delayed,EURUSD,Judas,liquidity,adaptive,3,0,0,-0.360544,,,3,0.0,,-0.360544
+delayed,EURUSD,Momentum,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,ORB,liquidity,adaptive,5,0,0,0.437515,0.120235,0.780189,5,0.601173,1.0,0.0
+delayed,EURUSD,OTE,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,PowerOfThree,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,RejectionBlock,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,Retest,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+delayed,EURUSD,SMT,liquidity,adaptive,1,0,0,1.321429,,,1,1.321429,1.0,
+delayed,EURUSD,SweepMSS,liquidity,adaptive,1,0,0,0.367886,,,1,0.367886,1.0,
+delayed,EURUSD,All,volatility_trail,adaptive,17,1,1,0.164427,-0.070943,0.404142,17,0.0,0.750042,-0.008041
+delayed,EURUSD,Continuation,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,FVG,volatility_trail,adaptive,0,1,1,,,,0,,,
+delayed,EURUSD,Judas,volatility_trail,adaptive,3,0,0,-0.360544,,,3,0.0,,-0.360544
+delayed,EURUSD,Momentum,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,ORB,volatility_trail,adaptive,5,0,0,0.437515,0.120235,0.780189,5,0.601173,1.0,0.0
+delayed,EURUSD,OTE,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,PowerOfThree,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,RejectionBlock,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,Retest,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+delayed,EURUSD,SMT,volatility_trail,adaptive,1,0,0,1.321429,,,1,1.321429,1.0,
+delayed,EURUSD,SweepMSS,volatility_trail,adaptive,1,0,0,0.367886,,,1,0.367886,1.0,
+delayed,EURUSD,All,volatility_trail,liquidity,18,0,0,0.0,0.0,0.0,18,0.0,,0.0
+delayed,EURUSD,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,Judas,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+delayed,EURUSD,Momentum,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,ORB,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+delayed,EURUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,PowerOfThree,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,RejectionBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,Retest,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+delayed,EURUSD,SMT,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,EURUSD,SweepMSS,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,GBPUSD,All,liquidity,adaptive,14,3,3,0.643721,-0.051723,1.472405,14,0.0,0.77265,-0.011322
+delayed,GBPUSD,Judas,liquidity,adaptive,0,1,1,,,,0,,,
+delayed,GBPUSD,Momentum,liquidity,adaptive,3,0,0,1.177987,,,3,0.553191,1.0,0.0
+delayed,GBPUSD,ORB,liquidity,adaptive,4,0,0,-0.703243,,,4,-0.906487,,-0.703243
+delayed,GBPUSD,OTE,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,GBPUSD,RejectionBlock,liquidity,adaptive,3,2,2,1.657581,,,3,1.859524,1.0,
+delayed,GBPUSD,Retest,liquidity,adaptive,1,0,0,3.318367,,,1,3.318367,1.0,
+delayed,GBPUSD,SMT,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+delayed,GBPUSD,All,volatility_trail,adaptive,14,3,3,0.643721,-0.051723,1.472405,14,0.0,0.77265,-0.011322
+delayed,GBPUSD,Judas,volatility_trail,adaptive,0,1,1,,,,0,,,
+delayed,GBPUSD,Momentum,volatility_trail,adaptive,3,0,0,1.177987,,,3,0.553191,1.0,0.0
+delayed,GBPUSD,ORB,volatility_trail,adaptive,4,0,0,-0.703243,,,4,-0.906487,,-0.703243
+delayed,GBPUSD,OTE,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,GBPUSD,RejectionBlock,volatility_trail,adaptive,3,2,2,1.657581,,,3,1.859524,1.0,
+delayed,GBPUSD,Retest,volatility_trail,adaptive,1,0,0,3.318367,,,1,3.318367,1.0,
+delayed,GBPUSD,SMT,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+delayed,GBPUSD,All,volatility_trail,liquidity,17,0,0,0.0,0.0,0.0,17,0.0,,0.0
+delayed,GBPUSD,Judas,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,GBPUSD,Momentum,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+delayed,GBPUSD,ORB,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+delayed,GBPUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,GBPUSD,RejectionBlock,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+delayed,GBPUSD,Retest,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,GBPUSD,SMT,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+delayed,USDJPY,All,liquidity,adaptive,11,0,0,-0.06616,-0.489575,0.319477,11,0.0,1.0,-0.276098
+delayed,USDJPY,Continuation,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,USDJPY,Momentum,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+delayed,USDJPY,ORB,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,USDJPY,RejectionBlock,liquidity,adaptive,4,0,0,0.045414,,,4,0.0,1.0,-0.379518
+delayed,USDJPY,Retest,liquidity,adaptive,1,0,0,0.436916,,,1,0.436916,1.0,
+delayed,USDJPY,SMT,liquidity,adaptive,2,0,0,-0.673165,,,2,-0.673165,,-0.673165
+delayed,USDJPY,All,volatility_trail,adaptive,11,0,0,0.166743,-0.214561,0.530985,11,0.0,1.0,-0.142319
+delayed,USDJPY,Continuation,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,USDJPY,Momentum,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+delayed,USDJPY,ORB,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,USDJPY,RejectionBlock,volatility_trail,adaptive,4,0,0,0.045414,,,4,0.0,1.0,-0.379518
+delayed,USDJPY,Retest,volatility_trail,adaptive,1,0,0,0.436916,,,1,0.436916,1.0,
+delayed,USDJPY,SMT,volatility_trail,adaptive,2,0,0,0.607798,,,2,0.607798,1.0,0.0
+delayed,USDJPY,All,volatility_trail,liquidity,11,0,0,0.232902,0.0,0.698707,11,0.0,1.0,0.0
+delayed,USDJPY,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,USDJPY,Momentum,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+delayed,USDJPY,ORB,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,USDJPY,RejectionBlock,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+delayed,USDJPY,Retest,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,USDJPY,SMT,volatility_trail,liquidity,2,0,0,1.280963,,,2,1.280963,1.0,0.0
+may,EURUSD,All,liquidity,adaptive,4,0,0,-0.013043,,,4,0.0,1.0,-0.182609
+may,EURUSD,Judas,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,EURUSD,Momentum,liquidity,adaptive,2,0,0,-0.026087,,,2,-0.026087,1.0,-0.547826
+may,EURUSD,ORB,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,EURUSD,All,volatility_trail,adaptive,4,0,0,-0.013043,,,4,0.0,1.0,-0.182609
+may,EURUSD,Judas,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,EURUSD,Momentum,volatility_trail,adaptive,2,0,0,-0.026087,,,2,-0.026087,1.0,-0.547826
+may,EURUSD,ORB,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,EURUSD,All,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+may,EURUSD,Judas,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+may,EURUSD,Momentum,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+may,EURUSD,ORB,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+may,GBPUSD,All,liquidity,adaptive,16,0,0,0.112872,-0.305977,0.586813,16,0.0,0.956517,-0.257253
+may,GBPUSD,Continuation,liquidity,adaptive,1,0,0,-1.127273,,,1,-1.127273,,-1.127273
+may,GBPUSD,Momentum,liquidity,adaptive,6,0,0,-0.110761,-0.438589,0.194894,6,0.0,1.0,-0.246306
+may,GBPUSD,ORB,liquidity,adaptive,3,0,0,0.846726,,,3,0.0,1.0,0.0
+may,GBPUSD,PowerOfThree,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,GBPUSD,RejectionBlock,liquidity,adaptive,3,0,0,0.274496,,,3,0.0,1.0,-0.609808
+may,GBPUSD,SMT,liquidity,adaptive,2,0,0,0.117063,,,2,0.117063,1.0,0.0
+may,GBPUSD,All,volatility_trail,adaptive,16,0,0,-0.068855,-0.363757,0.206464,16,0.0,0.90547,-0.257253
+may,GBPUSD,Continuation,volatility_trail,adaptive,1,0,0,-1.127273,,,1,-1.127273,,-1.127273
+may,GBPUSD,Momentum,volatility_trail,adaptive,6,0,0,-0.110761,-0.438589,0.194894,6,0.0,1.0,-0.246306
+may,GBPUSD,ORB,volatility_trail,adaptive,3,0,0,0.239583,,,3,0.0,1.0,0.0
+may,GBPUSD,PowerOfThree,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,GBPUSD,RejectionBlock,volatility_trail,adaptive,3,0,0,-0.087573,,,3,0.0,1.0,-0.609808
+may,GBPUSD,SMT,volatility_trail,adaptive,2,0,0,0.117063,,,2,0.117063,1.0,0.0
+may,GBPUSD,All,volatility_trail,liquidity,16,0,0,-0.181727,-0.455357,0.0,16,0.0,,-0.181727
+may,GBPUSD,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+may,GBPUSD,Momentum,volatility_trail,liquidity,6,0,0,0.0,0.0,0.0,6,0.0,,0.0
+may,GBPUSD,ORB,volatility_trail,liquidity,3,0,0,-0.607143,,,3,0.0,,-0.607143
+may,GBPUSD,PowerOfThree,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+may,GBPUSD,RejectionBlock,volatility_trail,liquidity,3,0,0,-0.362069,,,3,0.0,,-0.362069
+may,GBPUSD,SMT,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+may,USDJPY,All,liquidity,adaptive,6,0,0,-0.376372,-0.848716,0.0,6,0.0,,-0.376372
+may,USDJPY,Judas,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,USDJPY,Momentum,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+may,USDJPY,ORB,liquidity,adaptive,2,0,0,-0.420601,,,2,-0.420601,,-0.420601
+may,USDJPY,RejectionBlock,liquidity,adaptive,1,0,0,-1.417031,,,1,-1.417031,,-1.417031
+may,USDJPY,All,volatility_trail,adaptive,6,0,0,-0.376372,-0.848716,0.0,6,0.0,,-0.376372
+may,USDJPY,Judas,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,USDJPY,Momentum,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+may,USDJPY,ORB,volatility_trail,adaptive,2,0,0,-0.420601,,,2,-0.420601,,-0.420601
+may,USDJPY,RejectionBlock,volatility_trail,adaptive,1,0,0,-1.417031,,,1,-1.417031,,-1.417031
+may,USDJPY,All,volatility_trail,liquidity,6,0,0,0.0,0.0,0.0,6,0.0,,0.0
+may,USDJPY,Judas,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+may,USDJPY,Momentum,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+may,USDJPY,ORB,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+may,USDJPY,RejectionBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,EURUSD,All,liquidity,adaptive,10,2,2,-0.188627,-0.854043,0.723867,10,0.0,1.0,-0.665449
+retrospective,EURUSD,Continuation,liquidity,adaptive,1,0,0,2.957778,,,1,2.957778,1.0,
+retrospective,EURUSD,Momentum,liquidity,adaptive,0,1,1,,,,0,,,
+retrospective,EURUSD,ORB,liquidity,adaptive,3,0,0,-0.375671,,,3,0.0,1.0,-0.803279
+retrospective,EURUSD,PowerOfThree,liquidity,adaptive,2,1,1,-0.719792,,,2,-0.719792,,-0.719792
+retrospective,EURUSD,SMT,liquidity,adaptive,3,0,0,-0.384722,,,3,0.0,,-0.384722
+retrospective,EURUSD,SweepMSS,liquidity,adaptive,1,0,0,-1.123288,,,1,-1.123288,,-1.123288
+retrospective,EURUSD,All,volatility_trail,adaptive,12,0,0,-0.203568,-0.769595,0.434008,12,0.0,1.0,-0.560851
+retrospective,EURUSD,Continuation,volatility_trail,adaptive,1,0,0,2.417778,,,1,2.417778,1.0,
+retrospective,EURUSD,Momentum,volatility_trail,adaptive,1,0,0,-1.658586,,,1,-1.658586,,-1.658586
+retrospective,EURUSD,ORB,volatility_trail,adaptive,3,0,0,-0.557489,,,3,-0.065909,,-0.557489
+retrospective,EURUSD,PowerOfThree,volatility_trail,adaptive,3,0,0,0.249306,,,3,0.0,1.0,0.0
+retrospective,EURUSD,SMT,volatility_trail,adaptive,3,0,0,-0.384722,,,3,0.0,,-0.384722
+retrospective,EURUSD,SweepMSS,volatility_trail,adaptive,1,0,0,-1.123288,,,1,-1.123288,,-1.123288
+retrospective,EURUSD,All,volatility_trail,liquidity,10,2,2,0.110205,-0.270545,0.60225,10,0.0,1.0,-0.120606
+retrospective,EURUSD,Continuation,volatility_trail,liquidity,1,0,0,-0.54,,,1,-0.54,,-0.54
+retrospective,EURUSD,Momentum,volatility_trail,liquidity,0,1,1,,,,0,,,
+retrospective,EURUSD,ORB,volatility_trail,liquidity,3,0,0,-0.181818,,,3,0.0,,-0.181818
+retrospective,EURUSD,PowerOfThree,volatility_trail,liquidity,2,1,1,1.09375,,,2,1.09375,1.0,0.0
+retrospective,EURUSD,SMT,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+retrospective,EURUSD,SweepMSS,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,GBPUSD,All,liquidity,adaptive,24,1,1,0.089232,-0.24423,0.392089,24,0.0,0.600486,-0.142446
+retrospective,GBPUSD,Continuation,liquidity,adaptive,2,0,0,0.267806,,,2,0.267806,1.0,-1.08046
+retrospective,GBPUSD,FVG,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,GBPUSD,IFVG,liquidity,adaptive,0,1,1,,,,0,,,
+retrospective,GBPUSD,Judas,liquidity,adaptive,2,0,0,-0.044153,,,2,-0.044153,1.0,-1.289888
+retrospective,GBPUSD,MitigationBlock,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,GBPUSD,Momentum,liquidity,adaptive,4,0,0,0.203539,,,4,0.0,1.0,-0.205426
+retrospective,GBPUSD,ORB,liquidity,adaptive,5,0,0,-0.121743,-0.620218,0.313202,5,0.0,1.0,-0.463907
+retrospective,GBPUSD,RejectionBlock,liquidity,adaptive,5,0,0,0.084545,-0.741818,0.995455,5,0.0,1.0,-0.309091
+retrospective,GBPUSD,SMT,liquidity,adaptive,3,0,0,-0.263889,,,3,0.0,,-0.263889
+retrospective,GBPUSD,SweepMSS,liquidity,adaptive,1,0,0,1.857759,,,1,1.857759,1.0,
+retrospective,GBPUSD,All,volatility_trail,adaptive,24,1,1,-0.157002,-0.42567,0.132922,24,0.0,0.762607,-0.317978
+retrospective,GBPUSD,Continuation,volatility_trail,adaptive,2,0,0,0.267806,,,2,0.267806,1.0,-1.08046
+retrospective,GBPUSD,FVG,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,GBPUSD,IFVG,volatility_trail,adaptive,1,0,0,-1.176871,,,1,-1.176871,,-1.176871
+retrospective,GBPUSD,Judas,volatility_trail,adaptive,1,1,1,-1.289888,,,1,-1.289888,,-1.289888
+retrospective,GBPUSD,MitigationBlock,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,GBPUSD,Momentum,volatility_trail,adaptive,4,0,0,0.04593,,,4,0.0,1.0,-0.205426
+retrospective,GBPUSD,ORB,volatility_trail,adaptive,5,0,0,-0.121743,-0.620218,0.313202,5,0.0,1.0,-0.463907
+retrospective,GBPUSD,RejectionBlock,volatility_trail,adaptive,5,0,0,-0.209394,-0.741818,0.113636,5,0.0,1.0,-0.309091
+retrospective,GBPUSD,SMT,volatility_trail,adaptive,3,0,0,-0.263889,,,3,0.0,,-0.263889
+retrospective,GBPUSD,SweepMSS,volatility_trail,adaptive,1,0,0,0.426724,,,1,0.426724,1.0,
+retrospective,GBPUSD,All,volatility_trail,liquidity,23,2,2,-0.153529,-0.343548,0.0,23,0.0,,-0.153529
+retrospective,GBPUSD,Continuation,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+retrospective,GBPUSD,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,GBPUSD,IFVG,volatility_trail,liquidity,0,1,1,,,,0,,,
+retrospective,GBPUSD,Judas,volatility_trail,liquidity,1,1,1,0.0,,,1,0.0,,0.0
+retrospective,GBPUSD,MitigationBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,GBPUSD,Momentum,volatility_trail,liquidity,4,0,0,-0.157609,,,4,0.0,,-0.157609
+retrospective,GBPUSD,ORB,volatility_trail,liquidity,5,0,0,0.0,0.0,0.0,5,0.0,,0.0
+retrospective,GBPUSD,RejectionBlock,volatility_trail,liquidity,5,0,0,-0.293939,-0.881818,0.0,5,0.0,,-0.293939
+retrospective,GBPUSD,SMT,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+retrospective,GBPUSD,SweepMSS,volatility_trail,liquidity,1,0,0,-1.431034,,,1,-1.431034,,-1.431034
+retrospective,USDJPY,All,liquidity,adaptive,22,0,0,-0.056137,-0.306027,0.214112,22,0.0,0.773277,-0.223689
+retrospective,USDJPY,Continuation,liquidity,adaptive,1,0,0,-1.13371,,,1,-1.13371,,-1.13371
+retrospective,USDJPY,FVG,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,USDJPY,IFVG,liquidity,adaptive,1,0,0,0.397802,,,1,0.397802,1.0,
+retrospective,USDJPY,Judas,liquidity,adaptive,3,0,0,0.487291,,,3,0.0,1.0,0.0
+retrospective,USDJPY,Momentum,liquidity,adaptive,2,0,0,-0.046875,,,2,-0.046875,,-0.046875
+retrospective,USDJPY,ORB,liquidity,adaptive,4,0,0,0.2716,,,4,0.358073,1.0,-0.233407
+retrospective,USDJPY,RejectionBlock,liquidity,adaptive,5,0,0,-0.443671,-0.888778,0.0,5,0.0,,-0.443671
+retrospective,USDJPY,Retest,liquidity,adaptive,2,0,0,-0.408855,,,2,-0.408855,1.0,-1.221477
+retrospective,USDJPY,SMT,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,USDJPY,SweepMSS,liquidity,adaptive,2,0,0,0.041223,,,2,0.041223,1.0,0.0
+retrospective,USDJPY,All,volatility_trail,adaptive,22,0,0,0.024134,-0.211861,0.251338,22,0.0,0.662323,-0.130744
+retrospective,USDJPY,Continuation,volatility_trail,adaptive,1,0,0,-1.13371,,,1,-1.13371,,-1.13371
+retrospective,USDJPY,FVG,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,USDJPY,IFVG,volatility_trail,adaptive,1,0,0,0.397802,,,1,0.397802,1.0,
+retrospective,USDJPY,Judas,volatility_trail,adaptive,3,0,0,0.487291,,,3,0.0,1.0,0.0
+retrospective,USDJPY,Momentum,volatility_trail,adaptive,2,0,0,-0.046875,,,2,-0.046875,,-0.046875
+retrospective,USDJPY,ORB,volatility_trail,adaptive,4,0,0,0.2716,,,4,0.358073,1.0,-0.233407
+retrospective,USDJPY,RejectionBlock,volatility_trail,adaptive,5,0,0,-0.09048,-0.663354,0.391915,5,0.0,1.0,-0.276398
+retrospective,USDJPY,Retest,volatility_trail,adaptive,2,0,0,-0.408855,,,2,-0.408855,1.0,-1.221477
+retrospective,USDJPY,SMT,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,USDJPY,SweepMSS,volatility_trail,adaptive,2,0,0,0.041223,,,2,0.041223,1.0,0.0
+retrospective,USDJPY,All,volatility_trail,liquidity,22,0,0,0.080271,0.0,0.240812,22,0.0,1.0,0.0
+retrospective,USDJPY,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,USDJPY,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,USDJPY,IFVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,USDJPY,Judas,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+retrospective,USDJPY,Momentum,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+retrospective,USDJPY,ORB,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+retrospective,USDJPY,RejectionBlock,volatility_trail,liquidity,5,0,0,0.353191,0.0,1.059574,5,0.0,1.0,0.0
+retrospective,USDJPY,Retest,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+retrospective,USDJPY,SMT,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,USDJPY,SweepMSS,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+wide,EURUSD,All,liquidity,adaptive,30,1,1,0.047974,-0.188233,0.283728,21,0.0,0.60377,-0.115312
+wide,EURUSD,Continuation,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+wide,EURUSD,FVG,liquidity,adaptive,2,0,0,-0.311756,,,2,-0.311756,1.0,-1.075893
+wide,EURUSD,Judas,liquidity,adaptive,3,0,0,-0.368085,,,3,0.0,,-0.368085
+wide,EURUSD,Momentum,liquidity,adaptive,2,0,0,0.0,,,1,0.0,,0.0
+wide,EURUSD,ORB,liquidity,adaptive,8,0,0,0.19084,-0.033697,0.415878,6,0.177427,0.860037,-0.130753
+wide,EURUSD,OTE,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+wide,EURUSD,PowerOfThree,liquidity,adaptive,2,0,0,-0.352459,,,2,-0.352459,,-0.352459
+wide,EURUSD,RejectionBlock,liquidity,adaptive,7,0,0,-0.09483,-0.735821,0.51455,6,0.0,1.0,-0.36791
+wide,EURUSD,Retest,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+wide,EURUSD,SMT,liquidity,adaptive,2,0,0,1.504497,,,2,1.504497,1.0,
+wide,EURUSD,SweepMSS,liquidity,adaptive,0,1,1,,,,0,,,
+wide,EURUSD,All,volatility_trail,adaptive,28,3,3,-0.206775,-0.51288,0.102099,20,0.0,0.74961,-0.349843
+wide,EURUSD,Continuation,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+wide,EURUSD,FVG,volatility_trail,adaptive,1,1,1,-1.075893,,,1,-1.075893,,-1.075893
+wide,EURUSD,Judas,volatility_trail,adaptive,3,0,0,-0.368085,,,3,0.0,,-0.368085
+wide,EURUSD,Momentum,volatility_trail,adaptive,2,0,0,0.0,,,1,0.0,,0.0
+wide,EURUSD,ORB,volatility_trail,adaptive,8,0,0,0.19084,-0.033697,0.415878,6,0.177427,0.860037,-0.130753
+wide,EURUSD,OTE,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+wide,EURUSD,PowerOfThree,volatility_trail,adaptive,2,0,0,-0.352459,,,2,-0.352459,,-0.352459
+wide,EURUSD,RejectionBlock,volatility_trail,adaptive,6,1,1,-0.36791,-0.886591,0.0,5,0.0,,-0.36791
+wide,EURUSD,Retest,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+wide,EURUSD,SMT,volatility_trail,adaptive,2,0,0,-1.111942,,,2,-1.111942,1.0,-3.63242
+wide,EURUSD,SweepMSS,volatility_trail,adaptive,0,1,1,,,,0,,,
+wide,EURUSD,All,volatility_trail,liquidity,29,2,2,-0.180444,-0.541332,0.0,20,0.0,,-0.180444
+wide,EURUSD,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+wide,EURUSD,FVG,volatility_trail,liquidity,1,1,1,0.0,,,1,0.0,,0.0
+wide,EURUSD,Judas,volatility_trail,liquidity,3,0,0,0.0,,,3,0.0,,0.0
+wide,EURUSD,Momentum,volatility_trail,liquidity,2,0,0,0.0,,,1,0.0,,0.0
+wide,EURUSD,ORB,volatility_trail,liquidity,8,0,0,0.0,0.0,0.0,6,0.0,,0.0
+wide,EURUSD,OTE,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+wide,EURUSD,PowerOfThree,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+wide,EURUSD,RejectionBlock,volatility_trail,liquidity,6,1,1,0.0,0.0,0.0,5,0.0,,0.0
+wide,EURUSD,Retest,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+wide,EURUSD,SMT,volatility_trail,liquidity,2,0,0,-2.616438,,,2,-2.616438,,-2.616438
+wide,EURUSD,SweepMSS,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,Forex pooled,All,liquidity,adaptive,13,4,4,0.499485,-0.217605,1.441144,10,0.0,0.796766,-0.124721
+V3.2 august,Forex pooled,Judas,liquidity,adaptive,0,1,1,,,,0,,,
+V3.2 august,Forex pooled,MMSM,liquidity,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+V3.2 august,Forex pooled,Momentum,liquidity,adaptive,3,1,1,-0.637718,,,3,-0.394608,,-0.637718
+V3.2 august,Forex pooled,ORB,liquidity,adaptive,6,1,1,1.263313,-0.064253,2.211575,5,0.869048,1.0,-0.053544
+V3.2 august,Forex pooled,RejectionBlock,liquidity,adaptive,2,0,0,-0.573913,,,1,-0.573913,,-0.573913
+V3.2 august,Forex pooled,SMT,liquidity,adaptive,0,1,1,,,,0,,,
+V3.2 august,Forex pooled,SweepMSS,liquidity,adaptive,1,0,0,1.063291,,,1,1.063291,1.0,
+V3.2 august,Forex pooled,All,volatility_trail,adaptive,13,4,4,0.609375,-0.007536,1.421985,10,0.0,0.7192,0.073057
+V3.2 august,Forex pooled,Judas,volatility_trail,adaptive,0,1,1,,,,0,,,
+V3.2 august,Forex pooled,MMSM,volatility_trail,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+V3.2 august,Forex pooled,Momentum,volatility_trail,adaptive,3,1,1,0.14006,,,3,-0.374101,1.0,-0.384354
+V3.2 august,Forex pooled,ORB,volatility_trail,adaptive,6,1,1,1.11252,-0.064253,2.019978,5,0.416667,1.0,-0.053544
+V3.2 august,Forex pooled,RejectionBlock,volatility_trail,adaptive,2,0,0,-0.573913,,,1,-0.573913,,-0.573913
+V3.2 august,Forex pooled,SMT,volatility_trail,adaptive,0,1,1,,,,0,,,
+V3.2 august,Forex pooled,SweepMSS,volatility_trail,adaptive,1,0,0,1.063291,,,1,1.063291,1.0,
+V3.2 august,Forex pooled,All,volatility_trail,liquidity,17,0,0,0.084034,-0.120635,0.4375,12,0.0,1.0,-0.056548
+V3.2 august,Forex pooled,Judas,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,Forex pooled,MMSM,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,Forex pooled,Momentum,volatility_trail,liquidity,4,0,0,0.583333,,,4,0.0,1.0,0.0
+V3.2 august,Forex pooled,ORB,volatility_trail,liquidity,7,0,0,-0.129252,-0.301587,0.0,6,0.0,,-0.129252
+V3.2 august,Forex pooled,RejectionBlock,volatility_trail,liquidity,2,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,Forex pooled,SMT,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 august,Forex pooled,SweepMSS,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,Forex pooled,All,liquidity,adaptive,42,4,4,0.263188,-0.050777,0.62665,20,0.0,0.547123,0.038074
+V3.2 march,Forex pooled,Continuation,liquidity,adaptive,2,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,Forex pooled,FVG,liquidity,adaptive,0,1,1,,,,0,,,
+V3.2 march,Forex pooled,Judas,liquidity,adaptive,3,1,1,-0.368085,,,3,0.0,,-0.368085
+V3.2 march,Forex pooled,Momentum,liquidity,adaptive,6,0,0,0.645614,0.0,2.115368,5,0.0,1.0,0.0
+V3.2 march,Forex pooled,ORB,liquidity,adaptive,10,0,0,-0.06412,-0.420248,0.263257,8,0.0,1.0,-0.403097
+V3.2 march,Forex pooled,OTE,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,Forex pooled,PowerOfThree,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,Forex pooled,RejectionBlock,liquidity,adaptive,8,2,2,0.597526,-0.193416,1.504144,7,0.145062,0.951244,-0.176036
+V3.2 march,Forex pooled,Retest,liquidity,adaptive,4,0,0,0.928765,,,4,0.212632,1.0,0.0
+V3.2 march,Forex pooled,SMT,liquidity,adaptive,5,0,0,0.013792,-0.803747,0.845122,5,0.0,1.0,-0.334895
+V3.2 march,Forex pooled,SweepMSS,liquidity,adaptive,1,0,0,0.361446,,,1,0.361446,1.0,
+V3.2 march,Forex pooled,All,volatility_trail,adaptive,42,4,4,0.325472,0.034571,0.67221,20,0.0,0.509912,0.105149
+V3.2 march,Forex pooled,Continuation,volatility_trail,adaptive,2,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,Forex pooled,FVG,volatility_trail,adaptive,0,1,1,,,,0,,,
+V3.2 march,Forex pooled,Judas,volatility_trail,adaptive,3,1,1,-0.368085,,,3,0.0,,-0.368085
+V3.2 march,Forex pooled,Momentum,volatility_trail,adaptive,6,0,0,0.645614,0.0,2.115368,5,0.0,1.0,0.0
+V3.2 march,Forex pooled,ORB,volatility_trail,adaptive,10,0,0,-0.06412,-0.420248,0.263257,8,0.0,1.0,-0.403097
+V3.2 march,Forex pooled,OTE,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,Forex pooled,PowerOfThree,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,Forex pooled,RejectionBlock,volatility_trail,adaptive,8,2,2,0.597526,-0.193416,1.504144,7,0.145062,0.951244,-0.176036
+V3.2 march,Forex pooled,Retest,volatility_trail,adaptive,4,0,0,0.928765,,,4,0.212632,1.0,0.0
+V3.2 march,Forex pooled,SMT,volatility_trail,adaptive,5,0,0,0.536977,0.0,1.073953,5,0.0,1.0,0.0
+V3.2 march,Forex pooled,SweepMSS,volatility_trail,adaptive,1,0,0,0.361446,,,1,0.361446,1.0,
+V3.2 march,Forex pooled,All,volatility_trail,liquidity,46,0,0,0.056868,0.0,0.178359,21,0.0,1.0,0.0
+V3.2 march,Forex pooled,Continuation,volatility_trail,liquidity,2,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,Forex pooled,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,Forex pooled,Judas,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+V3.2 march,Forex pooled,Momentum,volatility_trail,liquidity,6,0,0,0.0,0.0,0.0,5,0.0,,0.0
+V3.2 march,Forex pooled,ORB,volatility_trail,liquidity,10,0,0,0.0,0.0,0.0,8,0.0,,0.0
+V3.2 march,Forex pooled,OTE,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+V3.2 march,Forex pooled,PowerOfThree,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+V3.2 march,Forex pooled,RejectionBlock,volatility_trail,liquidity,10,0,0,0.0,0.0,0.0,9,0.0,,0.0
+V3.2 march,Forex pooled,Retest,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+V3.2 march,Forex pooled,SMT,volatility_trail,liquidity,5,0,0,0.523185,0.0,1.569555,5,0.0,1.0,0.0
+V3.2 march,Forex pooled,SweepMSS,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,Forex pooled,All,liquidity,adaptive,241,116,116,0.13286,-0.006986,0.261517,158,0.0,0.137447,0.082859
+cached,Forex pooled,Continuation,liquidity,adaptive,8,2,2,-0.140909,-0.422727,0.0,7,0.0,,-0.140909
+cached,Forex pooled,FVG,liquidity,adaptive,2,0,0,0.129252,,,2,0.129252,1.0,0.0
+cached,Forex pooled,IFVG,liquidity,adaptive,0,1,1,,,,0,,,
+cached,Forex pooled,Judas,liquidity,adaptive,16,14,14,0.268251,-0.257478,0.916411,16,0.0,0.904683,-0.221931
+cached,Forex pooled,MMSM,liquidity,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+cached,Forex pooled,MitigationBlock,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached,Forex pooled,Momentum,liquidity,adaptive,50,19,19,0.100061,-0.159559,0.416619,47,0.0,0.562354,-0.102684
+cached,Forex pooled,ORB,liquidity,adaptive,60,25,25,0.090282,-0.139277,0.355005,52,0.0,0.439659,-0.056922
+cached,Forex pooled,OTE,liquidity,adaptive,3,1,1,-0.395227,,,3,0.0,,-0.395227
+cached,Forex pooled,PowerOfThree,liquidity,adaptive,13,3,3,0.551371,-0.184834,1.346818,13,0.0,0.844651,-0.108244
+cached,Forex pooled,RejectionBlock,liquidity,adaptive,46,24,24,0.146886,-0.130759,0.471119,42,0.0,0.455865,-0.032071
+cached,Forex pooled,Retest,liquidity,adaptive,6,4,4,0.348533,-0.410143,1.543631,6,0.0,1.0,-0.234368
+cached,Forex pooled,SMT,liquidity,adaptive,19,15,15,0.012232,-0.375929,0.473289,19,0.0,0.957612,-0.316059
+cached,Forex pooled,SweepMSS,liquidity,adaptive,16,8,8,0.137649,-0.32433,0.646509,16,0.0,0.843562,-0.271631
+cached,Forex pooled,All,volatility_trail,adaptive,271,86,87,0.112931,0.016066,0.214938,171,0.0,0.124607,0.072138
+cached,Forex pooled,Continuation,volatility_trail,adaptive,7,3,3,-0.161039,-0.563636,0.0,6,0.0,,-0.161039
+cached,Forex pooled,FVG,volatility_trail,adaptive,2,0,0,0.129252,,,2,0.129252,1.0,0.0
+cached,Forex pooled,IFVG,volatility_trail,adaptive,0,1,1,,,,0,,,
+cached,Forex pooled,Judas,volatility_trail,adaptive,17,13,13,0.009592,-0.396376,0.45519,17,0.0,0.853112,-0.290817
+cached,Forex pooled,MMSM,volatility_trail,adaptive,1,0,0,0.911111,,,1,0.911111,1.0,
+cached,Forex pooled,MitigationBlock,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+cached,Forex pooled,Momentum,volatility_trail,adaptive,59,10,10,0.019626,-0.185454,0.252316,55,0.0,0.497791,-0.129442
+cached,Forex pooled,ORB,volatility_trail,adaptive,62,23,24,0.055321,-0.138749,0.254716,54,0.0,0.445343,-0.064764
+cached,Forex pooled,OTE,volatility_trail,adaptive,2,2,2,0.0,,,2,0.0,,0.0
+cached,Forex pooled,PowerOfThree,volatility_trail,adaptive,13,3,3,0.602762,-0.110499,1.418471,13,0.0,0.897286,-0.102523
+cached,Forex pooled,RejectionBlock,volatility_trail,adaptive,56,14,14,0.120228,-0.116225,0.364409,51,0.0,0.367373,-0.013124
+cached,Forex pooled,Retest,volatility_trail,adaptive,10,0,0,0.148075,-0.359864,0.956987,10,0.0,1.0,-0.275944
+cached,Forex pooled,SMT,volatility_trail,adaptive,23,11,11,0.219727,-0.12039,0.637989,22,0.0,0.61147,-0.023221
+cached,Forex pooled,SweepMSS,volatility_trail,adaptive,18,6,6,0.261555,-0.170614,0.692952,18,0.0,0.646917,-0.046016
+cached,Forex pooled,All,volatility_trail,liquidity,308,49,50,-0.025956,-0.084267,0.029606,194,0.0,0.44095,-0.053512
+cached,Forex pooled,Continuation,volatility_trail,liquidity,9,1,1,0.0,0.0,0.0,8,0.0,,0.0
+cached,Forex pooled,FVG,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+cached,Forex pooled,IFVG,volatility_trail,liquidity,0,1,1,,,,0,,,
+cached,Forex pooled,Judas,volatility_trail,liquidity,25,5,5,-0.103786,-0.242374,0.0,25,0.0,,-0.103786
+cached,Forex pooled,MMSM,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,Forex pooled,MitigationBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+cached,Forex pooled,Momentum,volatility_trail,liquidity,58,11,11,0.010599,-0.145507,0.185398,55,0.0,1.0,-0.112738
+cached,Forex pooled,ORB,volatility_trail,liquidity,81,4,5,-0.097099,-0.221107,0.004692,70,0.0,1.0,-0.117749
+cached,Forex pooled,OTE,volatility_trail,liquidity,3,1,1,0.0,,,3,0.0,,0.0
+cached,Forex pooled,PowerOfThree,volatility_trail,liquidity,16,0,0,0.041755,-0.305344,0.399159,16,0.0,1.0,-0.174848
+cached,Forex pooled,RejectionBlock,volatility_trail,liquidity,56,14,14,-0.066578,-0.161187,0.0,49,0.0,,-0.066578
+cached,Forex pooled,Retest,volatility_trail,liquidity,6,4,4,0.0,0.0,0.0,6,0.0,,0.0
+cached,Forex pooled,SMT,volatility_trail,liquidity,30,4,4,0.109145,-0.139752,0.388308,28,0.0,1.0,-0.074867
+cached,Forex pooled,SweepMSS,volatility_trail,liquidity,20,4,4,0.08183,-0.055809,0.311363,19,0.0,1.0,-0.021689
+delayed,Forex pooled,All,liquidity,adaptive,42,4,4,0.2638,-0.050469,0.622246,20,0.0,0.523317,0.049819
+delayed,Forex pooled,Continuation,liquidity,adaptive,2,0,0,0.0,,,1,0.0,,0.0
+delayed,Forex pooled,FVG,liquidity,adaptive,0,1,1,,,,0,,,
+delayed,Forex pooled,Judas,liquidity,adaptive,3,1,1,-0.360544,,,3,0.0,,-0.360544
+delayed,Forex pooled,Momentum,liquidity,adaptive,6,0,0,0.588993,0.0,1.8991,5,0.0,1.0,0.0
+delayed,Forex pooled,ORB,liquidity,adaptive,10,0,0,-0.06254,-0.417473,0.269104,8,0.0,1.0,-0.401853
+delayed,Forex pooled,OTE,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+delayed,Forex pooled,PowerOfThree,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,Forex pooled,RejectionBlock,liquidity,adaptive,8,2,2,0.6443,-0.171557,1.563408,7,0.13786,0.956186,-0.172567
+delayed,Forex pooled,Retest,liquidity,adaptive,4,0,0,0.938821,,,4,0.218458,1.0,0.0
+delayed,Forex pooled,SMT,liquidity,adaptive,5,0,0,-0.00498,-0.807798,0.792857,5,0.0,1.0,-0.336583
+delayed,Forex pooled,SweepMSS,liquidity,adaptive,1,0,0,0.367886,,,1,0.367886,1.0,
+delayed,Forex pooled,All,volatility_trail,adaptive,42,4,4,0.324798,0.030831,0.665845,20,0.0,0.489253,0.11551
+delayed,Forex pooled,Continuation,volatility_trail,adaptive,2,0,0,0.0,,,1,0.0,,0.0
+delayed,Forex pooled,FVG,volatility_trail,adaptive,0,1,1,,,,0,,,
+delayed,Forex pooled,Judas,volatility_trail,adaptive,3,1,1,-0.360544,,,3,0.0,,-0.360544
+delayed,Forex pooled,Momentum,volatility_trail,adaptive,6,0,0,0.588993,0.0,1.8991,5,0.0,1.0,0.0
+delayed,Forex pooled,ORB,volatility_trail,adaptive,10,0,0,-0.06254,-0.417473,0.269104,8,0.0,1.0,-0.401853
+delayed,Forex pooled,OTE,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+delayed,Forex pooled,PowerOfThree,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+delayed,Forex pooled,RejectionBlock,volatility_trail,adaptive,8,2,2,0.6443,-0.171557,1.563408,7,0.13786,0.956186,-0.172567
+delayed,Forex pooled,Retest,volatility_trail,adaptive,4,0,0,0.938821,,,4,0.218458,1.0,0.0
+delayed,Forex pooled,SMT,volatility_trail,adaptive,5,0,0,0.507405,0.0,1.01481,5,0.0,1.0,0.0
+delayed,Forex pooled,SweepMSS,volatility_trail,adaptive,1,0,0,0.367886,,,1,0.367886,1.0,
+delayed,Forex pooled,All,volatility_trail,liquidity,46,0,0,0.055694,0.0,0.174677,21,0.0,1.0,0.0
+delayed,Forex pooled,Continuation,volatility_trail,liquidity,2,0,0,0.0,,,1,0.0,,0.0
+delayed,Forex pooled,FVG,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,Forex pooled,Judas,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+delayed,Forex pooled,Momentum,volatility_trail,liquidity,6,0,0,0.0,0.0,0.0,5,0.0,,0.0
+delayed,Forex pooled,ORB,volatility_trail,liquidity,10,0,0,0.0,0.0,0.0,8,0.0,,0.0
+delayed,Forex pooled,OTE,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+delayed,Forex pooled,PowerOfThree,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+delayed,Forex pooled,RejectionBlock,volatility_trail,liquidity,10,0,0,0.0,0.0,0.0,9,0.0,,0.0
+delayed,Forex pooled,Retest,volatility_trail,liquidity,4,0,0,0.0,,,4,0.0,,0.0
+delayed,Forex pooled,SMT,volatility_trail,liquidity,5,0,0,0.512385,0.0,1.537156,5,0.0,1.0,0.0
+delayed,Forex pooled,SweepMSS,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+may,Forex pooled,All,liquidity,adaptive,26,0,0,-0.019402,-0.288147,0.341377,17,0.0,0.875888,-0.245857
+may,Forex pooled,Continuation,liquidity,adaptive,1,0,0,-1.127273,,,1,-1.127273,,-1.127273
+may,Forex pooled,Judas,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+may,Forex pooled,Momentum,liquidity,adaptive,10,0,0,-0.071674,-0.395413,0.190085,9,0.0,1.0,-0.22242
+may,Forex pooled,ORB,liquidity,adaptive,6,0,0,0.283163,-0.420601,1.270089,6,0.0,1.0,-0.16824
+may,Forex pooled,PowerOfThree,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,Forex pooled,RejectionBlock,liquidity,adaptive,4,0,0,-0.148386,,,4,-0.609808,1.0,-0.878882
+may,Forex pooled,SMT,liquidity,adaptive,2,0,0,0.117063,,,2,0.117063,1.0,0.0
+may,Forex pooled,All,volatility_trail,adaptive,26,0,0,-0.131234,-0.332132,0.045995,17,0.0,0.754481,-0.245857
+may,Forex pooled,Continuation,volatility_trail,adaptive,1,0,0,-1.127273,,,1,-1.127273,,-1.127273
+may,Forex pooled,Judas,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+may,Forex pooled,Momentum,volatility_trail,adaptive,10,0,0,-0.071674,-0.395413,0.190085,9,0.0,1.0,-0.22242
+may,Forex pooled,ORB,volatility_trail,adaptive,6,0,0,-0.020409,-0.420601,0.359375,6,0.0,1.0,-0.16824
+may,Forex pooled,PowerOfThree,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+may,Forex pooled,RejectionBlock,volatility_trail,adaptive,4,0,0,-0.419938,,,4,-0.609808,1.0,-0.878882
+may,Forex pooled,SMT,volatility_trail,adaptive,2,0,0,0.117063,,,2,0.117063,1.0,0.0
+may,Forex pooled,All,volatility_trail,liquidity,26,0,0,-0.111832,-0.334877,0.0,17,0.0,,-0.111832
+may,Forex pooled,Continuation,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+may,Forex pooled,Judas,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+may,Forex pooled,Momentum,volatility_trail,liquidity,10,0,0,0.0,0.0,0.0,9,0.0,,0.0
+may,Forex pooled,ORB,volatility_trail,liquidity,6,0,0,-0.303571,-0.910714,0.0,6,0.0,,-0.303571
+may,Forex pooled,PowerOfThree,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+may,Forex pooled,RejectionBlock,volatility_trail,liquidity,4,0,0,-0.271552,,,4,0.0,,-0.271552
+may,Forex pooled,SMT,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+retrospective,Forex pooled,All,liquidity,adaptive,56,3,3,-0.017495,-0.221689,0.182199,36,0.0,0.40761,-0.140648
+retrospective,Forex pooled,Continuation,liquidity,adaptive,4,0,0,0.58992,,,4,0.267806,1.0,-1.107085
+retrospective,Forex pooled,FVG,liquidity,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+retrospective,Forex pooled,IFVG,liquidity,adaptive,1,1,1,0.397802,,,1,0.397802,1.0,
+retrospective,Forex pooled,Judas,liquidity,adaptive,5,0,0,0.274713,,,4,0.0,1.0,-0.429963
+retrospective,Forex pooled,MitigationBlock,liquidity,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,Forex pooled,Momentum,liquidity,adaptive,6,1,1,0.120068,-0.369767,0.501257,5,0.0,1.0,-0.142006
+retrospective,Forex pooled,ORB,liquidity,adaptive,12,0,0,-0.054111,-0.449176,0.389053,10,0.0,0.726849,-0.299552
+retrospective,Forex pooled,PowerOfThree,liquidity,adaptive,2,1,1,-0.719792,,,2,-0.719792,,-0.719792
+retrospective,Forex pooled,RejectionBlock,liquidity,adaptive,10,0,0,-0.179563,-0.640019,0.414052,8,0.0,1.0,-0.383858
+retrospective,Forex pooled,Retest,liquidity,adaptive,2,0,0,-0.408855,,,2,-0.408855,1.0,-1.221477
+retrospective,Forex pooled,SMT,liquidity,adaptive,7,0,0,-0.277976,-0.659524,0.0,7,0.0,,-0.277976
+retrospective,Forex pooled,SweepMSS,liquidity,adaptive,4,0,0,0.204229,,,4,0.041223,1.0,-0.561644
+retrospective,Forex pooled,All,volatility_trail,adaptive,58,1,1,-0.09793,-0.287712,0.083801,37,0.0,0.476514,-0.203193
+retrospective,Forex pooled,Continuation,volatility_trail,adaptive,4,0,0,0.45492,,,4,0.267806,1.0,-1.107085
+retrospective,Forex pooled,FVG,volatility_trail,adaptive,2,0,0,0.0,,,2,0.0,,0.0
+retrospective,Forex pooled,IFVG,volatility_trail,adaptive,2,0,0,-0.389534,,,2,-0.389534,1.0,-1.176871
+retrospective,Forex pooled,Judas,volatility_trail,adaptive,4,1,1,0.042996,,,3,0.0,1.0,-0.429963
+retrospective,Forex pooled,MitigationBlock,volatility_trail,adaptive,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,Forex pooled,Momentum,volatility_trail,adaptive,7,0,0,-0.224088,-0.932006,0.176562,6,0.0,1.0,-0.394769
+retrospective,Forex pooled,ORB,volatility_trail,adaptive,12,0,0,-0.099565,-0.483744,0.298224,10,0.0,0.876046,-0.360158
+retrospective,Forex pooled,PowerOfThree,volatility_trail,adaptive,3,0,0,0.249306,,,3,0.0,1.0,0.0
+retrospective,Forex pooled,RejectionBlock,volatility_trail,adaptive,10,0,0,-0.149937,-0.47033,0.210646,8,0.0,1.0,-0.292744
+retrospective,Forex pooled,Retest,volatility_trail,adaptive,2,0,0,-0.408855,,,2,-0.408855,1.0,-1.221477
+retrospective,Forex pooled,SMT,volatility_trail,adaptive,7,0,0,-0.277976,-0.659524,0.0,7,0.0,,-0.277976
+retrospective,Forex pooled,SweepMSS,volatility_trail,adaptive,4,0,0,-0.153529,,,4,0.041223,1.0,-0.561644
+retrospective,Forex pooled,All,volatility_trail,liquidity,55,4,4,-0.012058,-0.118105,0.098025,36,0.0,1.0,-0.087106
+retrospective,Forex pooled,Continuation,volatility_trail,liquidity,4,0,0,-0.135,,,4,0.0,,-0.135
+retrospective,Forex pooled,FVG,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+retrospective,Forex pooled,IFVG,volatility_trail,liquidity,1,1,1,0.0,,,1,0.0,,0.0
+retrospective,Forex pooled,Judas,volatility_trail,liquidity,4,1,1,0.0,,,3,0.0,,0.0
+retrospective,Forex pooled,MitigationBlock,volatility_trail,liquidity,1,0,0,0.0,,,1,0.0,,0.0
+retrospective,Forex pooled,Momentum,volatility_trail,liquidity,6,1,1,-0.105072,-0.236413,0.0,5,0.0,,-0.105072
+retrospective,Forex pooled,ORB,volatility_trail,liquidity,12,0,0,-0.045455,-0.14876,0.0,10,0.0,,-0.045455
+retrospective,Forex pooled,PowerOfThree,volatility_trail,liquidity,2,1,1,1.09375,,,2,1.09375,1.0,0.0
+retrospective,Forex pooled,RejectionBlock,volatility_trail,liquidity,10,0,0,0.029626,-0.440909,0.559413,8,0.0,1.0,-0.1633
+retrospective,Forex pooled,Retest,volatility_trail,liquidity,2,0,0,0.0,,,2,0.0,,0.0
+retrospective,Forex pooled,SMT,volatility_trail,liquidity,7,0,0,0.0,0.0,0.0,7,0.0,,0.0
+retrospective,Forex pooled,SweepMSS,volatility_trail,liquidity,4,0,0,-0.357759,,,4,0.0,,-0.357759

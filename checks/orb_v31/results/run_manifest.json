@@ -1,0 +1,28 @@
+{
+  "candidate_sha256": "28a87a0879f533402fcc721c1445a9ec584eb49dda14ea0d047b00b2349a0a12",
+  "frozen_v30_sha256": "ebff835a98a72830a327bdf36ad16b81a9e28897be048e9590d6eead7dda9f91",
+  "matrix_cases": 183,
+  "native_comparisons": 31,
+  "filled_matrix_cases": 149,
+  "score_groups": 212,
+  "failures": [
+    {
+      "experiment": "v3_fault_3",
+      "symbol": "EURUSD",
+      "period": "development",
+      "error": "Configured fault was not reached"
+    },
+    {
+      "experiment": "v3_fault_4",
+      "symbol": "EURUSD",
+      "period": "development",
+      "error": "Configured fault was not reached"
+    },
+    {
+      "experiment": "portfolio_fixture",
+      "symbol": "EURUSD",
+      "period": "smoke",
+      "error": "The portfolio fixture failed. Inspect its saved agent log."
+    }
+  ]
+}

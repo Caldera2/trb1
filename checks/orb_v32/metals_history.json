@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "XAUUSD",
+    "date": "2026-03-02",
+    "selected": true,
+    "bars": 1,
+    "ticks": null,
+    "bars_status": [
+      1,
+      "Success"
+    ],
+    "ticks_status": [
+      -1,
+      "Terminal: Call failed"
+    ]
+  },
+  {
+    "symbol": "XAUUSD",
+    "date": "2026-08-03",
+    "selected": true,
+    "bars": 1,
+    "ticks": null,
+    "bars_status": [
+      1,
+      "Success"
+    ],
+    "ticks_status": [
+      -1,
+      "Terminal: Call failed"
+    ]
+  },
+  {
+    "symbol": "XAGUSD",
+    "date": "2026-03-02",
+    "selected": true,
+    "bars": 1,
+    "ticks": null,
+    "bars_status": [
+      1,
+      "Success"
+    ],
+    "ticks_status": [
+      -1,
+      "Terminal: Call failed"
+    ]
+  },
+  {
+    "symbol": "XAGUSD",
+    "date": "2026-08-03",
+    "selected": true,
+    "bars": 1,
+    "ticks": null,
+    "bars_status": [
+      1,
+      "Success"
+    ],
+    "ticks_status": [
+      -1,
+      "Terminal: Call failed"
+    ]
+  }
+]

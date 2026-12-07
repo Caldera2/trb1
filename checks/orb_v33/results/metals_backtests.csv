@@ -1,0 +1,5 @@
+symbol,peer,from,end_exclusive,native_quality,ticks,positions,net,native_pf,native_max_equity_drawdown,spread_rejections,size_or_margin_rejections,binary_sha256
+XAUUSD,,2026-11-23,2026-11-27,100% real ticks,2845150,4,-13.37,0.00,13.37 (1.35%),5,5,e2f12c3bfed75afc0ecc51aa13e5bd7ab599c072632e844b00212f6775ba0c0e
+XAGUSD,,2026-11-23,2026-11-27,100% real ticks,1236110,1,-0.1,0.00,7.75 (0.77%),13,10,e2f12c3bfed75afc0ecc51aa13e5bd7ab599c072632e844b00212f6775ba0c0e
+XAUUSD,XAGUSD,2026-11-23,2026-11-27,100% real ticks,2845150,4,-8.76,0.00,14.92 (1.49%),5,5,e2f12c3bfed75afc0ecc51aa13e5bd7ab599c072632e844b00212f6775ba0c0e
+XAGUSD,XAUUSD,2026-11-23,2026-11-27,100% real ticks,1236110,2,11.05,111.50,9.35 (0.93%),15,9,e2f12c3bfed75afc0ecc51aa13e5bd7ab599c072632e844b00212f6775ba0c0e

@@ -1,0 +1,15 @@
+matrix,in_test_symbol,role,broker_tick_history_start,broker_tick_history_end,model,completed_passes
+march_EURUSD,EURUSD,primary,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+march_EURUSD,GBPUSD,SMT peer,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+march_GBPUSD,GBPUSD,primary,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+march_GBPUSD,EURUSD,SMT peer,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+march_USDJPY,USDJPY,primary,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+march_USDJPY,EURUSD,SMT peer,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+august_EURUSD,EURUSD,primary,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+august_EURUSD,GBPUSD,SMT peer,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+august_GBPUSD,GBPUSD,primary,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+august_GBPUSD,EURUSD,SMT peer,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+august_USDJPY,USDJPY,primary,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+august_USDJPY,EURUSD,SMT peer,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+march_EURUSD_wide,EURUSD,primary,2025.01.06,2026.11.25,real-tick mode (Model=4),24
+march_EURUSD_wide,GBPUSD,SMT peer,2025.01.06,2026.11.25,real-tick mode (Model=4),24
