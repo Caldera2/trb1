@@ -17,3 +17,5 @@ Date-block confidence intervals and date-block sign flips are used to address cl
 ## Feature gates
 
 The offline feature dataset keeps native signal disposition and simulated outcomes distinct. Initial analysis uses development-only median splits and chronological effect checks for registered inputs. A logistic regression is allowed only with at least 200 development outcomes and 40 positives and negatives, and a minimum of 60 complete outcomes in each evaluation window. Missing features or insufficient strata are reported. Feature associations are exploratory and cannot promote a model. Inputs, quote coverage, binary hashes and unavailable cases are kept with the results.
+
+**Calendar amendment before V4 outcome generation.** The original 20 November–1 December bound contained seven weekdays and could never meet the registered ten-date gate. The November evaluation now starts Monday 2 November 2026 and still ends before 1 December. The minimum, hypotheses, parameters, costs, and statistical tests are unchanged. The change was driven by the calendar before strategy capture or replay. Observed availability may still limit metals to a shorter interval.
