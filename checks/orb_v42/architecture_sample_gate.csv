@@ -1,0 +1,21 @@
+symbol,detector,all_native_weekdays_with_quotes,previously_unscored_quote_weekdays_upper_bound,unscored_dates,minimum_additional_native_dates,required_chronological_blocks,required_valid_exposure_days_per_block,paired_nonoverlapping_observations,required_pairs_per_block_for_entry_edge,required_pairs_pooled_for_entry_edge,historical_comparison
+EURUSD,FVG,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+EURUSD,OTE,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+EURUSD,BPR,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+EURUSD,Silver Bullet,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+GBPUSD,FVG,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+GBPUSD,OTE,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+GBPUSD,BPR,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+GBPUSD,Silver Bullet,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+USDJPY,FVG,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+USDJPY,OTE,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+USDJPY,BPR,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+USDJPY,Silver Bullet,110,5,2026-02-09 2026-02-10 2026-02-11 2026-02-12 2026-02-13,15,2,10,unmeasured,20,60,deferred
+XAUUSD,FVG,6,0,,20,2,10,unmeasured,20,60,deferred
+XAUUSD,OTE,6,0,,20,2,10,unmeasured,20,60,deferred
+XAUUSD,BPR,6,0,,20,2,10,unmeasured,20,60,deferred
+XAUUSD,Silver Bullet,6,0,,20,2,10,unmeasured,20,60,deferred
+XAGUSD,FVG,6,0,,20,2,10,unmeasured,20,60,deferred
+XAGUSD,OTE,6,0,,20,2,10,unmeasured,20,60,deferred
+XAGUSD,BPR,6,0,,20,2,10,unmeasured,20,60,deferred
+XAGUSD,Silver Bullet,6,0,,20,2,10,unmeasured,20,60,deferred

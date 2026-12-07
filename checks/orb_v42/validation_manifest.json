@@ -1,0 +1,111 @@
+{
+  "source": "00d5697a77c7dff7758b91bde4b52a94c9b8333b",
+  "native_fixtures": [
+    {
+      "test": "reliability",
+      "rows": 75,
+      "file": "fixtures_reliability.csv",
+      "run": "v41v42rel2",
+      "provider": "Headway-Demo",
+      "symbol": "EURUSD",
+      "start": "2026.11.24",
+      "end_exclusive": "2026.11.25",
+      "kind": "fixtures",
+      "binary_sha256": "3e1e07c035d6b00e6d93331bcb32337a47e95783f443b501804449c8836a5b16",
+      "history_quality": "100% real ticks",
+      "orders": 0,
+      "executions": 0,
+      "report_sha256": "0a0a239f550badd6b1bda4bdf62d78ae0d9fb418cef012e0f06f2dc2a84b26f2",
+      "status": "complete",
+      "fixtures_sha256": "5860962f2001ba608d90b9a18b2a79bdceaa2e10364b5a6185fcab564652eac0"
+    },
+    {
+      "test": "routing_and_geometry",
+      "rows": 48,
+      "file": "fixtures_routing_and_geometry.csv",
+      "run": "v41v42route3",
+      "provider": "Headway-Demo",
+      "symbol": "EURUSD",
+      "start": "2026.11.24",
+      "end_exclusive": "2026.11.25",
+      "kind": "fixtures",
+      "binary_sha256": "3138ab833181db51ea4a8d8727b084afb184fb2af24ce3ae7c9f3e035f32f3a3",
+      "history_quality": "100% real ticks",
+      "orders": 0,
+      "executions": 0,
+      "report_sha256": "f3e12e8114a41f2bf255a18f5eb20a8f2f3e5904ef4a1c1c6feea99e4507e73f",
+      "status": "complete",
+      "fixtures_sha256": "a75541e5b8bf320db7eab1bc6d04e90d3167a8af4e8cd259fa1813b37a1b68c5"
+    },
+    {
+      "test": "frozen_regression",
+      "rows": 118,
+      "file": "fixtures_frozen_regression.csv",
+      "run": "v41v42legacy",
+      "provider": "Headway-Demo",
+      "symbol": "EURUSD",
+      "start": "2026.11.24",
+      "end_exclusive": "2026.11.25",
+      "kind": "fixtures",
+      "binary_sha256": "725bf1c49ce32889fc75145b0a81e266c9adcbdcf88552c1bb607761de14c7cb",
+      "history_quality": "100% real ticks",
+      "orders": 0,
+      "executions": 0,
+      "report_sha256": "a78302b2d6442e91771cdf8fede565330666ba58d01cbc94f66f922d5559f7a8",
+      "status": "complete",
+      "fixtures_sha256": "4a61212b1818fae1aa355bdcc0a2891c450e37198d4181264dba724e1336376a"
+    },
+    {
+      "test": "separate_sweep_candidate",
+      "rows": 118,
+      "file": "fixtures_separate_sweep_candidate.csv",
+      "run": "v41v42sweep",
+      "provider": "Headway-Demo",
+      "symbol": "EURUSD",
+      "start": "2026.11.24",
+      "end_exclusive": "2026.11.25",
+      "kind": "fixtures",
+      "binary_sha256": "c68e6209404668f6d8014d69c0addf8a39953403e7a9c1dccd101ca47089842c",
+      "history_quality": "100% real ticks",
+      "orders": 0,
+      "executions": 0,
+      "report_sha256": "8b17af44969f4ea858cf7bdd8acd90766732b1f6e1d1b25e9c54b6ea63054bd6",
+      "status": "complete",
+      "fixtures_sha256": "c20a6a5993da20f6d65322a9fcfe37c3649aef0fb87569dbb811131041779356"
+    }
+  ],
+  "monitor_smoke": {
+    "mode": "independent",
+    "purpose": "format and no-order smoke only",
+    "symbol": "EURUSD",
+    "quote_rows": 120199,
+    "first_quote": 1795478405279,
+    "last_quote": 1795564798167,
+    "signal_rows": 36,
+    "exposure_rows": 360,
+    "reported_geometry": [
+      "clipped_liquidity_below_floor",
+      "insufficient_projected_reward",
+      "insufficient_reward_already_before_clip"
+    ],
+    "signal_states": {
+      "liquidity_or_stop": 28,
+      "spread_to_stop": 8
+    },
+    "artifacts": {
+      "signals.csv": "23c6cd52966cf7534bb2cd37ebf260449cd97bf1cd2fcfdcfaf6171182f376e7",
+      "exposure.csv": "f9ea91caaa5edf1530bc5c8caf3e5e0f1fda24d83796a4a7c4c12769d7445be2",
+      "quotes.bin": "e0fd4af3c612ceb9a15b7ae782ea3ae5f95a3a919c569335dc489e70f23f6e4c",
+      "complete.csv": "8ee024707e36102f977cc52680455e356cde076945a9b1ded2ea970811ff0ddb"
+    },
+    "report_sha256": "569c05f9701cb9d69e3c78220863259d4ab6015d6509e62b0bd29dbed11216ce",
+    "binary_sha256": "849fef2dc181dab200acb014b57ed3f89ab4d153d9b1347af4f880a0ff99155a",
+    "orders": 0,
+    "executions": 0,
+    "history_quality": "100% real ticks",
+    "run": "v42smoke3"
+  },
+  "historical_comparison": "deferred",
+  "profitability_optimization": "not_run",
+  "reserved_holdout": "sealed"
+}

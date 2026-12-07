@@ -1,0 +1,59 @@
+{
+  "frozen_v4_manifest_sha256": "6bcee8f6a71cff218fedbf2bf7467499cdb39b5a31b77595cb9d1c64472102f8",
+  "frozen_journals": [
+    {
+      "period": "eval_may",
+      "symbol": "EURUSD",
+      "sha256": "0436c30b941fb3acad16c4a0b76f32605010ed17d504a3f0b96424ab3e098a31"
+    },
+    {
+      "period": "eval_may",
+      "symbol": "GBPUSD",
+      "sha256": "7f6e602b8343b14cdc04dff72fbbb5ef1a13f7e2eba0013c5be68f63bdcd6cfc"
+    },
+    {
+      "period": "eval_may",
+      "symbol": "USDJPY",
+      "sha256": "4503b769b237eb6f4ea87a6b58feed7550df1aa7fcc50eff4b29b1d4686a2858"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "EURUSD",
+      "sha256": "4b84120cc897218280660e637e6f61050c89882516be77425534f2b5e1b3de8c"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "GBPUSD",
+      "sha256": "8105752ebcbe95819a9cd4a0ec37980d4add24947a3d0700523e7cfbc56a634e"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "USDJPY",
+      "sha256": "6b6d5d2bf62813c95cbf3b0f1bfa839cbc951ee33c89ae77eff5136578c2ef71"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "XAUUSD",
+      "sha256": "56e1ed15136a7a6a9ca91cbaf2812d53ecac421b395a8edb8d61ab3230b7574c"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "XAGUSD",
+      "sha256": "1b03b999f77024127ee4a0b2fc3ed27c1726dee6e32b052ac1543463450ba5b2"
+    }
+  ],
+  "first_native_gate": {
+    "late_quote": 10,
+    "limit_distance_atr": 5,
+    "liquidity_or_stop": 3008,
+    "low_volatility": 16,
+    "quality": 7,
+    "shadow_eligible": 303,
+    "spread_points": 5,
+    "spread_to_stop": 817,
+    "trigger_invalidated": 2
+  },
+  "structural_crossing_is_an_observation": true,
+  "recorded_target_is_final": true,
+  "recorded_projected_target": false
+}
