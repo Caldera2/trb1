@@ -1,6 +1,7 @@
 #ifndef ORB_V3_MQH
 #define ORB_V3_MQH
 #include "ORB_V3_Execution.mqh"
+#include "ORB_V31_Management.mqh"
 
 bool V3Validate()
 {
@@ -19,6 +20,10 @@ bool V3Validate()
       !MathIsValidNumber(InpV3PortfolioDailyLoss) || InpV3PortfolioDailyLoss<=0 || InpV3PortfolioDailyLoss>100 ||
       !MathIsValidNumber(InpV3ScaleOutPercent) || InpV3ScaleOutPercent<0 || InpV3ScaleOutPercent>=50 ||
       InpV3SMTSymbol==_Symbol) return false;
+   if(InpV31ResearchCase<0 || InpV31ResearchCase>V31_FIXED_MILESTONES ||
+      InpV31Fault<0 || InpV31Fault>6 ||
+      (!MQLInfoInteger(MQL_TESTER) && (InpV31ResearchCase!=0 || InpV31Fault!=0 || InpV31Excursions)))
+      return false;
    for(int i=0;i<V3_MODEL_COUNT;i++) if(V3Enabled((V3Model)i)) return true;
    return false;
 }
@@ -44,7 +49,8 @@ bool V3Init()
       if(!(ch>='a' && ch<='z') && !(ch>='A' && ch<='Z') && !(ch>='0' && ch<='9') && ch!='_' && ch!='-')
          return false;
    }
-   g_v3_file="TRB1_"+Key("")+run+".csv";
+   if(MQLInfoInteger(MQL_OPTIMIZATION)) run+="_p"+IntegerToString(InpV31ResearchCase);
+   g_v3_file="TRB1_"+Key("")+"v31_"+run+".csv";
    if(InpV3SMTSymbol!="" && !SymbolSelect(InpV3SMTSymbol,true))
    { Log(0,"V3 cannot select configured SMT comparison symbol"); return false; }
    if(!V3JournalOpen())
@@ -57,6 +63,7 @@ void V3Deinit()
 {
    if(g_v3_journal!=INVALID_HANDLE)
    {
+      V31ObserveExcursions(TimeCurrent(),true);
       FileClose(g_v3_journal);
       g_v3_journal=INVALID_HANDLE;
    }
@@ -71,6 +78,16 @@ void V3SessionSignals(const int index,const MqlRates &bars[],const MqlRates &set
    double buffer=(InpBufferMode==BUFFER_POINTS ? InpBufferPoints*_Point : InpBufferATR*g_v3_context.atr);
    double retest_buffer=(s.pending_direction!=0 ? s.pending_buffer : buffer);
    int fresh=ClosedDirection(s,bars[1],bars[2],bars[0].time,now,buffer);
+   if(V31LegacyEntry())
+   {
+      if(fresh!=0)
+      {
+         double edge=fresh>0 ? s.high : s.low;
+         V3Emit(signals,g_v3_context,V3_ORB,V3_BREAKOUT,index,regime,fresh,bars[1].time,bars[1].close,
+                edge+fresh*buffer,fresh>0 ? s.low : s.high,0.7,V3Body(bars[1],g_v3_context.atr),true,false,now);
+      }
+      return;
+   }
    int retest=(InpMultiRetest ? RetestSignal(s,bars[1],fresh,buffer) : 0);
    g_sessions[index]=s;
    V3Level levels[];
@@ -82,7 +99,7 @@ void V3SessionSignals(const int index,const MqlRates &bars[],const MqlRates &set
    {
       V3OpeningSignals(s,index,g_v3_context,regime,bars,levels,side,buffer,fresh,retest,retest_buffer,now,signals);
       V3RetracementSignals(bars,g_v3_context,index,regime,side,g_v3_context.atr,now,signals);
-      V3M15Signals(setup,g_v3_context,levels,index,regime,side,now,signals);
+      V3M15Signals(setup,bars,g_v3_context,levels,index,regime,side,now,signals);
       for(int k=2;k<=InpICTSetupBars+1 && bars[k].time>=s.w.range_end && bars[k].time>=g_attach_bar;k++)
       {
          if(!V3Contiguous(bars,k+5,300)) break;
@@ -223,54 +240,6 @@ bool V3CaptureRisk(const int index,const V3Signal &s)
    GlobalVariablesFlush();
    return true;
 }
-void V3ScaleOut(const ulong ticket,const ulong id,const int stage,const double initial,const double percent)
-{
-   if(percent==0 || !PositionSelectByTicket(ticket) || !ManagedSelected()) return;
-   string flag=PositionKey(id,stage==1 ? "V1" : "V2");
-   double before=Saved(flag),volume=PositionGetDouble(POSITION_VOLUME);
-   if(before<0) return; // Finished or below the broker's minimum lot.
-   if(before>0)
-   {
-      if(volume<before-SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP)*0.5) Save(flag,-1);
-      return;
-   }
-   double minimum=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN);
-   double amount=VolumeFloor(initial*percent/100);
-   if(amount<minimum || volume-amount<minimum-1e-8)
-   { Save(flag,-1); return; }
-   string time_key=flag+"T";
-   datetime now=TimeCurrent();
-   if(now-(datetime)Saved(time_key)<5) return;
-   if(!V3Save(Key(time_key),(double)now)) return;
-   if(!V3Save(Key(flag),volume)) return;
-   GlobalVariablesFlush();
-   if(g_trade.Reduce(ticket,amount) && TradeDone())
-   {
-      Save(flag,-1);
-      g_dirty=true;
-      Log(1,StringFormat("V3 partial stage=%d position=%I64u",stage,id));
-   }
-   else if(!Uncertain() && g_trade.ResultRetcode()!=TRADE_RETCODE_PLACED) Save(flag,0);
-   GlobalVariablesFlush();
-}
-void V3Close(const ulong ticket,const ulong id,const string reason,const datetime now)
-{
-   if(!PositionSelectByTicket(ticket) || !ManagedSelected()) return;
-   string last=PositionKey(id,"VX");
-   double previous=Saved(last),volume=PositionGetDouble(POSITION_VOLUME);
-   if(previous>0 && volume>=previous-SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP)*0.5) return;
-   if(previous<0 && now+(datetime)previous<5) return;
-   if(!V3Save(Key(last),volume)) return;
-   GlobalVariablesFlush();
-   if(g_trade.CloseTagged(ticket,InpDeviationPoints,"TRB1|"+reason) && TradeDone())
-   {
-      g_dirty=true;
-      Log(1,"V3 close "+reason+" position="+(string)id);
-   }
-   else if(!Uncertain() && g_trade.ResultRetcode()!=0 && g_trade.ResultRetcode()!=TRADE_RETCODE_PLACED)
-      Save(last,-(double)now);
-   GlobalVariablesFlush();
-}
 bool V3PositionStructure(const datetime now,const datetime opened,const int direction,
                          V3Frame &frame,bool &opposite,double &close,int &age)
 {
@@ -305,6 +274,34 @@ bool V3PositionStructure(const datetime now,const datetime opened,const int dire
    frame=cached; opposite=opposing; close=last_close; age=bars_open;
    return true;
 }
+void V31ManageLegacy(const ulong ticket,const ulong position,const V3Signal &s,const datetime now,
+                     const MqlTick &tick,const double entry,const double risk,const double initial)
+{
+   if(InpHardExit && now>=s.end && !HoldLosingSelected("session hard time exit"))
+   { V3Close(ticket,position,"SESSION",now); return; }
+   int direction=s.direction;
+   double market=direction>0 ? tick.bid : tick.ask;
+   double tick_size=SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE);
+   bool at_break_even=RiskMultipleReached(direction,market,entry,risk,InpBreakEvenR,tick_size);
+   bool at_partial=RiskMultipleReached(direction,market,entry,risk,InpPartialR,tick_size);
+   if(InpPartial) V3ScaleOut(ticket,position,V31_PARTIAL_ONE,initial,InpPartialPercent,at_partial,now);
+   if(!PositionSelectByTicket(ticket) || !ManagedSelected()) return;
+   if(at_break_even && Saved(PositionKey(position,"B"))==0)
+   { Save(PositionKey(position,"B"),1); GlobalVariablesFlush(); }
+   bool reached=Saved(PositionKey(position,"B"))>0;
+   if(!InpBreakEven || !reached) return;
+   double current=PositionGetDouble(POSITION_SL);
+   double candidate=BreakEvenPrice(direction,entry,InpBreakEvenCostPoints);
+   if(InpTrailing!=TRAIL_OFF && direction*(current-entry)>=-0.1*tick_size)
+   {
+      int session=SessionIndex(PositionGetString(POSITION_COMMENT),(datetime)PositionGetInteger(POSITION_TIME));
+      double distance=(InpTrailing==TRAIL_ATR ? g_atr*InpTrailATR :
+                       (session>=0 ? (g_sessions[session].high-g_sessions[session].low)*InpTrailRange : 0));
+      if(distance>0) candidate=direction>0 ? MathMax(candidate,market-distance) :
+                                            MathMin(candidate,market+distance);
+   }
+   ImproveStop(ticket,direction,candidate);
+}
 bool V3Manage(const ulong ticket,const datetime now)
 {
    if(!PositionSelectByTicket(ticket) || !ManagedSelected()) return false;
@@ -326,22 +323,40 @@ bool V3Manage(const ulong ticket,const datetime now)
    datetime opened=(datetime)PositionGetInteger(POSITION_TIME);
    MqlTick tick={};
    if(!V3Quote(now,tick)) return true;
-   if(now>=s.end) { V3Close(ticket,position,"SESSION",now); return true; }
+   double volume=PositionGetDouble(POSITION_VOLUME);
+   if(V31Resolve(position,V31_FULL,volume,now)==V31_SUBMITTING) return true;
    int direction=s.direction;
    double market=direction>0 ? tick.bid : tick.ask;
    double risk=direction*(entry-s.stop);
    if(risk<=0) { V3Close(ticket,position,"INVALID_FILL",now); return true; }
    V3CaptureRisk(record,s);
+   double initial=(record>=0 ? g_records[record].vin : GlobalVariableGet(V3PlanKey(id,"v")));
+   if(V31LegacyExit())
+   {
+      V31ManageLegacy(ticket,position,s,now,tick,entry,risk,initial);
+      return true;
+   }
+   if(now>=s.end) { V3Close(ticket,position,"SESSION",now); return true; }
    double r=direction*(market-entry)/risk;
    string peak_key=PositionKey(position,"VM");
    double peak=Saved(peak_key);
    // Save management milestones immediately; finer peak measurements are not
    // needed by stagnation or trailing rules.
    double tick_size=SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE);
-   bool first=RiskMultipleReached(direction,market,entry,risk,s.first_r,tick_size);
-   bool second=RiskMultipleReached(direction,market,entry,risk,s.second_r,tick_size);
-   bool trail=RiskMultipleReached(direction,market,entry,risk,s.trail_r,tick_size);
-   double reached=trail ? s.trail_r : (second ? s.second_r : (first ? s.first_r : (r>=0.35 ? 0.35 : 0)));
+   double first_r=0,second_r=0,trail_r=0;
+   V31Milestones(s,direction*(s.target-entry)/risk,first_r,second_r,trail_r);
+   if(Saved(PositionKey(position,"V31M"))==0)
+   {
+      V3Signal milestones=s;
+      milestones.entry=entry; milestones.first_r=first_r; milestones.second_r=second_r; milestones.trail_r=trail_r;
+      V3Audit("milestones",now,milestones,"active",position);
+      Save(PositionKey(position,"V31M"),1);
+   }
+   bool first=RiskMultipleReached(direction,market,entry,risk,first_r,tick_size);
+   bool second=RiskMultipleReached(direction,market,entry,risk,second_r,tick_size);
+   bool trail=RiskMultipleReached(direction,market,entry,risk,trail_r,tick_size);
+   double reached=trail ? trail_r : (second ? second_r : (first ? first_r : 0));
+   if(r>=s.progress_r) reached=MathMax(reached,s.progress_r);
    if(reached>peak) { peak=reached; Save(peak_key,peak); GlobalVariablesFlush(); }
 
    V3Frame recent={};
@@ -355,24 +370,24 @@ bool V3Manage(const ulong ticket,const datetime now)
       { V3Close(ticket,position,"STRUCTURE",now); return true; }
       if(opposite)
       { V3Close(ticket,position,"OPPOSITE_MSS",now); return true; }
-      if(age>=s.stagnation && peak<0.35)
+      if(s.stagnation>0 && age>=s.stagnation && peak<s.progress_r)
       { V3Close(ticket,position,"STAGNATION",now); return true; }
    }
    if(direction*(market-s.target)>=0)
    { V3Close(ticket,position,"LIQUIDITY",now); return true; }
 
-   double initial=(record>=0 ? g_records[record].vin : GlobalVariableGet(V3PlanKey(id,"v")));
-   if(first || Saved(PositionKey(position,"V1"))>0) V3ScaleOut(ticket,position,1,initial,s.scale_pct);
-   if((second || Saved(PositionKey(position,"V2"))>0) && Saved(PositionKey(position,"V1"))<=0)
-      V3ScaleOut(ticket,position,2,initial,s.scale_pct);
+   V3ScaleOut(ticket,position,V31_PARTIAL_ONE,initial,s.scale_pct,first,now);
+   V31ExitIntent previous=V31ReadIntent(position,V31_PARTIAL_ONE);
+   if(previous.phase==V31_FINISHED || s.scale_pct==0)
+      V3ScaleOut(ticket,position,V31_PARTIAL_TWO,initial,s.scale_pct,second,now);
    if(!PositionSelectByTicket(ticket) || !ManagedSelected()) return true;
    double candidate=PositionGetDouble(POSITION_SL);
-   if(peak>=s.first_r)
+   if(peak>=first_r)
    {
       double be=BreakEvenPrice(direction,entry,GlobalVariableGet(V3PlanKey(id,"p")));
       candidate=(direction>0 ? MathMax(candidate,be) : MathMin(candidate,be));
    }
-   if(peak>=s.trail_r && closed)
+   if(peak>=trail_r && closed)
    {
       double swing=(direction>0 ? recent.swing_low : recent.swing_high);
       datetime confirmed=(direction>0 ? recent.low_known : recent.high_known);

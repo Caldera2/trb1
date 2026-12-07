@@ -1,6 +1,6 @@
 # TRB1 V3 research
 
-[Native validation](VALIDATION.md)
+[Native validation](VALIDATION.md) | [Current V3.1 implementation and research](../orb_v31/README.md)
 
 Select **ENTRY_V3 (4)** on an M5 chart or in MT5 Strategy Tester. Each qualifying setup can trade on its own. V3 evaluates both directions independently and selects one opportunity per symbol. Modes 0-3 and their input defaults remain available. The bundled EURUSD, GBPUSD and USDJPY presets are research starting points at 0.5% modeled stop risk per trade. V3 order submission on a chart requires a demo account and an explicit change to InpV3AllowDemo. The Strategy Tester can submit simulated orders with that input off.
 

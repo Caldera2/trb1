@@ -41,10 +41,10 @@ struct V3Signal
    V3Method method;
    V3Regime regime;
    int direction,session,score;
-   ulong id;
+   ulong id,order;
    datetime origin,expiry,end;
    double trigger,reference,entry,invalidation,stop,liquidity,target,first_r,second_r,trail_r;
-   double displacement,zone_quality,trail_atr,scale_pct;
+   double displacement,zone_quality,trail_atr,scale_pct,progress_r;
    bool structure,swept;
    int stagnation;
 };

@@ -20,6 +20,20 @@ import psutil
 ROOT = Path(__file__).resolve().parents[1]
 PRESETS = ROOT / "checks/orb_v2_2026-12-07/presets"
 SYMBOLS = ("EURUSD", "GBPUSD", "USDJPY")
+PUBLISHED_PRESETS = ROOT / "checks/orb_v3/presets"
+
+
+def read_preset(path: Path) -> dict[str, str]:
+    raw = path.read_bytes()
+    encoding = "utf-16" if raw.startswith((b"\xff\xfe", b"\xfe\xff")) else "utf-8-sig"
+    return dict(line.split("=", 1) for line in raw.decode(encoding).splitlines()
+                if "=" in line and not line.startswith(";"))
+
+
+def research_input(symbol: str) -> dict[str, str]:
+    inputs = read_preset(PRESETS / f"{symbol}_ALL_MODELS_RESEARCH.set")
+    inputs.update(read_preset(PUBLISHED_PRESETS / f"{symbol}.set"))
+    return inputs
 PERIODS = {
     "smoke": ("2026.08.03", "2026.08.15"),
     "earlier": ("2026.02.02", "2026.03.02"),
@@ -83,7 +97,7 @@ def audit_v3(case: Path, orders: list[dict], core: str, net: float) -> dict:
         "closed_positions": len(positions),
         "protected_entry_orders": len(entries),
         "checked_stop_modifications": improvements,
-        "partial_closes": sum(row["Comment"] == "ORB partial" for row in orders),
+        "partial_closes": sum(row["Comment"] == "ORB partial" or row["Comment"].startswith(("TRB1|P1|", "TRB1|P2|")) for row in orders),
         "pending_states": dict(Counter(row["State"] for row in entries.values() if row["Type"].endswith("limit"))),
         "strategy_names": sorted({row["strategy"] for row in signal_rows}),
         "dispositions": dict(dispositions),
@@ -110,20 +124,17 @@ def native_run(args: argparse.Namespace, run: Path, symbol: str, arm: str,
     if expert.exists() or preset.exists():
         raise FileExistsError(f"{alias} already exists in the portable terminal")
     shutil.copy2(args.baseline if arm in {"v105", "v105multi"} else args.candidate, expert)
-    original = (PRESETS / f"{symbol}_ALL_MODELS_RESEARCH.set").read_text()
-    inputs = dict(line.split("=", 1) for line in original.splitlines()
-                  if "=" in line and not line.startswith(";"))
+    inputs = (research_input(symbol) if arm not in {"v105", "legacy", "v105multi"} else
+              read_preset(PRESETS / f"{symbol}_ALL_MODELS_RESEARCH.set"))
     inputs.update(InpPanel="false", InpVerbosity="0", InpAlerts="false", InpPush="false")
     if arm == "v105multi":
         inputs.update(InpEntryModel="3", InpEMAFilter="false")
     elif arm in {"v105", "legacy"}:
         inputs["InpEntryModel"] = "0"
     else:
-        inputs.update(InpEntryModel="4", InpEMAFilter="false", InpV3JournalRun=alias,
-                      InpV3SMTSymbol="GBPUSD" if symbol != "GBPUSD" else "EURUSD",
-                      InpV3AllowDemo="false", InpV3Score=str(score if score is not None else 65))
-        if symbol == "USDJPY":
-            inputs["InpV3SMTInverse"] = "true"
+        inputs.update(InpV3JournalRun=alias)
+        if score is not None:
+            inputs["InpV3Score"] = str(score)
         if arm in {"v3orb", "v3limits"}:
             for key in inputs:
                 if key.startswith("InpMulti"):
@@ -136,6 +147,7 @@ def native_run(args: argparse.Namespace, run: Path, symbol: str, arm: str,
                 inputs.update(InpMultiFVG="true", InpMultiOrderBlock="true", InpMultiOTE="true",
                               InpV3AdvancedMask="96", InpV3Score="55", InpMaxTrades="0",
                               InpICTMinTargetR="0.5", InpV3SpreadRisk="0.5", InpVerbosity="1")
+    inputs.update(getattr(args, "input_overrides", {}))
     preset.write_text("\n".join(f"{key}={value}" for key, value in inputs.items())+"\n", encoding="utf-16")
     shutil.copy2(preset, case / "inputs.set")
     start, end = PERIODS[period]

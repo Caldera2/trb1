@@ -2,6 +2,39 @@
 #define ORB_V3_SIGNALS_MQH
 #include "ORB_V3_Market.mqh"
 
+enum V31Treatment
+{
+   V31_DEFAULT=0, V31_ONLY_FIRST=1, V31_OMIT_FIRST=22, V31_LEGACY_EXIT=43,
+   V31_LEGACY_ENTRY=44, V31_LEGACY_BOTH=45, V31_STAGNATION_OFF=46,
+   V31_STAGNATION_DOUBLE=47, V31_STAGNATION_HALF_R=48, V31_LIMIT_NEAR=49,
+   V31_LIMIT_FAR=50, V31_LIMIT_CONFIRM=51, V31_LIMIT_SHORT=52, V31_LIMIT_LONG=53,
+   V31_TREND_ONLY=54, V31_RANGE_ONLY=55, V31_PULLBACK_ONLY=56, V31_REVERSAL_ONLY=57,
+   V31_OPEN_ONLY=58, V31_OBSERVE_SCORE=59, V31_FIXED_MILESTONES=60
+};
+bool V31LegacyEntry()
+{ return InpV31ResearchCase==V31_LEGACY_ENTRY || InpV31ResearchCase==V31_LEGACY_BOTH; }
+
+bool V31LegacyExit()
+{ return InpV31ResearchCase==V31_LEGACY_EXIT || InpV31ResearchCase==V31_LEGACY_BOTH; }
+
+int V31LimitBars()
+{
+   if(InpV31ResearchCase==V31_LIMIT_SHORT) return MathMax(1,InpV3LimitBars/2);
+   if(InpV31ResearchCase==V31_LIMIT_LONG) return MathMin(40,2*InpV3LimitBars);
+   return InpV3LimitBars;
+}
+bool V31CoreRetracement(const V3Model model)
+{ return model==V3_FVG || model==V3_OB || model==V3_OTE; }
+
+double V31ZoneEntry(const V3Zone &zone,const int direction,const V3Model model)
+{
+   double fraction=0.5;
+   if(InpV31ResearchCase==V31_LIMIT_NEAR && V31CoreRetracement(model)) fraction=0.75;
+   if(InpV31ResearchCase==V31_LIMIT_FAR && V31CoreRetracement(model)) fraction=0.25;
+   if(direction<0) fraction=1-fraction;
+   return zone.low+fraction*(zone.high-zone.low);
+}
+
 struct V3Profile
 {
    int alignment,structure,liquidity,zone,impulse,timing,reward;
@@ -36,6 +69,12 @@ const V3Profile V3_PROFILES[V3_MODEL_COUNT]=
 
 bool V3Enabled(const V3Model model)
 {
+   int research=InpV31ResearchCase;
+   if(V31LegacyEntry()) return model==V3_ORB;
+   if(research>=V31_ONLY_FIRST && research<V31_OMIT_FIRST)
+      return (int)model==research-V31_ONLY_FIRST;
+   if(research>=V31_OMIT_FIRST && research<V31_LEGACY_EXIT &&
+      (int)model==research-V31_OMIT_FIRST) return false;
    switch(model)
    {
       case V3_ORB: return InpMultiBaseline;
@@ -66,7 +105,7 @@ void V3Emit(V3Signal &out[],const V3Context &c,const V3Model model,const V3Metho
 {
    if(!V3Enabled(model) || origin<=0 || entry<=0 || invalidation<=0) return;
    datetime deadline=EntryDeadline(g_sessions[session]);
-   datetime expiry=(datetime)MathMin(deadline,now+(method==V3_LIMIT ? InpV3LimitBars*300 : 60));
+   datetime expiry=(datetime)MathMin(deadline,now+(method==V3_LIMIT ? V31LimitBars()*300 : 60));
    if(model==V3_SILVER)
    {
       // Keep pending/market validity inside the Silver Bullet window.
@@ -82,7 +121,11 @@ void V3Emit(V3Signal &out[],const V3Context &c,const V3Model model,const V3Metho
    value.invalidation=invalidation; value.stop=V3StopPrice(direction,invalidation,c.atr);
    value.displacement=impulse; value.zone_quality=zone; value.structure=structure; value.swept=swept;
    value.first_r=profile.first_r; value.second_r=profile.second_r; value.trail_r=profile.trail_r;
-   value.stagnation=profile.stagnation; value.trail_atr=InpTrailATR; value.scale_pct=InpV3ScaleOutPercent;
+   value.stagnation=profile.stagnation;
+   if(InpV31ResearchCase==V31_STAGNATION_OFF) value.stagnation=0;
+   if(InpV31ResearchCase==V31_STAGNATION_DOUBLE) value.stagnation*=2;
+   value.progress_r=InpV31ResearchCase==V31_STAGNATION_HALF_R ? 0.50 : 0.35;
+   value.trail_atr=InpTrailATR; value.scale_pct=InpV3ScaleOutPercent;
    int n=ArraySize(out);
    ArrayResize(out,n+1,64); out[n]=value;
 }
@@ -127,7 +170,8 @@ void V3EmitZone(V3Signal &out[],const V3Context &c,const V3Model model,const int
                 const V3Regime regime,const int direction,const V3Zone &zone,const double invalidation,
                 const double impulse,const datetime now)
 {
-   V3Emit(out,c,model,V3_LIMIT,session,regime,direction,zone.origin,(zone.low+zone.high)/2,0,
+   if(InpV31ResearchCase==V31_LIMIT_CONFIRM && V31CoreRetracement(model)) return;
+   V3Emit(out,c,model,V3_LIMIT,session,regime,direction,zone.origin,V31ZoneEntry(zone,direction,model),0,
           invalidation,1.0,impulse,true,false,now);
 }
 
@@ -297,6 +341,24 @@ void V3FollowUpSignals(const MqlRates &bars[],const V3Context &c,const V3Level &
          V3Emit(out,c,V3_CONTINUATION,V3_BREAKOUT,index,regime,direction,bars[k].time,price,trigger,
                 direction>0 ? lo : hi,0.85,body,true,false,now);
    }
+   if(InpV31ResearchCase==V31_LIMIT_CONFIRM && k>=2 && k<=V31LimitBars()+2)
+   {
+      V3Zone confirm={};
+      int index_ob=0;
+      if(V3OrderBlock(bars,k,direction,confirm,index_ob) && V3ZoneRejection(bars,k-1,direction,confirm))
+         V3Emit(out,c,V3_OB,V3_CONFIRM,index,regime,direction,confirm.origin,price,
+                V3ZoneEdge(confirm,-direction),V3ZoneEdge(confirm,direction),1.0,body,true,false,now);
+      double origin=direction>0 ? MathMin(bars[k+1].low,bars[k].low) : MathMax(bars[k+1].high,bars[k].high);
+      confirm.origin=bars[k].time;
+      if(ICTOTE(direction,origin,V3Edge(bars[k],direction),confirm.low,confirm.high) &&
+         V3ZoneRejection(bars,k-1,direction,confirm))
+         V3Emit(out,c,V3_OTE,V3_CONFIRM,index,regime,direction,confirm.origin,price,
+                V3ZoneEdge(confirm,-direction),origin,1.0,body,true,false,now);
+      confirm.origin=bars[k].time;
+      if(k>=3 && V3GapZone(bars,k,direction,atr,confirm) && V3ZoneRejection(bars,k-2,direction,confirm))
+         V3Emit(out,c,V3_FVG,V3_CONFIRM,index,regime,direction,confirm.origin,price,
+                V3ZoneEdge(confirm,-direction),V3ZoneEdge(confirm,direction),1.0,body,true,false,now);
+   }
    V3Zone gap={};
    bool fvg=k>=3 && V3GapZone(bars,k,direction,atr,gap) && V3ZoneRejection(bars,k-2,direction,gap);
    if(fvg)
@@ -331,14 +393,48 @@ void V3FollowUpSignals(const MqlRates &bars[],const V3Context &c,const V3Level &
              V3ZoneEdge(block,-direction),V3ZoneEdge(block,direction),1.0,body,true,false,now);
 }
 
-void V3M15Signals(const MqlRates &bars[],const V3Context &c,const V3Level &levels[],
+bool V31FirstAfterFormation(const MqlRates &entry_bars[],const datetime formed,
+                            const int direction,const V3Zone &zone)
+{
+   if(entry_bars[1].time<formed || entry_bars[1].time>=formed+V31LimitBars()*300) return false;
+   for(int i=2;i<ArraySize(entry_bars) && entry_bars[i].time>=formed;i++)
+      if(entry_bars[i].low<=zone.high && entry_bars[i].high>=zone.low) return false;
+   return ICTZoneReject(entry_bars[1],direction,zone.low,zone.high);
+}
+
+void V31M15Confirmation(const MqlRates &bars[],const MqlRates &entry_bars[],const V3Context &c,
+                        const int index,const V3Regime regime,const int direction,const datetime now,
+                        V3Signal &out[])
+{
+   int oldest=(int)MathMin(1+(V31LimitBars()+2)/3,ArraySize(bars)-InpICTStructureBars-4);
+   for(int k=1;k<=oldest;k++)
+   {
+      if(!V3Contiguous(bars,k+InpICTStructureBars,900)) break;
+      if(!V3Impulse(bars,k,direction,c.m15.atr)) continue;
+      double strength=V3Body(bars[k],c.m15.atr);
+      V3Zone zone={};
+      int ob=0;
+      if(V3OrderBlock(bars,k,direction,zone,ob) &&
+         V31FirstAfterFormation(entry_bars,bars[k-1].time,direction,zone))
+         V3Emit(out,c,V3_OB,V3_CONFIRM,index,regime,direction,zone.origin,entry_bars[1].close,
+                V3ZoneEdge(zone,-direction),V3ZoneEdge(zone,direction),1.0,strength,true,false,now);
+      if(k>=2 && V3GapZone(bars,k,direction,c.m15.atr,zone) &&
+         V31FirstAfterFormation(entry_bars,bars[k-2].time,direction,zone))
+         V3Emit(out,c,V3_FVG,V3_CONFIRM,index,regime,direction,zone.origin,entry_bars[1].close,
+                V3ZoneEdge(zone,-direction),V3ZoneEdge(zone,direction),1.0,strength,true,false,now);
+   }
+}
+
+void V3M15Signals(const MqlRates &bars[],const MqlRates &entry_bars[],const V3Context &c,const V3Level &levels[],
                   const int index,const V3Regime regime,
                   const int direction,const datetime now,V3Signal &out[])
 {
    // Formation is visible only at the close of the M15 candle. Formations
    // and timestamps use the source timeframe, including their invalidation.
-   if(ArraySize(bars)<InpICTStructureBars+9 || now-bars[0].time>=60 ||
-      !V3Contiguous(bars,InpICTStructureBars+2,900)) return;
+   if(ArraySize(bars)<InpICTStructureBars+9 || !V3Contiguous(bars,InpICTStructureBars+2,900)) return;
+   if(InpV31ResearchCase==V31_LIMIT_CONFIRM)
+      V31M15Confirmation(bars,entry_bars,c,index,regime,direction,now,out);
+   if(now-bars[0].time>=60) return;
    double atr=c.m15.atr;
    if(V3Impulse(bars,1,direction,atr))
    {

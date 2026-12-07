@@ -36,6 +36,7 @@ bool V3Store(const V3Signal &s,const double lots)
            V3Save(V3PlanKey(s.id,"k"),s.session) &&
            V3Save(V3PlanKey(s.id,"h"),s.trail_atr) &&
            V3Save(V3PlanKey(s.id,"j"),s.scale_pct) &&
+           V3Save(V3PlanKey(s.id,"r"),s.progress_r) &&
            V3Save(V3PlanKey(s.id,"z"),1);
    GlobalVariablesFlush();
    return ok;
@@ -62,9 +63,11 @@ bool V3Load(const ulong id,V3Signal &s)
    s.session=(int)GlobalVariableGet(V3PlanKey(id,"k"));
    s.trail_atr=GlobalVariableGet(V3PlanKey(id,"h"));
    s.scale_pct=GlobalVariableGet(V3PlanKey(id,"j"));
+   s.progress_r=GlobalVariableGet(V3PlanKey(id,"r"));
+   if(s.progress_r<=0) s.progress_r=0.35;
    return s.model>=0 && s.model<V3_MODEL_COUNT && s.regime>=V3_TREND && s.regime<=V3_NEWS &&
           MathAbs(s.direction)==1 && s.stop>0 && s.invalidation>0 && s.target>0 && s.end>0 &&
-          s.first_r>0 && s.second_r>s.first_r && s.trail_r>=s.second_r && s.stagnation>0;
+          s.first_r>0 && s.second_r>s.first_r && s.trail_r>=s.second_r && s.stagnation>=0;
 }
 ulong V3CommentID(const string comment)
 {
@@ -98,12 +101,14 @@ bool V3JournalOpen()
    if(FileSize(g_v3_journal)==0)
       FileWrite(g_v3_journal,"event","time","symbol","magic","setup","strategy","direction","regime",
                 "session","method","score","status","entry","stop","target","expiry","position",
-                "gross","net","initial_risk","net_r","volume","exit_reason");
+                "gross","net","initial_risk","net_r","volume","exit_reason","order","first_r","second_r","trail_r",
+                "exit_price","mfe_r","mae_r","study_case");
    return FileSeek(g_v3_journal,0,SEEK_END);
 }
 void V3Audit(const string event,const datetime now,const V3Signal &s,const string status,
              const ulong position=0,const double gross=0,const double net=0,const double risk=0,
-             const double volume=0,const string exit_reason="")
+             const double volume=0,const string exit_reason="",const double exit_price=0,
+             const double mfe=0,const double mae=0)
 {
    if(!V3JournalOpen()) return;
    FileWrite(g_v3_journal,event,TimeToString(now,TIME_DATE|TIME_SECONDS),_Symbol,(string)InpMagic,
@@ -111,8 +116,11 @@ void V3Audit(const string event,const datetime now,const V3Signal &s,const strin
              s.session,EnumToString(s.method),s.score,status,DoubleToString(s.entry,_Digits),
              DoubleToString(s.stop,_Digits),DoubleToString(s.target,_Digits),
              TimeToString(s.expiry,TIME_DATE|TIME_SECONDS),(string)position,
-             gross,net,risk,risk>0 ? net/risk : 0,volume,exit_reason);
+             gross,net,risk,risk>0 ? net/risk : 0,volume,exit_reason,(string)s.order,
+             s.first_r,s.second_r,s.trail_r,exit_price,mfe,mae,InpV31ResearchCase);
 }
+void V31StartExcursion(const TradeRecord &r,const V3Signal &s);
+
 void V3Outcomes()
 {
    for(int i=0;i<ArraySize(g_records);i++)
@@ -123,6 +131,7 @@ void V3Outcomes()
       V3Signal s;
       if(!V3Load(V3RecordID(i),s) || !V3JournalOpen()) continue;
       s.entry=r.entry_price;
+      s.order=r.order;
       double risk=Saved(PositionKey(r.id,"VR"));
       if(risk<=0)
       {
@@ -130,7 +139,8 @@ void V3Outcomes()
          if(OrderCalcProfit(s.direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,_Symbol,r.vin,
                             r.entry_price,s.stop,money)) risk=MathMax(0,-money);
       }
-      V3Audit("closed",r.closed,s,"realized",r.id,r.gross,r.net,risk,r.vin,r.exit_reason);
+      V3Audit("closed",r.closed,s,"realized",r.id,r.gross,r.net,risk,r.vin,r.exit_reason,r.exit_price);
+      V31StartExcursion(r,s);
       FileFlush(g_v3_journal);
       Save(PositionKey(r.id,"V3Logged"),1);
    }
@@ -262,10 +272,23 @@ string V3Quality(V3Signal &s,const V3Context &c,const V3Level &levels[],const Mq
    double reference=s.reference;
    s.entry=(limit ? (direction>0 ? PriceFloor(reference) : PriceCeil(reference)) : quote);
    bool reward=V3Protect(s,c,levels);
-   if(!reward) return "liquidity_or_stop";
    if(s.regime==V3_NEWS) return "news";
+   if(V31LegacyEntry())
+   {
+      double lots=0;
+      if(!CalculateOrder(g_sessions[s.session],direction,s.entry,s.stop,s.target,lots,MathAbs(s.trigger-
+            (direction>0 ? g_sessions[s.session].high : g_sessions[s.session].low))) || s.target<=0)
+         return "legacy_order";
+      s.invalidation=s.stop;
+      s.liquidity=s.target;
+      return "";
+   }
+   if(!reward) return "liquidity_or_stop";
    if(s.regime==V3_QUIET) return "low_volatility";
-   if(s.score<InpV3Score+V3_PROFILES[s.model].score_offset) return "quality";
+   if(InpV31ResearchCase>=V31_TREND_ONLY && InpV31ResearchCase<=V31_OPEN_ONLY &&
+      (int)s.regime!=InpV31ResearchCase-V31_TREND_ONLY) return "regime_treatment";
+   if(InpV31ResearchCase!=V31_OBSERVE_SCORE &&
+      s.score<InpV3Score+V3_PROFILES[s.model].score_offset) return "quality";
    if(InpICTRequireKillzone && !ICTNYWindow(tick.time,false)) return "killzone";
    if(InpICTRequireHTFBias && direction*c.h1.bias<=0) return "H1_bias";
    if(!V3M1Aligned(s,c)) return "M1_confirmation";
@@ -346,7 +369,7 @@ void V3ReconcileIntent()
    }
    if(found && V3TryLock()) { V3ClearIntent(); V3Unlock(); }
 }
-string V3SubmitLocked(const V3Signal &s,const datetime now)
+string V3SubmitLocked(V3Signal &s,const datetime now)
 {
    if(g_halt || !g_history_ok || SymbolBusy()) return "exposure_or_halt";
    if(V3AccountValue("Intent")>0) return "unreconciled_request";
@@ -379,6 +402,7 @@ string V3SubmitLocked(const V3Signal &s,const datetime now)
    ulong order=g_trade.ResultOrder();
    if(sent && (TradeDone() || (limit && code==TRADE_RETCODE_PLACED)) && order>0)
    {
+      s.order=order;
       if(V3Save(Key("VO"+(string)order),(double)s.id)) V3ClearIntent();
       g_dirty=true;
       Log(1,StringFormat("V3 %s %s order=%I64u strategy=%s score=%d",limit ? "pending" : "filled",
@@ -409,6 +433,30 @@ string V3Submit(V3Signal &s,const datetime now,const V3Level &levels[])
    return outcome;
 }
 
+const string V31_CANCEL_REASONS[]={"broker","missing_plan","local_halt","portfolio_halt",
+                                      "invalidation","spread","deadline","news"};
+void V31PendingOutcome(const ulong ticket)
+{
+   if(Saved("VPO"+(string)ticket)>0 || !HistoryOrderSelect(ticket)) return;
+   ENUM_ORDER_TYPE type=(ENUM_ORDER_TYPE)HistoryOrderGetInteger(ticket,ORDER_TYPE);
+   if((type!=ORDER_TYPE_BUY_LIMIT && type!=ORDER_TYPE_SELL_LIMIT) ||
+      HistoryOrderGetString(ticket,ORDER_SYMBOL)!=_Symbol ||
+      (ulong)HistoryOrderGetInteger(ticket,ORDER_MAGIC)!=InpMagic) return;
+   ulong id=V3OrderID(ticket,HistoryOrderGetString(ticket,ORDER_COMMENT));
+   V3Signal s;
+   if(!V3Load(id,s)) return;
+   s.order=ticket;
+   s.entry=HistoryOrderGetDouble(ticket,ORDER_PRICE_OPEN);
+   datetime done=(datetime)HistoryOrderGetInteger(ticket,ORDER_TIME_DONE);
+   ENUM_ORDER_STATE state=(ENUM_ORDER_STATE)HistoryOrderGetInteger(ticket,ORDER_STATE);
+   int reason=(int)Saved("VPQ"+(string)ticket);
+   string detail=(state==ORDER_STATE_CANCELED && reason>=0 && reason<ArraySize(V31_CANCEL_REASONS)) ?
+                 V31_CANCEL_REASONS[reason] : "";
+   V3Audit("pending_result",done,s,EnumToString(state),0,0,0,0,0,detail);
+   FileFlush(g_v3_journal);
+   Save("VPO"+(string)ticket,1);
+}
+
 void V3Pending(const datetime now)
 {
    if(g_v3_account=="") return;
@@ -430,9 +478,12 @@ void V3Pending(const datetime now)
       bool invalid=valid && close>0 && s.direction*(close-s.invalidation)<0;
       bool spread=valid && quoted && tick.ask-tick.bid>MathAbs(price-s.stop)*InpV3SpreadRisk;
       bool halt=V3AccountValue("D"+ORB_DateKey(ORB_Midnight(now))+"H")>0;
-      if(valid && !g_halt && !halt && !invalid && !spread && now<s.expiry && NewsAllowed(now)) continue;
+      int reason=!valid ? 1 : (g_halt ? 2 : (halt ? 3 : (invalid ? 4 : (spread ? 5 :
+                             (now>=s.expiry ? 6 : (!NewsAllowed(now) ? 7 : 0))))));
+      if(reason==0) continue;
       if(!V3TradeAllowed() || (datetime)Saved("VC"+(string)ticket)==now) continue;
       Save("VC"+(string)ticket,(double)now);
+      Save("VPQ"+(string)ticket,reason);
       if(g_trade.OrderDelete(ticket) && TradeDone()) Log(1,"V3 pending cancelled order="+(string)ticket);
    }
 }

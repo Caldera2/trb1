@@ -1,5 +1,5 @@
 #property strict
-#property version "3.00"
+#property version "3.10"
 #property description "Opening Range Breakout and TRB1 V3 strategy research."
 #include <Trade/Trade.mqh>
 #include <ORB_Common.mqh>
@@ -168,6 +168,11 @@ input double InpV3PortfolioDailyLoss=2.0;
 input bool InpV3AllowDemo=false;                // Tester enabled; chart order submission requires a demo account
 input string InpV3JournalRun="";                // Optional journal suffix, e.g. frozen_EURUSD
 
+input group "13 TRB1 V3.1 Strategy Tester research controls"
+input int InpV31ResearchCase=0;                 // Registered treatments, see V3.1 notes
+input int InpV31Fault=0;                        // 1/2=prepared/response, 3/4=full only, 5/6=partial only
+input bool InpV31Excursions=false;               // Observe the next 60 minutes after a stagnation exit
+
 // ---------------- Logger ----------------
 void Log(const int level,const string message)
 { if(level<=InpVerbosity) Print("ORB [",_Symbol," / ",InpMagic,"] ",message); }
@@ -187,10 +192,13 @@ void Notify(const string message)
 // Closing deals intentionally have no new SL/TP; they reduce existing exposure.
 class CORBTrade : public CTrade
 {
+   bool m_exit_attempted;
 public:
+   bool ExitAttempted() { return m_exit_attempted; }
    // Same ticket-close request as CTrade::PositionClose, with an audit comment.
    bool CloseTagged(const ulong ticket,const ulong deviation,const string comment)
    {
+      m_exit_attempted=false;
       if(IsStopped(__FUNCTION__) || !PositionSelectByTicket(ticket)) return false;
       string symbol=PositionGetString(POSITION_SYMBOL);
       ClearStructures();
@@ -203,11 +211,13 @@ public:
       m_request.volume=PositionGetDouble(POSITION_VOLUME); m_request.magic=m_magic;
       m_request.deviation=(deviation==ULONG_MAX ? m_deviation : deviation);
       m_request.comment=comment;
+      m_exit_attempted=true;
       return OrderSend(m_request,m_result);
    }
 
-   bool Reduce(const ulong ticket,const double volume)
+   bool Reduce(const ulong ticket,const double volume,const string comment="ORB partial")
    {
+      m_exit_attempted=false;
       if(!PositionSelectByTicket(ticket) || volume<=0 || volume>=PositionGetDouble(POSITION_VOLUME)) return false;
       string symbol=PositionGetString(POSITION_SYMBOL);
       MqlTick tick; if(!SymbolInfoTick(symbol,tick)) return false;
@@ -217,8 +227,9 @@ public:
       m_request.position=ticket; m_request.symbol=symbol; m_request.magic=m_magic;
       m_request.volume=volume; m_request.type=(buy ? ORDER_TYPE_SELL : ORDER_TYPE_BUY);
       m_request.price=(buy ? tick.bid : tick.ask); m_request.deviation=m_deviation;
-      m_request.type_filling=m_type_filling; m_request.comment="ORB partial";
+      m_request.type_filling=m_type_filling; m_request.comment=comment;
       if(!OrderCheck(m_request,m_check_result)) return false;
+      m_exit_attempted=true;
       return OrderSend(m_request,m_result);
    }
 };
@@ -243,7 +254,7 @@ struct TradeRecord
    ulong id,order;
    datetime opened,closed;
    string tag,exit_reason;
-   double net,gross,vin,vout,entry_price;
+   double net,gross,vin,vout,entry_price,exit_price;
 };
 
 struct Blackout { bool daily; datetime from,to; int first,last; };
@@ -325,6 +336,7 @@ bool RefreshHistory(const datetime now)
          if(t>=g_records[n].closed)
          {
             g_records[n].closed=t;
+            g_records[n].exit_price=HistoryDealGetDouble(d,DEAL_PRICE);
             g_records[n].exit_reason=HistoryDealGetString(d,DEAL_COMMENT);
          }
       }
@@ -1807,7 +1819,11 @@ void OnTick()
    {
       g_minute=now/60; UpdateIndicators(); UpdateSessions(now);
    }
-   if(InpEntryModel==ENTRY_V3) V3MonitorPortfolio(now);
+   if(InpEntryModel==ENTRY_V3)
+   {
+      V3MonitorPortfolio(now);
+      V31ObserveExcursions(now);
+   }
    ManagePositions(now);
    if(g_dirty)
    {
@@ -1830,6 +1846,11 @@ void OnTick()
 
 void OnTradeTransaction(const MqlTradeTransaction &trans,const MqlTradeRequest &request,const MqlTradeResult &result)
 {
+   if(InpEntryModel==ENTRY_V3 && trans.type==TRADE_TRANSACTION_HISTORY_ADD && trans.order>0)
+   {
+      V31PendingOutcome(trans.order);
+      g_dirty=true;
+   }
    if(trans.type!=TRADE_TRANSACTION_DEAL_ADD || trans.deal==0) return;
    g_dirty=true;
    datetime through=TimeCurrent();

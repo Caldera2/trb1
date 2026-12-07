@@ -12,7 +12,7 @@ if ($MQL5Root -eq '') {
     if ($matches.Count -ne 1) { throw 'Pass -MQL5Root pointing to the intended terminal MQL5 directory.' }
     $MQL5Root = Join-Path $matches[0].FullName 'MQL5'
 }
-foreach ($relative in @('ORB_EA.mq5','ORB_Range_Check.mq5','tests\ORB_SelfTest.mq5')) {
+foreach ($relative in @('ORB_EA.mq5','ORB_Range_Check.mq5','tests\ORB_SelfTest.mq5','tests\ORB_V31_Portfolio.mq5','tests\ORB_V31_Restart_Check.mq5','tests\ORB_V31_Chart_Lock.mq5','tests\ORB_V31_Lock_Worker.mq5')) {
     $source = Join-Path $PSScriptRoot $relative
     $log = [IO.Path]::ChangeExtension($source, '.compile.log')
     $arguments = '/compile:"{0}" /include:"{1}" /log:"{2}"' -f $source, $MQL5Root, $log

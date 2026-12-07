@@ -1,0 +1,31 @@
+symbol,period,arm,score,smt_peer,net,closing_deals,quality,binary_sha256
+GBPUSD,later,v105,,,-18.37,49,100% real ticks,cb12fa00484105f4a62f28f0ddc6d8707559170ae54a0c27fe5fd259c8de3e9c
+GBPUSD,later,legacy,,,-18.37,49,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+GBPUSD,later,v105multi,,,-67.92,63,100% real ticks,cb12fa00484105f4a62f28f0ddc6d8707559170ae54a0c27fe5fd259c8de3e9c
+GBPUSD,later,v3,65,EURUSD,-64.28,47,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+GBPUSD,earlier,v3,60,EURUSD,-0.46,17,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+GBPUSD,earlier,v3,65,EURUSD,-0.67,16,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+GBPUSD,earlier,v3,70,EURUSD,3.69,15,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+GBPUSD,development,v3,65,EURUSD,-7.69,29,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+GBPUSD,development,v3,60,EURUSD,-7.69,29,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+GBPUSD,development,v3,70,EURUSD,-7.69,29,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+USDJPY,later,v105,,,52.36,41,100% real ticks,cb12fa00484105f4a62f28f0ddc6d8707559170ae54a0c27fe5fd259c8de3e9c
+USDJPY,later,legacy,,,52.36,41,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+USDJPY,later,v105multi,,,70.52,65,100% real ticks,cb12fa00484105f4a62f28f0ddc6d8707559170ae54a0c27fe5fd259c8de3e9c
+USDJPY,later,v3,65,inverse GBPUSD,-27.02,60,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+USDJPY,earlier,v3,60,inverse GBPUSD,-15.13,20,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+USDJPY,earlier,v3,65,inverse GBPUSD,-9.84,21,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+USDJPY,earlier,v3,70,inverse GBPUSD,-5.05,20,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+USDJPY,development,v3,65,inverse GBPUSD,-28.37,24,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+USDJPY,development,v3,60,inverse GBPUSD,-28.37,24,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+USDJPY,development,v3,70,inverse GBPUSD,-30.49,19,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+EURUSD,later,v105,,,53.74,47,100% real ticks,cb12fa00484105f4a62f28f0ddc6d8707559170ae54a0c27fe5fd259c8de3e9c
+EURUSD,later,legacy,,,53.74,47,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+EURUSD,later,v105multi,,,30.92,64,100% real ticks,cb12fa00484105f4a62f28f0ddc6d8707559170ae54a0c27fe5fd259c8de3e9c
+EURUSD,later,v3,65,GBPUSD,-26.3,48,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+EURUSD,earlier,v3,60,GBPUSD,-29.5,13,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+EURUSD,earlier,v3,65,GBPUSD,-29.5,13,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+EURUSD,earlier,v3,70,GBPUSD,-25.03,12,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+EURUSD,development,v3,65,GBPUSD,8.32,30,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+EURUSD,development,v3,60,GBPUSD,8.32,30,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357
+EURUSD,development,v3,70,GBPUSD,7.39,28,100% real ticks,70d6cac219fa40867ec136ac99e8ef50bd79e2cf2ee849c5d8e28a0f87985357

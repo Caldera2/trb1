@@ -110,6 +110,34 @@ void V3Checks()
    Check(!V3Exposure(_Symbol,ORDER_TYPE_BUY,1.0,1.0,0,total,shared),
          "V3 open exposure without a broker stop cannot be budgeted");
    g_v3_account=old_account;
+   double first_r=0,second_r=0,trail_r=0;
+   V31Milestones(plan,1.7,first_r,second_r,trail_r);
+   Check(first_r>0 && first_r<second_r && second_r<trail_r && trail_r<1.7,
+         "V3.1 adaptive ladder is reachable ahead of capped liquidity");
+   V31Milestones(plan,4.0,first_r,second_r,trail_r);
+   Check(first_r==1 && second_r==2 && trail_r==3,"V3.1 leaves reachable milestones intact");
+   Check(V31RecoveryPhase(V31_PREPARED,V31_NO_PROOF,false,false)==V31_PREPARED,
+         "V3.1 prepared but unsent partial can resume");
+   Check(V31RecoveryPhase(V31_SUBMITTING,V31_NO_PROOF,false,false)==V31_SUBMITTING &&
+         V31RecoveryPhase(V31_SUBMITTING,V31_NO_PROOF,false,true)==V31_SUBMITTING,
+         "V3.1 ambiguous partial and full requests are not repeated");
+   Check(V31RecoveryPhase(V31_SUBMITTING,V31_EXECUTED,false,false)==V31_FINISHED,
+         "V3.1 a tagged partial deal completes the stage");
+   Check(V31RecoveryPhase(V31_SUBMITTING,V31_NO_PROOF,true,false)==V31_FINISHED,
+         "V3.1 external volume reduction consumes an ambiguous partial safely");
+   Check(V31RecoveryPhase(V31_SUBMITTING,V31_REFUSED,false,true)==V31_IDLE,
+         "V3.1 broker refusal releases the full-close intent");
+   Check(V31RecoveryPhase(V31_SUBMITTING,V31_EXECUTED,true,true)==V31_IDLE,
+         "V3.1 an executed full intent can manage a confirmed remainder");
+   Check(V31Prepare(id,V31_PARTIAL_ONE,0.04,0.01),"V3.1 flush the prepared partial");
+   V31ExitIntent draft=V31ReadIntent(id,V31_PARTIAL_ONE);
+   Check(draft.phase==V31_PREPARED && draft.before==0.04 && draft.amount==0.01 && draft.sequence==1,
+         "V3.1 restart reloads amount and distinguishes unsent from ambiguous");
+   Check(V31WritePhase(id,V31_PARTIAL_ONE,V31_SUBMITTING) &&
+         V31ReadIntent(id,V31_PARTIAL_ONE).phase==V31_SUBMITTING,
+         "V3.1 restart reloads the submission boundary");
+   V31ExitIntent other=V31ReadIntent(id,V31_FULL);
+   Check(other.phase==V31_IDLE && other.sequence==0,"V3.1 full-close state has independent durable keys");
    GlobalVariablesDeleteAll(g_prefix);
    g_prefix=backup;
 }
