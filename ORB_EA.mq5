@@ -1,6 +1,6 @@
 #property strict
-#property version "1.05"
-#property description "Opening Range Breakout; closed-bar signals, bounded risk and restart recovery."
+#property version "3.00"
+#property description "Opening Range Breakout and TRB1 V3 strategy research."
 #include <Trade/Trade.mqh>
 #include <ORB_Common.mqh>
 #include <ORB_Sizing.mqh>
@@ -10,7 +10,7 @@ enum ORB_STOP { STOP_RANGE=0, STOP_MIDPOINT=1, STOP_ATR=2 };
 enum ORB_TARGET { TARGET_R=0, TARGET_RANGE=1, TARGET_SESSION=2 };
 enum ORB_TRAIL { TRAIL_OFF=0, TRAIL_ATR=1, TRAIL_RANGE=2 };
 enum ORB_SIZE { SIZE_EQUITY=0, SIZE_FIXED=1 };
-enum ORB_ENTRY_MODEL { ENTRY_BASELINE=0, ENTRY_MOMENTUM=1, ENTRY_RETEST=2, ENTRY_MULTI=3 };
+enum ORB_ENTRY_MODEL { ENTRY_BASELINE=0, ENTRY_MOMENTUM=1, ENTRY_RETEST=2, ENTRY_MULTI=3, ENTRY_V3=4 };
 enum ORB_STATE { WAITING=0, BUILDING=1, ARMED=2, IN_TRADE=3, DONE=4 };
 enum ORB_HALT_CAUSE { HALT_UNKNOWN=0, HALT_DAILY_LOSS=1, HALT_CONSECUTIVE=2 };
 
@@ -147,6 +147,27 @@ input bool InpICTRequireHTFBias=false;          // Closed H1 higher highs/lows b
 input bool InpICTRequireKillzone=false;         // NY-local 02-05 or 07-11 only
 input int InpICTMinAgreement=1;                 // 1 permits independent setups
 
+input group "12 TRB1 V3 research (ENTRY_V3, M5 only)"
+input int InpV3Score=65;                        // Base quality floor; each model adds its offset
+input int InpV3ConflictPoints=4;                // Stand down when opposing scores differ by at most this
+input int InpV3AdvancedMask=511;                // 1 SMT; 2 Judas; 4 Turtle; 8 MMBM; 16 MMSM; 32 BPR; 64 volume; 128 rejection; 256 mitigation
+input string InpV3SMTSymbol="";                 // Broker comparison symbol; empty disables SMT
+input bool InpV3SMTInverse=false;               // True for an inversely related comparison symbol
+input bool InpV3M1Confirm=false;
+input double InpV3EqualATR=0.15;
+input double InpV3MinVolatility=0.60;          // Recent ATR / earlier ATR
+input int InpV3LimitBars=4;
+input double InpV3LimitDistanceATR=4.0;
+input double InpV3MaxChaseATR=1.5;
+input double InpV3SpreadRisk=0.20;              // Max spread as fraction of initial stop distance
+input double InpV3ScaleOutPercent=25.0;         // Percent of original volume per stage; zero disables it
+input int InpV3PortfolioPositions=3;           // Account-wide open positions plus pending orders
+input double InpV3PortfolioRisk=2.0;            // Initial loss to stop as percent of current equity
+input double InpV3CurrencyRisk=1.0;             // Combined risk in positions/orders sharing either currency
+input double InpV3PortfolioDailyLoss=2.0;
+input bool InpV3AllowDemo=false;                // Tester enabled; chart order submission requires a demo account
+input string InpV3JournalRun="";                // Optional journal suffix, e.g. frozen_EURUSD
+
 // ---------------- Logger ----------------
 void Log(const int level,const string message)
 { if(level<=InpVerbosity) Print("ORB [",_Symbol," / ",InpMagic,"] ",message); }
@@ -221,8 +242,8 @@ struct TradeRecord
 {
    ulong id,order;
    datetime opened,closed;
-   string tag;
-   double net,vin,vout,entry_price;
+   string tag,exit_reason;
+   double net,gross,vin,vout,entry_price;
 };
 
 struct Blackout { bool daily; datetime from,to; int first,last; };
@@ -288,6 +309,7 @@ bool RefreshHistory(const datetime now)
       double money=HistoryDealGetDouble(d,DEAL_PROFIT)+HistoryDealGetDouble(d,DEAL_SWAP)+
                    HistoryDealGetDouble(d,DEAL_COMMISSION)+HistoryDealGetDouble(d,DEAL_FEE);
       g_records[n].net+=money;
+      g_records[n].gross+=HistoryDealGetDouble(d,DEAL_PROFIT);
       datetime t=(datetime)HistoryDealGetInteger(d,DEAL_TIME);
       if(t>=g_day) g_realized+=money;
       ENUM_DEAL_ENTRY entry=(ENUM_DEAL_ENTRY)HistoryDealGetInteger(d,DEAL_ENTRY);
@@ -298,7 +320,14 @@ bool RefreshHistory(const datetime now)
          g_records[n].entry_price+=HistoryDealGetDouble(d,DEAL_PRICE)*volume;
       }
       if(entry==DEAL_ENTRY_OUT || entry==DEAL_ENTRY_OUT_BY)
-      { g_records[n].vout+=HistoryDealGetDouble(d,DEAL_VOLUME); g_records[n].closed=t; }
+      {
+         g_records[n].vout+=HistoryDealGetDouble(d,DEAL_VOLUME);
+         if(t>=g_records[n].closed)
+         {
+            g_records[n].closed=t;
+            g_records[n].exit_reason=HistoryDealGetString(d,DEAL_COMMENT);
+         }
+      }
    }
    for(int i=0;i<ArraySize(g_records);i++)
       if(g_records[i].vin>0) g_records[i].entry_price/=g_records[i].vin;
@@ -1534,6 +1563,8 @@ bool FailedBreakout(const ulong id,const int direction,const datetime now)
    return true;
 }
 
+#include "ORB_V3.mqh"
+
 void ManagePositions(const datetime now)
 {
    ClearDisabledDailyHalt();
@@ -1556,6 +1587,8 @@ void ManagePositions(const datetime now)
                         (g_halt_cause==HALT_CONSECUTIVE ? "consecutive-loss halt" : "persisted risk halt"));
          if(!HoldLosingSelected(reason)) { CloseManaged(ticket,reason); continue; }
       }
+      if((InpEntryModel==ENTRY_V3 || StringFind(PositionGetString(POSITION_COMMENT),"|V")>=0) && V3Manage(ticket,now))
+         continue;
       if(PositionGetDouble(POSITION_SL)<=0) { CloseManaged(ticket,"missing mandatory hard SL"); continue; }
       if(!RecoverPosition(ticket)) { CloseManaged(ticket,"original risk/session cannot be recovered safely"); continue; }
       if(!PositionSelectByTicket(ticket)) continue;
@@ -1666,7 +1699,7 @@ bool ValidateInputs()
       InpVolatilityLow>=InpVolatilityHigh || InpMaxSpreadPoints<=0 || InpNewsBeforeMinutes<0 ||
       InpNewsAfterMinutes<0 || InpNewsBeforeMinutes>1440 || InpNewsAfterMinutes>1440 || InpGapMaxATR<=0 ||
       InpVerbosity<0 || InpVerbosity>2) return false;
-   if(InpEntryModel<ENTRY_BASELINE || InpEntryModel>ENTRY_MULTI ||
+   if(InpEntryModel<ENTRY_BASELINE || InpEntryModel>ENTRY_V3 ||
       (InpEntryModel!=ENTRY_BASELINE && InpTouchEntry) ||
       !MathIsValidNumber(InpMomentumBody) || InpMomentumBody<=0 || InpMomentumBody>1 ||
       !MathIsValidNumber(InpMomentumClose) || InpMomentumClose<0.5 || InpMomentumClose>1 ||
@@ -1716,7 +1749,7 @@ bool ValidateInputs()
 
 int OnInit()
 {
-   if(!ValidateInputs()) { Log(0,"Invalid inputs; see README constraints"); return INIT_PARAMETERS_INCORRECT; }
+   if(!ValidateInputs() || !V3Validate()) { Log(0,"Invalid inputs; see README constraints"); return INIT_PARAMETERS_INCORRECT; }
    if(SymbolInfoDouble(_Symbol,SYMBOL_POINT)<=0 || SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE)<=0 ||
       SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP)<=0 || SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN)<=0)
    { Diagnostic("L4","invalid_symbol_increments",StringFormat("point=%.12f tick_size=%.12f volume_step=%.8f volume_min=%.8f",
@@ -1739,10 +1772,12 @@ int OnInit()
    if(InpEMAFilter) g_ema_handle=iMA(_Symbol,InpTrendTF,InpEMAPeriod,0,MODE_EMA,PRICE_CLOSE);
    if(g_atr_handle==INVALID_HANDLE || g_daily_handle==INVALID_HANDLE || (InpEMAFilter && g_ema_handle==INVALID_HANDLE))
    { Diagnostic("L4","invalid_indicator_handle",StringFormat("ATR_handle=%d daily_ATR_handle=%d EMA_handle=%d EMA_enabled=%s last_error=%d",g_atr_handle,g_daily_handle,g_ema_handle,(string)InpEMAFilter,GetLastError()),0,true); return INIT_FAILED; }
+   if(!V3Init()) return INIT_FAILED;
    datetime now=TimeCurrent();
    MqlDateTime date; TimeToStruct(now,date);
    if(date.year<2007) { Log(0,"Only dates from 2007 onward are supported by DST rules"); return INIT_FAILED; }
    DailyReset(now); RefreshHistory(now); UpdateIndicators(); UpdateSessions(now);
+   if(InpEntryModel==ENTRY_V3 && g_history_ok) V3Outcomes();
    g_bar=iTime(_Symbol,InpSignalTF,0); // Never act on a confirmation that pre-dates attachment.
    g_attach_bar=g_bar;
    g_minute=now/60; DrawPanel();
@@ -1760,7 +1795,11 @@ int OnInit()
 void OnTick()
 {
    datetime now=TimeCurrent(); DailyReset(now);
-   if(g_dirty) RefreshHistory(now);
+   if(g_dirty)
+   {
+      if(RefreshHistory(InpEntryModel==ENTRY_V3 ? now+60 : now) && InpEntryModel==ENTRY_V3)
+         V3Outcomes();
+   }
    bool minute=(now/60!=g_minute);
    datetime bar=iTime(_Symbol,InpSignalTF,0);
    bool new_bar=(bar>0 && bar!=g_bar);
@@ -1768,12 +1807,22 @@ void OnTick()
    {
       g_minute=now/60; UpdateIndicators(); UpdateSessions(now);
    }
+   if(InpEntryModel==ENTRY_V3) V3MonitorPortfolio(now);
    ManagePositions(now);
-   if(g_dirty) { RefreshHistory(now); UpdateSessions(now); }
+   if(g_dirty)
+   {
+      // In a delayed tester fill the resulting deal can be stamped later
+      // than the quote that started this OnTick. History contains only deals
+      // the terminal has received.
+      if(RefreshHistory(InpEntryModel==ENTRY_V3 ? now+60 : now) && InpEntryModel==ENTRY_V3)
+         V3Outcomes();
+      UpdateSessions(now);
+   }
    if(new_bar)
    {
       g_bar=bar;
-      if(!InpTouchEntry) Evaluate(now,false);
+      if(InpEntryModel==ENTRY_V3) V3Evaluate(now);
+      else if(!InpTouchEntry) Evaluate(now,false);
    }
    if(InpTouchEntry) Evaluate(now,true);
    if(minute || new_bar) DrawPanel();
@@ -1783,19 +1832,33 @@ void OnTradeTransaction(const MqlTradeTransaction &trans,const MqlTradeRequest &
 {
    if(trans.type!=TRADE_TRANSACTION_DEAL_ADD || trans.deal==0) return;
    g_dirty=true;
-   if(!RefreshHistory(TimeCurrent())) return;
+   datetime through=TimeCurrent();
+   if(InpEntryModel==ENTRY_V3 && HistoryDealSelect(trans.deal))
+      through=(datetime)MathMax(through,HistoryDealGetInteger(trans.deal,DEAL_TIME));
+   if(!RefreshHistory(through)) return;
    ulong id=(ulong)HistoryDealGetInteger(trans.deal,DEAL_POSITION_ID);
    int r=RecordIndex(id); if(r<0) return;
    ENUM_DEAL_ENTRY entry=(ENUM_DEAL_ENTRY)HistoryDealGetInteger(trans.deal,DEAL_ENTRY);
    ENUM_DEAL_TYPE side=(ENUM_DEAL_TYPE)HistoryDealGetInteger(trans.deal,DEAL_TYPE);
    if(side!=DEAL_TYPE_BUY && side!=DEAL_TYPE_SELL) return;
    double sl=HistoryOrderGetDouble(g_records[r].order,ORDER_SL),tp=HistoryOrderGetDouble(g_records[r].order,ORDER_TP);
+   if(InpEntryModel==ENTRY_V3)
+   {
+      if(entry==DEAL_ENTRY_IN)
+      {
+         V3Signal plan;
+         if(V3Load(V3RecordID(r),plan)) V3CaptureRisk(r,plan);
+      }
+      V3ReconcileIntent();
+      if(entry!=DEAL_ENTRY_IN) V3Outcomes();
+   }
    if(entry==DEAL_ENTRY_IN)
    {
       for(int i=0;i<PositionsTotal();i++)
       {
          ulong ticket=PositionGetTicket(i);
-         if(ticket>0 && ManagedSelected() && (ulong)PositionGetInteger(POSITION_IDENTIFIER)==id) RecoverPosition(ticket);
+         if(ticket>0 && ManagedSelected() && (ulong)PositionGetInteger(POSITION_IDENTIFIER)==id && V3RecordID(r)==0)
+            RecoverPosition(ticket);
       }
    }
    string action=(entry==DEAL_ENTRY_IN ? "OPEN " : (PositionAlive(id) ? "PARTIAL CLOSE " : "CLOSE "));
@@ -1810,6 +1873,8 @@ void OnTradeTransaction(const MqlTradeTransaction &trans,const MqlTradeRequest &
 
 void OnDeinit(const int reason)
 {
+   if(g_v3_journal!=INVALID_HANDLE && RefreshHistory(TimeCurrent()+60)) V3Outcomes();
+   V3Deinit();
    GlobalVariablesFlush();
    if(g_atr_handle!=INVALID_HANDLE) IndicatorRelease(g_atr_handle);
    if(g_daily_handle!=INVALID_HANDLE) IndicatorRelease(g_daily_handle);

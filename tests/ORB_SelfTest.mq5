@@ -18,6 +18,102 @@ void Check(const bool pass,const string name)
    else Print("PASS: ",name);
 }
 
+void V3Checks()
+{
+   bool weights=true;
+   for(int i=0;i<V3_MODEL_COUNT;i++)
+   {
+      V3Profile p=V3_PROFILES[i];
+      weights=weights && p.alignment+p.structure+p.liquidity+p.zone+p.impulse+p.timing+p.reward==100 &&
+              p.first_r<p.second_r && p.second_r<p.trail_r;
+   }
+   Check(weights,"V3 model profiles use bounded scoring and ordered management milestones");
+   datetime bar_time=D'2026.10.20 10:35';
+   ulong id=V3SignalID(bar_time,V3_OB,1);
+   Check(id==V3SignalID(bar_time,V3_OB,1),"V3 setup identity is stable");
+   Check(id!=V3SignalID(bar_time,V3_FVG,1) && id!=V3SignalID(bar_time,V3_OB,-1) &&
+         id!=V3SignalID(bar_time+300,V3_OB,1),"V3 strategy, side and origin have distinct identities");
+   Check(V3CommentID("ORB|0|20261020|V"+(string)id)==id &&
+         V3CommentID("ORB|0|20261020|M64")==0,"V3 broker-comment attribution");
+
+   V3Level levels[];
+   V3AddLevel(levels,106,1,V3_INTERNAL,bar_time-600);
+   V3AddLevel(levels,110,1,V3_EXTERNAL,bar_time-600);
+   V3AddLevel(levels,100,-1,V3_EXTERNAL|V3_EQUAL,bar_time-300);
+   V3AddLevel(levels,101,-1,V3_EXTERNAL,bar_time+300);
+   Check(V3Nearest(levels,1,105,V3_INTERNAL|V3_EXTERNAL)==106,"V3 closer opposing internal liquidity");
+   Check(V3Nearest(levels,1,105,V3_EXTERNAL)==110,"V3 external-only objective");
+   Check(V3Nearest(levels,-1,100,V3_EXTERNAL)==0,"V3 equality is not a target");
+   MqlRates raid={};
+   raid.time=bar_time; raid.low=98; raid.high=105; raid.close=104;
+   Check(V3Raided(levels,raid,1,1,V3_EXTERNAL)==100,"V3 sweep excludes future-confirmed liquidity");
+   raid.close=100;
+   Check(V3Raided(levels,raid,1,1,V3_EQUAL)==0,"V3 sweep requires reclaim of the cluster");
+   V3Zone first={100,105,bar_time-600}, second={103,107,bar_time}, overlap={};
+   Check(V3Overlap(first,second,overlap) && overlap.low==103 && overlap.high==105 &&
+         overlap.origin==bar_time,"V3 balanced range and formation timestamp");
+   second.low=105;
+   Check(!V3Overlap(first,second,overlap),"V3 zero-width overlap excluded");
+   V3Context c={};
+   c.news=true; c.quiet=true;
+   Check(V3Classify(c,bar_time,bar_time)==V3_NEWS,"V3 news supersedes opening and low volatility");
+   c.news=false;
+   Check(V3Classify(c,bar_time,bar_time)==V3_QUIET,"V3 low volatility blocks a normal opening");
+   c.quiet=false;
+   Check(V3Classify(c,bar_time,bar_time)==V3_OPEN,"V3 opening regime");
+   Check(V3Classify(c,bar_time,bar_time-7200)==V3_RANGE,"V3 range without directional bias");
+   c.trend=1; c.m15.bias=-1;
+   Check(V3Classify(c,bar_time,bar_time-7200)==V3_PULLBACK,"V3 aligned higher timeframe with local pullback");
+   c.m15.bias=1; c.h1.mss=-1;
+   Check(V3Classify(c,bar_time,bar_time-7200)==V3_REVERSAL,"V3 structural reversal");
+   c.h1.mss=0;
+   Check(V3Classify(c,bar_time,bar_time-7200)==V3_TREND,"V3 directional trend");
+
+   V3Signal plan={};
+   plan.model=V3_FVG; plan.method=V3_LIMIT; plan.regime=V3_PULLBACK;
+   plan.direction=1; plan.id=id; plan.entry=101; plan.invalidation=99; plan.stop=98;
+   plan.liquidity=108; plan.target=107; plan.origin=bar_time; plan.expiry=bar_time+600;
+   plan.end=bar_time+3600; plan.first_r=1; plan.second_r=2; plan.trail_r=3;
+   plan.stagnation=10; plan.zone_quality=1; plan.structure=true; plan.displacement=1;
+   plan.trail_atr=1.0; plan.scale_pct=25.0;
+   int base=V3Score(plan,c,1.5);
+   c.h1.bias=1; c.h4.bias=1; c.daily.bias=1;
+   Check(V3Score(plan,c,2.5)>base && V3Score(plan,c,2.5)<=100,"V3 aligned quality and R influence score");
+   V3Signal rival=plan;
+   plan.score=72; rival.score=71;
+   Check(V3Better(plan,rival) && !V3Better(rival,plan),"V3 ties are resolved after comparing score");
+   rival.score=72; rival.target=106;
+   Check(V3Better(plan,rival),"V3 same-score tie uses reward to risk");
+   string backup=g_prefix;
+   g_prefix="ORB_V3_TEST_"+(string)GetTickCount64()+".";
+   V3Signal recovered={};
+   Check(!V3Load(id,recovered),"V3 incomplete or missing trade plan is not recovered");
+   Check(V3Store(plan,0.04) && V3Load(id,recovered) && recovered.model==plan.model &&
+         recovered.method==V3_LIMIT && recovered.stop==98 && recovered.target==107 &&
+         recovered.end==plan.end && recovered.first_r==1 && recovered.scale_pct==25,
+         "V3 durable plan round trip includes originating model, protection and policy");
+   string old_account=g_v3_account;
+   g_v3_account=g_prefix;
+   Check(V3TryLock() && !V3TryLock(),"V3 account lock excludes a second submission");
+   V3Unlock();
+   bool reacquired=V3TryLock();
+   Check(reacquired,"V3 account lock is reusable after release");
+   if(reacquired)
+   {
+      Check(V3BeginIntent(id) && Saved("V3Intent")==V3AccountValue("Intent") &&
+            (ulong)Saved("V3Setup")==id,"V3 persists the request identity on both sides of the account lock");
+      V3ClearIntent();
+      Check(V3AccountValue("Intent")==0 && Saved("V3Setup")==0,"V3 reconciled request clears its reservation");
+      V3Unlock();
+   }
+   double total=0,shared=0;
+   Check(!V3Exposure(_Symbol,ORDER_TYPE_BUY,1.0,1.0,0,total,shared),
+         "V3 open exposure without a broker stop cannot be budgeted");
+   g_v3_account=old_account;
+   GlobalVariablesDeleteAll(g_prefix);
+   g_prefix=backup;
+}
+
 void OnStart()
 {
    int minutes=0;
@@ -187,5 +283,6 @@ void OnStart()
    Check(!ORB_Range(symbol,start,start+1800,high,low,count,reason),"missing opening minute blocks range");
    Check(!ORB_Range(symbol,start+86400,start+86400+1800,high,low,count,reason),"holiday/no history blocks range");
    SymbolSelect(symbol,false); CustomSymbolDelete(symbol);
+   V3Checks();
    PrintFormat("ORB_SELFTEST_RESULT checks=%d failures=%d",checks,failures);
 }
