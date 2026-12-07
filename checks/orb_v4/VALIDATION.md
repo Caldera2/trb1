@@ -1,0 +1,33 @@
+# TRB1 V4 entry-edge validation
+
+**NO-GO for strategy qualification or deployment.** No model reached the preregistered evidence threshold for a reproducible entry edge after execution costs. All tested and unavailable cells retain Shadow disposition, the Restricted allowlist is empty, and exit optimization was skipped.
+
+The only comparison with enough matched observations for its primary test was the GBPUSD immediate closed-candle breakout against simple ORB. It trailed by 0.051R per trade under stress across 61 matches on 41 broker dates. The 95% interval was approximately [−0.157R, −0.0001R] and the Holm-adjusted superiority p-value was 1.00. The other 374 registered tests fell short of the minimum matched sample. This constrains what the results can establish about sparsely observed detectors. Frozen GBPUSD ORB had positive stress expectancy in both evaluation windows across 11 independent fills, but its pooled 95% lower bound was −0.469R. [Registered comparisons](results/comparisons.csv) · [Per-strategy summary](results/strategy_summary.md) · [Qualification](results/qualification.csv)
+
+## Research scope
+
+V4 runs the frozen V3.3 detector engine inside a Strategy Tester fixture that requires all 21 Shadow bits, an empty Restricted list and disabled demo routing. It adds a separate causal generator for the four preregistered entries and their controls. Native proposals record detector eligibility and never place orders. V4 returns are hypothetical Bid/Ask replays. The frozen V3.3 Strategy Tester execution ledger supplies separate historical reference results. [Native capture](../../tests/ORB_V4_Shadow_Research.mq5) · [Frozen V3.3 execution ledger](../orb_v33/results/realized_positions.csv)
+
+The calendar correction extended the November window from seven weekdays to the full month before V4 outcome replay, retaining the ten-date gate. May and November had prior exposure through aggregate V3.3 analysis. The March breakout investigation is exploratory. December 2026 through May 2027 is excluded. [Preregistration and amendment](PREREGISTRATION.md)
+
+## Coverage and recorded outcomes
+
+The study analyzed 14 instrument-period cells and recorded 11,014 proposals, 1,313 hypothetical source fills and 2,557 retained pairs across all research periods and control arms. The three FX pairs have verified quotes in both evaluation windows. Gold and silver have six common November weekdays with 100% real-tick reports, two days beyond the frozen sample. Neither metal has verified May or development quotes, and November alone falls short of the ten-date requirement. On the common metal tape, silver showed higher spread cost at minimum size and higher five-minute volatility in every broker-hour group. Correlation ranged from 0.825 to 0.871 across those groups. The frozen SMT detector yielded one independent fill per metal, below the threshold for inference. [Coverage and market conditions](DATA_COVERAGE.md) · [Proposals](results/opportunity_dataset.csv) · [Per-strategy summary](results/strategy_summary.md)
+
+## Comparing entries
+
+Every eligible path uses its initial SL, a fixed 2R TP and the registered session or four-hour horizon. The replay checks allowed spread, broker stop geometry, minimum-lot risk, placement delay, quote freshness and expiration. It uses the available opposing executable quote for stops and time exits. Time exits use the last usable quote through a covered deadline. The cost stress adds the preregistered round-trip friction on top of observed Bid/Ask. Exact matching fixes price risk in broker ticks. USDJPY's minimum-lot USD risk uses an approximate conversion at entry, so equal price ticks need not imply identical cash amounts across opening prices. [Replay](../../tools/trb1_v4_replay.py) · [Protocol](protocol.json)
+
+Random anchors use a seeded choice within the date, session, direction and volatility stratum. The causal ORB and trend controls require an available qualifying anchor inside the same stratum. All controls inherit the treatment's initial price risk. Source and control paths are screened for overlaps separately and missing matches stay in the exclusions file. Market controls and native limit entries can differ in which paths fill. The evidence is conditional on observed fills and executable constraints. Date-block bootstrap intervals and whole-date sign flips address clustered observations. Sign flips assume symmetry of the paired date totals under the null. Holm adjustment includes all 375 preregistered tests and assigns a conservative value to tests without sufficient observations. [Match evidence](results/matched_pairs.csv) · [Exclusions](results/exclusions.csv) · [Comparison table](results/comparisons.csv)
+
+## Breakout audit
+
+The frozen March EURUSD journal recorded 29 trigger reversals in 38 classified fills across 18 dates. Native ORB accounted for 23 of 28, Continuation for three of five and PowerOfThree for three of five. Twelve of those reversing paths subsequently reached the original replay target. The measured chart-trigger reversal captures a specific price path and recurrence within broker days. The four reconstruction rules test distinct closed-bar entry timings against common exit rules without changing the frozen detectors. [Definitions and reconstruction audit](ENTRY_AUDIT.md)
+
+## Feature stability
+
+The fixed four-feature logistic model used 218 complete development observations and evaluated 116 in May and 151 in November. For predicting positive stressed net R, the Brier score improved from 0.2140 to 0.2089 against the development base-rate model in May and moved from 0.2268 to 0.2270 in November. Log loss showed the same split. Higher decision spread-to-risk was associated with lower stressed returns in development, May and November. Its estimated differences were −0.330R, −0.423R and −0.280R, respectively, and both evaluation intervals included zero. The model and individual feature comparisons did not establish stable predictive value for deployment. [Feature analysis](results/feature_associations.csv) · [Logistic evaluation](results/feature_models.csv)
+
+## Operational checks
+
+Both versions of the V4 fixture compiled with zero warnings and errors. Native captures were accepted at 100% real-tick quality only after reconciliation found zero orders, zero entry and exit deals, and zero P&L. Separate exploratory archive exports used isolated validation installations. The fallback recorded time-stamped quotes from the same tester event stream and verified context quotes before packing. The operating Headway terminal and its bots were outside these launches. [Coverage](DATA_COVERAGE.md) · [Run manifest](results/manifest.json)

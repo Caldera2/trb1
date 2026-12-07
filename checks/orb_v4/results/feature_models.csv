@@ -1,0 +1,10 @@
+symbol,method,kind,period,status,complete_cases,positive_cases,nonpositive_cases,feature,coefficient,odds_ratio_per_development_sd,development_mean,development_std,intercept,brier,development_rate_brier,log_loss,development_rate_log_loss,roc_auc,development_positive_rate
+pooled,fixed_L2_logistic,sample_gate,development,fit,218,68,150,,,,,,,,,,,,
+pooled,fixed_L2_logistic,sample_gate,eval_may,fit,116,36,80,,,,,,,,,,,,
+pooled,fixed_L2_logistic,sample_gate,eval_nov,fit,151,52,99,,,,,,,,,,,,
+pooled,fixed_L2_logistic,coefficient,development,fit,218,68,150,opening_width_atr,0.134302,1.143738,2.233865,0.875015,-0.819952,,,,,,0.311927
+pooled,fixed_L2_logistic,coefficient,development,fit,218,68,150,directional_trend_atr,0.259016,1.295655,0.205429,0.33259,-0.819952,,,,,,0.311927
+pooled,fixed_L2_logistic,coefficient,development,fit,218,68,150,spread_to_risk,-0.132465,0.875934,0.119393,0.047278,-0.819952,,,,,,0.311927
+pooled,fixed_L2_logistic,coefficient,development,fit,218,68,150,displacement_atr,0.053703,1.055171,1.148184,1.011886,-0.819952,,,,,,0.311927
+pooled,fixed_L2_logistic,out_of_time,eval_may,observed,116,36,80,,,,,,,0.208853,0.214033,0.606393,0.619382,0.589583,0.311927
+pooled,fixed_L2_logistic,out_of_time,eval_nov,observed,151,52,99,,,,,,,0.226974,0.226832,0.647309,0.646301,0.56488,0.311927

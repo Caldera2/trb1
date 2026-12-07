@@ -154,6 +154,12 @@ def price_grid(time_ms: np.ndarray, price: np.ndarray) -> tuple[np.ndarray, np.n
 
 def describe_market(row: dict, tape: Path, period: dict) -> tuple[list[dict], tuple[np.ndarray, np.ndarray]]:
     lower, upper = quote_bounds(row, period, allow_subset=True)
+    if ("Strategy Tester" in row.get("source", "") and
+            row.get("tester_history_quality") != "100% real ticks"):
+        raise ValueError(f"Missing verified native tick quality for {tape.name}")
+    if not all(np.isfinite(row[field]) and row[field] > 0
+               for field in ("point", "minimum_lot", "contract")):
+        raise ValueError(f"Invalid broker contract specification for {tape.name}")
     if digest(tape) != row["sha256"]:
         raise ValueError(f"Hash mismatch on {tape.name}")
     with np.load(tape, allow_pickle=False) as data:

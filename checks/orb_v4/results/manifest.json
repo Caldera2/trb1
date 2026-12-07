@@ -1,0 +1,568 @@
+{
+  "protocol_sha256": "6a208d10675f8736db3a6e36c38accd9b4bccf09276401cc1baf553fa10654ea",
+  "base": "ac34b14c1e9f565d240968857c33a50b1f0e5e5d",
+  "status": "complete_with_coverage_limits",
+  "cases": [
+    {
+      "period": "development",
+      "symbol": "EURUSD",
+      "status": "analyzed",
+      "native_signal_count": 1256,
+      "estimated_paths": 1397,
+      "paths_filled": 117,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2025.11.03",
+      "native_end": "2026.01.01",
+      "journal_sha256": "b300ece772b1f7780a063879ce39fddf64a302b78e9d9a5f8feac481b556b424",
+      "context_sha256": "3da8f80092cc180e7946b99ebbad31dc49560b55c44eb0128757196206b08eac",
+      "quote_sha256": "49276f428324388afc6bdbeb39f770878aec11fbc9862bf59f83fee9c70c6bb4",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1762128300198,
+      "last_quote_msc": 1767225598642
+    },
+    {
+      "period": "development",
+      "symbol": "GBPUSD",
+      "status": "analyzed",
+      "native_signal_count": 1333,
+      "estimated_paths": 1468,
+      "paths_filled": 153,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2025.11.03",
+      "native_end": "2026.01.01",
+      "journal_sha256": "66eddf670eb1d66044d41b6bdaf38b6050a6a46989195baeef6e5cf626cae85b",
+      "context_sha256": "097b4cd40b29d010363ca6c5ef258c8c43706b0d8c7d6c6476d54ce45912b427",
+      "quote_sha256": "6e62117458b0c14024c874dac282e0f17885f5886f435961d36d5d013ceb129d",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1762128181599,
+      "last_quote_msc": 1767225598242
+    },
+    {
+      "period": "development",
+      "symbol": "USDJPY",
+      "status": "analyzed",
+      "native_signal_count": 1182,
+      "estimated_paths": 1310,
+      "paths_filled": 167,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2025.11.03",
+      "native_end": "2026.01.01",
+      "journal_sha256": "11e1dd093e412497e82a445b8ae14cc19c6ec7cccdf2dd7643918d1e3234bcf9",
+      "context_sha256": "4003c028a6ff8d8873fea91c27ca08a8369a77120ba534a91183516cb11a95f9",
+      "quote_sha256": "90f12146e924d492904d3d6af232795f579f83fadb965dae110d5695deabbbe8",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1762128180198,
+      "last_quote_msc": 1767225598743
+    },
+    {
+      "period": "development",
+      "symbol": "XAUUSD",
+      "status": "unavailable",
+      "cause": "native capture missing"
+    },
+    {
+      "period": "development",
+      "symbol": "XAGUSD",
+      "status": "unavailable",
+      "cause": "native capture missing"
+    },
+    {
+      "period": "exploratory_march",
+      "symbol": "EURUSD",
+      "status": "analyzed",
+      "native_signal_count": 664,
+      "estimated_paths": 729,
+      "paths_filled": 133,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.03.02",
+      "native_end": "2026.04.01",
+      "journal_sha256": "7c6cc62ca37bd9d86988db48b36d210e89bb0a59d91098606c71f469e4fc20d1",
+      "context_sha256": "97d03be8148043c8069e7c416e3ac7dd850cbc71aba83ded28050df0db092532",
+      "quote_sha256": "29253f0b4748a3053836234bcb0193c3bf2488fd761b918c3b824db77a9f9fee",
+      "binary_sha256": "440f3a8bf184c3a2c07c664f71cd600aea70ceef7a4b47196e9d25ab20339567",
+      "first_quote_msc": 1772424000429,
+      "last_quote_msc": 1775001596203
+    },
+    {
+      "period": "exploratory_march",
+      "symbol": "GBPUSD",
+      "status": "analyzed",
+      "native_signal_count": 658,
+      "estimated_paths": 723,
+      "paths_filled": 119,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.03.02",
+      "native_end": "2026.04.01",
+      "journal_sha256": "8f1477b6e71969eb76cab7f2c3e709ff7b4ef091d4be4030368bc916fc0ad432",
+      "context_sha256": "6976e2b835d214c9f34d52f926f164ff3162823f1467d0a1614c494f9a5ab284",
+      "quote_sha256": "67d9afbd7a5a3eade4fc51175ba39f5ceaadf7cfa16e79ad395e0d2e260153b6",
+      "binary_sha256": "440f3a8bf184c3a2c07c664f71cd600aea70ceef7a4b47196e9d25ab20339567",
+      "first_quote_msc": 1772452800047,
+      "last_quote_msc": 1775001598110
+    },
+    {
+      "period": "exploratory_march",
+      "symbol": "USDJPY",
+      "status": "analyzed",
+      "native_signal_count": 649,
+      "estimated_paths": 726,
+      "paths_filled": 89,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.03.02",
+      "native_end": "2026.04.01",
+      "journal_sha256": "a7a1f0d002e5c939f32c50e455e647a297db84c47382519df727f4e31fe2b6a0",
+      "context_sha256": "6d8a2e135db3bd82f5a9a4a4ed456391bbd1a27b8584b0933ef2f4bd357cbd34",
+      "quote_sha256": "e3b70a51b96d1f583c1c5682e6482d07a1056600ec12df8d2e43b770c6c2a508",
+      "binary_sha256": "440f3a8bf184c3a2c07c664f71cd600aea70ceef7a4b47196e9d25ab20339567",
+      "first_quote_msc": 1772452800047,
+      "last_quote_msc": 1775001597706
+    },
+    {
+      "period": "exploratory_march",
+      "symbol": "XAUUSD",
+      "status": "unavailable",
+      "cause": "native capture missing"
+    },
+    {
+      "period": "exploratory_march",
+      "symbol": "XAGUSD",
+      "status": "unavailable",
+      "cause": "native capture missing"
+    },
+    {
+      "period": "eval_may",
+      "symbol": "EURUSD",
+      "status": "analyzed",
+      "native_signal_count": 660,
+      "estimated_paths": 745,
+      "paths_filled": 69,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.05.04",
+      "native_end": "2026.06.01",
+      "journal_sha256": "0436c30b941fb3acad16c4a0b76f32605010ed17d504a3f0b96424ab3e098a31",
+      "context_sha256": "d266f7c09bb5ac6b4a8bfcb3a37647e813ebd291c3cadf02b175c478c048ec28",
+      "quote_sha256": "a6ab9dc066754b7d9a82e8fe00fc70385e5aadd3bf5131eb03ff65c8566cdf2c",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1777853111274,
+      "last_quote_msc": 1780099139967
+    },
+    {
+      "period": "eval_may",
+      "symbol": "GBPUSD",
+      "status": "analyzed",
+      "native_signal_count": 693,
+      "estimated_paths": 764,
+      "paths_filled": 108,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.05.04",
+      "native_end": "2026.06.01",
+      "journal_sha256": "7f6e602b8343b14cdc04dff72fbbb5ef1a13f7e2eba0013c5be68f63bdcd6cfc",
+      "context_sha256": "35ca34445d81e77ecdbb5c3c18305883d4fd93c162f419b6e7b64a7ad7e6ef2d",
+      "quote_sha256": "7eb5cf052c3867ba5b123db18aa40be9129e5e56ae550636a45f879f56cef738",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1777853100970,
+      "last_quote_msc": 1780099112897
+    },
+    {
+      "period": "eval_may",
+      "symbol": "USDJPY",
+      "status": "analyzed",
+      "native_signal_count": 560,
+      "estimated_paths": 621,
+      "paths_filled": 51,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.05.04",
+      "native_end": "2026.06.01",
+      "journal_sha256": "4503b769b237eb6f4ea87a6b58feed7550df1aa7fcc50eff4b29b1d4686a2858",
+      "context_sha256": "943bd427b01a970c6a82071b1370891c38c61b6322d5fafb3adc9af2b5867dd6",
+      "quote_sha256": "c2d3acdfe3875831e10bfc7d56a510b4592cb5de4eaae3648388ced911ad19ba",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1777853112270,
+      "last_quote_msc": 1780099137980
+    },
+    {
+      "period": "eval_may",
+      "symbol": "XAUUSD",
+      "status": "unavailable",
+      "cause": "native capture missing"
+    },
+    {
+      "period": "eval_may",
+      "symbol": "XAGUSD",
+      "status": "unavailable",
+      "cause": "native capture missing"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "EURUSD",
+      "status": "analyzed",
+      "native_signal_count": 644,
+      "estimated_paths": 716,
+      "paths_filled": 92,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.11.02",
+      "native_end": "2026.12.01",
+      "journal_sha256": "4b84120cc897218280660e637e6f61050c89882516be77425534f2b5e1b3de8c",
+      "context_sha256": "3f12e81bba3b19af2455ed571face3ce583aee850bd584d96ccff4e8dfae0b89",
+      "quote_sha256": "53e7b0b8bc4cab320cdc4b63a8ba4d8f48eb2175789a464a8391b81d2964e153",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1793577906987,
+      "last_quote_msc": 1796083198777
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "GBPUSD",
+      "status": "analyzed",
+      "native_signal_count": 699,
+      "estimated_paths": 773,
+      "paths_filled": 93,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.11.02",
+      "native_end": "2026.12.01",
+      "journal_sha256": "8105752ebcbe95819a9cd4a0ec37980d4add24947a3d0700523e7cfbc56a634e",
+      "context_sha256": "a71bfb5e5c3e4d6ab8f552dcc5480358131fe0944d91b548467611ea24c820e3",
+      "quote_sha256": "023e03ceed601ba82715910e8e5d0c50aa600711d18b0055e97a8ff489079b30",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1793577602197,
+      "last_quote_msc": 1796083198394
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "USDJPY",
+      "status": "analyzed",
+      "native_signal_count": 537,
+      "estimated_paths": 607,
+      "paths_filled": 93,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.11.02",
+      "native_end": "2026.12.01",
+      "journal_sha256": "6b6d5d2bf62813c95cbf3b0f1bfa839cbc951ee33c89ae77eff5136578c2ef71",
+      "context_sha256": "b9e92ce70476966628e717d5e4f3d2a1a98990f0721c56c5d06e494f02000dd3",
+      "quote_sha256": "c7ceef477040644b1dd1761494eb947b28d7a92f928d99e5634c19c5ada95a27",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1793577901597,
+      "last_quote_msc": 1796079599874
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "XAUUSD",
+      "status": "analyzed",
+      "native_signal_count": 203,
+      "estimated_paths": 233,
+      "paths_filled": 21,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.11.23",
+      "native_end": "2026.12.01",
+      "journal_sha256": "56e1ed15136a7a6a9ca91cbaf2812d53ecac421b395a8edb8d61ab3230b7574c",
+      "context_sha256": "5474edc4564041f9f32e45a2a5dca6534fef2273df1853be26afdb3ef670b0f8",
+      "quote_sha256": "43bf38ec1f2fb21b65d99ad6ce86ee466a09728efbf5f122863a72ba77165003",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1795395900428,
+      "last_quote_msc": 1796083079937
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "XAGUSD",
+      "status": "analyzed",
+      "native_signal_count": 177,
+      "estimated_paths": 202,
+      "paths_filled": 8,
+      "captured_zero_orders": true,
+      "native_history_quality": "100% real ticks",
+      "native_start": "2026.11.23",
+      "native_end": "2026.12.01",
+      "journal_sha256": "1b03b999f77024127ee4a0b2fc3ed27c1726dee6e32b052ac1543463450ba5b2",
+      "context_sha256": "9ea382492d04177e411ce0b31b4534b022595fceaca720dd74e3fd642b225aa9",
+      "quote_sha256": "f6d8aa058d3645d0ae0db8d8b14469087ad919b9016920ad7469adf130df94f6",
+      "binary_sha256": "4c064370634d04ed52e29ef8b2a4187bbb971af5a976c05a91b0bc969729130a",
+      "first_quote_msc": 1795395900493,
+      "last_quote_msc": 1796083079893
+    }
+  ],
+  "capture_errors": [
+    {
+      "period": "eval_nov",
+      "symbol": "EURUSD",
+      "start": "2026.11.02",
+      "end_exclusive": "2026.12.01",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "GBPUSD",
+      "start": "2026.11.02",
+      "end_exclusive": "2026.12.01",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "USDJPY",
+      "start": "2026.11.02",
+      "end_exclusive": "2026.12.01",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "period": "development",
+      "symbol": "EURUSD",
+      "start": "2025.11.03",
+      "end_exclusive": "2026.01.01",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "period": "development",
+      "symbol": "GBPUSD",
+      "start": "2025.11.03",
+      "end_exclusive": "2026.01.01",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "period": "development",
+      "symbol": "USDJPY",
+      "start": "2025.11.03",
+      "end_exclusive": "2026.01.01",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "XAUUSD",
+      "start": "2026.11.20",
+      "end_exclusive": "2026.12.01",
+      "error": "MT5 did not produce a report for v4qmetal_XAUUSD_eval_nov_v3_shadow_v4. Inspect the portable tester logs."
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "XAGUSD",
+      "start": "2026.11.20",
+      "end_exclusive": "2026.12.01",
+      "error": "MT5 did not produce a report for v4qmetal_XAGUSD_eval_nov_v3_shadow_v4. Inspect the portable tester logs."
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "XAUUSD",
+      "start": "2026.11.23",
+      "end_exclusive": "2026.12.01",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "XAGUSD",
+      "start": "2026.11.23",
+      "end_exclusive": "2026.12.01",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    }
+  ],
+  "tape_errors": [],
+  "replaced_captures": [
+    {
+      "period": "eval_may",
+      "symbol": "EURUSD",
+      "prior": "v4fx_EURUSD_eval_may_v3_shadow_v4",
+      "selected": "v4qfx_EURUSD_eval_may_v3_shadow_v4"
+    },
+    {
+      "period": "eval_may",
+      "symbol": "GBPUSD",
+      "prior": "v4fx_GBPUSD_eval_may_v3_shadow_v4",
+      "selected": "v4qfx_GBPUSD_eval_may_v3_shadow_v4"
+    },
+    {
+      "period": "eval_may",
+      "symbol": "USDJPY",
+      "prior": "v4fx_USDJPY_eval_may_v3_shadow_v4",
+      "selected": "v4qfx_USDJPY_eval_may_v3_shadow_v4"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "EURUSD",
+      "prior": "v4fx_EURUSD_eval_nov_v3_shadow_v4",
+      "selected": "v4qrem_EURUSD_eval_nov_v3_shadow_v4"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "GBPUSD",
+      "prior": "v4fx_GBPUSD_eval_nov_v3_shadow_v4",
+      "selected": "v4qrem_GBPUSD_eval_nov_v3_shadow_v4"
+    },
+    {
+      "period": "eval_nov",
+      "symbol": "USDJPY",
+      "prior": "v4fx_USDJPY_eval_nov_v3_shadow_v4",
+      "selected": "v4qrem_USDJPY_eval_nov_v3_shadow_v4"
+    },
+    {
+      "period": "development",
+      "symbol": "EURUSD",
+      "prior": "v4fx_EURUSD_development_v3_shadow_v4",
+      "selected": "v4qrem_EURUSD_development_v3_shadow_v4"
+    },
+    {
+      "period": "development",
+      "symbol": "GBPUSD",
+      "prior": "v4fx_GBPUSD_development_v3_shadow_v4",
+      "selected": "v4qrem_GBPUSD_development_v3_shadow_v4"
+    },
+    {
+      "period": "development",
+      "symbol": "USDJPY",
+      "prior": "v4fx_USDJPY_development_v3_shadow_v4",
+      "selected": "v4qrem_USDJPY_development_v3_shadow_v4"
+    }
+  ],
+  "data_kind": "offline hypothetical with frozen native Shadow signals",
+  "native_order_submission": 0,
+  "broker_submissions": 0,
+  "registered_tests": 375,
+  "counts": {
+    "proposals": 11014,
+    "source_fills": 1313,
+    "control_fills": 2803
+  },
+  "statistics": {
+    "registered_primary_tests": 375,
+    "performed_primary_tests": 1,
+    "controls_without_source": 0
+  },
+  "features": {
+    "overlap_rule": "First open per symbol and period, lexical experiment and identity break timestamp ties",
+    "target": "strictly positive stressed net R",
+    "retained_by_period": {
+      "development": 238,
+      "exploratory_march": 140,
+      "eval_may": 121,
+      "eval_nov": 155
+    },
+    "eligible": 1313,
+    "retained": 654,
+    "overlap_removed": 659,
+    "population": [
+      {
+        "symbol": "EURUSD",
+        "period": "development",
+        "eligible": 117,
+        "retained": 75,
+        "overlap_removed": 42
+      },
+      {
+        "symbol": "EURUSD",
+        "period": "eval_may",
+        "eligible": 69,
+        "retained": 42,
+        "overlap_removed": 27
+      },
+      {
+        "symbol": "EURUSD",
+        "period": "eval_nov",
+        "eligible": 92,
+        "retained": 44,
+        "overlap_removed": 48
+      },
+      {
+        "symbol": "EURUSD",
+        "period": "exploratory_march",
+        "eligible": 133,
+        "retained": 45,
+        "overlap_removed": 88
+      },
+      {
+        "symbol": "GBPUSD",
+        "period": "development",
+        "eligible": 153,
+        "retained": 91,
+        "overlap_removed": 62
+      },
+      {
+        "symbol": "GBPUSD",
+        "period": "eval_may",
+        "eligible": 108,
+        "retained": 48,
+        "overlap_removed": 60
+      },
+      {
+        "symbol": "GBPUSD",
+        "period": "eval_nov",
+        "eligible": 93,
+        "retained": 44,
+        "overlap_removed": 49
+      },
+      {
+        "symbol": "GBPUSD",
+        "period": "exploratory_march",
+        "eligible": 119,
+        "retained": 50,
+        "overlap_removed": 69
+      },
+      {
+        "symbol": "USDJPY",
+        "period": "development",
+        "eligible": 167,
+        "retained": 72,
+        "overlap_removed": 95
+      },
+      {
+        "symbol": "USDJPY",
+        "period": "eval_may",
+        "eligible": 51,
+        "retained": 31,
+        "overlap_removed": 20
+      },
+      {
+        "symbol": "USDJPY",
+        "period": "eval_nov",
+        "eligible": 93,
+        "retained": 42,
+        "overlap_removed": 51
+      },
+      {
+        "symbol": "USDJPY",
+        "period": "exploratory_march",
+        "eligible": 89,
+        "retained": 45,
+        "overlap_removed": 44
+      },
+      {
+        "symbol": "XAGUSD",
+        "period": "eval_nov",
+        "eligible": 8,
+        "retained": 6,
+        "overlap_removed": 2
+      },
+      {
+        "symbol": "XAUUSD",
+        "period": "eval_nov",
+        "eligible": 21,
+        "retained": 19,
+        "overlap_removed": 2
+      }
+    ],
+    "features": [
+      "opening_width_atr",
+      "directional_trend_atr",
+      "liquidity_distance_atr",
+      "spread_to_risk",
+      "displacement_atr",
+      "stop_padding_atr",
+      "setup_age_bars"
+    ],
+    "fixed_model_features": [
+      "opening_width_atr",
+      "directional_trend_atr",
+      "spread_to_risk",
+      "displacement_atr"
+    ],
+    "logistic_status": "fit",
+    "inference": "Descriptive only. Median group intervals resample broker dates and require the minimum date count in each half."
+  }
+}

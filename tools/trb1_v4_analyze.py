@@ -49,6 +49,29 @@ def csv_output(path, data):
         writer.writerows(data)
 
 
+def strategy_summary(path,protocol,performance):
+    groups={(row["experiment"],row["symbol"]):row for row in performance if row["period"]=="evaluation_pooled"}
+    symbols=protocol["symbols"]
+    lines=["# Per-strategy results",
+           "",
+           "Each cell shows the number of nonoverlapping evaluation fills followed by mean stressed net R. "
+           "A dash indicates no measurable expectancy. Consult the coverage manifest for missing windows.",
+           "",
+           "| Strategy | "+" | ".join(symbols)+" |",
+           "|---|"+"---:|"*len(symbols)]
+    for model in protocol["experiments"]:
+        cells=[]
+        for symbol in symbols:
+            group=groups[model,symbol]
+            expectancy=group["mean_stress_r"]
+            cells.append(f"{group['independent_fills']} / —" if expectancy=="" else
+                         f"{group['independent_fills']} / {expectancy:+.3f}R")
+        lines.append("| "+model+" | "+" | ".join(cells)+" |")
+    lines.extend(["","[Uncertainty and chronology](performance.csv) · [Matched comparisons](comparisons.csv) "
+                  "· [Qualification](qualification.csv) · [Coverage](manifest.json)"])
+    path.write_text("\n".join(lines)+"\n",encoding="utf-8")
+
+
 def load_tape(directory, spec, window, holdout):
     file=directory/f"{spec['symbol']}.npz"
     if not spec.get("sha256") or digest(file)!=spec["sha256"]:
@@ -249,9 +272,18 @@ def run_case(casepath, entry, tape, spec, protocol):
                       for row in context}
     anchors=control_index(context,windows,generated,lookup,minimum_distance)
     proposals=[]
+    scan=Counter()
+    emissions=Counter()
     for item in rows(journal):
         if item["event"]=="signal":
-            proposals.append(native_proposal(item,period))
+            proposal=native_proposal(item,period)
+            identity=proposal["identity"]
+            emissions[identity]+=1
+            if emissions[identity]>1:
+                proposal["identity"]=f"{identity}/emission-{emissions[identity]}"
+            proposals.append(proposal)
+        elif item["event"]=="scan":
+            scan[item["strategy"],item["qualification"],item["status"]]+=int(item["observations"])
     for item in generated:
         if item["strategy"] not in CONTROL_LABELS:
             proposals.append(item | dict(experiment=item["strategy"],period=period,
@@ -293,7 +325,9 @@ def run_case(casepath, entry, tape, spec, protocol):
                       min_stop_distance=selected.get("min_stop_distance",0))
             plan["trigger"]=selected.get("trigger",0)
             controls.append(plan | replay(plan,tape,market,protocol["policy"],outcome["risk_ticks"]))
-    return paths,controls
+    scan_rows=[dict(period=period,symbol=symbol,experiment=key[0],mode=key[1],stage=key[2],count=count)
+               for key,count in sorted(scan.items())]
+    return paths,controls,scan_rows
 
 
 def main():
@@ -330,7 +364,7 @@ def main():
                     replaced.append(dict(period=key[0],symbol=key[1],prior=valid_cases[key][0].name,
                                          selected=case["case"]))
                 valid_cases[key]=(root/case["case"],case,register["binary_sha256"])
-    all_paths,all_controls=[],[]
+    all_paths,all_controls,all_scans=[],[],[]
     study=[]
     for period in protocol["periods"]:
         for symbol in protocol["symbols"]:
@@ -344,9 +378,10 @@ def main():
             if case.get("quote_sha256") and case["quote_sha256"]!=spec["sha256"]:
                 raise ValueError(f"Capture and same-agent quote tape do not agree for {key}")
             tape=load_tape(directory,spec,protocol["periods"][period],protocol["holdout"]["from"])
-            signals,controls=run_case(casepath,case,tape,spec,protocol)
+            signals,controls,scans=run_case(casepath,case,tape,spec,protocol)
             all_paths.extend(signals)
             all_controls.extend(controls)
+            all_scans.extend(scans)
             study.append(dict(period=period,symbol=symbol,status="analyzed",native_signal_count=case["count"],
                               estimated_paths=len(signals),paths_filled=sum(row["replay_status"]=="filled" for row in signals),
                               captured_zero_orders=case["orders"]==0 and case["executions"]==0,
@@ -364,6 +399,7 @@ def main():
     args.output.mkdir(parents=True,exist_ok=True)
     csv_output(args.output/"opportunity_dataset.csv",all_paths)
     csv_output(args.output/"control_dataset.csv",all_controls)
+    csv_output(args.output/"native_scan_coverage.csv",all_scans)
     counts=Counter((row["period"],row["symbol"],row["experiment"],row["replay_status"]) for row in all_paths)
     csv_output(args.output/"opportunity_funnel.csv",[dict(period=key[0],symbol=key[1],experiment=key[2],
                                                          status=key[3],count=count) for key,count in sorted(counts.items())])
@@ -373,7 +409,9 @@ def main():
     for name,data in feature_results.items():
         if isinstance(data,list):
             csv_output(args.output/f"{name}.csv",data)
-    manifest=dict(protocol_sha256=digest(PROTOCOL),base=protocol["base"],status="complete" if all_paths else "no_data",
+    strategy_summary(args.output/"strategy_summary.md",protocol,findings["performance"])
+    status=("complete_with_coverage_limits" if any(case["status"]=="unavailable" for case in study) else "complete")
+    manifest=dict(protocol_sha256=digest(PROTOCOL),base=protocol["base"],status=status if all_paths else "no_data",
                   cases=study,capture_errors=failed,tape_errors=tape_failures,replaced_captures=replaced,
                   data_kind="offline hypothetical with frozen native Shadow signals",
                   native_order_submission=0,broker_submissions=0,registered_tests=375,counts=dict(proposals=len(all_paths),
