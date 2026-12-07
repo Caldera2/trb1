@@ -120,6 +120,48 @@ void OnStart()
    Check(RetestSignal(setup,v2,0,1)==0 && setup.pending_direction==0,"V2 expired retest cannot enter");
    g_atr=old_atr;
 
+   // Parallel model predicates, both directions and strict boundaries.
+   MqlRates older,newer,reject; ZeroMemory(older); ZeroMemory(newer); ZeroMemory(reject);
+   double zl=0,zh=0;
+   older.high=100; older.low=95; newer.low=102; newer.high=108;
+   Check(ICTGap(older,newer,1,2,zl,zh) && zl==100 && zh==102,"ICT bullish FVG exact gap");
+   Check(!ICTGap(older,newer,1,2.1,zl,zh),"ICT gap minimum width");
+   Check(!ICTGap(older,newer,-1,0,zl,zh),"ICT no bearish gap on bullish sequence");
+   older.low=110; older.high=115; newer.high=108; newer.low=100;
+   Check(ICTGap(older,newer,-1,2,zl,zh) && zl==108 && zh==110,"ICT bearish FVG");
+   reject.low=101; reject.high=106; reject.open=102; reject.close=105;
+   Check(ICTZoneReject(reject,1,100,103),"ICT bullish rejection");
+   reject.low=99;
+   Check(!ICTZoneReject(reject,1,100,103),"ICT bullish zone invalidated");
+   reject.low=94; reject.high=99; reject.open=98; reject.close=95;
+   Check(ICTZoneReject(reject,-1,97,100),"ICT bearish rejection");
+   reject.high=101;
+   Check(!ICTZoneReject(reject,-1,97,100),"ICT bearish zone invalidated");
+   reject.low=96; reject.high=106; reject.close=101;
+   Check(ICTSweep(reject,1,100,2),"ICT sell-side raid and reclaim");
+   reject.close=100;
+   Check(!ICTSweep(reject,1,100,2),"ICT sweep requires strict reclaim");
+   reject.close=99;
+   Check(ICTSweep(reject,-1,100,2),"ICT buy-side raid and reclaim");
+   Check(ICTOTE(1,100,200,zl,zh) && MathAbs(zl-121)<1e-8 && MathAbs(zh-138)<1e-8,"ICT bullish OTE 62-79");
+   Check(ICTOTE(-1,200,100,zl,zh) && MathAbs(zl-162)<1e-8 && MathAbs(zh-179)<1e-8,"ICT bearish OTE 62-79");
+   Check(!ICTOTE(1,200,100,zl,zh),"ICT invalid impulse");
+   Check(ModelCount(0)==0 && ModelCount(MODEL_FVG|MODEL_FVG)==1,"ICT repeated detector counted once");
+   Check(ModelCount(MODEL_BASE|MODEL_FVG|MODEL_SWEEP|MODEL_BREAKER)==4,"ICT distinct detector mask");
+   Check(ModelCount(4095)==12,"ICT all twelve detectors counted");
+   MqlRates zones[5];
+   for(int j=0;j<5;j++) { ZeroMemory(zones[j]); zones[j].low=105; zones[j].high=110; }
+   Check(ICTZoneIntact(zones,3,1,100,103) && ICTFirstZoneTouch(zones,3,100,103),"ICT untouched bullish zone");
+   zones[2].low=102;
+   Check(!ICTFirstZoneTouch(zones,3,100,103),"ICT first-touch gate");
+   zones[2].low=99;
+   Check(!ICTZoneIntact(zones,3,1,100,103),"ICT earlier invalidation");
+   datetime ny_server=0;
+   Check(ORB_LocalToServer(D'2026.10.20 10:00',ORB_NEW_YORK,InpBrokerUTCMinutes,InpBrokerDST,ny_server) &&
+         ICTNYWindow(ny_server,true),"ICT Silver Bullet start inclusive");
+   Check(ORB_LocalToServer(D'2026.10.20 11:00',ORB_NEW_YORK,InpBrokerUTCMinutes,InpBrokerDST,ny_server) &&
+         !ICTNYWindow(ny_server,true),"ICT Silver Bullet end exclusive");
+
    // Synthetic custom symbol verifies CopyRates boundaries without broker data.
    string symbol="ORB_SELFTEST_RANGE";
    bool custom=false;
