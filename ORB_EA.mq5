@@ -1,5 +1,5 @@
 #property strict
-#property version "1.03"
+#property version "1.04"
 #property description "Opening Range Breakout; closed-bar signals, bounded risk and restart recovery."
 #include <Trade/Trade.mqh>
 #include <ORB_Common.mqh>
@@ -10,6 +10,7 @@ enum ORB_STOP { STOP_RANGE=0, STOP_MIDPOINT=1, STOP_ATR=2 };
 enum ORB_TARGET { TARGET_R=0, TARGET_RANGE=1, TARGET_SESSION=2 };
 enum ORB_TRAIL { TRAIL_OFF=0, TRAIL_ATR=1, TRAIL_RANGE=2 };
 enum ORB_SIZE { SIZE_EQUITY=0, SIZE_FIXED=1 };
+enum ORB_ENTRY_MODEL { ENTRY_BASELINE=0, ENTRY_MOMENTUM=1, ENTRY_RETEST=2 };
 enum ORB_STATE { WAITING=0, BUILDING=1, ARMED=2, IN_TRADE=3, DONE=4 };
 enum ORB_HALT_CAUSE { HALT_UNKNOWN=0, HALT_DAILY_LOSS=1, HALT_CONSECUTIVE=2 };
 
@@ -109,6 +110,17 @@ input bool InpPanel=true;
 input bool InpPush=false;
 input bool InpAlerts=false;
 
+input group "10 Experimental ORB V2 (off by default)"
+input ORB_ENTRY_MODEL InpEntryModel=ENTRY_BASELINE;
+input double InpMomentumBody=0.60;             // Fraction of candle high-low
+input double InpMomentumClose=0.75;            // Directional close location
+input int InpRetestBars=6;                      // Subsequent closed signal candles
+input double InpRetestToleranceATR=0.10;        // Touch/penetration tolerance at breakout boundary
+input double InpMaxEntryExtensionATR=0.0;       // 0=off; executable price distance from ORB boundary
+input bool InpFailedBreakoutExit=false;         // Opt-in; overrides hold-losing ONLY for this exit
+input int InpFailureBars=2;                     // Consecutive full post-entry closed candles
+input double InpFailureToleranceATR=0.0;       // Close beyond boundary into range; 0=strict crossing
+
 // ---------------- Logger ----------------
 void Log(const int level,const string message)
 { if(level<=InpVerbosity) Print("ORB [",_Symbol," / ",InpMagic,"] ",message); }
@@ -173,6 +185,9 @@ struct Session
    bool ready,valid;
    int trades,touch_side;
    datetime attempt_bar;
+   int pending_direction;
+   datetime pending_bar;
+   double pending_tolerance,pending_buffer;
    ORB_STATE state;
 };
 
@@ -675,12 +690,20 @@ void DiagnosticEntry(const string stage,const datetime now,const datetime deadli
       Diagnostic("L2","deadline",context+" deadline="+TimeToString(deadline,TIME_DATE|TIME_SECONDS));
 }
 
-bool CalculateOrder(const Session &s,const int direction,double &entry,double &sl,double &tp,double &lots)
+bool CalculateOrder(const Session &s,const int direction,double &entry,double &sl,double &tp,double &lots,const double signal_buffer=0)
 {
    MqlTick tick; if(!SymbolInfoTick(_Symbol,tick) || tick.ask<=0 || tick.bid<=0) return Filter(false,"invalid quotes");
    if(InpSpreadFilter && (tick.ask-tick.bid)/_Point>InpMaxSpreadPoints)
       return Filter(false,StringFormat("spread recheck points actual=%.2f max=%.2f",(tick.ask-tick.bid)/_Point,InpMaxSpreadPoints));
    entry=(direction>0 ? tick.ask : tick.bid);
+   double boundary=(direction>0 ? s.high : s.low);
+   if(InpEntryModel!=ENTRY_BASELINE || InpMaxEntryExtensionATR>0)
+   {
+      if(tick.ask<tick.bid || direction*(tick.bid-boundary)<=signal_buffer)
+         return Filter(false,"V2 breakout no longer valid at execution");
+      if(InpMaxEntryExtensionATR>0 && (g_atr<=0 || direction*(entry-boundary)>InpMaxEntryExtensionATR*g_atr))
+         return Filter(false,"V2 executable entry extension exceeds ATR cap");
+   }
    sl=(direction>0 ? s.low : s.high);
    if(InpStopMode==STOP_MIDPOINT) sl=(s.high+s.low)/2.0;
    if(InpStopMode==STOP_ATR)
@@ -734,7 +757,7 @@ void ReserveTrade(Session &s,const bool uncertain)
    Save("C"+s.tag,s.trades); GlobalVariablesFlush(); g_dirty=true;
 }
 
-void OpenTrade(Session &s,const int direction,const datetime now)
+void OpenTrade(Session &s,const int direction,const datetime now,const double signal_buffer=0)
 {
    if(g_halt || !g_history_ok || SymbolBusy() || SessionEntryBlocked(s) || now>=EntryDeadline(s))
    { DiagnosticEntry("open",now,EntryDeadline(s)); return; }
@@ -747,7 +770,7 @@ void OpenTrade(Session &s,const int direction,const datetime now)
       if(SymbolBusy() || SessionEntryBlocked(s) || TimeCurrent()>=EntryDeadline(s) || g_halt)
       { DiagnosticEntry("retry",TimeCurrent(),EntryDeadline(s)); return; }
       double entry=0,sl=0,tp=0,lots=0;
-      if(!CalculateOrder(s,direction,entry,sl,tp,lots)) return;
+      if(!CalculateOrder(s,direction,entry,sl,tp,lots,signal_buffer)) return;
       // Crash-safe reservation before the request can reach the server.
       Save("C"+s.tag,s.trades+1); GlobalVariablesFlush();
       bool sent=g_trade.PositionOpen(_Symbol,direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,lots,entry,sl,tp,s.tag);
@@ -784,11 +807,72 @@ int ClosedDirection(const Session &s,const MqlRates &closed,const MqlRates &prev
    return 0;
 }
 
+// Pure closed-bar predicates, shared with the no-order self-test.
+bool MomentumCandle(const MqlRates &bar,const int direction,const double body_fraction,const double close_fraction)
+{
+   double span=bar.high-bar.low;
+   if((direction!=1 && direction!=-1) || span<=0 || bar.open<bar.low || bar.open>bar.high ||
+      bar.close<bar.low || bar.close>bar.high) return false;
+   double body=direction*(bar.close-bar.open);
+   double location=(direction>0 ? bar.close-bar.low : bar.high-bar.close);
+   return body>0 && body>=body_fraction*span && location>=close_fraction*span;
+}
+
+// -1 invalidation, 0 wait, 1 confirmed retest. A candle must approach the
+// boundary, not penetrate beyond tolerance, and close directionally beyond buffer.
+int RetestDecision(const MqlRates &bar,const int direction,const double boundary,
+                   const double tolerance,const double buffer)
+{
+   if(direction!=1 && direction!=-1) return -1;
+   double extreme=(direction>0 ? bar.low : bar.high);
+   double distance=direction*(extreme-boundary);
+   if(distance < -tolerance || direction*(bar.close-boundary)<=0) return -1;
+   if(distance<=tolerance && direction*(bar.close-boundary)>buffer &&
+      direction*(bar.close-bar.open)>0) return 1;
+   return 0;
+}
+
+bool FailureClose(const double close,const int direction,const double boundary,const double tolerance)
+{ return (direction==1 || direction==-1) && direction*(close-boundary)<-tolerance; }
+
+void ResetRetest(Session &s)
+{ s.pending_direction=0; s.pending_bar=0; s.pending_tolerance=0; s.pending_buffer=0; }
+
+int RetestSignal(Session &s,const MqlRates &bar,const int fresh,const double buffer)
+{
+   int seconds=PeriodSeconds(InpSignalTF);
+   if(s.pending_direction!=0)
+   {
+      long elapsed=bar.time-s.pending_bar;
+      if(elapsed<=0) return 0;
+      if(elapsed>InpRetestBars*seconds || elapsed%seconds!=0) ResetRetest(s);
+      else
+      {
+         int direction=s.pending_direction;
+         double boundary=(direction>0 ? s.high : s.low);
+         int decision=RetestDecision(bar,direction,boundary,s.pending_tolerance,s.pending_buffer);
+         if(decision==1) { ResetRetest(s); return direction; }
+         if(decision<0) ResetRetest(s);
+      }
+   }
+   if(fresh!=0 && s.pending_direction==0 && g_atr>0)
+   {
+      s.pending_direction=fresh; s.pending_bar=bar.time;
+      s.pending_tolerance=InpRetestToleranceATR*g_atr; s.pending_buffer=buffer;
+      Log(1,s.tag+" V2 retest armed");
+   }
+   return 0;
+}
+
 void Evaluate(const datetime now,const bool touch)
 {
    if(g_halt || !g_history_ok) return;
    bool busy=SymbolBusy();
-   if(busy && !touch) { DiagnosticEntry("evaluate",now); return; }
+   if(busy && !touch)
+   {
+      for(int i=0;i<4;i++) ResetRetest(g_sessions[i]);
+      DiagnosticEntry("evaluate",now); return;
+   }
    double buffer=(InpBufferMode==BUFFER_POINTS ? InpBufferPoints*_Point : g_atr*InpBufferATR);
    if(InpBufferMode==BUFFER_ATR && g_atr<=0) return;
    MqlRates bars[]; ArraySetAsSeries(bars,true);
@@ -803,6 +887,7 @@ void Evaluate(const datetime now,const bool touch)
       if(!g_sessions[i].valid || !g_sessions[i].ready || now<g_sessions[i].w.range_end ||
          now>=EntryDeadline(g_sessions[i]) || SessionEntryBlocked(g_sessions[i])) continue;
       int direction=0;
+      double execution_buffer=buffer;
       double price=(touch ? tick.bid : bars[1].close);
       if(touch)
       {
@@ -813,6 +898,18 @@ void Evaluate(const datetime now,const bool touch)
       else
       {
          direction=ClosedDirection(g_sessions[i],bars[1],bars[2],bars[0].time,now,buffer);
+         if(InpEntryModel==ENTRY_MOMENTUM && direction!=0 &&
+            !MomentumCandle(bars[1],direction,InpMomentumBody,InpMomentumClose))
+         { Filter(false,"V2 weak directional breakout candle"); direction=0; }
+         if(InpEntryModel==ENTRY_RETEST)
+         {
+            int seconds=PeriodSeconds(InpSignalTF);
+            if(bars[1].time<g_sessions[i].w.range_end || bars[1].time+seconds!=bars[0].time ||
+               bars[2].time+seconds!=bars[1].time || now-bars[0].time>=60)
+            { ResetRetest(g_sessions[i]); continue; }
+            if(g_sessions[i].pending_direction!=0) execution_buffer=g_sessions[i].pending_buffer;
+            direction=RetestSignal(g_sessions[i],bars[1],direction,buffer);
+         }
       }
       // Keep touch baselines current while a position is open; never replay a
       // crossing that occurred before the position finished closing.
@@ -820,7 +917,7 @@ void Evaluate(const datetime now,const bool touch)
       g_sessions[i].attempt_bar=current_bar; Save("A"+g_sessions[i].tag,(double)current_bar);
       if(!EntryFilters(g_sessions[i],direction,price,now)) continue;
       Log(1,g_sessions[i].tag+(touch ? " touch crossing " : " confirmed close crossing ")+(direction>0 ? "LONG" : "SHORT"));
-      OpenTrade(g_sessions[i],direction,now);
+      OpenTrade(g_sessions[i],direction,now,execution_buffer);
       if(SymbolBusy()) return;
    }
 }
@@ -828,6 +925,7 @@ void Evaluate(const datetime now,const bool touch)
 // ---------------- Trade Manager ----------------
 string CloseComment(const string reason)
 {
+   if(reason=="failed breakout") return "ORB|FAILBREAK";
    if(reason=="session hard time exit") return "ORB|TIMEEXIT";
    if(reason=="daily halt") return "ORB|DAILYLOSS";
    if(reason=="consecutive-loss halt") return "ORB|STREAKHALT";
@@ -853,6 +951,9 @@ string CloseThreshold(const string reason,const ulong id)
 // recovers to a non-losing quote. Recheck before every close attempt below.
 bool HoldLosingSelected(const string reason)
 {
+   // Strategy invalidation is a separate, explicit opt-in exit. Existing risk,
+   // time and recovery holds remain unchanged.
+   if(reason=="failed breakout" && InpFailedBreakoutExit) return false;
    if(!InpHoldLosingToSL || PositionGetDouble(POSITION_SL)<=0) return false;
    MqlTick tick={};
    bool quoted=SymbolInfoTick(_Symbol,tick) && tick.bid>0 && tick.ask>0 && tick.ask>=tick.bid;
@@ -1011,6 +1112,60 @@ double BreakEvenPrice(const int direction,const double entry,const double cost_p
    return direction>0 ? PriceCeil(target) : PriceFloor(target);
 }
 
+// Recover the exact session boundary from its original entry tag. Never
+// substitute the current day's range for an older position.
+bool FailureBoundary(const ulong id,const int direction,double &boundary)
+{
+   boundary=Saved(PositionKey(id,"FB"));
+   if(boundary>0) return true;
+   datetime opened=(datetime)PositionGetInteger(POSITION_TIME);
+   string tag=PositionGetString(POSITION_COMMENT);
+   int record=RecordIndex(id);
+   if(record>=0 && StringFind(g_records[record].tag,"ORB|")==0) tag=g_records[record].tag;
+   for(int j=0;j<2;j++)
+   {
+      if(!Enabled(j)) continue;
+      datetime day=ORB_Midnight(ORB_LocalNow(opened,Zone(j),InpBrokerUTCMinutes,InpBrokerDST));
+      for(int back=0;back<2;back++)
+      {
+         ORB_Window w;
+         if(!ORB_MakeWindow(day-back*86400,Zone(j),InpBrokerUTCMinutes,InpBrokerDST,
+                           g_start[j],g_end[j],g_cutoff[j],InpRangeMinutes,g_exit,w)) continue;
+         string expected="ORB|"+IntegerToString(j)+"|"+ORB_DateKey(w.day);
+         if(StringFind(tag,expected)!=0 || opened<w.range_end || opened>=w.cutoff) continue;
+         double hi=0,lo=0; int n=0; string why="";
+         if(!ORB_Range(_Symbol,w.start,w.range_end,hi,lo,n,why)) return false;
+         boundary=(direction>0 ? hi : lo);
+         Save(PositionKey(id,"FB"),boundary); GlobalVariablesFlush(); return true;
+      }
+   }
+   return false;
+}
+
+bool FailedBreakout(const ulong id,const int direction,const datetime now)
+{
+   if(!InpFailedBreakoutExit) return false;
+   // Latch a confirmed invalidation across retries/restarts.
+   if(Saved(PositionKey(id,"FX"))>0) return true;
+   datetime current=iTime(_Symbol,InpSignalTF,0);
+   if(current<=0 || current==g_bar || now<current || now-current>=60) return false;
+   double boundary=0;
+   if(!FailureBoundary(id,direction,boundary)) { Log(1,"V2 failure boundary unavailable; retain hard SL"); return false; }
+   if(InpFailureToleranceATR>0 && g_atr<=0) return false;
+   double tolerance=InpFailureToleranceATR*g_atr;
+   datetime opened=(datetime)PositionGetInteger(POSITION_TIME);
+   MqlRates bars[]; ArraySetAsSeries(bars,true);
+   if(CopyRates(_Symbol,InpSignalTF,1,InpFailureBars,bars)!=InpFailureBars) return false;
+   int seconds=PeriodSeconds(InpSignalTF);
+   for(int i=0;i<InpFailureBars;i++)
+      if(bars[i].time<opened || bars[i].time!=current-(i+1)*seconds ||
+         !FailureClose(bars[i].close,direction,boundary,tolerance)) return false;
+   Save(PositionKey(id,"FX"),1); GlobalVariablesFlush();
+   Log(1,StringFormat("V2 failed breakout position=%I64u boundary=%s bars=%d",id,
+                      DoubleToString(boundary,_Digits),InpFailureBars));
+   return true;
+}
+
 void ManagePositions(const datetime now)
 {
    ClearDisabledDailyHalt();
@@ -1041,6 +1196,11 @@ void ManagePositions(const datetime now)
       if((InpHardExit || InpTargetMode==TARGET_SESSION) && now>=end && !HoldLosingSelected("session hard time exit"))
       { CloseManaged(ticket,"session hard time exit"); continue; }
       int direction=(PositionGetInteger(POSITION_TYPE)==POSITION_TYPE_BUY ? 1 : -1);
+      if(FailedBreakout(id,direction,now))
+      {
+         if(CloseManaged(ticket,"failed breakout")) continue;
+         if(!PositionSelectByTicket(ticket) || !ManagedSelected()) continue;
+      }
       double entry=PositionGetDouble(POSITION_PRICE_OPEN),sl=PositionGetDouble(POSITION_SL);
       MqlTick tick; if(!SymbolInfoTick(_Symbol,tick)) continue;
       double market=(direction>0 ? tick.bid : tick.ask),risk=Saved(PositionKey(id,"R"));
@@ -1138,6 +1298,15 @@ bool ValidateInputs()
       InpVolatilityLow>=InpVolatilityHigh || InpMaxSpreadPoints<=0 || InpNewsBeforeMinutes<0 ||
       InpNewsAfterMinutes<0 || InpNewsBeforeMinutes>1440 || InpNewsAfterMinutes>1440 || InpGapMaxATR<=0 ||
       InpVerbosity<0 || InpVerbosity>2) return false;
+   if(InpEntryModel<ENTRY_BASELINE || InpEntryModel>ENTRY_RETEST ||
+      (InpEntryModel!=ENTRY_BASELINE && InpTouchEntry) ||
+      !MathIsValidNumber(InpMomentumBody) || InpMomentumBody<=0 || InpMomentumBody>1 ||
+      !MathIsValidNumber(InpMomentumClose) || InpMomentumClose<0.5 || InpMomentumClose>1 ||
+      InpRetestBars<1 || InpRetestBars>60 ||
+      !MathIsValidNumber(InpRetestToleranceATR) || InpRetestToleranceATR<0 ||
+      !MathIsValidNumber(InpMaxEntryExtensionATR) || InpMaxEntryExtensionATR<0 ||
+      InpFailureBars<1 || InpFailureBars>20 ||
+      !MathIsValidNumber(InpFailureToleranceATR) || InpFailureToleranceATR<0) return false;
    if(InpEMAFilter && PeriodSeconds(InpTrendTF)<=PeriodSeconds(InpSignalTF)) return false;
    if(InpTrailing!=TRAIL_OFF && !InpBreakEven) { Log(0,"Trailing requires break-even enabled"); return false; }
    if(InpExitTime!="" && !ORB_HHMM(InpExitTime,g_exit)) return false;
@@ -1202,6 +1371,7 @@ int OnInit()
    Log(1,InpMaxTrades==0 ? "Session entry count: UNLIMITED; fresh signals and one position per symbol still required" :
          StringFormat("Session entry count limit: %d",InpMaxTrades));
    if(!InpNewsFilter) Log(1,"News filter disabled by input");
+   Log(1,"V2 entry model="+EnumToString(InpEntryModel)+" failure exit="+(string)InpFailedBreakoutExit);
    return INIT_SUCCEEDED;
 }
 
