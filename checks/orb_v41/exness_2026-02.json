@@ -1,0 +1,24 @@
+[
+  {
+    "provider": "Exness Raw Spread",
+    "symbol": "XAGUSD",
+    "source_month": "2026-02",
+    "source_clock": "UTC",
+    "normalized_clock": "UTC Unix milliseconds",
+    "archive_url": "https://ticks.ex2archive.com/ticks/XAGUSD_Raw_Spread/2026/02/Exness_XAGUSD_Raw_Spread_2026_02.zip",
+    "data_scope": "provider-separated; diagnostic only",
+    "status": "unavailable",
+    "error": "The read operation timed out"
+  },
+  {
+    "provider": "Exness Raw Spread",
+    "symbol": "XAUUSD",
+    "source_month": "2026-02",
+    "source_clock": "UTC",
+    "normalized_clock": "UTC Unix milliseconds",
+    "archive_url": "https://ticks.ex2archive.com/ticks/XAUUSD_Raw_Spread/2026/02/Exness_XAUUSD_Raw_Spread_2026_02.zip",
+    "data_scope": "provider-separated; diagnostic only",
+    "status": "unavailable",
+    "error": "The read operation timed out"
+  }
+]

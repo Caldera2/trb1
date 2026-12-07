@@ -1,0 +1,4 @@
+symbol,from_utc,through_utc,point_unit,headway_quotes,histdata_quotes,headway_median_points,headway_p90_points,histdata_median_in_same_units,histdata_p90_in_same_units
+EURUSD,2026-02-08T22:03:01.294000+00:00,2026-02-13T21:54:56.312000+00:00,1e-05,389489,359201,9.0,12.0,3.0,5.0
+GBPUSD,2026-02-08T22:03:19.346000+00:00,2026-02-13T21:54:59.263000+00:00,1e-05,545146,430249,11.0,17.0,6.0,9.0
+USDJPY,2026-02-08T22:03:01.893000+00:00,2026-02-13T21:54:53.312000+00:00,0.001,745580,615944,13.0,21.0,4.0,8.0

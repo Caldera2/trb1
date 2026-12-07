@@ -1,0 +1,58 @@
+[
+  {
+    "provider": "Exness Raw Spread",
+    "symbol": "XAUUSD",
+    "source_month": "2026-02",
+    "source_clock": "UTC",
+    "normalized_clock": "UTC Unix milliseconds",
+    "archive_url": "https://ticks.ex2archive.com/ticks/XAUUSD_Raw_Spread/2026/02/Exness_XAUUSD_Raw_Spread_2026_02.zip",
+    "data_scope": "complete CSV rows from first 128 KiB of the ZIP only; provider-separated diagnostic",
+    "full_zip_crc_verified": false,
+    "complete_market_days_claimed": 0,
+    "status": "verified_prefix",
+    "archive_length_bytes": 78861123,
+    "request_range_start": 0,
+    "request_range_end_inclusive": 131071,
+    "archive_revision": "\"69a247ca-4b35343\"",
+    "prefix_file": "Exness_XAUUSD_Raw_Spread_2026_02.prefix128.zip-part",
+    "tape": "Exness_XAUUSD_Raw_Spread_2026_02.prefix128.q24",
+    "prefix_sha256": "02a35f58f9974844877a928611be25cb3997220ab15d0a572696b2e5bc7a42ed",
+    "normalized_sha256": "f913729d0a9fd2095f52604fc6976920e175a03421fe340452c07cd160d44533",
+    "ticks": 13622,
+    "first_utc_msc": 1769986898465,
+    "last_utc_msc": 1769988005431,
+    "utc_date_tick_counts": {
+      "2026-02-01": 13622
+    },
+    "median_spread_price": 0.037000000000261934,
+    "p90_spread_price": 0.11700000000018917
+  },
+  {
+    "provider": "Exness Raw Spread",
+    "symbol": "XAGUSD",
+    "source_month": "2026-02",
+    "source_clock": "UTC",
+    "normalized_clock": "UTC Unix milliseconds",
+    "archive_url": "https://ticks.ex2archive.com/ticks/XAGUSD_Raw_Spread/2026/02/Exness_XAGUSD_Raw_Spread_2026_02.zip",
+    "data_scope": "complete CSV rows from first 128 KiB of the ZIP only; provider-separated diagnostic",
+    "full_zip_crc_verified": false,
+    "complete_market_days_claimed": 0,
+    "status": "verified_prefix",
+    "archive_length_bytes": 30351040,
+    "request_range_start": 0,
+    "request_range_end_inclusive": 131071,
+    "archive_revision": "\"69a247c9-1cf1ec0\"",
+    "prefix_file": "Exness_XAGUSD_Raw_Spread_2026_02.prefix128.zip-part",
+    "tape": "Exness_XAGUSD_Raw_Spread_2026_02.prefix128.q24",
+    "prefix_sha256": "b3e0ebe53ab93fdef1cdb517442d74fd9b4ee2bd4b7b2837d644ea08cc0d6eb9",
+    "normalized_sha256": "34cf359ffa7c88cf4b0b5d44c4ba3c4fe3ce845c9435a17baef6ed22a4e5dfb2",
+    "ticks": 15518,
+    "first_utc_msc": 1769987300598,
+    "last_utc_msc": 1769990022190,
+    "utc_date_tick_counts": {
+      "2026-02-01": 15518
+    },
+    "median_spread_price": 0.03300000000000125,
+    "p90_spread_price": 0.04800000000000182
+  }
+]
