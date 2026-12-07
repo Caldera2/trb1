@@ -1,0 +1,133 @@
+{
+  "protocol": "TRB1 V4 entry edge preregistration 1",
+  "base": "ac34b14c1e9f565d240968857c33a50b1f0e5e5d",
+  "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD",
+    "XAGUSD"
+  ],
+  "experiments": [
+    "ORB",
+    "Momentum",
+    "Retest",
+    "Continuation",
+    "FVG",
+    "OrderBlock",
+    "OTE",
+    "SweepMSS",
+    "SilverBullet",
+    "IFVG",
+    "Breaker",
+    "PowerOfThree",
+    "SMT",
+    "Judas",
+    "TurtleSoup",
+    "MMBM",
+    "MMSM",
+    "BPR",
+    "VolumeImbalance",
+    "RejectionBlock",
+    "MitigationBlock",
+    "immediate_breakout",
+    "breakout_retest",
+    "displacement_retracement",
+    "sweep_reversal"
+  ],
+  "controls": [
+    "Random",
+    "ORB",
+    "Trend"
+  ],
+  "periods": {
+    "development": {
+      "from": "2025.11.03",
+      "to": "2026.01.01",
+      "role": "retrospective development"
+    },
+    "exploratory_march": {
+      "from": "2026.03.02",
+      "to": "2026.04.01",
+      "role": "known discovery and instrumentation"
+    },
+    "eval_may": {
+      "from": "2026.05.04",
+      "to": "2026.06.01",
+      "role": "chronological preregistered evaluation"
+    },
+    "eval_nov": {
+      "from": "2026.11.20",
+      "to": "2026.12.01",
+      "role": "chronological preregistered evaluation"
+    }
+  },
+  "evaluation_periods": [
+    "eval_may",
+    "eval_nov"
+  ],
+  "holdout": {
+    "from": "2026.12.01",
+    "to": "2027.06.01",
+    "inspect": false
+  },
+  "statistics": {
+    "seed": 42033,
+    "bootstrap_draws": 3999,
+    "sign_flip_draws": 19999,
+    "alpha": 0.05,
+    "min_total_matches": 60,
+    "min_period_matches": 20,
+    "min_period_dates": 10,
+    "min_interval_dates": 5,
+    "family_size": 375,
+    "alternative": "greater"
+  },
+  "policy": {
+    "signal_tf": "M5",
+    "native_shadow_mask": 2097151,
+    "delay_ms": 250,
+    "random_anchor_min_minutes": 15,
+    "max_start_quote_gap_ms": 5000,
+    "max_sequence_gap_ms": 300000,
+    "horizon_ms": 14400000,
+    "fixed_target_r": 2,
+    "account_reference_usd": 993,
+    "risk_pct": 0.5,
+    "base_commission_usd_per_lot": 0,
+    "stress_commission_usd_per_lot": 7,
+    "stress_additional_spread_points": 1,
+    "stress_slippage_points_per_side": 0.5,
+    "volatility_lookback_atrs": 24,
+    "volatility_low_ratio": 0.8,
+    "volatility_high_ratio": 1.2,
+    "maximum_stop_ratio": 0.2,
+    "minimum_matched_quote_days_per_eval": 10
+  },
+  "variants": {
+    "atr": "14-bar simple average of true ranges",
+    "breakout_buffer_atr": 0.1,
+    "retest_tolerance_atr": 0.1,
+    "retest_max_bars": 6,
+    "displacement_min_atr": 1,
+    "retracement_low": 0.382,
+    "retracement_high": 0.618,
+    "sweep_depth_atr": 0.1,
+    "sweep_confirmation_max_bars": 3,
+    "trend_ema_period": 20,
+    "trend_slope_bars": 3,
+    "trend_channel_bars": 5,
+    "structural_stop_padding_atr": 0.05,
+    "dedup": "first proposal per arm, session and side",
+    "atr_excludes_signal_bar": true,
+    "displacement_channel_bars": 8,
+    "orb_control_no_buffer": true,
+    "retracement_max_bars": 6
+  },
+  "features": {
+    "primary": "descriptive percentiles and median split set from development only; no automatic promotion",
+    "training_min": 200,
+    "eval_min_per_window": 60,
+    "allow_regression": "only if at least 40 positive and 40 negative development outcomes and both chronological evaluations satisfy sample minima"
+  }
+}
