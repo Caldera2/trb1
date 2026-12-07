@@ -74,6 +74,52 @@ void OnStart()
    closed.time=s.w.cutoff-PeriodSeconds(InpSignalTF);
    Check(ClosedDirection(s,closed,previous,s.w.cutoff,s.w.cutoff,1)==0,"cutoff is exclusive");
 
+   // V2 closed-bar predicates and retest state: no orders and no terminal globals.
+   MqlRates v2; ZeroMemory(v2);
+   v2.low=100; v2.high=110; v2.open=101; v2.close=109;
+   Check(MomentumCandle(v2,1,0.60,0.75),"V2 strong bullish candle");
+   Check(!MomentumCandle(v2,-1,0.60,0.75),"V2 wrong candle direction");
+   v2.open=109; v2.close=101;
+   Check(MomentumCandle(v2,-1,0.60,0.75),"V2 strong bearish candle");
+   v2.open=106; v2.close=109;
+   Check(!MomentumCandle(v2,1,0.60,0.75),"V2 weak candle body");
+   v2.open=100; v2.close=106;
+   Check(!MomentumCandle(v2,1,0.60,0.75),"V2 close not near high");
+   v2.high=100; v2.low=100; v2.open=100; v2.close=100;
+   Check(!MomentumCandle(v2,1,0.60,0.75),"V2 zero range candle");
+
+   v2.low=99; v2.high=105; v2.open=100; v2.close=104;
+   Check(RetestDecision(v2,1,100,1,1)==1,"V2 bullish boundary retest");
+   v2.low=98;
+   Check(RetestDecision(v2,1,100,1,1)==-1,"V2 deep penetration invalidates");
+   v2.low=102;
+   Check(RetestDecision(v2,1,100,1,1)==0,"V2 no boundary touch");
+   v2.low=99; v2.close=100;
+   Check(RetestDecision(v2,1,100,1,1)==-1,"V2 boundary close invalidates");
+   v2.close=101;
+   Check(RetestDecision(v2,1,100,1,1)==0,"V2 buffered equality not confirmation");
+   v2.low=95; v2.high=101; v2.open=100; v2.close=96;
+   Check(RetestDecision(v2,-1,100,1,1)==1,"V2 bearish boundary retest");
+   Check(FailureClose(98,1,100,1) && FailureClose(102,-1,100,1),"V2 symmetric breakout failure");
+   Check(!FailureClose(99,1,100,1) && !FailureClose(101,-1,100,1),"V2 failure threshold equality excluded");
+
+   Session setup; ZeroMemory(setup); setup.high=100; setup.low=90; setup.tag="fixture";
+   double old_atr=g_atr; g_atr=10;
+   v2.time=D'2026.10.20 08:35'; v2.low=99; v2.high=105; v2.open=100; v2.close=104;
+   int tf_seconds=PeriodSeconds(InpSignalTF);
+   Check(RetestSignal(setup,v2,1,1)==0 && setup.pending_direction==1,"V2 fresh break only arms");
+   Check(RetestSignal(setup,v2,0,1)==0 && setup.pending_direction==1,"V2 cannot confirm on breakout candle");
+   v2.time+=tf_seconds;
+   Check(RetestSignal(setup,v2,0,1)==1 && setup.pending_direction==0,"V2 subsequent retest consumed once");
+   Check(RetestSignal(setup,v2,0,1)==0,"V2 no repeated retest");
+   RetestSignal(setup,v2,1,1);
+   v2.time+=2*tf_seconds;
+   Check(RetestSignal(setup,v2,0,1)==0 && setup.pending_direction==0,"V2 missing candle resets pending setup");
+   RetestSignal(setup,v2,1,1);
+   v2.time+=(InpRetestBars+1)*tf_seconds;
+   Check(RetestSignal(setup,v2,0,1)==0 && setup.pending_direction==0,"V2 expired retest cannot enter");
+   g_atr=old_atr;
+
    // Synthetic custom symbol verifies CopyRates boundaries without broker data.
    string symbol="ORB_SELFTEST_RANGE";
    bool custom=false;
