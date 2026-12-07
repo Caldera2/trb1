@@ -14,7 +14,7 @@ import subprocess
 import time
 import xml.etree.ElementTree as ET
 
-from run_trb1_v3 import ROOT, SYMBOLS, PERIODS, digest, native_run, processes, research_input
+from run_trb1_v3 import ROOT, SYMBOLS, PERIODS, digest, native_run, processes, research_input, stop_tester_launch
 
 CHECKS = ROOT / "checks/orb_v31"
 MODELS = ("ORB", "Momentum", "Retest", "Continuation", "FVG", "OrderBlock", "OTE", "SweepMSS",
@@ -33,12 +33,12 @@ def save(path: Path, data: object) -> None:
     path.write_text(json.dumps(data, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 
-def optimization_rows(path: Path) -> dict[int, dict]:
+def optimization_rows(path: Path, input_key: str = "InpV31ResearchCase") -> dict[int, dict]:
     tree = ET.parse(path)
     rows = [[cell.text or "" for cell in row.findall("./{*}Cell/{*}Data")]
             for row in tree.findall(".//{*}Worksheet/{*}Table/{*}Row")]
     header = rows[0]
-    return {int(item["InpV31ResearchCase"]): item for row in rows[1:]
+    return {int(item[input_key]): item for row in rows[1:]
             if len(row) == len(header) and (item := dict(zip(header, row)))}
 
 
@@ -47,7 +47,7 @@ def journal_rows(path: Path) -> list[dict]:
         return list(csv.DictReader(stream, delimiter=";"))
 
 
-def optimization_audit(folder: Path, path: Path, case: int, row: dict) -> dict:
+def optimization_audit(folder: Path, path: Path, case: int, row: dict, treatment: str) -> dict:
     journal = folder / f"case_{case:02d}.csv"
     shutil.copy2(path, journal)
     data = journal_rows(journal)
@@ -59,7 +59,7 @@ def optimization_audit(folder: Path, path: Path, case: int, row: dict) -> dict:
     feasible = sum(0 < float(x["first_r"]) < float(x["second_r"]) < float(x["trail_r"]) <
                    (float(x["target"]) - float(x["entry"])) / (float(x["entry"]) - float(x["stop"]))
                    for x in milestones if float(x["entry"]) != float(x["stop"]))
-    return {"native": row, "case": case, "treatment": TREATMENTS[case],
+    return {"native": row, "case": case, "treatment": treatment,
             "positions": len(closed), "ledger_difference": difference,
             "candidates": len(signals), "signal_status": dict(Counter(item["status"] for item in signals)),
             "pending_outcomes": dict(Counter((item["status"] + ":" + item["exit_reason"]).rstrip(":")
@@ -68,8 +68,9 @@ def optimization_audit(folder: Path, path: Path, case: int, row: dict) -> dict:
             "journal": journal.name}
 
 
-def collect_optimization(folder: Path, terminal: Path, alias: str) -> list[dict]:
-    rows = optimization_rows(folder / "report.xml")
+def collect_optimization(folder: Path, terminal: Path, alias: str, treatments: list[str],
+                         input_key: str) -> list[dict]:
+    rows = optimization_rows(folder / "report.xml", input_key)
     journals = {}
     for journal in (terminal / "Tester").glob(f"Agent-*/MQL5/Files/*{alias}_p*.csv"):
         match = re.search(r"_p(\d+)\.csv$", journal.name)
@@ -79,21 +80,23 @@ def collect_optimization(folder: Path, terminal: Path, alias: str) -> list[dict]
                 raise RuntimeError(f"Duplicate agent journals for {alias} treatment {case}")
             journals[case] = journal
     results = []
-    for case in range(len(TREATMENTS)):
+    for case, treatment in enumerate(treatments):
         if case in rows and case in journals:
-            results.append(optimization_audit(folder, journals[case], case, rows[case]))
+            results.append(optimization_audit(folder, journals[case], case, rows[case], treatment))
         else:
-            results.append({"case": case, "treatment": TREATMENTS[case],
+            results.append({"case": case, "treatment": treatment,
                             "native": rows.get(case), "error": "Native row or journal unavailable"})
     return results
 
 
-def optimize(args: argparse.Namespace, symbol: str, folder: Path) -> list[dict]:
+def optimize(args: argparse.Namespace, symbol: str, folder: Path, *, treatments: list[str] = TREATMENTS,
+             input_key: str = "InpV31ResearchCase", window: tuple[str, str] = PERIODS["development"],
+             inputs: dict[str, str] | None = None) -> list[dict]:
     terminal = args.terminal
     executable = terminal / "terminal64.exe"
     if processes(executable):
         raise RuntimeError("The dedicated portable terminal is active")
-    alias = f"{args.output.name}_{symbol}_matrix"
+    alias = f"{args.output.name}_{folder.name}"
     folder.mkdir(exist_ok=True)
     profile = terminal / "MQL5/Profiles/Charts/V3Empty"
     profile.mkdir(parents=True, exist_ok=True)
@@ -107,13 +110,13 @@ def optimize(args: argparse.Namespace, symbol: str, folder: Path) -> list[dict]:
     if expert.exists() or preset.exists():
         raise RuntimeError(f"Existing tester alias for {symbol}")
     shutil.copy2(args.candidate, expert)
-    inputs = research_input(symbol)
-    inputs.update(InpPanel="false", InpVerbosity="0", InpV3JournalRun=alias,
-                  InpV31ResearchCase=f"0||0||1||{len(TREATMENTS)-1}||Y", InpV31Excursions="true")
+    inputs = dict(inputs) if inputs is not None else research_input(symbol)
+    inputs.update(InpPanel="false", InpVerbosity="0", InpV3JournalRun=alias, InpV31Excursions="true")
+    inputs[input_key] = f"0||0||1||{len(treatments)-1}||Y"
     preset.write_text("\n".join(f"{key}={value}" for key, value in inputs.items())+"\n", encoding="utf-16")
     shutil.copy2(preset, folder / "inputs.set")
     config = folder / "tester.ini"
-    start, end = PERIODS["development"]
+    start, end = window
     login = f"Login={args.login}\n" if args.login else ""
     relative_report = os.path.relpath(report, terminal)
     config.write_text(f"""[Common]
@@ -151,12 +154,15 @@ Report={relative_report}
 ReplaceReport=0
 ShutdownTerminal=1
 """, encoding="ascii")
-    log_files = (terminal / "Tester" / "logs").glob("*.log")
-    starts = {file: file.stat().st_size for file in log_files}
+    def log_files() -> list[Path]:
+        tester = terminal / "Tester"
+        return list((tester / "logs").glob("*.log")) + list(tester.glob("Agent-*/logs/*.log"))
+
+    starts = {file: file.stat().st_size for file in log_files()}
     startup = subprocess.STARTUPINFO()
     startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
     startup.wShowWindow = 0
-    print(f"START {symbol} matrix ({len(TREATMENTS)} treatments)", flush=True)
+    print(f"START {symbol} matrix ({len(treatments)} treatments)", flush=True)
     with subprocess.Popen([str(executable), "/portable", "/skipupdate", f"/config:{config}"],
                           cwd=terminal,startupinfo=startup) as launch:
         deadline = time.monotonic() + args.timeout
@@ -165,27 +171,23 @@ ShutdownTerminal=1
                 break
             time.sleep(2)
         else:
-            for process in processes(executable):
-                if any(arg.casefold() == f"/config:{config}".casefold() for arg in process.cmdline()):
-                    process.terminate()
-            if launch.poll() is None:
-                launch.terminate()
+            stop_tester_launch(executable, config, launch)
     lines = []
-    full = (terminal / "Tester" / "logs").glob("*.log")
-    for path in sorted(full):
+    for path in sorted(log_files()):
         with path.open("rb") as stream:
             stream.seek(starts.get(path, 0))
             lines.extend(stream.read().decode("utf-16-le", errors="replace").strip("\ufeff").splitlines())
     relevant = [line for line in lines if any(phrase in line.lower() for phrase in
-                ("real ticks", "tick discrepancy", "errors", "optimization", "finished"))]
+                ("real ticks", "history ticks synchronized", "tick discrepancy", "errors",
+                 "optimization", "finished"))]
     (folder/"coverage.log").write_text("\n".join(relevant)+"\n", encoding="utf-8")
     if not report.is_file():
         raise RuntimeError("The tester did not export its optimization report")
-    study = collect_optimization(folder,terminal,alias)
-    if not any("real ticks" in line.lower() for line in relevant):
+    study = collect_optimization(folder, terminal, alias, treatments, input_key)
+    if not any("real ticks" in line.lower() or "history ticks synchronized" in line.lower() for line in relevant):
         for case in study:
             case["coverage_warning"]="No real-tick evidence in the terminal tester log"
-    print(f"DONE {symbol} matrix {sum('error' not in case for case in study)}/{len(TREATMENTS)}", flush=True)
+    print(f"DONE {symbol} matrix {sum('error' not in case for case in study)}/{len(treatments)}", flush=True)
     return study
 
 

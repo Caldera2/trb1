@@ -54,6 +54,21 @@ def processes(exe: Path) -> list[psutil.Process]:
     return result
 
 
+def stop_tester_launch(exe: Path, config: Path, launch: subprocess.Popen) -> None:
+    expected = f"/config:{config}".casefold()
+    terminated = []
+    for process in processes(exe):
+        try:
+            if any(arg.casefold() == expected for arg in process.cmdline()):
+                process.terminate()
+                terminated.append(process)
+        except psutil.NoSuchProcess:
+            continue
+    if launch.poll() is None:
+        launch.terminate()
+    psutil.wait_procs(terminated, timeout=8)
+
+
 def agent_journals(terminal: Path, name: str) -> list[Path]:
     return list((terminal / "Tester").glob(f"Agent-*/MQL5/Files/TRB1_*{name}.csv"))
 
@@ -124,8 +139,12 @@ def native_run(args: argparse.Namespace, run: Path, symbol: str, arm: str,
     if expert.exists() or preset.exists():
         raise FileExistsError(f"{alias} already exists in the portable terminal")
     shutil.copy2(args.baseline if arm in {"v105", "v105multi"} else args.candidate, expert)
-    inputs = (research_input(symbol) if arm not in {"v105", "legacy", "v105multi"} else
-              read_preset(PRESETS / f"{symbol}_ALL_MODELS_RESEARCH.set"))
+    supplied = getattr(args, "full_input", None)
+    if supplied is not None:
+        inputs = dict(supplied)
+    else:
+        inputs = (research_input(symbol) if arm not in {"v105", "legacy", "v105multi"} else
+                  read_preset(PRESETS / f"{symbol}_ALL_MODELS_RESEARCH.set"))
     inputs.update(InpPanel="false", InpVerbosity="0", InpAlerts="false", InpPush="false")
     if arm == "v105multi":
         inputs.update(InpEntryModel="3", InpEMAFilter="false")
@@ -204,11 +223,7 @@ ShutdownTerminal=1
                 break
             time.sleep(1)
         else:
-            for process in processes(exe):
-                if any(arg.casefold() == f"/config:{config}".casefold() for arg in process.cmdline()):
-                    process.terminate()
-            if launch.poll() is None:
-                launch.terminate()
+            stop_tester_launch(exe, config, launch)
     for journal in agent_journals(terminal, alias):
         shutil.copy2(journal, case / "journal.csv")
     for path in (terminal / "Tester").glob("Agent-*/logs/*.log"):

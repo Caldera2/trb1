@@ -1,0 +1,96 @@
+{
+  "candidate": "e2f12c3bfed75afc0ecc51aa13e5bd7ab599c072632e844b00212f6775ba0c0e",
+  "frozen_v31": "28a87a0879f533402fcc721c1445a9ec584eb49dda14ea0d047b00b2349a0a12",
+  "windows": {
+    "march": [
+      "2026.03.02",
+      "2026.04.01"
+    ],
+    "august": [
+      "2026.08.03",
+      "2026.08.28"
+    ],
+    "november_metal_coverage": [
+      "2026.11.02",
+      "2026.11.12"
+    ]
+  },
+  "matrix_attempts": 168,
+  "direct_tests": 5,
+  "zero_positions": 47,
+  "ledger_reconciled": 168,
+  "errors": [
+    {
+      "symbol": "XAUUSD",
+      "window": "march",
+      "arm": "matrix",
+      "error": "The tester did not export its optimization report"
+    },
+    {
+      "symbol": "XAGUSD",
+      "window": "march",
+      "arm": "matrix",
+      "error": "The dedicated portable terminal is active"
+    },
+    {
+      "symbol": "XAUUSD",
+      "window": "august",
+      "arm": "matrix",
+      "error": "The tester did not export its optimization report"
+    },
+    {
+      "symbol": "XAGUSD",
+      "window": "august",
+      "arm": "matrix",
+      "error": "The dedicated portable terminal is active"
+    },
+    {
+      "symbol": "EURUSD",
+      "window": "march",
+      "arm": "direct",
+      "error": "MT5 did not produce a report for v32_study_EURUSD_v32_march_v3_v32_control. Inspect the portable tester logs."
+    },
+    {
+      "symbol": "GBPUSD",
+      "window": "march",
+      "arm": "direct",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "symbol": "XAUUSD",
+      "window": "march",
+      "arm": "direct",
+      "error": "MT5 did not produce a report for v32_study_XAUUSD_v32_march_v3_v32_control. Inspect the portable tester logs."
+    },
+    {
+      "symbol": "XAGUSD",
+      "window": "march",
+      "arm": "direct",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "symbol": "XAUUSD",
+      "window": "march",
+      "arm": "mixed_portfolio",
+      "error": "MT5 did not produce a report for v32_ops_XAUUSD_v32_march_mixed_portfolio. Inspect the portable tester logs."
+    },
+    {
+      "symbol": "XAUUSD",
+      "window": "november_metal_coverage",
+      "arm": "direct",
+      "error": "MT5 did not produce a report for v32_metals_XAUUSD_v32_november_metal_coverage_v3_v32_control. Inspect the portable tester logs."
+    },
+    {
+      "symbol": "XAGUSD",
+      "window": "november_metal_coverage",
+      "arm": "direct",
+      "error": "The portable terminal is already running: .validation\\trb1_v3_terminal\\terminal64.exe"
+    },
+    {
+      "symbol": "XAGUSD",
+      "window": "november_metal_coverage",
+      "arm": "direct",
+      "error": "MT5 did not produce a report for v32_silver_XAGUSD_v32_november_metal_coverage_v3_v32_control. Inspect the portable tester logs."
+    }
+  ]
+}

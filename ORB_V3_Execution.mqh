@@ -37,6 +37,16 @@ bool V3Store(const V3Signal &s,const double lots)
            V3Save(V3PlanKey(s.id,"h"),s.trail_atr) &&
            V3Save(V3PlanKey(s.id,"j"),s.scale_pct) &&
            V3Save(V3PlanKey(s.id,"r"),s.progress_r) &&
+           V3Save(V3PlanKey(s.id,"MP"),s.policy) &&
+           V3Save(V3PlanKey(s.id,"MO"),s.mode) &&
+           V3Save(V3PlanKey(s.id,"SI"),s.session_id) &&
+           V3Save(V3PlanKey(s.id,"PE"),s.entry) &&
+           V3Save(V3PlanKey(s.id,"ET"),s.eligible_target) &&
+           V3Save(V3PlanKey(s.id,"SR"),s.spread_r) &&
+           V3Save(V3PlanKey(s.id,"SW"),s.spread_reward) &&
+           V3Save(V3PlanKey(s.id,"RL"),s.raid_price) &&
+           V3Save(V3PlanKey(s.id,"RK"),s.raid_kind) &&
+           V3Save(V3PlanKey(s.id,"RD"),s.raid_depth_r) &&
            V3Save(V3PlanKey(s.id,"z"),1);
    GlobalVariablesFlush();
    return ok;
@@ -65,8 +75,23 @@ bool V3Load(const ulong id,V3Signal &s)
    s.scale_pct=GlobalVariableGet(V3PlanKey(id,"j"));
    s.progress_r=GlobalVariableGet(V3PlanKey(id,"r"));
    if(s.progress_r<=0) s.progress_r=0.35;
+   s.policy=(V32Exit)(int)GlobalVariableGet(V3PlanKey(id,"MP"));
+   s.mode=(V32Mode)(int)GlobalVariableGet(V3PlanKey(id,"MO"));
+   if(GlobalVariableCheck(V3PlanKey(id,"SI")))
+      s.session_id=(int)GlobalVariableGet(V3PlanKey(id,"SI"));
+   else s.session_id=s.session%2;
+   s.planned_entry=GlobalVariableGet(V3PlanKey(id,"PE"));
+   s.eligible_target=GlobalVariableGet(V3PlanKey(id,"ET"));
+   if(s.eligible_target<=0) s.eligible_target=s.target;
+   s.spread_r=GlobalVariableGet(V3PlanKey(id,"SR"));
+   s.spread_reward=GlobalVariableGet(V3PlanKey(id,"SW"));
+   s.raid_price=GlobalVariableGet(V3PlanKey(id,"RL"));
+   s.raid_kind=(int)GlobalVariableGet(V3PlanKey(id,"RK"));
+   s.raid_depth_r=GlobalVariableGet(V3PlanKey(id,"RD"));
+   s.occupant_score=-1;
    return s.model>=0 && s.model<V3_MODEL_COUNT && s.regime>=V3_TREND && s.regime<=V3_NEWS &&
-          MathAbs(s.direction)==1 && s.stop>0 && s.invalidation>0 && s.target>0 && s.end>0 &&
+          s.policy>=V32_ADAPTIVE && s.policy<=V32_VOLATILITY_TRAIL && s.mode>=V32_ACTIVE &&
+          s.mode<=V32_RESTRICTED && MathAbs(s.direction)==1 && s.stop>0 && s.invalidation>0 && s.target>0 && s.end>0 &&
           s.first_r>0 && s.second_r>s.first_r && s.trail_r>=s.second_r && s.stagnation>=0;
 }
 ulong V3CommentID(const string comment)
@@ -102,13 +127,15 @@ bool V3JournalOpen()
       FileWrite(g_v3_journal,"event","time","symbol","magic","setup","strategy","direction","regime",
                 "session","method","score","status","entry","stop","target","expiry","position",
                 "gross","net","initial_risk","net_r","volume","exit_reason","order","first_r","second_r","trail_r",
-                "exit_price","mfe_r","mae_r","study_case");
+                "exit_price","mfe_r","mae_r","study_case","v32_case","qualification","exit_policy","session_id",
+                "planned_entry","eligibility_target","spread_to_risk","spread_to_reward","slippage_points",
+                "occupant_score","raid_price","raid_kind","raid_depth_atr","observations","cost");
    return FileSeek(g_v3_journal,0,SEEK_END);
 }
 void V3Audit(const string event,const datetime now,const V3Signal &s,const string status,
              const ulong position=0,const double gross=0,const double net=0,const double risk=0,
              const double volume=0,const string exit_reason="",const double exit_price=0,
-             const double mfe=0,const double mae=0)
+             const double mfe=0,const double mae=0,const long observations=0)
 {
    if(!V3JournalOpen()) return;
    FileWrite(g_v3_journal,event,TimeToString(now,TIME_DATE|TIME_SECONDS),_Symbol,(string)InpMagic,
@@ -117,9 +144,15 @@ void V3Audit(const string event,const datetime now,const V3Signal &s,const strin
              DoubleToString(s.stop,_Digits),DoubleToString(s.target,_Digits),
              TimeToString(s.expiry,TIME_DATE|TIME_SECONDS),(string)position,
              gross,net,risk,risk>0 ? net/risk : 0,volume,exit_reason,(string)s.order,
-             s.first_r,s.second_r,s.trail_r,exit_price,mfe,mae,InpV31ResearchCase);
+             s.first_r,s.second_r,s.trail_r,exit_price,mfe,mae,InpV31ResearchCase,InpV32ResearchCase,
+             V32_MODE_NAMES[s.mode],V32_EXIT_NAMES[s.policy],s.session_id==0 ? "A" : "B",
+             DoubleToString(s.planned_entry,_Digits),DoubleToString(s.eligible_target,_Digits),s.spread_r,
+             s.spread_reward,event=="closed" && s.planned_entry>0 ? s.direction*(s.entry-s.planned_entry)/_Point : 0,
+             s.occupant_score,DoubleToString(s.raid_price,_Digits),s.raid_kind,s.raid_depth_r,observations,gross-net);
 }
 void V31StartExcursion(const TradeRecord &r,const V3Signal &s);
+void V32ClosedExcursion(const TradeRecord &r,const V3Signal &s,double &mfe,double &mae,long &samples);
+void V32StartPendingWatch(const datetime done,const V3Signal &s,const MqlTick &tick);
 
 void V3Outcomes()
 {
@@ -139,7 +172,10 @@ void V3Outcomes()
          if(OrderCalcProfit(s.direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,_Symbol,r.vin,
                             r.entry_price,s.stop,money)) risk=MathMax(0,-money);
       }
-      V3Audit("closed",r.closed,s,"realized",r.id,r.gross,r.net,risk,r.vin,r.exit_reason,r.exit_price);
+      double mfe=0,mae=0;
+      long samples=0;
+      V32ClosedExcursion(r,s,mfe,mae,samples);
+      V3Audit("closed",r.closed,s,"realized",r.id,r.gross,r.net,risk,r.vin,r.exit_reason,r.exit_price,mfe,mae,samples);
       V31StartExcursion(r,s);
       FileFlush(g_v3_journal);
       Save(PositionKey(r.id,"V3Logged"),1);
@@ -177,29 +213,36 @@ bool V3SharedCurrency(const string symbol)
    string quote=SymbolInfoString(_Symbol,SYMBOL_CURRENCY_PROFIT);
    return (base!="" && (base==first || base==second)) || (quote!="" && (quote==first || quote==second));
 }
-bool V3Exposure(const string symbol,const ENUM_ORDER_TYPE side,const double volume,const double open,
-                const double stop,double &total,double &shared)
+bool V32Exposure(const string symbol,const ENUM_ORDER_TYPE side,const double volume,const double open,
+                 const double stop,double &total,double &shared,double &metals)
 {
    if(stop<=0 || open<=0 || volume<=0) return false;
    double loss=0;
    if(!OrderCalcProfit(side,symbol,volume,open,stop,loss)) return false;
    total+=MathMax(0,-loss);
    if(V3SharedCurrency(symbol)) shared+=MathMax(0,-loss);
+   if(V32Metal(symbol)) metals+=MathMax(0,-loss);
    return true;
+}
+bool V3Exposure(const string symbol,const ENUM_ORDER_TYPE side,const double volume,const double open,
+                const double stop,double &total,double &shared)
+{
+   double metals=0;
+   return V32Exposure(symbol,side,volume,open,stop,total,shared,metals);
 }
 bool V3PortfolioAllowed(const int direction,const double entry,const double stop,const double lots)
 {
-   double total=0,shared=0;
+   double total=0,shared=0,metals=0;
    if(PositionsTotal()+OrdersTotal()>=InpV3PortfolioPositions ||
-      !V3Exposure(_Symbol,direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,lots,entry,stop,total,shared))
+      !V32Exposure(_Symbol,direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,lots,entry,stop,total,shared,metals))
       return false;
    for(int i=PositionsTotal()-1;i>=0;i--)
    {
       if(PositionGetTicket(i)==0 ||
-         !V3Exposure(PositionGetString(POSITION_SYMBOL),
+         !V32Exposure(PositionGetString(POSITION_SYMBOL),
                      PositionGetInteger(POSITION_TYPE)==POSITION_TYPE_BUY ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,
                      PositionGetDouble(POSITION_VOLUME),PositionGetDouble(POSITION_PRICE_OPEN),
-                     PositionGetDouble(POSITION_SL),total,shared)) return false;
+                     PositionGetDouble(POSITION_SL),total,shared,metals)) return false;
    }
    for(int i=OrdersTotal()-1;i>=0;i--)
    {
@@ -211,17 +254,20 @@ bool V3PortfolioAllowed(const int direction,const double entry,const double stop
          price=OrderGetDouble(ORDER_PRICE_STOPLIMIT);
       ENUM_ORDER_TYPE side=(type==ORDER_TYPE_BUY_LIMIT || type==ORDER_TYPE_BUY_STOP ||
                             type==ORDER_TYPE_BUY_STOP_LIMIT) ? ORDER_TYPE_BUY : ORDER_TYPE_SELL;
-      if(!V3Exposure(OrderGetString(ORDER_SYMBOL),side,OrderGetDouble(ORDER_VOLUME_CURRENT),price,
-                     OrderGetDouble(ORDER_SL),total,shared)) return false;
+      if(!V32Exposure(OrderGetString(ORDER_SYMBOL),side,OrderGetDouble(ORDER_VOLUME_CURRENT),price,
+                     OrderGetDouble(ORDER_SL),total,shared,metals)) return false;
    }
    double equity=AccountInfoDouble(ACCOUNT_EQUITY);
-   return equity>0 && total<=equity*InpV3PortfolioRisk/100.0 && shared<=equity*InpV3CurrencyRisk/100.0;
+   return equity>0 && total<=equity*InpV3PortfolioRisk/100.0 && shared<=equity*InpV3CurrencyRisk/100.0 &&
+          (!V32Metal(_Symbol) || metals<=equity*InpV32MetalRisk/100.0);
 }
 
 bool V3TradeAllowed()
 {
    return MQLInfoInteger(MQL_TESTER) ||
-          (InpV3AllowDemo && AccountInfoInteger(ACCOUNT_TRADE_MODE)==ACCOUNT_TRADE_MODE_DEMO);
+          (InpV3AllowDemo && V32DemoIdentity(AccountInfoInteger(ACCOUNT_TRADE_MODE)==ACCOUNT_TRADE_MODE_DEMO,
+                                             AccountInfoInteger(ACCOUNT_LOGIN),AccountInfoString(ACCOUNT_SERVER),
+                                             InpV32DemoLogin,InpV32DemoServer));
 }
 bool V3Quote(const datetime now,MqlTick &tick)
 {
@@ -249,7 +295,10 @@ bool V3Protect(V3Signal &s,const V3Context &c,const V3Level &levels[])
    if(risk<=0) return false;
    // OTE uses a 1.272 impulse expansion projected from its origin/CE pair.
    if(s.model==V3_OTE)
-      s.liquidity=s.invalidation+direction*MathAbs(s.entry-s.invalidation)*1.272/(1.0-(0.62+0.79)/2);
+   {
+      double center=s.zone_center>0 ? s.zone_center : s.entry;
+      s.liquidity=s.invalidation+direction*MathAbs(center-s.invalidation)*1.272/(1.0-(0.62+0.79)/2);
+   }
    else s.liquidity=V3Nearest(levels,direction,s.entry,kinds);
    if(s.liquidity==0)
       s.liquidity=s.entry+direction*risk*MathMax(InpICTMinTargetR+1.0,s.trail_r+0.25);
@@ -260,8 +309,17 @@ bool V3Protect(V3Signal &s,const V3Context &c,const V3Level &levels[])
    s.target=(direction>0 ? PriceFloor(s.target) : PriceCeil(s.target));
    double cost=InpBreakEvenCostPoints*_Point;
    double reward=direction*(s.target-s.entry);
+   s.eligible_target=s.target;
    s.score=V3Score(s,c,reward/risk);
    return reward-cost>=(risk+cost)*InpICTMinTargetR;
+}
+
+string V32SpreadFailure(const double spread,const double risk,const double reward)
+{
+   if(spread>InpMaxSpreadPoints*_Point) return "spread_points";
+   if(risk<=0 || spread>risk*InpV3SpreadRisk) return "spread_to_stop";
+   if(reward<=0 || spread>reward*InpV32SpreadReward) return "spread_to_reward";
+   return "";
 }
 
 string V3Quality(V3Signal &s,const V3Context &c,const V3Level &levels[],const MqlTick &tick)
@@ -272,6 +330,11 @@ string V3Quality(V3Signal &s,const V3Context &c,const V3Level &levels[],const Mq
    double reference=s.reference;
    s.entry=(limit ? (direction>0 ? PriceFloor(reference) : PriceCeil(reference)) : quote);
    bool reward=V3Protect(s,c,levels);
+   double stop_distance=direction*(s.entry-s.stop),target_distance=direction*(s.target-s.entry);
+   double spread=tick.ask-tick.bid;
+   s.planned_entry=s.entry;
+   s.spread_r=stop_distance>0 ? spread/stop_distance : 0;
+   s.spread_reward=target_distance>0 ? spread/target_distance : 0;
    if(s.regime==V3_NEWS) return "news";
    if(V31LegacyEntry())
    {
@@ -281,7 +344,9 @@ string V3Quality(V3Signal &s,const V3Context &c,const V3Level &levels[],const Mq
          return "legacy_order";
       s.invalidation=s.stop;
       s.liquidity=s.target;
-      return "";
+      s.planned_entry=s.entry;
+      s.eligible_target=s.target;
+      return V32SpreadFailure(spread,direction*(s.entry-s.stop),direction*(s.target-s.entry));
    }
    if(!reward) return "liquidity_or_stop";
    if(s.regime==V3_QUIET) return "low_volatility";
@@ -293,7 +358,8 @@ string V3Quality(V3Signal &s,const V3Context &c,const V3Level &levels[],const Mq
    if(InpICTRequireHTFBias && direction*c.h1.bias<=0) return "H1_bias";
    if(!V3M1Aligned(s,c)) return "M1_confirmation";
    double gap=MinStopDistance(),risk=direction*(s.entry-s.stop);
-   if((tick.ask-tick.bid)>risk*InpV3SpreadRisk) return "spread_to_stop";
+   string spread_failure=V32SpreadFailure(spread,risk,target_distance);
+   if(spread_failure!="") return spread_failure;
    if(limit)
    {
       if(direction*(quote-s.entry)<gap || risk<gap || direction*(s.target-s.entry)<gap)
@@ -369,6 +435,15 @@ void V3ReconcileIntent()
    }
    if(found && V3TryLock()) { V3ClearIntent(); V3Unlock(); }
 }
+bool V32ApplyOrderTarget(V3Signal &s,const MqlTick &tick)
+{
+   if(s.policy!=V32_FIXED_2R) return true;
+   double target=s.entry+s.direction*2*MathAbs(s.entry-s.stop);
+   s.target=s.direction>0 ? PriceCeil(target) : PriceFloor(target);
+   if(s.method==V3_LIMIT) return s.direction*(s.target-s.entry)>=MinStopDistance();
+   return StopsValid(s.direction,s.stop,s.target,tick);
+}
+
 string V3SubmitLocked(V3Signal &s,const datetime now)
 {
    if(g_halt || !g_history_ok || SymbolBusy()) return "exposure_or_halt";
@@ -427,14 +502,16 @@ string V3Submit(V3Signal &s,const datetime now,const V3Level &levels[])
       // Keep the original trigger/reference. The executable market price was
       // set while scoring, and a fresh quote may now have changed.
       outcome=V3Quality(s,g_v3_context,levels,tick);
-      if(outcome=="") outcome=V3SubmitLocked(s,now);
+      if(outcome=="")
+         outcome=V32ApplyOrderTarget(s,tick) ? V3SubmitLocked(s,now) : "exit_target_broker_distance";
    }
    V3Unlock();
    return outcome;
 }
 
 const string V31_CANCEL_REASONS[]={"broker","missing_plan","local_halt","portfolio_halt",
-                                      "invalidation","spread","deadline","news"};
+                                      "invalidation","spread_to_stop","deadline","news",
+                                      "spread_points","spread_to_reward","sustained_volatility_spread"};
 void V31PendingOutcome(const ulong ticket)
 {
    if(Saved("VPO"+(string)ticket)>0 || !HistoryOrderSelect(ticket)) return;
@@ -455,6 +532,34 @@ void V31PendingOutcome(const ulong ticket)
    V3Audit("pending_result",done,s,EnumToString(state),0,0,0,0,0,detail);
    FileFlush(g_v3_journal);
    Save("VPO"+(string)ticket,1);
+   if(state==ORDER_STATE_CANCELED)
+   {
+      MqlTick tick={};
+      if(SymbolInfoTick(_Symbol,tick)) V32StartPendingWatch(done,s,tick);
+   }
+   GlobalVariableDel(Key("VPS"+(string)ticket));
+}
+
+int V32PendingSpread(const ulong ticket,const V3Signal &s,const double price,
+                     const MqlTick &tick,const datetime now)
+{
+   double risk=MathAbs(price-s.stop),reward=s.direction*(s.eligible_target-price);
+   double spread=tick.ask-tick.bid;
+   string failure=V32SpreadFailure(spread,risk,reward);
+   if(failure=="spread_points") return 8;
+   if(failure=="spread_to_reward") return 9;
+   if(failure=="spread_to_stop") return 5;
+   if(InpV32ResearchCase!=V32_VOLATILITY_SPREAD || g_atr<=0) return 0;
+   string key="VPS"+(string)ticket;
+   double soft=MathMin(0.90*risk*InpV3SpreadRisk,0.18*g_atr);
+   if(spread<=soft)
+   {
+      if(Saved(key)>0) GlobalVariableDel(Key(key));
+      return 0;
+   }
+   datetime started=(datetime)Saved(key);
+   if(started<=0) { Save(key,(double)now); return 0; }
+   return now-started>=5 ? 10 : 0;
 }
 
 void V3Pending(const datetime now)
@@ -476,14 +581,29 @@ void V3Pending(const datetime now)
       double price=OrderGetDouble(ORDER_PRICE_OPEN);
       double close=iClose(_Symbol,PERIOD_M5,1);
       bool invalid=valid && close>0 && s.direction*(close-s.invalidation)<0;
-      bool spread=valid && quoted && tick.ask-tick.bid>MathAbs(price-s.stop)*InpV3SpreadRisk;
+      int spread=valid && quoted ? V32PendingSpread(ticket,s,price,tick,now) : 0;
       bool halt=V3AccountValue("D"+ORB_DateKey(ORB_Midnight(now))+"H")>0;
-      int reason=!valid ? 1 : (g_halt ? 2 : (halt ? 3 : (invalid ? 4 : (spread ? 5 :
-                             (now>=s.expiry ? 6 : (!NewsAllowed(now) ? 7 : 0))))));
+      int reason=0;
+      if(!valid) reason=1;
+      else if(g_halt) reason=2;
+      else if(halt) reason=3;
+      else if(invalid) reason=4;
+      else if(spread>0) reason=spread;
+      else if(now>=s.expiry) reason=6;
+      else if(!NewsAllowed(now)) reason=7;
       if(reason==0) continue;
       if(!V3TradeAllowed() || (datetime)Saved("VC"+(string)ticket)==now) continue;
       Save("VC"+(string)ticket,(double)now);
       Save("VPQ"+(string)ticket,reason);
+      if(InpV32JournalTrace && valid)
+      {
+         s.order=ticket;
+         s.entry=price;
+         double distance=MathAbs(price-s.stop),target_distance=s.direction*(s.eligible_target-price);
+         s.spread_r=quoted && distance>0 ? (tick.ask-tick.bid)/distance : 0;
+         s.spread_reward=quoted && target_distance>0 ? (tick.ask-tick.bid)/target_distance : 0;
+         V3Audit("pending_cancel_request",now,s,V31_CANCEL_REASONS[reason]);
+      }
       if(g_trade.OrderDelete(ticket) && TradeDone()) Log(1,"V3 pending cancelled order="+(string)ticket);
    }
 }

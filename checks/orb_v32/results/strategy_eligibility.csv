@@ -1,0 +1,148 @@
+window,symbol,session_schedule,strategy,configured_mode,usable_scan_evaluations,time_window_evaluations,emitted,passed_as_shadow,qual_blocked_as_restricted,position_blocked,filled_market,placed_pending,pending_filled,pending_expired,pending_canceled,closed_positions,leading_blockers
+march,EURUSD,standard,ORB,Active,1804,1804,68,0,0,1,5,0,0,0,0,5,liquidity_or_stop=58; trigger_invalidated=1
+march,EURUSD,standard,Momentum,Active,1804,1804,32,0,0,0,1,0,0,0,0,1,liquidity_or_stop=25
+march,EURUSD,standard,Retest,Active,1804,1804,5,0,0,0,2,0,0,0,0,2,liquidity_or_stop=2
+march,EURUSD,standard,Continuation,Active,1804,1804,8,0,0,1,1,0,0,0,0,1,liquidity_or_stop=2; quality=1; late_quote=1
+march,EURUSD,standard,FVG,Active,1804,1804,88,0,0,3,0,1,1,0,0,1,spread_to_stop=50; liquidity_or_stop=27
+march,EURUSD,standard,OrderBlock,Active,1804,1804,83,0,0,1,0,3,0,1,2,0,liquidity_or_stop=44; spread_to_stop=28; limit_distance_atr=1
+march,EURUSD,standard,OTE,Active,1804,1804,83,0,0,1,0,1,1,0,0,1,liquidity_or_stop=54; spread_to_stop=20
+march,EURUSD,standard,SweepMSS,Active,1804,1804,21,0,0,0,1,0,0,0,0,1,liquidity_or_stop=20
+march,EURUSD,standard,SilverBullet,Active,1804,528,0,0,0,0,0,0,0,0,0,0,
+march,EURUSD,standard,IFVG,Active,1804,1804,0,0,0,0,0,0,0,0,0,0,
+march,EURUSD,standard,Breaker,Active,1804,1804,0,0,0,0,0,0,0,0,0,0,
+march,EURUSD,standard,PowerOfThree,Active,1804,1804,7,0,0,0,1,0,0,0,0,1,liquidity_or_stop=4
+march,EURUSD,standard,SMT,Active,1804,1804,22,0,0,1,1,0,0,0,0,1,liquidity_or_stop=12; spread_to_stop=5; quality=1
+march,EURUSD,standard,Judas,Active,1804,1056,24,0,0,1,3,0,0,0,0,3,liquidity_or_stop=19
+march,EURUSD,standard,TurtleSoup,Shadow,1804,1804,173,30,0,0,0,0,0,0,0,0,liquidity_or_stop=127; spread_to_stop=15; trigger_invalidated=1
+march,EURUSD,standard,MMBM,Active,1804,1804,0,0,0,0,0,0,0,0,0,0,
+march,EURUSD,standard,MMSM,Active,1804,1804,1,0,0,0,0,0,0,0,0,0,liquidity_or_stop=1
+march,EURUSD,standard,BPR,Active,1804,1804,2,0,0,0,0,0,0,0,0,0,spread_to_stop=2
+march,EURUSD,standard,VolumeImbalance,Active,1804,1804,8,0,0,0,0,0,0,0,0,0,spread_to_stop=4; liquidity_or_stop=4
+march,EURUSD,standard,RejectionBlock,Active,1804,1804,37,0,0,1,1,0,0,0,0,1,liquidity_or_stop=26; spread_to_stop=5
+march,EURUSD,standard,MitigationBlock,Active,1804,1804,2,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2
+march,GBPUSD,standard,ORB,Active,1804,1804,62,0,0,0,4,0,0,0,0,4,liquidity_or_stop=54; trigger_invalidated=1; quality=1
+march,GBPUSD,standard,Momentum,Active,1804,1804,25,0,0,0,3,0,0,0,0,3,liquidity_or_stop=20
+march,GBPUSD,standard,Retest,Active,1804,1804,8,0,0,0,1,0,0,0,0,1,liquidity_or_stop=6; spread_to_stop=1
+march,GBPUSD,standard,Continuation,Active,1804,1804,6,0,0,2,0,0,0,0,0,0,liquidity_or_stop=4
+march,GBPUSD,standard,FVG,Active,1804,1804,88,0,0,7,0,6,0,1,5,0,spread_to_stop=37; liquidity_or_stop=29
+march,GBPUSD,standard,OrderBlock,Active,1804,1804,82,0,0,3,0,3,0,1,2,0,liquidity_or_stop=47; spread_to_stop=20; limit_distance_atr=4
+march,GBPUSD,standard,OTE,Active,1804,1804,85,0,0,3,0,6,1,1,4,1,liquidity_or_stop=56; spread_to_stop=9
+march,GBPUSD,standard,SweepMSS,Active,1804,1804,15,0,0,0,0,0,0,0,0,0,liquidity_or_stop=15
+march,GBPUSD,standard,SilverBullet,Active,1804,528,3,0,0,0,0,0,0,0,0,0,liquidity_or_stop=3
+march,GBPUSD,standard,IFVG,Active,1804,1804,0,0,0,0,0,0,0,0,0,0,
+march,GBPUSD,standard,Breaker,Active,1804,1804,0,0,0,0,0,0,0,0,0,0,
+march,GBPUSD,standard,PowerOfThree,Active,1804,1804,6,0,0,0,0,0,0,0,0,0,liquidity_or_stop=6
+march,GBPUSD,standard,SMT,Active,1804,1804,21,0,0,0,2,0,0,0,0,2,liquidity_or_stop=13; quality=4; spread_to_stop=2
+march,GBPUSD,standard,Judas,Active,1804,1056,33,0,0,0,1,0,0,0,0,1,liquidity_or_stop=29
+march,GBPUSD,standard,TurtleSoup,Shadow,1804,1804,172,38,0,0,0,0,0,0,0,0,liquidity_or_stop=126; spread_to_stop=7; trigger_invalidated=1
+march,GBPUSD,standard,MMBM,Active,1804,1804,2,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2
+march,GBPUSD,standard,MMSM,Active,1804,1804,3,0,0,0,0,0,0,0,0,0,liquidity_or_stop=3
+march,GBPUSD,standard,BPR,Active,1804,1804,7,0,0,0,0,0,0,0,0,0,spread_to_stop=7
+march,GBPUSD,standard,VolumeImbalance,Active,1804,1804,5,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2; spread_to_stop=1
+march,GBPUSD,standard,RejectionBlock,Active,1804,1804,35,0,0,1,5,0,0,0,0,5,liquidity_or_stop=23; spread_to_stop=2
+march,GBPUSD,standard,MitigationBlock,Active,1804,1804,0,0,0,0,0,0,0,0,0,0,
+march,USDJPY,standard,ORB,Active,1804,1804,67,0,0,0,1,0,0,0,0,1,liquidity_or_stop=64; late_quote=1
+march,USDJPY,standard,Momentum,Active,1804,1804,32,0,0,0,2,0,0,0,0,2,liquidity_or_stop=29
+march,USDJPY,standard,Retest,Active,1804,1804,5,0,0,1,1,0,0,0,0,1,liquidity_or_stop=3
+march,USDJPY,standard,Continuation,Active,1804,1804,3,0,0,0,1,0,0,0,0,1,liquidity_or_stop=1
+march,USDJPY,standard,FVG,Active,1804,1804,72,0,0,0,0,2,0,0,2,0,spread_to_stop=35; liquidity_or_stop=33
+march,USDJPY,standard,OrderBlock,Active,1804,1804,68,0,0,0,0,4,0,2,2,0,liquidity_or_stop=44; spread_to_stop=18; limit_distance_atr=1
+march,USDJPY,standard,OTE,Active,1804,1804,73,0,0,0,0,1,0,0,1,0,liquidity_or_stop=62; spread_to_stop=10
+march,USDJPY,standard,SweepMSS,Active,1804,1804,21,0,0,0,0,0,0,0,0,0,liquidity_or_stop=21
+march,USDJPY,standard,SilverBullet,Active,1804,528,1,0,0,0,0,0,0,0,0,0,liquidity_or_stop=1
+march,USDJPY,standard,IFVG,Active,1804,1804,0,0,0,0,0,0,0,0,0,0,
+march,USDJPY,standard,Breaker,Active,1804,1804,0,0,0,0,0,0,0,0,0,0,
+march,USDJPY,standard,PowerOfThree,Active,1804,1804,10,0,0,0,0,0,0,0,0,0,liquidity_or_stop=10
+march,USDJPY,standard,SMT,Active,1804,1804,23,0,0,0,2,0,0,0,0,2,liquidity_or_stop=13; spread_to_stop=5; quality=2
+march,USDJPY,standard,Judas,Active,1804,1056,27,0,0,0,0,0,0,0,0,0,liquidity_or_stop=23; spread_to_stop=3
+march,USDJPY,standard,TurtleSoup,Shadow,1804,1804,198,14,0,0,0,0,0,0,0,0,liquidity_or_stop=161; spread_to_stop=23
+march,USDJPY,standard,MMBM,Active,1804,1804,1,0,0,0,0,0,0,0,0,0,liquidity_or_stop=1
+march,USDJPY,standard,MMSM,Active,1804,1804,2,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2
+march,USDJPY,standard,BPR,Active,1804,1804,4,0,0,0,0,0,0,0,0,0,spread_to_stop=4
+march,USDJPY,standard,VolumeImbalance,Active,1804,1804,6,0,0,0,0,0,0,0,0,0,liquidity_or_stop=5; spread_to_stop=1
+march,USDJPY,standard,RejectionBlock,Active,1804,1804,35,0,0,0,4,0,0,0,0,4,liquidity_or_stop=29; spread_to_stop=2
+march,USDJPY,standard,MitigationBlock,Active,1804,1804,1,0,0,0,0,0,0,0,0,0,liquidity_or_stop=1
+august,EURUSD,standard,ORB,Active,1558,1558,74,0,0,0,1,0,0,0,0,1,liquidity_or_stop=71; trigger_invalidated=1; late_quote=1
+august,EURUSD,standard,Momentum,Active,1558,1558,34,0,0,0,1,0,0,0,0,1,liquidity_or_stop=32; spread_to_stop=1
+august,EURUSD,standard,Retest,Active,1558,1558,6,0,0,0,0,0,0,0,0,0,liquidity_or_stop=5; spread_to_stop=1
+august,EURUSD,standard,Continuation,Active,1558,1558,3,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2
+august,EURUSD,standard,FVG,Active,1558,1558,59,0,0,1,0,0,0,0,0,0,spread_to_stop=35; liquidity_or_stop=23
+august,EURUSD,standard,OrderBlock,Active,1558,1558,72,0,0,0,0,0,0,0,0,0,liquidity_or_stop=50; spread_to_stop=22
+august,EURUSD,standard,OTE,Active,1558,1558,67,0,0,0,0,0,0,0,0,0,liquidity_or_stop=50; spread_to_stop=17
+august,EURUSD,standard,SweepMSS,Active,1558,1558,20,0,0,0,1,0,0,0,0,1,liquidity_or_stop=19
+august,EURUSD,standard,SilverBullet,Active,1558,456,3,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2
+august,EURUSD,standard,IFVG,Active,1558,1558,0,0,0,0,0,0,0,0,0,0,
+august,EURUSD,standard,Breaker,Active,1558,1558,0,0,0,0,0,0,0,0,0,0,
+august,EURUSD,standard,PowerOfThree,Active,1558,1558,7,0,0,0,0,0,0,0,0,0,liquidity_or_stop=7
+august,EURUSD,standard,SMT,Active,1558,1558,14,0,0,0,0,0,0,0,0,0,liquidity_or_stop=11; spread_to_stop=2; quality=1
+august,EURUSD,standard,Judas,Active,1558,912,23,0,0,0,0,0,0,0,0,0,liquidity_or_stop=19; spread_to_stop=4
+august,EURUSD,standard,TurtleSoup,Shadow,1558,1558,177,3,0,0,0,0,0,0,0,0,liquidity_or_stop=151; spread_to_stop=23
+august,EURUSD,standard,MMBM,Active,1558,1558,3,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2
+august,EURUSD,standard,MMSM,Active,1558,1558,3,0,0,0,0,0,0,0,0,0,liquidity_or_stop=3
+august,EURUSD,standard,BPR,Active,1558,1558,3,0,0,0,0,0,0,0,0,0,spread_to_stop=2; liquidity_or_stop=1
+august,EURUSD,standard,VolumeImbalance,Active,1558,1558,13,0,0,0,0,0,0,0,0,0,liquidity_or_stop=10; spread_to_stop=3
+august,EURUSD,standard,RejectionBlock,Active,1558,1558,51,0,0,0,1,0,0,0,0,1,liquidity_or_stop=42; spread_to_stop=8
+august,EURUSD,standard,MitigationBlock,Active,1558,1558,0,0,0,0,0,0,0,0,0,0,
+august,GBPUSD,standard,ORB,Active,1558,1558,61,0,0,0,2,0,0,0,0,2,liquidity_or_stop=57; late_quote=1
+august,GBPUSD,standard,Momentum,Active,1558,1558,21,0,0,0,2,0,0,0,0,2,liquidity_or_stop=19
+august,GBPUSD,standard,Retest,Active,1558,1558,4,0,0,0,0,0,0,0,0,0,liquidity_or_stop=4
+august,GBPUSD,standard,Continuation,Active,1558,1558,2,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2
+august,GBPUSD,standard,FVG,Active,1558,1558,52,0,0,0,0,1,0,0,1,0,spread_to_stop=28; liquidity_or_stop=23
+august,GBPUSD,standard,OrderBlock,Active,1558,1558,75,0,0,0,0,1,0,0,1,0,liquidity_or_stop=44; spread_to_stop=30
+august,GBPUSD,standard,OTE,Active,1558,1558,68,0,0,0,0,0,0,0,0,0,liquidity_or_stop=49; spread_to_stop=19
+august,GBPUSD,standard,SweepMSS,Active,1558,1558,15,0,0,0,0,0,0,0,0,0,liquidity_or_stop=14
+august,GBPUSD,standard,SilverBullet,Active,1558,456,0,0,0,0,0,0,0,0,0,0,
+august,GBPUSD,standard,IFVG,Active,1558,1558,0,0,0,0,0,0,0,0,0,0,
+august,GBPUSD,standard,Breaker,Active,1558,1558,1,0,0,0,0,0,0,0,0,0,liquidity_or_stop=1
+august,GBPUSD,standard,PowerOfThree,Active,1558,1558,9,0,0,0,0,0,0,0,0,0,liquidity_or_stop=8; late_quote=1
+august,GBPUSD,standard,SMT,Active,1558,1558,12,0,0,0,1,0,0,0,0,1,liquidity_or_stop=10; spread_to_stop=1
+august,GBPUSD,standard,Judas,Active,1558,912,22,0,0,0,1,0,0,0,0,1,liquidity_or_stop=18; spread_to_stop=3
+august,GBPUSD,standard,TurtleSoup,Shadow,1558,1558,171,10,0,0,0,0,0,0,0,0,liquidity_or_stop=132; spread_to_stop=28; trigger_invalidated=1
+august,GBPUSD,standard,MMBM,Active,1558,1558,0,0,0,0,0,0,0,0,0,0,
+august,GBPUSD,standard,MMSM,Active,1558,1558,2,0,0,0,1,0,0,0,0,1,liquidity_or_stop=1
+august,GBPUSD,standard,BPR,Active,1558,1558,3,0,0,0,0,0,0,0,0,0,spread_to_stop=3
+august,GBPUSD,standard,VolumeImbalance,Active,1558,1558,6,0,0,0,0,0,0,0,0,0,spread_to_stop=4; liquidity_or_stop=2
+august,GBPUSD,standard,RejectionBlock,Active,1558,1558,44,0,0,0,0,0,0,0,0,0,liquidity_or_stop=37; spread_to_stop=7
+august,GBPUSD,standard,MitigationBlock,Active,1558,1558,2,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2
+august,USDJPY,standard,ORB,Active,1558,1558,66,0,0,1,4,0,0,0,0,4,liquidity_or_stop=61
+august,USDJPY,standard,Momentum,Active,1558,1558,30,0,0,0,1,0,0,0,0,1,liquidity_or_stop=25; spread_to_stop=3
+august,USDJPY,standard,Retest,Active,1558,1558,5,0,0,1,0,0,0,0,0,0,liquidity_or_stop=4
+august,USDJPY,standard,Continuation,Active,1558,1558,0,0,0,0,0,0,0,0,0,0,
+august,USDJPY,standard,FVG,Active,1558,1558,46,0,0,0,0,0,0,0,0,0,spread_to_stop=30; liquidity_or_stop=14
+august,USDJPY,standard,OrderBlock,Active,1558,1558,52,0,0,0,0,0,0,0,0,0,liquidity_or_stop=33; spread_to_stop=19
+august,USDJPY,standard,OTE,Active,1558,1558,48,0,0,0,0,0,0,0,0,0,liquidity_or_stop=41; spread_to_stop=6
+august,USDJPY,standard,SweepMSS,Active,1558,1558,15,0,0,0,0,0,0,0,0,0,liquidity_or_stop=13; spread_to_stop=2
+august,USDJPY,standard,SilverBullet,Active,1558,456,0,0,0,0,0,0,0,0,0,0,
+august,USDJPY,standard,IFVG,Active,1558,1558,0,0,0,0,0,0,0,0,0,0,
+august,USDJPY,standard,Breaker,Active,1558,1558,0,0,0,0,0,0,0,0,0,0,
+august,USDJPY,standard,PowerOfThree,Active,1558,1558,6,0,0,0,0,0,0,0,0,0,liquidity_or_stop=6
+august,USDJPY,standard,SMT,Active,1558,1558,10,0,0,0,0,0,0,0,0,0,liquidity_or_stop=6; spread_to_stop=3
+august,USDJPY,standard,Judas,Active,1558,912,15,0,0,0,0,0,0,0,0,0,liquidity_or_stop=11; spread_to_stop=4
+august,USDJPY,standard,TurtleSoup,Shadow,1558,1558,148,3,0,0,0,0,0,0,0,0,liquidity_or_stop=105; spread_to_stop=40
+august,USDJPY,standard,MMBM,Active,1558,1558,0,0,0,0,0,0,0,0,0,0,
+august,USDJPY,standard,MMSM,Active,1558,1558,1,0,0,0,0,0,0,0,0,0,liquidity_or_stop=1
+august,USDJPY,standard,BPR,Active,1558,1558,2,0,0,0,0,0,0,0,0,0,spread_to_stop=2
+august,USDJPY,standard,VolumeImbalance,Active,1558,1558,2,0,0,0,0,0,0,0,0,0,liquidity_or_stop=2
+august,USDJPY,standard,RejectionBlock,Active,1558,1558,34,0,0,1,1,0,0,0,0,1,liquidity_or_stop=22; spread_to_stop=9
+august,USDJPY,standard,MitigationBlock,Active,1558,1558,1,0,0,0,0,0,0,0,0,0,liquidity_or_stop=1
+march,EURUSD,extended,ORB,Active,4312,4312,154,0,0,1,8,0,0,0,0,8,liquidity_or_stop=140; trigger_invalidated=1
+march,EURUSD,extended,Momentum,Active,4312,4312,59,0,0,0,2,0,0,0,0,2,liquidity_or_stop=47
+march,EURUSD,extended,Retest,Active,4312,4312,13,0,0,0,2,0,0,0,0,2,liquidity_or_stop=7; spread_to_stop=2
+march,EURUSD,extended,Continuation,Active,4312,4312,11,0,0,2,1,0,0,0,0,1,liquidity_or_stop=3; quality=1; late_quote=1
+march,EURUSD,extended,FVG,Active,4312,4312,156,0,0,5,0,4,2,0,2,2,spread_to_stop=87; liquidity_or_stop=48
+march,EURUSD,extended,OrderBlock,Active,4312,4312,157,0,0,3,0,9,0,2,7,0,liquidity_or_stop=90; spread_to_stop=42; limit_distance_atr=3
+march,EURUSD,extended,OTE,Active,4312,4312,160,0,0,4,0,4,1,2,1,1,liquidity_or_stop=113; spread_to_stop=27
+march,EURUSD,extended,SweepMSS,Active,4312,4312,46,0,0,0,1,0,0,0,0,1,liquidity_or_stop=45
+march,EURUSD,extended,SilverBullet,Active,4312,1452,0,0,0,0,0,0,0,0,0,0,
+march,EURUSD,extended,IFVG,Active,4312,4312,0,0,0,0,0,0,0,0,0,0,
+march,EURUSD,extended,Breaker,Active,4312,4312,0,0,0,0,0,0,0,0,0,0,
+march,EURUSD,extended,PowerOfThree,Active,4312,4312,11,0,0,0,2,0,0,0,0,2,liquidity_or_stop=7
+march,EURUSD,extended,SMT,Active,4312,4312,37,0,0,1,2,0,0,0,0,2,liquidity_or_stop=24; spread_to_stop=5; quality=1
+march,EURUSD,extended,Judas,Active,4312,1056,24,0,0,1,3,0,0,0,0,3,liquidity_or_stop=19
+march,EURUSD,extended,TurtleSoup,Shadow,4312,4312,390,69,0,0,0,0,0,0,0,0,liquidity_or_stop=287; spread_to_stop=30; trigger_invalidated=3
+march,EURUSD,extended,MMBM,Active,4312,4312,1,0,0,0,0,0,0,0,0,0,liquidity_or_stop=1
+march,EURUSD,extended,MMSM,Active,4312,4312,1,0,0,0,0,0,0,0,0,0,liquidity_or_stop=1
+march,EURUSD,extended,BPR,Active,4312,4312,6,0,0,0,0,0,0,0,0,0,spread_to_stop=5; liquidity_or_stop=1
+march,EURUSD,extended,VolumeImbalance,Active,4312,4312,12,0,0,1,0,0,0,0,0,0,liquidity_or_stop=7; spread_to_stop=4
+march,EURUSD,extended,RejectionBlock,Active,4312,4312,83,0,0,1,7,0,0,0,0,7,liquidity_or_stop=61; spread_to_stop=6
+march,EURUSD,extended,MitigationBlock,Active,4312,4312,3,0,0,0,0,0,0,0,0,0,liquidity_or_stop=3

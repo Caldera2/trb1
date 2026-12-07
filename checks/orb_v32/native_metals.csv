@@ -1,0 +1,4 @@
+symbol,base,quote,digits,point,tick_size,contract_size,min_lots,lot_step,spread_points,minimum_stops_points,expiration_flags,trade_mode,modeled_loss_per_1_price_unit_at_min_lot
+XAGUSD,XAG,USD,3,0.001,0.001,5000.0,0.01,0.01,,0,15,SYMBOL_TRADE_MODE_FULL,
+XAUAUD,XAU,AUD,2,0.01,0.01,100.0,0.01,0.01,,0,15,SYMBOL_TRADE_MODE_FULL,
+XAUUSD,XAU,USD,2,0.01,0.01,100.0,0.01,0.01,38.0,0,15,SYMBOL_TRADE_MODE_FULL,1.0

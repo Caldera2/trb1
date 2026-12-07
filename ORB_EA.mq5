@@ -1,5 +1,5 @@
 #property strict
-#property version "3.10"
+#property version "3.20"
 #property description "Opening Range Breakout and TRB1 V3 strategy research."
 #include <Trade/Trade.mqh>
 #include <ORB_Common.mqh>
@@ -173,6 +173,20 @@ input int InpV31ResearchCase=0;                 // Registered treatments, see V3
 input int InpV31Fault=0;                        // 1/2=prepared/response, 3/4=full only, 5/6=partial only
 input bool InpV31Excursions=false;               // Observe the next 60 minutes after a stagnation exit
 
+input group "14 TRB1 V3.2 qualification and instrument settings"
+input uint InpV32ShadowMask=16384;                // Bit 14 is Turtle Soup
+input uint InpV32RestrictedMask=0;                // Restricted models require an approved cell
+input string InpV32ValidatedCells="";            // Model/Symbol/L-or-S/Regime/A-or-B, comma separated
+input string InpV32ExitProfiles="";              // Model=Policy, comma separated
+input int InpV32ATRPeriod=14;                     // Closed-bar ATR for V3 signals and management
+input double InpV32MetalRisk=1.0;                 // Percent of equity across precious-metal positions and pending orders
+input double InpV32SpreadReward=0.15;             // Maximum spread as a fraction of available reward
+input bool InpV32TurtleConfirmed=false;            // Require a second closed candle for Turtle Soup
+input int InpV32ResearchCase=0;                   // Tester-only treatment
+input bool InpV32JournalTrace=false;              // Detailed diagnostics and post-cancellation quotes
+input long InpV32DemoLogin=0;                     // Dedicated demo login for V3 execution
+input string InpV32DemoServer="";                 // Dedicated demo server for V3 execution
+
 // ---------------- Logger ----------------
 void Log(const int level,const string message)
 { if(level<=InpVerbosity) Print("ORB [",_Symbol," / ",InpMagic,"] ",message); }
@@ -253,6 +267,7 @@ struct TradeRecord
 {
    ulong id,order;
    datetime opened,closed;
+   long opened_msc,closed_msc;
    string tag,exit_reason;
    double net,gross,vin,vout,entry_price,exit_price;
 };
@@ -308,6 +323,7 @@ bool RefreshHistory(const datetime now)
       int n=ArraySize(g_records); ArrayResize(g_records,n+1); ZeroMemory(g_records[n]);
       g_records[n].id=id; g_records[n].order=(ulong)HistoryDealGetInteger(d,DEAL_ORDER);
       g_records[n].opened=(datetime)HistoryDealGetInteger(d,DEAL_TIME);
+      g_records[n].opened_msc=HistoryDealGetInteger(d,DEAL_TIME_MSC);
       g_records[n].tag=HistoryDealGetString(d,DEAL_COMMENT);
       if(StringFind(g_records[n].tag,"ORB|")!=0)
          g_records[n].tag=HistoryOrderGetString(g_records[n].order,ORDER_COMMENT);
@@ -336,6 +352,7 @@ bool RefreshHistory(const datetime now)
          if(t>=g_records[n].closed)
          {
             g_records[n].closed=t;
+            g_records[n].closed_msc=HistoryDealGetInteger(d,DEAL_TIME_MSC);
             g_records[n].exit_price=HistoryDealGetDouble(d,DEAL_PRICE);
             g_records[n].exit_reason=HistoryDealGetString(d,DEAL_COMMENT);
          }
@@ -1823,6 +1840,7 @@ void OnTick()
    {
       V3MonitorPortfolio(now);
       V31ObserveExcursions(now);
+      V32ObservePending(now);
    }
    ManagePositions(now);
    if(g_dirty)

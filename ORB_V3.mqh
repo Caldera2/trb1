@@ -2,6 +2,7 @@
 #define ORB_V3_MQH
 #include "ORB_V3_Execution.mqh"
 #include "ORB_V31_Management.mqh"
+#include "ORB_V32_Evidence.mqh"
 
 bool V3Validate()
 {
@@ -24,8 +25,18 @@ bool V3Validate()
       InpV31Fault<0 || InpV31Fault>6 ||
       (!MQLInfoInteger(MQL_TESTER) && (InpV31ResearchCase!=0 || InpV31Fault!=0 || InpV31Excursions)))
       return false;
-   for(int i=0;i<V3_MODEL_COUNT;i++) if(V3Enabled((V3Model)i)) return true;
-   return false;
+   uint model_bits=(1<<V3_MODEL_COUNT)-1;
+   if(InpV32ResearchCase<0 || InpV32ResearchCase>V32_RESTRICT_TURTLE ||
+      (!MQLInfoInteger(MQL_TESTER) && InpV32ResearchCase!=0) ||
+      (InpV32ShadowMask&~model_bits)!=0 || (InpV32RestrictedMask&~model_bits)!=0 ||
+      InpV32ATRPeriod<5 || InpV32ATRPeriod>60 ||
+      !MathIsValidNumber(InpV32MetalRisk) || InpV32MetalRisk<=0 || InpV32MetalRisk>InpV3PortfolioRisk ||
+      !MathIsValidNumber(InpV32SpreadReward) || InpV32SpreadReward<=0 || InpV32SpreadReward>=1 ||
+      (!MQLInfoInteger(MQL_TESTER) && InpV3AllowDemo &&
+       !V32DemoIdentity(AccountInfoInteger(ACCOUNT_TRADE_MODE)==ACCOUNT_TRADE_MODE_DEMO,
+                        AccountInfoInteger(ACCOUNT_LOGIN),AccountInfoString(ACCOUNT_SERVER),
+                        InpV32DemoLogin,InpV32DemoServer))) return false;
+   return V32ParseSettings();
 }
 bool V3Init()
 {
@@ -49,8 +60,9 @@ bool V3Init()
       if(!(ch>='a' && ch<='z') && !(ch>='A' && ch<='Z') && !(ch>='0' && ch<='9') && ch!='_' && ch!='-')
          return false;
    }
-   if(MQLInfoInteger(MQL_OPTIMIZATION)) run+="_p"+IntegerToString(InpV31ResearchCase);
-   g_v3_file="TRB1_"+Key("")+"v31_"+run+".csv";
+   if(MQLInfoInteger(MQL_OPTIMIZATION)) run+="_p"+IntegerToString(InpV31ResearchCase>0 ?
+                    InpV31ResearchCase : InpV32ResearchCase);
+   g_v3_file="TRB1_"+Key("")+"v32_"+run+".csv";
    if(InpV3SMTSymbol!="" && !SymbolSelect(InpV3SMTSymbol,true))
    { Log(0,"V3 cannot select configured SMT comparison symbol"); return false; }
    if(!V3JournalOpen())
@@ -64,6 +76,8 @@ void V3Deinit()
    if(g_v3_journal!=INVALID_HANDLE)
    {
       V31ObserveExcursions(TimeCurrent(),true);
+      V32ObservePending(TimeCurrent(),true);
+      V32ScanSummary(TimeCurrent());
       FileClose(g_v3_journal);
       g_v3_journal=INVALID_HANDLE;
    }
@@ -88,7 +102,7 @@ void V3SessionSignals(const int index,const MqlRates &bars[],const MqlRates &set
       }
       return;
    }
-   int retest=(InpMultiRetest ? RetestSignal(s,bars[1],fresh,buffer) : 0);
+   int retest=RetestSignal(s,bars[1],fresh,buffer);
    g_sessions[index]=s;
    V3Level levels[];
    ArrayResize(levels,0);
@@ -97,13 +111,24 @@ void V3SessionSignals(const int index,const MqlRates &bars[],const MqlRates &set
    V3AddLevel(levels,s.low,-1,V3_EXTERNAL|V3_ORB_LEVEL,s.w.range_end);
    for(int side=-1;side<=1;side+=2)
    {
+      if(InpV32JournalTrace)
+      {
+         int bucket=side>0 ? 0 : 1;
+         g_v32_scans[s.id][bucket]++;
+         bool silver=ICTNYWindow(now,true);
+         datetime london=V3LondonOpen(now);
+         bool judas=london>0 && now>=london && now<london+2*3600;
+         for(int model=0;model<V3_MODEL_COUNT;model++)
+            if((model!=V3_SILVER || silver) && (model!=V3_JUDAS || judas))
+               g_v32_windows[model][s.id][bucket]++;
+      }
       V3OpeningSignals(s,index,g_v3_context,regime,bars,levels,side,buffer,fresh,retest,retest_buffer,now,signals);
       V3RetracementSignals(bars,g_v3_context,index,regime,side,g_v3_context.atr,now,signals);
       V3M15Signals(setup,bars,g_v3_context,levels,index,regime,side,now,signals);
       for(int k=2;k<=InpICTSetupBars+1 && bars[k].time>=s.w.range_end && bars[k].time>=g_attach_bar;k++)
       {
          if(!V3Contiguous(bars,k+5,300)) break;
-         double atr=V3ATR(bars,k+1,14);
+         double atr=V3ATR(bars,k+1,InpV32ATRPeriod);
          if(atr>0 && V3Impulse(bars,k,side,atr))
             V3FollowUpSignals(bars,g_v3_context,levels,k,index,regime,side,atr,now,signals);
       }
@@ -134,14 +159,18 @@ void V3Arbitrate(V3Signal &signals[],const MqlTick &tick,const datetime now)
    int best_long=-1,best_short=-1;
    bool busy=SymbolBusy(),halt=g_halt || !g_history_ok;
    V3Level levels[];
+   int occupied_score=busy && InpV32JournalTrace ? V32OccupiedScore() : -1;
    for(int i=0;i<count;i++)
    {
       V3SessionLevels(signals[i].session,levels);
+      signals[i].occupant_score=occupied_score;
       string rejected=V3Quality(signals[i],g_v3_context,levels,tick);
       if(rejected!="") status[i]=rejected;
       else if(GlobalVariableCheck(V3PlanKey(signals[i].id,"z"))) status[i]="duplicate_setup";
       else if(!EntryFilters(g_sessions[signals[i].session],signals[i].direction,signals[i].reference,now))
          status[i]="legacy_risk_filter";
+      else if(signals[i].mode==V32_SHADOW) status[i]="shadow_eligible";
+      else if(signals[i].mode==V32_RESTRICTED && !V32CellAllowed(signals[i],_Symbol)) status[i]="restricted_unvalidated";
       else if(busy) status[i]="occupied_shadow";
       else if(halt) status[i]="local_risk_halt";
       else if(SessionEntryBlocked(g_sessions[signals[i].session])) status[i]="session_cap_or_reservation";
@@ -195,17 +224,19 @@ void V3Evaluate(const datetime now)
    MqlRates bars[],setup[];
    ArraySetAsSeries(bars,true);
    ArraySetAsSeries(setup,true);
-   int required=MathMax(34,InpICTSetupBars+InpICTStructureBars+22);
+   int required=(int)MathMax(V32FrameBars(),MathMax(InpICTSetupBars+InpICTStructureBars+22,
+                                                 InpICTSetupBars+InpV32ATRPeriod+5));
    MqlTick tick={};
    if(CopyRates(_Symbol,PERIOD_M5,0,required,bars)!=required ||
       bars[1].time<g_attach_bar || now<bars[0].time || now-bars[0].time>=60 ||
       !V3Contiguous(bars,MathMax(6,InpICTStructureBars+1),300) || !V3Quote(now,tick) ||
       !V3BuildContext(bars,now,g_v3_context,g_v3_levels))
    {
+      g_v32_context_gaps++;
       for(int i=0;i<4;i++) ResetRetest(g_sessions[i]);
       return;
    }
-   int m15_required=MathMax(34,InpICTStructureBars+12);
+   int m15_required=MathMax(V32FrameBars(),InpICTStructureBars+12);
    int received=CopyRates(_Symbol,PERIOD_M15,0,m15_required,setup);
    if(received!=m15_required) ArrayResize(setup,0);
    V3Signal signals[];
@@ -254,7 +285,8 @@ bool V3PositionStructure(const datetime now,const datetime opened,const int dire
    {
       MqlRates bars[];
       ArraySetAsSeries(bars,true);
-      if(CopyRates(_Symbol,PERIOD_M5,0,35,bars)!=35) return false;
+      int required=(int)MathMax(V32FrameBars(),35);
+      if(CopyRates(_Symbol,PERIOD_M5,0,required,bars)!=required) return false;
       last=current; cached_open=opened; signal=bars[1].time; last_close=bars[1].close;
       confirmed=V3Contiguous(bars,4,300); opposing=false;
       if(confirmed && signal>=opened)
@@ -337,6 +369,8 @@ bool V3Manage(const ulong ticket,const datetime now)
       return true;
    }
    if(now>=s.end) { V3Close(ticket,position,"SESSION",now); return true; }
+   if(s.policy==V32_FIXED_2R || s.policy==V32_LIQUIDITY) return true;
+   bool adaptive=s.policy==V32_ADAPTIVE || s.policy==V32_NO_PARTIAL;
    double r=direction*(market-entry)/risk;
    string peak_key=PositionKey(position,"VM");
    double peak=Saved(peak_key);
@@ -345,7 +379,8 @@ bool V3Manage(const ulong ticket,const datetime now)
    double tick_size=SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE);
    double first_r=0,second_r=0,trail_r=0;
    V31Milestones(s,direction*(s.target-entry)/risk,first_r,second_r,trail_r);
-   if(Saved(PositionKey(position,"V31M"))==0)
+   if(s.policy==V32_DELAYED_BE) first_r=1.50;
+   if(adaptive && Saved(PositionKey(position,"V31M"))==0)
    {
       V3Signal milestones=s;
       milestones.entry=entry; milestones.first_r=first_r; milestones.second_r=second_r; milestones.trail_r=trail_r;
@@ -363,31 +398,40 @@ bool V3Manage(const ulong ticket,const datetime now)
    double close=0;
    bool opposite=false;
    int age=0;
-   bool closed=V3PositionStructure(now,opened,direction,recent,opposite,close,age);
+   bool closed=(adaptive || s.policy==V32_STRUCTURE_TRAIL || s.policy==V32_FAILED_SETUP ||
+                s.policy==V32_VOLATILITY_TRAIL) &&
+               V3PositionStructure(now,opened,direction,recent,opposite,close,age);
    if(closed)
    {
-      if(direction*(close-s.invalidation)<0)
+      if((adaptive || s.policy==V32_FAILED_SETUP) && direction*(close-s.invalidation)<0)
       { V3Close(ticket,position,"STRUCTURE",now); return true; }
-      if(opposite)
+      if(adaptive && opposite)
       { V3Close(ticket,position,"OPPOSITE_MSS",now); return true; }
-      if(s.stagnation>0 && age>=s.stagnation && peak<s.progress_r)
+      if(adaptive && s.stagnation>0 && age>=s.stagnation && peak<s.progress_r)
       { V3Close(ticket,position,"STAGNATION",now); return true; }
    }
    if(direction*(market-s.target)>=0)
    { V3Close(ticket,position,"LIQUIDITY",now); return true; }
 
-   V3ScaleOut(ticket,position,V31_PARTIAL_ONE,initial,s.scale_pct,first,now);
-   V31ExitIntent previous=V31ReadIntent(position,V31_PARTIAL_ONE);
-   if(previous.phase==V31_FINISHED || s.scale_pct==0)
-      V3ScaleOut(ticket,position,V31_PARTIAL_TWO,initial,s.scale_pct,second,now);
+   if(s.policy==V32_ADAPTIVE && s.scale_pct>0)
+   {
+      V3ScaleOut(ticket,position,V31_PARTIAL_ONE,initial,s.scale_pct,first,now);
+      if(V31ReadIntent(position,V31_PARTIAL_ONE).phase==V31_FINISHED)
+         V3ScaleOut(ticket,position,V31_PARTIAL_TWO,initial,s.scale_pct,second,now);
+   }
    if(!PositionSelectByTicket(ticket) || !ManagedSelected()) return true;
    double candidate=PositionGetDouble(POSITION_SL);
-   if(peak>=first_r)
+   if((adaptive || s.policy==V32_DELAYED_BE) && peak>=first_r)
    {
       double be=BreakEvenPrice(direction,entry,GlobalVariableGet(V3PlanKey(id,"p")));
       candidate=(direction>0 ? MathMax(candidate,be) : MathMin(candidate,be));
    }
-   if(peak>=trail_r && closed)
+   if(s.policy==V32_VOLATILITY_TRAIL && peak>=trail_r && closed && recent.atr>0)
+   {
+      double price=market-direction*recent.atr*s.trail_atr;
+      candidate=(direction>0 ? MathMax(candidate,price) : MathMin(candidate,price));
+   }
+   if((adaptive || s.policy==V32_STRUCTURE_TRAIL) && peak>=trail_r && closed)
    {
       double swing=(direction>0 ? recent.swing_low : recent.swing_high);
       datetime confirmed=(direction>0 ? recent.low_known : recent.high_known);

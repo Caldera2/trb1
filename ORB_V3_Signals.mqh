@@ -1,6 +1,7 @@
 #ifndef ORB_V3_SIGNALS_MQH
 #define ORB_V3_SIGNALS_MQH
 #include "ORB_V3_Market.mqh"
+#include "ORB_V32_Qualification.mqh"
 
 enum V31Treatment
 {
@@ -29,7 +30,7 @@ bool V31CoreRetracement(const V3Model model)
 double V31ZoneEntry(const V3Zone &zone,const int direction,const V3Model model)
 {
    double fraction=0.5;
-   if(InpV31ResearchCase==V31_LIMIT_NEAR && V31CoreRetracement(model)) fraction=0.75;
+   if((InpV31ResearchCase==V31_LIMIT_NEAR || InpV32ResearchCase==V32_NEAR_LIMIT) && V31CoreRetracement(model)) fraction=0.75;
    if(InpV31ResearchCase==V31_LIMIT_FAR && V31CoreRetracement(model)) fraction=0.25;
    if(direction<0) fraction=1-fraction;
    return zone.low+fraction*(zone.high-zone.low);
@@ -101,9 +102,10 @@ double V3StopPrice(const int direction,const double invalidation,const double at
 void V3Emit(V3Signal &out[],const V3Context &c,const V3Model model,const V3Method method,
             const int session,const V3Regime regime,const int direction,const datetime origin,
             const double entry,const double trigger,const double invalidation,const double zone,
-            const double impulse,const bool structure,const bool swept,const datetime now)
+            const double impulse,const bool structure,const bool swept,const datetime now,
+            const double center=0,const double raid_price=0,const int raid_kind=0,const double raid_depth=0)
 {
-   if(!V3Enabled(model) || origin<=0 || entry<=0 || invalidation<=0) return;
+   if(origin<=0 || entry<=0 || invalidation<=0) return;
    datetime deadline=EntryDeadline(g_sessions[session]);
    datetime expiry=(datetime)MathMin(deadline,now+(method==V3_LIMIT ? V31LimitBars()*300 : 60));
    if(model==V3_SILVER)
@@ -116,6 +118,10 @@ void V3Emit(V3Signal &out[],const V3Context &c,const V3Model model,const V3Metho
    V3Signal value={};
    value.model=model; value.method=method; value.direction=direction; value.session=session;
    value.regime=regime; value.origin=origin; value.id=V3SignalID(origin,model,direction);
+   value.session_id=g_sessions[session].id;
+   value.mode=V32ModeFor(model,V3Enabled(model)); value.policy=V32ExitFor(model);
+   value.zone_center=center; value.raid_price=raid_price; value.raid_kind=raid_kind;
+   value.raid_depth_r=raid_depth; value.occupant_score=-1;
    value.end=(InpHardExit ? g_sessions[session].w.exit_time : g_sessions[session].w.end);
    value.expiry=expiry; value.entry=entry; value.reference=entry; value.trigger=trigger;
    value.invalidation=invalidation; value.stop=V3StopPrice(direction,invalidation,c.atr);
@@ -170,9 +176,9 @@ void V3EmitZone(V3Signal &out[],const V3Context &c,const V3Model model,const int
                 const V3Regime regime,const int direction,const V3Zone &zone,const double invalidation,
                 const double impulse,const datetime now)
 {
-   if(InpV31ResearchCase==V31_LIMIT_CONFIRM && V31CoreRetracement(model)) return;
+   if((InpV31ResearchCase==V31_LIMIT_CONFIRM || V32MarketConfirmation()) && V31CoreRetracement(model)) return;
    V3Emit(out,c,model,V3_LIMIT,session,regime,direction,zone.origin,V31ZoneEntry(zone,direction,model),0,
-          invalidation,1.0,impulse,true,false,now);
+          invalidation,1.0,impulse,true,false,now,(zone.low+zone.high)/2);
 }
 
 bool V3SMT(const MqlRates &bars[],const int direction)
@@ -195,6 +201,49 @@ datetime V3LondonOpen(const datetime now)
    datetime server=0;
    if(!ORB_LocalToServer(local,ORB_LONDON,InpBrokerUTCMinutes,InpBrokerDST,server)) return 0;
    return server;
+}
+
+bool V32TurtleConfirm(const MqlRates &sweep,const MqlRates &confirmation,
+                       const int direction,const double level,const double before)
+{
+   return direction*(before-level)>=0 &&
+          direction*(confirmation.close-V3Edge(sweep,direction))>0 &&
+          direction*(V3Edge(confirmation,-direction)-V3Edge(sweep,-direction))>=0;
+}
+void V32TurtleSignal(const Session &s,const int index,const V3Context &c,const V3Regime regime,
+                     const MqlRates &bars[],const V3Level &levels[],const int direction,const datetime now,
+                     V3Signal &out[])
+{
+   bool delayed=V32TurtleNeedsConfirmation();
+   int shift=delayed ? 2 : 1;
+   MqlRates sweep=bars[shift];
+   if(sweep.time<s.w.range_end || sweep.time<g_attach_bar) return;
+   double extreme=V3Edge(sweep,-direction),raid=0;
+   double required=c.atr*InpICTSweepATR;
+   bool penetrated=false;
+   int kind=0,side=direction>0 ? 0 : 1;
+   for(int i=0;i<ArraySize(levels);i++)
+   {
+      if(levels[i].side!=-direction || (levels[i].kind&(V3_EXTERNAL|V3_EQUAL))==0 ||
+         levels[i].known>sweep.time) continue;
+      double level=levels[i].price;
+      if(direction*(level-extreme)>=required) penetrated=true;
+      if(ICTSweep(sweep,direction,level,required) && (raid==0 || direction*(level-raid)>0))
+      {
+         raid=level;
+         kind=levels[i].kind;
+      }
+   }
+   if(InpV32JournalTrace && penetrated) g_v32_turtle[0][s.id][side]++;
+   if(raid<=0) return;
+   if(InpV32JournalTrace) g_v32_turtle[1][s.id][side]++;
+   MqlRates bar=bars[1];
+   if(direction*(bar.close-bar.open)<=0 ||
+      (delayed && !V32TurtleConfirm(sweep,bar,direction,raid,bars[shift+1].close))) return;
+   if(InpV32JournalTrace) g_v32_turtle[2][s.id][side]++;
+   double trigger=delayed ? V3Edge(sweep,direction) : raid;
+   V3Emit(out,c,V3_TURTLE,V3_CONFIRM,index,regime,direction,sweep.time,bar.close,trigger,extreme,
+          0.85,V3Body(bar,c.atr),true,true,now,0,raid,kind,direction*(raid-extreme)/c.atr);
 }
 
 void V3OpeningSignals(Session &s,const int index,const V3Context &c,const V3Regime regime,
@@ -227,18 +276,17 @@ void V3OpeningSignals(Session &s,const int index,const V3Context &c,const V3Regi
              (direction>0 ? s.high : s.low)+direction*retest_buffer,
              V3Edge(bar,-direction),1.0,body,true,false,now);
 
+   V32TurtleSignal(s,index,c,regime,bars,levels,direction,now,out);
    double raid=V3Raided(levels,bar,direction,atr*InpICTSweepATR,V3_EXTERNAL|V3_EQUAL);
    if(raid>0 && direction*(bar.close-bar.open)>0)
    {
-      V3Emit(out,c,V3_TURTLE,V3_CONFIRM,index,regime,direction,bar.time,price,raid,
-             V3Edge(bar,-direction),0.85,body,true,true,now);
       datetime london=V3LondonOpen(now);
       if(london>0 && bar.time>=london && now<london+2*3600 &&
          V3Raided(levels,bar,direction,atr*InpICTSweepATR,V3_ASIA)>0)
          V3Emit(out,c,V3_JUDAS,V3_CONFIRM,index,regime,direction,bar.time,price,raid,
                 V3Edge(bar,-direction),0.9,body,true,true,now);
    }
-   if(V3Enabled(V3_SMT) && V3SMT(bars,direction) && direction*(bar.close-bar.open)>0)
+   if(V3SMT(bars,direction) && direction*(bar.close-bar.open)>0)
       V3Emit(out,c,V3_SMT,V3_CONFIRM,index,regime,direction,bar.time,price,bar.open,
              V3Edge(bar,-direction),0.75,body,V3Break(bars,1,direction,3),true,now);
    double wick=direction*(MathMin(bar.open,bar.close)-bar.low);
@@ -341,7 +389,7 @@ void V3FollowUpSignals(const MqlRates &bars[],const V3Context &c,const V3Level &
          V3Emit(out,c,V3_CONTINUATION,V3_BREAKOUT,index,regime,direction,bars[k].time,price,trigger,
                 direction>0 ? lo : hi,0.85,body,true,false,now);
    }
-   if(InpV31ResearchCase==V31_LIMIT_CONFIRM && k>=2 && k<=V31LimitBars()+2)
+   if((InpV31ResearchCase==V31_LIMIT_CONFIRM || V32MarketConfirmation()) && k>=2 && k<=V31LimitBars()+2)
    {
       V3Zone confirm={};
       int index_ob=0;
@@ -432,7 +480,7 @@ void V3M15Signals(const MqlRates &bars[],const MqlRates &entry_bars[],const V3Co
    // Formation is visible only at the close of the M15 candle. Formations
    // and timestamps use the source timeframe, including their invalidation.
    if(ArraySize(bars)<InpICTStructureBars+9 || !V3Contiguous(bars,InpICTStructureBars+2,900)) return;
-   if(InpV31ResearchCase==V31_LIMIT_CONFIRM)
+   if(InpV31ResearchCase==V31_LIMIT_CONFIRM || V32MarketConfirmation())
       V31M15Confirmation(bars,entry_bars,c,index,regime,direction,now,out);
    if(now-bars[0].time>=60) return;
    double atr=c.m15.atr;

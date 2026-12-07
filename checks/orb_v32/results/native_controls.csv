@@ -1,0 +1,6 @@
+period,symbol,arm,ticks,quality,net,binary_sha256,checks,faults,protected_entry_orders,stop_improvements,pending_states
+v32_march,USDJPY,v3_v32_control,4622876,100% real ticks,-12.24,e2f12c3bfed75afc0ecc51aa13e5bd7ab599c072632e844b00212f6775ba0c0e,,,18,4,"{""canceled"": 5, ""expired"": 2}"
+v32_august,EURUSD,v3_v32_control,1838060,100% real ticks,15.97,e2f12c3bfed75afc0ecc51aa13e5bd7ab599c072632e844b00212f6775ba0c0e,,,4,12,{}
+v32_march,EURUSD,v3_v32_fault_6,4319219,100% real ticks,4.99,e2f12c3bfed75afc0ecc51aa13e5bd7ab599c072632e844b00212f6775ba0c0e,,V31_PARTIAL_ONE; 11 tagged exits; 0 duplicates,21,10,"{""canceled"": 2, ""expired"": 1, ""filled"": 2}"
+v32_march,GBPUSD,v3_v32_fault_4,5125288,100% real ticks,-8.13,e2f12c3bfed75afc0ecc51aa13e5bd7ab599c072632e844b00212f6775ba0c0e,,V31_FULL; 9 tagged exits; 0 duplicates,31,9,"{""canceled"": 11, ""expired"": 3, ""filled"": 1}"
+v32_march,EURUSD,fx_portfolio,4319219,100% real ticks,0.0,8faf9812b21d5c99dd734809f036d7f28038c98c53a05ffe7cbb735a4e7ab987,12,,,,

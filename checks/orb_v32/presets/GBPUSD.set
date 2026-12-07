@@ -1,0 +1,18 @@
+; GBPUSD V3.2 Headway-Demo research settings
+InpEntryModel=4
+InpSignalTF=5
+InpTouchEntry=false
+InpSizing=0
+InpMaxTrades=1
+InpRiskPercent=0.5
+InpMaxDailyLoss=2.0
+InpV3PortfolioRisk=2.0
+InpV3CurrencyRisk=1.0
+InpV32MetalRisk=1.0
+InpSpreadFilter=true
+InpV32ShadowMask=16384
+InpV32RestrictedMask=0
+InpV32JournalTrace=true
+InpV3AllowDemo=false
+InpV3SMTSymbol=EURUSD
+InpV3SMTInverse=false

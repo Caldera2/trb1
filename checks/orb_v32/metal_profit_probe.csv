@@ -1,0 +1,5 @@
+symbol,account_currency,side,volume,entry_price,stop_price,native_cash_loss
+XAUUSD,USD,buy,0.01,100.0,99.0,1.0
+XAUUSD,USD,sell,0.01,100.0,101.0,1.0
+XAGUSD,USD,buy,0.01,100.0,99.0,50.0
+XAGUSD,USD,sell,0.01,100.0,101.0,50.0

@@ -10,6 +10,9 @@ enum V3Model
 };
 enum V3Regime { V3_TREND, V3_RANGE, V3_PULLBACK, V3_REVERSAL, V3_OPEN, V3_QUIET, V3_NEWS };
 enum V3Method { V3_MARKET, V3_LIMIT, V3_CONFIRM, V3_BREAKOUT };
+enum V32Mode { V32_ACTIVE, V32_SHADOW, V32_RESTRICTED };
+enum V32Exit { V32_ADAPTIVE, V32_FIXED_2R, V32_LIQUIDITY, V32_DELAYED_BE, V32_STRUCTURE_TRAIL,
+               V32_NO_PARTIAL, V32_FAILED_SETUP, V32_VOLATILITY_TRAIL };
 enum V3LiquidityKind
 {
    V3_INTERNAL=1, V3_EXTERNAL=2, V3_EQUAL=4, V3_DAY=8, V3_WEEK=16, V3_ASIA=32, V3_ORB_LEVEL=64
@@ -40,11 +43,14 @@ struct V3Signal
    V3Model model;
    V3Method method;
    V3Regime regime;
-   int direction,session,score;
+   int direction,session,score,session_id,occupant_score,raid_kind;
+   V32Mode mode;
+   V32Exit policy;
    ulong id,order;
    datetime origin,expiry,end;
    double trigger,reference,entry,invalidation,stop,liquidity,target,first_r,second_r,trail_r;
    double displacement,zone_quality,trail_atr,scale_pct,progress_r;
+   double eligible_target,zone_center,planned_entry,spread_r,spread_reward,raid_price,raid_depth_r;
    bool structure,swept;
    int stagnation;
 };
@@ -98,19 +104,22 @@ void V3AddLevel(V3Level &levels[],const double price,const int side,const int ki
    levels[size].kind=kind;
    levels[size].known=known;
 }
+int V32FrameBars()
+{ return (int)MathMax(34,2*InpV32ATRPeriod+4); }
+
 void V3ReadFrame(const MqlRates &bars[],const ENUM_TIMEFRAMES tf,const datetime now,
                  const int kind,V3Frame &frame,V3Level &levels[])
 {
    ZeroMemory(frame);
    int size=ArraySize(bars);
-   if(size<33) return;
+   if(size<V32FrameBars()) return;
    int seconds=PeriodSeconds(tf);
    frame.close=bars[1].close;
    frame.high=V3High(bars,2,20);
    frame.low=V3Low(bars,2,20);
    frame.mid=(frame.high+frame.low)/2;
-   frame.atr=V3ATR(bars,2,14);
-   frame.atr_reference=V3ATR(bars,16,15);
+   frame.atr=V3ATR(bars,2,InpV32ATRPeriod);
+   frame.atr_reference=V3ATR(bars,2+InpV32ATRPeriod,InpV32ATRPeriod+1);
    for(int side=-1;side<=1;side+=2)
    {
       double latest=0,previous=0;
@@ -151,7 +160,8 @@ void V3CopyFrame(const ENUM_TIMEFRAMES tf,const datetime now,const int kind,V3Fr
 {
    MqlRates bars[];
    ArraySetAsSeries(bars,true);
-   if(CopyRates(_Symbol,tf,0,34,bars)==34 && bars[1].time+PeriodSeconds(tf)<=now)
+   int count=V32FrameBars();
+   if(CopyRates(_Symbol,tf,0,count,bars)==count && bars[1].time+PeriodSeconds(tf)<=now)
       V3ReadFrame(bars,tf,now,kind,frame,levels);
 }
 void V3CalendarLevels(const ENUM_TIMEFRAMES tf,const int kind,const datetime now,V3Level &levels[])

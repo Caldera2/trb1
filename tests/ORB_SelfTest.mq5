@@ -142,6 +142,50 @@ void V3Checks()
    g_prefix=backup;
 }
 
+void V32Checks()
+{
+   Check(V32ModeFor(V3_ORB,true)==V32_ACTIVE && V32ModeFor(V3_TURTLE,true)==V32_SHADOW,
+         "V3.2 default Turtle Soup shadows while ORB remains active");
+   Check(V32ModeFor(V3_ORB,false)==V32_SHADOW,"V3.2 a disabled legacy toggle still permits shadow scanning");
+   V3Signal plan={};
+   plan.model=V3_TURTLE; plan.direction=1; plan.session_id=0; plan.regime=V3_RANGE;
+   ArrayResize(g_v32_cells,1);
+   g_v32_cells[0]="TurtleSoup/EURUSD/L/Range/A";
+   Check(V32CellAllowed(plan,"EURUSD") && !V32CellAllowed(plan,"GBPUSD"),
+         "V3.2 restricted rules are instrument-specific");
+   plan.direction=-1;
+   Check(!V32CellAllowed(plan,"EURUSD"),"V3.2 restricted rules are direction-specific");
+   plan.direction=1; plan.session_id=1;
+   Check(!V32CellAllowed(plan,"EURUSD"),"V3.2 restricted rules are session-specific");
+   plan.session_id=0; plan.regime=V3_TREND;
+   Check(!V32CellAllowed(plan,"EURUSD"),"V3.2 restricted rules are regime-specific");
+   ArrayResize(g_v32_cells,0);
+   Check(!V32CellAllowed(plan,"EURUSD"),"V3.2 empty evidence is ineligible");
+   MqlRates sweep={},confirmation={};
+   sweep.high=105; sweep.low=98; sweep.close=102;
+   confirmation.high=107; confirmation.low=100; confirmation.close=106;
+   Check(V32TurtleConfirm(sweep,confirmation,1,101,103),"V3.2 long confirms after an inside-origin reclaim");
+   confirmation.close=105;
+   Check(!V32TurtleConfirm(sweep,confirmation,1,101,103),"V3.2 equal confirmation high is insufficient");
+   confirmation.close=106; confirmation.low=97;
+   Check(!V32TurtleConfirm(sweep,confirmation,1,101,103),"V3.2 resweep invalidates the reversal confirmation");
+   sweep.high=105; sweep.low=98; sweep.close=102;
+   confirmation.high=103; confirmation.low=96; confirmation.close=97;
+   Check(V32TurtleConfirm(sweep,confirmation,-1,103,101),"V3.2 short confirmation mirrors long confirmation");
+   Check(!V32TurtleConfirm(sweep,confirmation,-1,103,104),"V3.2 prior candle must start on the inside");
+   Check(V32SpreadFailure(1*_Point,20*_Point,20*_Point)=="" &&
+         V32SpreadFailure(6*_Point,20*_Point,40*_Point)=="spread_to_stop" &&
+         V32SpreadFailure(4*_Point,50*_Point,20*_Point)=="spread_to_reward",
+         "V3.2 spread checks both initial risk and available reward");
+   Check(V32SpreadFailure((InpMaxSpreadPoints+1)*_Point,1000*_Point,1000*_Point)=="spread_points",
+         "V3.2 instrument point ceiling is mandatory");
+   Check(V32DemoIdentity(true,7,"Fixture",7,"Fixture") &&
+         !V32DemoIdentity(false,7,"Fixture",7,"Fixture") &&
+         !V32DemoIdentity(true,7,"Fixture",8,"Fixture") &&
+         !V32DemoIdentity(true,7,"Fixture",7,"Other"),
+         "V3.2 order fixture requires the exact separate demo identity");
+}
+
 void OnStart()
 {
    int minutes=0;
@@ -312,5 +356,6 @@ void OnStart()
    Check(!ORB_Range(symbol,start+86400,start+86400+1800,high,low,count,reason),"holiday/no history blocks range");
    SymbolSelect(symbol,false); CustomSymbolDelete(symbol);
    V3Checks();
+   V32Checks();
    PrintFormat("ORB_SELFTEST_RESULT checks=%d failures=%d",checks,failures);
 }
