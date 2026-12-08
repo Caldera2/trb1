@@ -13,7 +13,8 @@
 | Validation | Status and next trigger |
 |---|---|
 | Registered historical routing comparison | Deferred. The new tapes add 12,072,140 verified Headway quotes, including ten silver weekdays. Earlier research overlaps the FX probe windows and the five February dates flagged in V4.2. Gold yielded no new verified report. Confirm two previously unscored Headway blocks with at least ten valid paired broker dates in each before running the registered comparison. [Data sources](DATA_SOURCES.md) |
-| Actual demo submission and recovery | Blocked by operational isolation. The read-only probe found the current Headway-Demo terminal connected with automated trading enabled, zero positions and zero pending orders. It could not establish a safely isolated demo environment. Use the frozen demo fixture only when current operational checks establish isolation. [Read-only preflight](demo_preflight.json) · [Runbook](RUNBOOK.md) |
+| Actual demo submission and recovery | The authorized Headway-Demo maintenance run has a separate control procedure and test-by-test evidence. [Operational validation](DEMO_MAINTENANCE.md) · [Earlier read-only preflight](demo_preflight.json) |
 | Prospective validation | Ready for the registered September 2027 through February 2028 blocks, subject to a future run manifest and a separate observer environment. Reconcile live capture with the broker's tick export before releasing outcomes. The December 2026–May 2027 holdout remains sealed. [Frozen prospective protocol](../orb_v42/PROSPECTIVE_PROTOCOL.md) |
+| Cross-broker comparison | Preregistered and deferred until common pre-holdout Bid/Ask coverage, historical contract terms and the fixed sample floors can be verified. [Cross-broker preregistration](CROSS_BROKER_PREREGISTRATION.md) |
 
 The project is frozen for validation. Profitability optimization and broker execution stay outside this engineering release. [Future validation steps](RUNBOOK.md)
