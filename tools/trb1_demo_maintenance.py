@@ -555,7 +555,7 @@ def plan(run,symbol,lots_multiple=1,pending=False):
     floor=lambda v: round(math.floor(v/unit+1e-9)*unit,spec.digits)
     ceil=lambda v: round(math.ceil(v/unit-1e-9)*unit,spec.digits)
     clearance=max(spec.trade_stops_level,spec.trade_freeze_level)*spec.point+unit
-    entry=floor(tick.bid-max(clearance+unit,spread)) if pending else tick.ask
+    entry=floor(tick.ask-clearance) if pending else tick.ask
     distance=max(spread/stop_cap+unit,spread/(2*reward_cap)+unit,clearance+spread+unit)
     stop=floor(entry-distance)
     goal=ceil(entry+max(2*(entry-stop),clearance+spread+unit))
@@ -700,46 +700,383 @@ def positions_protected(run,expected_request=None):
     return p,o
 
 
-def pending_broker(run,proof):
-    request,reason=plan(run,"EURUSD",pending=True)
-    if request is None:
-        proof["pending"]={"status":reason}
+def network_helper(run, output):
+    """Ask Windows to elevate only the pinned, finite network fault helper."""
+    directory=output/"network"
+    directory.mkdir()
+    script=ROOT/"tools/trb1_mt5_network_fault.ps1"
+    system_powershell=Path(os.environ["SystemRoot"])/"System32/WindowsPowerShell/v1.0/powershell.exe"
+    arguments=subprocess.list2cmdline([
+        "-NoProfile","-NonInteractive","-File",str(script),"-Mode","Standby",
+        "-TargetPid",str(run["pid"]),"-ControllerPid",str(os.getpid()),
+        "-SignalDirectory",str(directory),"-Seconds","85","-StandbySeconds","240",
+    ])
+    command=(f"$ErrorActionPreference='Stop'; Start-Process -FilePath {quoted(system_powershell)} "
+             f"-ArgumentList {quoted(arguments)} -Verb RunAs -WindowStyle Hidden | Out-Null")
+    launcher=subprocess.Popen([str(system_powershell),"-NoProfile","-NonInteractive","-Command",command],
+                              stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=CREATE_NO_WINDOW)
+    expires=time.monotonic()+110
+    while time.monotonic()<expires:
+        if (directory/"probe-ok.json").is_file():
+            probe=json.loads((directory/"probe-ok.json").read_text(encoding="utf-8-sig"))
+            if (probe.get("event"),probe.get("controller_pid"),probe.get("target_pid"))!=("probe_ok",os.getpid(),run["pid"]):
+                break
+            return directory
+        if (directory/"helper-error.json").is_file() or launcher.poll() not in (None,0):
+            break
+        time.sleep(.3)
+    (directory/"block-release.request").touch()
+    raise Halt("Windows did not confirm the elevated MT5-only filter preflight.")
+
+
+def snapshot_link(run, pid):
+    """Observe the already-attached local session; None means IPC was unavailable."""
+    if terminals()!=[(pid,TERMINAL.resolve())]:
+        raise Halt("The terminal process changed before the network check completed.")
+    try:
+        terminal=mt5.terminal_info()
+        account=mt5.account_info()
+    except (OSError,RuntimeError):
+        return None
+    if not terminal:
+        return None
+    if (Path(terminal.data_path).resolve()!=Path(run["data"]).resolve()
+            or (account and (account.login!=run["login"] or account.server!="Headway-Demo"
+                            or account.trade_mode!=mt5.ACCOUNT_TRADE_MODE_DEMO))):
+        raise Halt("The network check could not verify the isolated demo identity.")
+    if terminal.connected and not account:
+        return None
+    return bool(terminal.connected)
+
+
+def terminal_network_cursor(run):
+    path=Path(run["data"])/"logs"/datetime.now().strftime("%Y%m%d.log")
+    return path,path.stat().st_size if path.is_file() else 0
+
+
+def signal_time(signal):
+    value=signal.get("utc")
+    if not isinstance(value,str):
+        return None
+    try:
+        stamp=datetime.fromisoformat(value.replace("Z","+00:00"))
+    except ValueError:
+        return None
+    return stamp.astimezone(timezone.utc) if stamp.tzinfo is not None else None
+
+
+def terminal_network_events(run,pid,cursor,started,released=None):
+    """Read only newly appended lines for the exact demo account and block interval."""
+    if terminals()!=[(pid,TERMINAL.resolve())]:
+        raise Halt("The terminal process changed before the network journal check.")
+    if started is None:
+        return {}
+    first,position=cursor
+    today=first.with_name(datetime.now().strftime("%Y%m%d.log"))
+    source=((first,position),) if first==today else ((first,position),(today,0))
+    evidence={}
+    prefix=f"'{run['login']}': "
+    for path,offset in source:
+        try:
+            with path.open("rb") as stream:
+                header=stream.read(2)
+                encoding={b"\xff\xfe":"utf-16-le",b"\xfe\xff":"utf-16-be"}.get(header,"utf-8-sig")
+                stream.seek(offset)
+                lines=stream.read(65537)
+        except OSError:
+            continue
+        if len(lines)>65536:
+            continue
+        for line in lines.decode(encoding,errors="replace").splitlines():
+            parts=line.split("\t",4)
+            if len(parts)!=5 or parts[3]!="Network" or not parts[4].startswith(prefix):
+                continue
+            try:
+                observed=datetime.strptime(path.stem+parts[2],"%Y%m%d%H:%M:%S.%f").astimezone(timezone.utc)
+            except ValueError:
+                continue
+            message=parts[4][len(prefix):]
+            if (message=="connection to Headway-Demo lost" and observed>=started and
+                    (released is None or observed<=released)):
+                evidence.setdefault("disconnect_utc",observed.isoformat())
+            if (message.startswith("authorized on Headway-Demo through ") and released is not None
+                    and observed>=released):
+                evidence.setdefault("reconnect_utc",observed.isoformat())
+    if terminals()!=[(pid,TERMINAL.resolve())]:
+        raise Halt("The terminal process changed while the network journal was read.")
+    return evidence
+
+
+def wait_network_signal(directory, name, seconds):
+    deadline=time.monotonic()+seconds
+    while time.monotonic()<deadline:
+        if (directory/name).is_file():
+            return json.loads((directory/name).read_text(encoding="utf-8-sig"))
+        if (directory/"helper-error.json").is_file():
+            break
+        time.sleep(.3)
+    raise Halt(f"The MT5-only filter did not report {name}.")
+
+
+def connectivity_broker(run,output,binary,directory,proof):
+    guard_isolated(run)
+    all_empty(run)
+    proof["native_market"]=native_run(run,output,binary,0,"native_network_open")
+    if proof["native_market"][-1]["status"]!="OPEN_CONFIRMED":
+        proof["outcome"]="protected_open_unconfirmed"
         return
-    proof["pending"]=checked_send(run,request)
-    evidence=proof["pending"]
-    evidence["expiration_mode"]="day"
-    time.sleep(.8)
-    if evidence["status"]=="accepted":
-        _,orders=positions_protected(run,request)
-        visible=[order for order in orders if order.ticket==evidence["order"] and owns(run,order)]
-        evidence["broker_pending_confirmed"]=bool(visible)
-        deadline=time.monotonic()+24
-        while visible and time.monotonic()<deadline:
-            time.sleep(.6)
-            _,orders=owned_inventory(run)
-            visible=[order for order in orders if order.ticket==evidence["order"] and owns(run,order)]
-        positions,_=owned_inventory(run)
-        activated=[item for item in positions if item.magic==request["magic"]]
-        evidence["position_after_trigger"]=bool(activated)
-        if visible:
-            ensure_trade_identity(run)
-            result=mt5.order_send(dict(action=mt5.TRADE_ACTION_REMOVE,order=visible[0].ticket,magic=visible[0].magic))
-            evidence["cancel_retcode"]=result.retcode if result else None
-            time.sleep(.5)
-        if activated:
-            positions_protected(run,request)
-            evidence["filled_position_close"]=[direct_close(run,item,item.volume) for item in activated]
+    pid=terminals()[0][0]
+    with connect(run,trade=True):
+        positions,orders=positions_protected(run)
+        if len(positions)!=1 or orders:
+            raise Halt("Network test requires one confirmed fixture position and no orders.")
+        original=positions[0]
+        proof["target_pid"]=pid
+        proof["initially_connected"]=snapshot_link(run,pid)
+        if proof["initially_connected"] is not True:
+            raise Halt("The initial attached demo connection was not confirmed.")
+        cursor=terminal_network_cursor(run)
+        try:
+            atomic(directory/"block-request.json",dict(target_pid=pid,controller_pid=os.getpid()))
+            proof["filter_ready"]=wait_network_signal(directory,"block-ready.json",10)
+            if (proof["filter_ready"].get("event"),proof["filter_ready"].get("target_pid"),
+                    proof["filter_ready"].get("controller_pid"))!=("active",pid,os.getpid()):
+                raise Halt("The temporary filter did not confirm the expected terminal and controller.")
+            started=signal_time(proof["filter_ready"])
+            deadline=time.monotonic()+68
+            disconnected_samples=0
+            ipc_unavailable=0
+            while time.monotonic()<deadline:
+                if (directory/"block-released.json").is_file():
+                    break
+                journal=terminal_network_events(run,pid,cursor,started)
+                if "disconnect_utc" in journal:
+                    break
+                link=snapshot_link(run,pid)
+                if (directory/"block-released.json").is_file():
+                    break
+                ipc_unavailable+=link is None
+                disconnected_samples=disconnected_samples+1 if link is False else 0
+                if disconnected_samples>=3:
+                    break
+                time.sleep(.8)
+            proof["disconnected_samples"]=disconnected_samples
+        finally:
+            (directory/"block-release.request").touch()
+            if (directory/"block-ready.json").is_file():
+                proof["filter_released"]=wait_network_signal(directory,"block-released.json",8)
+        released=proof.get("filter_released",{})
+        if (released.get("event"),released.get("target_pid"),released.get("controller_pid"))!=(
+                "released",pid,os.getpid()):
+            raise Halt("The temporary filter did not acknowledge release for the expected terminal.")
+        release_time=signal_time(released)
+        deadline=time.monotonic()+65
+        proof["same_process_reconnected"]=False
+        while time.monotonic()<deadline:
+            journal=terminal_network_events(run,pid,cursor,started,release_time)
+            if "reconnect_utc" in journal:
+                proof["same_process_reconnected"]=True
+                break
+            link=snapshot_link(run,pid)
+            ipc_unavailable+=link is None
+            if link is True:
+                proof["same_process_reconnected"]=True
+                break
+            time.sleep(1)
+        proof["local_ipc_unavailable_samples"]=ipc_unavailable
+        proof["native_network_journal"]=journal
+        proof["disconnection_confirmed"]=(disconnected_samples>=3 or "disconnect_utc" in journal)
+    if not proof["same_process_reconnected"]:
+        raise Halt("The original isolated terminal did not reconnect within the observation window.")
+    with connect(run,trade=True):
+        if terminals()!=[(pid,TERMINAL.resolve())]:
+            raise Halt("The terminal restarted before the post-reconnect protection check.")
+        positions,orders=positions_protected(run)
+        # Reauthorization can precede the broker's position synchronization.
+        sync_deadline=time.monotonic()+4
+        while not positions and not orders and time.monotonic()<sync_deadline:
+            time.sleep(.25)
+            positions,orders=positions_protected(run)
+        if terminals()!=[(pid,TERMINAL.resolve())]:
+            raise Halt("The terminal restarted during the post-reconnect protection check.")
+        proof["same_position_and_protection"]=len(positions)==1 and not orders and all(
+            getattr(positions[0],key)==getattr(original,key) for key in ("identifier","symbol","magic","volume","sl","tp"))
+    if proof["same_position_and_protection"]:
+        proof["durable_recovery"]=native_run(run,output,binary,1,"native_network_recover")
+        proof["duplicate_entry"]=native_run(run,output,binary,0,"native_network_duplicate")
+        proof["native_close"]=native_run(run,output,binary,2,"native_network_close")
+        if proof["native_close"][-1]["status"]=="CLOSE_CONFIRMED":
+            all_empty(run)
+            proof["duplicate_exit"]=native_run(run,output,binary,2,"native_network_duplicate_exit")
+    proof["outcome"]=("isolated_outage_and_recovery_confirmed" if proof["disconnection_confirmed"]
+                     and proof["same_position_and_protection"]
+                     and proof["durable_recovery"][-1]["status"]=="RECOVERED"
+                     and proof["duplicate_entry"][-1]["status"]=="DUPLICATE_ENTRY_BLOCKED"
+                     and proof["native_close"][-1]["status"]=="CLOSE_CONFIRMED"
+                     and proof["duplicate_exit"][-1]["status"]=="DUPLICATE_EXIT_BLOCKED"
+                     else "outage_or_protected_recovery_unconfirmed")
+
+
+def submit_pending(run,intent_path,request):
+    if request["magic"]!=run["magics"][request["symbol"]] or request["comment"]!=run["tag"]+"L":
+        raise Halt("Pending order identity does not match the fixture.")
+    intent=dict(run=run["tag"],request=request)
+    try:
+        with intent_path.open("x",encoding="utf-8") as stream:
+            json.dump(intent,stream)
+            stream.flush()
+            os.fsync(stream.fileno())
+    except FileExistsError:
+        prior=json.loads(intent_path.read_text(encoding="utf-8"))
+        if prior["run"]!=intent["run"] or prior["request"]!=request:
+            raise Halt("Pending order replay does not match the persisted intent.")
+        return dict(status="duplicate_blocked",order_send_attempted=False)
+    intent["submission"]=checked_send(run,request)
+    atomic(intent_path,intent)
+    return intent["submission"]
+
+
+def pending_snapshot(run,request,ticket):
+    ensure_trade_identity(run)
     positions,orders=owned_inventory(run)
-    if positions or orders:
-        raise Halt("Pending test did not return to an empty account.")
-    evidence["empty_after_pending_test"]=True
+    historical=mt5.history_orders_get(ticket=ticket) or ()
+    if len(historical)>1 or any(order.ticket!=ticket for order in (*historical,*orders)):
+        raise Halt("Pending order history returned an unexpected broker ticket.")
+    spec=mt5.symbol_info(request["symbol"])
+    if spec is None:
+        raise Halt("Pending order symbol specifications are unavailable.")
+    for order in (*historical,*orders):
+        if (order.symbol!=request["symbol"] or order.magic!=request["magic"] or
+                order.type!=request["type"] or order.type_time!=request["type_time"] or
+                not math.isclose(order.volume_initial,request["volume"],abs_tol=1e-9) or
+                any(abs(getattr(order,field)-request[price])>spec.trade_tick_size/2
+                    for field,price in (("price_open","price"),("sl","sl"),("tp","tp")))):
+            raise Halt("Broker pending order identity or protection did not match its intent.")
+    # The installed MT5 bridge can reject history_deals_get(ticket=...). Use
+    # the broker's position ID, then match the entry's order ticket explicitly.
+    candidate_ids={order.position_id for order in historical if order.position_id}
+    candidate_ids.update(position.identifier for position in positions)
+    if len(candidate_ids)>1:
+        raise Halt("Broker history and live exposure disagree on the pending position ID.")
+    entries=[]
+    broker_deals=mt5.history_deals_get(position=next(iter(candidate_ids))) if candidate_ids else ()
+    for deal in broker_deals or ():
+        if deal.order!=ticket:
+            continue
+        if (deal.symbol!=request["symbol"] or deal.magic!=request["magic"] or
+                deal.entry!=mt5.DEAL_ENTRY_IN or deal.type!=mt5.DEAL_TYPE_BUY or not deal.position_id):
+            raise Halt("Broker deal did not match the pending order's opening execution.")
+        entries.append(deal)
+    if broker_deals and not entries:
+        raise Halt("The broker-attributed position has no deal matching the accepted pending order.")
+    position_ids={deal.position_id for deal in entries}
+    if len(position_ids)>1 or len({deal.ticket for deal in entries})!=len(entries):
+        raise Halt("Pending order history did not resolve to one unique position.")
+    if sum(deal.volume for deal in entries)>request["volume"]+1e-9 or len(positions)>1:
+        raise Halt("Pending order execution exceeded the authorized fixture exposure.")
+    if positions and position_ids and positions[0].identifier not in position_ids:
+        raise Halt("Live position does not match the broker-attributed execution.")
+    if historical and position_ids and historical[0].position_id not in position_ids:
+        raise Halt("Archived pending order and entry deals disagree on position attribution.")
+    position=positions[0] if positions and position_ids else None
+    if position:
+        positions_protected(run,request if not orders else None)
+        if any(abs(getattr(position,level)-request[level])>spec.trade_tick_size/2 for level in ("sl","tp")):
+            raise Halt("The broker position did not retain the pending order's SL and TP.")
+    return historical,orders,entries,position,bool(positions)
 
 
-def broker_ops(run,proof):
+def pending_broker(run,proof,output,observation=24,restart_active=False):
+    guard_isolated(run)
+    intent_path=output/"pending-intent.json"
+    with connect(run,trade=True):
+        request,reason=plan(run,"EURUSD",pending=True)
+        if request is None:
+            proof["pending"]={"status":reason}
+            return
+        if any(owned_inventory(run)):
+            raise Halt("Pending test requires a flat isolated account before submission.")
+        evidence=proof["pending"]=submit_pending(run,intent_path,request)
+        evidence.update(expiration_mode="day",observation_seconds=observation,
+                        entry=request["price"],sl=request["sl"],tp=request["tp"],activation_confirmed=False)
+        ticket=evidence.get("order")
+        if evidence["status"]=="broker_check_rejected":
+            return
+        if evidence["status"]!="accepted" or not ticket:
+            raise Halt("Pending submission could not be tied to an accepted broker ticket.")
+        end=time.monotonic()+observation
+        evidence["broker_pending_confirmed"]=False
+        while True:
+            historical,orders,entries,position,has_position=pending_snapshot(run,request,ticket)
+            evidence["broker_pending_confirmed"]|=bool(orders)
+            if (historical and (entries or historical[0].state in (mt5.ORDER_STATE_CANCELED,mt5.ORDER_STATE_EXPIRED))) or time.monotonic()>=end:
+                break
+            time.sleep(.25)
+        if orders:
+            guard_isolated(run)
+            ensure_trade_identity(run)
+            result=mt5.order_send(dict(action=mt5.TRADE_ACTION_REMOVE,order=ticket,magic=request["magic"]))
+            evidence["cancel_retcode"]=result.retcode if result else None
+        confirmation=time.monotonic()+5
+        while not historical or orders or (has_position and not position):
+            if time.monotonic()>=confirmation:
+                raise Halt("Pending order did not reconcile against its exact ticket before cleanup.")
+            time.sleep(.25)
+            historical,orders,entries,position,has_position=pending_snapshot(run,request,ticket)
+        evidence.update(order_state=historical[0].state,activation_confirmed=bool(entries),
+                        entry_deals=[deal.ticket for deal in entries],live_protection_confirmed=bool(position))
+        if not entries:
+            if historical[0].state not in (mt5.ORDER_STATE_CANCELED,mt5.ORDER_STATE_EXPIRED):
+                raise Halt("The pending order ended without an attributable entry or cancellation.")
+            evidence.update(outcome="unfilled",empty_after_pending_test=True)
+            return
+        position_id=entries[0].position_id
+        evidence.update(outcome="activated",position_id=position_id,
+                        executed_volume=round(sum(deal.volume for deal in entries),8))
+        intent=json.loads(intent_path.read_text(encoding="utf-8"))
+        atomic(intent_path,intent|dict(position_id=position_id,entry_deals=evidence["entry_deals"]))
+    if position and restart_active:
+        guard_isolated(run)
+        evidence["restart"]=launch(run,output,"pending_restart",arm=True)
     guard_isolated(run)
     with connect(run,trade=True):
+        persisted=json.loads(intent_path.read_text(encoding="utf-8"))
+        if persisted["run"]!=run["tag"] or persisted["submission"]["order"]!=ticket:
+            raise Halt("Pending recovery state no longer matches its original request and broker ticket.")
+        _,_,entries,position,_=pending_snapshot(run,persisted["request"],persisted["submission"]["order"])
+        evidence["same_protected_position_after_restart"]=bool(restart_active and evidence.get("restart") and
+                                                                position and position.identifier==persisted["position_id"])
+        if sorted(deal.ticket for deal in entries)!=sorted(persisted["entry_deals"]):
+            raise Halt("Pending execution history changed before duplicate replay.")
+        evidence["duplicate_replay"]=submit_pending(run,intent_path,persisted["request"])
+        _,_,after,position,_=pending_snapshot(run,persisted["request"],ticket)
+        if (evidence["duplicate_replay"]["status"]!="duplicate_blocked" or
+                sorted(deal.ticket for deal in after)!=sorted(persisted["entry_deals"])):
+            raise Halt("Duplicate replay did not preserve the original broker entry deals.")
+        evidence["duplicate_entry_prevented"]=True
+        if position:
+            evidence["filled_position_close"]=direct_close(run,position,position.volume)
+        reconcile=time.monotonic()+5
+        while True:
+            exits=[deal for deal in mt5.history_deals_get(position=position_id) or () if
+                   deal.position_id==position_id and deal.symbol==request["symbol"] and
+                   deal.magic==request["magic"] and deal.entry==mt5.DEAL_ENTRY_OUT]
+            exit_volume=round(sum(deal.volume for deal in exits),8)
+            if exit_volume==evidence["executed_volume"] or time.monotonic()>=reconcile:
+                break
+            time.sleep(.25)
+        evidence.update(reconciled_exit_deals=[deal.ticket for deal in exits],reconciled_exit_volume=exit_volume,
+                        closing_execution_reconciled=exit_volume==evidence["executed_volume"])
+        if any(owned_inventory(run)):
+            raise Halt("Pending test did not return to an empty account.")
+        evidence["empty_after_pending_test"]=True
+
+
+def broker_ops(run,proof,output):
+    guard_isolated(run)
+    pending_broker(run,proof,output)
+    with connect(run,trade=True):
         owned_inventory(run)
-        pending_broker(run,proof)
         request,reason=plan(run,"EURUSD")
         if request is None:
             proof["minimum_lot"]={"status":reason}
@@ -863,7 +1200,10 @@ def main():
     parser.add_argument("--fixture",type=Path)
     parser.add_argument("--private-run",type=Path)
     parser.add_argument("--skip-proxy-probe",action="store_true",help="Skip the already recorded proxy connectivity attempt.")
-    parser.add_argument("--pending-only",action="store_true",help="Run only the protected pending-order broker test.")
+    scope=parser.add_mutually_exclusive_group()
+    scope.add_argument("--pending-only",action="store_true",help="Observe one protected pending order for up to 120 seconds and recover any live fill after a terminal restart.")
+    scope.add_argument("--network-only",action="store_true",help="Request UAC and run only the MT5-scoped connectivity test.")
+    parser.add_argument("--network-fault",action="store_true",help="Also run the scoped outage before a pending-only test.")
     parser.add_argument("--report",type=Path,required=True)
     args=parser.parse_args()
     args.report.parent.mkdir(parents=True,exist_ok=True)
@@ -879,6 +1219,10 @@ def main():
         return
     if args.mode=="execute" and (not args.fixture or not args.fixture.is_file()):
         parser.error("Compile and supply the protected demo maintenance fixture first.")
+    if args.network_fault and (args.mode!="execute" or not args.pending_only):
+        parser.error("Network fault requires execution with --pending-only.")
+    if args.network_only and args.mode!="execute":
+        parser.error("Network-only requires execution mode.")
     tag="TR"+uuid.uuid4().hex[:6]
     output=PRIVATE/tag
     output.mkdir(parents=True)
@@ -889,9 +1233,19 @@ def main():
     journal=output/"maintenance.json";atomic(journal,run)
     atomic(args.report,proof)
     if args.mode=="backup": print(f"Backup verified under private run {tag}.");return
+    network=None
     try:
         if preflight["open_positions"] or preflight["pending_orders"]:
             raise Halt("Original positions or pending orders exist. They were untouched.")
+        if args.network_fault or args.network_only:
+            try:
+                network=network_helper(run,output)
+                proof["tests"]["connection_outage"]={"probe":"aborted_filter_transaction_verified"}
+            except Halt as error:
+                proof["tests"]["connection_outage"]={"outcome":"helper_preflight_blocked","reason":str(error)}
+            atomic(args.report,proof)
+            if args.network_only and network is None:
+                raise Halt("Connectivity preflight failed before suspension. The original environment was untouched.")
         suspend(run,journal)
         maintenance_profile(run)
         run["terminal_changed"]=True;atomic(journal,run)
@@ -902,9 +1256,13 @@ def main():
             raise Halt("The read-only native audit did not confirm runtime chart isolation.")
         guard_isolated(run); all_empty(run)
         proof["maintenance_started"]=True;atomic(args.report,proof)
-        if args.pending_only:
-            with connect(run,trade=True):
-                pending_broker(run,results)
+        if args.pending_only or args.network_only:
+            if network:
+                connectivity_broker(run,output,args.fixture.resolve(),network,results["connection_outage"])
+                atomic(args.report,proof)
+                all_empty(run)
+            if args.pending_only:
+                pending_broker(run,results,output,observation=120,restart_active=True)
             proof["status"]="maintenance_completed"
             return
         results["native_market"]=native_run(run,output,args.fixture.resolve(),0,"native_open")
@@ -946,11 +1304,13 @@ def main():
                    if key in results),{})
         if last.get("status")=="no_fixture_result" or last.get("details","").startswith("running_chart_isolation_failed"):
             raise Halt("The most recent terminal launch did not verify runtime isolation.")
-        broker_ops(run,results)
+        broker_ops(run,results,output)
         proof["status"]="maintenance_completed"
     except (Halt,psutil.Error,OSError,ValueError) as error:
         proof["status"]="blocked_or_partial";proof["reason"]=str(error)
     finally:
+        if network:
+            (network/"block-release.request").touch()
         try:
             if run["disabled"] or run["suspended"] or run["terminal_changed"]:
                 restore(run,output,journal,proof)

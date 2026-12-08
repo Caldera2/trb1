@@ -1,0 +1,909 @@
+{
+  "schema_version": 1,
+  "archive_status_date": "2026-12-08",
+  "strategy_baseline": "5852791",
+  "prior_infrastructure_commit": "b3102d6",
+  "protocol": "CROSS_BROKER_PREREGISTRATION.md",
+  "holdout_start_utc": "2026-12-01T00:00:00Z",
+  "holdout_opened": false,
+  "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD",
+    "XAGUSD"
+  ],
+  "detectors": 21,
+  "exness_raw_spread": [
+    {
+      "schema_version": 1,
+      "provider": "Exness Raw Spread",
+      "symbol": "EURUSD",
+      "month": "2026-02",
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD_Raw_Spread/2026/02/Exness_EURUSD_Raw_Spread_2026_02.zip",
+      "chunk_bytes": 4194304,
+      "etag": "\"69a247b7-60db54\"",
+      "archive_bytes": 6347604,
+      "range_ledger_sha256": "3ded8be8162c5ba9e4e88014df37875f53a6e349df53fc56fd4daa8177299fac",
+      "zip_crc_verified": true,
+      "source_clock": "UTC-normalized explicit-offset provider timestamps",
+      "record_layout": "<qdd",
+      "native_headway_execution_evidence": false,
+      "contract_terms": {
+        "status": "not_verified_for_source_month",
+        "provider": "Exness Raw Spread",
+        "symbol": "EURUSD",
+        "source_month": "2026-02",
+        "contract_size": null,
+        "minimum_lot": null,
+        "trading_hours": null,
+        "commission_per_lot_per_side": null,
+        "commission_currency": null
+      },
+      "package": "Exness_EURUSD_Raw_Spread_2026_02.zip",
+      "tape": "Exness_EURUSD_Raw_Spread_2026_02.q24",
+      "package_sha256": "9667a53dffe9247b655f7620c1f93e0ea9711ef7a1b449e6b3ffd971ac1b6911",
+      "normalized_sha256": "fff6f5b4246a76b2cf5672e2ebb66fcf08c0a6e4403ed526c1b110421c2abe24",
+      "ticks": 964357,
+      "first_utc_msc": 1769983520255,
+      "last_utc_msc": 1772229536272,
+      "utc_date_tick_counts": {
+        "2026-02-01": 4426,
+        "2026-02-02": 88997,
+        "2026-02-03": 54975,
+        "2026-02-04": 53966,
+        "2026-02-05": 61046,
+        "2026-02-06": 38846,
+        "2026-02-08": 2478,
+        "2026-02-09": 52649,
+        "2026-02-10": 45612,
+        "2026-02-11": 60390,
+        "2026-02-12": 50939,
+        "2026-02-13": 43317,
+        "2026-02-15": 1414,
+        "2026-02-16": 23164,
+        "2026-02-17": 38934,
+        "2026-02-18": 35695,
+        "2026-02-19": 41741,
+        "2026-02-20": 56649,
+        "2026-02-22": 3200,
+        "2026-02-23": 45995,
+        "2026-02-24": 38653,
+        "2026-02-25": 37692,
+        "2026-02-26": 40291,
+        "2026-02-27": 43288
+      },
+      "median_spread_price": 0.0,
+      "p90_spread_price": 0.0,
+      "rejected_bad_quotes": 0,
+      "coverage": {
+        "threshold_msc": 300000,
+        "observed_gap_count": 6,
+        "largest_observed_gap_msc": 173497425,
+        "gap_file": "gaps.csv",
+        "gap_sha256": "1350dc4ecdd4f34f15c8fe233be27131d647dd7a63775d7b9cd9451971c1fc98",
+        "definition": "Elapsed time between adjacent quotes. Includes market closures.",
+        "requested_first_utc_msc": 1769904000000,
+        "requested_exclusive_end_utc_msc": 1772323200000,
+        "missing_utc_weekdays": []
+      },
+      "status": "verified_quote_archive",
+      "verified_http_ranges": [
+        {
+          "start": 0,
+          "end": 4194303,
+          "sha256": "c9aab69dec60f235be2d9e20664a2bf2326541ebfdca2b6b277bd4b792513816"
+        },
+        {
+          "start": 4194304,
+          "end": 6347603,
+          "sha256": "5b4efed7a6952b85c6d106f4446671f20667b4bc680742adec25116cb10564dc"
+        }
+      ],
+      "zero_spread_quotes": 953180,
+      "positive_spread_quotes": 11177,
+      "zero_spread_fraction": 0.988409893846366,
+      "local_custody": ".validation/cross-broker-dec08/exness_raw_spread/EURUSD/2026-02"
+    },
+    {
+      "schema_version": 1,
+      "provider": "Exness Raw Spread",
+      "symbol": "EURUSD",
+      "month": "2026-07",
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD_Raw_Spread/2026/07/Exness_EURUSD_Raw_Spread_2026_07.zip",
+      "chunk_bytes": 4194304,
+      "etag": "\"6a6d4eb7-5beb1e\"",
+      "archive_bytes": 6023966,
+      "range_ledger_sha256": "3b085e3249eb54f492f4c863c96928eab49ed2e15130aa00d6f639f27d62cbd5",
+      "zip_crc_verified": true,
+      "source_clock": "UTC-normalized explicit-offset provider timestamps",
+      "record_layout": "<qdd",
+      "native_headway_execution_evidence": false,
+      "contract_terms": {
+        "status": "not_verified_for_source_month",
+        "provider": "Exness Raw Spread",
+        "symbol": "EURUSD",
+        "source_month": "2026-07",
+        "contract_size": null,
+        "minimum_lot": null,
+        "trading_hours": null,
+        "commission_per_lot_per_side": null,
+        "commission_currency": null
+      },
+      "package": "Exness_EURUSD_Raw_Spread_2026_07.zip",
+      "tape": "Exness_EURUSD_Raw_Spread_2026_07.q24",
+      "package_sha256": "6555ef250312154ed7ea4b31e486299f1bdb211c66b157e2d1d31954ee3a1e7c",
+      "normalized_sha256": "3a060af6e192a3b0842d84b4eee79bf0aefc2062b320c722c91876e947889477",
+      "ticks": 912519,
+      "first_utc_msc": 1782864001152,
+      "last_utc_msc": 1785531539846,
+      "utc_date_tick_counts": {
+        "2026-07-01": 43959,
+        "2026-07-02": 54241,
+        "2026-07-03": 27687,
+        "2026-07-05": 1485,
+        "2026-07-06": 32207,
+        "2026-07-07": 35992,
+        "2026-07-08": 49558,
+        "2026-07-09": 32594,
+        "2026-07-10": 37012,
+        "2026-07-12": 2656,
+        "2026-07-13": 44914,
+        "2026-07-14": 51387,
+        "2026-07-15": 42284,
+        "2026-07-16": 35836,
+        "2026-07-17": 31543,
+        "2026-07-19": 2074,
+        "2026-07-20": 31271,
+        "2026-07-21": 28113,
+        "2026-07-22": 30084,
+        "2026-07-23": 37836,
+        "2026-07-24": 30748,
+        "2026-07-26": 2502,
+        "2026-07-27": 34299,
+        "2026-07-28": 30368,
+        "2026-07-29": 48948,
+        "2026-07-30": 54690,
+        "2026-07-31": 58231
+      },
+      "median_spread_price": 0.0,
+      "p90_spread_price": 0.0,
+      "rejected_bad_quotes": 0,
+      "coverage": {
+        "threshold_msc": 300000,
+        "observed_gap_count": 8,
+        "largest_observed_gap_msc": 173175399,
+        "gap_file": "gaps.csv",
+        "gap_sha256": "f7c0992d55470e9df7760c994a1c1f777a87a572ee2e121c3778e9fa2027c289",
+        "definition": "Elapsed time between adjacent quotes. Includes market closures.",
+        "requested_first_utc_msc": 1782864000000,
+        "requested_exclusive_end_utc_msc": 1785542400000,
+        "missing_utc_weekdays": []
+      },
+      "status": "verified_quote_archive",
+      "verified_http_ranges": [
+        {
+          "start": 0,
+          "end": 4194303,
+          "sha256": "171e6b353f243c6b54bd4f897f5ffaaf8358e6119dcf92e71851a678caf4d5e0"
+        },
+        {
+          "start": 4194304,
+          "end": 6023965,
+          "sha256": "856fecb8d2a8c8b48b1987bcac97105b5c89159ccd5aec36ddc330d66fb1d3ba"
+        }
+      ],
+      "zero_spread_quotes": 900709,
+      "positive_spread_quotes": 11810,
+      "zero_spread_fraction": 0.9870578037279224,
+      "local_custody": ".validation/cross-broker-dec08/exness_raw_spread/EURUSD/2026-07"
+    },
+    {
+      "schema_version": 1,
+      "provider": "Exness Raw Spread",
+      "symbol": "GBPUSD",
+      "month": "2026-02",
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD_Raw_Spread/2026/02/Exness_GBPUSD_Raw_Spread_2026_02.zip",
+      "chunk_bytes": 4194304,
+      "etag": "\"69a247b9-86ba64\"",
+      "archive_bytes": 8829540,
+      "range_ledger_sha256": "7b8d2739a6058f4f6adeeff774c7e46de3dcb62bd5af9e9a53506fa5c6868325",
+      "zip_crc_verified": true,
+      "source_clock": "UTC-normalized explicit-offset provider timestamps",
+      "record_layout": "<qdd",
+      "native_headway_execution_evidence": false,
+      "contract_terms": {
+        "status": "not_verified_for_source_month",
+        "provider": "Exness Raw Spread",
+        "symbol": "GBPUSD",
+        "source_month": "2026-02",
+        "contract_size": null,
+        "minimum_lot": null,
+        "trading_hours": null,
+        "commission_per_lot_per_side": null,
+        "commission_currency": null
+      },
+      "package": "Exness_GBPUSD_Raw_Spread_2026_02.zip",
+      "tape": "Exness_GBPUSD_Raw_Spread_2026_02.q24",
+      "package_sha256": "94b3807ce5ca5aacc1113d7b66327a14d95e4df2f4d34f12f8e2cd299479926a",
+      "normalized_sha256": "7b52a99d19f51fb2eb8d1d10ec244560765f8c5ee8ea7f2b1e4bec0befd20af3",
+      "ticks": 1335651,
+      "first_utc_msc": 1769983726492,
+      "last_utc_msc": 1772229536750,
+      "utc_date_tick_counts": {
+        "2026-02-01": 5710,
+        "2026-02-02": 105734,
+        "2026-02-03": 73092,
+        "2026-02-04": 71751,
+        "2026-02-05": 94875,
+        "2026-02-06": 56583,
+        "2026-02-08": 3245,
+        "2026-02-09": 81531,
+        "2026-02-10": 60292,
+        "2026-02-11": 77887,
+        "2026-02-12": 67492,
+        "2026-02-13": 62939,
+        "2026-02-15": 2657,
+        "2026-02-16": 33397,
+        "2026-02-17": 60237,
+        "2026-02-18": 48472,
+        "2026-02-19": 55019,
+        "2026-02-20": 78406,
+        "2026-02-22": 3242,
+        "2026-02-23": 59933,
+        "2026-02-24": 53328,
+        "2026-02-25": 55911,
+        "2026-02-26": 58406,
+        "2026-02-27": 65512
+      },
+      "median_spread_price": 0.0,
+      "p90_spread_price": 0.0,
+      "rejected_bad_quotes": 0,
+      "coverage": {
+        "threshold_msc": 300000,
+        "observed_gap_count": 9,
+        "largest_observed_gap_msc": 173207193,
+        "gap_file": "gaps.csv",
+        "gap_sha256": "0e327254f99a6d530d257fa3480958ba3db5da3e2b82cb9bcbd916d1e15c31c0",
+        "definition": "Elapsed time between adjacent quotes. Includes market closures.",
+        "requested_first_utc_msc": 1769904000000,
+        "requested_exclusive_end_utc_msc": 1772323200000,
+        "missing_utc_weekdays": []
+      },
+      "status": "verified_quote_archive",
+      "verified_http_ranges": [
+        {
+          "start": 0,
+          "end": 4194303,
+          "sha256": "92b313a3832577d0b753abc4f69a42965b6299fcca961717d48300f0264a762d"
+        },
+        {
+          "start": 4194304,
+          "end": 8388607,
+          "sha256": "0f41f3198c08f510d2d0732e31e11f5f1aaa68a568551d129496cb4cc3cd08b0"
+        },
+        {
+          "start": 8388608,
+          "end": 8829539,
+          "sha256": "da5659909296a3f41678761e340d888e6f1c490878cf5a18abe8c1b5eea64d32"
+        }
+      ],
+      "zero_spread_quotes": 1309021,
+      "positive_spread_quotes": 26630,
+      "zero_spread_fraction": 0.9800621569556718,
+      "local_custody": ".validation/cross-broker-dec08/exness_raw_spread/GBPUSD/2026-02"
+    },
+    {
+      "schema_version": 1,
+      "provider": "Exness Raw Spread",
+      "symbol": "USDJPY",
+      "month": "2026-02",
+      "url": "https://ticks.ex2archive.com/ticks/USDJPY_Raw_Spread/2026/02/Exness_USDJPY_Raw_Spread_2026_02.zip",
+      "chunk_bytes": 4194304,
+      "etag": "\"69a247c5-a39ff7\"",
+      "archive_bytes": 10723319,
+      "range_ledger_sha256": "a39fc00268731f6c9f697971b18bb356d4815373fefb75bbb0c8b5b9ff1edd3f",
+      "zip_crc_verified": true,
+      "source_clock": "UTC-normalized explicit-offset provider timestamps",
+      "record_layout": "<qdd",
+      "native_headway_execution_evidence": false,
+      "contract_terms": {
+        "status": "not_verified_for_source_month",
+        "provider": "Exness Raw Spread",
+        "symbol": "USDJPY",
+        "source_month": "2026-02",
+        "contract_size": null,
+        "minimum_lot": null,
+        "trading_hours": null,
+        "commission_per_lot_per_side": null,
+        "commission_currency": null
+      },
+      "package": "Exness_USDJPY_Raw_Spread_2026_02.zip",
+      "tape": "Exness_USDJPY_Raw_Spread_2026_02.q24",
+      "package_sha256": "6c2ddfb01a9d1a2a2a7b72a85aff2a7cad90ad2d0edf5dea6de546307173d6a3",
+      "normalized_sha256": "ccfed0ebec49d17782c5698422196cf89d99cf7a53e9e91cf818e2f57277f326",
+      "ticks": 1619083,
+      "first_utc_msc": 1769983506741,
+      "last_utc_msc": 1772229538865,
+      "utc_date_tick_counts": {
+        "2026-02-01": 5466,
+        "2026-02-02": 111076,
+        "2026-02-03": 72369,
+        "2026-02-04": 67733,
+        "2026-02-05": 80510,
+        "2026-02-06": 61435,
+        "2026-02-08": 4951,
+        "2026-02-09": 101706,
+        "2026-02-10": 84311,
+        "2026-02-11": 126884,
+        "2026-02-12": 118178,
+        "2026-02-13": 89930,
+        "2026-02-15": 2186,
+        "2026-02-16": 41448,
+        "2026-02-17": 78243,
+        "2026-02-18": 65302,
+        "2026-02-19": 70234,
+        "2026-02-20": 84016,
+        "2026-02-22": 3323,
+        "2026-02-23": 66632,
+        "2026-02-24": 76924,
+        "2026-02-25": 75039,
+        "2026-02-26": 66111,
+        "2026-02-27": 65076
+      },
+      "median_spread_price": 0.0,
+      "p90_spread_price": 0.0,
+      "rejected_bad_quotes": 0,
+      "coverage": {
+        "threshold_msc": 300000,
+        "observed_gap_count": 13,
+        "largest_observed_gap_msc": 173240292,
+        "gap_file": "gaps.csv",
+        "gap_sha256": "1a8f35ced6a26eabaaa83cdd2214a80511ce125f9857dd555f769065768a4072",
+        "definition": "Elapsed time between adjacent quotes. Includes market closures.",
+        "requested_first_utc_msc": 1769904000000,
+        "requested_exclusive_end_utc_msc": 1772323200000,
+        "missing_utc_weekdays": []
+      },
+      "status": "verified_quote_archive",
+      "verified_http_ranges": [
+        {
+          "start": 0,
+          "end": 4194303,
+          "sha256": "c8d652a090fa477670acaa374181d8f62740e65f2f84d917fd607ce7572f4013"
+        },
+        {
+          "start": 4194304,
+          "end": 8388607,
+          "sha256": "82ac8e5c4c05866da994f599bf8c77b2f7acff60641fc8dbb77709cb7ae3d50a"
+        },
+        {
+          "start": 8388608,
+          "end": 10723318,
+          "sha256": "5fff90e0c393154c0f74fb1ebb9fa48d444b43e1c5f3a266e25af69e54f17e79"
+        }
+      ],
+      "zero_spread_quotes": 1554440,
+      "positive_spread_quotes": 64643,
+      "zero_spread_fraction": 0.9600743136701454,
+      "local_custody": ".validation/cross-broker-dec08/exness_raw_spread/USDJPY/2026-02"
+    },
+    {
+      "schema_version": 1,
+      "provider": "Exness Raw Spread",
+      "symbol": "XAGUSD",
+      "month": "2026-02",
+      "url": "https://ticks.ex2archive.com/ticks/XAGUSD_Raw_Spread/2026/02/Exness_XAGUSD_Raw_Spread_2026_02.zip",
+      "chunk_bytes": 4194304,
+      "etag": "\"69a247c9-1cf1ec0\"",
+      "archive_bytes": 30351040,
+      "range_ledger_sha256": "d2d03f6c575de6e54c60a56e272482157d04bf595a9d21bf35f7c8e5888f38ad",
+      "zip_crc_verified": true,
+      "source_clock": "UTC-normalized explicit-offset provider timestamps",
+      "record_layout": "<qdd",
+      "native_headway_execution_evidence": false,
+      "contract_terms": {
+        "status": "not_verified_for_source_month",
+        "provider": "Exness Raw Spread",
+        "symbol": "XAGUSD",
+        "source_month": "2026-02",
+        "contract_size": null,
+        "minimum_lot": null,
+        "trading_hours": null,
+        "commission_per_lot_per_side": null,
+        "commission_currency": null
+      },
+      "package": "Exness_XAGUSD_Raw_Spread_2026_02.zip",
+      "tape": "Exness_XAGUSD_Raw_Spread_2026_02.q24",
+      "package_sha256": "5b1c83e964d56e7bd08c7cd8d212c05849fbdc19b98dda9ceda022857c1d07ad",
+      "normalized_sha256": "9cfa4dee45a5a0ac935c21b044051d4ce31436605aab044480527989668e425e",
+      "ticks": 3958634,
+      "first_utc_msc": 1769987300598,
+      "last_utc_msc": 1772229478192,
+      "utc_date_tick_counts": {
+        "2026-02-01": 17897,
+        "2026-02-02": 640141,
+        "2026-02-03": 328826,
+        "2026-02-04": 212149,
+        "2026-02-05": 412510,
+        "2026-02-06": 220719,
+        "2026-02-08": 6011,
+        "2026-02-09": 153346,
+        "2026-02-10": 130416,
+        "2026-02-11": 132403,
+        "2026-02-12": 183016,
+        "2026-02-13": 146943,
+        "2026-02-15": 3381,
+        "2026-02-16": 61235,
+        "2026-02-17": 142978,
+        "2026-02-18": 111761,
+        "2026-02-19": 111085,
+        "2026-02-20": 134549,
+        "2026-02-22": 4439,
+        "2026-02-23": 118352,
+        "2026-02-24": 161045,
+        "2026-02-25": 149876,
+        "2026-02-26": 198934,
+        "2026-02-27": 176622
+      },
+      "median_spread_price": 0.027999999999991587,
+      "p90_spread_price": 0.028000000000005798,
+      "rejected_bad_quotes": 0,
+      "coverage": {
+        "threshold_msc": 300000,
+        "observed_gap_count": 21,
+        "largest_observed_gap_msc": 176882519,
+        "gap_file": "gaps.csv",
+        "gap_sha256": "5555372e9e2bd02e97fc3b2ac511e9cc45ec3c9cf22837460b761a8674368cba",
+        "definition": "Elapsed time between adjacent quotes. Includes market closures.",
+        "requested_first_utc_msc": 1769904000000,
+        "requested_exclusive_end_utc_msc": 1772323200000,
+        "missing_utc_weekdays": []
+      },
+      "status": "verified_quote_archive",
+      "verified_http_ranges": [
+        {
+          "start": 0,
+          "end": 4194303,
+          "sha256": "c38e9505ed1156834c9ed6f7e66afd97b15dc5433c5147e5b05efb37efb4501a"
+        },
+        {
+          "start": 4194304,
+          "end": 8388607,
+          "sha256": "f57eaa8cbc42cc5a7aca1c6291525c507b094d0380f30dc80023646c7ac2f93e"
+        },
+        {
+          "start": 8388608,
+          "end": 12582911,
+          "sha256": "8e6a86b4ac2f46ff4875517398d0ecc04c1148da2a660c85620c2d1d0e14ed91"
+        },
+        {
+          "start": 12582912,
+          "end": 16777215,
+          "sha256": "534a143c8234ada1255ee815084dec422f8919b6173d88e0cde6603a93b98781"
+        },
+        {
+          "start": 16777216,
+          "end": 20971519,
+          "sha256": "cecd0ff0693b536890fdc67775533846fba2b0dc91fe247fbc8f172c10f30b89"
+        },
+        {
+          "start": 20971520,
+          "end": 25165823,
+          "sha256": "235a78c59dcdeea51c3a266867fb85dab6913db970bda04af6d14848d8d905f0"
+        },
+        {
+          "start": 25165824,
+          "end": 29360127,
+          "sha256": "7135bf0ba42f79d17011d0f61cffd70a8484f44df5496ee99c14ce1e695d1d9a"
+        },
+        {
+          "start": 29360128,
+          "end": 30351039,
+          "sha256": "b5aed7568b540cfc09fcedc55515324e160c6a4423e6caf9197d544ba8d87d6b"
+        }
+      ],
+      "zero_spread_quotes": 0,
+      "positive_spread_quotes": 3958634,
+      "zero_spread_fraction": 0.0,
+      "local_custody": ".validation/cross-broker-dec08/exness_raw_spread/XAGUSD/2026-02"
+    },
+    {
+      "schema_version": 1,
+      "provider": "Exness Raw Spread",
+      "symbol": "XAUUSD",
+      "month": "2026-02",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD_Raw_Spread/2026/02/Exness_XAUUSD_Raw_Spread_2026_02.zip",
+      "chunk_bytes": 4194304,
+      "etag": "\"69a247ca-4b35343\"",
+      "archive_bytes": 78861123,
+      "range_ledger_sha256": "9cb099be0272b7a2d55551571f8023ae03ea92467a449f827f016221ee86d383",
+      "zip_crc_verified": true,
+      "source_clock": "UTC-normalized explicit-offset provider timestamps",
+      "record_layout": "<qdd",
+      "native_headway_execution_evidence": false,
+      "contract_terms": {
+        "status": "not_verified_for_source_month",
+        "provider": "Exness Raw Spread",
+        "symbol": "XAUUSD",
+        "source_month": "2026-02",
+        "contract_size": null,
+        "minimum_lot": null,
+        "trading_hours": null,
+        "commission_per_lot_per_side": null,
+        "commission_currency": null
+      },
+      "package": "Exness_XAUUSD_Raw_Spread_2026_02.zip",
+      "tape": "Exness_XAUUSD_Raw_Spread_2026_02.q24",
+      "package_sha256": "8577353efe9b52432b181c80722d210e773dd398c2712baf492de06828587d9d",
+      "normalized_sha256": "3e8e367315c5483646a51ecb07b1a50697517612b587b5360b3e9a44b42b9e10",
+      "ticks": 7997718,
+      "first_utc_msc": 1769986898465,
+      "last_utc_msc": 1772229478251,
+      "utc_date_tick_counts": {
+        "2026-02-01": 41050,
+        "2026-02-02": 1430388,
+        "2026-02-03": 745441,
+        "2026-02-04": 564634,
+        "2026-02-05": 825545,
+        "2026-02-06": 471027,
+        "2026-02-08": 13938,
+        "2026-02-09": 314731,
+        "2026-02-10": 296744,
+        "2026-02-11": 287077,
+        "2026-02-12": 392987,
+        "2026-02-13": 298594,
+        "2026-02-15": 10079,
+        "2026-02-16": 144378,
+        "2026-02-17": 324402,
+        "2026-02-18": 190826,
+        "2026-02-19": 185594,
+        "2026-02-20": 257786,
+        "2026-02-22": 11031,
+        "2026-02-23": 237642,
+        "2026-02-24": 271764,
+        "2026-02-25": 213565,
+        "2026-02-26": 243653,
+        "2026-02-27": 224842
+      },
+      "median_spread_price": 0.07700000000022555,
+      "p90_spread_price": 0.13700000000062573,
+      "rejected_bad_quotes": 0,
+      "coverage": {
+        "threshold_msc": 300000,
+        "observed_gap_count": 20,
+        "largest_observed_gap_msc": 176664540,
+        "gap_file": "gaps.csv",
+        "gap_sha256": "76f44002628842069fd6f1fd89098bcd089a733fbe8d2964f330ade1dd4623f0",
+        "definition": "Elapsed time between adjacent quotes. Includes market closures.",
+        "requested_first_utc_msc": 1769904000000,
+        "requested_exclusive_end_utc_msc": 1772323200000,
+        "missing_utc_weekdays": []
+      },
+      "status": "verified_quote_archive",
+      "verified_http_ranges": [
+        {
+          "start": 0,
+          "end": 4194303,
+          "sha256": "913582b6bb7b1936756c286d755336251a50a2b19b9365b2b1e53f39835baff4"
+        },
+        {
+          "start": 4194304,
+          "end": 8388607,
+          "sha256": "521c98ff0c83ee388677044d7c02250c56cbce3e190fdd2cc69f171b5b1e57e9"
+        },
+        {
+          "start": 8388608,
+          "end": 12582911,
+          "sha256": "f0cd35a52707d1f48c7d7ce77652ddfc8e2d1b4860a710998aab4e601928b3dd"
+        },
+        {
+          "start": 12582912,
+          "end": 16777215,
+          "sha256": "5559c87d1e67a11b14a29aec5b670c46fe1af2da41c22c1018c33965cd0b5891"
+        },
+        {
+          "start": 16777216,
+          "end": 20971519,
+          "sha256": "751f5f611931a6bdc7ad8aa8055306bcbf4ae79ac12ca90f21b07ca69f413d88"
+        },
+        {
+          "start": 20971520,
+          "end": 25165823,
+          "sha256": "dc555267132ad3d0c695835bb9edeeed821ac46f064e23e23151fd9dcc0e0e5c"
+        },
+        {
+          "start": 25165824,
+          "end": 29360127,
+          "sha256": "b6d0bcc146f2a88f5a8e7ab8a787e333bc2f593e8f4df5ef5a5b5c4c1d0da119"
+        },
+        {
+          "start": 29360128,
+          "end": 33554431,
+          "sha256": "8f86d124aea2f46f0b3ffff3a5f783574b9a2fa9f024885682181cd69089d261"
+        },
+        {
+          "start": 33554432,
+          "end": 37748735,
+          "sha256": "92ab6ac80754448b56dd7d10f20050b13185023f03aa0e8d0704f2ab119bffc3"
+        },
+        {
+          "start": 37748736,
+          "end": 41943039,
+          "sha256": "3974e147e515e3a202c2f44d7ad7ed932b895a31949c443c799b09f62fe60075"
+        },
+        {
+          "start": 41943040,
+          "end": 46137343,
+          "sha256": "aa5f17b3b94dab63a3cf41417b699dac7281aa58d1abcdabc050f3227e3a702b"
+        },
+        {
+          "start": 46137344,
+          "end": 50331647,
+          "sha256": "870f9d514a1562309a716850426154bea6465ae8542c64dde9dc1cdafd75826b"
+        },
+        {
+          "start": 50331648,
+          "end": 54525951,
+          "sha256": "4b9fc7504a2eed8485a65d73cc629dcb3b76a6305f0e2979ab86fed07d269326"
+        },
+        {
+          "start": 54525952,
+          "end": 58720255,
+          "sha256": "1aeb444a76562eeb3e17eeccc8c9b2d649476abc93e6a35f7c00ccf64e24e73e"
+        },
+        {
+          "start": 58720256,
+          "end": 62914559,
+          "sha256": "62331f997768a2dcfc9b4127eb9cde085d1c1a20c8a4a15b42f2475a023052e8"
+        },
+        {
+          "start": 62914560,
+          "end": 67108863,
+          "sha256": "6f52dfb9d36379a00a465736be6d01385f31c6f352782929cf8ecc746e149374"
+        },
+        {
+          "start": 67108864,
+          "end": 71303167,
+          "sha256": "4372f7f25771ba306daaffa8dd17f56797908456efe38b40521a96bc3de5886c"
+        },
+        {
+          "start": 71303168,
+          "end": 75497471,
+          "sha256": "25bccc420714a0da5053324b602fd867df4d572bdc349010e795c4ec8ef9cc4b"
+        },
+        {
+          "start": 75497472,
+          "end": 78861122,
+          "sha256": "aab4f8465bab0459b566550317d0adc905f8459a8a31f5825ea7d65bd2687c8a"
+        }
+      ],
+      "zero_spread_quotes": 0,
+      "positive_spread_quotes": 7997718,
+      "zero_spread_fraction": 0.0,
+      "local_custody": ".validation/cross-broker-dec08/exness_raw_spread/XAUUSD/2026-02"
+    }
+  ],
+  "exness_partial_archives": [],
+  "histdata_generic_ascii": [
+    {
+      "provider": "HistData",
+      "symbol": "EURUSD",
+      "source_month": "2026-02",
+      "source_clock": "fixed UTC-05:00",
+      "normalized_clock": "UTC Unix milliseconds",
+      "data_scope": "provider-separated; diagnostic only",
+      "status": "verified_quote_archive",
+      "archive_url": "https://www.histdata.com/download-free-forex-data/?/ascii/tick-data-quotes/eurusd/2026/2",
+      "package": "2026-02_EURUSD.zip",
+      "tape": "2026-02_EURUSD.q24",
+      "ticks": 1330124,
+      "first_utc_msc": 1769983200410,
+      "last_utc_msc": 1772229599033,
+      "utc_date_tick_counts": {
+        "2026-02-01": 6185,
+        "2026-02-02": 116933,
+        "2026-02-03": 77114,
+        "2026-02-04": 75468,
+        "2026-02-05": 82385,
+        "2026-02-06": 54586,
+        "2026-02-08": 3443,
+        "2026-02-09": 73060,
+        "2026-02-10": 63158,
+        "2026-02-11": 83004,
+        "2026-02-12": 75741,
+        "2026-02-13": 61077,
+        "2026-02-15": 1859,
+        "2026-02-16": 29326,
+        "2026-02-17": 55020,
+        "2026-02-18": 49303,
+        "2026-02-19": 56430,
+        "2026-02-20": 76965,
+        "2026-02-22": 4070,
+        "2026-02-23": 62851,
+        "2026-02-24": 51152,
+        "2026-02-25": 51021,
+        "2026-02-26": 56697,
+        "2026-02-27": 63276
+      },
+      "median_spread_price": 2.999999999997449e-05,
+      "p90_spread_price": 4.999999999988347e-05,
+      "package_sha256": "b5fc20a90f4ecc91d72671392710a152d9fd9e2bbd7f362a8ec0d8d36d6cac9d",
+      "normalized_sha256": "2bc0128a251dbfb910d698855b5ef0177b98c63800091ccbbd127f46a9035d1e",
+      "zip_crc_verified": true,
+      "zero_spread_quotes": 0,
+      "positive_spread_quotes": 1330124,
+      "zero_spread_fraction": 0.0,
+      "local_custody": ".validation/cross-broker-dec08/histdata",
+      "contract_terms_status": "unverified_executable_account_and_historical_terms"
+    },
+    {
+      "provider": "HistData",
+      "symbol": "XAUUSD",
+      "source_month": "2026-02",
+      "source_clock": "fixed UTC-05:00",
+      "normalized_clock": "UTC Unix milliseconds",
+      "data_scope": "provider-separated; diagnostic only",
+      "status": "unavailable",
+      "error": "Provider archive-transfer deadline exceeded."
+    },
+    {
+      "provider": "HistData",
+      "symbol": "XAGUSD",
+      "source_month": "2026-02",
+      "source_clock": "fixed UTC-05:00",
+      "normalized_clock": "UTC Unix milliseconds",
+      "data_scope": "provider-separated; diagnostic only",
+      "status": "unavailable",
+      "error": "Provider archive-transfer deadline exceeded."
+    },
+    {
+      "provider": "HistData",
+      "symbol": "EURUSD",
+      "source_month": "2026-07",
+      "source_clock": "fixed UTC-05:00",
+      "normalized_clock": "UTC Unix milliseconds",
+      "data_scope": "provider-separated; diagnostic only",
+      "status": "unavailable",
+      "error": "Nonmonotonic timestamp or invalid quote."
+    }
+  ],
+  "histdata_quarantine": [
+    {
+      "symbol": "EURUSD",
+      "source_month": "2026-07",
+      "raw_archive_crc_verified": true,
+      "archive_bytes": 5573051,
+      "archive_sha256": "ba434e57730d953d2d434ed606cdd6f98d313aa58c50f80af8f52da00de3592d",
+      "counts": {
+        "raw_rows": 1380788,
+        "nonmonotonic_timestamps": 203
+      },
+      "first_issue_occurrences": {
+        "nonmonotonic_timestamps": {
+          "one_based_row": 18360,
+          "archive_timestamp": "20260701 081500000"
+        }
+      },
+      "status": "quarantined_raw_only",
+      "local_custody": ".validation/cross-broker-dec08/histdata"
+    }
+  ],
+  "dukascopy_legacy_hourly_probes": [
+    {
+      "provider": "Dukascopy legacy hourly",
+      "symbol": "EURUSD",
+      "requested_hour_utc": "2026-02-11T12:00:00+00:00",
+      "url": "https://www.dukascopy.com/datafeed/EURUSD/2026/01/11/12h_ticks.bi5",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    },
+    {
+      "provider": "Dukascopy legacy hourly",
+      "symbol": "GBPUSD",
+      "requested_hour_utc": "2026-02-11T12:00:00+00:00",
+      "url": "https://www.dukascopy.com/datafeed/GBPUSD/2026/01/11/12h_ticks.bi5",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    },
+    {
+      "provider": "Dukascopy legacy hourly",
+      "symbol": "USDJPY",
+      "requested_hour_utc": "2026-02-11T12:00:00+00:00",
+      "url": "https://www.dukascopy.com/datafeed/USDJPY/2026/01/11/12h_ticks.bi5",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    },
+    {
+      "provider": "Dukascopy legacy hourly",
+      "symbol": "XAUUSD",
+      "requested_hour_utc": "2026-02-11T12:00:00+00:00",
+      "url": "https://www.dukascopy.com/datafeed/XAUUSD/2026/01/11/12h_ticks.bi5",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    },
+    {
+      "provider": "Dukascopy legacy hourly",
+      "symbol": "XAGUSD",
+      "requested_hour_utc": "2026-02-11T12:00:00+00:00",
+      "url": "https://www.dukascopy.com/datafeed/XAGUSD/2026/01/11/12h_ticks.bi5",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    },
+    {
+      "provider": "Dukascopy legacy hourly",
+      "symbol": "EURUSD",
+      "requested_hour_utc": "2026-02-11T12:00:00+00:00",
+      "url": "https://datafeed.dukascopy.com/datafeed/EURUSD/2026/01/11/12h_ticks.bi5",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    }
+  ],
+  "additional_access": {
+    "dukascopy_s3": {
+      "status": "access_not_enrolled",
+      "source": "https://wiki.dukascopy.com/en/development/data-export",
+      "requires": "Authenticated AWS Requester Pays access"
+    },
+    "truefx_integral": {
+      "status": "access_not_enrolled",
+      "source": "https://www.truefx.com/truefx-historical-downloads-2/",
+      "requires": "Provider sign-in for historical zip downloads"
+    }
+  },
+  "paired_calendar_upper_bound": [
+    {
+      "symbol": "EURUSD",
+      "source_month": "2026-02",
+      "providers": [
+        "Exness Raw Spread",
+        "HistData Generic ASCII ticks"
+      ],
+      "shared_utc_weekdays_with_quotes": [
+        "2026-02-02",
+        "2026-02-03",
+        "2026-02-04",
+        "2026-02-05",
+        "2026-02-06",
+        "2026-02-09",
+        "2026-02-10",
+        "2026-02-11",
+        "2026-02-12",
+        "2026-02-13",
+        "2026-02-16",
+        "2026-02-17",
+        "2026-02-18",
+        "2026-02-19",
+        "2026-02-20",
+        "2026-02-23",
+        "2026-02-24",
+        "2026-02-25",
+        "2026-02-26",
+        "2026-02-27"
+      ],
+      "utc_iso_weeks": [
+        "2026-W06",
+        "2026-W07",
+        "2026-W08",
+        "2026-W09"
+      ],
+      "complete_session_exposure_verified": false,
+      "enrolled_paired_dates": 0
+    }
+  ],
+  "archive_resume_checks": {
+    "Exness_XAUUSD_2026_02": {
+      "initial_verified_ranges": 16,
+      "new_ranges_on_resume": 3,
+      "total_ranges": 19,
+      "full_archive_verified": true
+    },
+    "Exness_EURUSD_2026_02": {
+      "new_ranges_on_completed_resume": 0,
+      "full_archive_verified": true
+    }
+  },
+  "outcome_replay_executed": false,
+  "primary_comparisons_admitted": 0,
+  "native_headway_rows_admitted": 0
+}

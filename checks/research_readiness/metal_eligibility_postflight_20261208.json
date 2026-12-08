@@ -1,0 +1,911 @@
+{
+  "start_utc": "2026-12-08T11:06:47.464545+00:00",
+  "end_utc": "2026-12-08T11:06:54.162069+00:00",
+  "server": "Headway-Demo",
+  "demo": true,
+  "order_submission": false,
+  "currency": "USD",
+  "equity": 1119.38,
+  "free_margin": 1119.38,
+  "fixture_risk_fraction": 0.001,
+  "instruments": {
+    "XAUUSD": {
+      "specifications": {
+        "point": 0.01,
+        "digits": 2,
+        "volume_min": 0.01,
+        "volume_step": 0.01,
+        "trade_contract_size": 100.0,
+        "trade_tick_size": 0.01,
+        "trade_tick_value": 1.0,
+        "trade_tick_value_profit": 1.0,
+        "trade_tick_value_loss": 1.0,
+        "trade_stops_level": 0,
+        "trade_freeze_level": 0,
+        "trade_mode": 4,
+        "filling_mode": 3,
+        "expiration_mode": 15
+      },
+      "quotes": [
+        {
+          "observed_utc": "2026-12-08T11:06:47.815854+00:00",
+          "broker_tick_time_msc": 1796735207078,
+          "bid": 3781.68,
+          "ask": 3781.99,
+          "spread": 0.31,
+          "spread_points": 31.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 3781.99,
+              "stop": 3780.43,
+              "target": 3785.11,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 3781.68,
+              "stop": 3783.24,
+              "target": 3778.56,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:48.171677+00:00",
+          "broker_tick_time_msc": 1796735207290,
+          "bid": 3781.66,
+          "ask": 3781.97,
+          "spread": 0.31,
+          "spread_points": 31.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 3781.97,
+              "stop": 3780.41,
+              "target": 3785.09,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 3781.66,
+              "stop": 3783.22,
+              "target": 3778.54,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:48.529877+00:00",
+          "broker_tick_time_msc": 1796735207724,
+          "bid": 3781.66,
+          "ask": 3781.97,
+          "spread": 0.31,
+          "spread_points": 31.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 3781.97,
+              "stop": 3780.41,
+              "target": 3785.09,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 3781.66,
+              "stop": 3783.22,
+              "target": 3778.54,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:49.239197+00:00",
+          "broker_tick_time_msc": 1796735208497,
+          "bid": 3781.67,
+          "ask": 3781.98,
+          "spread": 0.31,
+          "spread_points": 31.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 3781.98,
+              "stop": 3780.42,
+              "target": 3785.1,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 3781.67,
+              "stop": 3783.23,
+              "target": 3778.55,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:49.593308+00:00",
+          "broker_tick_time_msc": 1796735208876,
+          "bid": 3781.71,
+          "ask": 3782.02,
+          "spread": 0.31,
+          "spread_points": 31.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 3782.02,
+              "stop": 3780.46,
+              "target": 3785.14,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 3781.71,
+              "stop": 3783.27,
+              "target": 3778.59,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:50.298549+00:00",
+          "broker_tick_time_msc": 1796735209595,
+          "bid": 3781.78,
+          "ask": 3782.09,
+          "spread": 0.31,
+          "spread_points": 31.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 3782.09,
+              "stop": 3780.53,
+              "target": 3785.21,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 3781.78,
+              "stop": 3783.34,
+              "target": 3778.66,
+              "stop_distance": 1.56,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 1.5599999999997272,
+                "spread_to_two_r_reward": 1.3016666666664394,
+                "broker_clearance": 0.32999999999994545
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 1.56,
+              "protected_risk_at_deviation": 1.6099999999999999,
+              "required_margin": 3.7800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 3.7800000000000002,
+                "remaining_free_margin": 1115.6
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        }
+      ],
+      "limits": {
+        "max_spread_points": 85.0,
+        "max_spread_risk": 0.2,
+        "max_spread_reward": 0.12,
+        "portfolio_pct": 2.0,
+        "currency_pct": 1.0,
+        "metal_pct": 1.0,
+        "positions": 3.0
+      }
+    },
+    "XAGUSD": {
+      "specifications": {
+        "point": 0.001,
+        "digits": 3,
+        "volume_min": 0.01,
+        "volume_step": 0.01,
+        "trade_contract_size": 5000.0,
+        "trade_tick_size": 0.001,
+        "trade_tick_value": 5.0,
+        "trade_tick_value_profit": 5.0,
+        "trade_tick_value_loss": 5.0,
+        "trade_stops_level": 0,
+        "trade_freeze_level": 0,
+        "trade_mode": 4,
+        "filling_mode": 3,
+        "expiration_mode": 15
+      },
+      "quotes": [
+        {
+          "observed_utc": "2026-12-08T11:06:47.819295+00:00",
+          "broker_tick_time_msc": 1796735207053,
+          "bid": 45.589,
+          "ask": 45.605,
+          "spread": 0.016,
+          "spread_points": 16.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 45.605,
+              "stop": 45.524,
+              "target": 45.767,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 45.589,
+              "stop": 45.67,
+              "target": 45.427,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:48.175981+00:00",
+          "broker_tick_time_msc": 1796735207402,
+          "bid": 45.59,
+          "ask": 45.606,
+          "spread": 0.016,
+          "spread_points": 16.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 45.606,
+              "stop": 45.525,
+              "target": 45.768,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 45.59,
+              "stop": 45.671,
+              "target": 45.428,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:48.533908+00:00",
+          "broker_tick_time_msc": 1796735207744,
+          "bid": 45.591,
+          "ask": 45.607,
+          "spread": 0.016,
+          "spread_points": 16.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 45.607,
+              "stop": 45.526,
+              "target": 45.769,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 45.591,
+              "stop": 45.672,
+              "target": 45.429,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:50.300559+00:00",
+          "broker_tick_time_msc": 1796735209429,
+          "bid": 45.593,
+          "ask": 45.609,
+          "spread": 0.016,
+          "spread_points": 16.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 45.609,
+              "stop": 45.528,
+              "target": 45.771,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 45.593,
+              "stop": 45.674,
+              "target": 45.431,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:53.457092+00:00",
+          "broker_tick_time_msc": 1796735212716,
+          "bid": 45.6,
+          "ask": 45.616,
+          "spread": 0.016,
+          "spread_points": 16.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 45.616,
+              "stop": 45.535,
+              "target": 45.778,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 45.6,
+              "stop": 45.681,
+              "target": 45.438,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        },
+        {
+          "observed_utc": "2026-12-08T11:06:53.809455+00:00",
+          "broker_tick_time_msc": 1796735212877,
+          "bid": 45.598,
+          "ask": 45.614,
+          "spread": 0.016,
+          "spread_points": 16.0,
+          "account_equity": 1119.38,
+          "account_free_margin": 1119.38,
+          "sides": [
+            {
+              "side": "buy",
+              "entry": 45.614,
+              "stop": 45.533,
+              "target": 45.776,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            },
+            {
+              "side": "sell_mirror",
+              "entry": 45.598,
+              "stop": 45.679,
+              "target": 45.436,
+              "stop_distance": 0.081,
+              "binding_distance": "spread_to_risk",
+              "minimum_distances": {
+                "spread_to_risk": 0.08099999999999119,
+                "spread_to_two_r_reward": 0.06766666666665933,
+                "broker_clearance": 0.01799999999999824
+              },
+              "permitted_deviation_points": 5,
+              "protected_risk": 4.05,
+              "protected_risk_at_deviation": 4.3,
+              "required_margin": 2.2800000000000002,
+              "fixture_risk_cap": 1.11938,
+              "order_check": {
+                "retcode": 0,
+                "comment": "Done",
+                "margin": 2.2800000000000002,
+                "remaining_free_margin": 1117.1
+              },
+              "eligible_at_snapshot": false,
+              "reasons": [
+                "minimum_protected_risk_exceeds_fixture_cap",
+                "maximum_deviation_risk_exceeds_fixture_cap"
+              ]
+            }
+          ]
+        }
+      ],
+      "limits": {
+        "max_spread_points": 45.0,
+        "max_spread_risk": 0.2,
+        "max_spread_reward": 0.12,
+        "portfolio_pct": 2.0,
+        "currency_pct": 1.0,
+        "metal_pct": 1.0,
+        "positions": 3.0
+      }
+    }
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "run": "TR97ba77",
+  "preflight": {
+    "demo": true,
+    "server": "Headway-Demo",
+    "connected": true,
+    "algo_enabled": true,
+    "external_submission_enabled": true,
+    "hedging": true,
+    "open_positions": [],
+    "pending_orders": [],
+    "charts": 54,
+    "attached": [
+      {
+        "file": "chart28.chr",
+        "symbol": "EURUSD",
+        "m5": true,
+        "attached": [
+          {
+            "name": "ORB_EA",
+            "path": "Experts\\ORB_EA.ex5",
+            "InpMagic": "26021201",
+            "settings_sha256": "3ea8c1d8b2a2ad39e07cb57d9d709f36a73904c0d8548f10be9f43bd4de98b27"
+          }
+        ]
+      },
+      {
+        "file": "chart29.chr",
+        "symbol": "GBPUSD",
+        "m5": true,
+        "attached": [
+          {
+            "name": "ORB_EA",
+            "path": "Experts\\ORB_EA.ex5",
+            "InpMagic": "26021202",
+            "settings_sha256": "1a62933d34d18d6587026ac5773e5a7fea0bddcf3c227713c60f092864424c91"
+          }
+        ]
+      },
+      {
+        "file": "chart30.chr",
+        "symbol": "USDJPY",
+        "m5": true,
+        "attached": [
+          {
+            "name": "ORB_EA",
+            "path": "Experts\\ORB_EA.ex5",
+            "InpMagic": "26021203",
+            "settings_sha256": "78369cedad25422af3e688f0104a6865ddb683a16186f13a12390178d3172515"
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "enabled": true,
+        "name": "MT5 Autonomous Demo Forward Scanner (Research)",
+        "state": "Running"
+      },
+      {
+        "enabled": true,
+        "name": "MT5 Demo Execution Consumer (Shadow)",
+        "state": "Running"
+      },
+      {
+        "enabled": true,
+        "name": "MT5 Natural Outcome Test Waiter (Demo)",
+        "state": "Running"
+      },
+      {
+        "enabled": true,
+        "name": "MT5 Demo Bot",
+        "state": "Running"
+      }
+    ],
+    "processes": {
+      "11620": {
+        "role": "MT5 Natural Outcome Test Waiter (Demo)",
+        "name": "powershell.exe",
+        "ppid": 2232,
+        "creation": 1796725362.039487
+      },
+      "11644": {
+        "role": "MT5 Demo Bot",
+        "name": "python.exe",
+        "ppid": 2232,
+        "creation": 1796725362.0697577
+      },
+      "11668": {
+        "role": "MT5 Demo Execution Consumer (Shadow)",
+        "name": "powershell.exe",
+        "ppid": 2232,
+        "creation": 1796725362.097639
+      },
+      "11824": {
+        "role": "MT5 Autonomous Demo Forward Scanner (Research)",
+        "name": "powershell.exe",
+        "ppid": 2232,
+        "creation": 1796725362.2294047
+      },
+      "16188": {
+        "role": "MT5 Natural Outcome Test Waiter (Demo)",
+        "name": "python.exe",
+        "ppid": 11620,
+        "creation": 1796725379.7534616
+      },
+      "16196": {
+        "role": "MT5 Demo Execution Consumer (Shadow)",
+        "name": "python.exe",
+        "ppid": 11668,
+        "creation": 1796725379.753538
+      },
+      "16204": {
+        "role": "MT5 Autonomous Demo Forward Scanner (Research)",
+        "name": "python.exe",
+        "ppid": 11824,
+        "creation": 1796725379.7585835
+      }
+    },
+    "backed_up_files": 80
+  },
+  "tests": {
+    "connection_outage": {
+      "outcome": "helper_preflight_blocked",
+      "reason": "Windows did not confirm the elevated MT5-only filter preflight."
+    },
+    "native_isolation": [
+      {
+        "stage": "terminal",
+        "status": "connected",
+        "pid": 23360,
+        "connected": true,
+        "algo": true
+      },
+      {
+        "utc": "2026.12.08 10:58:28",
+        "run": "TR97ba77",
+        "phase": "-1",
+        "symbol": "EURUSD",
+        "magic": "271943671",
+        "stage": "start",
+        "status": "STARTED",
+        "retcode": "0",
+        "ticket": "0",
+        "position_id": "0",
+        "setup": "0",
+        "sl": "0.00000",
+        "tp": "0.00000",
+        "volume": "0.00000000",
+        "order": "0",
+        "deal": "0",
+        "details": ""
+      },
+      {
+        "utc": "2026.12.08 10:58:31",
+        "run": "TR97ba77",
+        "phase": "-1",
+        "symbol": "EURUSD",
+        "magic": "271943671",
+        "stage": "result",
+        "status": "ISOLATION_CONFIRMED",
+        "retcode": "0",
+        "ticket": "0",
+        "position_id": "0",
+        "setup": "0",
+        "sl": "0.00000",
+        "tp": "0.00000",
+        "volume": "0.00000000",
+        "order": "0",
+        "deal": "0",
+        "details": "charts=2 eas=0 eurusd_m5=2 auto_trading=1"
+      }
+    ],
+    "pending": {
+      "status": "accepted",
+      "retcode": 10009,
+      "order": "broker-object-1",
+      "deal": 0,
+      "price": 0.0,
+      "volume": 0.01,
+      "expiration_mode": "day",
+      "observation_seconds": 120,
+      "entry": 1.08556,
+      "sl": 1.08515,
+      "tp": 1.08638,
+      "activation_confirmed": false,
+      "broker_pending_confirmed": true,
+      "post_run_reconciliation": {
+        "activation_confirmed": true,
+        "lookup": "archived_order_ticket_and_exact_position_deals",
+        "order": "broker-object-1",
+        "position_id": "broker-object-1",
+        "opening_deal": {
+          "deal": "deal-1",
+          "price": 1.08556,
+          "volume": 0.01,
+          "reason": 3
+        },
+        "closing_deal": {
+          "deal": "deal-2",
+          "price": 1.08555,
+          "volume": 0.01,
+          "reason": 3
+        },
+        "activation_milliseconds": 3158,
+        "order_protection_matched": {
+          "sl": 1.08515,
+          "tp": 1.08638
+        },
+        "live_position_sl_tp_not_rechecked": true,
+        "reconciled_exit_volume": 0.01,
+        "duplicate_replay": {
+          "status": "duplicate_blocked",
+          "order_send_attempted": false
+        },
+        "account_flat_after_restoration": true
+      }
+    }
+  },
+  "maintenance_started": true,
+  "status": "blocked_or_partial",
+  "reason": "Pending order did not reconcile against its exact ticket before cleanup.",
+  "cleanup": {
+    "owned_remaining": 0,
+    "foreign_remaining": 0
+  },
+  "restore_terminal": {
+    "pid": 12088,
+    "connected": true,
+    "algo": true,
+    "matched_ea_settings": true
+  },
+  "restore_tasks": [
+    {
+      "enabled": true,
+      "name": "MT5 Autonomous Demo Forward Scanner (Research)",
+      "state": "Running"
+    },
+    {
+      "enabled": true,
+      "name": "MT5 Demo Execution Consumer (Shadow)",
+      "state": "Running"
+    },
+    {
+      "enabled": true,
+      "name": "MT5 Natural Outcome Test Waiter (Demo)",
+      "state": "Running"
+    },
+    {
+      "enabled": true,
+      "name": "MT5 Demo Bot",
+      "state": "Running"
+    }
+  ],
+  "restore_processes": {
+    "11620": {
+      "role": "MT5 Natural Outcome Test Waiter (Demo)",
+      "name": "powershell.exe",
+      "ppid": 2232,
+      "creation": 1796725362.039487
+    },
+    "11644": {
+      "role": "MT5 Demo Bot",
+      "name": "python.exe",
+      "ppid": 2232,
+      "creation": 1796725362.0697577
+    },
+    "11668": {
+      "role": "MT5 Demo Execution Consumer (Shadow)",
+      "name": "powershell.exe",
+      "ppid": 2232,
+      "creation": 1796725362.097639
+    },
+    "11824": {
+      "role": "MT5 Autonomous Demo Forward Scanner (Research)",
+      "name": "powershell.exe",
+      "ppid": 2232,
+      "creation": 1796725362.2294047
+    },
+    "16188": {
+      "role": "MT5 Natural Outcome Test Waiter (Demo)",
+      "name": "python.exe",
+      "ppid": 11620,
+      "creation": 1796725379.7534616
+    },
+    "16196": {
+      "role": "MT5 Demo Execution Consumer (Shadow)",
+      "name": "python.exe",
+      "ppid": 11668,
+      "creation": 1796725379.753538
+    },
+    "16204": {
+      "role": "MT5 Autonomous Demo Forward Scanner (Research)",
+      "name": "python.exe",
+      "ppid": 11824,
+      "creation": 1796725379.7585835
+    }
+  },
+  "matching_resumed_workers": [
+    11620,
+    11644,
+    11668,
+    11824,
+    16188,
+    16196,
+    16204
+  ],
+  "independent_postflight": {
+    "utc": "2026-12-08T11:02:31.922822+00:00",
+    "demo": true,
+    "connected": true,
+    "positions": 0,
+    "pending_orders": 0,
+    "original_ea_attachments": 3,
+    "original_workers_with_no_suspension": [
+      11620,
+      11644,
+      11668,
+      11824,
+      16188,
+      16196,
+      16204
+    ],
+    "tasks": [
+      {
+        "enabled": true,
+        "name": "MT5 Autonomous Demo Forward Scanner (Research)",
+        "state": "Running"
+      },
+      {
+        "enabled": true,
+        "name": "MT5 Demo Execution Consumer (Shadow)",
+        "state": "Running"
+      },
+      {
+        "enabled": true,
+        "name": "MT5 Natural Outcome Test Waiter (Demo)",
+        "state": "Running"
+      },
+      {
+        "enabled": true,
+        "name": "MT5 Demo Bot",
+        "state": "Running"
+      }
+    ]
+  }
+}
