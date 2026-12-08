@@ -51,6 +51,8 @@ public sealed class Trb1Mt5NetworkFilter : IDisposable
     private const uint DynamicSession = 1, RpcAuthWinNt = 10, FwpBlock = 0x1001;
     private const uint FwpUint8 = 1, FwpUint32 = 3, FwpByteBlob = 12, ClearActionRight = 8;
     private const uint Equal = 0, FlagsNoneSet = 8, IsLoopback = 1;
+    private const uint FilterNotFound = 0x80320003;
+    private readonly ulong[] filterIds = new ulong[8];
     private IntPtr engine;
 
     [StructLayout(LayoutKind.Sequential, CharSet=CharSet.Unicode)]
@@ -107,6 +109,8 @@ public sealed class Trb1Mt5NetworkFilter : IDisposable
     private static extern uint FwpmTransactionAbort0(IntPtr handle);
     [DllImport("fwpuclnt.dll")]
     private static extern uint FwpmFilterAdd0(IntPtr handle, ref Filter filter, IntPtr security, out ulong id);
+    [DllImport("fwpuclnt.dll")]
+    private static extern uint FwpmFilterGetById0(IntPtr handle, ulong id, out IntPtr filter);
 
     public static void AssertLayout()
     {
@@ -141,6 +145,7 @@ public sealed class Trb1Mt5NetworkFilter : IDisposable
             Marshal.StructureToPtr(new Condition { Key = Flags, Match = FlagsNoneSet,
                 Value = new Value { Type = FwpUint32, Data = new Operand { UInt = IsLoopback } } },
                 IntPtr.Add(buffer, size), false);
+            int filterIndex = 0;
             foreach (byte transport in new byte[] { 6, 17 })
             {
                 Marshal.StructureToPtr(new Condition { Key = Protocol, Match = Equal,
@@ -152,8 +157,8 @@ public sealed class Trb1Mt5NetworkFilter : IDisposable
                         Display = new Display { Name = "TRB1 MT5 demo temporary network block" },
                         Layer = layer, SubLayer = Universal, ConditionCount = 3, Conditions = buffer,
                         Action = new Action { Type = FwpBlock } };
-                    ulong id;
-                    Require(FwpmFilterAdd0(engine, ref filter, IntPtr.Zero, out id), "FwpmFilterAdd0");
+                    Require(FwpmFilterAdd0(engine, ref filter, IntPtr.Zero, out filterIds[filterIndex]), "FwpmFilterAdd0");
+                    filterIndex++;
                 }
             }
             if (activate)
@@ -178,6 +183,36 @@ public sealed class Trb1Mt5NetworkFilter : IDisposable
         if (engine == IntPtr.Zero) return;
         Require(FwpmEngineClose0(engine), "FwpmEngineClose0");
         engine = IntPtr.Zero;
+    }
+
+    public int FilterCount { get { return filterIds.Length; } }
+
+    public int CountAbsentFilters()
+    {
+        if (engine != IntPtr.Zero)
+            throw new InvalidOperationException("Close the dynamic filter session before verifying its removal.");
+        var query = new Session { Display = new Display { Name = "TRB1 read-only filter removal check" },
+                                  Timeout = 2000 };
+        IntPtr reader;
+        Require(FwpmEngineOpen0(null, RpcAuthWinNt, IntPtr.Zero, ref query, out reader), "FwpmEngineOpen0 query");
+        try
+        {
+            int absent = 0;
+            foreach (ulong id in filterIds)
+            {
+                if (id == 0) throw new InvalidOperationException("The WFP filter identifier is missing.");
+                IntPtr found;
+                uint status = FwpmFilterGetById0(reader, id, out found);
+                if (found != IntPtr.Zero) FwpmFreeMemory0(ref found);
+                if (status == FilterNotFound) absent++;
+                else Require(status, "FwpmFilterGetById0");
+            }
+            return absent;
+        }
+        finally
+        {
+            Require(FwpmEngineClose0(reader), "FwpmEngineClose0 query");
+        }
     }
 }
 '@
@@ -214,9 +249,12 @@ foreach ($signal in @($probePath, $requestPath, $readyPath, $releasePath, $relea
     }
 }
 
-function Write-FaultSignal([string] $Path, [string] $Event, [string] $Reason) {
+function Write-FaultSignal([string] $Path, [string] $Event, [string] $Reason, [hashtable] $Evidence) {
     $row = @{ event = $Event; reason = $Reason; target_pid = $TargetPid; helper_pid = $PID;
         controller_pid = $ControllerPid; utc = [DateTime]::UtcNow.ToString('o') }
+    if ($Evidence) {
+        foreach ($name in $Evidence.Keys) { $row[$name] = $Evidence[$name] }
+    }
     $temp = $Path + '.tmp'
     $bytes = [Text.Encoding]::UTF8.GetBytes(($row | ConvertTo-Json -Compress))
     $stream = [IO.File]::Open($temp, [IO.FileMode]::CreateNew, [IO.FileAccess]::Write, [IO.FileShare]::None)
@@ -261,5 +299,15 @@ try {
     }
 } finally {
     $filter.Dispose()
-    Write-FaultSignal $releasedPath 'released' $reason
+    $evidence = @{ utc = [DateTime]::UtcNow.ToString('o'); filter_id_count = $filter.FilterCount;
+        absent_filter_id_count = $null; filter_attestation = 'unavailable' }
+    try {
+        $evidence.absent_filter_id_count = $filter.CountAbsentFilters()
+        $evidence.filter_attestation = if ($evidence.absent_filter_id_count -eq $evidence.filter_id_count) {
+            'all_absent'
+        } else { 'filters_still_present' }
+    } catch {
+        $evidence.filter_attestation_error = $_.Exception.GetBaseException().Message
+    }
+    Write-FaultSignal $releasedPath 'released' $reason $evidence
 }

@@ -77,7 +77,7 @@ bool FixtureMaySend()
 
 bool FixtureWaitForIdentity()
 {
-   for(int attempt=0;attempt<60 && !IsStopped() && !FixtureIdentity();attempt++) Sleep(200);
+   for(int attempt=0;attempt<200 && !IsStopped() && !FixtureIdentity();attempt++) Sleep(200);
    if(!FixtureIdentity()) return false;
    // Startup scripts can load just before the terminal authorizes and synchronizes.
    Sleep(1200);

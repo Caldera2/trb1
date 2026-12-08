@@ -427,7 +427,7 @@ def launch(run,output,label,production=False,blocked=False,fixture=None,arm=Fals
         startup.wShowWindow=0
     subprocess.Popen([str(TERMINAL),f"/config:{config}",f"/profile:{expected}"],
                      cwd=TERMINAL.parent,startupinfo=startup)
-    expiration=time.monotonic()+24
+    expiration=time.monotonic()+(55 if fixture else 24)
     reason="no terminal IPC"
     while time.monotonic()<expiration:
         time.sleep(.8)
