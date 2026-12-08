@@ -1,5 +1,7 @@
 # TRB1 research-readiness closeout
 
+**V4.2 milestone — Research-Ready and Forex Execution Validated.** The project handover indexes the frozen system, strategies, validation, data custody and conditions for resuming research. [Final milestone and handover](handover/README.md)
+
 **Research infrastructure verified. The trading research stays frozen at V4.2 commit 5852791.** All 21 detectors and five instruments remain available under the frozen design. Independent qualification, the centralized portfolio controls and execution protection retain their production implementation. The separate observer routes signals in Shadow and its staging build rejects broker submission. The Restricted allowlist stays empty. [Frozen V4.2](../orb_v42/README.md) · [Observer build](../../tools/build_trb1_research_observer.py)
 
 ## What is ready

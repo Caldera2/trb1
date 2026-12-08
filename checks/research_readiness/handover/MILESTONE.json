@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "title": "TRB1 V4.2 — Research-Ready and Forex Execution Validated",
+  "milestone_tag": "trb1-v4.2-research-ready",
+  "engineering_commit": "036fc6ca9c54915ea3eb4f2812acb15688c53d0b",
+  "strategy_baseline": "5852791155e9cce8bacf000d6c4400b8589b5fe5",
+  "research_branch": "feature/trb1-v4-edge-research",
+  "cycle": "closed",
+  "allowed_resumption": [
+    "meaningful_new_evidence",
+    "reproducible_implementation_defect"
+  ],
+  "configuration": {
+    "detectors": [
+      "ORB",
+      "Momentum",
+      "Retest",
+      "Continuation",
+      "FVG",
+      "OrderBlock",
+      "OTE",
+      "SweepMSS",
+      "SilverBullet",
+      "IFVG",
+      "Breaker",
+      "PowerOfThree",
+      "SMT",
+      "Judas",
+      "TurtleSoup",
+      "MMBM",
+      "MMSM",
+      "BPR",
+      "VolumeImbalance",
+      "RejectionBlock",
+      "MitigationBlock"
+    ],
+    "instruments": [
+      "EURUSD",
+      "GBPUSD",
+      "USDJPY",
+      "XAUUSD",
+      "XAGUSD"
+    ],
+    "independent_strategy_qualification": true,
+    "shadow_mask": 2097151,
+    "restricted_mask": 0,
+    "restricted_allowlist": [],
+    "research_order_submission": false,
+    "live_trading_activation": false
+  },
+  "holdout": {
+    "first_date": "2026-12-01",
+    "last_date_inclusive": "2027-05-31",
+    "status": "sealed",
+    "date_interpretation": "Apply the clock convention and exact bounds of the applicable registered protocol."
+  },
+  "custody": {
+    "reverified_local_manifest_selected_files": 163,
+    "complete_cross_broker_tapes": 11,
+    "cross_broker_quotes": 26209071,
+    "raw_local_storage": ".validation",
+    "cross_broker_comparisons_admitted": 0
+  },
+  "checksum_encoding": "SHA-256 of canonical Git blob bytes at engineering_commit",
+  "preserved": {
+    "native_source": [
+      {
+        "path": "ORB_EA.mq5",
+        "sha256": "80cfa546fed50782c8d30b64b3128e680c28421f46c26581e5bf6b266d3e590d"
+      },
+      {
+        "path": "ORB_Common.mqh",
+        "sha256": "e72d408f9f50b2ce989fa5e03064a542022cf1f26a7d2d2a30ccc15dc43ac81c"
+      },
+      {
+        "path": "ORB_Sizing.mqh",
+        "sha256": "0d7ce3723d94f77522266148751bb6b3480f94fa3e38c76878b01480690842be"
+      },
+      {
+        "path": "ORB_V3.mqh",
+        "sha256": "a9695b25bf1cf12f7fd5c9b2facb622833585983208d8c1a696ed99fc05a7a2a"
+      },
+      {
+        "path": "ORB_V3_Market.mqh",
+        "sha256": "e32290e111f4e5eca4f2d156d995eaca6307ccf70622ef156997c3127da3f228"
+      },
+      {
+        "path": "ORB_V3_Signals.mqh",
+        "sha256": "25af7a8c78ad0426b00c832d007aabd94a883a63611568d7b1f862f5516853f3"
+      },
+      {
+        "path": "ORB_V3_Execution.mqh",
+        "sha256": "ccdc2f59c2a38c557522658faf97baa01cd7280c5cc42125f0ff711cd753f007"
+      },
+      {
+        "path": "ORB_V31_Management.mqh",
+        "sha256": "26cc553f935d985437cdb760d3e62c85356d96de0761d286ad146140a103c415"
+      },
+      {
+        "path": "ORB_V32_Qualification.mqh",
+        "sha256": "2ec616539d7ec3d290bf9f759e64161dff0a52ea090eb4406b9071988797a33d"
+      },
+      {
+        "path": "ORB_V32_Evidence.mqh",
+        "sha256": "af9bc30a4abcbe3d43b4c344e18f75ff0ba5e63f4bc85c2032d864e18b18658d"
+      }
+    ],
+    "instrument_presets": [
+      {
+        "path": "checks/orb_v32/presets/EURUSD.set",
+        "sha256": "bb4009ab2109dd78d7117a07ffd80afb4825bdb982ecf7033a1ce165717a187f"
+      },
+      {
+        "path": "checks/orb_v32/presets/GBPUSD.set",
+        "sha256": "003d9eb6ec335b8ea944f2cc9d7ef7bdb7d501b6d74b5d8d00b6c745cf5eb933"
+      },
+      {
+        "path": "checks/orb_v32/presets/USDJPY.set",
+        "sha256": "ebd46c49062bff6102c3e94c79f6a0cf338a3e655fe9e52ddb5216763d004b57"
+      },
+      {
+        "path": "checks/orb_v32/presets/XAUUSD.set",
+        "sha256": "9cde3958f467c18d0af0b2213e81ce066898e1666e1c07e1d3081cadf99c115f"
+      },
+      {
+        "path": "checks/orb_v32/presets/XAGUSD.set",
+        "sha256": "a9fb81960361baf6590f1f9ff696cc6c647c66ecc6f0054e5df04ec5cb80dbdd"
+      }
+    ],
+    "research_protocols": [
+      {
+        "path": "checks/orb_v4/PREREGISTRATION.md",
+        "sha256": "c9a6bbbb8fe1c962aa475c6590222c52c00da6465efad5d08ffc72b04e277c21"
+      },
+      {
+        "path": "checks/orb_v4/protocol.json",
+        "sha256": "3cfab1718c7837a2ff2bbbc268616b2d47fdf0514c01270ca7118df1b3d1c866"
+      },
+      {
+        "path": "checks/orb_v41/ARCHITECTURE_PREREGISTRATION.md",
+        "sha256": "ee65a45ac15f0332ee9e971d178351a6d6ab083f7638224090583f329ffd8911"
+      },
+      {
+        "path": "checks/orb_v42/PROSPECTIVE_PROTOCOL.md",
+        "sha256": "617c6a5009d1320eceec329febf5a92d1a068251527fabe430a2bf7837fbf3a7"
+      },
+      {
+        "path": "checks/research_readiness/CROSS_BROKER_PREREGISTRATION.md",
+        "sha256": "a73bd0752f188c6cf92b201f5031eb309cfe6f4ae04c677dac8ab4f305b2409e"
+      }
+    ],
+    "native_and_data_evidence": [
+      {
+        "path": "checks/orb_v4/results/manifest.json",
+        "sha256": "082716bdff02d1f9496a49b48163fcef32c80ec339beac054d0bf5ea0ca09ced"
+      },
+      {
+        "path": "checks/orb_v4/results/qualification.csv",
+        "sha256": "c6f22133483733718de2b6c7f9fb42c96e4e4e2e7ec3bf1f930421a26294f675"
+      },
+      {
+        "path": "checks/orb_v41/manifest.json",
+        "sha256": "dce87001b55f457533b1476194d3946dd27a3517a7c091e76d281bdf6c704bf4"
+      },
+      {
+        "path": "checks/orb_v42/native_quote_hashes.json",
+        "sha256": "8d20e1b1f186b2c1232685cbea620bca899007ce948fe21f975af943ee4b0758"
+      },
+      {
+        "path": "checks/orb_v42/validation_manifest.json",
+        "sha256": "3cd489c0c3cdab68768ba85d121e08628874c025876cf827ed33df91db3bc134"
+      },
+      {
+        "path": "checks/research_readiness/monitor_validation.json",
+        "sha256": "502636e1675323df5c280979b1b52adc8cbd4a8b76e07991ee387b2ddd85a895"
+      },
+      {
+        "path": "checks/research_readiness/native_probe_manifest.json",
+        "sha256": "336a6e9ec701bbeca9e0800fb6ad9484458b0793dcc6e86b7afe437e8207c317"
+      },
+      {
+        "path": "checks/research_readiness/native_resume_evidence.json",
+        "sha256": "2d4141f7e04a0e7a071ac5fc72d225b84e206b882aa0e60a1f38c0630df398a0"
+      },
+      {
+        "path": "checks/research_readiness/archive_resume_probe.json",
+        "sha256": "f7929815e496b8af2aaf60eeaaaeac53fb0076e07166ebda2e6e33145f3bfb57"
+      },
+      {
+        "path": "checks/research_readiness/cross_broker_acquisition_20261208.json",
+        "sha256": "9b8e3d71810b0555ae16cf09d79b4b89585c1da2774036e34a976495f4bed5eb"
+      },
+      {
+        "path": "checks/research_readiness/cross_broker_final_20261208.json",
+        "sha256": "990f8d5afb08e1e38eee5a04dcd3748635393499ae95f8502250db209a72b23e"
+      },
+      {
+        "path": "checks/research_readiness/final_demo_validation_20261208.json",
+        "sha256": "c04e4f04af378269d7d15fb31db8615caf5d70340b4bc935013cce320b34c6a5"
+      }
+    ],
+    "operational_implementation": [
+      {
+        "path": "tests/ORB_Demo_Maintenance_Recovery.mq5",
+        "sha256": "8338f13c7cce9b3c0f5c55dc05f4455807c1f6dda8b0ca3ac442d8c81072711a"
+      },
+      {
+        "path": "tools/trb1_demo_maintenance.py",
+        "sha256": "4f516a4160c6bb9ee82876114b5bcf12dfa5f57789b1dbe99c5d5e80d150f0c9"
+      },
+      {
+        "path": "tools/trb1_demo_metal_eligibility.py",
+        "sha256": "4a9e52a2467ff3d92633eed5c45078091d72c312e7c4782a96ba466ac1b03401"
+      },
+      {
+        "path": "tools/trb1_mt5_network_fault.ps1",
+        "sha256": "8a05ec6acfc1f25a18d755bec8168a8b9cf8134bfe9f656295c086c2b4e77ea0"
+      },
+      {
+        "path": "tools/build_trb1_research_observer.py",
+        "sha256": "66975635bf34b9819d72c7420e4ab9797d8c374d32714b356d9a60210e4b7615"
+      }
+    ]
+  }
+}

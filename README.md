@@ -1,5 +1,7 @@
 # MT5 Opening Range Breakout
 
+The **TRB1 V4.2 — Research-Ready and Forex Execution Validated** milestone is pinned to engineering commit `036fc6c` and strategy baseline `5852791`. The research handover covers the 21-model Shadow system and the verified Headway-Demo execution fixtures. [Final milestone and handover](checks/research_readiness/handover/README.md)
+
 The current demo uses [version 1.03 with unlimited entries on fresh signals](checks/unlimited_entries/2026-11-11/REPORT.md), retains the [disabled daily equity-loss limit](checks/daily_limit_disabled/2026-11-11/REPORT.md) and [losing-position hold policy](checks/hold_losing_to_sl/2026-11-10/REPORT.md), and keeps the three runtime charts at their approved 5% risk. One position per symbol, session cutoff, the consecutive-loss rule and order-uncertainty protection still apply. Earlier regression and demo-package evidence describes previous builds and their original 0.5% inputs.
 
 `ORB_EA.mq5` trades the chart symbol, preserving broker suffixes. `ORB_Range_Check.mq5` prints the range for manual comparison. Both require `ORB_Common.mqh` in the terminal's `MQL5/Include/` directory. The EA also requires `ORB_Sizing.mqh` there for native final-volume risk verification. `compile.ps1` compiles both programs and the assertion script under `tests/` with MetaEditor.
