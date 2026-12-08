@@ -1,0 +1,131 @@
+{
+  "frozen_baseline": "5852791155e9cce8bacf000d6c4400b8589b5fe5",
+  "native": {
+    "full": {
+      "mode": "independent",
+      "purpose": "format and no-order smoke only",
+      "symbol": "EURUSD",
+      "quote_rows": 120199,
+      "first_quote": 1795478405279,
+      "last_quote": 1795564798167,
+      "signal_rows": 36,
+      "exposure_rows": 360,
+      "reported_geometry": [
+        "clipped_liquidity_below_floor",
+        "insufficient_projected_reward",
+        "insufficient_reward_already_before_clip"
+      ],
+      "signal_states": {
+        "liquidity_or_stop": 28,
+        "spread_to_stop": 8
+      },
+      "artifacts": {
+        "signals.csv": "23c6cd52966cf7534bb2cd37ebf260449cd97bf1cd2fcfdcfaf6171182f376e7",
+        "exposure.csv": "f9ea91caaa5edf1530bc5c8caf3e5e0f1fda24d83796a4a7c4c12769d7445be2",
+        "quotes.bin": "e0fd4af3c612ceb9a15b7ae782ea3ae5f95a3a919c569335dc489e70f23f6e4c",
+        "complete.csv": "8ee024707e36102f977cc52680455e356cde076945a9b1ded2ea970811ff0ddb",
+        "formations.csv": "715953552815789ef3a0d29aee1b1dfb0f2af6dd0aae24de4faf68afc0de07b2",
+        "scan_coverage.csv": "6a8531c2eb48f654984a80665aade7ad05ff65648eaf48bf0cb7fc39c0e51cf1",
+        "health.csv": "2d46b090c033cda46d847e2abd4ca6e26bb7badbf35d423c94a64d7a35670d2c"
+      },
+      "report_sha256": "8301c5697daa5292794f254ceee0e9b56a9087a0672ee1ec21ced601b2592d17",
+      "strategy_coverage": [
+        "BPR",
+        "Breaker",
+        "Continuation",
+        "FVG",
+        "IFVG",
+        "Judas",
+        "MMBM",
+        "MMSM",
+        "MitigationBlock",
+        "Momentum",
+        "ORB",
+        "OTE",
+        "OrderBlock",
+        "PowerOfThree",
+        "RejectionBlock",
+        "Retest",
+        "SMT",
+        "SilverBullet",
+        "SweepMSS",
+        "TurtleSoup",
+        "VolumeImbalance"
+      ],
+      "binary_sha256": "5b5f44cb9683b9f0d1438f3067eb84106bfb9225ef528dddc4ece1b0640b5fda",
+      "orders": 0,
+      "executions": 0,
+      "history_quality": "100% real ticks",
+      "activity_class": "tester_smoke",
+      "provider": "Headway-Demo",
+      "arm": "independent",
+      "segment_bytes": 3195321,
+      "heartbeat_rows": 2881,
+      "last_health": "closed",
+      "formation_rows": 36,
+      "extra_exposure_rows": 1584,
+      "capture_folder": "readyobserver_EURUSD_readiness_io_monitor"
+    },
+    "quota": {
+      "quote_rows": 34755,
+      "signal_rows": 18,
+      "report_sha256": "31bd6543faf7cd69187cb02e6946de294797c900ad9f91e8fed432cb8873bb50",
+      "binary_sha256": "5b5f44cb9683b9f0d1438f3067eb84106bfb9225ef528dddc4ece1b0640b5fda",
+      "orders": 0,
+      "executions": 0,
+      "history_quality": "100% real ticks",
+      "activity_class": "tester_smoke",
+      "provider": "Headway-Demo",
+      "arm": "independent",
+      "symbol": "EURUSD",
+      "segment_bytes": 983285,
+      "heartbeat_rows": 1234,
+      "last_health": "closed_after_segment_limit",
+      "formation_rows": 18,
+      "extra_exposure_rows": 904,
+      "capture_folder": "readyquota_EURUSD_readiness_io_monitor",
+      "artifacts": {
+        "signals.csv": "4733422625ffcc1db3e42acbb0a81af0e0a57d6b9b27d728740a7e73c367a348",
+        "exposure.csv": "0c3566c7a235446070d8488f7774a4b38825aec7af3b49be42fe85ea383726f6",
+        "quotes.bin": "822ca887288f0e08b2b52a7d3b157bbcbb074d93e6986b2dbad1155db6327a23",
+        "complete.csv": "d881a408be820feae8d3edff15a7cf85db05a9a6fd14601a9bd7890f6881ce0a",
+        "formations.csv": "913e6af6275e3dbe98263b1bea640eb9d64c94d9256b15514557ffdf39aefe73",
+        "scan_coverage.csv": "8e1ea504ca1f665b58497ad00fb7a48b4fbd10d6e68aff204ae600e02c7629f7",
+        "health.csv": "97e3d1665d238408d9c801bd64e6201947fca45fa75ab0e182383a688d8cdd4b"
+      }
+    }
+  },
+  "transaction_evidence": {
+    "full": {
+      "first": {
+        "status": "imported",
+        "segment_id": "64767e4915056c787e1e81c1a5ed02dd57809ae8f190058237da42756f0952e3",
+        "duplicate_events": 0,
+        "new_events": 4897
+      },
+      "repeat": {
+        "status": "already_imported",
+        "segment_id": "64767e4915056c787e1e81c1a5ed02dd57809ae8f190058237da42756f0952e3",
+        "duplicate_events": 0,
+        "new_events": 0
+      }
+    },
+    "quota": {
+      "first": {
+        "status": "imported",
+        "segment_id": "8402465ee839ff93ec9c020a2a732a9c459bb98915270ac1a64b4d75ca358741",
+        "duplicate_events": 1116,
+        "new_events": 1234
+      },
+      "repeat": {
+        "status": "already_imported",
+        "segment_id": "8402465ee839ff93ec9c020a2a732a9c459bb98915270ac1a64b4d75ca358741",
+        "duplicate_events": 1116,
+        "new_events": 0
+      }
+    }
+  },
+  "journal_issues": [
+    "collection_stopped_at_limit"
+  ]
+}

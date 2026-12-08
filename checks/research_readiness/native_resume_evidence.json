@@ -1,0 +1,56 @@
+{
+  "request": {
+    "baseline": "5852791155e9cce8bacf000d6c4400b8589b5fe5",
+    "provider": "Headway-Demo",
+    "purpose": "quote acquisition only",
+    "binary_sha256": "091f80dce174943026f2a0047598bf048ce3f70b8c1d1246171cf8d64bd9e6cf",
+    "start": "2026-07-06",
+    "end_exclusive": "2026-07-07",
+    "chunk_days": 1,
+    "symbols": [
+      "EURUSD"
+    ]
+  },
+  "chunk": {
+    "symbol": "EURUSD",
+    "start": "2026-07-06",
+    "end_exclusive": "2026-07-07",
+    "status": "verified",
+    "accepted": "rq71dc48e5260706eura1",
+    "attempts": [
+      {
+        "case": "rq71dc48e5260706eura1",
+        "status": "verified"
+      }
+    ]
+  },
+  "native": {
+    "provider": "Headway-Demo",
+    "symbol": "EURUSD",
+    "start": "2026.07.06",
+    "end_exclusive": "2026.07.07",
+    "kind": "history",
+    "binary_sha256": "091f80dce174943026f2a0047598bf048ce3f70b8c1d1246171cf8d64bd9e6cf",
+    "history_quality": "100% real ticks",
+    "orders": 0,
+    "executions": 0,
+    "report_sha256": "97330bb85cfc8752c7162231acecc2658808b79c1f7e887c635871dea0ccd287",
+    "status": "verified",
+    "ticks": 101801,
+    "sha256": "738e268d9786fabff724f8faccce570326e09332451dbf9d8237c838d4bb7659",
+    "first_msc": 1783296302169,
+    "last_msc": 1783382398625,
+    "observed_weekdays": [
+      "2026-07-06"
+    ],
+    "missing_weekdays": [],
+    "point": 1e-05,
+    "tick_size": 1e-05,
+    "minimum_lot": 0.01,
+    "contract": 100000.0,
+    "price_currency": "USD",
+    "stop_points": 0
+  },
+  "repeated_invocation_result": "same completed chunk and unchanged aggregate manifest",
+  "aggregate_manifest_sha256": "7beb882107db5dd3aa3688cf6633cc768c81cead1a40d1311fb605a05cbd14b4"
+}

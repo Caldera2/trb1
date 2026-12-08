@@ -1,0 +1,6 @@
+symbol,verified_probe_weekdays,verified_probe_ticks,quote_dates_outside_v4_windows,dates_certified_previously_unscored,paired_valid_exposure_days,required_blocks,required_days_per_block,historical_comparison
+EURUSD,20,2285546,20,0,unmeasured,2,10,deferred
+GBPUSD,20,3056323,20,0,unmeasured,2,10,deferred
+USDJPY,20,4577802,20,0,unmeasured,2,10,deferred
+XAUUSD,0,0,0,0,unmeasured,2,10,deferred
+XAGUSD,10,2152469,10,0,unmeasured,2,10,deferred

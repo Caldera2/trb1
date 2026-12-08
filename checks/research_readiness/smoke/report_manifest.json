@@ -1,0 +1,14 @@
+{
+  "frozen_baseline": "5852791155e9cce8bacf000d6c4400b8589b5fe5",
+  "provider": "Headway-Demo",
+  "activity_class": "historical_smoke",
+  "orders": 0,
+  "instruments": 5,
+  "strategies": 21,
+  "rows": 210,
+  "followup_status": "unmeasured",
+  "outputs": {
+    "stage_reasons.csv": "3ab88c0614c9e466e85db6b4702bf35ee9cd356870b0e5de99d9aaf12664f69f",
+    "strategy_report.csv": "32c9a9aed737f52f84f692c2cb2ea51798f7a6efc9925dacaf442f0eea046152"
+  }
+}

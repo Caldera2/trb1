@@ -1,0 +1,30 @@
+{
+  "provider": "Exness Raw Spread",
+  "symbol": "XAGUSD",
+  "source_month": "2026-02",
+  "provider_url": "https://ticks.ex2archive.com/ticks/XAGUSD_Raw_Spread/2026/02/Exness_XAGUSD_Raw_Spread_2026_02.zip",
+  "revision": "\"69a247c9-1cf1ec0\"",
+  "archive_bytes": 30351040,
+  "chunk_bytes": 131072,
+  "verified_ranges": [
+    {
+      "start": 0,
+      "end": 131071,
+      "sha256": "b3e0ebe53ab93fdef1cdb517442d74fd9b4ee2bd4b7b2837d644ea08cc0d6eb9"
+    },
+    {
+      "start": 131072,
+      "end": 262143,
+      "sha256": "b0366a536da2b4bead88ec6a306b75e9afac934c0ed00a81da4d58ad3b22cb27"
+    }
+  ],
+  "per_invocation_verified_range_counts": [
+    1,
+    2
+  ],
+  "retained_first_range_on_resume": true,
+  "matches_frozen_v42_provider_prefix": true,
+  "full_archive_verified": false,
+  "native_headway_execution_evidence": false,
+  "range_ledger_sha256": "91078bccf75d6621c38a72f2a8f02d85f256c9ca2cab2c811b67aa68ad783f85"
+}

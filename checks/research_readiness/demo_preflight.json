@@ -1,0 +1,15 @@
+{
+  "inspected_utc": "2026-12-08T05:22:24+00:00",
+  "terminal": "operating_installation",
+  "pid": 21892,
+  "connected": true,
+  "headway_demo": true,
+  "terminal_algo_enabled": true,
+  "account_expert_enabled": true,
+  "open_positions": 0,
+  "pending_orders": 0,
+  "verified_separate_demo_account": false,
+  "actual_demo_fixture_executed": false,
+  "restart_performed": false,
+  "decision": "shared_operating_environment_requires_isolation"
+}

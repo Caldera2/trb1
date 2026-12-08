@@ -1,0 +1,31 @@
+{
+  "provider": "Dukascopy",
+  "retrieval": "public_hourly_endpoint",
+  "requested_hour_utc": "2026-02-11T12:00:00Z",
+  "timeout_seconds": 8,
+  "maximum_response_bytes": 1000000,
+  "native_headway_enrollment_rows": 0,
+  "probes": [
+    {
+      "symbol": "EURUSD",
+      "url": "https://datafeed.dukascopy.com/datafeed/EURUSD/2026/01/11/12h_ticks.bi5",
+      "status": "read_timeout",
+      "validated_rows": 0,
+      "sha256": null
+    },
+    {
+      "symbol": "XAUUSD",
+      "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/01/11/12h_ticks.bi5",
+      "status": "read_timeout",
+      "validated_rows": 0,
+      "sha256": null
+    },
+    {
+      "symbol": "XAGUSD",
+      "url": "https://datafeed.dukascopy.com/datafeed/XAGUSD/2026/01/11/12h_ticks.bi5",
+      "status": "read_timeout",
+      "validated_rows": 0,
+      "sha256": null
+    }
+  ]
+}
