@@ -25,6 +25,7 @@ $programs = @(
     'tests\ORB_V32_Mixed_Portfolio.mq5'
     'tests\ORB_V32_Demo_Recovery.mq5'
     'tests\ORB_V32_Connection_Probe.mq5'
+    'tests\ORB_Forward_Daily_Guard.mq5'
     'tests\ORB_V33_Tick_Export.mq5'
 )
 foreach ($relative in $programs) {

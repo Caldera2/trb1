@@ -8,7 +8,8 @@ This is a disarmed, separate demo-experiment package based on strategy baseline 
 - The pre-existing V4.2 package remains all-Shadow and is not changed. Only the separate experimental copy changes all 21 detectors to independently Active, and only after a run-specific approval; this gathers demo evidence and does not qualify or promote a strategy. The Restricted allowlist stays empty.
 - The review build has `InpForwardEnabled=false` and embeds login `0`; it cannot pass the account guard. No order was enabled or submitted. See the [local build manifest](../checks/forward_demo/REVIEW_BUILD_MANIFEST.json).
 - The current Headway-Demo account is shared with existing automation. The read-only preflight found it flat, but also found three attached chart EAs, four running/enabled scheduled tasks, and seven external worker processes. They were left untouched. The account therefore fails exclusive-isolation checks.
-- The December 2026–May 2027 holdout remains sealed. The earliest eligible demo start is 1 June 2027 UTC, with 90 broker trading dates fixed before the first observation.
+- The December 2026–May 2027 holdout remains sealed under the current guards. A dated immediate-start amendment proposes retiring that interval as independent evidence and preregistering 1 March–31 August 2028 as a replacement untouched validation period. No date gate has been changed; explicit amendment approval is required first.
+- The proposed observation is fixed at 90 broker trading days with descriptive reviews at days 30 and 60. An immediate-start run cannot be built until the amendment is approved, the new dates are bound, and a new exact build is compiled.
 
 ## Files
 
@@ -63,6 +64,8 @@ The generated page must show the synthetic-data notice. Do not put broker statem
 5. Keep every order protected by broker-side SL and TP. If any of the proposed risk, spread, minimum volume, margin, stop-distance, identity, journal, clock or portfolio checks fail, keep the signal Shadow-only and record the rejection.
 6. Start the supervisor from an interactive session after all approval and preflight checks pass. If the supervisor stops or loses its fresh lease, new submissions stop; the broker SL/TP and position management remain separate. Review and reconcile the run before restart.
 7. Only after the holdout release and the approved run start, use the daily script to collect/report. Preserve raw source files, manifests and the approval privately. Do not use dashboard preview numbers as results.
+
+For the proposed immediate-start route, review the [dated amendment](../checks/forward_demo/IMMEDIATE_START_AMENDMENT_DRAFT_20261209.md), [run-long isolation procedure](../checks/forward_demo/ISOLATION_PROCEDURE_20261209.md), and updated [approval packet](../checks/forward_demo/APPROVAL_PACKET.md). The existing account's bots cannot safely continue submitting orders during this study; approval of the holdout amendment does not authorize their suspension or authorize TRB1 orders.
 
 ## Validation performed
 

@@ -1,8 +1,11 @@
 """Read-only preflight and future supervisor for the exact authorized demo account."""
 
 import argparse
+from contextlib import contextmanager
 from datetime import datetime, timezone
+import json
 import math
+import os
 from pathlib import Path
 import time
 
@@ -53,6 +56,94 @@ def stop(directory):
     (directory/"lease.txt").unlink(missing_ok=True)
 
 
+def clear_lease(directory):
+    (directory/"lease.txt").unlink(missing_ok=True)
+
+
+def lease_is_fresh(line,plan,proof,now=None):
+    try:
+        items=line.strip().split("|")
+        if len(items)!=5:
+            return False
+        beat=int(items[4])
+    except (AttributeError,ValueError):
+        return False
+    current=int(time.time()) if now is None else int(now)
+    return (items[:4]==[plan["run_id"],str(plan["demo_login"]),SERVER,proof] and
+            beat>0 and beat<=current and current-beat<=15)
+
+
+@contextmanager
+def supervisor_lock(path):
+    """Use an OS lock so a crashed supervisor does not strand a lock file."""
+    path.parent.mkdir(parents=True,exist_ok=True)
+    handle=path.open("a+b")
+    try:
+        if os.name=="nt":
+            import msvcrt
+            handle.seek(0,os.SEEK_END)
+            if handle.tell()==0:
+                handle.write(b"\0")
+                handle.flush()
+            handle.seek(0)
+            try:
+                msvcrt.locking(handle.fileno(),msvcrt.LK_NBLCK,1)
+            except OSError as error:
+                raise ValueError("Another forward supervisor holds the run lock.") from error
+        else:
+            import fcntl
+            try:
+                fcntl.flock(handle.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB)
+            except OSError as error:
+                raise ValueError("Another forward supervisor holds the run lock.") from error
+        yield
+    finally:
+        try:
+            if os.name=="nt":
+                import msvcrt
+                handle.seek(0)
+                msvcrt.locking(handle.fileno(),msvcrt.LK_UNLCK,1)
+            else:
+                import fcntl
+                fcntl.flock(handle.fileno(),fcntl.LOCK_UN)
+        except OSError:
+            pass
+        handle.close()
+
+
+def run_state(plan, proof):
+    magics=run_magics(plan["run_id"])
+    return {
+        "schema_version":1,
+        "run_id":plan["run_id"],
+        "approval_sha256":proof,
+        "demo_login":plan["demo_login"],
+        "server":SERVER,
+        "terminal_data_path":str(Path(plan["terminal_data_path"]).resolve()),
+        "start_utc":plan["start_utc"],
+        "end_utc":plan["end_utc"],
+        "symbols":list(SYMBOLS),
+        "magics":magics,
+    }
+
+
+def verify_or_create_run_state(directory,plan,proof,create=False):
+    path=directory/"run_state.json"
+    expected=run_state(plan,proof)
+    if path.exists():
+        try:
+            observed=json.loads(path.read_text(encoding="utf-8"))
+        except (OSError,json.JSONDecodeError) as error:
+            raise ValueError("Durable run state is missing or unreadable; manual recovery review is required.") from error
+        if observed!=expected:
+            raise ValueError("Durable run state does not match this exact approval and account binding.")
+        return False
+    if not create:
+        return False
+    atomic(path,expected)
+    return True
+
+
 def reconcile_charts(data, magics):
     name=profile_name(data)
     charts=chart_fingerprint(data/"MQL5/Profiles/Charts"/name)
@@ -67,6 +158,12 @@ def reconcile_charts(data, magics):
             return False
         observed[symbol]=True
     return set(observed)==set(magics)
+
+
+def verify_owned_inventory(positions,pending,magics):
+    for item in (*positions,*pending):
+        if magics.get(item.symbol)!=item.magic or "|V" not in item.comment or item.sl<=0 or item.tp<=0:
+            raise ValueError("Foreign or unprotected exposure detected.")
 
 
 def isolate(plan, require_flat):
@@ -87,9 +184,7 @@ def isolate(plan, require_flat):
         positions,pending=account_inventory()
         if require_flat and (positions or pending):
             raise ValueError("Fresh experiment enrollment requires a flat account with zero orders.")
-        for item in (*positions,*pending):
-            if magics.get(item.symbol)!=item.magic or "|V" not in item.comment or item.sl<=0 or item.tp<=0:
-                raise ValueError("Foreign or unprotected exposure detected.")
+        verify_owned_inventory(positions,pending,magics)
         return control_path(Path(terminal.commondata_path),plan["run_id"])
 
 
@@ -98,25 +193,37 @@ def supervise(plan_file):
     if datetime.now(timezone.utc)<HOLDOUT_END:
         raise ValueError("Forward arming is embargoed through May 2027.")
     plan,proof=approval(plan_file)
-    directory=isolate(plan,require_flat=True)
+    directory=isolate(plan,require_flat=False)
     directory.mkdir(parents=True,exist_ok=True)
-    lock=directory/"supervisor.lock"
-    with lock.open("x",encoding="ascii") as log:
-        log.write(proof+"\n")
-    try:
-        if (directory/"STOP").exists():
-            raise ValueError("STOP is latched. Use the documented operator review procedure.")
-        while not (directory/"STOP").exists():
+    with supervisor_lock(directory/"supervisor.lock"):
+        # Enrollment must be flat. A restart may recover only the exact same
+        # durable run, and only if all remaining exposure is protected and owned.
+        state_path=directory/"run_state.json"
+        if state_path.exists():
+            verify_or_create_run_state(directory,plan,proof)
             if isolate(plan,require_flat=False)!=directory:
                 raise ValueError("MT5 common data directory changed.")
-            lease=directory/"lease.txt"
-            temporary=lease.with_suffix(".partial")
-            temporary.write_text(f"{plan['run_id']}|{plan['demo_login']}|{SERVER}|{proof}|{int(time.time())}\n",encoding="ascii")
-            temporary.replace(lease)
-            time.sleep(3)
-    finally:
-        stop(directory)
-        lock.unlink()
+        else:
+            isolate(plan,require_flat=True)
+            verify_or_create_run_state(directory,plan,proof,create=True)
+        if (directory/"STOP").exists():
+            raise ValueError("STOP is latched. Use the documented operator review procedure.")
+        try:
+            while not (directory/"STOP").exists():
+                if isolate(plan,require_flat=False)!=directory:
+                    raise ValueError("MT5 common data directory changed.")
+                if not (directory/"run_state.json").exists() or json.loads(
+                        (directory/"run_state.json").read_text(encoding="utf-8"))!=run_state(plan,proof):
+                    raise ValueError("Durable run state changed; operator review is required.")
+                lease=directory/"lease.txt"
+                temporary=lease.with_suffix(".partial")
+                temporary.write_text(f"{plan['run_id']}|{plan['demo_login']}|{SERVER}|{proof}|{int(time.time())}\n",encoding="ascii")
+                temporary.replace(lease)
+                time.sleep(3)
+        finally:
+            # A stale lease fails closed at the EA. Do not create an emergency
+            # STOP for transient supervisor failure: exact-run restart is safe.
+            clear_lease(directory)
 
 
 def main():
