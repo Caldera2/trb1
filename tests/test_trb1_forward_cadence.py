@@ -7,6 +7,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+from trb1_source_locations import source_path
 from trb1_forward_plan import MAX_SPREAD_POINTS_BY_SYMBOL, SYMBOLS, TRADE_RISK_PERCENT
 from trb1_forward_collect import CollectionError, journal_decision
 from build_trb1_forward_demo import inputs_for
@@ -71,9 +72,9 @@ class ForwardCadenceTest(unittest.TestCase):
             self.assertEqual(values["InpV32DemoLogin"], "0")
 
     def test_independent_route_is_an_explicit_forward_only_four_model_treatment(self):
-        routing = (ROOT / "forward_demo/ORB_V42_Execution_Routing.mqh").read_text()
+        routing = source_path("forward_demo/ORB_V42_Execution_Routing.mqh", ROOT).read_text()
         baseline = (ROOT / "tests/ORB_V42_Routing.mqh").read_text()
-        source = (ROOT / "tools/build_trb1_forward_demo.py").read_text()
+        source = (ROOT / "tools/build/build_trb1_forward_demo.py").read_text()
         self.assertIn("V3_FVG || model==V3_OTE || model==V3_BPR || model==V3_SILVER", routing)
         self.assertIn("V42RouteSignals(bars,setup,now,signals)", source)
         self.assertIn("V42RoutingExposure(now,bars[1].time,true,received==m15_required)", source)
@@ -85,16 +86,16 @@ class ForwardCadenceTest(unittest.TestCase):
         self.assertIn('Session routed_session=V42ExecutionSession(s,now);', source)
 
     def test_forward_pending_expiry_uses_headway_supported_day_mode(self):
-        builder=(ROOT/"tools/build_trb1_forward_demo.py").read_text()
+        builder=(ROOT/"tools/build/build_trb1_forward_demo.py").read_text()
         protocol=(ROOT/"checks/forward_demo/PROTOCOL.md").read_text()
         self.assertIn("SYMBOL_EXPIRATION_DAY",builder)
         self.assertIn("ORDER_TIME_DAY,0,comment",builder)
-        self.assertIn("ORDER_TIME_SPECIFIED",(ROOT/"ORB_V3_Execution.mqh").read_text())
+        self.assertIn("ORDER_TIME_SPECIFIED",source_path("ORB_V3_Execution.mqh", ROOT).read_text())
         self.assertIn("never requests `ORDER_TIME_SPECIFIED`",protocol)
 
     def test_exact_safety_thresholds_and_order_caps_are_pinned(self):
         source=(ROOT/"tools/trb1_forward_plan.py").read_text()
-        control=(ROOT/"tools/trb1_forward_control.py").read_text()
+        control=(ROOT/"monitoring/supervisor/trb1_forward_control.py").read_text()
         self.assertIn('"max_drawdown_percent": SAFETY[0]',source)
         self.assertIn("MAX_DRAWDOWN_PERCENT = SAFETY[0]",control)
         self.assertIn("MAX_CONSECUTIVE_LOSSES = SAFETY[1]",control)
@@ -103,7 +104,7 @@ class ForwardCadenceTest(unittest.TestCase):
         self.assertIn('"consecutive_loss_halt"',control)
 
     def test_account_bound_preparation_build_stays_hard_disarmed(self):
-        builder=(ROOT/"tools/build_trb1_forward_demo.py").read_text()
+        builder=(ROOT/"tools/build/build_trb1_forward_demo.py").read_text()
         plan=(ROOT/"tools/trb1_forward_plan.py").read_text()
         self.assertIn("--disarmed-plan",builder)
         self.assertIn("FD_EXECUTION_AUTHORIZED={str(authorized).lower()}",builder)
@@ -111,16 +112,16 @@ class ForwardCadenceTest(unittest.TestCase):
         self.assertIn('data.get("authorize_demo_orders") is not False',plan)
 
     def test_causal_history_warmup_uses_completed_prior_bars_only(self):
-        adapter=(ROOT/"forward_demo/TRB1_Forward.mqh").read_text()
+        adapter=source_path("forward_demo/TRB1_Forward.mqh", ROOT).read_text()
         self.assertIn("Bars(_Symbol,PERIOD_D1)<=lookback+1",adapter)
         self.assertIn("iTime(_Symbol,PERIOD_D1,lookback)<=0",adapter)
         self.assertNotIn("2027.06.01",adapter)
 
     def test_frozen_engine_keeps_symbol_portfolio_and_consumed_setup_guards(self):
-        ea = (ROOT / "ORB_EA.mq5").read_text()
-        execution = (ROOT / "ORB_V3_Execution.mqh").read_text()
-        signal_engine = (ROOT / "ORB_V3.mqh").read_text()
-        source = (ROOT / "tools/build_trb1_forward_demo.py").read_text()
+        ea = source_path("ORB_EA.mq5", ROOT).read_text()
+        execution = source_path("ORB_V3_Execution.mqh", ROOT).read_text()
+        signal_engine = source_path("ORB_V3.mqh", ROOT).read_text()
+        source = (ROOT / "tools/build/build_trb1_forward_demo.py").read_text()
         self.assertIn("if(InpMaxTrades>0 && s.trades>=InpMaxTrades) return true;", ea)
         self.assertIn("bool SymbolBusy()", ea)
         self.assertIn("PositionsTotal()+OrdersTotal()>=InpV3PortfolioPositions", execution)
@@ -130,13 +131,13 @@ class ForwardCadenceTest(unittest.TestCase):
         self.assertIn("InpV3PortfolioPositions=\"3\"", source)
 
     def test_all_detectors_scan_on_each_new_m5_bar_without_a_position_busy_return(self):
-        ea = (ROOT / "ORB_EA.mq5").read_text()
-        signal_engine = (ROOT / "ORB_V3.mqh").read_text()
-        routing = (ROOT / "forward_demo/ORB_V42_Execution_Routing.mqh").read_text()
+        ea = source_path("ORB_EA.mq5", ROOT).read_text()
+        signal_engine = source_path("ORB_V3.mqh", ROOT).read_text()
+        routing = source_path("forward_demo/ORB_V42_Execution_Routing.mqh", ROOT).read_text()
         self.assertIn("if(new_bar)", ea)
         self.assertIn("if(InpEntryModel==ENTRY_V3) V3Evaluate(now);", ea)
         self.assertIn("V42RouteSignals(bars,setup,now,signals);", Path(__file__).parents[1].joinpath(
-            "tools/build_trb1_forward_demo.py").read_text())
+            "tools/build/build_trb1_forward_demo.py").read_text())
         self.assertIn('for(int i=0;i<count;i++) V3Audit("signal",now,signals[i],status[i]);', signal_engine)
         self.assertIn("if(busy) status[i]=\"occupied_shadow\";", signal_engine)
         self.assertIn("V42MarketScheduled(session,now)", routing)
