@@ -16,6 +16,25 @@ void V42RouteExposure(const V3Model model,const int nominal_session_id,const int
 
 string FDControl(const string leaf) { return "TRB1Forward\\"+FD_RUN+"\\"+leaf; }
 
+bool FDReserveMargin(const double margin,const ulong setup)
+{
+   if(margin<=0 || !MathIsValidNumber(margin) || setup==0) return false;
+   int file=FileOpen(FDControl("margin_reservation.txt"),FILE_COMMON|FILE_WRITE|FILE_TXT|FILE_ANSI);
+   if(file==INVALID_HANDLE) return false;
+   string row=FD_RUN+"|"+(string)FD_LOGIN+"|Headway-Demo|"+FD_APPROVAL+"|"+
+      DoubleToString(margin,8)+"|"+_Symbol+"|"+(string)InpMagic+"|"+(string)setup+"|"+
+      (string)(long)TimeGMT()+"\n";
+   bool ok=FileWriteString(file,row)>0;
+   FileFlush(file);
+   FileClose(file);
+   return ok;
+}
+
+void FDClearMarginReserve()
+{
+   FileDelete(FDControl("margin_reservation.txt"),FILE_COMMON);
+}
+
 bool FDAccount()
 {
    return FD_LOGIN>0 && !MQLInfoInteger(MQL_TESTER) && !MQLInfoInteger(MQL_OPTIMIZATION) &&
@@ -25,21 +44,87 @@ bool FDAccount()
           StringCompare(TerminalInfoString(TERMINAL_DATA_PATH),FD_DATA_PATH,false)==0;
 }
 
+bool FDCalendarLease(const string symbol,int &expected_minutes)
+{
+   int file=FileOpen(FDControl("calendar_"+symbol+".txt"),FILE_COMMON|FILE_READ|FILE_TXT|FILE_ANSI);
+   if(file==INVALID_HANDLE) return false;
+   string fields[],line=FileReadString(file);
+   FileClose(file);
+   if(StringSplit(line,'|',fields)!=10) return false;
+   long now=(long)TimeGMT(),checked=StringToInteger(fields[7]);
+   datetime broker=TimeTradeServer();
+   if(fields[0]!=FD_RUN || fields[1]!=(string)FD_LOGIN || fields[2]!="Headway-Demo" ||
+      fields[3]!=FD_APPROVAL || fields[4]!=FD_CALENDAR_POLICY_SHA256 ||
+      fields[5]!=TimeToString(broker,TIME_DATE) || fields[8]!=symbol ||
+      StringLen(fields[9])!=64 || checked<=0 || checked>now || now-checked>15 ||
+      now<FD_START || now>=FD_END) return false;
+   expected_minutes=(int)StringToInteger(fields[6]);
+   long observed=(long)broker-(long)now;
+   return MathAbs((double)(observed-(long)expected_minutes*60))<=90.0;
+}
+
+datetime FDHistoryStart()
+{
+   return (datetime)(FD_START+(long)TimeTradeServer()-(long)TimeGMT());
+}
+
+bool FDSessionContains(const string symbol,const ENUM_DAY_OF_WEEK day,const long second,
+                       const bool quote)
+{
+   for(uint i=0;i<32;i++)
+   {
+      datetime from=0,to=0;
+      bool found=quote ? SymbolInfoSessionQuote(symbol,day,i,from,to) :
+                         SymbolInfoSessionTrade(symbol,day,i,from,to);
+      if(!found) break;
+      long start=(long)from,finish=(long)to;
+      if(finish>start && second>=start && second<finish) return true;
+   }
+   return false;
+}
+
+bool FDLiveQuoteAndTradeSession(const string symbol,const datetime broker)
+{
+   MqlDateTime clock;
+   if(!TimeToStruct(broker,clock)) return false;
+   long second=clock.hour*3600+clock.min*60+clock.sec;
+   ENUM_DAY_OF_WEEK today=(ENUM_DAY_OF_WEEK)clock.day_of_week;
+   ENUM_DAY_OF_WEEK yesterday=(ENUM_DAY_OF_WEEK)((clock.day_of_week+6)%7);
+   for(int carry=0;carry<=1;carry++)
+   {
+      ENUM_DAY_OF_WEEK day=carry==0 ? today : yesterday;
+      long at=second+(carry==0 ? 0 : 86400);
+      bool quote=FDSessionContains(symbol,day,at,true);
+      bool trade=FDSessionContains(symbol,day,at,false);
+      if(quote && trade) return true;
+   }
+   return false;
+}
+
 bool FDClock()
 {
    datetime utc=TimeGMT(),broker=TimeTradeServer();
-   string broker_date=TimeToString(broker,TIME_DATE);
-   string marker=","+broker_date+":";
-   int offset_at=StringFind(FD_OFFSETS,marker);
-   if(offset_at<0) return false;
-   int offset_start=offset_at+StringLen(marker);
-   int offset_end=StringFind(FD_OFFSETS,",",offset_start);
-   if(offset_end<0) return false;
-   int expected_minutes=(int)StringToInteger(StringSubstr(FD_OFFSETS,offset_start,offset_end-offset_start));
+   if(utc<FD_START || utc>=FD_END || utc<=0 || broker<=0) return false;
+   int expected_minutes=0;
+   if(!FDCalendarLease(_Symbol,expected_minutes)) return false;
    long observed_seconds=(long)broker-(long)utc;
    if(MathAbs((double)(observed_seconds-(long)expected_minutes*60))>90.0) return false;
-   return utc>=FD_START && utc<FD_END &&
-          StringFind(FD_DATES,","+broker_date+",")>=0;
+   return FDLiveQuoteAndTradeSession(_Symbol,broker);
+}
+
+void FDWriteClock()
+{
+   if(!TerminalInfoInteger(TERMINAL_CONNECTED)) return;
+   datetime utc=TimeGMT(),broker=TimeTradeServer();
+   MqlTick tick;
+   if(utc<=0 || broker<=0 || !SymbolInfoTick(_Symbol,tick) || tick.time<=0) return;
+   int file=FileOpen(FDControl("clock_"+_Symbol+".txt"),FILE_COMMON|FILE_WRITE|FILE_TXT|FILE_ANSI);
+   if(file==INVALID_HANDLE) return;
+   FileWriteString(file,FD_RUN+"|"+(string)FD_LOGIN+"|Headway-Demo|"+(string)(long)utc+"|"+
+      (string)(long)broker+"|"+TimeToString(broker,TIME_DATE)+"|"+_Symbol+"|"+(string)InpMagic+"|"+
+      (string)(long)tick.time+"\n");
+   FileFlush(file);
+   FileClose(file);
 }
 
 bool FDScoped(const string symbol,const ulong magic)
@@ -98,6 +183,7 @@ string FDEntryGate()
    if(!FDAccount() || !InpForwardEnabled) return "forward_disarmed_or_account";
    if(!FDClock()) return "forward_outside_window";
    if(!TerminalInfoInteger(TERMINAL_CONNECTED) || !FDLease()) return "forward_stop_or_stale_lease";
+   if(!FDClock()) return "forward_calendar_or_symbol_session_unverified";
    if(!fd_journal_ok || !V3JournalOpen()) return "forward_telemetry_unavailable";
    if(!FDInventory()) return "forward_foreign_or_unprotected_exposure";
    return "";
@@ -105,7 +191,7 @@ string FDEntryGate()
 
 bool FDInit()
 {
-   if(!FDAccount() || !FDClock() || !FDSettings() || _Period!=PERIOD_M5 || !TerminalInfoInteger(TERMINAL_CONNECTED))
+   if(!FDAccount() || !FDSettings() || _Period!=PERIOD_M5 || !TerminalInfoInteger(TERMINAL_CONNECTED))
       return false;
    // Causal warm-up uses only completed history. A nonzero older shift is
    // required; the frozen signal path reads closed bars and no future data.
@@ -139,6 +225,7 @@ void FDRelease()
 void OnTimer()
 {
    if(!FDAccount() || !fd_owns_chart) return;
+   FDWriteClock();
    string gate=FDEntryGate();
    if(gate!=fd_status) { FDWrite("health",gate=="" ? "entry_enabled" : gate); fd_status=gate; }
    static long minute=0;

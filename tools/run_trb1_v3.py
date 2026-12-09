@@ -222,6 +222,7 @@ def native_run(args: argparse.Namespace, run: Path, symbol: str, arm: str,
     report = case / "report.htm"
     relative_report = os.path.relpath(report, terminal)
     login = f"Login={args.login}\n" if args.login else ""
+    allow_tester_trade_api = "1" if getattr(args, "tester_trade_api", False) else "0"
     config = case / "tester.ini"
     config.write_text(
         f"""[Common]
@@ -231,7 +232,7 @@ KeepPrivate=1
 [Charts]
 ProfileLast=V3Empty
 [Experts]
-AllowLiveTrading=0
+AllowLiveTrading={allow_tester_trade_api}
 AllowDllImport=0
 Enabled=1
 Account=1
