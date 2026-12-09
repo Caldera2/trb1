@@ -1,0 +1,5 @@
+timestamp_utc,broker_date,symbol,strategy,session,regime,side,status,decision,reason,setup_id,event_id
+2027-06-01 07:00:00+00:00,2027-06-01,EURUSD,ORB,A,Trend,,filled,Broker request accepted,filled,synthetic-1,
+2027-06-01 08:00:00+00:00,2027-06-01,GBPUSD,FVG,A,Trend,,lower_rank,Missed opportunity,lower_rank,synthetic-2,
+2027-06-02 09:00:00+00:00,2027-06-02,XAUUSD,SMT,A,Trend,,size_or_margin,Rejected or blocked,size_or_margin,synthetic-3,
+2027-06-03 09:00:00+00:00,2027-06-03,XAGUSD,OTE,A,Trend,,shadow_eligible,Shadow observation,shadow_eligible,synthetic-4,

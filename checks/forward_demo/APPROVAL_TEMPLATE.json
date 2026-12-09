@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "status": "not_approved",
+  "authorize_demo_orders": false,
+  "authorize_outcome_access": false,
+  "exclusive_account_confirmed": false,
+  "server": "Headway-Demo",
+  "demo_login": 0,
+  "terminal_data_path": "",
+  "approval_reference": "",
+  "run_id": "replace-with-a-new-run-id",
+  "start_utc": "",
+  "end_utc": "",
+  "broker_dates": [],
+  "broker_utc_offsets_minutes": {},
+  "symbols": ["EURUSD", "GBPUSD", "USDJPY", "XAUUSD", "XAGUSD"],
+  "risk_limits": {
+    "per_trade_percent": 0.1,
+    "aggregate_open_percent": 0.5,
+    "daily_loss_percent": 1.0
+  },
+  "strategy_baseline": "5852791155e9cce8bacf000d6c4400b8589b5fe5",
+  "engineering_baseline": "036fc6ca9c54915ea3eb4f2812acb15688c53d0b",
+  "documentation_baseline": "2bb93009d3c90c8ae82d2ceb7bdd66761cd8763f",
+  "run_decision": "Do not enable until the private plan, exact build manifest, isolation evidence, holdout disposition, and explicit order/outcome decisions have been reviewed."
+}

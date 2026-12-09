@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRB1 Forward Demo Performance</title><style>
+:root{color-scheme:dark;--ink:#e9eef6;--muted:#b0bfd1;--edge:#293850;--card:#142035;--bg:#0c1524;--green:#6de4be;--blue:#94bbff}
+*{box-sizing:border-box}body{color:var(--ink);background:var(--bg);margin:0;font:15px/1.55 system-ui,sans-serif}
+main{max-width:1380px;margin:auto;padding:32px clamp(16px,4vw,48px) 64px}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;letter-spacing:-.045em}h2{font-size:21px;letter-spacing:-.025em}h3{font-size:16px}
+a{color:var(--blue);text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+header{display:grid;gap:12px;padding:10px 0 22px;border-bottom:1px solid var(--edge)} .meta,.muted,.empty{color:var(--muted)}
+.notice{border:1px solid #d6ab6e;color:#ffe0ac;padding:8px 12px;border-radius:6px;max-width:max-content}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;padding:16px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:12px;margin:14px 0 25px}
+.card{border:1px solid var(--edge);background:var(--card);border-radius:9px;padding:13px 15px}.card dt{color:var(--muted);font-size:13px}
+.card dd{font-size:25px;margin:5px 0 0;line-height:1.3;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.charts{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}.panel{border:1px solid var(--edge);background:var(--card);border-radius:9px;padding:16px;min-width:0}
+canvas{width:100%;height:218px;display:block}.panel ul{display:flex;gap:16px;padding:0;margin:10px 0 0;list-style:none;font-size:13px}.line{display:inline-block;width:13px;border-top:2px solid var(--green);margin:0 5px 3px 0}.line.balance{border-color:var(--blue)}
+section{margin-top:27px}section h2{margin-bottom:9px}.section-copy,.empty{padding:3px 0 11px}.table-wrap{overflow:auto;border:1px solid var(--edge);border-radius:8px;max-height:445px}
+table{border-collapse:collapse;width:100%;min-width:max-content;background:var(--card);font-size:13px}thead{position:sticky;top:0}th{background:#1e2d46}
+th,td{border-bottom:1px solid var(--edge);text-align:left;padding:9px 12px;white-space:nowrap}td{font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#17253c}summary{cursor:pointer;color:var(--blue);margin:8px 0}
+.visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media(max-width:760px){.charts{grid-template-columns:1fr}}@media print{:root{color-scheme:light;--ink:#111;--muted:#333;--edge:#ccc;--card:#fff;--bg:#fff;--blue:#254266}main{padding:0}nav{display:none}.table-wrap{max-height:none}th,tbody tr:nth-child(even){background:#eee}section{break-inside:avoid}}
+</style></head><body><main>
+<header><h1>TRB1 Forward Demo Performance</h1><p class="notice">Synthetic fixture. No broker observations.</p>
+<p class="meta">Run synthetic-preview · USD · As of 2027-06-03T20:00:00+00:00</p></header>
+<nav aria-label="Report sections"><a href="#daily">Daily net</a><a href="#strategy">Strategies</a><a href="#symbol">Instruments</a>
+<a href="#session">Sessions</a><a href="#decisions">Decisions</a><a href="#execution">Execution errors</a><a href="#trades">Positions</a></nav>
+<dl class="cards"><div class="card"><dt>Net profit</dt><dd>1.38</dd></div><div class="card"><dt>Reconciled positions</dt><dd>2</dd></div><div class="card"><dt>Win rate</dt><dd>50.0%</dd></div><div class="card"><dt>Profit factor</dt><dd>2.23</dd></div><div class="card"><dt>Net expectancy (R)</dt><dd>0.60</dd></div><div class="card"><dt>Observed equity drawdown</dt><dd>0.1%</dd></div><div class="card"><dt>Longest loss run</dt><dd>1</dd></div><div class="card"><dt>Unresolved observations</dt><dd>0</dd></div></dl>
+<div class="charts"><div class="panel"><h3>Account equity and balance</h3>
+<canvas id="equity-chart" role="img" aria-label="Observed account equity and balance in USD"></canvas>
+<ul><li><span class="line"></span>Equity</li><li><span class="line balance"></span>Balance</li></ul></div>
+<div class="panel"><h3>Cumulative net profit</h3><canvas id="net-chart" role="img" aria-label="Cumulative net profit in USD"></canvas></div></div>
+<p class="section-copy muted">Equity and balance use account snapshots. Drawdown is observed peak to trough across those snapshots. Net expectancy uses realized net P&amp;L divided by each position's recorded initial cash risk. Each table gives its measured R count.</p>
+<section id="daily"><h2>Daily net profit</h2><p class="section-copy muted">Position close dates for reconciled closed positions. Blank net indicates no attributed cash observation for the date.</p>
+<div class="table-wrap"><table><caption class="visually-hidden">Daily net profit</caption><thead><tr><th scope="col">Broker date</th><th scope="col">Profit</th><th scope="col">Commission</th><th scope="col">Swap</th><th scope="col">Fee</th><th scope="col">Net</th><th scope="col">Cumulative net</th><th scope="col">Attributed records</th></tr></thead><tbody><tr><td>2027-06-01</td><td>2.60</td><td>-0.08</td><td>0.00</td><td>-0.02</td><td>2.50</td><td>2.50</td><td>1</td></tr><tr><td>2027-06-02</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2.50</td><td>0</td></tr><tr><td>2027-06-03</td><td>-0.93</td><td>-0.07</td><td>-0.12</td><td>0.00</td><td>-1.12</td><td>1.38</td><td>1</td></tr></tbody></table></div></section>
+<section id="strategy"><h2>By strategy</h2><div class="table-wrap"><table><caption class="visually-hidden">By strategy</caption><thead><tr><th scope="col">Name</th><th scope="col">Closed</th><th scope="col">Reconciled</th><th scope="col">Wins</th><th scope="col">Losses</th><th scope="col">Win rate</th><th scope="col">Profit factor</th><th scope="col">Net</th><th scope="col">Net expectancy (R)</th><th scope="col">R count</th><th scope="col">Mean MFE (R)</th><th scope="col">Mean MAE (R)</th><th scope="col">Mean planned reward (R)</th><th scope="col">Longest loss run</th></tr></thead><tbody><tr><td>ORB</td><td>1</td><td>1</td><td>1</td><td>0</td><td>100.0%</td><td>No losing positions</td><td>2.50</td><td>2.17</td><td>1</td><td>2.60</td><td>0.30</td><td>3.00</td><td>0</td></tr><tr><td>Momentum</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Retest</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Continuation</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>FVG</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0.0%</td><td>0.00</td><td>-1.12</td><td>-0.97</td><td>1</td><td>0.45</td><td>0.90</td><td>3.00</td><td>1</td></tr><tr><td>OrderBlock</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>OTE</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>SweepMSS</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>SilverBullet</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>IFVG</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Breaker</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>PowerOfThree</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>SMT</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Judas</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>TurtleSoup</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>MMBM</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>MMSM</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>BPR</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>VolumeImbalance</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>RejectionBlock</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>MitigationBlock</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div></section><section id="symbol"><h2>By instrument</h2><div class="table-wrap"><table><caption class="visually-hidden">By instrument</caption><thead><tr><th scope="col">Name</th><th scope="col">Closed</th><th scope="col">Reconciled</th><th scope="col">Wins</th><th scope="col">Losses</th><th scope="col">Win rate</th><th scope="col">Profit factor</th><th scope="col">Net</th><th scope="col">Net expectancy (R)</th><th scope="col">R count</th><th scope="col">Mean MFE (R)</th><th scope="col">Mean MAE (R)</th><th scope="col">Mean planned reward (R)</th><th scope="col">Longest loss run</th></tr></thead><tbody><tr><td>EURUSD</td><td>1</td><td>1</td><td>1</td><td>0</td><td>100.0%</td><td>No losing positions</td><td>2.50</td><td>2.17</td><td>1</td><td>2.60</td><td>0.30</td><td>3.00</td><td>0</td></tr><tr><td>GBPUSD</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0.0%</td><td>0.00</td><td>-1.12</td><td>-0.97</td><td>1</td><td>0.45</td><td>0.90</td><td>3.00</td><td>1</td></tr><tr><td>USDJPY</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>XAUUSD</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>XAGUSD</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div></section><section id="session"><h2>By session</h2><div class="table-wrap"><table><caption class="visually-hidden">By session</caption><thead><tr><th scope="col">Name</th><th scope="col">Closed</th><th scope="col">Reconciled</th><th scope="col">Wins</th><th scope="col">Losses</th><th scope="col">Win rate</th><th scope="col">Profit factor</th><th scope="col">Net</th><th scope="col">Net expectancy (R)</th><th scope="col">R count</th><th scope="col">Mean MFE (R)</th><th scope="col">Mean MAE (R)</th><th scope="col">Mean planned reward (R)</th><th scope="col">Longest loss run</th></tr></thead><tbody><tr><td>A</td><td>1</td><td>1</td><td>1</td><td>0</td><td>100.0%</td><td>No losing positions</td><td>2.50</td><td>2.17</td><td>1</td><td>2.60</td><td>0.30</td><td>3.00</td><td>0</td></tr><tr><td>B</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0.0%</td><td>0.00</td><td>-1.12</td><td>-0.97</td><td>1</td><td>0.45</td><td>0.90</td><td>3.00</td><td>1</td></tr></tbody></table></div></section><section id="regime"><h2>By regime</h2><div class="table-wrap"><table><caption class="visually-hidden">By regime</caption><thead><tr><th scope="col">Name</th><th scope="col">Closed</th><th scope="col">Reconciled</th><th scope="col">Wins</th><th scope="col">Losses</th><th scope="col">Win rate</th><th scope="col">Profit factor</th><th scope="col">Net</th><th scope="col">Net expectancy (R)</th><th scope="col">R count</th><th scope="col">Mean MFE (R)</th><th scope="col">Mean MAE (R)</th><th scope="col">Mean planned reward (R)</th><th scope="col">Longest loss run</th></tr></thead><tbody><tr><td>Trend</td><td>2</td><td>2</td><td>1</td><td>1</td><td>50.0%</td><td>2.23</td><td>1.38</td><td>0.60</td><td>2</td><td>1.52</td><td>0.60</td><td>3.00</td><td>1</td></tr></tbody></table></div></section>
+<section id="decisions"><h2>Missed and rejected opportunities</h2><p class="section-copy muted">The counts describe recorded decisions. Missed includes competition, occupancy and expiry. The Shadow category describes eligibility observations only and contributes no P&amp;L.</p>
+<div class="table-wrap"><table><caption class="visually-hidden">Entry decisions</caption><thead><tr><th scope="col">Decision</th><th scope="col">Reason</th><th scope="col">Events</th></tr></thead><tbody><tr><td>Broker request accepted</td><td>filled</td><td>1</td></tr><tr><td>Missed opportunity</td><td>lower_rank</td><td>1</td></tr><tr><td>Rejected or blocked</td><td>size_or_margin</td><td>1</td></tr><tr><td>Shadow observation</td><td>shadow_eligible</td><td>1</td></tr></tbody></table></div><p><a href="decisions.csv">Download all entry decisions</a></p></section>
+<section id="execution"><h2>Execution and recovery errors</h2><div class="table-wrap"><table><caption class="visually-hidden">Execution and recovery errors</caption><thead><tr><th scope="col">Category</th><th scope="col">Code</th><th scope="col">Events</th></tr></thead><tbody><tr><td>Recovery</td><td>example_recovery_error</td><td>1</td></tr></tbody></table></div>
+<details><summary>Unresolved observations</summary><p class="empty">No observations in this capture.</p></details></section>
+<section id="trades"><h2>Closed positions</h2><p class="section-copy muted">Up to 250 recent records are shown. Full data includes spread, slippage, MFE, MAE and planned reward to risk.</p>
+<div class="table-wrap"><table><caption class="visually-hidden">Closed positions</caption><thead><tr><th scope="col">Position</th><th scope="col">Strategy</th><th scope="col">Instrument</th><th scope="col">Session</th><th scope="col">Regime</th><th scope="col">Entry (UTC)</th><th scope="col">Exit (UTC)</th><th scope="col">Entry</th><th scope="col">Exit</th><th scope="col">SL</th><th scope="col">TP</th><th scope="col">Profit</th><th scope="col">Commission</th><th scope="col">Swap</th><th scope="col">Fee</th><th scope="col">Net</th><th scope="col">Initial risk</th><th scope="col">Net R</th><th scope="col">Planned reward (R)</th><th scope="col">Spread (points)</th><th scope="col">Slippage (points)</th><th scope="col">MFE (R)</th><th scope="col">MAE (R)</th><th scope="col">Exit reason</th></tr></thead><tbody><tr><td>example-1</td><td>ORB</td><td>EURUSD</td><td>A</td><td>Trend</td><td>2027-06-01T07:00:00+00:00</td><td>2027-06-01T09:00:00+00:00</td><td>1.0801</td><td>1.0805</td><td>1.07995</td><td>1.08055</td><td>2.60</td><td>-0.08</td><td>0.00</td><td>-0.02</td><td>2.50</td><td>1.15</td><td>2.17</td><td>3.00</td><td>11.00</td><td>2.00</td><td>2.60</td><td>0.30</td><td>—</td></tr><tr><td>example-2</td><td>FVG</td><td>GBPUSD</td><td>B</td><td>Trend</td><td>2027-06-02T14:00:00+00:00</td><td>2027-06-03T07:00:00+00:00</td><td>1.0801</td><td>1.07995</td><td>1.07995</td><td>1.08055</td><td>-0.93</td><td>-0.07</td><td>-0.12</td><td>0.00</td><td>-1.12</td><td>1.15</td><td>-0.97</td><td>3.00</td><td>11.00</td><td>2.00</td><td>0.45</td><td>0.90</td><td>—</td></tr></tbody></table></div><p><a href="trades.csv">Download all closed positions</a> · <a href="account.csv">Download full account snapshots</a></p></section>
+<script id="chart-data" type="application/json">{
+  "equity-chart": [
+    {
+      "color": "--green",
+      "values": [
+        [
+          "2027-06-01T07:00:00+00:00",
+          1120.0
+        ],
+        [
+          "2027-06-01T09:00:00+00:00",
+          1122.5
+        ],
+        [
+          "2027-06-02T09:00:00+00:00",
+          1122.43
+        ],
+        [
+          "2027-06-03T08:00:00+00:00",
+          1121.38
+        ]
+      ]
+    },
+    {
+      "color": "--blue",
+      "values": [
+        [
+          "2027-06-01T07:00:00+00:00",
+          1120.0
+        ],
+        [
+          "2027-06-01T09:00:00+00:00",
+          1122.5
+        ],
+        [
+          "2027-06-02T09:00:00+00:00",
+          1122.5
+        ],
+        [
+          "2027-06-03T08:00:00+00:00",
+          1121.38
+        ]
+      ]
+    }
+  ],
+  "net-chart": [
+    {
+      "color": "--green",
+      "values": [
+        [
+          "2027-06-01",
+          2.5
+        ],
+        [
+          "2027-06-02",
+          2.5
+        ],
+        [
+          "2027-06-03",
+          1.38
+        ]
+      ]
+    }
+  ]
+}</script><script>
+const charts = JSON.parse(document.getElementById('chart-data').textContent);
+function draw(canvas, lines) {
+  const box = canvas.getBoundingClientRect();
+  const ratio = window.devicePixelRatio || 1;
+  canvas.width = Math.round(box.width * ratio); canvas.height = Math.round(box.height * ratio);
+  const ctx = canvas.getContext('2d'); ctx.scale(ratio, ratio);
+  const width = box.width, height = box.height;
+  const styles = getComputedStyle(document.documentElement);
+  const plot = {left:64, right:width - 18, top:21, bottom:height - 28};
+  if (plot.right <= plot.left) return;
+  const points = lines.flatMap(line => line.values).filter(point => point[1] !== null);
+  ctx.font = '11px system-ui'; ctx.fillStyle = styles.getPropertyValue('--muted');
+  if (!points.length) { ctx.fillText('No observations in this capture.', 10, height / 2); return; }
+  const times = points.map(point => Date.parse(point[0]));
+  const minTime = Math.min(...times), maxTime = Math.max(...times);
+  const values = points.map(point => point[1]);
+  let minimum = Math.min(...values), maximum = Math.max(...values);
+  const pad = minimum === maximum ? Math.max(.01, Math.abs(minimum) * .003) : (maximum - minimum) * .12;
+  minimum -= pad; maximum += pad;
+  const dateLabel = timestamp => new Date(timestamp).toISOString().slice(0, 10);
+  const x = time => maxTime === minTime ? (plot.left + plot.right) / 2 : plot.left + (time - minTime) / (maxTime - minTime) * (plot.right - plot.left);
+  const y = value => plot.bottom - (value - minimum) / (maximum - minimum) * (plot.bottom - plot.top);
+  ctx.strokeStyle = styles.getPropertyValue('--edge'); ctx.lineWidth = 1;
+  const labels = new Intl.NumberFormat(undefined, {maximumFractionDigits:2});
+  for (let i = 0; i < 5; i++) {
+    const value = minimum + (maximum - minimum) * i / 4;
+    const row = y(value); ctx.beginPath(); ctx.moveTo(plot.left, row); ctx.lineTo(plot.right, row); ctx.stroke();
+    ctx.textAlign = 'right'; ctx.fillText(labels.format(value), plot.left - 7, row + 3);
+  }
+  ctx.textAlign = 'left'; ctx.fillText(dateLabel(minTime), plot.left, height - 8);
+  if (maxTime !== minTime) { ctx.textAlign = 'right'; ctx.fillText(dateLabel(maxTime), plot.right, height - 8); }
+  for (const line of lines) {
+    const color = styles.getPropertyValue(line.color);
+    ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = 2; ctx.beginPath();
+    let segment = false; let lastPoint = null;
+    for (const [time, value] of line.values) {
+      if (value === null) { segment = false; continue; }
+      const px = x(Date.parse(time)), py = y(value);
+      if (segment) ctx.lineTo(px, py); else ctx.moveTo(px, py);
+      segment = true; lastPoint = [px, py];
+    }
+    ctx.stroke();
+    if (lastPoint) { ctx.beginPath(); ctx.arc(lastPoint[0], lastPoint[1], 2.5, 0, Math.PI * 2); ctx.fill(); }
+  }
+}
+for (const [id, lines] of Object.entries(charts)) {
+  const canvas = document.getElementById(id);
+  draw(canvas, lines);
+  if (window.ResizeObserver) new ResizeObserver(() => draw(canvas, lines)).observe(canvas);
+}
+</script></main></body></html>

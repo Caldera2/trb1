@@ -1,0 +1,4 @@
+broker_date,profit,commission,swap,fee,net,cumulative_net,deal_count
+2027-06-01,2.6,-0.08,0,-0.02,2.50,2.50,1
+2027-06-02,,,,,,2.50,0
+2027-06-03,-0.93,-0.07,-0.12,0,-1.12,1.38,1

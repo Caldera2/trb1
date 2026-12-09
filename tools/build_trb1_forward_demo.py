@@ -1,0 +1,219 @@
+"""Compile an isolated experimental EA; the default package cannot trade."""
+
+import argparse
+from datetime import datetime, timedelta, timezone
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+
+from trb1_forward_plan import ENGINE, HANDOVER, ROOT, SERVER, STRATEGY, SYMBOLS, approval, run_magics, utc
+
+
+def blob(rev, name):
+    return subprocess.check_output(["git", "show", f"{rev}:{name}"], cwd=ROOT)
+
+
+def changed(text, old, new):
+    if text.count(old) != 1:
+        raise ValueError(f"Frozen insertion marker is missing or ambiguous: {old[:65]}")
+    return text.replace(old, new, 1)
+
+
+def patch(path, old, new):
+    path.write_text(changed(path.read_text(encoding="utf-8"), old, new), encoding="utf-8")
+
+
+def preset_values(symbol):
+    base = symbol if symbol in SYMBOLS[:3] else "EURUSD"
+    paths = (f"checks/orb_v2_2026-12-07/presets/{base}_ALL_MODELS_RESEARCH.set",
+             f"checks/orb_v3/presets/{base}.set", f"checks/orb_v32/presets/{symbol}.set")
+    result = {}
+    for path in paths:
+        data = blob(STRATEGY, path)
+        text = data.decode("utf-16" if data.startswith((b"\xff\xfe", b"\xfe\xff")) else "utf-8-sig")
+        result.update(line.split("=", 1) for line in text.splitlines() if line and not line.startswith(";") and "=" in line)
+    return result
+
+
+def inputs_for(symbol, run, login):
+    values = preset_values(symbol)
+    values.update(InpMagic=str(run_magics(run)[symbol]), InpEntryModel="4", InpV3AdvancedMask="511",
+                  InpICTMinAgreement="1", InpSignalTF="5", InpTouchEntry="false", InpSizing="0",
+                  InpRiskPercent="0.10", InpV3PortfolioRisk="0.50", InpV3CurrencyRisk="0.50",
+                  InpV32MetalRisk="0.50", InpV3PortfolioPositions="3", InpMaxDailyLoss="1.0",
+                  InpV3PortfolioDailyLoss="1.0", InpV3AllowDemo="false", InpV32DemoServer=SERVER,
+                  InpV32DemoLogin=str(login), InpV3JournalRun=run,
+                  # The frozen Shadow build is unchanged. In this separate,
+                  # explicitly approved demo experiment, each detector may
+                  # independently qualify; the empty Restricted allowlist stays empty.
+                  InpV32ShadowMask="0" if login>0 else "2097151",
+                  InpV32RestrictedMask="0", InpV32ValidatedCells="", InpV31Fault="0",
+                  InpV31ResearchCase="0", InpV32ResearchCase="0", InpV33ExitCase="0",
+                  InpV31Excursions="false", InpV32JournalTrace="true", InpPush="false", InpAlerts="false")
+    return values
+
+
+def native_settings(ea, symbol_values, run):
+    declared = {name: (kind, default.strip()) for kind, name, default in
+                re.findall(r"^\s*input\s+(\w+)\s+(\w+)\s*=\s*([^;\n]+);", ea, re.M)}
+    allowed = dict(InpV3AllowDemo="InpForwardEnabled", InpV32ShadowMask="(InpForwardEnabled ? 0 : 2097151)")
+    magic_cases = [f'   if(symbol=="{symbol}") return {value};' for symbol, value in run_magics(run).items()]
+    lines = ["ulong FDExpectedMagic(const string symbol)", "{", *magic_cases, "   return 0;", "}", "bool FDSettings()", "{"]
+    for symbol, values in symbol_values.items():
+        if set(values) - set(declared):
+            raise ValueError(f"Unknown frozen inputs for {symbol}: {set(values)-set(declared)}")
+        comparisons = []
+        for name, (kind, default) in declared.items():
+            literal = default
+            if name in values:
+                value = values[name]
+                if kind == "string":
+                    literal = json.dumps(value, ensure_ascii=False)
+                elif not re.fullmatch(r"-?(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+)|true|false", value):
+                    raise ValueError(f"Unexpected non-literal value for {name}.")
+                elif kind == "bool":
+                    literal = value
+                elif kind.startswith("ORB_") or kind.startswith("ENUM_"):
+                    literal = f"({kind}){value}"
+                else:
+                    literal = value
+            comparisons.append(f"{name}=={allowed.get(name,literal)}")
+        lines.append(f'   if(_Symbol=="{symbol}") return ('+" &&\n      ".join(comparisons)+");")
+    return "\n".join([*lines,"   return false;","}",""])
+
+
+def stage(directory, library, permit=None):
+    plan, key = approval(permit) if permit else ({}, "unapproved")
+    run, login = plan.get("run_id", "review_only"), plan.get("demo_login", 0)
+    first = int(utc(plan["start_utc"]).timestamp()) if permit else 0
+    last = int(utc(plan["end_utc"]).timestamp()) if permit else 0
+    first_broker = (int((datetime.fromisoformat(plan["broker_dates"][0]).replace(tzinfo=timezone.utc) -
+                         timedelta(minutes=plan["broker_utc_offsets_minutes"][plan["broker_dates"][0]])).timestamp())
+                    if permit else 0)
+    days = "," + ",".join(d.replace("-", ".") for d in plan.get("broker_dates", [])) + ","
+    names = subprocess.check_output(["git", "ls-tree", "--name-only", STRATEGY], text=True, cwd=ROOT).splitlines()
+    pins = {}
+    for name in names:
+        if name == "ORB_EA.mq5" or re.fullmatch(r"ORB_.+\.mqh", name):
+            source = blob(STRATEGY, name)
+            if blob(ENGINE, name) != source or (ROOT/name).read_bytes().replace(b"\r\n", b"\n") != source.replace(b"\r\n", b"\n"):
+                raise ValueError(f"Frozen native source mismatch: {name}")
+            (directory/name).write_bytes(source)
+            pins[name] = sha256(source).hexdigest()
+    source_path = directory/"ORB_EA.mq5"
+    source = source_path.read_text(encoding="utf-8-sig")
+    symbol_values = {symbol: inputs_for(symbol, run, login) for symbol in SYMBOLS}
+    common = directory/"MQL5/Include"
+    shutil.copytree(library/"Include/Trade", common/"Trade")
+    for name in ("Object.mqh", "StdLibErr.mqh"):
+        shutil.copy2(library/"Include"/name,common/name)
+    for name in ("ORB_Common.mqh", "ORB_Sizing.mqh"):
+        shutil.copy2(directory/name,common/name)
+    settings = native_settings(source, symbol_values, run)
+    constants = (f'const long FD_LOGIN={login}, FD_START={first}, FD_END={last};\n'
+                 f'const string FD_RUN="{run}", FD_APPROVAL="{key}", FD_DATES="{days}";\n'
+                 f'const string FD_DATA_PATH={json.dumps(plan.get("terminal_data_path",""))};\n')
+    (directory/"TRB1_ForwardSettings.mqh").write_text(constants+settings, encoding="utf-8")
+    shutil.copy2(ROOT/"forward_demo/TRB1_Forward.mqh",directory)
+    declarations = (f"const datetime FD_HISTORY_START=(datetime){first_broker};\ninput bool InpForwardEnabled=false;\n"
+                    "bool FDAccount();\nbool FDInit();\nvoid FDRelease();\nbool FDOwnedPosition();\n"
+                    "string FDEntryGate();\nbool FDWrite(const string kind,const string status,const int model=-1,"
+                    "const int regime=-1,const int side=0,const int session=-1,const datetime origin=0,const ulong position=0);\n")
+    target = directory/"ORB_TRB1_Forward_Demo.mq5"
+    # Declare the adapter before the frozen engine, then define it after native types/functions.
+    source=changed(source,"bool ManagedSelected()\n{","bool ManagedSelected()\n{\n   if(!FDOwnedPosition()) return false;")
+    source=changed(source,"int OnInit()\n{","int OnInit()\n{\n   if(!FDInit()) return INIT_FAILED;")
+    source=changed(source,"void OnTick()\n{","void OnTick()\n{\n   if(!FDAccount()) return;")
+    source=changed(source,"void OnDeinit(const int reason)\n{","void OnDeinit(const int reason)\n{\n   FDRelease();\n   if(!FDAccount()) return;")
+    source=changed(source,"   if(InpEntryModel==ENTRY_V3 && trans.type==TRADE_TRANSACTION_HISTORY_ADD && trans.order>0)",
+                   "   if(!FDAccount()) return;\n   if(InpEntryModel==ENTRY_V3 && trans.type==TRADE_TRANSACTION_HISTORY_ADD && trans.order>0)")
+    source=changed(source,"   int r=RecordIndex(id); if(r<0) return;",
+                   '   if(HistoryDealGetString(trans.deal,DEAL_SYMBOL)==_Symbol &&\n'
+                   '      (ulong)HistoryDealGetInteger(trans.deal,DEAL_MAGIC)==InpMagic)\n'
+                   '      FDWrite("deal","broker_deal",-1,-1,0,-1,0,id);\n   int r=RecordIndex(id); if(r<0) return;')
+    source=changed(source,"HistorySelect(0,now)","HistorySelect(FD_HISTORY_START,now)")
+    source=changed(source,"   if(!always && InpVerbosity<1) return;",
+                   '   FDWrite("error",code+"_"+cause,-1,-1,0,-1,0,position);\n   if(!always && InpVerbosity<1) return;')
+    target.write_text(declarations+source+'\n#include "TRB1_ForwardSettings.mqh"\n#include "TRB1_Forward.mqh"\n',encoding="utf-8")
+    source_path.unlink()
+    adapter = directory/"TRB1_Forward.mqh"
+    patch(adapter, "input bool InpForwardEnabled=false;\n", "")
+    patch(adapter, "const string kind,const string status,const int model=-1,const int regime=-1,\n             const int side=0,const int session=-1,const datetime origin=0,const ulong position=0)",
+          "const string kind,const string status,const int model,const int regime,\n             const int side,const int session,const datetime origin,const ulong position)")
+    engine=directory/"ORB_V3_Execution.mqh"
+    body=engine.read_text(encoding="utf-8")
+    start=body.index("bool V3TradeAllowed()\n{")
+    end=body.index("\nbool V3Quote(",start)
+    body=body[:start]+"bool V3TradeAllowed() { return FDAccount(); }\n"+body[end:]
+    engine.write_text(body,encoding="utf-8")
+    patch(engine,"string V3SubmitLocked(V3Signal &s,const datetime now)\n{",
+          "string V3SubmitLocked(V3Signal &s,const datetime now)\n{\n   string forward_gate=FDEntryGate();\n"
+          "   if(forward_gate!=\"\") return forward_gate;\n"
+          "   if(s.stop<=0 || s.target<=0 || s.direction*(s.entry-s.stop)<=0 || s.direction*(s.target-s.entry)<=0) return \"forward_missing_protection\";")
+    patch(engine,"if(ORB_RiskVolume(_Symbol,type,s.entry,effective_stop,budget,raw,lots,minimum_loss,loss)!=ORB_SIZE_OK)",
+          "if(ORB_RiskVolume(_Symbol,type,s.entry+s.direction*InpDeviationPoints*_Point,effective_stop,budget,raw,lots,minimum_loss,loss)!=ORB_SIZE_OK)")
+    patch(engine,"   if(!V3PortfolioAllowed(s.direction,s.entry,s.stop,lots)) return \"portfolio_exposure\";",
+          "   double entry_stress=s.entry+s.direction*InpDeviationPoints*_Point;\n"
+          "   double loss=0,margin=0;\n"
+          "   if(!OrderCalcProfit(s.direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,_Symbol,lots,entry_stress,s.stop,loss) ||\n"
+          "      loss>=0 || -loss>AccountInfoDouble(ACCOUNT_EQUITY)*0.001 ||\n"
+          "      !OrderCalcMargin(s.direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,_Symbol,lots,entry_stress,margin) ||\n"
+          "      margin>AccountInfoDouble(ACCOUNT_MARGIN_FREE)) return \"forward_stressed_risk_or_margin\";\n"
+          "   if(!V3PortfolioAllowed(s.direction,entry_stress,s.stop,lots)) return \"portfolio_exposure\";\n"
+          "   if(!FDWrite(\"request\",\"entry_prepared\",s.model,s.regime,s.direction,s.session_id,s.origin)) return \"forward_telemetry_unavailable\";")
+    patch(engine,"   uint code=g_trade.ResultRetcode();\n   ulong order=g_trade.ResultOrder();",
+          "   uint code=g_trade.ResultRetcode();\n   FDWrite(\"broker\",(string)code,s.model,s.regime,s.direction,s.session_id,s.origin);\n   ulong order=g_trade.ResultOrder();")
+    patch(directory/"ORB_V3_Signals.mqh", "   if(origin<=0 || entry<=0 || invalidation<=0) return;",
+          '   FDWrite("formation","detected",model,regime,direction,g_sessions[session].id,origin);\n'
+          '   if(origin<=0 || entry<=0 || invalidation<=0) return;')
+    patch(directory/"ORB_V31_Management.mqh", "HistorySelect(0,TimeCurrent()+60)","HistorySelect(FD_HISTORY_START,TimeCurrent()+60)")
+    if not permit:
+        # A review build has no live request path even if inputs are changed.
+        patch(engine, "   if(forward_gate!=\"\") return forward_gate;",
+              '   if(FD_LOGIN==0 || forward_gate!="") return "forward_review_only";')
+    for symbol, values in symbol_values.items():
+        # Execution requires both an explicitly approved exact plan and the
+        # external fresh-lease supervisor. The generic review build has neither.
+        values["InpForwardEnabled"]="true" if permit else "false"
+        p=directory/"presets"/f"{symbol}.set"
+        p.parent.mkdir(exist_ok=True)
+        state="approved plan; supervisor lease still required" if permit else "review-only; disarmed"
+        p.write_text(f"; TRB1 V4.2 experimental demo, {state}\n"+"\n".join(f"{k}={v}" for k,v in values.items())+"\n",encoding="utf-8")
+    manifest=dict(strategy_baseline=STRATEGY,engineering_baseline=ENGINE,documentation_baseline=HANDOVER,
+                  run_id=run,profile="account_bound_disarmed" if permit else "review_only",
+                  detector_mode="independent_demo_active" if permit else "shadow_review_only", armed=False,
+                  approval_sha256=key, frozen_sources=pins, symbols=list(SYMBOLS))
+    return target,manifest
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    for arg in ("output","editor","mql5"):
+        parser.add_argument("--"+arg,type=Path,required=True)
+    parser.add_argument("--approved-plan",type=Path)
+    args=parser.parse_args()
+    path=args.output.resolve()
+    if not path.is_relative_to((ROOT/".validation").resolve()):
+        parser.error("Stage into a new repository .validation subdirectory.")
+    path.mkdir(parents=True,exist_ok=False)
+    expert,manifest=stage(path,args.mql5.resolve(),args.approved_plan)
+    log=path/"compile.log"
+    subprocess.run([str(args.editor.resolve()),f"/compile:{expert}",f"/include:{path/'MQL5'}",f"/log:{log}"],
+                   timeout=90,creationflags=subprocess.CREATE_NO_WINDOW if sys.platform=="win32" else 0,check=False)
+    result=log.read_text(encoding="utf-16")
+    binary=expert.with_suffix(".ex5")
+    if not binary.is_file() or "0 errors, 0 warnings" not in result:
+        raise RuntimeError(result[-6000:])
+    manifest["sha256"]={item.relative_to(path).as_posix():sha256(item.read_bytes()).hexdigest()
+                        for item in (expert,binary,log,*(path/"presets").glob("*.set"),*path.glob("TRB1_*.mqh"))}
+    manifest["sha256"]["tools/build_trb1_forward_demo.py"]=sha256(Path(__file__).read_bytes()).hexdigest()
+    (path/"manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
+    print(result.splitlines()[-1])
+
+
+if __name__=="__main__":
+    main()
