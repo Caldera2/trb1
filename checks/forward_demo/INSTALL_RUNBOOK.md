@@ -1,65 +1,63 @@
-# Forward Demo Installation and Operator Runbook
+# TRB1 Forward Demo — Installation and Runbook
 
-**The current package is for offline review only.** Do not attach the review EA or start the supervisor on the current shared account. The preflight found existing chart EAs and workers. The immediate-start amendment is only a draft and all current date/outcome gates remain in force.
+**Current package:** compiled, demo-only candidate for final review. It is disarmed, not bound to the user's account, and must remain detached. The holdout amendment is approved; final activation is not.
 
-## 1. Read-only preparation
+## 1. Refresh preflight and isolation
 
-Keep the private approval plan and all output outside the repository and terminal data directory. Identify the existing MetaEditor executable and MQL5 include folder without changing the active terminal. First run the read-only inventory:
+Use the existing Headway-Demo account and installation. Before any maintenance, collect a fresh inventory and save a complete private, hashed backup of the active profile, all chart definitions and EA inputs, task definitions/states, worker configs/state, and recovery details. Confirm the demo identity, then require a stable flat account. Do not close/cancel an existing order or position.
+
+The conditional run-long isolation approval applies only after complete backup, verified exclusive access, and flatness. Identify remote/VPS/manual access with the operator. Once every precondition passes, disable the four conflicting tasks, stop the active order-capable workers, and detach the three existing chart EAs for the whole run; preserve each setting for exact restoration. Recheck that isolation each supervisor cycle. If any foreign exposure, new worker/task, chart change, account mismatch, or unverified remote actor appears, withdraw the lease and halt new entries. Restore original bots only after all experiment exposure is reconciled.
+
+Read-only preparation command:
 
 ```powershell
 python tools/trb1_forward_control.py preflight --output 'C:\private\TRB1\preflight.json'
 ```
 
-Recalculate equity-based cash caps, current symbol mode, minimum lot/step, tick value, stop/freeze levels, margin, spread and required margin immediately before a possible run. Stop here if any live order or position, existing chart EA, enabled/running task, worker, service, terminal or account cannot be isolated. The current Headway-Demo account is in this blocked state. Do not suspend, replace, or edit its bots as part of this runbook; obtain a separate fresh maintenance authorization if isolation would affect them.
+## 2. Pin exact run dates and account
 
-## 2. Approve and compile the exact run
+The approved holdout amendment retires the affected original Dec 2026–May 2027 evidence and seals Mar–Aug 2028. The 10 Dec 2026–16 Apr 2027 90-open-date sequence is provisional because Headway's exact 2026–27 symbol sessions and holidays need verification. Refresh the five symbols' open sessions and server UTC offsets. Count only dates when at least one supported symbol is open; early close dates count only if a strategy window remains. If the proposed start is missed, regenerate all 90 dates, offsets, start/end, run ID, approvals, and build hashes.
 
-1. Keep the original Shadow build intact. First obtain explicit approval of the dated [immediate-start holdout amendment](IMMEDIATE_START_AMENDMENT_DRAFT_20261209.md). Until then, do not alter date gates, read broker history/outcomes, or generate an enabled immediate-start build.
-2. Following amendment approval, use a new unique run ID and complete a private copy of [the approval template](APPROVAL_TEMPLATE.json), including exactly 90 confirmed Headway broker trading dates and their per-date UTC offsets. Keep start/end, server, exact login, terminal data path, amendment reference, artifact hashes, outcome scope and separate order/outcome permissions bound to the approval.
-3. Obtain separate explicit authorization for the [run-long account isolation procedure](ISOLATION_PROCEDURE_20261209.md). It suspends existing order-capable bots for the whole run; it is not performed under the current instruction.
-3. After the run-specific configuration is explicitly approved, compile to a fresh `.validation/forward-<run-id>` directory. Compilation does not start the supervisor or place an order:
+Complete a private copy of [APPROVAL_TEMPLATE.json](APPROVAL_TEMPLATE.json), binding exact Headway login and data path, run ID, inclusive start and exclusive end, 90 dates/offsets, risk limits, 5% drawdown, three-loss stop, per-symbol and portfolio caps, outcome access, and approval reference. This approval file requires a separate final authorization and must remain outside the repository.
+
+## 3. Build and inspect without arming
+
+The reviewed artifact is in `.validation/forward-immediate-final-20261209/`. It has login `0`, `InpForwardEnabled=false`, and no run approval hash. Its experimental copy has all 21 detector modes Active while execution remains disarmed. Do not install this review package in the user's MT5 terminal.
+
+After the exact private plan and final activation decision are approved, create a fresh account-bound build:
 
 ```powershell
 python tools/build_trb1_forward_demo.py `
   --output .validation/forward-<run-id> `
-  --editor 'C:\path\to\metaeditor64.exe' `
-  --mql5 'C:\path\to\terminal\MQL5' `
+  --editor 'C:\Program Files\MetaTrader 5\MetaEditor64.exe' `
+  --mql5 'C:\path\to\identified\terminal\MQL5' `
   --approved-plan 'C:\private\TRB1\plan.json'
 ```
 
-4. Require `0 errors, 0 warnings`. Read the output `manifest.json`, verify every frozen source pin, and record the adapter, builder, compiled EA and five preset SHA-256 values in the final activation review. Confirm its `detector_mode=independent_demo_active` and `armed=false`. Present that exact manifest and build to the operator. Obtain explicit activation approval after this review; if any hash or setting differs, do not deploy it.
+Require MetaEditor `0 errors, 0 warnings`. Review `manifest.json` and all six binary/source and five preset hashes. Confirm all five presets use `InpMaxTrades=0`, `InpForwardActiveDetectors=true`, `InpV32ShadowMask=0`, `InpV32RestrictedMask=0`, exact account and magic, 0.10%/0.50%/1.00% risk, three-loss stop, three total positions/orders, and broker-side SL/TP. The run-bound supervisor and lease are required before any entry. Any settings or hash change requires a new exact review.
 
-## 3. Attach only after isolation is independently proven
+## 4. Activation sequence after approval only
 
-1. Use a five-chart experiment profile on the authorized existing MT5 installation only after the user has authorized any necessary maintenance and the original bots have been backed up and safely isolated. Do not alter their saved profile or settings.
-2. Copy the run's `ORB_TRB1_Forward_Demo.ex5` into that terminal's `MQL5/Experts` folder. Do not copy the review-only presets from `forward_demo/presets/`.
-3. Open exactly one M5 chart for each of EURUSD, GBPUSD, USDJPY, XAUUSD and XAGUSD. Attach the matching run-generated preset, check its unique magic number and account login, and verify that only the experiment EA is attached to those charts. No other account chart may have an EA attached.
-4. Keep the terminal's broker connection and trading API available, but note that setting the forward input alone cannot trade. With no supervisor lease, the EA blocks new submissions.
-5. From an attended PowerShell window, start the supervisor using the exact private plan:
+1. Reverify fresh account identity and flatness, quotes/specs, margin, current spreads and each symbol's stop/lot constraints using `OrderCalcProfit`, `OrderCalcMargin`, and `OrderCheck`.
+2. If every isolation precondition passes, take/verify the complete backup, then suspend conflicting tasks/workers and detach existing chart EAs as specified in [ISOLATION_PROCEDURE_20261209.md](ISOLATION_PROCEDURE_20261209.md). Preserve original files/settings.
+3. Create an isolated profile with exactly one M5 chart for EURUSD, GBPUSD, USDJPY, XAUUSD and XAGUSD, each with the exact run preset. Leave the original profile and configs untouched.
+4. Start the attended supervisor:
 
-```powershell
-python tools/trb1_forward_control.py supervise --approved-plan 'C:\private\TRB1\plan.json'
-```
+   ```powershell
+   python tools/trb1_forward_control.py supervise --approved-plan 'C:\private\TRB1\plan.json'
+   ```
 
-The supervisor rechecks demo identity, terminal data path, connection, flat enrollment, profile charts, bots/tasks/workers and protected exposure every three seconds. It issues a short-lived lease only while every condition passes. A stale lease or `STOP` latch blocks entries. A same-run restart may continue only when the durable `run_state.json` exactly matches the approved plan and all remaining positions/orders are protected and owned by that run. Fresh enrollment with no run state requires a flat account. A corrupt/missing/changed run state or foreign exposure blocks restart. An operating system lock is released when the supervisor process exits; the lock file itself is retained and is not evidence of a running supervisor. A transient crash clears/expires the lease without latching STOP, so protected positions remain under broker SL/TP while the supervisor is reviewed. Do not schedule or background this supervisor.
+   The supervisor renews a 15-second lease every three seconds only while identity, tasks/workers, charts, inventory, run state and risk history are valid. New enrollment requires a flat account. Restart may recover only the same run with durable state and protected run-owned exposure.
 
-## 4. Stop, reconcile and report
+5. Attach the account-bound EA/presets only after final approval. Confirm `InpForwardEnabled=true`, the exact demo-only guard, the three risk stop levels, zero trade-count cap, duplicate setup state, and broker SL/TP.
 
-- To temporarily withdraw new entries, use Ctrl+C or let the lease expire; a reviewed same-run restart is possible under the durable ownership checks above. For an emergency stop, create the run's persistent `STOP` latch with `tools/trb1_forward_control.py stop --common-data <exact-MT5-common-data-path> --run-id <run-id>`. Emergency STOP does not close positions and is not removed automatically. Broker-side SL/TP and existing position management remain responsible for any open experiment position.
-- Confirm fixture/run-owned pending orders are canceled or expired and reconcile every open position, fill and exit before starting another run. Any unresolved or unprotected exposure is a no-go.
-- After holdout release and the approved run start, generate the private dataset and dashboard in one read-only invocation:
+## 5. Stop, daily report and restore
 
-```powershell
-powershell -NoProfile -File tools/trb1_forward_daily.ps1 `
-  -Python 'C:\path\to\python.exe' `
-  -ApprovedPlan 'C:\private\TRB1\plan.json' `
-  -TerminalExe 'C:\Program Files\MetaTrader 5\terminal64.exe' `
-  -TerminalData 'C:\private\identified-terminal-data' `
-  -OutputDirectory 'C:\private\TRB1\reports'
-```
+- Emergency STOP: `python tools/trb1_forward_control.py stop --common-data <exact-MT5-common-data-path> --run-id <run-id>`. STOP is durable and never resets automatically. It blocks new entries and asks each connected experiment EA to cancel only its own pending orders. Existing positions retain protected management and broker SL/TP.
+- For daily performance output, run [trb1_forward_daily.ps1](../../tools/trb1_forward_daily.ps1) with the private approval, exact terminal/data path, and an output location outside MT5. It collects exact run-owned broker results and creates the standalone dashboard and CSV exports. Keep actual demo trades separate from Shadow outcomes. Schedule this daily reporting on the isolated run environment only after final approval.
+- The dashboard includes daily/cumulative net P&L, equity/balance, strategy/instrument/session breakdown, win rate, profit factor, expectancy in R, drawdown, MFE/MAE, consecutive losses, missed/rejected signals, execution errors, and trade history. Sparse samples remain descriptive.
+- To finish, latch STOP, cancel/expire only run-owned pending orders, reconcile fills/exits and zero experiment exposure, stop supervisor/EAs, then restore original charts, tasks, workers, binaries, configs and state from the verified backup. Compare hashes and verify the original bots run correctly. Never restore order-capable bots while experiment exposure is unresolved.
 
-The report script currently refuses to read actual outcomes before 1 June 2027 UTC and refuses a report without the exact plan binding. These protections remain unchanged pending amendment approval. If the amendment is approved and a revised exact plan is implemented, keep actual broker outcomes separate from Shadow/counterfactual data. Store the raw dataset, approval and manifests privately, and do not commit them to Git.
+## 6. Research boundaries
 
-## 5. Observation schedule
-
-Freeze the strategy source, signal definitions, exits, sizing, cost rules and 90 trading-date calendar at the run start. Review descriptive day-30 and day-60 screens; close the planned observation at day 90. Do not extend the dates in reaction to performance. Preserve a separate result for any early safety stop. A demo result is not promotion evidence or a live-trading authorization.
+Hold strategy definitions, exits, size, cost assumptions, and route treatment fixed for 90 open dates. Day 30 and 60 are descriptive reviews, day 90 closes the fixed period; no extension or short-term retuning. The original holdout results remain preserved with amended independence status. The 1 Mar–31 Aug 2028 replacement period stays sealed. Demo results do not promote strategies or authorize live trading.

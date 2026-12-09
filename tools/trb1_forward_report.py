@@ -16,11 +16,13 @@ import re
 from statistics import mean
 from tempfile import NamedTemporaryFile
 
-from trb1_forward_plan import approval, run_magics, utc as approved_utc
+from trb1_forward_plan import (EXPERIMENT_EARLIEST_START, REPLACEMENT_HOLDOUT_END,
+                               REPLACEMENT_HOLDOUT_START, approval, run_magics,
+                               utc as approved_utc)
 
 
-HOLDOUT_END = datetime(2027, 6, 1, tzinfo=timezone.utc)
-HOLDOUT_END_DATE = HOLDOUT_END.date()
+REPLACEMENT_HOLDOUT_START_DATE = REPLACEMENT_HOLDOUT_START.date()
+REPLACEMENT_HOLDOUT_END_DATE = REPLACEMENT_HOLDOUT_END.date()
 ZERO = Decimal(0)
 CASH_FIELDS = ("profit", "commission", "swap", "fee")
 SIGNAL_DIMENSIONS = ("strategy", "symbol", "session", "regime")
@@ -56,8 +58,8 @@ def utc_stamp(value):
         timestamp = timestamp.astimezone(timezone.utc)
     except (TypeError, ValueError, OverflowError) as error:
         raise ReportError("Outcome timestamps require an explicit UTC offset.") from error
-    if timestamp < HOLDOUT_END:
-        raise ReportError("An input timestamp overlaps the sealed holdout or predates the experiment.")
+    if timestamp < EXPERIMENT_EARLIEST_START or REPLACEMENT_HOLDOUT_START <= timestamp < REPLACEMENT_HOLDOUT_END:
+        raise ReportError("An input timestamp predates the approved experiment or overlaps the replacement sealed holdout.")
     return timestamp
 
 
@@ -66,8 +68,9 @@ def broker_day(value):
         day = date.fromisoformat(value)
     except (TypeError, ValueError) as error:
         raise ReportError("An outcome requires an explicit broker date.") from error
-    if day < HOLDOUT_END_DATE:
-        raise ReportError("An input broker date overlaps the sealed holdout or predates the experiment.")
+    if (day < EXPERIMENT_EARLIEST_START.date() or
+            REPLACEMENT_HOLDOUT_START_DATE <= day < REPLACEMENT_HOLDOUT_END_DATE):
+        raise ReportError("An input broker date predates the approved experiment or overlaps the replacement sealed holdout.")
     return day.isoformat()
 
 
@@ -375,8 +378,9 @@ def build_dataset(data, source, plan=None, now=None):
         raise ReportError("Invalid bounded report window or as-of date.")
     offsets = None
     if source == "headway_demo":
-        if plan is None or now is None or now < HOLDOUT_END or as_of > now:
-            raise ReportError("Authorized actual reporting requires the released clock and a matching run plan.")
+        if (plan is None or now is None or now < approved_utc(plan["start_utc"]) or as_of > now or
+                REPLACEMENT_HOLDOUT_START <= now < REPLACEMENT_HOLDOUT_END):
+            raise ReportError("Actual reporting requires a started exact run, current as-of time, and a clock outside the replacement sealed holdout.")
         if (plan["run_id"] != run_id or approved_utc(plan["start_utc"]) != start or
                 approved_utc(plan["end_utc"]) != end or
                 data.get("broker_dates", plan["broker_dates"]) != plan["broker_dates"]):
@@ -510,11 +514,11 @@ def build_dataset(data, source, plan=None, now=None):
 
 def read_actual(path, approval_path, now):
     # Verify the wall clock before opening either approval or outcome files.
-    if now < HOLDOUT_END:
-        raise ReportError("Actual outcomes are sealed until 1 June 2027 00:00 UTC.")
+    if now < EXPERIMENT_EARLIEST_START or REPLACEMENT_HOLDOUT_START <= now < REPLACEMENT_HOLDOUT_END:
+        raise ReportError("Actual outcomes are unavailable before the experiment or during the replacement sealed holdout.")
     plan, digest = approval(approval_path)
     if now < approved_utc(plan["start_utc"]):
-        raise ReportError("The authorized demo window has not opened.")
+        raise ReportError("The authorized demo window has not opened; exploratory outcome access has not begun.")
     data = json.loads(path.read_text(encoding="utf-8-sig"))
     if not isinstance(data, dict) or data.get("approval_sha256") != digest:
         raise ReportError("The outcome dataset is missing an exact approval binding.")

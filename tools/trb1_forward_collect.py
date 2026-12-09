@@ -15,7 +15,8 @@ from pathlib import Path
 import re
 from tempfile import NamedTemporaryFile
 
-from trb1_forward_plan import HOLDOUT_END, SERVER, approval, run_magics, utc
+from trb1_forward_plan import (EXPERIMENT_EARLIEST_START, REPLACEMENT_HOLDOUT_END,
+                               REPLACEMENT_HOLDOUT_START, SERVER, approval, run_magics, utc)
 
 
 STRATEGIES = frozenset((
@@ -41,9 +42,12 @@ class CollectionError(ValueError):
     """An ineligible, unreconciled or ambiguous input."""
 
 
-def require_collection_date(now):
-    if now.tzinfo is None or now < HOLDOUT_END:
-        raise CollectionError("Outcome collection is disabled through the reserved holdout.")
+def require_collection_date(now, plan=None):
+    if now.tzinfo is None or now < EXPERIMENT_EARLIEST_START or \
+            REPLACEMENT_HOLDOUT_START <= now < REPLACEMENT_HOLDOUT_END:
+        raise CollectionError("Outcome collection is outside the approved exploratory window or inside the replacement sealed holdout.")
+    if plan is not None and not utc(plan["start_utc"]) <= now < utc(plan["end_utc"]):
+        raise CollectionError("Outcome collection is outside the exact approved experiment dates.")
 
 
 def stamp(value):
@@ -147,7 +151,9 @@ def event_key(row):
 
 
 def journal_decision(row, when):
-    if row["strategy"] not in STRATEGIES or row["direction"] not in ("1", "-1") or row["session_id"] not in ("A", "B"):
+    valid_session = row["session_id"] in ("A", "B") or (
+        row["strategy"] == "SilverBullet" and row["session_id"] == "SilverBullet")
+    if row["strategy"] not in STRATEGIES or row["direction"] not in ("1", "-1") or not valid_session:
         raise CollectionError("A native signal lacks an attributable strategy, direction or session.")
     return dict(timestamp_utc=stamp(when), model=row["strategy"], symbol=row["symbol"],
                 session=row["session_id"], regime=row["regime"], side="long" if row["direction"] == "1" else "short",
@@ -210,10 +216,12 @@ def read_native(files, plan, clock):
                     raise CollectionError("Unknown formation strategy in the forward journal.")
                 origin = identifier(row["origin_broker_epoch"])
                 session = int(row["session_slot"])
-                if not 0 <= session <= 3 or row["side"] not in ("1", "-1"):
+                silver_session = row["strategy"] == "SilverBullet" and session in (2, 3, 4)
+                if not (0 <= session <= 3 or silver_session) or row["side"] not in ("1", "-1"):
                     raise CollectionError("Unknown formation session or side in the forward journal.")
                 native["decisions"][key] = dict(timestamp_utc=stamp(when), symbol=symbol, model=row["strategy"],
-                    session="A" if session < 2 else "B", regime=row["regime"], side="long" if row["side"] == "1" else "short",
+                    session=("SilverBullet" if silver_session else "A" if session < 2 else "B"),
+                    regime=row["regime"], side="long" if row["side"] == "1" else "short",
                     status="formation_detected", setup_id=origin, event_id=key)
     return native
 
@@ -286,7 +294,9 @@ def reconcile_position(mt5, row, clock, active, points, decisions=()):
     symbol, magic = row["symbol"], int(row["magic"])
     if position in active:
         raise CollectionError("This position still has live broker volume.")
-    if row["strategy"] not in STRATEGIES or row["session_id"] not in ("A", "B") or row["direction"] not in ("1", "-1"):
+    valid_session = row["session_id"] in ("A", "B") or (
+        row["strategy"] == "SilverBullet" and row["session_id"] == "SilverBullet")
+    if row["strategy"] not in STRATEGIES or not valid_session or row["direction"] not in ("1", "-1"):
         raise CollectionError("The closed ledger lacks a valid strategy, session or direction.")
     side = int(row["direction"])
     order = historical_order(mt5, ticket, symbol, magic)
@@ -532,10 +542,9 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         now = datetime.now(timezone.utc)
-        require_collection_date(now)  # Before opening any plan, journal or MT5 session.
+        require_collection_date(now)  # Generic gate before opening the private plan.
         plan, digest = approval(args.approved_plan)
-        if now < utc(plan["start_utc"]):
-            raise CollectionError("The approved observation period has not begun.")
+        require_collection_date(now, plan)
         if args.output.resolve() == args.approved_plan.resolve():
             raise CollectionError("The output cannot replace the approved plan.")
         data = args.data_directory.resolve(strict=True)

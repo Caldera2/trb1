@@ -43,24 +43,29 @@ def inputs_for(symbol, run, login):
     values = preset_values(symbol)
     values.update(InpMagic=str(run_magics(run)[symbol]), InpEntryModel="4", InpV3AdvancedMask="511",
                   InpICTMinAgreement="1", InpSignalTF="5", InpTouchEntry="false", InpSizing="0",
+                  InpMaxTrades="0", InpV42IndependentRouting="true",
                   InpRiskPercent="0.10", InpV3PortfolioRisk="0.50", InpV3CurrencyRisk="0.50",
                   InpV32MetalRisk="0.50", InpV3PortfolioPositions="3", InpMaxDailyLoss="1.0",
-                  InpV3PortfolioDailyLoss="1.0", InpV3AllowDemo="false", InpV32DemoServer=SERVER,
+                  InpV3PortfolioDailyLoss="1.0", InpMaxConsecutiveLosses="3",
+                  InpV3AllowDemo="false", InpV32DemoServer=SERVER,
                   InpV32DemoLogin=str(login), InpV3JournalRun=run,
                   # The frozen Shadow build is unchanged. In this separate,
                   # explicitly approved demo experiment, each detector may
                   # independently qualify; the empty Restricted allowlist stays empty.
-                  InpV32ShadowMask="0" if login>0 else "2097151",
+                  InpV32ShadowMask="0",
                   InpV32RestrictedMask="0", InpV32ValidatedCells="", InpV31Fault="0",
                   InpV31ResearchCase="0", InpV32ResearchCase="0", InpV33ExitCase="0",
-                  InpV31Excursions="false", InpV32JournalTrace="true", InpPush="false", InpAlerts="false")
+                  InpV31Excursions="false", InpV32JournalTrace="true", InpPush="false", InpAlerts="false",
+                  InpForwardActiveDetectors="true")
     return values
 
 
 def native_settings(ea, symbol_values, run):
     declared = {name: (kind, default.strip()) for kind, name, default in
                 re.findall(r"^\s*input\s+(\w+)\s+(\w+)\s*=\s*([^;\n]+);", ea, re.M)}
-    allowed = dict(InpV3AllowDemo="InpForwardEnabled", InpV32ShadowMask="(InpForwardEnabled ? 0 : 2097151)")
+    allowed = dict(InpV3AllowDemo="InpForwardEnabled",
+                   InpForwardActiveDetectors="true",
+                   InpV32ShadowMask="(InpForwardEnabled || InpForwardActiveDetectors ? 0 : 2097151)")
     magic_cases = [f'   if(symbol=="{symbol}") return {value};' for symbol, value in run_magics(run).items()]
     lines = ["ulong FDExpectedMagic(const string symbol)", "{", *magic_cases, "   return 0;", "}", "bool FDSettings()", "{"]
     for symbol, values in symbol_values.items():
@@ -106,6 +111,11 @@ def stage(directory, library, permit=None):
             pins[name] = sha256(source).hexdigest()
     source_path = directory/"ORB_EA.mq5"
     source = source_path.read_text(encoding="utf-8-sig")
+    source=changed(source,"input int InpMaxTrades=0;                      // 0=unlimited; positive=cap per session/local date",
+                   "input int InpMaxTrades=0;                      // 0=unlimited; positive=cap per session/local date\n"
+                   "input bool InpV42IndependentRouting=false;     // Separate forward-demo routing treatment\n"
+                   "input bool InpForwardActiveDetectors=false;    // Active only in the order-disabled or approved demo copy")
+    source_path.write_text(source,encoding="utf-8")
     symbol_values = {symbol: inputs_for(symbol, run, login) for symbol in SYMBOLS}
     common = directory/"MQL5/Include"
     shutil.copytree(library/"Include/Trade", common/"Trade")
@@ -113,13 +123,20 @@ def stage(directory, library, permit=None):
         shutil.copy2(library/"Include"/name,common/name)
     for name in ("ORB_Common.mqh", "ORB_Sizing.mqh"):
         shutil.copy2(directory/name,common/name)
+    routing=ROOT/"forward_demo/ORB_V42_Execution_Routing.mqh"
+    shutil.copy2(routing,directory/routing.name)
+    route_text=(directory/routing.name).read_text(encoding="utf-8")
+    route_text=changed(route_text,"input bool InpV42IndependentRouting=false;\n","")
+    (directory/routing.name).write_text(route_text,encoding="utf-8")
+    patch(directory/"ORB_V3_Signals.mqh","#endif\n","#include \"ORB_V42_Execution_Routing.mqh\"\n#endif\n")
     settings = native_settings(source, symbol_values, run)
     constants = (f'const long FD_LOGIN={login}, FD_START={first}, FD_END={last};\n'
                  f'const string FD_RUN="{run}", FD_APPROVAL="{key}", FD_DATES="{days}";\n'
                  f'const string FD_DATA_PATH={json.dumps(plan.get("terminal_data_path",""))};\n')
     (directory/"TRB1_ForwardSettings.mqh").write_text(constants+settings, encoding="utf-8")
     shutil.copy2(ROOT/"forward_demo/TRB1_Forward.mqh",directory)
-    declarations = (f"const datetime FD_HISTORY_START=(datetime){first_broker};\ninput bool InpForwardEnabled=false;\n"
+    declarations = (f"const datetime FD_HISTORY_START=(datetime){first_broker};\n"
+                    "input bool InpForwardEnabled=false;\n"
                     "bool FDAccount();\nbool FDInit();\nvoid FDRelease();\nbool FDOwnedPosition();\n"
                     "string FDEntryGate();\nbool FDWrite(const string kind,const string status,const int model=-1,"
                     "const int regime=-1,const int side=0,const int session=-1,const datetime origin=0,const ulong position=0);\n")
@@ -152,8 +169,21 @@ def stage(directory, library, permit=None):
     engine.write_text(body,encoding="utf-8")
     patch(engine,"string V3SubmitLocked(V3Signal &s,const datetime now)\n{",
           "string V3SubmitLocked(V3Signal &s,const datetime now)\n{\n   string forward_gate=FDEntryGate();\n"
+          "   Session routed_session=V42ExecutionSession(s,now);\n"
           "   if(forward_gate!=\"\") return forward_gate;\n"
           "   if(s.stop<=0 || s.target<=0 || s.direction*(s.entry-s.stop)<=0 || s.direction*(s.target-s.entry)<=0) return \"forward_missing_protection\";")
+    patch(engine,
+          "if(limit && ((SymbolInfoInteger(_Symbol,SYMBOL_EXPIRATION_MODE)&SYMBOL_EXPIRATION_SPECIFIED)==0 ||\n                (SymbolInfoInteger(_Symbol,SYMBOL_ORDER_MODE)&SYMBOL_ORDER_LIMIT)==0))",
+          "if(limit && ((SymbolInfoInteger(_Symbol,SYMBOL_EXPIRATION_MODE)&SYMBOL_EXPIRATION_DAY)==0 ||\n                (SymbolInfoInteger(_Symbol,SYMBOL_ORDER_MODE)&SYMBOL_ORDER_LIMIT)==0))")
+    patch(engine,
+          "ORDER_TIME_SPECIFIED,s.expiry,comment) :\n                           g_trade.SellLimit(lots,s.entry,_Symbol,s.stop,s.target,ORDER_TIME_SPECIFIED,s.expiry,comment)",
+          "ORDER_TIME_DAY,0,comment) :\n                           g_trade.SellLimit(lots,s.entry,_Symbol,s.stop,s.target,ORDER_TIME_DAY,0,comment)")
+    patch(engine,"if(now>=s.expiry || now>=EntryDeadline(g_sessions[s.session])) return \"expired\";",
+          "if(now>=s.expiry || now>=EntryDeadline(routed_session)) return \"expired\";")
+    patch(engine,"if(SessionEntryBlocked(g_sessions[s.session])) return \"session_cap_or_reservation\";",
+          "if(SessionEntryBlocked(routed_session)) return \"session_cap_or_reservation\";")
+    patch(engine,"string comment=g_sessions[s.session].tag+\"|V\"+(string)s.id;",
+          "string comment=routed_session.tag+\"|V\"+(string)s.id;")
     patch(engine,"if(ORB_RiskVolume(_Symbol,type,s.entry,effective_stop,budget,raw,lots,minimum_loss,loss)!=ORB_SIZE_OK)",
           "if(ORB_RiskVolume(_Symbol,type,s.entry+s.direction*InpDeviationPoints*_Point,effective_stop,budget,raw,lots,minimum_loss,loss)!=ORB_SIZE_OK)")
     patch(engine,"   if(!V3PortfolioAllowed(s.direction,s.entry,s.stop,lots)) return \"portfolio_exposure\";",
@@ -167,6 +197,28 @@ def stage(directory, library, permit=None):
           "   if(!FDWrite(\"request\",\"entry_prepared\",s.model,s.regime,s.direction,s.session_id,s.origin)) return \"forward_telemetry_unavailable\";")
     patch(engine,"   uint code=g_trade.ResultRetcode();\n   ulong order=g_trade.ResultOrder();",
           "   uint code=g_trade.ResultRetcode();\n   FDWrite(\"broker\",(string)code,s.model,s.regime,s.direction,s.session_id,s.origin);\n   ulong order=g_trade.ResultOrder();")
+    patch(directory/"ORB_V3.mqh","      V3SessionLevels(signals[i].session,levels);",
+          "      V42SignalLevels(signals[i],now,levels);")
+    patch(directory/"ORB_V3.mqh","      else if(!EntryFilters(g_sessions[signals[i].session],signals[i].direction,signals[i].reference,now))",
+          "      else if(!EntryFilters(V42ExecutionSession(signals[i],now),signals[i].direction,signals[i].reference,now))")
+    patch(directory/"ORB_V3.mqh","      else if(SessionEntryBlocked(g_sessions[signals[i].session])) status[i]=\"session_cap_or_reservation\";",
+          "      else if(SessionEntryBlocked(V42ExecutionSession(signals[i],now))) status[i]=\"session_cap_or_reservation\";")
+    patch(directory/"ORB_V3.mqh","         V3SessionLevels(signals[best].session,levels);",
+          "         V42SignalLevels(signals[best],now,levels);")
+    patch(directory/"ORB_V3.mqh","   bool active=false;\n   for(int i=0;i<4 && !active;i++)\n      active=g_sessions[i].valid && g_sessions[i].ready && now>=g_sessions[i].w.range_end &&\n             now<EntryDeadline(g_sessions[i]);\n   if(!active) return;",
+          "   bool active=V42RouteAt(now);\n   for(int i=0;i<4 && !active;i++)\n      active=g_sessions[i].valid && g_sessions[i].ready && now>=g_sessions[i].w.range_end &&\n             now<EntryDeadline(g_sessions[i]);\n   if(!active) return;")
+    patch(directory/"ORB_V3.mqh","   for(int i=0;i<4;i++) V3SessionSignals(i,bars,setup,now,signals);\n   V3Arbitrate(signals,tick,now);",
+          "   for(int i=0;i<4;i++) V3SessionSignals(i,bars,setup,now,signals);\n"
+          "   V42RouteSignals(bars,setup,now,signals);\n"
+          "   V3Arbitrate(signals,tick,now);")
+    patch(directory/"ORB_V3.mqh","   if(received!=m15_required) ArrayResize(setup,0);\n   V3Signal signals[];",
+          "   if(received!=m15_required) ArrayResize(setup,0);\n"
+          "   V42RoutingExposure(now,bars[1].time,true,received==m15_required);\n"
+          "   V3Signal signals[];")
+    patch(directory/"ORB_V3_Execution.mqh",
+          '             V32_MODE_NAMES[s.mode],V32_EXIT_NAMES[s.policy],s.session_id==0 ? "A" : "B",',
+          '             V32_MODE_NAMES[s.mode],V32_EXIT_NAMES[s.policy],\n'
+          '             s.model==V3_SILVER ? "SilverBullet" : (s.session_id==0 ? "A" : "B"),')
     patch(directory/"ORB_V3_Signals.mqh", "   if(origin<=0 || entry<=0 || invalidation<=0) return;",
           '   FDWrite("formation","detected",model,regime,direction,g_sessions[session].id,origin);\n'
           '   if(origin<=0 || entry<=0 || invalidation<=0) return;')
@@ -179,14 +231,30 @@ def stage(directory, library, permit=None):
         # Execution requires both an explicitly approved exact plan and the
         # external fresh-lease supervisor. The generic review build has neither.
         values["InpForwardEnabled"]="true" if permit else "false"
+        values["InpV3AllowDemo"]="true" if permit else "false"
+        values["InpForwardActiveDetectors"]="true"
         p=directory/"presets"/f"{symbol}.set"
         p.parent.mkdir(exist_ok=True)
         state="approved plan; supervisor lease still required" if permit else "review-only; disarmed"
         p.write_text(f"; TRB1 V4.2 experimental demo, {state}\n"+"\n".join(f"{k}={v}" for k,v in values.items())+"\n",encoding="utf-8")
     manifest=dict(strategy_baseline=STRATEGY,engineering_baseline=ENGINE,documentation_baseline=HANDOVER,
                   run_id=run,profile="account_bound_disarmed" if permit else "review_only",
-                  detector_mode="independent_demo_active" if permit else "shadow_review_only", armed=False,
-                  approval_sha256=key, frozen_sources=pins, symbols=list(SYMBOLS))
+                  detector_mode="independent_demo_active_disarmed" if not permit else "independent_demo_active_pending_lease",
+                  armed=False,
+                  approval_sha256=key, frozen_sources=pins, symbols=list(SYMBOLS),
+                  opportunity_cadence=dict(max_trades_per_session=0,signal_timeframe="M5",
+                      evaluation="each eligible newly closed M5 candle",one_open_position_or_pending_per_symbol=True,
+                      max_simultaneous_positions_or_pending=3),
+                  safety_limits=dict(per_trade_percent=0.10,aggregate_open_percent=0.50,
+                      daily_loss_percent=1.00,maximum_peak_equity_drawdown_percent=5.00,
+                      maximum_consecutive_losses=3,broker_expiration="ORDER_TIME_DAY",
+                      max_drawdown_state="persistent supervisor high-water mark; STOP latch is not auto-reset"),
+                  routing_treatment=dict(name="V42-independent-four-model-demo-route",enabled=True,
+                      independent_models=["FVG","OTE","BPR","SilverBullet"],
+                      market_models_window="configured A/B session hours and original entry deadline",
+                      silver_bullet_window="registered three New York local one-hour windows",
+                      other_models="original completed opening-range route",
+                      source_sha256=sha256(routing.read_bytes()).hexdigest()))
     return target,manifest
 
 
@@ -211,6 +279,8 @@ def main():
     manifest["sha256"]={item.relative_to(path).as_posix():sha256(item.read_bytes()).hexdigest()
                         for item in (expert,binary,log,*(path/"presets").glob("*.set"),*path.glob("TRB1_*.mqh"))}
     manifest["sha256"]["tools/build_trb1_forward_demo.py"]=sha256(Path(__file__).read_bytes()).hexdigest()
+    manifest["sha256"]["forward_demo/ORB_V42_Execution_Routing.mqh"]=sha256(
+        (ROOT/"forward_demo/ORB_V42_Execution_Routing.mqh").read_bytes()).hexdigest()
     (path/"manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
     print(result.splitlines()[-1])
 

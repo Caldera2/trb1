@@ -1,35 +1,34 @@
 # Forward Experiment Readiness Status
 
-**As of 9 December 2026 (Africa/Lagos).** This is a prepared but inactive demo experiment. There is no forward profitability result. The immediate-start holdout amendment is a draft and the original date/outcome gates remain unchanged.
+**As of 9 December 2026 (Africa/Lagos).** The dated holdout amendment is approved. The experiment package is prepared and disarmed. No forward profitability result exists; the project remains research-only until separate final activation approval.
 
 ## Verified
 
-- Frozen strategy source files match commit `5852791` and engineering milestone `036fc6c`. The package is on a separate branch from `main`.
-- Local `main` now matches `origin/main` at `337f6c4`. The former local-only `6220d19` private workspace receipt is preserved on local branch `archive/local-main-private-receipt-6220d19`; it was not pushed. This research branch remains separate.
-- The builder stages only under `.validation`, verifies frozen-source equality, emits five symbol presets and a run manifest, and compiled the review-only EA with `0 errors, 0 warnings`.
-- All 21 detector identities, the five instruments, the frozen execution engine, independent candidate evaluation, existing portfolio protections and the empty Restricted allowlist remain intact. The frozen build remains all-Shadow; only the separate demo experiment copy maps all 21 detectors to Active after explicit run approval.
-- The review build is disarmed (`InpForwardEnabled=false`, embedded login `0`, all Shadow). Broker order submission was not attempted. A separate exact-plan build uses all 21 independently Active only after the explicit approval path.
-- Supervisor recovery now uses an operating-system lock plus a durable, exact-plan `run_state.json`. Same-run restart is allowed only when the approval hash, account and run still match and every remaining position/order is protected and run-owned; a new enrollment still requires flatness. Transient supervisor exit withdraws the lease without changing open positions; emergency STOP remains latched.
-- The current date-gated warm-up requires 53 post-cutoff D1 bars for EURUSD, GBPUSD, USDJPY and XAUUSD, and 72 for XAGUSD. The EMA filter is disabled in the candidate presets. The proposed immediate amendment would permit only closed bars strictly before each decision and classify the affected history as exposed; no such gate change is made yet.
-- A proposed 5.00% peak-equity drawdown stop is documented for operator review. It is not implemented or included in the current compiled guard.
-- Dashboard aggregation/reporting is offline-capable; the committed preview is explicitly synthetic. Actual report/collection code has a post-holdout gate and separates Shadow from broker-demo outcomes.
-- Account preflight was read-only. It observed a flat Headway-Demo account but also active attached EAs and external trading automation. No existing automation was stopped or edited.
+- Strategy source remains frozen at `5852791`; engineering baseline `036fc6c` and documentation baseline `2bb9300` are unchanged. Main and origin/main remain at `337f6c4`; this work stays on `codex/trb1-v42-forward-demo`.
+- All 21 detectors remain in the frozen Shadow system. A separate experimental copy has all 21 independently Active, all five instruments, empty Restricted allowlist, and no mandatory strategy agreement.
+- All experimental presets and the exact-settings builder use `InpMaxTrades=0`, fresh setup identity, one position/pending per symbol, and at most three across the portfolio. The V4.2 four-model routing treatment is named in the manifest.
+- The final review build compiled with 0 errors and 0 warnings. It embeds no real account identity, `InpForwardEnabled=false`, and no approval binding; no order can be submitted from that review package.
+- A persistent supervisor `risk_state.json` now stores run/account-bound high-water equity and drawdown, closed-position loss streak, and permanent halt flags. Missing/corrupt/mismatched state fails closed. The supervisor latches STOP at 5% drawdown or three consecutive run-wide net losses and withdraws the entry lease; the EA cancels only its own pending orders when connected, and existing protected positions continue their management.
+- Causal warm-up now accepts previously completed bars and rejects insufficient history. Signal evaluation uses closed-bar context; no future data are read.
+- Pending limits require Headway DAY-expiration support and use `ORDER_TIME_DAY`; internal candidate expiry remains earlier. The latest account snapshot showed mode `15` for all five symbols (includes DAY + limit); prior demo evidence records a DAY pending order accepted.
+- Latest read-only snapshot at 08:47 UTC: demo Headway-Demo USD hedging account, equity/free margin $1,108.11, zero positions/orders at that instant. Read-only symbol specs and risk headroom are recorded in [the approval packet](APPROVAL_PACKET.md).
+- Native tester fixture: 17/17 cadence/duplicate/multi-symbol/portfolio/cleanup assertions; 100% real ticks. Full unittest discovery: 67 passed. The latest focused cadence/plan pytest count is recorded in the final package manifest.
+- The approved amendment retires the affected original 1 Dec 2026–31 May 2027 holdout as independent evidence and seals the 1 Mar–31 Aug 2028 replacement. No replacement-period outcomes were accessed.
 
-## Conditional
+## Conditional or blocked
 
-- Exact-account execution depends on a new private run plan, a fresh flat-account check, sufficient margin, broker protection distances, current quotes/costs, and exclusive account/profile isolation.
-- Forex eligibility must be checked per signal using current prices, costs and stop geometry. Metal eligibility is more restrictive at 0.01 lot; current quote/spread/commission/margin must pass live calculations. Historical metal testing does not establish forward order eligibility.
-- Restart and monitoring recovery depend on the supervisor process and a fresh three-second lease. A stale lease or STOP prevents new entries. Same-run restart with open positions now requires durable approval-state and run-owned protection checks.
-- Daily automated reporting is provided as a script but is not scheduled. Schedule it only on the isolated experiment environment after separate run approval.
+- **No account isolation:** three existing chart EAs, four enabled scheduled tasks, and four active local order-capable worker processes remain. The account appeared flat at one snapshot but had shown a position on an earlier poll. No complete backup or remote/VPS/manual exclusivity proof exists. Existing bots, tasks, charts and settings were not changed.
+- A provisional 90-weekday candidate schedule is 10 Dec 2026–19 Apr 2027, excluding expected full closures on 25 Dec, 1 Jan, and 26 Mar. Descriptive review dates are 22 Jan (day 30) and 5 Mar (day 60). It is not activation-ready; the exact Headway 2026–27 symbol sessions/holidays and offsets must be refreshed, and the full calendar regenerated if the start is missed.
+- Account-bound binary and presets have not been produced; those require a private exact plan after isolation, final approval, and fresh account/spec/risk checks. All prepared hashes are in [the final approval packet](APPROVAL_PACKET.md) and `.validation/forward-immediate-final-20261209/manifest.json` (local ignored build directory).
+- Current metals figures are only headroom estimates. No current quote-level cost/margin/stop eligibility was tested; minimum volume must pass `OrderCalcProfit`, `OrderCalcMargin`, and `OrderCheck` at final enrollment.
 
-## Unproven or blocked
+## Unproven
 
-- No strategy has been shown profitable by this experiment; there are no forward entries or P&L observations.
-- The current shared Headway-Demo account fails isolation because existing bots/tasks/workers remain active. The last saved preflight counted seven workers; a later read-only marker scan recognized five. That discrepancy and any remote or unrecognized actor remain unresolved. Starting the experiment there could conflict with their positions or management.
-- The latest equity and broker-spec snapshot is time-bound. No fresh current spread, metals quote eligibility or required margin determination was made for this package.
-- The 30/60/90 day screens are descriptive, not formal strategy-promotion evidence. The original V4 qualification standards remain in force.
-- The reserved holdout has not elapsed as of this report. Do not expose actual outcomes or change date restrictions until the dated amendment is explicitly approved. A new exact immediate-start build and final activation approval would still be required.
+- No strategy profitability, expectancy, or stable edge has been demonstrated in this forward experiment.
+- Native sequential fills are controlled Strategy Tester executions, not Headway demo evidence and not proof that a detector will generate signals at any particular frequency.
+- Supervisor restart and risk-state persistence are validated by controlled Python fixtures; actual account restart/outage remains untested and is not required or permitted before the activation gate.
+- The 30/60/90-day reviews are descriptive screens, not promotion criteria. No unqualified detector is enabled on a live account.
 
-## Go/no-go
+## Decision
 
-**NO-GO for activation now. GO for offline package review only.** First obtain explicit approval of the holdout amendment; then update and review the date-bound build, obtain separate authorization for run-long account isolation, refresh account/spec/risk checks, and request final activation approval. If the shared account cannot be exclusively isolated for the complete run, do not trade this experiment on that account.
+**NO-GO for activation on the current shared account.** The engineering package can be reviewed, but first establish the approved run-long isolation conditions, complete and verify the backup, confirm stable flatness and exclusive use, refresh the exact Headway calendar/specifications, generate the account-bound build, and obtain separate final activation approval. No order has been placed; no existing bots were suspended; live trading remains disabled.

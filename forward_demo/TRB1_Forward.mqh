@@ -5,6 +5,15 @@ int fd_file=INVALID_HANDLE;
 bool fd_journal_ok=false,fd_owns_chart=false;
 string fd_status="",fd_chart_key="";
 
+// This callback records the independent detector windows in the experimental
+// route. It does not alter a signal or bypass the frozen admission checks.
+void V42RouteExposure(const V3Model model,const int nominal_session_id,const int direction,
+                      const datetime now,const bool scheduled,const bool available,const string reason)
+{
+   string status=(scheduled ? (available ? "independent_window_eligible" : reason) : "outside_window");
+   FDWrite("route_scan",status,(int)model,-1,direction,nominal_session_id,now,0);
+}
+
 string FDControl(const string leaf) { return "TRB1Forward\\"+FD_RUN+"\\"+leaf; }
 
 bool FDAccount()
@@ -18,9 +27,8 @@ bool FDAccount()
 
 bool FDClock()
 {
-   const datetime first=D'2027.06.01 00:00';
    datetime utc=TimeGMT(),broker=TimeTradeServer();
-   return utc>=first && broker>=first && utc>=FD_START && utc<FD_END &&
+   return utc>=FD_START && utc<FD_END &&
           StringFind(FD_DATES,","+TimeToString(broker,TIME_DATE)+",")>=0;
 }
 
@@ -89,11 +97,12 @@ bool FDInit()
 {
    if(!FDAccount() || !FDClock() || !FDSettings() || _Period!=PERIOD_M5 || !TerminalInfoInteger(TERMINAL_CONNECTED))
       return false;
-   // Require a post-holdout warm-up before the frozen indicator and market reads.
-   const datetime first=D'2027.06.01 00:00';
+   // Causal warm-up uses only completed history. A nonzero older shift is
+   // required; the frozen signal path reads closed bars and no future data.
    int lookback=MathMax(V32FrameBars()+InpV32ATRPeriod+5,InpVolatilityFilter ? InpVolatilityDays+InpATRPeriod+4 : 0);
-   if(iTime(_Symbol,PERIOD_D1,lookback)<first ||
-      (InpEMAFilter && iTime(_Symbol,InpTrendTF,InpEMAPeriod+2)<first)) return false;
+   if(Bars(_Symbol,PERIOD_D1)<=lookback+1 || iTime(_Symbol,PERIOD_D1,lookback)<=0 ||
+      (InpEMAFilter && (Bars(_Symbol,InpTrendTF)<=InpEMAPeriod+3 ||
+                       iTime(_Symbol,InpTrendTF,InpEMAPeriod+2)<=0))) return false;
    fd_chart_key="TRB1.Forward."+(string)InpMagic;
    if(!GlobalVariableTemp(fd_chart_key) && !GlobalVariableCheck(fd_chart_key)) return false;
    if(!GlobalVariableSetOnCondition(fd_chart_key,1,0)) return false;

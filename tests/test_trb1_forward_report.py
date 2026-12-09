@@ -37,9 +37,9 @@ class ForwardReportTest(unittest.TestCase):
         self.assertIsNone(summary["profit_factor"])
         self.assertIsNone(summary["equity_drawdown"]["cash"])
 
-    def test_actual_files_are_not_opened_while_holdout_is_sealed(self):
+    def test_actual_files_are_not_opened_before_the_approved_experiment_start(self):
         outcome, plan = Mock(), Mock()
-        with self.assertRaisesRegex(ReportError, "sealed"):
+        with self.assertRaisesRegex(ReportError, "before the experiment"):
             read_actual(outcome, plan, datetime(2026, 12, 9, tzinfo=timezone.utc))
         self.assertEqual(outcome.mock_calls + plan.mock_calls, [])
 
@@ -101,7 +101,7 @@ class ForwardReportTest(unittest.TestCase):
         with self.assertRaisesRegex(ReportError, "broker trading date"):
             build_dataset(data, "headway_demo", plan, after)
         data["trades"][0]["closed_utc"] = "2027-05-31T23:00:00Z"
-        with self.assertRaisesRegex(ReportError, "sealed holdout"):
+        with self.assertRaisesRegex(ReportError, "outside the pinned report window"):
             build_dataset(data, "headway_demo", plan, after)
 
     def test_dashboard_and_exports_are_self_contained(self):

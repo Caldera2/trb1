@@ -1,5 +1,7 @@
 # Draft dated amendment: immediate-start exploratory demo experiment
 
+> Historical request draft. Superseded by the operator-approved [holdout amendment](HOLDOUT_AMENDMENT.md) dated 9 December 2026. Preserve this file to show the request as originally proposed; its draft status and old decision questions are not the operative decision.
+
 **Date:** 9 December 2026 (Africa/Lagos)
 
 **Status:** Draft only. The registered dates and access guards remain unchanged. No outcome was opened for this draft, no order was submitted, and no account automation was modified.

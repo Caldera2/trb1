@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-09",
+  "branch": "codex/trb1-v42-forward-demo",
+  "base_commit": "19c0b213e98e607f6e51f0a27b093950d2f3b535",
+  "strategy_baseline": "5852791155e9cce8bacf000d6c4400b8589b5fe5",
+  "engineering_baseline": "036fc6ca9c54915ea3eb4f2812acb15688c53d0b",
+  "documentation_baseline": "2bb93009d3c90c8ae82d2ceb7bdd66761cd8763f",
+  "main_local_and_remote": "337f6c46938e04d84bd96ede1ce620917e950034",
+  "status": "superseded_historical_review_snapshot",
+  "instruments": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD",
+    "XAGUSD"
+  ],
+  "opportunity_cadence": {
+    "max_trades_per_session": 0,
+    "signal_timeframe": "M5",
+    "evaluation": "each eligible newly closed M5 candle",
+    "fresh_setup_required_after_close": true,
+    "one_position_or_pending_per_symbol": true,
+    "max_positions_or_pending_portfolio_wide": 3,
+    "risk_percent_per_trade": 0.1,
+    "aggregate_open_risk_percent": 0.5,
+    "daily_loss_stop_percent": 1.0,
+    "broker_side_sl_and_tp_required": true
+  },
+  "routing_treatment": {
+    "name": "V42-independent-four-model-demo-route",
+    "demo_copy_only": true,
+    "models": [
+      "FVG",
+      "OTE",
+      "BPR",
+      "SilverBullet"
+    ],
+    "fvg_ote_bpr_window": "configured A/B market-session hours and original entry deadline; no completed opening range required",
+    "silver_bullet_window": "three registered New York local one-hour windows",
+    "other_17_models": "original completed opening-range route and original model-specific guards",
+    "source_sha256": "d3cf17778fad858a0b9cd362a02600af9d1d341ba0517f72d203978379ef2813"
+  },
+  "review_build": {
+    "directory": ".validation/forward-cadence-v42-review3",
+    "profile": "review_only",
+    "compiled_by": "MetaEditor X64 Regular",
+    "compile_result": "0 errors, 0 warnings",
+    "account_login": 0,
+    "forward_enabled": false,
+    "detector_mode": "all 21 Shadow",
+    "restricted_allowlist_mask": 0,
+    "armed": false,
+    "sha256": {
+      "ORB_TRB1_Forward_Demo.mq5": "f4a90725e97f1d4707e9c8d578a3c5ddf56603820131318b970181181be8912a",
+      "ORB_TRB1_Forward_Demo.ex5": "dce75ed8c00462ba145fe50698d8135d6cd4812e071cf0a3ce548598726f4d05",
+      "compile.log": "6d334133c5dcbd3bd5788c0f9d6b8c1add3b30d702efd76a06460629468640ad",
+      "TRB1_Forward.mqh": "86897c9edd7d149c3a36c211df38148237056724876841a503639c72d3881eea",
+      "TRB1_ForwardSettings.mqh": "6a5368aa33e8aa0b91b3799e9867debe09758f6e05fde2c6324aad9069854df3",
+      "tools/build_trb1_forward_demo.py": "09009b1e7f3c06ea60b1159801ba4c4cf63cc1174a869e93e744663ece6841e4",
+      "forward_demo/ORB_V42_Execution_Routing.mqh": "d3cf17778fad858a0b9cd362a02600af9d1d341ba0517f72d203978379ef2813",
+      "presets/EURUSD.set": "689c0a86dc3842c0d287cfd9c9e7ef50f52701e5f7395d44dd1712f4e1f3f196",
+      "presets/GBPUSD.set": "7efaa275705bee95d6b318c64230b51aa89200748f4226638f1978456254f213",
+      "presets/USDJPY.set": "3c2cf8a663bf09eee3528dc6eec1e52921e23279e319a1ca949d7bfdbcf0cb07",
+      "presets/XAGUSD.set": "27c60bddb5d3c4ea0251bc2c7205aa4add514905253c2ab251b547443b84093b",
+      "presets/XAUUSD.set": "cd8ae6735f0f52b50c1b3320e41e583e2459a45cc66c3e21bafd9acc31ecdc74"
+    }
+  },
+  "tracked_source_sha256": {
+    "tests/test_trb1_forward_cadence.py": "7d0e669d7faa78770cec24229b9cc4b37d758092bbf545c2fd474b6ee90c1fa2",
+    "tools/build_trb1_forward_demo.py": "09009b1e7f3c06ea60b1159801ba4c4cf63cc1174a869e93e744663ece6841e4",
+    "tools/trb1_forward_collect.py": "9f319082643786fd9df91cc0eb9946706a8a2a600b83782f83d423781e290486",
+    "checks/forward_demo/PROTOCOL.md": "6e0527445719291b7bcf45b1a43a940c82c5316d0fe146c57976377dbb88a425",
+    "checks/forward_demo/APPROVAL_PACKET.md": "b3616da305bbbae1dc535c26dfe9905371ee541ed77886c3d5653fef717d6484",
+    "forward_demo/TRB1_Forward.mqh": "854f00c0b038df2bbb7fb76cbde8166046a23d8ab3fbb3b78e23106d02028a2d",
+    "forward_demo/ORB_V42_Execution_Routing.mqh": "d3cf17778fad858a0b9cd362a02600af9d1d341ba0517f72d203978379ef2813",
+    "forward_demo/presets/EURUSD.set": "7ee29cddc285c07e14d548889b2b8910ea8e60617b2f22d79be2266a21d577e2",
+    "forward_demo/presets/GBPUSD.set": "9d26cb9a6eba31379ba582d6beb2e898d9cfb8e4f4291d9f5bb694d390fc86fe",
+    "forward_demo/presets/USDJPY.set": "058a80f308914a4cf0468aa8e50e85ee301aae504ffbf87a5e36107d87e7f37d",
+    "forward_demo/presets/XAUUSD.set": "3948b16ee4c2f8332be58d82a697fa0b418d7eb82040282e5bf4f458042316a4",
+    "forward_demo/presets/XAGUSD.set": "ca134a0a8ca0b8fd60d65b07502bc238c9bd5242355321acf1c58af71c21f9d0"
+  },
+  "regression_results": {
+    "pytest_command": "python -m pytest tests/test_trb1_forward_cadence.py tests/test_trb1_forward_plan.py -q",
+    "pytest_result": "17 passed",
+    "unittest_command": "python -m unittest discover -s tests",
+    "unittest_result": "59 passed",
+    "git_diff_check": "clean",
+    "frozen_strategy_source_diff_from_baseline": "none",
+    "native_v42_order_disabled_fixture": {
+      "fixtures": "48/48 passed",
+      "history_quality": "100% real ticks",
+      "orders": 0,
+      "executions": 0,
+      "binary_sha256": "72639003b80f3da23970fc0dd7a6530d52fc83d2cfef947730c19cf560aaaa41",
+      "report_sha256": "e16d7b4c61cb1cfd531cd697d2fc86941ed77e31eec6e195c346b594f3ee3d01",
+      "scope_note": "Registered native routing fixtures; not an execution test of the forward-demo EA."
+    }
+  },
+  "safety_and_limits": {
+    "reserved_holdout": "Historical snapshot predates approval of the 9 December 2026 amendment; use the approved amendment in the superseding manifest.",
+    "headway_account_or_terminal_modified": false,
+    "bots_suspended": false,
+    "demo_orders_submitted": false,
+    "live_trading_enabled": false,
+    "final_account_isolation_and_activation_approval": "still required"
+  },
+  "validation_limit": "Sequential-entry and cross-symbol scenarios are deterministic offline admission fixtures. They are not broker executions or actual forward-demo evidence.",
+  "superseded_by": "IMMEDIATE_START_PACKAGE.json",
+  "scope_note": "Preserved as the earlier disarmed Shadow review snapshot. Its detector-mode and holdout fields predate the approved 9 December 2026 amendment and are not the current experiment disposition."
+}

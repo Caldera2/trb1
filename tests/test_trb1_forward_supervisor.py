@@ -16,7 +16,7 @@ def plan():
     return {
         "run_id": "restart-test-01", "demo_login": 123456,
         "terminal_data_path": r"C:\MT5\Data",
-        "start_utc": "2027-06-01T00:00:00Z", "end_utc": "2027-09-01T00:00:00Z",
+        "start_utc": "2026-12-09T22:00:00Z", "end_utc": "2027-04-14T21:00:00Z",
     }
 
 
@@ -50,6 +50,7 @@ class ForwardSupervisorTest(unittest.TestCase):
             directory = Path(temp) / "run"
             directory.mkdir()
             control.atomic(directory / "run_state.json", control.run_state(p, proof))
+            control.atomic(directory / "risk_state.json", control.new_risk_state(p, proof, 1000.0))
             (directory / "lease.txt").write_text("stale", encoding="ascii")
             calls = []
 
@@ -62,9 +63,9 @@ class ForwardSupervisorTest(unittest.TestCase):
                 self.assertTrue((directory / "lease.txt").exists())
                 control.stop(directory)
 
-            with patch.object(control, "HOLDOUT_END", datetime(2026, 1, 1, tzinfo=timezone.utc)), \
-                 patch.object(control, "approval", return_value=(p, proof)), \
+            with patch.object(control, "approval", return_value=(p, proof)), \
                  patch.object(control, "isolate", side_effect=isolated), \
+                 patch.object(control, "update_risk_state", return_value=control.new_risk_state(p, proof, 1000.0)), \
                  patch.object(control.time, "sleep", side_effect=stop_after_heartbeat):
                 control.supervise(Path("unused-approved-plan.json"))
 
@@ -90,14 +91,21 @@ class ForwardSupervisorTest(unittest.TestCase):
             def stop_after_heartbeat(_):
                 control.stop(directory)
 
-            with patch.object(control, "HOLDOUT_END", datetime(2026, 1, 1, tzinfo=timezone.utc)), \
-                 patch.object(control, "approval", return_value=(p, proof)), \
+            def initialize_risk(received, received_proof, target):
+                self.assertIs(received, p)
+                self.assertEqual(received_proof, proof)
+                control.verify_or_create_risk_state(target, p, proof, create=True, equity=1000.0)
+
+            with patch.object(control, "approval", return_value=(p, proof)), \
                  patch.object(control, "isolate", side_effect=isolated), \
+                 patch.object(control, "initialize_risk_state", side_effect=initialize_risk), \
+                 patch.object(control, "update_risk_state", return_value=control.new_risk_state(p, proof, 1000.0)), \
                  patch.object(control.time, "sleep", side_effect=stop_after_heartbeat):
                 control.supervise(Path("unused-approved-plan.json"))
 
             self.assertEqual(calls, [False, True, False])
             self.assertTrue((directory / "run_state.json").exists())
+            self.assertTrue((directory / "risk_state.json").exists())
 
     def test_emergency_stop_is_a_latched_fail_closed_marker(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -106,6 +114,79 @@ class ForwardSupervisorTest(unittest.TestCase):
             control.stop(directory)
             self.assertTrue((directory / "STOP").exists())
             self.assertFalse((directory / "lease.txt").exists())
+
+    def test_peak_equity_drawdown_halt_persists_across_restart_and_recovery(self):
+        p,proof=plan(),"e"*64
+        with tempfile.TemporaryDirectory() as temp:
+            directory=Path(temp)
+            state=control.new_risk_state(p,proof,1000.0)
+            state=control.advance_risk_state(state,1040.0,0,now=datetime(2026,12,10,tzinfo=timezone.utc))
+            control.atomic(directory/"risk_state.json",state)
+            recovered=control.verify_or_create_risk_state(directory,p,proof)
+            self.assertEqual(recovered["equity_high_water"],1040.0)
+            breached=control.advance_risk_state(recovered,988.0,0)
+            self.assertTrue(breached["drawdown_halt"])
+            self.assertAlmostEqual(breached["last_drawdown_percent"],5.0)
+            control.atomic(directory/"risk_state.json",breached)
+            recovered_again=control.verify_or_create_risk_state(directory,p,proof)
+            self.assertTrue(control.advance_risk_state(recovered_again,1050.0,0)["drawdown_halt"])
+            self.assertEqual(control.advance_risk_state(recovered_again,1050.0,0)["equity_high_water"],1050.0)
+
+    def test_three_consecutive_losses_latch_and_missing_risk_state_fails_closed(self):
+        p,proof=plan(),"f"*64
+        state=control.new_risk_state(p,proof,1000.0)
+        halted=control.advance_risk_state(state,990.0,3,"position-3")
+        self.assertTrue(halted["consecutive_loss_halt"])
+        self.assertTrue(control.advance_risk_state(halted,1000.0,0,"position-4")["consecutive_loss_halt"])
+        with tempfile.TemporaryDirectory() as temp:
+            with self.assertRaisesRegex(ValueError,"must not reset"):
+                control.verify_or_create_risk_state(Path(temp),p,proof)
+
+    def test_supervisor_withdraws_lease_and_latches_stop_on_persistent_drawdown_breach(self):
+        p,proof=plan(),"0"*64
+        with tempfile.TemporaryDirectory() as temp:
+            directory=Path(temp)/"run"
+            directory.mkdir()
+            control.atomic(directory/"run_state.json",control.run_state(p,proof))
+            state=control.new_risk_state(p,proof,1000.0)
+            state=control.advance_risk_state(state,1000.0,0)
+            control.atomic(directory/"risk_state.json",state)
+            def isolated(received,require_flat):
+                self.assertIs(received,p)
+                self.assertFalse(require_flat)
+                return directory
+            def breached(received,received_proof,target):
+                self.assertIs(received,p)
+                self.assertEqual(received_proof,proof)
+                observed=control.advance_risk_state(state,950.0,0)
+                control.atomic(target/"risk_state.json",observed)
+                return observed
+            with patch.object(control,"approval",return_value=(p,proof)), \
+                 patch.object(control,"isolate",side_effect=isolated), \
+                 patch.object(control,"update_risk_state",side_effect=breached):
+                control.supervise(Path("unused-plan.json"))
+            self.assertTrue((directory/"STOP").exists())
+            self.assertFalse((directory/"lease.txt").exists())
+            self.assertTrue(json.loads((directory/"risk_state.json").read_text())["drawdown_halt"])
+
+    def test_closed_deal_history_builds_run_wide_loss_streak_and_ignores_open_positions(self):
+        p=plan()
+        magics=set(run_magics(p["run_id"]).values())
+        magic=next(iter(magics))
+        def deal(position,entry,profit,commission,time):
+            return SimpleNamespace(position_id=position,entry=entry,profit=profit,commission=commission,
+                                   swap=0,fee=0,time_msc=time,magic=magic)
+        deals=[deal(10,0,0,0,10),deal(10,1,-2,-.1,11),
+               deal(11,0,0,0,20),deal(11,1,-3,-.1,21),
+               deal(12,0,0,0,30),deal(12,1,4,-.1,31),
+               deal(13,0,0,0,40),deal(13,1,-1,-.1,41),
+               deal(14,0,0,0,50),deal(14,1,-2,-.1,51),
+               deal(15,0,0,0,60),deal(15,1,-2,-.1,61)]
+        streak,latest=control.consecutive_loss_streak_from_deals(deals,[],magics,0,1,2,3)
+        self.assertEqual((streak,latest),(3,15))
+        active=SimpleNamespace(identifier=15,ticket=15)
+        streak,latest=control.consecutive_loss_streak_from_deals(deals,[active],magics,0,1,2,3)
+        self.assertEqual((streak,latest),(2,14))
 
     def test_lease_contract_expires_after_fifteen_seconds_and_rejects_future_or_wrong_owner(self):
         p, proof = plan(), "d" * 64

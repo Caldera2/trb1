@@ -10,7 +10,12 @@ from pathlib import Path
 import time
 
 from trb1_demo_maintenance import account_inventory, atomic, bot_processes, chart_fingerprint, connect, profile_name, task_snapshot
-from trb1_forward_plan import HOLDOUT_END, RISK, SERVER, SYMBOLS, approval, run_magics, utc
+from trb1_forward_plan import RISK, SAFETY, SERVER, SYMBOLS, approval, run_magics, utc
+
+MAX_DRAWDOWN_PERCENT = SAFETY[0]
+MAX_CONSECUTIVE_LOSSES = SAFETY[1]
+SYMBOL_EXPIRATION_DAY_FLAG = 2
+SYMBOL_ORDER_LIMIT_FLAG = 2
 
 
 def inspect(terminal, account):
@@ -21,7 +26,8 @@ def inspect(terminal, account):
     charts = chart_fingerprint(data/"MQL5/Profiles/Charts"/active)
     positions, pending = account_inventory()
     equity = account.equity
-    cash = dict(zip(("per_trade", "aggregate_stop_risk", "broker_day_loss"), (equity*r/100 for r in RISK)))
+    cash = dict(zip(("per_trade", "aggregate_stop_risk", "broker_day_loss", "run_drawdown_stop"),
+                    (equity*r/100 for r in (*RISK, MAX_DRAWDOWN_PERCENT))))
     contracts = {}
     for symbol in SYMBOLS:
         spec = symbol_info(symbol)
@@ -33,6 +39,8 @@ def inspect(terminal, account):
             volume_step=spec.volume_step, tick_size=spec.trade_tick_size, tick_value_loss_per_lot=spec.trade_tick_value_loss,
             contract_size=spec.trade_contract_size, stop_level_points=spec.trade_stops_level,
             freeze_level_points=spec.trade_freeze_level, expiration_mode=spec.expiration_mode,
+            day_expiration_supported=bool(spec.expiration_mode & SYMBOL_EXPIRATION_DAY_FLAG),
+            limit_orders_supported=bool(spec.order_mode & SYMBOL_ORDER_LIMIT_FLAG),
             maximum_stop_ticks_before_cost_and_deviation=math.floor(cash["per_trade"]/risk_per_tick)
             if risk_per_tick>0 else None)
     return dict(observed_utc=datetime.now(timezone.utc).isoformat(),server=SERVER,demo=True,
@@ -144,6 +152,163 @@ def verify_or_create_run_state(directory,plan,proof,create=False):
     return True
 
 
+def risk_state_identity(plan,proof):
+    return {
+        "schema_version":1,
+        "run_id":plan["run_id"],
+        "approval_sha256":proof,
+        "demo_login":plan["demo_login"],
+        "server":SERVER,
+        "terminal_data_path":str(Path(plan["terminal_data_path"]).resolve()),
+        "start_utc":plan["start_utc"],
+        "end_utc":plan["end_utc"],
+        "max_drawdown_percent":MAX_DRAWDOWN_PERCENT,
+        "max_consecutive_losses":MAX_CONSECUTIVE_LOSSES,
+    }
+
+
+def new_risk_state(plan,proof,equity,now=None):
+    equity=float(equity)
+    if not math.isfinite(equity) or equity<=0:
+        raise ValueError("A positive finite account equity is required to seed the drawdown high-water mark.")
+    observed=(now or datetime.now(timezone.utc)).astimezone(timezone.utc).isoformat()
+    return risk_state_identity(plan,proof) | {
+        "equity_high_water":equity,
+        "last_equity":equity,
+        "last_drawdown_percent":0.0,
+        "consecutive_losses":0,
+        "last_closed_position_id":None,
+        "drawdown_halt":False,
+        "consecutive_loss_halt":False,
+        "updated_utc":observed,
+    }
+
+
+def verify_or_create_risk_state(directory,plan,proof,create=False,equity=None,now=None):
+    path=directory/"risk_state.json"
+    expected=risk_state_identity(plan,proof)
+    if path.exists():
+        try:
+            observed=json.loads(path.read_text(encoding="utf-8"))
+        except (OSError,json.JSONDecodeError) as error:
+            raise ValueError("Persistent drawdown state is unreadable; fail closed for manual recovery review.") from error
+        if not isinstance(observed,dict) or any(observed.get(k)!=v for k,v in expected.items()):
+            raise ValueError("Persistent drawdown state does not match the exact run and approved safety limits.")
+        required=("equity_high_water","last_equity","last_drawdown_percent","consecutive_losses",
+                  "drawdown_halt","consecutive_loss_halt","updated_utc")
+        if any(k not in observed for k in required):
+            raise ValueError("Persistent drawdown state is incomplete; automatic reset is forbidden.")
+        for key in ("equity_high_water","last_equity","last_drawdown_percent"):
+            value=observed[key]
+            if type(value) not in (int,float) or not math.isfinite(value):
+                raise ValueError("Persistent drawdown state contains invalid equity values.")
+        if observed["equity_high_water"]<=0 or observed["last_equity"]<=0 or \
+                type(observed["consecutive_losses"]) is not int or not 0<=observed["consecutive_losses"]<=MAX_CONSECUTIVE_LOSSES or \
+                type(observed["drawdown_halt"]) is not bool or type(observed["consecutive_loss_halt"]) is not bool:
+            raise ValueError("Persistent safety state is invalid; fail closed.")
+        return observed
+    if not create:
+        raise ValueError("Persistent drawdown state is missing; restart must not reset the equity high-water mark.")
+    if equity is None:
+        raise ValueError("A fresh flat enrollment requires a verified equity snapshot.")
+    state=new_risk_state(plan,proof,equity,now)
+    atomic(path,state)
+    return state
+
+
+def advance_risk_state(state,equity,consecutive_losses,last_closed_position_id=None,now=None):
+    equity=float(equity)
+    if not math.isfinite(equity) or equity<=0:
+        raise ValueError("Unable to verify current positive account equity.")
+    if type(consecutive_losses) is not int or consecutive_losses<0:
+        raise ValueError("Unable to reconcile the consecutive closed-trade loss count.")
+    high=max(float(state["equity_high_water"]),equity)
+    drawdown=max(0.0,(high-equity)/high*100.0)
+    return state | {
+        "equity_high_water":high,
+        "last_equity":equity,
+        "last_drawdown_percent":drawdown,
+        "consecutive_losses":min(consecutive_losses,MAX_CONSECUTIVE_LOSSES),
+        "last_closed_position_id":last_closed_position_id,
+        "drawdown_halt":bool(state["drawdown_halt"] or drawdown>=MAX_DRAWDOWN_PERCENT),
+        "consecutive_loss_halt":bool(state["consecutive_loss_halt"] or consecutive_losses>=MAX_CONSECUTIVE_LOSSES),
+        "updated_utc":(now or datetime.now(timezone.utc)).astimezone(timezone.utc).isoformat(),
+    }
+
+
+def closed_run_loss_streak(plan,positions,now=None):
+    """Return the latest consecutive losing, fully closed run-owned positions."""
+    import MetaTrader5 as mt5
+
+    start=utc(plan["start_utc"])
+    end=now or datetime.now(timezone.utc)
+    deals=mt5.history_deals_get(start,end)
+    if deals is None:
+        raise ValueError("Broker deal history is unavailable; consecutive-loss protection cannot be verified.")
+    magics=set(run_magics(plan["run_id"]).values())
+    return consecutive_loss_streak_from_deals(deals,positions,magics,mt5.DEAL_ENTRY_IN,
+        mt5.DEAL_ENTRY_OUT,mt5.DEAL_ENTRY_OUT_BY,mt5.DEAL_ENTRY_INOUT)
+
+
+def consecutive_loss_streak_from_deals(deals,positions,magics,entry_in,entry_out,entry_out_by,entry_inout):
+    candidates={int(d.position_id) for d in deals if int(getattr(d,"magic",0)) in magics and
+                int(getattr(d,"position_id",0))>0}
+    groups={}
+    for deal in deals:
+        pid=int(getattr(deal,"position_id",0))
+        if pid not in candidates:
+            continue
+        row=groups.setdefault(pid,{"pnl":0.0,"entry":False,"exit":False,"close_msc":0})
+        row["pnl"]+=sum(float(getattr(deal,name,0.0) or 0.0) for name in ("profit","commission","swap","fee"))
+        kind=int(getattr(deal,"entry",-1))
+        if kind in (entry_in,entry_inout):
+            row["entry"]=True
+        if kind in (entry_out,entry_out_by,entry_inout):
+            row["exit"]=True
+            row["close_msc"]=max(row["close_msc"],int(getattr(deal,"time_msc",0)))
+    active=set()
+    for position in positions:
+        for name in ("identifier","ticket"):
+            value=int(getattr(position,name,0) or 0)
+            if value:
+                active.add(value)
+    completed=[(row["close_msc"],pid,row["pnl"]) for pid,row in groups.items()
+               if row["entry"] and row["exit"] and pid not in active]
+    completed.sort()
+    streak=0
+    latest=None
+    for _,pid,pnl in completed:
+        latest=pid
+        streak=streak+1 if pnl<0 else 0
+    return streak,latest
+
+
+def initialize_risk_state(plan,proof,directory):
+    with connect({"login":plan["demo_login"],"data":plan["terminal_data_path"]}) as (terminal,account):
+        if not terminal.connected or account.margin_free<=0:
+            raise ValueError("Connected demo equity and free margin are required at enrollment.")
+        positions,pending=account_inventory()
+        if positions or pending:
+            raise ValueError("Fresh enrollment must begin flat; existing exposure will not be closed or cancelled.")
+        verify_or_create_risk_state(directory,plan,proof,create=True,equity=account.equity)
+
+
+def update_risk_state(plan,proof,directory):
+    from MetaTrader5 import ACCOUNT_MARGIN_MODE_RETAIL_HEDGING
+
+    with connect({"login":plan["demo_login"],"data":plan["terminal_data_path"]}) as (terminal,account):
+        if (not terminal.connected or account.margin_mode!=ACCOUNT_MARGIN_MODE_RETAIL_HEDGING or
+                account.margin_free<=0):
+            raise ValueError("The exact connected Headway hedging demo is unavailable to the safety monitor.")
+        positions,pending=account_inventory()
+        verify_owned_inventory(positions,pending,run_magics(plan["run_id"]))
+        state=verify_or_create_risk_state(directory,plan,proof)
+        streak,latest=closed_run_loss_streak(plan,positions)
+        advanced=advance_risk_state(state,account.equity,streak,latest)
+        atomic(directory/"risk_state.json",advanced)
+        return advanced
+
+
 def reconcile_charts(data, magics):
     name=profile_name(data)
     charts=chart_fingerprint(data/"MQL5/Profiles/Charts"/name)
@@ -171,7 +336,7 @@ def isolate(plan, require_flat):
 
     now=datetime.now(timezone.utc)
     if not utc(plan["start_utc"])<=now<utc(plan["end_utc"]):
-        raise ValueError("Outside the approved post-holdout run window.")
+        raise ValueError("Outside the exact approved exploratory run window.")
     magics=run_magics(plan["run_id"])
     with connect({"login":plan["demo_login"],"data":plan["terminal_data_path"]}) as (terminal, account):
         if (account.margin_mode!=ACCOUNT_MARGIN_MODE_RETAIL_HEDGING or account.equity<=0 or account.margin_free<=0 or
@@ -189,23 +354,28 @@ def isolate(plan, require_flat):
 
 
 def supervise(plan_file):
-    # Reject before reading an approval file or contacting a terminal.
-    if datetime.now(timezone.utc)<HOLDOUT_END:
-        raise ValueError("Forward arming is embargoed through May 2027.")
     plan,proof=approval(plan_file)
     directory=isolate(plan,require_flat=False)
     directory.mkdir(parents=True,exist_ok=True)
     with supervisor_lock(directory/"supervisor.lock"):
-        # Enrollment must be flat. A restart may recover only the exact same
-        # durable run, and only if all remaining exposure is protected and owned.
-        state_path=directory/"run_state.json"
-        if state_path.exists():
-            verify_or_create_run_state(directory,plan,proof)
-            if isolate(plan,require_flat=False)!=directory:
-                raise ValueError("MT5 common data directory changed.")
-        else:
-            isolate(plan,require_flat=True)
-            verify_or_create_run_state(directory,plan,proof,create=True)
+        try:
+            # Enrollment must be flat. A restart may recover only the exact same
+            # durable run, and only if all remaining exposure is protected and owned.
+            state_path=directory/"run_state.json"
+            if state_path.exists():
+                verify_or_create_run_state(directory,plan,proof)
+                verify_or_create_risk_state(directory,plan,proof)
+                if isolate(plan,require_flat=False)!=directory:
+                    raise ValueError("MT5 common data directory changed.")
+            else:
+                if (directory/"risk_state.json").exists():
+                    raise ValueError("Orphaned drawdown state without its run record; operator recovery is required.")
+                isolate(plan,require_flat=True)
+                initialize_risk_state(plan,proof,directory)
+                verify_or_create_run_state(directory,plan,proof,create=True)
+        except Exception:
+            stop(directory)
+            raise
         if (directory/"STOP").exists():
             raise ValueError("STOP is latched. Use the documented operator review procedure.")
         try:
@@ -215,6 +385,15 @@ def supervise(plan_file):
                 if not (directory/"run_state.json").exists() or json.loads(
                         (directory/"run_state.json").read_text(encoding="utf-8"))!=run_state(plan,proof):
                     raise ValueError("Durable run state changed; operator review is required.")
+                try:
+                    risk=update_risk_state(plan,proof,directory)
+                except Exception:
+                    # A broken equity or trade-history read must not renew the lease.
+                    stop(directory)
+                    raise
+                if risk["drawdown_halt"] or risk["consecutive_loss_halt"]:
+                    stop(directory)
+                    break
                 lease=directory/"lease.txt"
                 temporary=lease.with_suffix(".partial")
                 temporary.write_text(f"{plan['run_id']}|{plan['demo_login']}|{SERVER}|{proof}|{int(time.time())}\n",encoding="ascii")

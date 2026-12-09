@@ -19,6 +19,10 @@
     "aggregate_open_percent": 0.5,
     "daily_loss_percent": 1.0
   },
+  "safety_limits": {
+    "max_drawdown_percent": 5.0,
+    "max_consecutive_losses": 3
+  },
   "strategy_baseline": "5852791155e9cce8bacf000d6c4400b8589b5fe5",
   "engineering_baseline": "036fc6ca9c54915ea3eb4f2812acb15688c53d0b",
   "documentation_baseline": "2bb93009d3c90c8ae82d2ceb7bdd66761cd8763f",

@@ -11,9 +11,13 @@ STRATEGY = "5852791155e9cce8bacf000d6c4400b8589b5fe5"
 ENGINE = "036fc6ca9c54915ea3eb4f2812acb15688c53d0b"
 HANDOVER = "2bb93009d3c90c8ae82d2ceb7bdd66761cd8763f"
 SYMBOLS = ("EURUSD", "GBPUSD", "USDJPY", "XAUUSD", "XAGUSD")
-HOLDOUT_END = datetime(2027, 6, 1, tzinfo=timezone.utc)
+EXPERIMENT_EARLIEST_START = datetime(2026, 12, 9, 22, tzinfo=timezone.utc)
+REPLACEMENT_HOLDOUT_START = datetime(2028, 3, 1, tzinfo=timezone.utc)
+REPLACEMENT_HOLDOUT_END = datetime(2028, 9, 1, tzinfo=timezone.utc)
 SERVER = "Headway-Demo"
 RISK = (0.10, 0.50, 1.00)
+SAFETY = (5.00, 3)
+KNOWN_FULL_CLOSE_DATES = {date(2026, 12, 25), date(2027, 1, 1), date(2027, 3, 26)}
 
 
 def utc(value):
@@ -45,10 +49,15 @@ def approval(path):
     if data.get("symbols") != list(SYMBOLS) or data.get("risk_limits") != {
             "per_trade_percent": RISK[0], "aggregate_open_percent": RISK[1], "daily_loss_percent": RISK[2]}:
         raise ValueError("The approved five-symbol scope and 0.10/0.50/1.00 percent risk ceilings must be exact.")
+    if data.get("safety_limits") != {"max_drawdown_percent": SAFETY[0],
+                                      "max_consecutive_losses": SAFETY[1]}:
+        raise ValueError("The 5.00 percent peak-equity drawdown and three-loss safety limits must be exact.")
     run_magics(data.get("run_id"))
     start, end = utc(data["start_utc"]), utc(data["end_utc"])
-    if start < HOLDOUT_END or not timedelta(89) <= end - start <= timedelta(180):
-        raise ValueError("Window must start after the holdout and have a bounded 90-day calendar.")
+    if (start < EXPERIMENT_EARLIEST_START or not start < end or
+            not timedelta(89) <= end - start <= timedelta(180) or
+            start < REPLACEMENT_HOLDOUT_END and end > REPLACEMENT_HOLDOUT_START):
+        raise ValueError("Window must use the approved immediate-start scope, last 90 trading days, and avoid the replacement holdout.")
     days = data.get("broker_dates")
     offsets = data.get("broker_utc_offsets_minutes")
     if not isinstance(days, list) or any(type(d) is not str for d in days) or len(days) != 90 or sorted(set(days)) != days:
@@ -57,8 +66,9 @@ def approval(path):
         raise ValueError("Each trading date requires a documented broker-to-UTC clock offset.")
     for day in days:
         calendar = date.fromisoformat(day)
-        if calendar.isoformat() != day or calendar.weekday() >= 5 or calendar < HOLDOUT_END.date():
-            raise ValueError("Use post-holdout broker weekdays.")
+        if (calendar.isoformat() != day or calendar.weekday() >= 5 or calendar in KNOWN_FULL_CLOSE_DATES or
+                REPLACEMENT_HOLDOUT_START.date() <= calendar < REPLACEMENT_HOLDOUT_END.date()):
+            raise ValueError("Use broker weekdays outside the replacement sealed holdout.")
         midnight = datetime.fromisoformat(day).replace(tzinfo=timezone.utc) - timedelta(minutes=offsets[day])
         if midnight + timedelta(days=1) <= start or midnight >= end:
             raise ValueError("A broker trading date does not intersect the approved UTC window.")
