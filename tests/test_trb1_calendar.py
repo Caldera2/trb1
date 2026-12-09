@@ -83,11 +83,13 @@ class RollingCalendarTest(unittest.TestCase):
     def test_recent_sync_timestamp_without_verified_windows_sync_blocks_entries(self):
         now = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)
         evidence = self.evidence(now)
-        evidence["ntp"]["verified"] = False
+        evidence["ntp"] = {"verified":False,"source":"time.windows.com",
+                            "reason":"windows_time_service_unsynchronized"}
         result = evaluate_day(evidence, expected_run="test-run-01",
             expected_login=123456, approval_sha256="a"*64, policy_sha256="b"*64, now=now)
         self.assertFalse(result["entry_allowed"])
         self.assertIn("system_clock_sync_unverified", result["blockers"])
+        self.assertEqual(result["blockers"].count("system_clock_sync_unverified"),1)
 
     def test_offset_change_needs_dated_official_evidence_and_can_then_become_baseline(self):
         now = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)

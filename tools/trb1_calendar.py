@@ -131,7 +131,8 @@ def evaluate_day(evidence: dict, *, expected_run: str, expected_login: int,
         if not timedelta(0) <= now - synced <= MAX_OFFICIAL_CHECK_AGE:
             blockers.append("system_clock_sync_stale")
     except (KeyError, TypeError, CalendarError):
-        blockers.append("system_clock_sync_unverified")
+        if "system_clock_sync_unverified" not in blockers:
+            blockers.append("system_clock_sync_unverified")
 
     notice = evidence.get("headway_notice_check")
     try:
