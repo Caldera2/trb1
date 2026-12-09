@@ -44,6 +44,54 @@ class ForwardSupervisorTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Foreign or unprotected"):
                 control.verify_owned_inventory([altered], [], magics)
 
+    def test_mixed_forex_and_metals_inventory_respects_symbol_and_shared_cash_caps(self):
+        magics = run_magics(plan()["run_id"])
+        losses = {"EURUSD": 0.50, "XAUUSD": 3.90, "XAGUSD": 0.25}
+        fake = SimpleNamespace(
+            ORDER_TYPE_BUY=0, ORDER_TYPE_SELL=1, POSITION_TYPE_BUY=0,
+            ORDER_TYPE_BUY_LIMIT=2, ORDER_TYPE_BUY_STOP=4, ORDER_TYPE_BUY_STOP_LIMIT=6,
+            symbol_info=lambda symbol: SimpleNamespace(point=0.01),
+            symbol_info_tick=lambda symbol: SimpleNamespace(bid=100.0, ask=100.2),
+            account_info=lambda: SimpleNamespace(currency="USD"),
+            order_calc_profit=lambda side,symbol,volume,entry,stop: -losses[symbol])
+        positions = [SimpleNamespace(symbol=symbol,magic=magics[symbol],comment="ORB|V1",sl=99.0,tp=102.0,
+                                     type=0,volume=0.01,price_open=100.0)
+                     for symbol in ("EURUSD","XAUUSD","XAGUSD")]
+        with patch.object(control,"mt5",fake):
+            control.verify_owned_inventory(positions,[],magics,equity=1000.0)
+            risks=[control.buffered_inventory_risk(item.symbol,0,item.volume,item.price_open,item.sl)
+                   for item in positions]
+        self.assertAlmostEqual(risks[0],0.53)
+        self.assertAlmostEqual(risks[1],3.93)
+        self.assertAlmostEqual(sum(risks),4.74)
+        excessive_metals=positions[1:]
+        losses["XAGUSD"]=3.90
+        with patch.object(control,"mt5",fake), self.assertRaisesRegex(ValueError,"0.50 percent"):
+            control.verify_owned_inventory(excessive_metals,[],magics,equity=1000.0)
+
+    def test_minimum_metal_volume_over_symbol_cap_is_rejected(self):
+        magics = run_magics(plan()["run_id"])
+        fake = SimpleNamespace(
+            ORDER_TYPE_BUY=0, ORDER_TYPE_SELL=1, POSITION_TYPE_BUY=0,
+            ORDER_TYPE_BUY_LIMIT=2, ORDER_TYPE_BUY_STOP=4, ORDER_TYPE_BUY_STOP_LIMIT=6,
+            symbol_info=lambda symbol: SimpleNamespace(point=0.01),
+            symbol_info_tick=lambda symbol: SimpleNamespace(bid=100.0, ask=100.2),
+            account_info=lambda: SimpleNamespace(currency="USD"),
+            order_calc_profit=lambda side,symbol,volume,entry,stop: -4.05)
+        metal = SimpleNamespace(symbol="XAUUSD",magic=magics["XAUUSD"],comment="ORB|V1",sl=99.0,tp=102.0,
+                                type=0,volume=0.01,price_open=100.0)
+        with patch.object(control,"mt5",fake):
+            self.assertGreater(control.buffered_inventory_risk("XAUUSD",0,0.01,100.0,99.0),4.0)
+            with self.assertRaisesRegex(ValueError,"symbol-specific"):
+                control.verify_owned_inventory([metal],[],magics,equity=1000.0)
+
+    def test_duplicate_symbol_position_and_pending_order_are_rejected(self):
+        magics = run_magics(plan()["run_id"])
+        position = SimpleNamespace(symbol="EURUSD",magic=magics["EURUSD"],comment="ORB|V1",sl=1.0,tp=2.0)
+        pending = SimpleNamespace(symbol="EURUSD",magic=magics["EURUSD"],comment="ORB|V2",sl=1.0,tp=2.0)
+        with self.assertRaisesRegex(ValueError,"one position or pending"):
+            control.verify_owned_inventory([position],[pending],magics)
+
     def test_same_approved_run_restarts_with_open_position_and_releases_stale_lease(self):
         p, proof = plan(), "b" * 64
         with tempfile.TemporaryDirectory() as temp:

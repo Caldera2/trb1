@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "status": "not_approved",
   "authorize_demo_orders": false,
   "authorize_outcome_access": false,
@@ -15,9 +15,28 @@
   "broker_utc_offsets_minutes": {},
   "symbols": ["EURUSD", "GBPUSD", "USDJPY", "XAUUSD", "XAGUSD"],
   "risk_limits": {
-    "per_trade_percent": 0.1,
+    "per_trade_percent_by_symbol": {
+      "EURUSD": 0.1,
+      "GBPUSD": 0.1,
+      "USDJPY": 0.1,
+      "XAUUSD": 0.4,
+      "XAGUSD": 0.4
+    },
     "aggregate_open_percent": 0.5,
     "daily_loss_percent": 1.0
+  },
+  "execution_cost_reserve": {
+    "maximum_adverse_deviation_points": 20,
+    "additional_adverse_stop_spread_reserve": "max of observed full spread and configured symbol spread ceiling",
+    "configured_max_spread_points_by_symbol": {
+      "EURUSD": 40,
+      "GBPUSD": 40,
+      "USDJPY": 40,
+      "XAUUSD": 85,
+      "XAGUSD": 45
+    },
+    "round_trip_commission_usd_per_lot": 3.0,
+    "account_currency": "USD"
   },
   "safety_limits": {
     "max_drawdown_percent": 5.0,

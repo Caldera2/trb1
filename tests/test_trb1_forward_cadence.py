@@ -7,7 +7,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from trb1_forward_plan import SYMBOLS
+from trb1_forward_plan import MAX_SPREAD_POINTS_BY_SYMBOL, SYMBOLS, TRADE_RISK_PERCENT
 from trb1_forward_collect import CollectionError, journal_decision
 from build_trb1_forward_demo import inputs_for
 
@@ -46,7 +46,9 @@ class ForwardCadenceTest(unittest.TestCase):
             self.assertEqual(values["InpV42IndependentRouting"], "true")
             self.assertEqual(values["InpICTMinAgreement"], "1")
             self.assertEqual(values["InpV3PortfolioPositions"], "3")
-            self.assertEqual(values["InpRiskPercent"], "0.10")
+            self.assertEqual(values["InpRiskPercent"], f"{TRADE_RISK_PERCENT[symbol]:.2f}")
+            self.assertEqual(values["InpMaxSpreadPoints"], str(MAX_SPREAD_POINTS_BY_SYMBOL[symbol]))
+            self.assertEqual(values["InpForwardCommissionUSDPerLot"], "3.00")
             self.assertEqual(values["InpV3PortfolioRisk"], "0.50")
             self.assertEqual(values["InpMaxDailyLoss"], "1.0")
 
@@ -63,6 +65,9 @@ class ForwardCadenceTest(unittest.TestCase):
             self.assertEqual(values["InpForwardEnabled"], "false")
             self.assertEqual(values["InpForwardActiveDetectors"], "true")
             self.assertEqual(values["InpV3AllowDemo"], "false")
+            self.assertEqual(values["InpRiskPercent"], f"{TRADE_RISK_PERCENT[symbol]:.2f}")
+            self.assertEqual(values["InpMaxSpreadPoints"], str(MAX_SPREAD_POINTS_BY_SYMBOL[symbol]))
+            self.assertEqual(values["InpForwardCommissionUSDPerLot"], "3.00")
             self.assertEqual(values["InpV32DemoLogin"], "0")
 
     def test_independent_route_is_an_explicit_forward_only_four_model_treatment(self):

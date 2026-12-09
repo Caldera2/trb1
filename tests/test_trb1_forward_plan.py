@@ -7,7 +7,9 @@ import unittest
 from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from trb1_forward_plan import RISK, SYMBOLS, approval, disarmed_candidate, run_magics, utc
+from trb1_forward_plan import (EXECUTION_COST_RESERVE, PORTFOLIO_RISK_PERCENT,
+                               DAILY_LOSS_PERCENT, SYMBOLS, TRADE_RISK_PERCENT,
+                               approval, disarmed_candidate, run_magics, utc)
 from trb1_forward_collect import CollectionError, aggregate, require_collection_date
 from build_trb1_forward_demo import inputs_for
 
@@ -22,7 +24,7 @@ def approved_plan():
         current += timedelta(days=1)
     offsets = {day: (180 if date.fromisoformat(day) >= date(2027, 3, 28) else 120) for day in days}
     return {
-        "schema_version": 1, "status": "approved", "authorize_demo_orders": True,
+        "schema_version": 2, "status": "approved", "authorize_demo_orders": True,
         "authorize_outcome_access": True, "exclusive_account_confirmed": True,
         "server": "Headway-Demo", "demo_login": 123456, "terminal_data_path": r"C:\MT5\Data",
         "approval_reference": "test-only", "run_id": "test-forward-01",
@@ -30,8 +32,10 @@ def approved_plan():
         "end_utc": "2027-04-19T21:00:00Z",
         "broker_dates": days, "broker_utc_offsets_minutes": offsets,
         "symbols": list(SYMBOLS),
-        "risk_limits": {"per_trade_percent": RISK[0], "aggregate_open_percent": RISK[1],
-                        "daily_loss_percent": RISK[2]},
+        "risk_limits": {"per_trade_percent_by_symbol": dict(TRADE_RISK_PERCENT),
+                        "aggregate_open_percent": PORTFOLIO_RISK_PERCENT,
+                        "daily_loss_percent": DAILY_LOSS_PERCENT},
+        "execution_cost_reserve": EXECUTION_COST_RESERVE,
         "safety_limits": {"max_drawdown_percent": 5.0, "max_consecutive_losses": 3},
     }
 
@@ -55,6 +59,10 @@ class ForwardPlanTest(unittest.TestCase):
             "Baseline", "Momentum", "Retest", "Continuation", "FVG", "OrderBlock", "OTE",
             "SweepMSS", "SilverBullet", "IFVG", "Breaker", "PO3")))
         self.assertEqual(experiment["InpRiskPercent"], "0.10")
+        for symbol in SYMBOLS[3:]:
+            metal = inputs_for(symbol, "test-forward-01", 123456)
+            self.assertEqual(metal["InpRiskPercent"], "0.40")
+        self.assertEqual(experiment["InpForwardCommissionUSDPerLot"], "3.00")
         self.assertEqual(experiment["InpV3PortfolioRisk"], "0.50")
 
     def test_approval_requires_exact_amended_calendar_risk_and_safety(self):
@@ -63,11 +71,11 @@ class ForwardPlanTest(unittest.TestCase):
             plan = approved_plan()
             path.write_text(json.dumps(plan), encoding="utf-8")
             accepted, digest = approval(path)
-            self.assertEqual(accepted["risk_limits"]["per_trade_percent"], 0.10)
+            self.assertEqual(accepted["risk_limits"]["per_trade_percent_by_symbol"]["XAUUSD"], 0.40)
             self.assertEqual(len(digest), 64)
-            plan["risk_limits"]["per_trade_percent"] = 0.20
+            plan["risk_limits"]["per_trade_percent_by_symbol"]["XAGUSD"] = 0.20
             path.write_text(json.dumps(plan), encoding="utf-8")
-            with self.assertRaisesRegex(ValueError, "risk ceilings"):
+            with self.assertRaisesRegex(ValueError, "0.10/0.40 percent limits"):
                 approval(path)
 
     def test_disarmed_candidate_binds_exact_demo_without_authorizing_orders(self):

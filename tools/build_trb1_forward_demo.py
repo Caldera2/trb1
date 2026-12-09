@@ -10,7 +10,10 @@ import shutil
 import subprocess
 import sys
 
-from trb1_forward_plan import ENGINE, HANDOVER, ROOT, SERVER, STRATEGY, SYMBOLS, approval, disarmed_candidate, run_magics, utc
+from trb1_forward_plan import (DAILY_LOSS_PERCENT, ENGINE, EXECUTION_COST_RESERVE, HANDOVER,
+                               PORTFOLIO_RISK_PERCENT, ROOT, SERVER, STRATEGY, SYMBOLS,
+                               MAX_SPREAD_POINTS_BY_SYMBOL, TRADE_RISK_PERCENT, approval,
+                               disarmed_candidate, run_magics, utc)
 
 
 def blob(rev, name):
@@ -44,9 +47,10 @@ def inputs_for(symbol, run, login):
     values.update(InpMagic=str(run_magics(run)[symbol]), InpEntryModel="4", InpV3AdvancedMask="511",
                   InpICTMinAgreement="1", InpSignalTF="5", InpTouchEntry="false", InpSizing="0",
                   InpMaxTrades="0", InpV42IndependentRouting="true",
-                  InpRiskPercent="0.10", InpV3PortfolioRisk="0.50", InpV3CurrencyRisk="0.50",
+                  InpRiskPercent=f"{TRADE_RISK_PERCENT[symbol]:.2f}", InpV3PortfolioRisk="0.50", InpV3CurrencyRisk="0.50",
                   InpV32MetalRisk="0.50", InpV3PortfolioPositions="3", InpMaxDailyLoss="1.0",
                   InpV3PortfolioDailyLoss="1.0", InpMaxConsecutiveLosses="3",
+                  InpForwardCommissionUSDPerLot="3.00",
                   InpV3AllowDemo="false", InpV32DemoServer=SERVER,
                   InpV32DemoLogin=str(login), InpV3JournalRun=run,
                   # The frozen Shadow build is unchanged. In this separate,
@@ -91,6 +95,12 @@ def native_settings(ea, symbol_values, run):
     return "\n".join([*lines,"   return false;","}",""])
 
 
+def broker_offset_table(plan):
+    return "," + ",".join(
+        f'{day.replace("-", ".")}:{plan["broker_utc_offsets_minutes"][day]}'
+        for day in plan.get("broker_dates", [])) + ","
+
+
 def stage(directory, library, permit=None, disarmed_plan=None):
     if permit and disarmed_plan:
         raise ValueError("Choose either a disarmed candidate plan or a fully approved order plan.")
@@ -109,6 +119,7 @@ def stage(directory, library, permit=None, disarmed_plan=None):
                          timedelta(minutes=plan["broker_utc_offsets_minutes"][plan["broker_dates"][0]])).timestamp())
                     if account_bound else 0)
     days = "," + ",".join(d.replace("-", ".") for d in plan.get("broker_dates", [])) + ","
+    offsets = broker_offset_table(plan)
     names = subprocess.check_output(["git", "ls-tree", "--name-only", STRATEGY], text=True, cwd=ROOT).splitlines()
     pins = {}
     for name in names:
@@ -123,7 +134,8 @@ def stage(directory, library, permit=None, disarmed_plan=None):
     source=changed(source,"input int InpMaxTrades=0;                      // 0=unlimited; positive=cap per session/local date",
                    "input int InpMaxTrades=0;                      // 0=unlimited; positive=cap per session/local date\n"
                    "input bool InpV42IndependentRouting=false;     // Separate forward-demo routing treatment\n"
-                   "input bool InpForwardActiveDetectors=false;    // Active only in the order-disabled or approved demo copy")
+                   "input bool InpForwardActiveDetectors=false;    // Active only in the order-disabled or approved demo copy\n"
+                   "input double InpForwardCommissionUSDPerLot=3.00; // Conservative round-trip USD/lot reserve")
     source_path.write_text(source,encoding="utf-8")
     symbol_values = {symbol: inputs_for(symbol, run, login) for symbol in SYMBOLS}
     common = directory/"MQL5/Include"
@@ -141,7 +153,7 @@ def stage(directory, library, permit=None, disarmed_plan=None):
     settings = native_settings(source, symbol_values, run)
     constants = (f'const long FD_LOGIN={login}, FD_START={first}, FD_END={last};\n'
                  f'const bool FD_EXECUTION_AUTHORIZED={str(authorized).lower()};\n'
-                 f'const string FD_RUN="{run}", FD_APPROVAL="{key}", FD_DATES="{days}";\n'
+                 f'const string FD_RUN="{run}", FD_APPROVAL="{key}", FD_DATES="{days}", FD_OFFSETS="{offsets}";\n'
                  f'const string FD_DATA_PATH={json.dumps(plan.get("terminal_data_path",""))};\n')
     (directory/"TRB1_ForwardSettings.mqh").write_text(constants+settings, encoding="utf-8")
     shutil.copy2(ROOT/"forward_demo/TRB1_Forward.mqh",directory)
@@ -169,6 +181,11 @@ def stage(directory, library, permit=None, disarmed_plan=None):
     source_path.unlink()
     adapter = directory/"TRB1_Forward.mqh"
     patch(adapter, "input bool InpForwardEnabled=false;\n", "")
+    patch(adapter, 'AccountInfoString(ACCOUNT_SERVER)=="Headway-Demo" &&',
+          'AccountInfoString(ACCOUNT_SERVER)=="Headway-Demo" && AccountInfoString(ACCOUNT_CURRENCY)=="USD" &&')
+    patch(adapter, 'if(!FDWrite("health","chart_initialized")) return false;',
+          'if(!FDWrite("health","chart_initialized")) return false;\n'
+          '   if(_Symbol=="EURUSD" && !FDWrite("equity","startup_snapshot")) return false;')
     patch(adapter, "const string kind,const string status,const int model=-1,const int regime=-1,\n             const int side=0,const int session=-1,const datetime origin=0,const ulong position=0)",
           "const string kind,const string status,const int model,const int regime,\n             const int side,const int session,const datetime origin,const ulong position)")
     engine=directory/"ORB_V3_Execution.mqh"
@@ -194,16 +211,80 @@ def stage(directory, library, permit=None, disarmed_plan=None):
           "if(SessionEntryBlocked(routed_session)) return \"session_cap_or_reservation\";")
     patch(engine,"string comment=g_sessions[s.session].tag+\"|V\"+(string)s.id;",
           "string comment=routed_session.tag+\"|V\"+(string)s.id;")
-    patch(engine,"if(ORB_RiskVolume(_Symbol,type,s.entry,effective_stop,budget,raw,lots,minimum_loss,loss)!=ORB_SIZE_OK)",
-          "if(ORB_RiskVolume(_Symbol,type,s.entry+s.direction*InpDeviationPoints*_Point,effective_stop,budget,raw,lots,minimum_loss,loss)!=ORB_SIZE_OK)")
+    spread_cases="".join(f'   if(symbol=="{symbol}") return {points};\n'
+                         for symbol,points in MAX_SPREAD_POINTS_BY_SYMBOL.items())
+    patch(engine,"bool V32Exposure(const string symbol,const ENUM_ORDER_TYPE side,const double volume,const double open,",
+          "double V42ForwardMaxSpreadPoints(const string symbol)\n{\n"+spread_cases+"   return -1;\n}\n"
+          "double V42ForwardRiskCash(const string symbol,const ENUM_ORDER_TYPE side,const double volume,\n"
+          "                           const double open,const double stop)\n{\n"
+          "   MqlTick tick;\n"
+          "   double point=SymbolInfoDouble(symbol,SYMBOL_POINT);\n"
+          "   double direction=(side==ORDER_TYPE_BUY ? 1.0 : -1.0);\n"
+          "   if(volume<=0 || open<=0 || stop<=0 || !SymbolInfoTick(symbol,tick) ||\n"
+          "      tick.bid<=0 || tick.ask<tick.bid || point<=0 || AccountInfoString(ACCOUNT_CURRENCY)!=\"USD\" ||\n"
+          "      !MathIsValidNumber(InpForwardCommissionUSDPerLot) || InpForwardCommissionUSDPerLot<3.0 ||\n"
+          "      InpDeviationPoints<0 || InpBreakEvenCostPoints<0) return -1;\n"
+          "   datetime now=TimeTradeServer();\n"
+          "   if(tick.time<=0 || now<tick.time || now-tick.time>=60) return -1;\n"
+          "   double stressed_open=open+direction*InpDeviationPoints*point;\n"
+          "   double spread_points=V42ForwardMaxSpreadPoints(symbol);\n"
+          "   if(spread_points<0) return -1;\n"
+          "   double spread_reserve=MathMax(tick.ask-tick.bid,spread_points*point);\n"
+          "   double stressed_stop=stop-direction*(spread_reserve+InpBreakEvenCostPoints*point);\n"
+          "   double profit=0;\n"
+          "   if(!OrderCalcProfit(side,symbol,volume,stressed_open,stressed_stop,profit) || !MathIsValidNumber(profit)) return -1;\n"
+          "   return MathMax(0,-profit)+volume*InpForwardCommissionUSDPerLot;\n"
+          "}\n"
+          "bool V32Exposure(const string symbol,const ENUM_ORDER_TYPE side,const double volume,const double open,")
+    patch(engine,
+          "double loss=0;\n   if(!OrderCalcProfit(side,symbol,volume,open,stop,loss)) return false;\n   total+=MathMax(0,-loss);\n   if(V3SharedCurrency(symbol)) shared+=MathMax(0,-loss);\n   if(V32Metal(symbol)) metals+=MathMax(0,-loss);",
+          "double risk=V42ForwardRiskCash(symbol,side,volume,open,stop);\n"
+          "   if(risk<0 || !MathIsValidNumber(risk)) return false;\n"
+          "   total+=risk;\n"
+          "   if(V3SharedCurrency(symbol)) shared+=risk;\n"
+          "   if(V32Metal(symbol)) metals+=risk;")
+    patch(engine,
+          "bool V3Size(const V3Signal &s,double &lots)\n{\n   ENUM_ORDER_TYPE type=(s.direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL);\n   lots=VolumeFloor(MathMin(InpFixedLots,SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MAX)));\n   if(InpSizing==SIZE_EQUITY)\n   {\n      double raw=0,minimum_loss=0,loss=0;\n      double budget=AccountInfoDouble(ACCOUNT_EQUITY)*InpRiskPercent/100.0;\n      // Include configured per-lot-equivalent cost in the sizing distance.\n      double effective_stop=s.stop-s.direction*InpBreakEvenCostPoints*_Point;\n      if(ORB_RiskVolume(_Symbol,type,s.entry,effective_stop,budget,raw,lots,minimum_loss,loss)!=ORB_SIZE_OK)\n         return false;\n   }\n   double volume_limit=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_LIMIT);\n   if(volume_limit>0 && lots>volume_limit) lots=VolumeFloor(volume_limit);\n   double margin=0;\n   return lots>=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN) &&\n          OrderCalcMargin(type,_Symbol,lots,s.entry,margin) && margin<=AccountInfoDouble(ACCOUNT_MARGIN_FREE);\n}",
+          "bool V3Size(const V3Signal &s,double &lots)\n{\n"
+          "   ENUM_ORDER_TYPE type=(s.direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL);\n"
+          "   double minimum=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN);\n"
+          "   double step=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP);\n"
+          "   double maximum=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MAX);\n"
+          "   lots=VolumeFloor(MathMin(InpFixedLots,maximum));\n"
+          "   if(InpSizing==SIZE_EQUITY)\n"
+          "   {\n"
+          "      double equity=AccountInfoDouble(ACCOUNT_EQUITY);\n"
+          "      double budget=equity*InpRiskPercent/100.0;\n"
+          "      if(equity<=0 || InpRiskPercent<=0 || minimum<=0 || step<=0 || maximum<minimum) return false;\n"
+          "      double reference=NormalizeDouble(MathFloor(maximum/step+1e-9)*step,8);\n"
+          "      double reference_risk=V42ForwardRiskCash(_Symbol,type,reference,s.entry,s.stop);\n"
+          "      if(reference<minimum || reference_risk<=0 || !MathIsValidNumber(reference_risk)) return false;\n"
+          "      double raw=budget*reference/reference_risk;\n"
+          "      if(!MathIsValidNumber(raw) || raw<minimum) return false;\n"
+          "      lots=NormalizeDouble(MathFloor(MathMin(raw,maximum)/step+1e-9)*step,8);\n"
+          "      double volume_limit=SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_LIMIT);\n"
+          "      if(volume_limit>0 && lots>volume_limit) lots=NormalizeDouble(MathFloor(volume_limit/step+1e-9)*step,8);\n"
+          "      while(lots>=minimum)\n"
+          "      {\n"
+          "         double risk=V42ForwardRiskCash(_Symbol,type,lots,s.entry,s.stop);\n"
+          "         if(risk>0 && MathIsValidNumber(risk) && risk<=budget) break;\n"
+          "         lots=NormalizeDouble((MathRound(lots/step)-1)*step,8);\n"
+          "      }\n"
+          "   }\n"
+          "   double direction=(s.direction>0 ? 1.0 : -1.0);\n"
+          "   double stressed_entry=s.entry+direction*InpDeviationPoints*_Point;\n"
+          "   double margin=0;\n"
+          "   return lots>=minimum && OrderCalcMargin(type,_Symbol,lots,stressed_entry,margin) &&\n"
+          "          margin<=AccountInfoDouble(ACCOUNT_MARGIN_FREE);\n"
+          "}")
     patch(engine,"   if(!V3PortfolioAllowed(s.direction,s.entry,s.stop,lots)) return \"portfolio_exposure\";",
-          "   double entry_stress=s.entry+s.direction*InpDeviationPoints*_Point;\n"
-          "   double loss=0,margin=0;\n"
-          "   if(!OrderCalcProfit(s.direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,_Symbol,lots,entry_stress,s.stop,loss) ||\n"
-          "      loss>=0 || -loss>AccountInfoDouble(ACCOUNT_EQUITY)*0.001 ||\n"
-          "      !OrderCalcMargin(s.direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL,_Symbol,lots,entry_stress,margin) ||\n"
+          "   ENUM_ORDER_TYPE risk_type=(s.direction>0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL);\n"
+          "   double stressed_entry=s.entry+s.direction*InpDeviationPoints*_Point,margin=0;\n"
+          "   double stressed_risk=V42ForwardRiskCash(_Symbol,risk_type,lots,s.entry,s.stop);\n"
+          "   if(stressed_risk<=0 || stressed_risk>AccountInfoDouble(ACCOUNT_EQUITY)*InpRiskPercent/100.0 ||\n"
+          "      !OrderCalcMargin(risk_type,_Symbol,lots,stressed_entry,margin) ||\n"
           "      margin>AccountInfoDouble(ACCOUNT_MARGIN_FREE)) return \"forward_stressed_risk_or_margin\";\n"
-          "   if(!V3PortfolioAllowed(s.direction,entry_stress,s.stop,lots)) return \"portfolio_exposure\";\n"
+          "   if(!V3PortfolioAllowed(s.direction,s.entry,s.stop,lots)) return \"portfolio_exposure\";\n"
           "   if(!FDWrite(\"request\",\"entry_prepared\",s.model,s.regime,s.direction,s.session_id,s.origin)) return \"forward_telemetry_unavailable\";")
     patch(engine,"   uint code=g_trade.ResultRetcode();\n   ulong order=g_trade.ResultOrder();",
           "   uint code=g_trade.ResultRetcode();\n   FDWrite(\"broker\",(string)code,s.model,s.regime,s.direction,s.session_id,s.origin);\n   ulong order=g_trade.ResultOrder();")
@@ -252,18 +333,24 @@ def stage(directory, library, permit=None, disarmed_plan=None):
     manifest=dict(strategy_baseline=STRATEGY,engineering_baseline=ENGINE,documentation_baseline=HANDOVER,
                   run_id=run,profile=("approved_account_bound_pending_lease" if authorized else
                                      ("account_bound_disarmed_candidate" if account_bound else "review_only")),
+                  start_utc=plan.get("start_utc"),end_utc=plan.get("end_utc"),
+                  broker_dates=list(plan.get("broker_dates",[])),
                   detector_mode="independent_demo_active_disarmed" if not authorized else "independent_demo_active_pending_lease",
                   account_bound=account_bound,execution_authorized=authorized,armed=False,
                   approval_sha256=key, frozen_sources=pins, symbols=list(SYMBOLS),
                   calendar_status=plan.get("calendar_status","not_applicable"),
                   calendar_verified=plan.get("calendar_verified",False),
+                  broker_utc_offsets_minutes=plan.get("broker_utc_offsets_minutes",{}),
+                  calendar_offset_guard="TimeTradeServer-TimeGMT must match the privately pinned offset for each broker date within 90 seconds",
                   opportunity_cadence=dict(max_trades_per_session=0,signal_timeframe="M5",
                       evaluation="each eligible newly closed M5 candle",one_open_position_or_pending_per_symbol=True,
                       max_simultaneous_positions_or_pending=3),
-                  safety_limits=dict(per_trade_percent=0.10,aggregate_open_percent=0.50,
-                      daily_loss_percent=1.00,maximum_peak_equity_drawdown_percent=5.00,
+                  safety_limits=dict(per_trade_percent_by_symbol=TRADE_RISK_PERCENT,
+                      aggregate_open_percent=PORTFOLIO_RISK_PERCENT,
+                      daily_loss_percent=DAILY_LOSS_PERCENT,maximum_peak_equity_drawdown_percent=5.00,
                       maximum_consecutive_losses=3,broker_expiration="ORDER_TIME_DAY",
                       max_drawdown_state="persistent supervisor high-water mark; STOP latch is not auto-reset"),
+                  execution_cost_reserve=EXECUTION_COST_RESERVE,
                   routing_treatment=dict(name="V42-independent-four-model-demo-route",enabled=True,
                       independent_models=["FVG","OTE","BPR","SilverBullet"],
                       market_models_window="configured A/B session hours and original entry deadline",

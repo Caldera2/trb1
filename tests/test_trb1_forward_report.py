@@ -23,8 +23,13 @@ class ForwardReportTest(unittest.TestCase):
         self.assertAlmostEqual(summary["net_expectancy_r"], Decimal("1.38") / Decimal("2.30"))
         self.assertEqual(summary["equity_drawdown"]["cash"], Decimal("1.12"))
         self.assertEqual(summary["maximum_observed_loss_streak"], 1)
+        self.assertEqual(summary["starting_balance"], Decimal("1120.00"))
+        self.assertEqual(summary["current_equity"], Decimal("1121.38"))
+        self.assertAlmostEqual(summary["raw_balance_return_pct"], Decimal("1.38")/Decimal("1120")*100)
         self.assertEqual(len(report["groups"]["strategy"]), 21)
         self.assertEqual(len(report["groups"]["symbol"]), 5)
+        eur = next(row for row in report["groups"]["symbol"] if row["name"]=="EURUSD")
+        self.assertAlmostEqual(eur["net_return_pct_of_starting_equity"], Decimal("2.50")/Decimal("1120")*100)
         self.assertEqual(report["daily"][1]["net"], None)
         self.assertIn("Missed opportunity", {row["decision"] for row in report["decision_counts"]})
 

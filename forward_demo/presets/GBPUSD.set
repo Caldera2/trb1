@@ -43,6 +43,7 @@ InpFixedLots=0.01
 InpMaxDailyLoss=1.0
 InpMaxConsecutiveLosses=3
 InpDeviationPoints=20
+InpForwardCommissionUSDPerLot=3.00
 InpRetries=2
 InpRetryDelayMs=200
 InpEMAFilter=false

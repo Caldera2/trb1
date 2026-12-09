@@ -170,11 +170,14 @@ GROUP_COLUMNS = (
     ("name", "Name"), ("closed_positions", "Closed"), ("reconciled_positions", "Reconciled"),
     ("wins", "Wins"), ("losses", "Losses"), ("win_rate", "Win rate"), ("profit_factor", "Profit factor"),
     ("net", "Net"), ("net_expectancy_r", "Net expectancy (R)"), ("expectancy_r_positions", "R count"),
+    ("net_return_pct_of_starting_equity", "Net % of starting equity"),
     ("mean_mfe_r", "Mean MFE (R)"), ("mean_mae_r", "Mean MAE (R)"),
     ("mean_planned_reward_r", "Mean planned reward (R)"), ("maximum_observed_loss_streak", "Longest loss run"),
 )
 DAILY_COLUMNS = (("broker_date", "Broker date"), ("profit", "Profit"), ("commission", "Commission"),
                  ("swap", "Swap"), ("fee", "Fee"), ("net", "Net"), ("cumulative_net", "Cumulative net"),
+                 ("daily_return_pct_of_starting_balance", "Daily % of starting balance"),
+                 ("cumulative_return_pct_of_starting_balance", "Cumulative %"),
                  ("deal_count", "Attributed records"))
 TRADE_COLUMNS = (
     ("position_id", "Position"), ("strategy", "Strategy"), ("symbol", "Instrument"), ("session", "Session"),
@@ -196,7 +199,8 @@ def display_value(field, value, row=None):
         return "No losing positions"
     if value is None:
         return "—"
-    if field in {"win_rate", "fraction"}:
+    if field in {"win_rate", "fraction", "percent", "net_return_pct_of_starting_equity",
+                 "daily_return_pct_of_starting_balance", "cumulative_return_pct_of_starting_balance"}:
         return f"{value:.1%}"
     if isinstance(value, datetime):
         return value.isoformat(timespec="seconds")
@@ -415,6 +419,14 @@ def build_dataset(data, source, plan=None, now=None):
         snapshots.append(dict(time_utc=seen, broker_date=record_day(item, seen, offsets),
                               equity=amount(item.get("equity")), balance=amount(item.get("balance"))))
     snapshots.sort(key=lambda row: row["time_utc"])
+    starting_balance = next((row["balance"] for row in snapshots if row["balance"] is not None), None)
+    current_balance = next((row["balance"] for row in reversed(snapshots) if row["balance"] is not None), None)
+    starting_equity = next((row["equity"] for row in snapshots if row["equity"] is not None), None)
+    current_equity = next((row["equity"] for row in reversed(snapshots) if row["equity"] is not None), None)
+
+    def return_pct(start_value, current_value):
+        return ((current_value-start_value)/start_value*Decimal(100)
+                if start_value is not None and current_value is not None and start_value>0 else None)
 
     if "cash_deals" in data:
         cash_by_position = defaultdict(list)
@@ -489,7 +501,11 @@ def build_dataset(data, source, plan=None, now=None):
         if items:
             cumulative += values["net"]
             known_cash = True
-        daily.append(dict(broker_date=day, deal_count=len(items), cumulative_net=cumulative if known_cash else None) | values)
+        daily.append(dict(broker_date=day, deal_count=len(items), cumulative_net=cumulative if known_cash else None,
+                          daily_return_pct_of_starting_balance=(values["net"]/starting_balance*Decimal(100)
+                              if values["net"] is not None and starting_balance else None),
+                          cumulative_return_pct_of_starting_balance=(cumulative/starting_balance*Decimal(100)
+                              if known_cash and starting_balance else None)) | values)
 
     defaults = {"strategy": STRATEGIES, "symbol": SYMBOLS}
     groups = {}
@@ -498,12 +514,22 @@ def build_dataset(data, source, plan=None, now=None):
         for row in trades:
             buckets[str(row[field]) if row[field] not in (None, "") else "Unspecified"].append(row)
         names = list(dict.fromkeys([*defaults.get(field, ()), *sorted(buckets)]))
-        groups[field] = [dict(name=name) | metrics(buckets[name]) for name in names]
+        groups[field] = []
+        for name in names:
+            measured=metrics(buckets[name])
+            measured["net_return_pct_of_starting_equity"]=(
+                measured["net"]/starting_equity*Decimal(100)
+                if measured["net"] is not None and starting_equity else None)
+            groups[field].append(dict(name=name)|measured)
 
     decision_counts = Counter((row["decision"], str(row["reason"])) for row in decisions)
     error_counts = Counter((str(row["category"]), row["code"]) for row in errors)
     return dict(schema_version=1, run_id=run_id, source=source, currency=currency, start_utc=start, end_utc=end, as_of_utc=as_of,
-                summary=metrics(trades) | {"equity_drawdown": drawdown(row["equity"] for row in snapshots),
+                summary=metrics(trades) | {"starting_balance":starting_balance,"current_balance":current_balance,
+                "starting_equity":starting_equity,"current_equity":current_equity,
+                "raw_balance_return_pct":return_pct(starting_balance,current_balance),
+                "raw_equity_return_pct":return_pct(starting_equity,current_equity),
+                "equity_drawdown": drawdown(row["equity"] for row in snapshots),
                 "balance_drawdown": drawdown(row["balance"] for row in snapshots)},
                 groups=groups, trades=trades, snapshots=snapshots, daily=daily, daily_basis=daily_basis,
                 decisions=decisions, errors=errors, unresolved=unresolved,
@@ -572,6 +598,12 @@ def render_html(data):
     summary = data["summary"]
     cards = (
         ("Net profit", "net", summary["net"]), ("Reconciled positions", "reconciled_positions", summary["reconciled_positions"]),
+        ("Starting balance", "starting_balance", summary["starting_balance"]),
+        ("Current balance", "current_balance", summary["current_balance"]),
+        ("Starting equity", "starting_equity", summary["starting_equity"]),
+        ("Current equity", "current_equity", summary["current_equity"]),
+        ("Raw balance return", "percent", summary["raw_balance_return_pct"]),
+        ("Raw equity return", "percent", summary["raw_equity_return_pct"]),
         ("Win rate", "win_rate", summary["win_rate"]), ("Profit factor", "profit_factor", summary["profit_factor"]),
         ("Net expectancy (R)", "net_expectancy_r", summary["net_expectancy_r"]),
         ("Observed equity drawdown", "fraction", summary["equity_drawdown"]["fraction"]),
@@ -604,8 +636,8 @@ def render_html(data):
 <canvas id="equity-chart" role="img" aria-label="Observed account equity and balance in {currency}"></canvas>
 <ul><li><span class="line"></span>Equity</li><li><span class="line balance"></span>Balance</li></ul></div>
 <div class="panel"><h3>Cumulative net profit</h3><canvas id="net-chart" role="img" aria-label="Cumulative net profit in {currency}"></canvas></div></div>
-<p class="section-copy muted">Equity and balance use account snapshots. Drawdown is observed peak to trough across those snapshots. Net expectancy uses realized net P&amp;L divided by each position's recorded initial cash risk. Each table gives its measured R count.</p>
-<section id="daily"><h2>Daily net profit</h2><p class="section-copy muted">{escape(data['daily_basis'])}. Blank net indicates no attributed cash observation for the date.</p>
+<p class="section-copy muted">Equity and balance use account snapshots. Drawdown is observed peak to trough across those snapshots. Net expectancy uses realized net P&amp;L divided by each position's recorded initial cash risk. By-strategy and by-instrument raw percentages use each group’s net cash P&amp;L divided by the first captured starting equity, so the FX and metals allocations can be compared on both cash and risk-normalized bases. Each table gives its measured R count.</p>
+<section id="daily"><h2>Daily net profit</h2><p class="section-copy muted">{escape(data['daily_basis'])}. Raw daily and cumulative percentages use the first captured starting balance. Blank net indicates no attributed cash observation for the date.</p>
 {html_table('Daily net profit', DAILY_COLUMNS, data['daily'])}</section>
 {groups_html}
 <section id="decisions"><h2>Missed and rejected opportunities</h2><p class="section-copy muted">The counts describe recorded decisions. Missed includes competition, occupancy and expiry. The Shadow category describes eligibility observations only and contributes no P&amp;L.</p>

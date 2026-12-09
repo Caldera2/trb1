@@ -9,13 +9,18 @@ import os
 from pathlib import Path
 import time
 
-from trb1_demo_maintenance import account_inventory, atomic, bot_processes, chart_fingerprint, connect, profile_name, task_snapshot
-from trb1_forward_plan import RISK, SAFETY, SERVER, SYMBOLS, approval, run_magics, utc
+from trb1_demo_maintenance import account_inventory, atomic, bot_processes, chart_fingerprint, connect, mt5, profile_name, task_snapshot
+from trb1_forward_plan import (DAILY_LOSS_PERCENT, EXECUTION_COST_RESERVE,
+                               MAX_SPREAD_POINTS_BY_SYMBOL, PORTFOLIO_RISK_PERCENT,
+                               SAFETY, SERVER, SYMBOLS, TRADE_RISK_PERCENT,
+                               approval, run_magics, utc)
 
 MAX_DRAWDOWN_PERCENT = SAFETY[0]
 MAX_CONSECUTIVE_LOSSES = SAFETY[1]
 SYMBOL_EXPIRATION_DAY_FLAG = 2
 SYMBOL_ORDER_LIMIT_FLAG = 2
+MAX_DEVIATION_POINTS = EXECUTION_COST_RESERVE["maximum_adverse_deviation_points"]
+ROUND_TRIP_COMMISSION_USD_PER_LOT = EXECUTION_COST_RESERVE["round_trip_commission_usd_per_lot"]
 
 
 def inspect(terminal, account):
@@ -26,8 +31,10 @@ def inspect(terminal, account):
     charts = chart_fingerprint(data/"MQL5/Profiles/Charts"/active)
     positions, pending = account_inventory()
     equity = account.equity
-    cash = dict(zip(("per_trade", "aggregate_stop_risk", "broker_day_loss", "run_drawdown_stop"),
-                    (equity*r/100 for r in (*RISK, MAX_DRAWDOWN_PERCENT))))
+    cash = {"per_trade_by_symbol": {symbol: equity*risk/100 for symbol,risk in TRADE_RISK_PERCENT.items()},
+            "aggregate_stop_risk": equity*PORTFOLIO_RISK_PERCENT/100,
+            "broker_day_loss": equity*DAILY_LOSS_PERCENT/100,
+            "run_drawdown_stop": equity*MAX_DRAWDOWN_PERCENT/100}
     contracts = {}
     for symbol in SYMBOLS:
         spec = symbol_info(symbol)
@@ -35,14 +42,27 @@ def inspect(terminal, account):
             contracts[symbol] = {"available": False}
             continue
         risk_per_tick = spec.trade_tick_value_loss*spec.volume_min
+        tick = mt5.symbol_info_tick(symbol)
+        spread_points = ((tick.ask-tick.bid)/spec.point
+                         if tick and tick.ask>=tick.bid and spec.point>0 else None)
+        costs = (ROUND_TRIP_COMMISSION_USD_PER_LOT*spec.volume_min
+                 if account.currency=="USD" else None)
+        trade_cash = cash["per_trade_by_symbol"][symbol]
+        stop_budget_ticks = (math.floor((trade_cash-costs)/risk_per_tick -
+                            MAX_DEVIATION_POINTS*spec.point/spec.trade_tick_size -
+                            max(spread_points or 0,MAX_SPREAD_POINTS_BY_SYMBOL[symbol])*spec.point/spec.trade_tick_size)
+                            if risk_per_tick>0 and costs is not None and spec.trade_tick_size>0 else None)
         contracts[symbol] = dict(available=True, trade_mode=spec.trade_mode, volume_min=spec.volume_min,
             volume_step=spec.volume_step, tick_size=spec.trade_tick_size, tick_value_loss_per_lot=spec.trade_tick_value_loss,
             contract_size=spec.trade_contract_size, stop_level_points=spec.trade_stops_level,
             freeze_level_points=spec.trade_freeze_level, expiration_mode=spec.expiration_mode,
             day_expiration_supported=bool(spec.expiration_mode & SYMBOL_EXPIRATION_DAY_FLAG),
             limit_orders_supported=bool(spec.order_mode & SYMBOL_ORDER_LIMIT_FLAG),
-            maximum_stop_ticks_before_cost_and_deviation=math.floor(cash["per_trade"]/risk_per_tick)
-            if risk_per_tick>0 else None)
+            per_trade_risk_percent=TRADE_RISK_PERCENT[symbol], per_trade_cash_cap=trade_cash,
+            spread_points_observed=spread_points,
+            spread_points_reserved=max(spread_points or 0,MAX_SPREAD_POINTS_BY_SYMBOL[symbol]),
+            commission_buffer_at_minimum_lot=costs,
+            maximum_structural_stop_ticks_after_cost_reserves=stop_budget_ticks)
     return dict(observed_utc=datetime.now(timezone.utc).isoformat(),server=SERVER,demo=True,
                 connected=terminal.connected,hedging=account.margin_mode==ACCOUNT_MARGIN_MODE_RETAIL_HEDGING,
                 currency=account.currency,equity=equity,free_margin=account.margin_free,cash_ceilings=cash,
@@ -301,7 +321,7 @@ def update_risk_state(plan,proof,directory):
                 account.margin_free<=0):
             raise ValueError("The exact connected Headway hedging demo is unavailable to the safety monitor.")
         positions,pending=account_inventory()
-        verify_owned_inventory(positions,pending,run_magics(plan["run_id"]))
+        verify_owned_inventory(positions,pending,run_magics(plan["run_id"]),account.equity)
         state=verify_or_create_risk_state(directory,plan,proof)
         streak,latest=closed_run_loss_streak(plan,positions)
         advanced=advance_risk_state(state,account.equity,streak,latest)
@@ -325,10 +345,53 @@ def reconcile_charts(data, magics):
     return set(observed)==set(magics)
 
 
-def verify_owned_inventory(positions,pending,magics):
+def buffered_inventory_risk(symbol,side,volume,open_price,stop):
+    spec=mt5.symbol_info(symbol)
+    tick=mt5.symbol_info_tick(symbol)
+    account=mt5.account_info()
+    if (spec is None or tick is None or account is None or account.currency!="USD" or spec.point<=0 or
+            tick.bid<=0 or tick.ask<tick.bid or volume<=0 or open_price<=0 or stop<=0):
+        raise ValueError("A USD account, valid contract and quote are required for buffered exposure validation.")
+    if side not in (mt5.ORDER_TYPE_BUY,mt5.ORDER_TYPE_SELL):
+        raise ValueError("Unsupported position or pending-order direction.")
+    direction=1 if side==mt5.ORDER_TYPE_BUY else -1
+    spread_reserve=max(tick.ask-tick.bid,MAX_SPREAD_POINTS_BY_SYMBOL[symbol]*spec.point)
+    stressed_open=open_price+direction*MAX_DEVIATION_POINTS*spec.point
+    stressed_stop=stop-direction*spread_reserve
+    profit=mt5.order_calc_profit(side,symbol,volume,stressed_open,stressed_stop)
+    if profit is None or not math.isfinite(profit):
+        raise ValueError("Buffered exposure could not be calculated with OrderCalcProfit.")
+    return max(0.0,-float(profit))+volume*ROUND_TRIP_COMMISSION_USD_PER_LOT
+
+
+def verify_owned_inventory(positions,pending,magics,equity=None):
+    counts={symbol:0 for symbol in SYMBOLS}
+    total=0.0
     for item in (*positions,*pending):
         if magics.get(item.symbol)!=item.magic or "|V" not in item.comment or item.sl<=0 or item.tp<=0:
             raise ValueError("Foreign or unprotected exposure detected.")
+        if item.symbol not in counts:
+            raise ValueError("Unsupported symbol exposure detected.")
+        counts[item.symbol]+=1
+        if counts[item.symbol]>1:
+            raise ValueError("More than one position or pending order exists on a symbol.")
+        if equity is not None:
+            if hasattr(item,"price_open"):
+                side=mt5.ORDER_TYPE_BUY if item.type==mt5.POSITION_TYPE_BUY else mt5.ORDER_TYPE_SELL
+                volume=item.volume
+                open_price=item.price_open
+            else:
+                side=mt5.ORDER_TYPE_BUY if item.type in (mt5.ORDER_TYPE_BUY_LIMIT,mt5.ORDER_TYPE_BUY_STOP,mt5.ORDER_TYPE_BUY_STOP_LIMIT) else mt5.ORDER_TYPE_SELL
+                volume=getattr(item,"volume_current",getattr(item,"volume_initial",0.0))
+                open_price=item.price_open
+            risk=buffered_inventory_risk(item.symbol,side,volume,open_price,item.sl)
+            ceiling=equity*TRADE_RISK_PERCENT[item.symbol]/100.0
+            if risk>ceiling+1e-8:
+                raise ValueError("Per-trade buffered risk exceeds its symbol-specific approved ceiling.")
+            total+=risk
+    if equity is not None and (len(positions)+len(pending)>3 or
+                               total>equity*PORTFOLIO_RISK_PERCENT/100.0+1e-8):
+        raise ValueError("Buffered exposure exceeds the three-order or 0.50 percent portfolio ceiling.")
 
 
 def isolate(plan, require_flat):
@@ -349,7 +412,7 @@ def isolate(plan, require_flat):
         positions,pending=account_inventory()
         if require_flat and (positions or pending):
             raise ValueError("Fresh experiment enrollment requires a flat account with zero orders.")
-        verify_owned_inventory(positions,pending,magics)
+        verify_owned_inventory(positions,pending,magics,account.equity)
         return control_path(Path(terminal.commondata_path),plan["run_id"])
 
 

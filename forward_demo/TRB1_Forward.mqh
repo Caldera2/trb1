@@ -28,8 +28,18 @@ bool FDAccount()
 bool FDClock()
 {
    datetime utc=TimeGMT(),broker=TimeTradeServer();
+   string broker_date=TimeToString(broker,TIME_DATE);
+   string marker=","+broker_date+":";
+   int offset_at=StringFind(FD_OFFSETS,marker);
+   if(offset_at<0) return false;
+   int offset_start=offset_at+StringLen(marker);
+   int offset_end=StringFind(FD_OFFSETS,",",offset_start);
+   if(offset_end<0) return false;
+   int expected_minutes=(int)StringToInteger(StringSubstr(FD_OFFSETS,offset_start,offset_end-offset_start));
+   long observed_seconds=(long)broker-(long)utc;
+   if(MathAbs((double)(observed_seconds-(long)expected_minutes*60))>90.0) return false;
    return utc>=FD_START && utc<FD_END &&
-          StringFind(FD_DATES,","+TimeToString(broker,TIME_DATE)+",")>=0;
+          StringFind(FD_DATES,","+broker_date+",")>=0;
 }
 
 bool FDScoped(const string symbol,const ulong magic)

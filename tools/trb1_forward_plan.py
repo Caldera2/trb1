@@ -15,7 +15,30 @@ EXPERIMENT_EARLIEST_START = datetime(2026, 12, 9, 22, tzinfo=timezone.utc)
 REPLACEMENT_HOLDOUT_START = datetime(2028, 3, 1, tzinfo=timezone.utc)
 REPLACEMENT_HOLDOUT_END = datetime(2028, 9, 1, tzinfo=timezone.utc)
 SERVER = "Headway-Demo"
-RISK = (0.10, 0.50, 1.00)
+TRADE_RISK_PERCENT = {
+    "EURUSD": 0.10,
+    "GBPUSD": 0.10,
+    "USDJPY": 0.10,
+    "XAUUSD": 0.40,
+    "XAGUSD": 0.40,
+}
+PORTFOLIO_RISK_PERCENT = 0.50
+DAILY_LOSS_PERCENT = 1.00
+MAX_SPREAD_POINTS_BY_SYMBOL = {
+    "EURUSD": 40,
+    "GBPUSD": 40,
+    "USDJPY": 40,
+    "XAUUSD": 85,
+    "XAGUSD": 45,
+}
+RISK = (PORTFOLIO_RISK_PERCENT, DAILY_LOSS_PERCENT)
+EXECUTION_COST_RESERVE = {
+    "maximum_adverse_deviation_points": 20,
+    "additional_adverse_stop_spread_reserve": "max of observed full spread and configured symbol spread ceiling",
+    "configured_max_spread_points_by_symbol": MAX_SPREAD_POINTS_BY_SYMBOL,
+    "round_trip_commission_usd_per_lot": 3.00,
+    "account_currency": "USD",
+}
 SAFETY = (5.00, 3)
 KNOWN_FULL_CLOSE_DATES = {date(2026, 12, 25), date(2027, 1, 1), date(2027, 3, 26)}
 
@@ -38,7 +61,7 @@ def approval(path):
     """Validate an operator-held approval record. This never supplies consent itself."""
     raw = path.read_bytes()
     data = json.loads(raw)
-    if (data.get("schema_version") != 1 or data.get("status") != "approved" or
+    if (data.get("schema_version") != 2 or data.get("status") != "approved" or
             data.get("authorize_demo_orders") is not True or data.get("authorize_outcome_access") is not True or
             data.get("exclusive_account_confirmed") is not True or data.get("server") != SERVER or
             type(data.get("demo_login")) is not int or not 0 < data["demo_login"] < 2**63 or
@@ -47,8 +70,10 @@ def approval(path):
             not isinstance(data.get("approval_reference"), str) or not data["approval_reference"].strip()):
         raise ValueError("A complete, exact Headway-Demo approval and isolation record is required.")
     if data.get("symbols") != list(SYMBOLS) or data.get("risk_limits") != {
-            "per_trade_percent": RISK[0], "aggregate_open_percent": RISK[1], "daily_loss_percent": RISK[2]}:
-        raise ValueError("The approved five-symbol scope and 0.10/0.50/1.00 percent risk ceilings must be exact.")
+            "per_trade_percent_by_symbol": TRADE_RISK_PERCENT,
+            "aggregate_open_percent": PORTFOLIO_RISK_PERCENT,
+            "daily_loss_percent": DAILY_LOSS_PERCENT} or data.get("execution_cost_reserve") != EXECUTION_COST_RESERVE:
+        raise ValueError("The approved symbol-specific 0.10/0.40 percent limits, shared 0.50/1.00 percent limits, and cost reserve must be exact.")
     if data.get("safety_limits") != {"max_drawdown_percent": SAFETY[0],
                                       "max_consecutive_losses": SAFETY[1]}:
         raise ValueError("The 5.00 percent peak-equity drawdown and three-loss safety limits must be exact.")
@@ -79,7 +104,7 @@ def disarmed_candidate(path):
     """Validate an account-bound preparation plan that cannot authorize orders."""
     raw = path.read_bytes()
     data = json.loads(raw)
-    if (data.get("schema_version") != 1 or data.get("status") != "prepared_not_approved" or
+    if (data.get("schema_version") != 2 or data.get("status") != "prepared_not_approved" or
             data.get("authorize_demo_orders") is not False or
             data.get("authorize_outcome_access") is not False or
             data.get("exclusive_account_confirmed") is not False or data.get("server") != SERVER or
@@ -89,8 +114,10 @@ def disarmed_candidate(path):
             not isinstance(data.get("candidate_reference"), str) or not data["candidate_reference"].strip()):
         raise ValueError("A non-authorizing exact demo candidate plan is required.")
     if data.get("symbols") != list(SYMBOLS) or data.get("risk_limits") != {
-            "per_trade_percent": RISK[0], "aggregate_open_percent": RISK[1], "daily_loss_percent": RISK[2]}:
-        raise ValueError("The exact five-symbol scope and 0.10/0.50/1.00 percent risk ceilings are required.")
+            "per_trade_percent_by_symbol": TRADE_RISK_PERCENT,
+            "aggregate_open_percent": PORTFOLIO_RISK_PERCENT,
+            "daily_loss_percent": DAILY_LOSS_PERCENT} or data.get("execution_cost_reserve") != EXECUTION_COST_RESERVE:
+        raise ValueError("The exact symbol-specific 0.10/0.40 percent limits, shared 0.50/1.00 percent limits, and cost reserve are required.")
     if data.get("safety_limits") != {"max_drawdown_percent": SAFETY[0],
                                       "max_consecutive_losses": SAFETY[1]}:
         raise ValueError("The 5.00 percent peak-equity drawdown and three-loss stops must be exact.")
