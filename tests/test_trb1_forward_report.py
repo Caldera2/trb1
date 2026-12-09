@@ -97,6 +97,12 @@ class ForwardReportTest(unittest.TestCase):
 
     def test_unapproved_interval_and_broker_date_are_rejected(self):
         data = example_dataset() | {"source": "headway_demo"}
+        data["capital_snapshot"] = dict(balance=1000,equity=1000,allocated_trading_capital=100,
+            margin_cap=100,broker_open_margin=0,broker_pending_order_margin=0,
+            unresolved_local_request_reservation=0,used_margin_including_unresolved=0,
+            free_margin=1000,available_margin_budget=100,margin_utilization_percent=0,
+            aggregate_open_stop_risk=0,aggregate_stop_risk_cap=5,
+            remaining_aggregate_stop_risk=5,over_allocated=False)
         plan = dict(run_id=data["run_id"], start_utc=data["start_utc"], end_utc=data["end_utc"],
                     broker_dates=["2027-06-01", "2027-06-02", "2027-06-03"],
                     broker_utc_offsets_minutes={day: 120 for day in ("2027-06-01", "2027-06-02", "2027-06-03")})

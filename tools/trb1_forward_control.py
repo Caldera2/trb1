@@ -2,18 +2,26 @@
 
 import argparse
 from contextlib import contextmanager
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from hashlib import sha256
 import json
 import math
 import os
 from pathlib import Path
+import re
+import subprocess
 import time
+from urllib.request import Request, urlopen
 
 from trb1_demo_maintenance import account_inventory, atomic, bot_processes, chart_fingerprint, connect, mt5, profile_name, task_snapshot
 from trb1_forward_plan import (DAILY_LOSS_PERCENT, EXECUTION_COST_RESERVE,
+                               CAPITAL_ALLOCATION_PERCENT, MAX_MARGIN_UTILIZATION_PERCENT,
                                MAX_SPREAD_POINTS_BY_SYMBOL, PORTFOLIO_RISK_PERCENT,
                                SAFETY, SERVER, SYMBOLS, TRADE_RISK_PERCENT,
                                approval, run_magics, utc)
+from trb1_calendar import (MAX_OFFICIAL_CHECK_AGE, MAX_RUNTIME_LEASE_AGE_SECONDS,
+                           MAX_SESSION_SPEC_AGE, advance_calendar_progress,
+                           official_headway_url, validate_journal, write_runtime_lease)
 
 MAX_DRAWDOWN_PERCENT = SAFETY[0]
 MAX_CONSECUTIVE_LOSSES = SAFETY[1]
@@ -21,6 +29,40 @@ SYMBOL_EXPIRATION_DAY_FLAG = 2
 SYMBOL_ORDER_LIMIT_FLAG = 2
 MAX_DEVIATION_POINTS = EXECUTION_COST_RESERVE["maximum_adverse_deviation_points"]
 ROUND_TRIP_COMMISSION_USD_PER_LOT = EXECUTION_COST_RESERVE["round_trip_commission_usd_per_lot"]
+HEADWAY_NEWS_INDEX = "https://hw.online/company-news/company/"
+_NOTICE_INDEX_CACHE = {"until": 0.0, "snapshot": None}
+
+
+def headway_notice_snapshot(now=None, *, force=False):
+    """Fetch the official notice index and cache its content hash for five minutes."""
+    now = now or datetime.now(timezone.utc)
+    monotonic = time.monotonic()
+    if not force and monotonic < _NOTICE_INDEX_CACHE["until"]:
+        return _NOTICE_INDEX_CACHE["snapshot"]
+    request = Request(HEADWAY_NEWS_INDEX, headers={"User-Agent": "TRB1-calendar-monitor/1.0"})
+    try:
+        with urlopen(request, timeout=8) as response:
+            final_url = response.geturl()
+            body = response.read(2_000_001)
+        if (not official_headway_url(final_url) or len(body) > 2_000_000 or not body):
+            raise ValueError("Headway notice page is not the expected official public page.")
+        snapshot = {"source_url": HEADWAY_NEWS_INDEX,
+                    "final_url": final_url,
+                    "page_sha256": sha256(body).hexdigest(),
+                    "retrieved_utc": now.astimezone(timezone.utc).isoformat(),
+                    "verified": True}
+    except (OSError, ValueError, TimeoutError) as error:
+        snapshot = {"source_url": HEADWAY_NEWS_INDEX, "verified": False,
+                    "reason": type(error).__name__}
+        _NOTICE_INDEX_CACHE.update(until=monotonic + 30.0, snapshot=snapshot)
+        return snapshot
+    _NOTICE_INDEX_CACHE.update(until=monotonic + 300.0, snapshot=snapshot)
+    return snapshot
+
+
+def clear_calendar_leases(directory):
+    for symbol in SYMBOLS:
+        (directory/f"calendar_{symbol}.txt").unlink(missing_ok=True)
 
 
 def inspect(terminal, account):
@@ -31,6 +73,28 @@ def inspect(terminal, account):
     charts = chart_fingerprint(data/"MQL5/Profiles/Charts"/active)
     positions, pending = account_inventory()
     equity = account.equity
+    open_margin=float(getattr(account,"margin",float("nan")))
+    pending_margin=float(getattr(account,"margin_initial",float("nan")))
+    free_margin=float(account.margin_free)
+    margin_values=(open_margin,pending_margin,free_margin)
+    margin_verified=all(math.isfinite(v) and v>=0 for v in margin_values)
+    margin_used=open_margin+pending_margin if margin_verified else None
+    margin_cap=equity*MAX_MARGIN_UTILIZATION_PERCENT/100 if equity>0 else None
+    margin_available=max(0.0,min(margin_cap-margin_used,free_margin)) if margin_verified and margin_cap is not None else None
+    open_risk=0.0
+    risk_verified=True
+    for item in (*positions,*pending):
+        try:
+            if hasattr(item,"price_open"):
+                side=mt5.ORDER_TYPE_BUY if item.type==mt5.POSITION_TYPE_BUY else mt5.ORDER_TYPE_SELL
+                volume=float(item.volume); price=float(item.price_open); stop=float(item.sl)
+            else:
+                side=mt5.ORDER_TYPE_BUY if item.type in (mt5.ORDER_TYPE_BUY_LIMIT,mt5.ORDER_TYPE_BUY_STOP,mt5.ORDER_TYPE_BUY_STOP_LIMIT) else mt5.ORDER_TYPE_SELL
+                volume=float(getattr(item,"volume_current",getattr(item,"volume_initial",0.0)))
+                price=float(item.price_open); stop=float(item.sl)
+            open_risk+=buffered_inventory_risk(item.symbol,side,volume,price,stop)
+        except (ValueError,TypeError,AttributeError):
+            risk_verified=False
     cash = {"per_trade_by_symbol": {symbol: equity*risk/100 for symbol,risk in TRADE_RISK_PERCENT.items()},
             "aggregate_stop_risk": equity*PORTFOLIO_RISK_PERCENT/100,
             "broker_day_loss": equity*DAILY_LOSS_PERCENT/100,
@@ -66,6 +130,20 @@ def inspect(terminal, account):
     return dict(observed_utc=datetime.now(timezone.utc).isoformat(),server=SERVER,demo=True,
                 connected=terminal.connected,hedging=account.margin_mode==ACCOUNT_MARGIN_MODE_RETAIL_HEDGING,
                 currency=account.currency,equity=equity,free_margin=account.margin_free,cash_ceilings=cash,
+                capital_allocation=dict(current_equity=equity,
+                    allocated_trading_capital=equity*CAPITAL_ALLOCATION_PERCENT/100 if equity>0 else None,
+                    max_margin_percent=MAX_MARGIN_UTILIZATION_PERCENT,
+                    broker_open_margin=open_margin if margin_verified else None,
+                    broker_pending_order_margin=pending_margin if margin_verified else None,
+                    unresolved_local_reservation=None,
+                    margin_usage=margin_used,margin_cap=margin_cap,
+                    available_margin_budget=margin_available,
+                    margin_utilization_percent=(margin_used/equity*100 if margin_verified and equity>0 else None),
+                    aggregate_open_stop_risk=open_risk if risk_verified else None,
+                    aggregate_stop_risk_cap=equity*PORTFOLIO_RISK_PERCENT/100 if equity>0 else None,
+                    remaining_aggregate_stop_risk=(max(0,equity*PORTFOLIO_RISK_PERCENT/100-open_risk) if risk_verified and equity>0 else None),
+                    per_symbol_risk_allowances=cash["per_trade_by_symbol"],
+                    broker_margin_verified=margin_verified,existing_inventory_risk_verified=risk_verified),
                 positions=len(positions),pending_orders=len(pending),chart_count=len(charts),
                 existing_ea_charts=[{"symbol":c["symbol"],"expert":a.get("name",""),"magic":a.get("InpMagic","")}
                                     for c in charts for a in c["attached"]],
@@ -305,12 +383,18 @@ def consecutive_loss_streak_from_deals(deals,positions,magics,entry_in,entry_out
 
 def initialize_risk_state(plan,proof,directory):
     with connect({"login":plan["demo_login"],"data":plan["terminal_data_path"]}) as (terminal,account):
-        if not terminal.connected or account.margin_free<=0:
-            raise ValueError("Connected demo equity and free margin are required at enrollment.")
+        if (not terminal.connected or account.margin_free<=0 or account.equity<=0 or
+                not math.isfinite(float(getattr(account,"margin",float("nan")))) or
+                not math.isfinite(float(getattr(account,"margin_initial",float("nan"))))):
+            raise ValueError("Connected demo equity, free margin, and broker margin fields are required at enrollment.")
         positions,pending=account_inventory()
         if positions or pending:
             raise ValueError("Fresh enrollment must begin flat; existing exposure will not be closed or cancelled.")
-        verify_or_create_risk_state(directory,plan,proof,create=True,equity=account.equity)
+        snapshot=capital_margin_snapshot(account,positions,pending,plan,proof,directory)
+        if snapshot["over_allocated"]:
+            raise ValueError("Fresh enrollment margin already exceeds the 10% allocation; do not liquidate to force enrollment.")
+        state=verify_or_create_risk_state(directory,plan,proof,create=True,equity=account.equity)
+        atomic(directory/"risk_state.json",state|{"capital_margin_snapshot":snapshot})
 
 
 def update_risk_state(plan,proof,directory):
@@ -318,13 +402,15 @@ def update_risk_state(plan,proof,directory):
 
     with connect({"login":plan["demo_login"],"data":plan["terminal_data_path"]}) as (terminal,account):
         if (not terminal.connected or account.margin_mode!=ACCOUNT_MARGIN_MODE_RETAIL_HEDGING or
-                account.margin_free<=0):
+                not math.isfinite(float(account.margin_free)) or account.margin_free<0):
             raise ValueError("The exact connected Headway hedging demo is unavailable to the safety monitor.")
         positions,pending=account_inventory()
         verify_owned_inventory(positions,pending,run_magics(plan["run_id"]),account.equity)
         state=verify_or_create_risk_state(directory,plan,proof)
         streak,latest=closed_run_loss_streak(plan,positions)
         advanced=advance_risk_state(state,account.equity,streak,latest)
+        margin=capital_margin_snapshot(account,positions,pending,plan,proof,directory)
+        advanced=advanced|{"capital_margin_snapshot":margin}
         atomic(directory/"risk_state.json",advanced)
         return advanced
 
@@ -394,6 +480,230 @@ def verify_owned_inventory(positions,pending,magics,equity=None):
         raise ValueError("Buffered exposure exceeds the three-order or 0.50 percent portfolio ceiling.")
 
 
+def unresolved_margin_reservation(directory,plan,positions,pending,now=None):
+    path=directory/"margin_reservation.txt"
+    if not path.exists():
+        return 0.0
+    try:
+        fields=path.read_text(encoding="ascii").strip().split("|")
+        if len(fields)!=9:
+            raise ValueError
+        run,login,server,proof,amount,symbol,magic,setup,stamp=fields
+        reserved=float(amount); magic=int(magic); setup=int(setup); stamp=int(stamp)
+    except (OSError,UnicodeError,ValueError) as error:
+        raise ValueError("Unresolved margin reservation is corrupt; fail closed.") from error
+    if (run!=plan["run_id"] or login!=str(plan["demo_login"]) or server!=SERVER or
+            proof!=plan.get("_approval_sha256") or symbol not in SYMBOLS or
+            magic!=run_magics(plan["run_id"])[symbol] or setup<=0 or stamp<=0 or
+            not math.isfinite(reserved) or reserved<=0):
+        raise ValueError("Unresolved margin reservation is not bound to this run.")
+    marker=f"|V{setup}"
+    # A broker-visible exact request is already included in ACCOUNT_MARGIN or
+    # ACCOUNT_MARGIN_INITIAL, so do not add its local reservation a second time.
+    for item in (*positions,*pending):
+        if (item.symbol==symbol and item.magic==magic and
+                marker in str(getattr(item,"comment",""))):
+            return 0.0
+    return reserved
+
+
+def capital_margin_snapshot(account,positions,pending,plan,proof,directory):
+    equity=float(getattr(account,"equity",float("nan")))
+    balance=float(getattr(account,"balance",float("nan")))
+    free=float(getattr(account,"margin_free",float("nan")))
+    open_margin=float(getattr(account,"margin",float("nan")))
+    pending_margin=float(getattr(account,"margin_initial",float("nan")))
+    if any(not math.isfinite(value) or value<0 for value in (equity,balance,free,open_margin,pending_margin)) or equity<=0:
+        raise ValueError("Current account balance, equity, broker margin and free margin must be verifiable.")
+    plan_with_proof=plan | {"_approval_sha256":proof}
+    reservation=unresolved_margin_reservation(directory,plan_with_proof,positions,pending)
+    used=open_margin+pending_margin+reservation
+    cap=equity*MAX_MARGIN_UTILIZATION_PERCENT/100.0
+    available=max(0.0,min(cap-used,free-reservation))
+    aggregate_risk=sum(
+        buffered_inventory_risk(item.symbol,
+            mt5.ORDER_TYPE_BUY if (item.type==mt5.POSITION_TYPE_BUY if hasattr(item,"price_open") else
+                item.type in (mt5.ORDER_TYPE_BUY_LIMIT,mt5.ORDER_TYPE_BUY_STOP,mt5.ORDER_TYPE_BUY_STOP_LIMIT))
+            else mt5.ORDER_TYPE_SELL,
+            float(item.volume if hasattr(item,"price_open") else
+                getattr(item,"volume_current",getattr(item,"volume_initial",0.0))),
+            float(item.price_open),float(item.sl))
+        for item in (*positions,*pending))
+    risk_cap=equity*PORTFOLIO_RISK_PERCENT/100.0
+    return {
+        "balance":balance,
+        "equity":equity,
+        "allocated_trading_capital":equity*CAPITAL_ALLOCATION_PERCENT/100.0,
+        "margin_cap":cap,
+        "broker_open_margin":open_margin,
+        "broker_pending_order_margin":pending_margin,
+        "unresolved_local_request_reservation":reservation,
+        "used_margin_including_unresolved":used,
+        "free_margin":free,
+        "available_margin_budget":available,
+        "margin_utilization_percent":used/equity*100.0,
+        "over_allocated":used>cap+1e-8,
+        "aggregate_open_stop_risk":aggregate_risk,
+        "aggregate_stop_risk_cap":risk_cap,
+        "remaining_aggregate_stop_risk":max(0.0,risk_cap-aggregate_risk),
+    }
+
+
+def parse_w32tm_status(output,now=None):
+    now=(now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    fields={}
+    for line in output.splitlines():
+        if ":" in line:
+            key,value=line.split(":",1)
+            fields[key.strip().lower()]=value.strip()
+    source=fields.get("source","")
+    raw=fields.get("last successful sync time","")
+    if not source or source.lower() in {"local cmos clock","free-running system clock","unsynchronized"}:
+        return {"verified":False,"reason":"trusted_windows_time_source_unavailable","source":source or None}
+    synced=None
+    for fmt in ("%m/%d/%Y %I:%M:%S %p","%d/%m/%Y %H:%M:%S","%Y-%m-%d %H:%M:%S"):
+        try:
+            parsed=datetime.strptime(raw,fmt)
+            synced=parsed.astimezone(timezone.utc)
+            break
+        except ValueError:
+            continue
+    if synced is None or not timedelta(0)<=now-synced<=MAX_OFFICIAL_CHECK_AGE:
+        return {"verified":False,"reason":"windows_time_sync_stale_or_unreadable","source":source,
+                "last_successful_sync":raw or None}
+    return {"verified":True,"source":source,"last_successful_sync_utc":synced.isoformat()}
+
+
+_TIME_SYNC_CACHE={"checked_monotonic":0.0,"result":{"verified":False}}
+
+def windows_time_sync(now=None):
+    now=now or datetime.now(timezone.utc)
+    current=time.monotonic()
+    if current-_TIME_SYNC_CACHE["checked_monotonic"]<60:
+        return _TIME_SYNC_CACHE["result"]
+    try:
+        result=subprocess.run(["w32tm","/query","/status"],capture_output=True,text=True,timeout=3,check=True)
+        state=parse_w32tm_status(result.stdout,now)
+    except (OSError,subprocess.SubprocessError):
+        state={"verified":False,"reason":"windows_time_service_query_failed"}
+    _TIME_SYNC_CACHE.update(checked_monotonic=current,result=state)
+    return state
+
+
+def refresh_calendar_leases(directory,plan,proof,now=None):
+    """Renew per-symbol calendar leases only from fresh, journaled evidence."""
+    now=now or datetime.now(timezone.utc)
+    journal=directory/"calendar_journal.jsonl"
+    auth_path=directory/"calendar_authorization.json"
+    try:
+        rows=validate_journal(journal)
+        authorization=json.loads(auth_path.read_text(encoding="utf-8"))
+    except (OSError,ValueError,json.JSONDecodeError):
+        for symbol in SYMBOLS:
+            (directory/f"calendar_{symbol}.txt").unlink(missing_ok=True)
+        return {}
+    record_id=authorization.get("record_sha256")
+    matches=[row for row in rows if row.get("record_sha256")==record_id]
+    latest_for_date=[row for row in rows if row.get("broker_date")==authorization.get("broker_date")]
+    if (len(matches)!=1 or not latest_for_date or latest_for_date[-1].get("record_sha256")!=record_id or
+            authorization.get("run_id")!=plan["run_id"] or authorization.get("demo_login")!=plan["demo_login"] or
+            authorization.get("server")!=SERVER or authorization.get("approval_sha256")!=proof or
+            authorization.get("policy_sha256")!=plan["calendar_policy_binding_sha256"] or
+            authorization.get("entry_allowed") is not True):
+        for symbol in SYMBOLS:
+            (directory/f"calendar_{symbol}.txt").unlink(missing_ok=True)
+        return {}
+    live_notice = headway_notice_snapshot(now)
+    if (not live_notice.get("verified") or
+            live_notice.get("page_sha256") != authorization.get("notice_page_sha256")):
+        clear_calendar_leases(directory)
+        return {symbol: "official_notice_changed_or_unavailable" for symbol in SYMBOLS}
+    try:
+        retrieved=datetime.fromisoformat(authorization["notice_retrieved_utc"].replace("Z","+00:00"))
+        if not timedelta(0)<=now-retrieved<=MAX_OFFICIAL_CHECK_AGE or not official_headway_url(authorization["source_url"]):
+            raise ValueError
+        ntp_synced=datetime.fromisoformat(authorization["ntp_last_successful_sync_utc"].replace("Z","+00:00"))
+        if not timedelta(0)<=now-ntp_synced<=MAX_OFFICIAL_CHECK_AGE:
+            raise ValueError
+        session_times=authorization["session_spec_verified_utc"]
+        if set(session_times)!=set(SYMBOLS):
+            raise ValueError
+        for value in session_times.values():
+            verified=datetime.fromisoformat(value.replace("Z","+00:00"))
+            if not timedelta(0)<=now-verified<=MAX_SESSION_SPEC_AGE:
+                raise ValueError
+    except (KeyError,TypeError,ValueError):
+        for symbol in SYMBOLS:
+            (directory/f"calendar_{symbol}.txt").unlink(missing_ok=True)
+        return {}
+    ntp=windows_time_sync(now)
+    if not ntp.get("verified"):
+        for symbol in SYMBOLS:
+            (directory/f"calendar_{symbol}.txt").unlink(missing_ok=True)
+        return {}
+    magics=run_magics(plan["run_id"])
+    states={}
+    expected_date=authorization["broker_date"].replace("-",".")
+    expected_offset=authorization["offset_minutes"]
+    for symbol in SYMBOLS:
+        path=directory/f"clock_{symbol}.txt"
+        try:
+            fields=path.read_text(encoding="ascii").strip().split("|")
+            if len(fields)!=9:
+                raise ValueError
+            run,login,server,utc_epoch,server_epoch,broker_date,observed_symbol,magic,tick_epoch=fields
+            utc_epoch=int(utc_epoch); server_epoch=int(server_epoch); tick_epoch=int(tick_epoch); magic=int(magic)
+            system_skew=abs(datetime.fromtimestamp(utc_epoch,timezone.utc).timestamp()-now.timestamp())
+            offset_skew=abs((server_epoch-utc_epoch)-expected_offset*60)
+            tick_age=abs(server_epoch-tick_epoch)
+            valid=(run==plan["run_id"] and login==str(plan["demo_login"]) and server==SERVER and
+                   broker_date==expected_date and observed_symbol==symbol and magic==magics[symbol] and
+                   system_skew<=MAX_CLOCK_SKEW_SECONDS and offset_skew<=MAX_CLOCK_SKEW_SECONDS and
+                   tick_age<=60 and 0<=tick_epoch)
+            if not valid:
+                raise ValueError
+            row=authorization | {"record_sha256":record_id}
+            write_runtime_lease(directory/f"calendar_{symbol}.txt",run_id=plan["run_id"],
+                login=plan["demo_login"],approval_sha256=proof,
+                policy_sha256=plan["calendar_policy_binding_sha256"],decision=row,
+                broker_date=authorization["broker_date"],offset_minutes=expected_offset,
+                now_epoch=int(now.timestamp()),symbol=symbol)
+            states[symbol]="verified"
+        except (OSError,ValueError,KeyError,OverflowError):
+            (directory/f"calendar_{symbol}.txt").unlink(missing_ok=True)
+            states[symbol]="blocked_clock_session_or_quote"
+    return states
+
+
+def record_calendar_authorization(plan_path,evidence_path):
+    plan,proof=approval(plan_path)
+    evidence=json.loads(evidence_path.read_text(encoding="utf-8"))
+    notice=evidence.get("headway_notice_check",{})
+    live_notice=headway_notice_snapshot(force=True)
+    if (not live_notice.get("verified") or notice.get("source_url")!=HEADWAY_NEWS_INDEX or
+            notice.get("page_sha256")!=live_notice.get("page_sha256")):
+        raise ValueError("Calendar evidence must match a fresh retrieval of Headway's official notice index.")
+    with connect({"login":plan["demo_login"],"data":plan["terminal_data_path"]}) as (terminal,account):
+        if (not terminal.connected or account.login!=plan["demo_login"] or account.server!=SERVER or
+                account.currency!="USD" or account.trade_mode!=mt5.ACCOUNT_TRADE_MODE_DEMO):
+            raise ValueError("Exact USD Headway-Demo identity is required to record daily calendar evidence.")
+        directory=control_path(Path(terminal.commondata_path),plan["run_id"])
+    directory.mkdir(parents=True,exist_ok=True)
+    journal=directory/"calendar_journal.jsonl"
+    existing=validate_journal(journal)
+    previous=next((row["offset_minutes"] for row in reversed(existing)
+                   if row.get("offset_verified") is True and type(row.get("offset_minutes")) is int),None)
+    from trb1_calendar import append_hash_chained,evaluate_day
+    decision=evaluate_day(evidence,expected_run=plan["run_id"],expected_login=plan["demo_login"],
+        approval_sha256=proof,policy_sha256=plan["calendar_policy_binding_sha256"],
+        previous_confirmed_offset=previous)
+    row=append_hash_chained(journal,decision)
+    atomic(directory/"calendar_authorization.json",row)
+    return {"record_sha256":row["record_sha256"],"broker_date":row["broker_date"],
+            "counted":row["counted_toward_90_day_objective"],
+            "entry_allowed":row["entry_allowed"],"blockers":row["blockers"]}
+
+
 def isolate(plan, require_flat):
     from MetaTrader5 import ACCOUNT_MARGIN_MODE_RETAIL_HEDGING
 
@@ -402,7 +712,8 @@ def isolate(plan, require_flat):
         raise ValueError("Outside the exact approved exploratory run window.")
     magics=run_magics(plan["run_id"])
     with connect({"login":plan["demo_login"],"data":plan["terminal_data_path"]}) as (terminal, account):
-        if (account.margin_mode!=ACCOUNT_MARGIN_MODE_RETAIL_HEDGING or account.equity<=0 or account.margin_free<=0 or
+        if (account.margin_mode!=ACCOUNT_MARGIN_MODE_RETAIL_HEDGING or account.equity<=0 or
+                (require_flat and account.margin_free<=0) or
                 not terminal.connected or not terminal.trade_allowed or not account.trade_allowed or not account.trade_expert):
             raise ValueError("Exact hedging demo with available funds is required.")
         if any(row["enabled"] or row["state"]=="Running" for row in task_snapshot()) or bot_processes():
@@ -454,9 +765,23 @@ def supervise(plan_file):
                     # A broken equity or trade-history read must not renew the lease.
                     stop(directory)
                     raise
-                if risk["drawdown_halt"] or risk["consecutive_loss_halt"]:
+                journal_rows=validate_journal(directory/"calendar_journal.jsonl")
+                progress=advance_calendar_progress(directory/"calendar_progress.json",
+                    start_utc=utc(plan["start_utc"]),deadline_utc=utc(plan["end_utc"]),
+                    now=datetime.now(timezone.utc),decisions=journal_rows)
+                if progress["status"] in {"complete_90_days","deadline_incomplete"}:
+                    atomic(directory/"calendar_completion.json",progress)
                     stop(directory)
                     break
+                if risk["drawdown_halt"] or risk["consecutive_loss_halt"]:
+                    atomic(directory/"termination.json",{
+                        "reason":"peak_equity_drawdown" if risk["drawdown_halt"] else "three_consecutive_losses",
+                        "completed_counted_broker_days":progress["count"],
+                        "calendar_progress_status":progress["status"],
+                        "updated_utc":datetime.now(timezone.utc).isoformat()})
+                    stop(directory)
+                    break
+                refresh_calendar_leases(directory,plan,proof)
                 lease=directory/"lease.txt"
                 temporary=lease.with_suffix(".partial")
                 temporary.write_text(f"{plan['run_id']}|{plan['demo_login']}|{SERVER}|{proof}|{int(time.time())}\n",encoding="ascii")
@@ -475,6 +800,10 @@ def main():
     pre.add_argument("--output",type=Path,required=True)
     watch=actions.add_parser("supervise")
     watch.add_argument("--approved-plan",type=Path,required=True)
+    calendar=actions.add_parser("calendar-record")
+    calendar.add_argument("--approved-plan",type=Path,required=True)
+    calendar.add_argument("--evidence",type=Path,required=True)
+    actions.add_parser("calendar-notice",help="Fetch and hash Headway's official company notice index")
     kill=actions.add_parser("stop")
     kill.add_argument("--common-data",type=Path,required=True)
     kill.add_argument("--run-id",required=True)
@@ -487,6 +816,11 @@ def main():
         print(f"Read-only report saved to {args.output}")
     elif args.action=="stop":
         stop(control_path(args.common_data.resolve(),args.run_id))
+    elif args.action=="calendar-record":
+        result=record_calendar_authorization(args.approved_plan,args.evidence)
+        print(json.dumps(result,sort_keys=True))
+    elif args.action=="calendar-notice":
+        print(json.dumps(headway_notice_snapshot(force=True),sort_keys=True))
     else:
         supervise(args.approved_plan)
 

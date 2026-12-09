@@ -21,6 +21,21 @@ def plan():
 
 
 class ForwardSupervisorTest(unittest.TestCase):
+    def test_headway_notice_poll_hashes_the_actual_official_page_and_caches(self):
+        class Response:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def geturl(self): return control.HEADWAY_NEWS_INDEX
+            def read(self, limit): return b"<html>official notice index</html>"
+        control._NOTICE_INDEX_CACHE.update(until=0.0, snapshot=None)
+        with patch.object(control, "urlopen", return_value=Response()) as open_page:
+            first=control.headway_notice_snapshot(force=True)
+            second=control.headway_notice_snapshot()
+        self.assertTrue(first["verified"])
+        self.assertEqual(first["page_sha256"], control.sha256(b"<html>official notice index</html>").hexdigest())
+        self.assertEqual(second, first)
+        open_page.assert_called_once()
+
     def test_run_state_is_exactly_bound_and_mismatch_rejected(self):
         with tempfile.TemporaryDirectory() as temp:
             directory = Path(temp)
@@ -256,6 +271,34 @@ class ForwardSupervisorTest(unittest.TestCase):
             self.assertTrue(lock.exists())
             with control.supervisor_lock(lock):
                 pass
+
+    def test_capital_margin_snapshot_separates_broker_usage_from_local_reservations(self):
+        p = plan() | {"_approval_sha256":"9"*64}
+        account=SimpleNamespace(balance=1000.0,equity=1000.0,margin=50.0,margin_initial=20.0,margin_free=930.0)
+        with tempfile.TemporaryDirectory() as temp, patch.object(control,"mt5",SimpleNamespace()):
+            snapshot=control.capital_margin_snapshot(account,[],[],p,"9"*64,Path(temp))
+        self.assertEqual(snapshot["allocated_trading_capital"],100.0)
+        self.assertEqual(snapshot["used_margin_including_unresolved"],70.0)
+        self.assertEqual(snapshot["available_margin_budget"],30.0)
+        self.assertFalse(snapshot["over_allocated"])
+
+    def test_existing_exposure_over_new_equity_cap_is_reported_without_liquidation(self):
+        p=plan() | {"_approval_sha256":"8"*64}
+        account=SimpleNamespace(balance=500.0,equity=500.0,margin=52.0,margin_initial=0.0,margin_free=448.0)
+        with tempfile.TemporaryDirectory() as temp, patch.object(control,"mt5",SimpleNamespace()):
+            snapshot=control.capital_margin_snapshot(account,[],[],p,"8"*64,Path(temp))
+        self.assertTrue(snapshot["over_allocated"])
+        self.assertEqual(snapshot["available_margin_budget"],0.0)
+        self.assertEqual(snapshot["used_margin_including_unresolved"],52.0)
+
+    def test_windows_sync_parser_rejects_local_cmos_and_stale_sources(self):
+        now=datetime(2026,12,9,17,tzinfo=timezone.utc)
+        valid="Source: time.windows.com\nLast Successful Sync Time: 12/09/2026 10:00:00 AM\n"
+        self.assertTrue(control.parse_w32tm_status(valid,now)["verified"])
+        local="Source: Local CMOS Clock\nLast Successful Sync Time: 12/09/2026 10:00:00 AM\n"
+        self.assertFalse(control.parse_w32tm_status(local,now)["verified"])
+        stale="Source: time.windows.com\nLast Successful Sync Time: 12/01/2026 10:00:00 AM\n"
+        self.assertFalse(control.parse_w32tm_status(stale,now)["verified"])
 
 
 if __name__ == "__main__":

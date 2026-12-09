@@ -200,7 +200,8 @@ def display_value(field, value, row=None):
     if value is None:
         return "—"
     if field in {"win_rate", "fraction", "percent", "net_return_pct_of_starting_equity",
-                 "daily_return_pct_of_starting_balance", "cumulative_return_pct_of_starting_balance"}:
+                 "daily_return_pct_of_starting_balance", "cumulative_return_pct_of_starting_balance",
+                 "margin_utilization_percent"}:
         return f"{value:.1%}"
     if isinstance(value, datetime):
         return value.isoformat(timespec="seconds")
@@ -377,6 +378,17 @@ def build_dataset(data, source, plan=None, now=None):
     currency = data.get("currency")
     if not isinstance(currency, str) or not re.fullmatch(r"[A-Z]{3}", currency):
         raise ReportError("Expected the three-letter account currency.")
+    capital_snapshot=data.get("capital_snapshot")
+    if source=="headway_demo":
+        required_capital=("balance","equity","allocated_trading_capital","margin_cap",
+            "broker_open_margin","broker_pending_order_margin","unresolved_local_request_reservation",
+            "used_margin_including_unresolved","free_margin","available_margin_budget",
+            "margin_utilization_percent","aggregate_open_stop_risk","aggregate_stop_risk_cap")
+        if not isinstance(capital_snapshot,dict) or any(
+                amount(capital_snapshot.get(field)) is None for field in required_capital):
+            raise ReportError("Actual demo reporting requires a reconciled current capital and margin snapshot.")
+        if capital_snapshot.get("over_allocated") not in (True,False):
+            raise ReportError("The capital snapshot needs an explicit over-allocation decision.")
     start, end, as_of = (utc_stamp(data.get(field)) for field in ("start_utc", "end_utc", "as_of_utc"))
     if not start < end or as_of < start or end - start > timedelta(days=180):
         raise ReportError("Invalid bounded report window or as-of date.")
@@ -387,9 +399,15 @@ def build_dataset(data, source, plan=None, now=None):
             raise ReportError("Actual reporting requires a started exact run, current as-of time, and a clock outside the replacement sealed holdout.")
         if (plan["run_id"] != run_id or approved_utc(plan["start_utc"]) != start or
                 approved_utc(plan["end_utc"]) != end or
-                data.get("broker_dates", plan["broker_dates"]) != plan["broker_dates"]):
+                data.get("broker_dates", plan.get("broker_dates", [])) != plan.get("broker_dates", [])):
             raise ReportError("The outcome dataset does not match the approved run or calendar.")
-        offsets = plan["broker_utc_offsets_minutes"]
+        offsets = dict(plan.get("broker_utc_offsets_minutes", {}))
+        for item in data.get("calendar_decisions", []):
+            day, value = item.get("broker_date"), item.get("offset_minutes")
+            if day and type(value) is int:
+                if day in offsets and offsets[day] != value:
+                    raise ReportError("Calendar journal has conflicting offsets for one broker date.")
+                offsets[day] = value
 
     def stamp(row, field):
         row_source(row, source)
@@ -529,6 +547,7 @@ def build_dataset(data, source, plan=None, now=None):
                 "starting_equity":starting_equity,"current_equity":current_equity,
                 "raw_balance_return_pct":return_pct(starting_balance,current_balance),
                 "raw_equity_return_pct":return_pct(starting_equity,current_equity),
+                "capital_allocation":capital_snapshot,
                 "equity_drawdown": drawdown(row["equity"] for row in snapshots),
                 "balance_drawdown": drawdown(row["balance"] for row in snapshots)},
                 groups=groups, trades=trades, snapshots=snapshots, daily=daily, daily_basis=daily_basis,
@@ -612,6 +631,18 @@ def render_html(data):
     )
     cards_html = "".join(f'<div class="card"><dt>{escape(title)}</dt><dd>{escape(display_value(field, value, summary))}</dd></div>'
                          for title, field, value in cards)
+    capital=summary.get("capital_allocation")
+    if isinstance(capital,dict):
+        capital_cards=(
+            ("Allocated trading capital","allocated_trading_capital",capital.get("allocated_trading_capital")),
+            ("Used broker and reserved margin","used_margin_including_unresolved",capital.get("used_margin_including_unresolved")),
+            ("Available margin budget","available_margin_budget",capital.get("available_margin_budget")),
+            ("Margin utilization","margin_utilization_percent",capital.get("margin_utilization_percent")),
+            ("Open stop risk","aggregate_open_stop_risk",capital.get("aggregate_open_stop_risk")),
+            ("Remaining stop-risk capacity","remaining_aggregate_stop_risk",capital.get("remaining_aggregate_stop_risk")),
+        )
+        cards_html += "".join(f'<div class="card"><dt>{escape(title)}</dt><dd>{escape(display_value(field, value, capital))}</dd></div>'
+                              for title,field,value in capital_cards)
     currency = escape(data["currency"])
     charts = {
         "equity-chart": [dict(color=color, values=chart_points(data["snapshots"], "time_utc", key))
@@ -629,9 +660,23 @@ def render_html(data):
 <title>TRB1 Forward Demo Performance</title><style>{CSS}</style></head><body><main>
 <header><h1>TRB1 Forward Demo Performance</h1><p class="notice">{escape(source)}</p>
 <p class="meta">Run {escape(data['run_id'])} · {currency} · As of {escape(data['as_of_utc'].isoformat(timespec='seconds'))}</p></header>
-<nav aria-label="Report sections"><a href="#daily">Daily net</a><a href="#strategy">Strategies</a><a href="#symbol">Instruments</a>
+<nav aria-label="Report sections"><a href="#daily">Daily net</a><a href="#capital">Capital and margin</a><a href="#strategy">Strategies</a><a href="#symbol">Instruments</a>
 <a href="#session">Sessions</a><a href="#decisions">Decisions</a><a href="#execution">Execution errors</a><a href="#trades">Positions</a></nav>
 <dl class="cards">{cards_html}</dl>
+<section id="capital"><h2>Capital and margin allocation</h2>
+<p class="section-copy muted">Broker-reported open-position margin and pending-order margin reservations are shown separately from the local unresolved request reservation. Existing visible orders are not re-added using OrderCalcMargin. These values describe current account state, not trading capital deposited into a separate account.</p>
+{html_table('Capital and margin allocation',(('name','Measure'),('value','Value'),('basis','Basis')),[
+dict(name='Current account balance',value=capital.get('balance') if capital else None,basis='Headway account snapshot'),
+dict(name='Current account equity',value=capital.get('equity') if capital else None,basis='Headway account snapshot'),
+dict(name='Trading capital budget',value=capital.get('allocated_trading_capital') if capital else None,basis='10% of current equity'),
+dict(name='Broker margin: open positions',value=capital.get('broker_open_margin') if capital else None,basis='ACCOUNT_MARGIN'),
+dict(name='Broker margin: pending orders',value=capital.get('broker_pending_order_margin') if capital else None,basis='ACCOUNT_MARGIN_INITIAL'),
+dict(name='Local unresolved request reservation',value=capital.get('unresolved_local_request_reservation') if capital else None,basis='Only while broker result is unreconciled'),
+dict(name='Maximum margin budget',value=capital.get('margin_cap') if capital else None,basis='10% of current equity'),
+dict(name='Margin budget available',value=capital.get('available_margin_budget') if capital else None,basis='Minimum of cap remainder and free margin'),
+dict(name='Buffered open stop risk',value=capital.get('aggregate_open_stop_risk') if capital else None,basis='OrderCalcProfit with registered cost reserves'),
+dict(name='Remaining portfolio risk',value=(max(0,capital.get('aggregate_stop_risk_cap',0)-capital.get('aggregate_open_stop_risk',0)) if capital else None),basis='0.50% of current equity'),
+])}</section>
 <div class="charts"><div class="panel"><h3>Account equity and balance</h3>
 <canvas id="equity-chart" role="img" aria-label="Observed account equity and balance in {currency}"></canvas>
 <ul><li><span class="line"></span>Equity</li><li><span class="line balance"></span>Balance</li></ul></div>

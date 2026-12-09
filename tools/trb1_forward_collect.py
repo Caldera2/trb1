@@ -383,9 +383,38 @@ def reconcile_position(mt5, row, clock, active, points, decisions=()):
 
 
 def aggregate(files, plan, mt5, account, observed, plan_sha256):
-    clock = Clock(utc(plan["start_utc"]), utc(plan["end_utc"]), observed, plan["broker_utc_offsets_minutes"])
+    decisions = []
+    journal_path = plan.get("_calendar_journal")
+    offsets = dict(plan.get("broker_utc_offsets_minutes", {}))
+    if journal_path is not None:
+        from trb1_calendar import validate_journal
+        decisions = list(validate_journal(Path(journal_path)))
+        for item in decisions:
+            if (item.get("run_id") != plan["run_id"] or item.get("demo_login") != plan["demo_login"] or
+                    item.get("server") != SERVER or item.get("approval_sha256") != plan_sha256 or
+                    item.get("policy_sha256") != plan["calendar_policy_binding_sha256"]):
+                raise CollectionError("Calendar journal does not belong to the exact approved run.")
+            day, value = item.get("broker_date"), item.get("offset_minutes")
+            if type(value) is not int:
+                raise CollectionError("Calendar journal has no verified offset for an observed broker date.")
+            if day in offsets and offsets[day] != value:
+                raise CollectionError("Conflicting broker offsets were recorded for one date.")
+            offsets[day] = value
+    clock = Clock(utc(plan["start_utc"]), utc(plan["end_utc"]), observed, offsets)
     native = read_native(files, plan, clock)
     magics = run_magics(plan["run_id"])
+    # Use the exact MT5 connection supplied by the collector.  Calling the
+    # maintenance module's global account_inventory() here could silently
+    # inspect a different terminal/account than the one being reconciled.
+    all_positions = mt5.positions_get()
+    all_pending = mt5.orders_get()
+    if all_positions is None or all_pending is None:
+        raise CollectionError("Connected account exposure inventory is unavailable.")
+    from trb1_forward_control import capital_margin_snapshot,verify_owned_inventory
+    verify_owned_inventory(all_positions,all_pending,magics,account.equity)
+    control_directory=plan.get("_control_directory")
+    capital=capital_margin_snapshot(account,all_positions,all_pending,plan,plan_sha256,
+                                    Path(control_directory) if control_directory else Path(files))
     open_positions = mt5.positions_get()
     if open_positions is None:
         raise CollectionError("Live position inventory is unavailable. Reconciliation cannot establish closure.")
@@ -449,7 +478,9 @@ def aggregate(files, plan, mt5, account, observed, plan_sha256):
                                      category="collection")
     return dict(schema_version=1, source="headway_demo", run_id=plan["run_id"], currency=account.currency,
                 approval_sha256=plan_sha256, start_utc=stamp(clock.start), end_utc=stamp(clock.end),
-                as_of_utc=stamp(observed), broker_dates=plan["broker_dates"], account_snapshots=list(equity.values()),
+                as_of_utc=stamp(observed), broker_dates=sorted(offsets), calendar_decisions=decisions,
+                capital_snapshot=capital,
+                account_snapshots=list(equity.values()),
                 trades=trades, cash_deals=cash_deals, decisions=list(native["decisions"].values()),
                 errors=list(native["errors"].values()), unresolved=unresolved)
 
@@ -556,6 +587,9 @@ def main(argv=None):
         import psutil
 
         with connect(args.terminal, data, plan, mt5, psutil) as (broker, account):
+            calendar_journal = Path(terminal.commondata_path)/"Files"/"TRB1Forward"/plan["run_id"]/"calendar_journal.jsonl"
+            plan["_calendar_journal"] = calendar_journal
+            plan["_control_directory"] = calendar_journal.parent
             dataset = aggregate(data / "MQL5" / "Files", plan, broker, account, now, digest)
         write_dataset(args.output, dataset)
     except (OSError, ValueError, TypeError, KeyError, OverflowError) as error:
