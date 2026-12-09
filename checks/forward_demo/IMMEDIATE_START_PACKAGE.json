@@ -10,7 +10,8 @@
     "local_main_and_origin_main": "337f6c46938e04d84bd96ede1ce620917e950034",
     "frozen_strategy_source_diff": "none"
   },
-  "activation_status": "NO-GO: candidate is disarmed; no current run-long account isolation, exact broker calendar, or separate final activation approval",
+  "activation_status": "Superseded snapshot: local run-long isolation is now verified and held; exact broker calendar remains unverified and separate final activation approval is still required",
+  "superseded_by": "FINAL_ENROLLMENT_READINESS_20261209.md",
   "experiment": {
     "duration_trading_days": 90,
     "descriptive_reviews": {

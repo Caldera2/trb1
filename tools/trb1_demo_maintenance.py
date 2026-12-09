@@ -36,6 +36,7 @@ DONE = {mt5.TRADE_RETCODE_DONE,mt5.TRADE_RETCODE_PLACED,mt5.TRADE_RETCODE_DONE_P
 RISK = .001
 ROOT=Path(__file__).resolve().parents[1]
 CREATE_NO_WINDOW=0x08000000
+TERMINAL_STARTUP_TIMEOUT_SECONDS=60
 
 
 class Halt(RuntimeError):
@@ -142,6 +143,22 @@ def profile_name(data):
     if len(match)!=1 or not match[0] or Path(match[0]).name!=match[0]:
         raise Halt("The original MT5 profile could not be identified.")
     return match[0]
+
+
+def set_profile_name(data,profile):
+    if not profile or Path(profile).name!=profile or any(c in profile for c in "\r\n="):
+        raise Halt("The requested startup profile name is invalid.")
+    path=data/"config/common.ini"
+    text=path.read_text(encoding="utf-16")
+    matches=re.findall(r"(?m)^ProfileLast=.*$",text)
+    if len(matches)!=1:
+        raise Halt("The saved terminal startup profile could not be changed safely.")
+    updated=re.sub(r"(?m)^ProfileLast=.*$",lambda _:f"ProfileLast={profile}",text)
+    temporary=path.with_name(path.name+".trb1-tmp")
+    temporary.write_bytes(updated.encode("utf-16"))
+    os.replace(temporary,path)
+    if profile_name(data)!=profile:
+        raise Halt("The saved terminal startup profile did not verify.")
 
 
 def chart_fingerprint(profile):
@@ -427,7 +444,7 @@ def launch(run,output,label,production=False,blocked=False,fixture=None,arm=Fals
         startup.wShowWindow=0
     subprocess.Popen([str(TERMINAL),f"/config:{config}",f"/profile:{expected}"],
                      cwd=TERMINAL.parent,startupinfo=startup)
-    expiration=time.monotonic()+(55 if fixture else 24)
+    expiration=time.monotonic()+(55 if fixture else TERMINAL_STARTUP_TIMEOUT_SECONDS)
     reason="no terminal IPC"
     while time.monotonic()<expiration:
         time.sleep(.8)
@@ -451,6 +468,22 @@ def launch(run,output,label,production=False,blocked=False,fixture=None,arm=Fals
         except Halt as error:
             reason=str(error)
     raise Halt(f"Terminal launch {label} did not verify: {reason}.")
+
+
+def prepare_disarmed_isolation(run,output,journal,proof):
+    """Suspend previous local workers and leave MT5 on an EA-free demo profile."""
+    suspend(run,journal)
+    maintenance_profile(run)
+    run["terminal_changed"]=True;atomic(journal,run)
+    proof["tests"]["disarmed_terminal"]=launch(run,output,"prepare_disarmed",arm=False,verify_algo=False)
+    set_profile_name(Path(run["data"]),run["maintenance"])
+    guard_isolated(run)
+    all_empty(run)
+    proof["maintenance_started"]=True
+    proof["status"]="maintenance_profile_ready_waiting_for_global_switch_off"
+    proof["global_switch_off_verified"]=False
+    proof["order_submission"]="not_called"
+    atomic(output/"isolation-report.json",proof)
 
 
 def resume(run,journal):
@@ -1169,6 +1202,7 @@ def restore(run,output,journal,proof):
                 proof["cleanup"]=cleanup(run)
                 if proof["cleanup"]["foreign_remaining"]:
                     raise Halt("Foreign exposure remains. Existing bots stay suspended pending review.")
+            set_profile_name(Path(run["data"]),run["profile"])
             proof["restore_terminal"]=launch(run,output,"restore_production",production=True)
         with connect(run) as (term,_):
             profile=Path(run["data"])/"MQL5/Profiles/Charts"/run["profile"]
@@ -1196,7 +1230,7 @@ def restore(run,output,journal,proof):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode",choices=("backup","execute","restore"),required=True)
+    parser.add_argument("--mode",choices=("backup","prepare","execute","restore"),required=True)
     parser.add_argument("--fixture",type=Path)
     parser.add_argument("--private-run",type=Path)
     parser.add_argument("--skip-proxy-probe",action="store_true",help="Skip the already recorded proxy connectivity attempt.")
@@ -1234,9 +1268,14 @@ def main():
     atomic(args.report,proof)
     if args.mode=="backup": print(f"Backup verified under private run {tag}.");return
     network=None
+    hold_isolation=False
     try:
         if preflight["open_positions"] or preflight["pending_orders"]:
             raise Halt("Original positions or pending orders exist. They were untouched.")
+        if args.mode=="prepare":
+            prepare_disarmed_isolation(run,output,journal,proof)
+            hold_isolation=True
+            return
         if args.network_fault or args.network_only:
             try:
                 network=network_helper(run,output)
@@ -1312,7 +1351,8 @@ def main():
         if network:
             (network/"block-release.request").touch()
         try:
-            if run["disabled"] or run["suspended"] or run["terminal_changed"]:
+            if (not hold_isolation and
+                    (run["disabled"] or run["suspended"] or run["terminal_changed"])):
                 restore(run,output,journal,proof)
         except (Halt,psutil.Error,OSError,ValueError) as error:
             proof["restoration_blocker"]=str(error)

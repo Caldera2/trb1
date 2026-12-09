@@ -12,7 +12,31 @@
     "demo_identity_verified": true,
     "account_binding_in_private_artifact": true,
     "account_login_published": false,
-    "exclusive_access_confirmed": false
+    "exclusive_access_confirmed": true,
+    "exclusive_access_basis": "user_confirmed_account_is_used_only_on_this_laptop_with_no_vps_remote_terminal_or_external_service; local isolation independently verified"
+  },
+  "isolation": {
+    "status": "verified_local_run_long_isolation",
+    "verified_date": "2026-12-09",
+    "post_restart_demo_connected": true,
+    "post_restart_global_algo_enabled": false,
+    "open_positions": 0,
+    "pending_orders": 0,
+    "existing_chart_eas_attached": 0,
+    "scheduled_tasks_total": 4,
+    "scheduled_tasks_enabled": 0,
+    "order_capable_workers_suspended": 4,
+    "maintenance_profile_is_startup_profile": true,
+    "original_bots_preserved": true,
+    "restore_required_after_experiment_reconciliation": true,
+    "backup_verification": {
+      "original_verified_archive_files": 938,
+      "original_verified_archive_hashes_passed": 938,
+      "refreshed_snapshot_files": 940,
+      "refreshed_snapshot_hashes_passed": 940,
+      "current_maintenance_snapshot_hashes_passed": 74,
+      "transient_active_lockfiles_omitted": 5
+    }
   },
   "execution": {
     "authorized": false,
@@ -34,6 +58,14 @@
     "independent_v42_routes": ["FVG", "OTE", "BPR", "Silver Bullet"]
   },
   "symbols": ["EURUSD", "GBPUSD", "USDJPY", "XAUUSD", "XAGUSD"],
+  "weekly_quote_trade_sessions_server_time": {
+    "source": "existing Headway MT5 Symbol Specification UI, inspected 2026-12-09",
+    "EURUSD": {"monday_thursday": "00:00-24:00", "friday": "00:00-23:59", "weekend": "closed"},
+    "GBPUSD": {"monday_thursday": "00:00-24:00", "friday": "00:00-23:59", "weekend": "closed"},
+    "USDJPY": {"monday_thursday": "01:00-24:00", "friday": "01:00-23:59", "weekend": "closed"},
+    "XAUUSD": {"monday_friday": "01:05-23:58", "weekend": "closed"},
+    "XAGUSD": {"monday_friday": "01:05-23:58", "weekend": "closed"}
+  },
   "magic_numbers": {
     "EURUSD": 480242990,
     "GBPUSD": 480242991,
@@ -61,15 +93,18 @@
     "day_30_review": "2027-01-22",
     "day_60_review": "2027-03-05",
     "day_90": "2027-04-19",
-    "calendar_status": "provisional_unverified_headway_2026_2027",
+    "calendar_status": "weekly_sessions_verified_holiday_and_utc_offset_unverified",
     "calendar_verified": false
   },
   "validation": {
     "native_compile": "0 errors, 0 warnings",
-    "python_unit_tests": "70 passed",
+    "python_unit_tests": "73 passed",
     "py_compile": "passed",
     "frozen_strategy_source_regression": "passed",
     "synthetic_dashboard_render": "passed with synthetic-data notice",
+    "post_restart_isolation": "passed; connected demo, Algo Trading off, flat, maintenance profile, no chart EAs, tasks disabled and workers suspended",
+    "supervisor_and_risk_controls": "offline regression fixtures passed; no continuous supervisor or live dashboard started",
+    "pending_day_order_check": "OrderCheck passed for EURUSD, GBPUSD and USDJPY; no order sent",
     "live_dashboard_active": false,
     "quote_probe_order_send_called": false,
     "actual_demo_trade_tested": false

@@ -1,5 +1,7 @@
 # TRB1 V4.2 Forward Demo Enrollment Review
 
+> **Superseded current-state snapshot.** This review was recorded at 10:11:32 UTC, before the user confirmed laptop-only account use and before the authorized local isolation maintenance. Its statement that bots remained running is historical. Current verified isolation and activation blockers are in [the final enrollment readiness report](FINAL_ENROLLMENT_READINESS_20261209.md).
+
 **Review timestamp:** 9 December 2026, 10:11:32 UTC
 **Result:** Package prepared; activation is **NO-GO** pending run-long account isolation and a verified broker calendar.
 

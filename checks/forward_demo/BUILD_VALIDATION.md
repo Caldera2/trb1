@@ -1,6 +1,6 @@
 # Disarmed Build Validation
 
-> The entries below preserve prior review receipts. The current prepared candidate is the **9 December 2026 account-bound, hard-disarmed enrollment build** documented in [ENROLLMENT_REVIEW.md](ENROLLMENT_REVIEW.md) and [ENROLLMENT_CANDIDATE.json](ENROLLMENT_CANDIDATE.json). Earlier entries are historical snapshots.
+> The entries below preserve prior review receipts. The current prepared candidate is the **9 December 2026 account-bound, hard-disarmed enrollment build** documented in [the final readiness report](FINAL_ENROLLMENT_READINESS_20261209.md) and [sanitized candidate receipt](ENROLLMENT_CANDIDATE.json). Earlier entries and account snapshots are historical.
 
 **Status:** local review build only. No demo order submission or installation into the operating terminal. Separate no-order portfolio and daily-risk fixtures ran only in the dedicated portable Strategy Tester.
 

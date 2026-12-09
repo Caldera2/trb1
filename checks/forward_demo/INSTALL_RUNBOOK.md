@@ -1,12 +1,12 @@
 # TRB1 Forward Demo — Installation and Runbook
 
-**Current package:** compiled, exact-account-bound candidate with a hard-disabled execution path. It remains disarmed, uninstalled and unattached. The holdout amendment is approved; final activation is not. See the current [enrollment review](ENROLLMENT_REVIEW.md).
+**Current package:** compiled, exact-account-bound candidate with a hard-disabled execution path. It remains disarmed, uninstalled and unattached. The holdout amendment is approved; final activation is not. Local isolation is active and was verified after terminal restart. See the [final readiness report](FINAL_ENROLLMENT_READINESS_20261209.md).
 
 ## 1. Refresh preflight and isolation
 
-Use the existing Headway-Demo account and installation. Before any maintenance, collect a fresh inventory and save a complete private, hashed backup of the active profile, all chart definitions and EA inputs, task definitions/states, worker configs/state, and recovery details. Confirm the demo identity, then require a stable flat account. Do not close/cancel an existing order or position.
+The authorized preparation has already been completed on the existing Headway-Demo terminal. The current verified state is flat, connected, globally disarmed, using the EA-free maintenance startup profile; four scheduled tasks are disabled, four inventoried workers are suspended, and no chart EA is attached. Do not repeat the maintenance suspension. Before any later activation, recheck this state and refresh a private hashed backup and flatness snapshot. Never close or cancel an existing foreign order or position.
 
-The conditional run-long isolation approval applies only after complete backup, verified exclusive access, and flatness. Identify remote/VPS/manual access with the operator. Once every precondition passes, disable the four conflicting tasks, stop the active order-capable workers, and detach the three existing chart EAs for the whole run; preserve each setting for exact restoration. Recheck that isolation each supervisor cycle. If any foreign exposure, new worker/task, chart change, account mismatch, or unverified remote actor appears, withdraw the lease and halt new entries. Restore original bots only after all experiment exposure is reconciled.
+The operator confirmed that no VPS, second terminal, or external trading service uses this account. The local isolation checks independently confirmed the terminal, task, worker, and chart state. Keep the old automation isolated for the approved experiment and recheck it during each supervisor cycle. If any foreign exposure, new worker/task, chart change, account mismatch, or unexpected account actor appears, withdraw the lease and halt new entries. Restore the original bots only after the experiment has ended and every experiment position/order is reconciled.
 
 Read-only preparation command:
 
@@ -39,7 +39,7 @@ Require MetaEditor `0 errors, 0 warnings`. Review `manifest.json` and all six bi
 ## 4. Activation sequence after approval only
 
 1. Reverify fresh account identity and flatness, quotes/specs, margin, current spreads and each symbol's stop/lot constraints using `OrderCalcProfit`, `OrderCalcMargin`, and `OrderCheck`.
-2. If every isolation precondition passes, take/verify the complete backup, then suspend conflicting tasks/workers and detach existing chart EAs as specified in [ISOLATION_PROCEDURE_20261209.md](ISOLATION_PROCEDURE_20261209.md). Preserve original files/settings.
+2. Verify the already-held isolation, refreshed backup, flat account, and global Algo-off state. Do not resume or re-suspend the preserved bots during enrollment. If the verified state has been lost, stop and obtain a new maintenance decision before restoring isolation.
 3. Create an isolated profile with exactly one M5 chart for EURUSD, GBPUSD, USDJPY, XAUUSD and XAGUSD, each with the exact run preset. Leave the original profile and configs untouched.
 4. Start the attended supervisor:
 

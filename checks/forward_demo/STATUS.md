@@ -1,27 +1,28 @@
 # Forward Demo Experiment Status
 
-**As of 9 December 2026 (Africa/Lagos).** The forward-demo package is prepared as an exact-account-bound candidate, compiled, and disarmed. No actual forward result exists. Activation is **NO-GO** while account isolation and Headway's exact run calendar remain unverified.
+**As of 9 December 2026 (Africa/Lagos).** TRB1 is prepared in an exact-account-bound, compiled, hard-disarmed candidate. Local Headway-Demo isolation is now verified and held for the experiment. The package is **not activated** and has submitted no orders. See the [final enrollment readiness report](FINAL_ENROLLMENT_READINESS_20261209.md) for evidence, hashes, blockers and the activation checklist.
 
 ## Verified
 
-- Frozen strategy baseline `5852791`, engineering milestone `036fc6c`, documentation baseline `2bb9300`, original Shadow build and main branch are unchanged.
-- The experimental copy retains all 21 detectors, all five instruments, independent qualification, continuous M5 opportunity scanning, `InpMaxTrades=0`, fresh setup identity and the approved V4.2 routing treatment for FVG, OTE, BPR and Silver Bullet.
-- The private candidate is account-bound to the existing Headway-Demo demo identity but hard-disarmed: `FD_EXECUTION_AUTHORIZED=false`, `InpForwardEnabled=false` and `InpV3AllowDemo=false`. It was compiled with 0 errors and 0 warnings and was not installed or attached.
-- All five presets were hash-checked. Each sets the 0.10% per-trade, 0.50% aggregate, 1% daily and 3-consecutive-loss limits; peak-equity drawdown is guarded persistently at 5%. One position/pending per symbol and three total are preserved. Broker SL/TP and DAY pending expiration remain required.
-- Full unit suite: 70 passed. Python compilation, build hash verification, account-binding checks and frozen-source regression passed. A previous native Strategy Tester fixture passed 17/17 assertions; it does not establish Headway profitability.
-- Read-only account check at 10:11:32 UTC: connected Headway-Demo demo, $1,108.11 equity/free margin, zero positions/orders, 54 charts and three attached M5 `ORB_EA` charts. No order was submitted.
-- A private backup contains 938 files (110,829,162 bytes); all 938 indexed SHA-256 hashes verified. Five transient active lock files were omitted from the backup. No task or EA was suspended, and no position or pending order was changed.
-- The approved holdout amendment retires the affected original interval as independent evidence and seals 1 March–31 August 2028 as the replacement holdout. No replacement-holdout outcomes were inspected.
+- Frozen strategy baseline `5852791`, engineering milestone `036fc6c`, documentation baseline `2bb9300`, original Shadow build and `main` are unchanged.
+- The separate experimental build retains all 21 detectors independently Active across EURUSD, GBPUSD, USDJPY, XAUUSD and XAGUSD. It keeps continuous eligible M5 evaluation, `InpMaxTrades=0`, independent qualification and the approved V4.2 routing treatment for FVG, OTE, BPR and Silver Bullet.
+- The exact-account-bound candidate is hard-disarmed: `FD_EXECUTION_AUTHORIZED=false`, `InpForwardEnabled=false`, `InpV3AllowDemo=false`. It is not installed or attached. No `OrderSend` was called.
+- Fresh isolation evidence after a terminal restart: Headway-Demo is connected and flat; global Algo Trading is off; maintenance startup profile has zero attached EAs; all four scheduled tasks are disabled; all four inventoried order-capable workers are suspended. The user confirmed this account is used only on this laptop with no VPS, remote terminal or external trading service. Prior bots are preserved for later restoration.
+- The original 938-file backup hash checks pass; the refreshed 940-file snapshot and 74-file maintenance snapshot also pass. Five transient active lockfiles were excluded. No existing orders or positions were changed.
+- Current offline validation: native compile `0 errors, 0 warnings`; 73 Python tests passed; frozen-source regression and synthetic dashboard rendering passed. The dashboard preview is explicitly marked synthetic. Supervisor/risk behavior passed offline fixtures; no live supervisor or reporting task is running.
+- Preflight risk limits are 0.10% per trade, 0.50% aggregate open risk, 1% daily loss, persistent 5% peak-equity stop and three consecutive losses. Broker SL/TP is mandatory; limits are three total and one per symbol. The exact current dollar ceilings are kept in the private machine evidence.
+- Read-only broker checks support DAY expiration. `OrderCheck` passed for pending DAY requests on EURUSD, GBPUSD and USDJPY; no request was submitted. No metal request passed the fixture eligibility gate.
+- The approved holdout amendment retires the original 1 December 2026–31 May 2027 interval as untouched evidence for affected comparisons and seals 1 March–31 August 2028 as the replacement holdout. No replacement-holdout outcomes were accessed.
 
-## Blockers
+## Not yet eligible for activation
 
-- The user was unsure whether remote terminals, VPSs or mobile sessions connect to the account and asked to keep local bots running. Exclusive account access is therefore unconfirmed. Three chart EAs, four scheduled tasks, two scanner processes and two order-submission worker processes remain. The flat snapshot is momentary and can change.
-- The 90-day candidate dates (10 December 2026–19 April 2027; reviews 22 January and 5 March) are provisional. Headway's exact 2026–27 holiday schedule and instrument sessions/UTC offsets have not been verified.
-- XAGUSD is currently ineligible at the sampled stop geometry: estimated 0.01-lot loss $1.85 exceeds the $1.10811 risk cap; the sampled spread cost was $0.80. XAUUSD only passed diagnostic near-floor OrderChecks; actual structural setup stops must pass per-signal checks. No metal order was sent.
-- No experimental order has been authorized or submitted, and no actual strategy profitability or expectancy has been measured.
+- The 90-session candidate dates, 10 December 2026–19 April 2027, and day-30/day-60 reviews, 22 January and 5 March, remain provisional. Weekly Quote/Trade sessions for all five symbols were read from MT5 Symbol Specification in broker server time; the exact 2026–27 holiday schedule and server UTC/DST offset remain unverified, so the calendar and build must be rebound before final approval. See the session table in the [final readiness report](FINAL_ENROLLMENT_READINESS_20261209.md). Headway's public holiday guidance is general, not a substitute for the account-specific dated calendar ([MT5 session guide](https://hw.online/faq/metatrader-5-trading-hours-guide-market-sessions-server-time/), [Headway holiday guidance](https://hw.online/faq/forex-market-holiday-schedule-christmas/)).
+- Metal eligibility is signal-specific. At the refreshed sample, minimum-volume 1-ATR risk exceeded the 0.10% per-trade ceiling for both XAUUSD and XAGUSD. Minimum-stop-geometry checks do not establish a valid strategy stop; no metal trade was eligible. FX illustrative one-ATR calculations fit below the cap, but each actual structural stop, spread, margin and protection must pass a fresh per-signal check. See the exact instrument diagnostics in the [final readiness report](FINAL_ENROLLMENT_READINESS_20261209.md).
+- The schedule and binary must be regenerated if the verified start date differs. Current candidate remains hard-disarmed and cannot be activated by changing an input preset.
+- No experimental order has been authorized or submitted. There is no actual strategy performance result; profitability remains unproven.
 
-## Decision
+## Current operator state
 
-Keep the package disarmed and unattached. Do not suspend local bots without fresh authorization after remote access is understood. Require exclusive account use, a fresh flat-account and broker-spec preflight, a verified 90-day calendar, exact final hashes, and separate final demo-order authorization before activation. Live trading remains disabled.
+The maintenance profile is the terminal startup profile; the old EAs, tasks and workers remain isolated. Keep that state while the activation decision is pending. Do not restore the old automation until the experiment ends and all TRB1 exposure has been reconciled. Do not attach or arm the candidate. Final demo-order activation still requires a separate explicit approval after calendar verification and exact-build review. Live trading remains disabled.
 
-See [the enrollment review](ENROLLMENT_REVIEW.md), [the sanitized build receipt](ENROLLMENT_CANDIDATE.json), [the holdout amendment](HOLDOUT_AMENDMENT.md), [the protocol](PROTOCOL.md), and [the installation runbook](INSTALL_RUNBOOK.md).
+See [the final readiness report](FINAL_ENROLLMENT_READINESS_20261209.md), [the sanitized build receipt](ENROLLMENT_CANDIDATE.json), [the holdout amendment](HOLDOUT_AMENDMENT.md), [the protocol](PROTOCOL.md) and [the installation runbook](INSTALL_RUNBOOK.md).

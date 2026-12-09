@@ -1,5 +1,7 @@
 # Existing Headway-Demo run-long isolation procedure
 
+> **Execution update (9 December 2026):** The procedure below was written before final authorization and is retained as the control record. Its initial statement that preconditions had not been demonstrated is superseded: laptop-only account use was confirmed, flatness and backup were verified, then local EAs/tasks/workers were isolated. MT5 stayed connected with global Algo Trading off and the EA-free maintenance profile after restart. See [final readiness evidence](FINAL_ENROLLMENT_READINESS_20261209.md). Do not rerun the suspension sequence during this held isolation.
+
 **Status:** conditionally approved by the operator on 9 December 2026. Run-long suspension is authorized only after a fresh inventory, a verified exclusive account, a flat account, and a complete private backup. Those conditions have not yet been demonstrated, so no bot, task, chart, terminal setting, or account exposure has been changed.
 
 ## Reconciled local inventory

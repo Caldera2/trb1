@@ -20,6 +20,47 @@ if HAS_MT5:
 
 @unittest.skipUnless(HAS_MT5, "The MT5 demo maintenance controller requires Windows and MetaTrader5.")
 class DemoConnectivityTest(unittest.TestCase):
+    def test_terminal_startup_wait_allows_authentication_delay(self):
+        self.assertGreaterEqual(maintenance.TERMINAL_STARTUP_TIMEOUT_SECONDS, 60)
+
+    def test_maintenance_profile_is_persisted_for_terminal_restart(self):
+        with TemporaryDirectory() as temp:
+            data = Path(temp)
+            config = data / "config"
+            config.mkdir()
+            common = config / "common.ini"
+            common.write_text("[Charts]\nProfileLast=old_profile\n[Experts]\nEnabled=1\n", encoding="utf-16")
+            maintenance.set_profile_name(data, "maintenance_run")
+            self.assertEqual(maintenance.profile_name(data), "maintenance_run")
+
+    def test_prepare_isolation_leaves_disarmed_and_submits_no_order(self):
+        proof = {"tests": {}}
+        with (TemporaryDirectory() as temp,
+              patch.object(maintenance, "suspend") as suspend,
+              patch.object(maintenance, "maintenance_profile") as profile,
+              patch.object(maintenance, "launch", return_value={"connected": True, "algo": False}) as launch,
+              patch.object(maintenance, "guard_isolated") as guard,
+              patch.object(maintenance, "all_empty") as empty,
+              patch.object(maintenance, "atomic"),
+              patch.object(maintenance.mt5, "order_send") as order_send):
+            directory = Path(temp)
+            (directory / "config").mkdir()
+            (directory / "config" / "common.ini").write_text(
+                "[Charts]\nProfileLast=old_profile\n", encoding="utf-16")
+            run = {"terminal_changed": False, "data": str(directory), "maintenance": "maintenance_run"}
+            maintenance.prepare_disarmed_isolation(run, directory, directory / "maintenance.json", proof)
+        suspend.assert_called_once()
+        profile.assert_called_once_with(run)
+        launch.assert_called_once_with(run, directory, "prepare_disarmed", arm=False, verify_algo=False)
+        guard.assert_called_once_with(run)
+        empty.assert_called_once_with(run)
+        order_send.assert_not_called()
+        self.assertTrue(run["terminal_changed"])
+        self.assertTrue(proof["maintenance_started"])
+        self.assertEqual(proof["status"], "maintenance_profile_ready_waiting_for_global_switch_off")
+        self.assertFalse(proof["global_switch_off_verified"])
+        self.assertEqual(proof["order_submission"], "not_called")
+
     def test_confirmed_network_fault_requires_disconnect_and_same_protected_position(self):
         original = SimpleNamespace(identifier=1, symbol="EURUSD", magic=9, volume=.01, sl=1.085, tp=1.090)
         changed = SimpleNamespace(**(vars(original) | {"sl": 1.084}))

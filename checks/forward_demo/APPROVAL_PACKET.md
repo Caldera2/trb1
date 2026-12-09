@@ -1,12 +1,14 @@
 # TRB1 V4.2 Forward Demo — Final Preparation Review
 
+> **Historical approval packet.** Its earlier account snapshot, old review hashes, and claim that local bots remained active predate the authorized isolation. For current isolation evidence, exact disarmed candidate hashes and blockers, use [the final enrollment readiness report](FINAL_ENROLLMENT_READINESS_20261209.md) and [candidate receipt](ENROLLMENT_CANDIDATE.json). Activation still requires a verified Headway calendar and separate final order approval.
+
 **Holdout amendment:** approved on 9 December 2026.
 
 **Build status:** compiled, independent detectors Active in the experimental copy, but disarmed.
 
 **Activation:** NO-GO until current account isolation, complete backup, exact 90-date run plan, and separate final approval are verified. No order was submitted and no live trading is enabled.
 
-> **Current enrollment update (9 December 2026):** A private, exact-account-bound candidate and five presets have now been compiled with execution hard-disabled. The complete backup is verified, but local EAs/tasks/workers remain running and remote account access is unknown. The 90-day Headway calendar is still provisional. This packet's review-build hashes and earlier account snapshot below are historical; use the current [enrollment review](ENROLLMENT_REVIEW.md) and [sanitized candidate receipt](ENROLLMENT_CANDIDATE.json) for the exact current build and NO-GO decision.
+> **Superseded note:** Local bots/tasks/workers are now isolated after fresh user confirmation and a verified post-restart check. The calendar is still provisional. Use the final readiness report for current state.
 
 ## Frozen scope and experimental settings
 
