@@ -1,4 +1,4 @@
-from datetime import date, timedelta
+from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import sys
@@ -9,32 +9,35 @@ from types import SimpleNamespace
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from trb1_forward_plan import (EXECUTION_COST_RESERVE, PORTFOLIO_RISK_PERCENT,
                                DAILY_LOSS_PERCENT, SYMBOLS, TRADE_RISK_PERCENT,
-                               approval, disarmed_candidate, run_magics, utc)
+                               CAPITAL_ALLOCATION_PERCENT, MAX_MARGIN_UTILIZATION_PERCENT,
+                               CALENDAR_POLICY, approval, disarmed_candidate,
+                               policy_bindings, run_magics, utc)
 from trb1_forward_collect import CollectionError, aggregate, require_collection_date
 from build_trb1_forward_demo import inputs_for
 
 
 def approved_plan():
-    days = []
-    current = date(2026, 12, 10)
-    full_closures = {date(2026, 12, 25), date(2027, 1, 1), date(2027, 3, 26)}
-    while len(days) < 90:
-        if current.weekday() < 5 and current not in full_closures:
-            days.append(current.isoformat())
-        current += timedelta(days=1)
-    offsets = {day: (180 if date.fromisoformat(day) >= date(2027, 3, 28) else 120) for day in days}
+    start = datetime(2026, 12, 10, 0, tzinfo=timezone.utc)
+    end = start + timedelta(days=180)
+    calendar_binding, risk_hash = policy_bindings()
     return {
-        "schema_version": 2, "status": "approved", "authorize_demo_orders": True,
+        "schema_version": 3, "status": "approved", "authorize_demo_orders": True,
         "authorize_outcome_access": True, "exclusive_account_confirmed": True,
         "server": "Headway-Demo", "demo_login": 123456, "terminal_data_path": r"C:\MT5\Data",
         "approval_reference": "test-only", "run_id": "test-forward-01",
-        "start_utc": "2026-12-09T22:00:00Z",
-        "end_utc": "2027-04-19T21:00:00Z",
-        "broker_dates": days, "broker_utc_offsets_minutes": offsets,
+        "start_utc": start.isoformat().replace("+00:00", "Z"),
+        "end_utc": end.isoformat().replace("+00:00", "Z"),
+        "absolute_deadline_utc": end.isoformat().replace("+00:00", "Z"),
+        "calendar_policy": CALENDAR_POLICY,
+        "calendar_policy_binding_sha256": calendar_binding["binding_sha256"],
+        "capital_risk_config_sha256": risk_hash,
+        "calendar_verified": False, "calendar_status": "rolling_evidence_required",
         "symbols": list(SYMBOLS),
         "risk_limits": {"per_trade_percent_by_symbol": dict(TRADE_RISK_PERCENT),
                         "aggregate_open_percent": PORTFOLIO_RISK_PERCENT,
-                        "daily_loss_percent": DAILY_LOSS_PERCENT},
+                        "daily_loss_percent": DAILY_LOSS_PERCENT,
+                        "capital_allocation_percent": CAPITAL_ALLOCATION_PERCENT,
+                        "maximum_aggregate_margin_percent": MAX_MARGIN_UTILIZATION_PERCENT},
         "execution_cost_reserve": EXECUTION_COST_RESERVE,
         "safety_limits": {"max_drawdown_percent": 5.0, "max_consecutive_losses": 3},
     }
@@ -75,7 +78,7 @@ class ForwardPlanTest(unittest.TestCase):
             self.assertEqual(len(digest), 64)
             plan["risk_limits"]["per_trade_percent_by_symbol"]["XAGUSD"] = 0.20
             path.write_text(json.dumps(plan), encoding="utf-8")
-            with self.assertRaisesRegex(ValueError, "0.10/0.40 percent limits"):
+            with self.assertRaisesRegex(ValueError, "symbol-specific 0.10/0.40"):
                 approval(path)
 
     def test_disarmed_candidate_binds_exact_demo_without_authorizing_orders(self):
@@ -85,7 +88,7 @@ class ForwardPlanTest(unittest.TestCase):
             plan.update(status="prepared_not_approved", authorize_demo_orders=False,
                         authorize_outcome_access=False, exclusive_account_confirmed=False,
                         candidate_reference="candidate-only", calendar_verified=False,
-                        calendar_status="provisional_unverified_headway_2026_2027")
+                        calendar_status="rolling_evidence_required")
             path.write_text(json.dumps(plan), encoding="utf-8")
             candidate, digest = disarmed_candidate(path)
             self.assertEqual(candidate["demo_login"], 123456)
@@ -104,7 +107,7 @@ class ForwardPlanTest(unittest.TestCase):
                         candidate_reference="candidate-only", calendar_verified=True,
                         calendar_status="verified")
             path.write_text(json.dumps(plan), encoding="utf-8")
-            with self.assertRaisesRegex(ValueError, "unverified-calendar"):
+            with self.assertRaisesRegex(ValueError, "rolling-calendar evidence gate"):
                 disarmed_candidate(path)
 
     def test_incomplete_or_pre_amendment_approval_is_rejected(self):
@@ -128,7 +131,7 @@ class ForwardPlanTest(unittest.TestCase):
             plan["start_utc"] = "2028-02-01T00:00:00Z"
             plan["end_utc"] = "2028-09-15T00:00:00Z"
             path.write_text(json.dumps(plan), encoding="utf-8")
-            with self.assertRaisesRegex(ValueError, "replacement holdout"):
+            with self.assertRaisesRegex(ValueError, "replacement sealed holdout"):
                 approval(path)
 
     def test_utc_parser_requires_explicit_zero_offset(self):
@@ -146,8 +149,10 @@ class ForwardPlanTest(unittest.TestCase):
         from datetime import datetime, timezone
         plan = approved_plan()
         with tempfile.TemporaryDirectory() as temp:
-            dataset = aggregate(Path(temp), plan, SimpleNamespace(positions_get=lambda: []),
-                                SimpleNamespace(currency="USD"),
+            dataset = aggregate(Path(temp), plan,
+                                SimpleNamespace(positions_get=lambda: [], orders_get=lambda: []),
+                                SimpleNamespace(currency="USD", equity=10000.0, balance=10000.0,
+                                                 margin_free=10000.0, margin=0.0, margin_initial=0.0),
                                 datetime(2027, 1, 4, tzinfo=timezone.utc), "a" * 64)
         self.assertEqual(dataset["approval_sha256"], "a" * 64)
         self.assertEqual(dataset["source"], "headway_demo")
