@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "status": "not_approved",
   "authorize_demo_orders": false,
   "authorize_outcome_access": false,
@@ -11,9 +11,34 @@
   "run_id": "replace-with-a-new-run-id",
   "start_utc": "",
   "end_utc": "",
-  "broker_dates": [],
-  "broker_utc_offsets_minutes": {},
-  "symbols": ["EURUSD", "GBPUSD", "USDJPY", "XAUUSD", "XAGUSD"],
+  "absolute_deadline_utc": "",
+  "calendar_policy": {
+    "version": "headway-rolling-calendar-v1",
+    "eligible_broker_days": 90,
+    "maximum_duration_calendar_days": 180,
+    "unknown_weekdays": "counted_entries_blocked",
+    "exclusion": "confirmed_official_broker_wide_full_closure_only",
+    "day_30_review_after_counted_days": 30,
+    "day_60_review_after_counted_days": 60,
+    "clock_skew_tolerance_seconds": 90,
+    "daily_lease_ttl_seconds": 15,
+    "official_notice_max_age_hours": 24,
+    "calendar_journal": "sha256_hash_chain_v1",
+    "official_notice_poll_seconds": 300,
+    "closure_proof": "official_all_symbols_and_all_registered_windows",
+    "entry_calendar_evidence": "five_symbol_sessions_and_nonempty_eligible_window_symbols"
+  },
+  "calendar_policy_binding_sha256": "",
+  "capital_risk_config_sha256": "",
+  "calendar_verified": false,
+  "calendar_status": "rolling_evidence_required",
+  "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD",
+    "XAGUSD"
+  ],
   "risk_limits": {
     "per_trade_percent_by_symbol": {
       "EURUSD": 0.1,
@@ -23,7 +48,9 @@
       "XAGUSD": 0.4
     },
     "aggregate_open_percent": 0.5,
-    "daily_loss_percent": 1.0
+    "daily_loss_percent": 1.0,
+    "capital_allocation_percent": 10.0,
+    "maximum_aggregate_margin_percent": 10.0
   },
   "execution_cost_reserve": {
     "maximum_adverse_deviation_points": 20,

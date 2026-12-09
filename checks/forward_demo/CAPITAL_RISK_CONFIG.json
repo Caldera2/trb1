@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "scope": "forward_demo_only",
+  "account_currency": "USD",
+  "dynamic_trading_capital_percent_of_current_equity": 10.0,
+  "maximum_aggregate_margin_percent_of_current_equity": 10.0,
+  "per_trade_stop_risk_percent_of_current_equity": {
+    "EURUSD": 0.1,
+    "GBPUSD": 0.1,
+    "USDJPY": 0.1,
+    "XAUUSD": 0.4,
+    "XAGUSD": 0.4
+  },
+  "maximum_aggregate_open_stop_risk_percent": 0.5,
+  "daily_loss_stop_percent": 1.0,
+  "peak_equity_drawdown_stop_percent": 5.0,
+  "consecutive_loss_stop": 3,
+  "maximum_positions_and_pending_orders_per_symbol": 1,
+  "maximum_positions_and_pending_orders_total": 3,
+  "maximum_completed_entries_per_session": 0,
+  "broker_side_sl_required": true,
+  "broker_side_tp_required": true,
+  "pending_order_expiration": "ORDER_TIME_DAY",
+  "cost_reserve": {
+    "maximum_adverse_deviation_points": 20,
+    "spread_reserve": "max(current_observed_full_spread, configured_symbol_spread_ceiling)",
+    "round_trip_commission_usd_per_lot": 3.0,
+    "configured_max_spread_points": {
+      "EURUSD": 40,
+      "GBPUSD": 40,
+      "USDJPY": 40,
+      "XAUUSD": 85,
+      "XAGUSD": 45
+    }
+  },
+  "execution_state": "hard_disarmed_until_separate_final_activation_approval"
+}
