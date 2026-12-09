@@ -10,6 +10,7 @@ from types import SimpleNamespace
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import trb1_forward_control as control
 from trb1_forward_plan import SYMBOLS, run_magics
+from trb1_calendar import write_runtime_lease
 
 
 def plan():
@@ -260,6 +261,27 @@ class ForwardSupervisorTest(unittest.TestCase):
         self.assertFalse(control.lease_is_fresh(line.replace(p["run_id"], "other-run"), p, proof, now=100))
         self.assertFalse(control.lease_is_fresh("malformed", p, proof, now=100))
 
+    def test_non_authorizing_calendar_lease_fixture_generates_renews_and_expires(self):
+        p, proof = plan(), "e" * 64
+        decision={"entry_allowed":True,"broker_date":"2026-12-09","offset_minutes":120,
+                  "run_id":p["run_id"],"demo_login":p["demo_login"],
+                  "approval_sha256":proof,"policy_sha256":"f"*64,"record_sha256":"a"*64}
+        with tempfile.TemporaryDirectory() as temp:
+            path=Path(temp)/"calendar_EURUSD.txt"
+            write_runtime_lease(path,run_id=p["run_id"],login=p["demo_login"],
+                approval_sha256=proof,policy_sha256="f"*64,decision=decision,
+                broker_date="2026-12-09",offset_minutes=120,now_epoch=100,symbol="EURUSD")
+            first=path.read_text()
+            write_runtime_lease(path,run_id=p["run_id"],login=p["demo_login"],
+                approval_sha256=proof,policy_sha256="f"*64,decision=decision,
+                broker_date="2026-12-09",offset_minutes=120,now_epoch=103,symbol="EURUSD")
+            renewed=path.read_text()
+            self.assertNotEqual(first,renewed)
+            fields=renewed.strip().split("|")
+            self.assertEqual(fields[7],"103")
+            self.assertLessEqual(118-int(fields[7]),15)
+            self.assertGreater(119-int(fields[7]),15)
+
     def test_os_supervisor_lock_releases_even_when_lock_file_remains(self):
         with tempfile.TemporaryDirectory() as temp:
             lock = Path(temp) / "supervisor.lock"
@@ -293,12 +315,19 @@ class ForwardSupervisorTest(unittest.TestCase):
 
     def test_windows_sync_parser_rejects_local_cmos_and_stale_sources(self):
         now=datetime(2026,12,9,17,tzinfo=timezone.utc)
-        valid="Source: time.windows.com\nLast Successful Sync Time: 12/09/2026 10:00:00 AM\n"
+        valid="Leap Indicator: 0(no warning)\nStratum: 3 (secondary reference - syncd by (S)NTP)\nSource: time.windows.com\nLast Successful Sync Time: 12/09/2026 10:00:00 AM\n"
         self.assertTrue(control.parse_w32tm_status(valid,now)["verified"])
-        local="Source: Local CMOS Clock\nLast Successful Sync Time: 12/09/2026 10:00:00 AM\n"
+        local="Leap Indicator: 3(not synchronized)\nStratum: 0 (unspecified)\nSource: Local CMOS Clock\nLast Successful Sync Time: 12/09/2026 10:00:00 AM\n"
         self.assertFalse(control.parse_w32tm_status(local,now)["verified"])
-        stale="Source: time.windows.com\nLast Successful Sync Time: 12/01/2026 10:00:00 AM\n"
+        stale="Leap Indicator: 0(no warning)\nStratum: 3 (secondary reference - syncd by (S)NTP)\nSource: time.windows.com\nLast Successful Sync Time: 12/01/2026 10:00:00 AM\n"
         self.assertFalse(control.parse_w32tm_status(stale,now)["verified"])
+
+    def test_windows_sync_parser_rejects_recent_timestamp_when_service_is_unsynchronized(self):
+        now=datetime(2026,12,9,17,tzinfo=timezone.utc)
+        output="Leap Indicator: 3(not synchronized)\nStratum: 0 (unspecified)\nSource: time.windows.com,0x9\nLast Successful Sync Time: 12/09/2026 04:23:22 PM\n"
+        result=control.parse_w32tm_status(output,now)
+        self.assertFalse(result["verified"])
+        self.assertEqual(result["reason"],"windows_time_service_unsynchronized")
 
 
 if __name__ == "__main__":

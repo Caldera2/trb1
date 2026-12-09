@@ -23,6 +23,10 @@ MAX_CLOCK_SKEW_SECONDS = 90
 MAX_OFFICIAL_CHECK_AGE = timedelta(hours=24)
 MAX_SESSION_SPEC_AGE = timedelta(days=7)
 MAX_RUNTIME_LEASE_AGE_SECONDS = 15
+SESSION_SPEC_SOURCES = frozenset({
+    "MT5 SymbolInfoSessionQuote/SymbolInfoSessionTrade",
+    "MT5 Market Watch Specification dialog",
+})
 GENESIS = "0" * 64
 
 
@@ -117,6 +121,8 @@ def evaluate_day(evidence: dict, *, expected_run: str, expected_login: int,
         blockers.append("server_wall_clock_unavailable")
 
     ntp = evidence.get("ntp")
+    if not isinstance(ntp, dict) or ntp.get("verified") is not True:
+        blockers.append("system_clock_sync_unverified")
     try:
         ntp_source = str(ntp["source"]).strip()
         synced = _time(ntp["last_successful_sync_utc"])
@@ -149,7 +155,7 @@ def evaluate_day(evidence: dict, *, expected_run: str, expected_login: int,
             item = sessions[symbol]
             try:
                 verified = _time(item["verified_utc"])
-                if item.get("source") != "MT5 SymbolInfoSessionQuote/SymbolInfoSessionTrade":
+                if item.get("source") not in SESSION_SPEC_SOURCES:
                     raise CalendarError("unsupported session source")
                 for key in ("quote_session_sha256", "trade_session_sha256"):
                     if not isinstance(item.get(key), str) or len(item[key]) != 64:
@@ -229,6 +235,7 @@ def evaluate_day(evidence: dict, *, expected_run: str, expected_login: int,
             for symbol in SYMBOLS
         } if isinstance(sessions, dict) and set(sessions) == set(SYMBOLS) else {},
         "ntp_source": ntp.get("source") if isinstance(ntp, dict) else None,
+        "ntp_verified": ntp.get("verified") is True if isinstance(ntp, dict) else False,
         "ntp_last_successful_sync_utc": ntp.get("last_successful_sync_utc") if isinstance(ntp, dict) else None,
         "system_utc": system_utc.isoformat(),
         "fresh_server_timestamp_utc": server_utc.isoformat(),

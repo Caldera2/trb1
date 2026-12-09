@@ -23,7 +23,7 @@ class RollingCalendarTest(unittest.TestCase):
             "offset_minutes": 120, "system_utc": observed,
             "fresh_server_timestamp_utc": observed,
             "broker_server_wall_time": (now.replace(tzinfo=None) + timedelta(minutes=120)).isoformat(),
-            "ntp": {"source": "time.windows.com", "last_successful_sync_utc":
+            "ntp": {"verified": True, "source": "time.windows.com", "last_successful_sync_utc":
                     (now-timedelta(hours=1)).isoformat().replace("+00:00", "Z")},
             "headway_notice_check": {
                 "source_url": "https://hw.online/company-news/company/",
@@ -59,6 +59,16 @@ class RollingCalendarTest(unittest.TestCase):
         self.assertTrue(result["entry_allowed"])
         self.assertEqual(result["offset_minutes"], 120)
 
+    def test_fresh_read_only_mt5_specification_dialog_is_accepted_as_session_evidence(self):
+        now = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)
+        evidence = self.evidence(now)
+        for item in evidence["symbol_sessions"].values():
+            item["source"] = "MT5 Market Watch Specification dialog"
+        result = evaluate_day(evidence, expected_run="test-run-01",
+            expected_login=123456, approval_sha256="a"*64, policy_sha256="b"*64, now=now)
+        self.assertTrue(result["entry_allowed"])
+        self.assertEqual(set(result["session_spec_hashes"]), set(SYMBOLS))
+
     def test_clock_skew_or_unannounced_offset_change_blocks_entries(self):
         now = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)
         evidence = self.evidence(now, offset_minutes=180)
@@ -69,6 +79,15 @@ class RollingCalendarTest(unittest.TestCase):
         self.assertIn("server_offset_disagrees_with_fresh_clock", result["blockers"])
         self.assertIn("offset_change_lacks_official_evidence", result["blockers"])
         self.assertFalse(result["offset_verified"])
+
+    def test_recent_sync_timestamp_without_verified_windows_sync_blocks_entries(self):
+        now = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)
+        evidence = self.evidence(now)
+        evidence["ntp"]["verified"] = False
+        result = evaluate_day(evidence, expected_run="test-run-01",
+            expected_login=123456, approval_sha256="a"*64, policy_sha256="b"*64, now=now)
+        self.assertFalse(result["entry_allowed"])
+        self.assertIn("system_clock_sync_unverified", result["blockers"])
 
     def test_offset_change_needs_dated_official_evidence_and_can_then_become_baseline(self):
         now = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)

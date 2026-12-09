@@ -557,6 +557,18 @@ def parse_w32tm_status(output,now=None):
             key,value=line.split(":",1)
             fields[key.strip().lower()]=value.strip()
     source=fields.get("source","")
+    leap_raw=fields.get("leap indicator","").split("(",1)[0].strip()
+    stratum_raw=fields.get("stratum","").split("(",1)[0].strip().split()[0:1]
+    try:
+        leap_indicator=int(leap_raw)
+        stratum=int(stratum_raw[0])
+    except (ValueError,IndexError):
+        return {"verified":False,"reason":"windows_time_sync_state_unreadable",
+                "source":source or None,"leap_indicator":leap_raw or None,
+                "stratum":stratum_raw[0] if stratum_raw else None}
+    if leap_indicator!=0 or not 1<=stratum<=15:
+        return {"verified":False,"reason":"windows_time_service_unsynchronized",
+                "source":source or None,"leap_indicator":leap_indicator,"stratum":stratum}
     raw=fields.get("last successful sync time","")
     if not source or source.lower() in {"local cmos clock","free-running system clock","unsynchronized"}:
         return {"verified":False,"reason":"trusted_windows_time_source_unavailable","source":source or None}
@@ -571,7 +583,8 @@ def parse_w32tm_status(output,now=None):
     if synced is None or not timedelta(0)<=now-synced<=MAX_OFFICIAL_CHECK_AGE:
         return {"verified":False,"reason":"windows_time_sync_stale_or_unreadable","source":source,
                 "last_successful_sync":raw or None}
-    return {"verified":True,"source":source,"last_successful_sync_utc":synced.isoformat()}
+    return {"verified":True,"source":source,"last_successful_sync_utc":synced.isoformat(),
+            "leap_indicator":leap_indicator,"stratum":stratum}
 
 
 _TIME_SYNC_CACHE={"checked_monotonic":0.0,"result":{"verified":False}}
