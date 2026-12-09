@@ -1,6 +1,6 @@
 # Disarmed Build Validation
 
-> The entries below the latest dated section preserve prior review receipts. The current prepared candidate is the **9 December 2026 final-preparation build** near the end of this file; earlier Shadow-mode binaries are historical and not the current experimental config.
+> The entries below preserve prior review receipts. The current prepared candidate is the **9 December 2026 account-bound, hard-disarmed enrollment build** documented in [ENROLLMENT_REVIEW.md](ENROLLMENT_REVIEW.md) and [ENROLLMENT_CANDIDATE.json](ENROLLMENT_CANDIDATE.json). Earlier entries are historical snapshots.
 
 **Status:** local review build only. No demo order submission or installation into the operating terminal. Separate no-order portfolio and daily-risk fixtures ran only in the dedicated portable Strategy Tester.
 
@@ -94,4 +94,12 @@ Focused cadence, plan, report, and supervisor pytest regression passed **42 test
 
 ### Account and activation state
 
-The read-only snapshot at 9 December 2026 08:47 UTC observed demo identity and flat inventory at that instant, but three existing chart EAs, four enabled tasks, and four running order-capable worker processes remained. No backup or suspension occurred. The candidate is not approved to place orders. Build an exact account-bound package only after a fresh verified inventory, complete backup, stable flatness, exclusive access for the entire run, finalized 90 Headway open dates, and separate final activation approval. Live trading remains disabled.
+The read-only snapshot at 9 December 2026 08:47 UTC observed demo identity and flat inventory at that instant, but three existing chart EAs, four enabled tasks, and four running order-capable worker processes remained. No backup or suspension occurred. This was an earlier snapshot; the final enrollment review below supersedes its account and backup state. Live trading remains disabled.
+
+## 9 December 2026 account-bound disarmed enrollment candidate
+
+An exact account-bound candidate was generated from the existing Headway-Demo identity and compiled privately at `.validation/forward-account-bound-disarmed-final-20261209/`. It was not installed or attached. It has no order authority: the compiled constant is `FD_EXECUTION_AUTHORIZED=false`; all presets set `InpForwardEnabled=false` and `InpV3AllowDemo=false`. The user asked to keep local bots running and could not confirm remote access, so this is not an activation-ready build. Its calendar remains explicitly unverified.
+
+MetaEditor result: **0 errors, 0 warnings**. The build manifest verifies 22 artifact/source hashes and ten frozen strategy-source pins. The sanitized public receipt lists the EA and five preset hashes in [ENROLLMENT_CANDIDATE.json](ENROLLMENT_CANDIDATE.json); the full account-bound settings, binary and compile receipt remain in the ignored local directory. The full inventory, backup integrity, risk calculations, metal eligibility and activation blockers are in [ENROLLMENT_REVIEW.md](ENROLLMENT_REVIEW.md).
+
+The account-bound candidate uses the same frozen strategy baseline and risk protections, with all 21 experimental detectors independently Active, all five instruments, `InpMaxTrades=0`, the four-model V4.2 routing treatment, 0.10% per-trade risk, 0.50% aggregate open risk, 1% daily loss, persistent 5% peak-equity drawdown and three-loss stop. No strategy source or Shadow configuration was changed.

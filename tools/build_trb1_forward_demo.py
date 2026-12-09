@@ -10,7 +10,7 @@ import shutil
 import subprocess
 import sys
 
-from trb1_forward_plan import ENGINE, HANDOVER, ROOT, SERVER, STRATEGY, SYMBOLS, approval, run_magics, utc
+from trb1_forward_plan import ENGINE, HANDOVER, ROOT, SERVER, STRATEGY, SYMBOLS, approval, disarmed_candidate, run_magics, utc
 
 
 def blob(rev, name):
@@ -91,14 +91,23 @@ def native_settings(ea, symbol_values, run):
     return "\n".join([*lines,"   return false;","}",""])
 
 
-def stage(directory, library, permit=None):
-    plan, key = approval(permit) if permit else ({}, "unapproved")
+def stage(directory, library, permit=None, disarmed_plan=None):
+    if permit and disarmed_plan:
+        raise ValueError("Choose either a disarmed candidate plan or a fully approved order plan.")
+    authorized = bool(permit)
+    account_bound = bool(permit or disarmed_plan)
+    if permit:
+        plan, key = approval(permit)
+    elif disarmed_plan:
+        plan, key = disarmed_candidate(disarmed_plan)
+    else:
+        plan, key = {}, "unapproved"
     run, login = plan.get("run_id", "review_only"), plan.get("demo_login", 0)
-    first = int(utc(plan["start_utc"]).timestamp()) if permit else 0
-    last = int(utc(plan["end_utc"]).timestamp()) if permit else 0
+    first = int(utc(plan["start_utc"]).timestamp()) if account_bound else 0
+    last = int(utc(plan["end_utc"]).timestamp()) if account_bound else 0
     first_broker = (int((datetime.fromisoformat(plan["broker_dates"][0]).replace(tzinfo=timezone.utc) -
                          timedelta(minutes=plan["broker_utc_offsets_minutes"][plan["broker_dates"][0]])).timestamp())
-                    if permit else 0)
+                    if account_bound else 0)
     days = "," + ",".join(d.replace("-", ".") for d in plan.get("broker_dates", [])) + ","
     names = subprocess.check_output(["git", "ls-tree", "--name-only", STRATEGY], text=True, cwd=ROOT).splitlines()
     pins = {}
@@ -131,6 +140,7 @@ def stage(directory, library, permit=None):
     patch(directory/"ORB_V3_Signals.mqh","#endif\n","#include \"ORB_V42_Execution_Routing.mqh\"\n#endif\n")
     settings = native_settings(source, symbol_values, run)
     constants = (f'const long FD_LOGIN={login}, FD_START={first}, FD_END={last};\n'
+                 f'const bool FD_EXECUTION_AUTHORIZED={str(authorized).lower()};\n'
                  f'const string FD_RUN="{run}", FD_APPROVAL="{key}", FD_DATES="{days}";\n'
                  f'const string FD_DATA_PATH={json.dumps(plan.get("terminal_data_path",""))};\n')
     (directory/"TRB1_ForwardSettings.mqh").write_text(constants+settings, encoding="utf-8")
@@ -223,25 +233,30 @@ def stage(directory, library, permit=None):
           '   FDWrite("formation","detected",model,regime,direction,g_sessions[session].id,origin);\n'
           '   if(origin<=0 || entry<=0 || invalidation<=0) return;')
     patch(directory/"ORB_V31_Management.mqh", "HistorySelect(0,TimeCurrent()+60)","HistorySelect(FD_HISTORY_START,TimeCurrent()+60)")
-    if not permit:
-        # A review build has no live request path even if inputs are changed.
+    if not authorized:
+        # Review and account-bound preparation builds have no broker request
+        # path, even if a terminal input or stale lease is changed later.
         patch(engine, "   if(forward_gate!=\"\") return forward_gate;",
-              '   if(FD_LOGIN==0 || forward_gate!="") return "forward_review_only";')
+              '   if(!FD_EXECUTION_AUTHORIZED || forward_gate!="") return "forward_review_only";')
     for symbol, values in symbol_values.items():
         # Execution requires both an explicitly approved exact plan and the
         # external fresh-lease supervisor. The generic review build has neither.
-        values["InpForwardEnabled"]="true" if permit else "false"
-        values["InpV3AllowDemo"]="true" if permit else "false"
+        values["InpForwardEnabled"]="true" if authorized else "false"
+        values["InpV3AllowDemo"]="true" if authorized else "false"
         values["InpForwardActiveDetectors"]="true"
         p=directory/"presets"/f"{symbol}.set"
         p.parent.mkdir(exist_ok=True)
-        state="approved plan; supervisor lease still required" if permit else "review-only; disarmed"
+        state=("approved plan; supervisor lease still required" if authorized else
+               ("account-bound candidate; no order authority" if account_bound else "review-only; disarmed"))
         p.write_text(f"; TRB1 V4.2 experimental demo, {state}\n"+"\n".join(f"{k}={v}" for k,v in values.items())+"\n",encoding="utf-8")
     manifest=dict(strategy_baseline=STRATEGY,engineering_baseline=ENGINE,documentation_baseline=HANDOVER,
-                  run_id=run,profile="account_bound_disarmed" if permit else "review_only",
-                  detector_mode="independent_demo_active_disarmed" if not permit else "independent_demo_active_pending_lease",
-                  armed=False,
+                  run_id=run,profile=("approved_account_bound_pending_lease" if authorized else
+                                     ("account_bound_disarmed_candidate" if account_bound else "review_only")),
+                  detector_mode="independent_demo_active_disarmed" if not authorized else "independent_demo_active_pending_lease",
+                  account_bound=account_bound,execution_authorized=authorized,armed=False,
                   approval_sha256=key, frozen_sources=pins, symbols=list(SYMBOLS),
+                  calendar_status=plan.get("calendar_status","not_applicable"),
+                  calendar_verified=plan.get("calendar_verified",False),
                   opportunity_cadence=dict(max_trades_per_session=0,signal_timeframe="M5",
                       evaluation="each eligible newly closed M5 candle",one_open_position_or_pending_per_symbol=True,
                       max_simultaneous_positions_or_pending=3),
@@ -263,12 +278,16 @@ def main():
     for arg in ("output","editor","mql5"):
         parser.add_argument("--"+arg,type=Path,required=True)
     parser.add_argument("--approved-plan",type=Path)
+    parser.add_argument("--disarmed-plan",type=Path,
+                        help="Prepare an exact account-bound candidate with broker execution hard-disabled")
     args=parser.parse_args()
+    if args.approved_plan and args.disarmed_plan:
+        parser.error("Use one plan mode only.")
     path=args.output.resolve()
     if not path.is_relative_to((ROOT/".validation").resolve()):
         parser.error("Stage into a new repository .validation subdirectory.")
     path.mkdir(parents=True,exist_ok=False)
-    expert,manifest=stage(path,args.mql5.resolve(),args.approved_plan)
+    expert,manifest=stage(path,args.mql5.resolve(),args.approved_plan,args.disarmed_plan)
     log=path/"compile.log"
     subprocess.run([str(args.editor.resolve()),f"/compile:{expert}",f"/include:{path/'MQL5'}",f"/log:{log}"],
                    timeout=90,creationflags=subprocess.CREATE_NO_WINDOW if sys.platform=="win32" else 0,check=False)
@@ -276,8 +295,10 @@ def main():
     binary=expert.with_suffix(".ex5")
     if not binary.is_file() or "0 errors, 0 warnings" not in result:
         raise RuntimeError(result[-6000:])
+    sources=tuple(path.glob("ORB_*.mq5"))+tuple(path.glob("ORB_*.mqh"))
     manifest["sha256"]={item.relative_to(path).as_posix():sha256(item.read_bytes()).hexdigest()
-                        for item in (expert,binary,log,*(path/"presets").glob("*.set"),*path.glob("TRB1_*.mqh"))}
+                        for item in (expert,binary,log,*(path/"presets").glob("*.set"),
+                                     *path.glob("TRB1_*.mqh"),*sources)}
     manifest["sha256"]["tools/build_trb1_forward_demo.py"]=sha256(Path(__file__).read_bytes()).hexdigest()
     manifest["sha256"]["forward_demo/ORB_V42_Execution_Routing.mqh"]=sha256(
         (ROOT/"forward_demo/ORB_V42_Execution_Routing.mqh").read_bytes()).hexdigest()

@@ -73,3 +73,48 @@ def approval(path):
         if midnight + timedelta(days=1) <= start or midnight >= end:
             raise ValueError("A broker trading date does not intersect the approved UTC window.")
     return data, sha256(raw).hexdigest()
+
+
+def disarmed_candidate(path):
+    """Validate an account-bound preparation plan that cannot authorize orders."""
+    raw = path.read_bytes()
+    data = json.loads(raw)
+    if (data.get("schema_version") != 1 or data.get("status") != "prepared_not_approved" or
+            data.get("authorize_demo_orders") is not False or
+            data.get("authorize_outcome_access") is not False or
+            data.get("exclusive_account_confirmed") is not False or data.get("server") != SERVER or
+            type(data.get("demo_login")) is not int or not 0 < data["demo_login"] < 2**63 or
+            not isinstance(data.get("terminal_data_path"), str) or
+            not PureWindowsPath(data["terminal_data_path"]).is_absolute() or
+            not isinstance(data.get("candidate_reference"), str) or not data["candidate_reference"].strip()):
+        raise ValueError("A non-authorizing exact demo candidate plan is required.")
+    if data.get("symbols") != list(SYMBOLS) or data.get("risk_limits") != {
+            "per_trade_percent": RISK[0], "aggregate_open_percent": RISK[1], "daily_loss_percent": RISK[2]}:
+        raise ValueError("The exact five-symbol scope and 0.10/0.50/1.00 percent risk ceilings are required.")
+    if data.get("safety_limits") != {"max_drawdown_percent": SAFETY[0],
+                                      "max_consecutive_losses": SAFETY[1]}:
+        raise ValueError("The 5.00 percent peak-equity drawdown and three-loss stops must be exact.")
+    if data.get("calendar_verified") is not False or data.get("calendar_status") != "provisional_unverified_headway_2026_2027":
+        raise ValueError("The disarmed candidate must retain the explicit unverified-calendar gate.")
+    run_magics(data.get("run_id"))
+    start, end = utc(data["start_utc"]), utc(data["end_utc"])
+    if (start < EXPERIMENT_EARLIEST_START or not start < end or
+            not timedelta(89) <= end - start <= timedelta(180) or
+            start < REPLACEMENT_HOLDOUT_END and end > REPLACEMENT_HOLDOUT_START):
+        raise ValueError("Candidate dates must fit the immediate 90-day scope and avoid the replacement sealed holdout.")
+    days = data.get("broker_dates")
+    offsets = data.get("broker_utc_offsets_minutes")
+    if not isinstance(days, list) or any(type(d) is not str for d in days) or len(days) != 90 or sorted(set(days)) != days:
+        raise ValueError("Candidate requires exactly 90 distinct ascending dates.")
+    if not isinstance(offsets, dict) or set(offsets) != set(days) or any(
+            type(v) is not int or not -720 <= v <= 840 for v in offsets.values()):
+        raise ValueError("Candidate requires a provisional UTC offset for each date.")
+    for day in days:
+        calendar = date.fromisoformat(day)
+        if (calendar.isoformat() != day or calendar.weekday() >= 5 or calendar in KNOWN_FULL_CLOSE_DATES or
+                REPLACEMENT_HOLDOUT_START.date() <= calendar < REPLACEMENT_HOLDOUT_END.date()):
+            raise ValueError("Candidate dates must be weekdays outside known full closures and the sealed holdout.")
+        midnight = datetime.fromisoformat(day).replace(tzinfo=timezone.utc) - timedelta(minutes=offsets[day])
+        if midnight + timedelta(days=1) <= start or midnight >= end:
+            raise ValueError("A candidate date does not intersect the UTC window.")
+    return data, sha256(raw).hexdigest()

@@ -1,6 +1,6 @@
 # TRB1 Forward Demo — Installation and Runbook
 
-**Current package:** compiled, demo-only candidate for final review. It is disarmed, not bound to the user's account, and must remain detached. The holdout amendment is approved; final activation is not.
+**Current package:** compiled, exact-account-bound candidate with a hard-disabled execution path. It remains disarmed, uninstalled and unattached. The holdout amendment is approved; final activation is not. See the current [enrollment review](ENROLLMENT_REVIEW.md).
 
 ## 1. Refresh preflight and isolation
 
@@ -16,13 +16,13 @@ python tools/trb1_forward_control.py preflight --output 'C:\private\TRB1\preflig
 
 ## 2. Pin exact run dates and account
 
-The approved holdout amendment retires the affected original Dec 2026–May 2027 evidence and seals Mar–Aug 2028. The 10 Dec 2026–16 Apr 2027 90-open-date sequence is provisional because Headway's exact 2026–27 symbol sessions and holidays need verification. Refresh the five symbols' open sessions and server UTC offsets. Count only dates when at least one supported symbol is open; early close dates count only if a strategy window remains. If the proposed start is missed, regenerate all 90 dates, offsets, start/end, run ID, approvals, and build hashes.
+The approved holdout amendment retires the affected original Dec 2026–May 2027 evidence and seals Mar–Aug 2028. The private candidate schedule is 10 Dec 2026–19 Apr 2027, with day-30/day-60 reviews on 22 Jan and 5 Mar. These 90 dates and UTC offsets remain provisional because Headway's exact 2026–27 symbol sessions and holidays need verification. Refresh the five symbols' open sessions and server UTC offsets. Count only dates when at least one supported symbol is open; early close dates count only if a strategy window remains. If the proposed start is missed, regenerate all 90 dates, offsets, start/end, run ID, approvals, and build hashes.
 
 Complete a private copy of [APPROVAL_TEMPLATE.json](APPROVAL_TEMPLATE.json), binding exact Headway login and data path, run ID, inclusive start and exclusive end, 90 dates/offsets, risk limits, 5% drawdown, three-loss stop, per-symbol and portfolio caps, outcome access, and approval reference. This approval file requires a separate final authorization and must remain outside the repository.
 
 ## 3. Build and inspect without arming
 
-The reviewed artifact is in `.validation/forward-immediate-final-20261209/`. It has login `0`, `InpForwardEnabled=false`, and no run approval hash. Its experimental copy has all 21 detector modes Active while execution remains disarmed. Do not install this review package in the user's MT5 terminal.
+The current exact-account-bound but non-authorizing candidate is in `.validation/forward-account-bound-disarmed-final-20261209/`. It embeds the existing demo identity and data path privately, but has `FD_EXECUTION_AUTHORIZED=false`, `InpForwardEnabled=false`, and `InpV3AllowDemo=false`. Its experimental copy has all 21 detector modes Active while execution remains hard-disabled. Do not install or attach this candidate. If isolation and calendar gates later pass, regenerate and review the final approved build and all hashes before any installation.
 
 After the exact private plan and final activation decision are approved, create a fresh account-bound build:
 

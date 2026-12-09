@@ -7,7 +7,7 @@ import unittest
 from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from trb1_forward_plan import RISK, SYMBOLS, approval, run_magics, utc
+from trb1_forward_plan import RISK, SYMBOLS, approval, disarmed_candidate, run_magics, utc
 from trb1_forward_collect import CollectionError, aggregate, require_collection_date
 from build_trb1_forward_demo import inputs_for
 
@@ -69,6 +69,35 @@ class ForwardPlanTest(unittest.TestCase):
             path.write_text(json.dumps(plan), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "risk ceilings"):
                 approval(path)
+
+    def test_disarmed_candidate_binds_exact_demo_without_authorizing_orders(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "candidate.json"
+            plan = approved_plan()
+            plan.update(status="prepared_not_approved", authorize_demo_orders=False,
+                        authorize_outcome_access=False, exclusive_account_confirmed=False,
+                        candidate_reference="candidate-only", calendar_verified=False,
+                        calendar_status="provisional_unverified_headway_2026_2027")
+            path.write_text(json.dumps(plan), encoding="utf-8")
+            candidate, digest = disarmed_candidate(path)
+            self.assertEqual(candidate["demo_login"], 123456)
+            self.assertEqual(len(digest), 64)
+            plan["authorize_demo_orders"] = True
+            path.write_text(json.dumps(plan), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "non-authorizing"):
+                disarmed_candidate(path)
+
+    def test_candidate_must_keep_unverified_calendar_status_explicit(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "candidate.json"
+            plan = approved_plan()
+            plan.update(status="prepared_not_approved", authorize_demo_orders=False,
+                        authorize_outcome_access=False, exclusive_account_confirmed=False,
+                        candidate_reference="candidate-only", calendar_verified=True,
+                        calendar_status="verified")
+            path.write_text(json.dumps(plan), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "unverified-calendar"):
+                disarmed_candidate(path)
 
     def test_incomplete_or_pre_amendment_approval_is_rejected(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -97,6 +97,14 @@ class ForwardCadenceTest(unittest.TestCase):
         self.assertIn('"drawdown_halt"',control)
         self.assertIn('"consecutive_loss_halt"',control)
 
+    def test_account_bound_preparation_build_stays_hard_disarmed(self):
+        builder=(ROOT/"tools/build_trb1_forward_demo.py").read_text()
+        plan=(ROOT/"tools/trb1_forward_plan.py").read_text()
+        self.assertIn("--disarmed-plan",builder)
+        self.assertIn("FD_EXECUTION_AUTHORIZED={str(authorized).lower()}",builder)
+        self.assertIn('if(!FD_EXECUTION_AUTHORIZED || forward_gate!="")',builder)
+        self.assertIn('data.get("authorize_demo_orders") is not False',plan)
+
     def test_causal_history_warmup_uses_completed_prior_bars_only(self):
         adapter=(ROOT/"forward_demo/TRB1_Forward.mqh").read_text()
         self.assertIn("Bars(_Symbol,PERIOD_D1)<=lookback+1",adapter)

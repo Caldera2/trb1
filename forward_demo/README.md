@@ -2,14 +2,16 @@
 
 This is a disarmed, separate demo-experiment package based on strategy baseline `5852791`, engineering milestone `036fc6c`, and handover `2bb9300`. It does not alter the Shadow build, research registrations, original results, or `main`.
 
+> **Current enrollment review (9 December 2026):** The exact-account-bound candidate and five presets have been generated and compiled, with the execution path hard-disabled. It is not installed or attached. Activation is **NO-GO** because the user could not confirm remote/VPS access and asked to keep the local bots running; the 90-day Headway holiday/session calendar is also unverified. The fresh census found three chart EAs, four enabled scheduled tasks, two scanner workers and two order-submission workers. A 938-file private backup passed all SHA-256 checks. Read [the enrollment review](../checks/forward_demo/ENROLLMENT_REVIEW.md) and [the sanitized build receipt](../checks/forward_demo/ENROLLMENT_CANDIDATE.json) for current evidence and exact hashes. Older status statements below are historical unless they agree with that review.
+
 ## Current state
 
 - All 21 frozen ORB, SMC and ICT detectors and the five frozen instruments are retained. See the [strategy rules](../checks/research_readiness/handover/STRATEGIES.md) and [compatibility matrix](../checks/research_readiness/handover/COMPATIBILITY.md).
-- The pre-existing V4.2 package remains all-Shadow and is not changed. Only the separate experimental copy changes all 21 detectors to independently Active, and only after a run-specific approval; this gathers demo evidence and does not qualify or promote a strategy. The Restricted allowlist stays empty.
-- The review build has `InpForwardEnabled=false` and embeds login `0`; it cannot pass the account guard. No order was enabled or submitted. See the [local build manifest](../checks/forward_demo/REVIEW_BUILD_MANIFEST.json).
-- The current Headway-Demo account is shared with existing automation. The read-only preflight found it flat, but also found three attached chart EAs, four running/enabled scheduled tasks, and seven external worker processes. They were left untouched. The account therefore fails exclusive-isolation checks.
-- The December 2026–May 2027 holdout remains sealed under the current guards. A dated immediate-start amendment proposes retiring that interval as independent evidence and preregistering 1 March–31 August 2028 as a replacement untouched validation period. No date gate has been changed; explicit amendment approval is required first.
-- The proposed observation is fixed at 90 broker trading days with descriptive reviews at days 30 and 60. An immediate-start run cannot be built until the amendment is approved, the new dates are bound, and a new exact build is compiled.
+- The pre-existing V4.2 Shadow package is unchanged. The separate candidate has all 21 detectors independently Active, all five instruments, and an empty Restricted allowlist. This gathers exploratory evidence; it does not qualify or promote a strategy.
+- The exact-account-bound candidate is hard-disabled with `FD_EXECUTION_AUTHORIZED=false`, `InpForwardEnabled=false`, and `InpV3AllowDemo=false`. No order was submitted. The private build and exact preset hashes are recorded by the current [sanitized receipt](../checks/forward_demo/ENROLLMENT_CANDIDATE.json).
+- The latest read-only preflight at 10:11:32 UTC confirmed a flat Headway-Demo demo account at that instant, but found three attached chart EAs, four enabled tasks (two Running, two Ready), two scanner workers and two order-submission workers. Remote/VPS/mobile access is unknown. The user asked to keep local bots running, so isolation has not been established.
+- The 9 December amendment was approved: the original 1 Dec 2026–31 May 2027 interval is retired as untouched validation evidence for affected comparisons, and 1 March–31 August 2028 is the replacement sealed holdout. No replacement-holdout outcomes were accessed.
+- The candidate is fixed at 90 broker trading days, provisionally 10 Dec 2026–19 Apr 2027, with descriptive reviews at days 30 and 60. The exact Headway 2026–27 symbol sessions, holidays and UTC offsets are unverified, so these dates must be regenerated and rebound before activation.
 
 ## Files
 
@@ -69,4 +71,4 @@ For the proposed immediate-start route, review the [dated amendment](../checks/f
 
 ## Validation performed
 
-The review-only EA and a separately generated synthetic account-bound experiment build both compiled successfully with zero errors and warnings in the local MetaEditor. The latter used fake identity/path values, was never attached to MT5, and cannot authorize the actual account. Offline unit checks cover independent detector activation only in the separate approved copy, approval, holdout, dashboard reconciliation and rejection conditions. No execution, history export, bot suspension, or account mutation is part of this package preparation.
+The current exact-account-bound candidate compiled with zero errors and warnings and remains detached and hard-disarmed. The full offline unittest suite passed 70 tests; frozen-source regression and preset/hash checks passed. A prior native Strategy Tester fixture passed 17/17 controlled execution assertions, which is not broker-demo performance evidence. No actual orders were submitted, no history outcomes were accessed, and no bots were suspended. Current account state and blockers are detailed in the [enrollment review](../checks/forward_demo/ENROLLMENT_REVIEW.md).

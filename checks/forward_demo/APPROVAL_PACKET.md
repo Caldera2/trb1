@@ -6,6 +6,8 @@
 
 **Activation:** NO-GO until current account isolation, complete backup, exact 90-date run plan, and separate final approval are verified. No order was submitted and no live trading is enabled.
 
+> **Current enrollment update (9 December 2026):** A private, exact-account-bound candidate and five presets have now been compiled with execution hard-disabled. The complete backup is verified, but local EAs/tasks/workers remain running and remote account access is unknown. The 90-day Headway calendar is still provisional. This packet's review-build hashes and earlier account snapshot below are historical; use the current [enrollment review](ENROLLMENT_REVIEW.md) and [sanitized candidate receipt](ENROLLMENT_CANDIDATE.json) for the exact current build and NO-GO decision.
+
 ## Frozen scope and experimental settings
 
 | Setting | Prepared candidate |
