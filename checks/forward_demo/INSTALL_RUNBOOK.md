@@ -1,6 +1,6 @@
 # TRB1 Forward Demo — Installation and Runbook
 
-**Current package:** dynamic-capital and rolling-calendar candidate, hard-disabled, uninstalled and unattached. The holdout amendment is approved; final activation is not. On 10 December, preparation ran a read-only account/process preflight and a no-send calendar decision; it did not suspend bots, install files, attach the EA, start the supervisor, or submit orders. See [final operational readiness](FINAL_OPERATIONAL_READINESS_20261210.md) and [calendar validation](CALENDAR_VALIDATION.md).
+**Deployment status:** The previously reviewed hard-disarmed candidate remains separate and unchanged. The generation-approved artifact reviewed with this runbook is execution-capable but runtime-disarmed, uninstalled and unattached; final activation is not approved. On 10 December, preparation ran a read-only account/process preflight and a no-send calendar decision; it did not suspend bots, install files, attach the EA, start the supervisor, or submit orders. See [final operational readiness](FINAL_OPERATIONAL_READINESS_20261210.md) and [calendar validation](CALENDAR_VALIDATION.md).
 
 ## 1. Refresh preflight and isolation
 

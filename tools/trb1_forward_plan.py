@@ -129,7 +129,129 @@ def approval(path):
     if start < EXPERIMENT_EARLIEST_START:
         raise ValueError("Window is earlier than the approved immediate-start scope.")
     validate_calendar_plan(data)
-    return data, sha256(raw).hexdigest()
+    proof = sha256(raw).hexdigest()
+    artifact_fields = {
+        "artifact_generation_plan_path", "artifact_generation_plan_sha256",
+        "artifact_manifest_path", "artifact_manifest_sha256",
+        "artifact_binary_path", "artifact_binary_sha256", "artifact_preset_sha256s",
+    }
+    if artifact_fields.intersection(data):
+        if not artifact_fields.issubset(data):
+            raise ValueError("A final activation plan must bind the complete generated artifact and all five presets.")
+        _validate_artifact_activation_binding(data)
+        # The EA embeds the generation-plan digest. A separate final approval
+        # binds the exact artifact and is still required for this supervisor to
+        # issue that digest as a short-lived runtime lease.
+        data = data | {"_lease_approval_sha256": data["artifact_generation_plan_sha256"]}
+    return data, proof
+
+
+def _validate_prepared_candidate(data):
+    if data.get("symbols") != list(SYMBOLS) or data.get("risk_limits") != {
+            "per_trade_percent_by_symbol": TRADE_RISK_PERCENT,
+            "aggregate_open_percent": PORTFOLIO_RISK_PERCENT,
+            "daily_loss_percent": DAILY_LOSS_PERCENT,
+            "capital_allocation_percent": CAPITAL_ALLOCATION_PERCENT,
+            "maximum_aggregate_margin_percent": MAX_MARGIN_UTILIZATION_PERCENT} or data.get("execution_cost_reserve") != EXECUTION_COST_RESERVE:
+        raise ValueError("The exact symbol-specific 0.10/0.40 percent limits, shared 0.50/1.00 percent limits, and cost reserve are required.")
+    if data.get("safety_limits") != {"max_drawdown_percent": SAFETY[0],
+                                      "max_consecutive_losses": SAFETY[1]}:
+        raise ValueError("The 5.00 percent peak-equity drawdown and three-loss stops must be exact.")
+    if data.get("calendar_verified") is not False or data.get("calendar_status") != "rolling_evidence_required":
+        raise ValueError("The candidate must retain the explicit rolling-calendar evidence gate.")
+    run_magics(data.get("run_id"))
+    start = utc(data["start_utc"])
+    if start < EXPERIMENT_EARLIEST_START:
+        raise ValueError("Candidate start is earlier than the approved immediate-start scope.")
+    validate_calendar_plan(data)
+    if data.get("broker_dates") not in (None, []) or data.get("broker_utc_offsets_minutes") not in (None, {}):
+        raise ValueError("Rolling calendar candidates must not pin guessed future dates or offsets.")
+
+
+def _validate_artifact_activation_binding(data):
+    """At final approval, verify that all supplied files match the reviewed package."""
+    paths = ("artifact_generation_plan_path", "artifact_manifest_path", "artifact_binary_path")
+    resolved = {}
+    for name in paths:
+        value = data.get(name)
+        if not isinstance(value, str) or not PureWindowsPath(value).is_absolute():
+            raise ValueError("Final activation artifact paths must be absolute local paths.")
+        resolved[name] = Path(value)
+    generation_path = resolved["artifact_generation_plan_path"]
+    manifest_path = resolved["artifact_manifest_path"]
+    binary_path = resolved["artifact_binary_path"]
+    try:
+        generation_raw = generation_path.read_bytes()
+        manifest_raw = manifest_path.read_bytes()
+        manifest = json.loads(manifest_raw)
+        generation = json.loads(generation_raw)
+    except (OSError, json.JSONDecodeError) as error:
+        raise ValueError("The generation plan or reviewed build manifest is unavailable.") from error
+    expected_generation = data["artifact_generation_plan_sha256"]
+    expected_manifest = data["artifact_manifest_sha256"]
+    expected_binary = data["artifact_binary_sha256"]
+    for value in (expected_generation, expected_manifest, expected_binary):
+        if not isinstance(value, str) or not re.fullmatch(r"[0-9a-f]{64}", value):
+            raise ValueError("Final activation artifact bindings must be SHA-256 digests.")
+    if sha256(generation_raw).hexdigest() != expected_generation:
+        raise ValueError("The generation-only approval plan changed after artifact generation.")
+    if sha256(manifest_raw).hexdigest() != expected_manifest:
+        raise ValueError("The build manifest differs from the exact hash receiving final approval.")
+    if sha256(binary_path.read_bytes()).hexdigest() != expected_binary:
+        raise ValueError("The EA binary differs from the exact hash receiving final approval.")
+    detached = manifest_path.with_name("manifest.sha256")
+    if not detached.is_file() or detached.read_text(encoding="ascii").strip() != f"{expected_manifest}  manifest.json":
+        raise ValueError("The detached manifest checksum does not match the reviewed manifest.")
+    file_hashes = manifest.get("sha256", {})
+    if (manifest.get("armed") is not False or manifest.get("runtime_activation_authorized") is not False or
+            manifest.get("execution_authorized") is not True or
+            manifest.get("profile") != "execution_capable_pending_final_activation" or
+            manifest.get("artifact_generation_authorized") is not True or
+            manifest.get("final_activation_required") is not True or
+            manifest.get("artifact_generation_plan_sha256") != expected_generation or
+            manifest.get("artifact_generation_approval_sha256") != generation.get("artifact_generation_approval_sha256") or
+            manifest.get("run_id") != data.get("run_id") or
+            manifest.get("start_utc") != data.get("start_utc") or
+            manifest.get("end_utc") != data.get("end_utc") or
+            manifest.get("symbols") != list(SYMBOLS) or
+            manifest.get("eligible_broker_days") != ELIGIBLE_BROKER_DAYS or
+            manifest.get("maximum_duration_calendar_days") != MAX_EXPERIMENT_DURATION_DAYS or
+            manifest.get("calendar_policy") != data.get("calendar_policy") or
+            manifest.get("capital_risk_config_sha256") != data.get("capital_risk_config_sha256") or
+            manifest.get("execution_cost_reserve") != data.get("execution_cost_reserve") or
+            file_hashes.get("artifact_generation_plan.json") != expected_generation or
+            file_hashes.get("ORB_TRB1_Forward_Demo.ex5") != expected_binary):
+        raise ValueError("The manifest does not describe this run-bound, execution-capable pending-activation artifact.")
+    binding = manifest.get("calendar_policy_binding", {})
+    safety = manifest.get("safety_limits", {})
+    cadence = manifest.get("opportunity_cadence", {})
+    routing = manifest.get("routing_treatment", {})
+    if (binding.get("binding_sha256") != data.get("calendar_policy_binding_sha256") or
+            safety.get("per_trade_percent_by_symbol") != data["risk_limits"]["per_trade_percent_by_symbol"] or
+            safety.get("dynamic_trading_capital_percent") != data["risk_limits"]["capital_allocation_percent"] or
+            safety.get("maximum_aggregate_margin_percent") != data["risk_limits"]["maximum_aggregate_margin_percent"] or
+            safety.get("aggregate_open_percent") != data["risk_limits"]["aggregate_open_percent"] or
+            safety.get("daily_loss_percent") != data["risk_limits"]["daily_loss_percent"] or
+            safety.get("maximum_peak_equity_drawdown_percent") != data["safety_limits"]["max_drawdown_percent"] or
+            safety.get("maximum_consecutive_losses") != data["safety_limits"]["max_consecutive_losses"] or
+            safety.get("broker_expiration") != "ORDER_TIME_DAY" or
+            cadence.get("max_trades_per_session") != 0 or cadence.get("signal_timeframe") != "M5" or
+            cadence.get("max_simultaneous_positions_or_pending") != 3 or
+            routing.get("enabled") is not True or
+            routing.get("independent_models") != ["FVG", "OTE", "BPR", "SilverBullet"]):
+        raise ValueError("The final artifact manifest has a calendar, risk, cadence, or routing mismatch.")
+    generation_fields = ("schema_version", "server", "demo_login", "terminal_data_path", "run_id",
+                         "start_utc", "end_utc", "absolute_deadline_utc", "calendar_policy",
+                         "calendar_policy_binding_sha256", "capital_risk_config_sha256", "symbols",
+                         "risk_limits", "execution_cost_reserve", "safety_limits")
+    if generation.get("status") != "artifact_generation_approved" or any(
+            generation.get(key) != data.get(key) for key in generation_fields):
+        raise ValueError("The final order approval does not match the exact generation-only account and risk plan.")
+    expected_presets = {symbol: file_hashes.get(f"presets/{symbol}.set") for symbol in SYMBOLS}
+    if (data.get("artifact_preset_sha256s") != expected_presets or
+            any(not isinstance(value, str) or not re.fullmatch(r"[0-9a-f]{64}", value)
+                for value in expected_presets.values())):
+        raise ValueError("Final activation must approve the exact hash of each of the five symbol presets.")
 
 
 def disarmed_candidate(path):
@@ -145,23 +267,34 @@ def disarmed_candidate(path):
             not PureWindowsPath(data["terminal_data_path"]).is_absolute() or
             not isinstance(data.get("candidate_reference"), str) or not data["candidate_reference"].strip()):
         raise ValueError("A non-authorizing exact demo candidate plan is required.")
-    if data.get("symbols") != list(SYMBOLS) or data.get("risk_limits") != {
-            "per_trade_percent_by_symbol": TRADE_RISK_PERCENT,
-            "aggregate_open_percent": PORTFOLIO_RISK_PERCENT,
-            "daily_loss_percent": DAILY_LOSS_PERCENT,
-            "capital_allocation_percent": CAPITAL_ALLOCATION_PERCENT,
-            "maximum_aggregate_margin_percent": MAX_MARGIN_UTILIZATION_PERCENT} or data.get("execution_cost_reserve") != EXECUTION_COST_RESERVE:
-        raise ValueError("The exact symbol-specific 0.10/0.40 percent limits, shared 0.50/1.00 percent limits, and cost reserve are required.")
-    if data.get("safety_limits") != {"max_drawdown_percent": SAFETY[0],
-                                      "max_consecutive_losses": SAFETY[1]}:
-        raise ValueError("The 5.00 percent peak-equity drawdown and three-loss stops must be exact.")
-    if data.get("calendar_verified") is not False or data.get("calendar_status") != "rolling_evidence_required":
-        raise ValueError("The disarmed candidate must retain the explicit rolling-calendar evidence gate.")
-    run_magics(data.get("run_id"))
-    start = utc(data["start_utc"])
-    if start < EXPERIMENT_EARLIEST_START:
-        raise ValueError("Candidate start is earlier than the approved immediate-start scope.")
-    validate_calendar_plan(data)
-    if data.get("broker_dates") not in (None, []) or data.get("broker_utc_offsets_minutes") not in (None, {}):
-        raise ValueError("Rolling calendar candidates must not pin guessed future dates or offsets.")
+    _validate_prepared_candidate(data)
+    return data, sha256(raw).hexdigest()
+
+
+def artifact_generation_candidate(path):
+    """Validate a separate generation-approved plan without order authority."""
+    raw = path.read_bytes()
+    data = json.loads(raw)
+    if (data.get("schema_version") != 3 or data.get("status") != "artifact_generation_approved" or
+            data.get("authorize_demo_orders") is not False or
+            data.get("authorize_outcome_access") is not False or
+            data.get("exclusive_account_confirmed") is not False or data.get("server") != SERVER or
+            type(data.get("demo_login")) is not int or not 0 < data["demo_login"] < 2**63 or
+            not isinstance(data.get("terminal_data_path"), str) or
+            not PureWindowsPath(data["terminal_data_path"]).is_absolute() or
+            not isinstance(data.get("artifact_generation_reference"), str) or
+            not data["artifact_generation_reference"].strip() or
+            not isinstance(data.get("artifact_generation_approval_sha256"), str) or
+            not re.fullmatch(r"[0-9a-f]{64}", data["artifact_generation_approval_sha256"]) or
+            not isinstance(data.get("artifact_generation_approval_path"), str) or
+            not PureWindowsPath(data["artifact_generation_approval_path"]).is_absolute() or
+            data.get("artifact_generation_scope") != "compile_and_isolated_validation_only"):
+        raise ValueError("A generation-only approval plan is required; it cannot authorize orders or outcomes.")
+    try:
+        authorization_raw=Path(data["artifact_generation_approval_path"]).read_bytes()
+    except OSError as error:
+        raise ValueError("The referenced generation-only user approval text is unavailable.") from error
+    if sha256(authorization_raw).hexdigest()!=data["artifact_generation_approval_sha256"]:
+        raise ValueError("The generation-only approval text hash does not match the plan.")
+    _validate_prepared_candidate(data)
     return data, sha256(raw).hexdigest()

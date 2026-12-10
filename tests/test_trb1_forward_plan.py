@@ -1,5 +1,6 @@
 from datetime import datetime, timedelta, timezone
 import json
+import hashlib
 from pathlib import Path
 import sys
 import tempfile
@@ -11,9 +12,9 @@ from trb1_forward_plan import (EXECUTION_COST_RESERVE, PORTFOLIO_RISK_PERCENT,
                                DAILY_LOSS_PERCENT, SYMBOLS, TRADE_RISK_PERCENT,
                                CAPITAL_ALLOCATION_PERCENT, MAX_MARGIN_UTILIZATION_PERCENT,
                                CALENDAR_POLICY, approval, disarmed_candidate,
-                               policy_bindings, run_magics, utc)
+                               artifact_generation_candidate, policy_bindings, run_magics, utc)
 from trb1_forward_collect import CollectionError, aggregate, require_collection_date
-from build_trb1_forward_demo import inputs_for
+from build_trb1_forward_demo import inputs_for, stage
 
 
 def approved_plan():
@@ -41,6 +42,26 @@ def approved_plan():
         "execution_cost_reserve": EXECUTION_COST_RESERVE,
         "safety_limits": {"max_drawdown_percent": 5.0, "max_consecutive_losses": 3},
     }
+
+
+def generation_plan():
+    plan=approved_plan()
+    plan.update(status="artifact_generation_approved",authorize_demo_orders=False,
+        authorize_outcome_access=False,exclusive_account_confirmed=False,
+        artifact_generation_reference="test-generation-only-approval",
+        artifact_generation_approval_sha256="a"*64,
+        artifact_generation_scope="compile_and_isolated_validation_only",
+        calendar_verified=False,calendar_status="rolling_evidence_required",
+        broker_dates=[],broker_utc_offsets_minutes={})
+    return plan
+
+
+def bind_generation_approval(plan,directory):
+    approval_path=directory/"generation-approval.txt"
+    approval_path.write_text("fixture-only artifact generation approval; no order authority\n",encoding="utf-8")
+    plan["artifact_generation_approval_path"]=str(approval_path)
+    plan["artifact_generation_approval_sha256"]=hashlib.sha256(approval_path.read_bytes()).hexdigest()
+    return plan
 
 
 class ForwardPlanTest(unittest.TestCase):
@@ -97,6 +118,128 @@ class ForwardPlanTest(unittest.TestCase):
             path.write_text(json.dumps(plan), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "non-authorizing"):
                 disarmed_candidate(path)
+
+    def test_generation_only_approval_cannot_authorize_orders_or_outcomes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path=Path(temp)/"generation.json"
+            plan=approved_plan()
+            plan.update(status="artifact_generation_approved",authorize_demo_orders=False,
+                authorize_outcome_access=False,exclusive_account_confirmed=False,
+                artifact_generation_reference="test-generation-only-approval",
+                artifact_generation_scope="compile_and_isolated_validation_only",
+                calendar_verified=False,calendar_status="rolling_evidence_required",
+                broker_dates=[],broker_utc_offsets_minutes={})
+            bind_generation_approval(plan,Path(temp))
+            path.write_text(json.dumps(plan),encoding="utf-8")
+            accepted,digest=artifact_generation_candidate(path)
+            self.assertEqual(accepted["status"],"artifact_generation_approved")
+            self.assertFalse(accepted["authorize_demo_orders"])
+            self.assertFalse(accepted["authorize_outcome_access"])
+            self.assertEqual(len(digest),64)
+            plan["authorize_demo_orders"]=True
+            path.write_text(json.dumps(plan),encoding="utf-8")
+            with self.assertRaisesRegex(ValueError,"cannot authorize orders or outcomes"):
+                artifact_generation_candidate(path)
+
+    def test_artifact_generation_build_enables_only_the_code_path_not_runtime_activation(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            plan=generation_plan()
+            plan.update(artifact_generation_reference="generation-only",
+                artifact_generation_scope="compile_and_isolated_validation_only",
+                broker_dates=[],broker_utc_offsets_minutes={})
+            bind_generation_approval(plan,root)
+            plan_path=root/"generation.json"
+            plan_path.write_text(json.dumps(plan),encoding="utf-8")
+            library=root/"library"
+            (library/"Include/Trade").mkdir(parents=True)
+            (library/"Include/Object.mqh").write_text("// fixture\n",encoding="ascii")
+            (library/"Include/StdLibErr.mqh").write_text("// fixture\n",encoding="ascii")
+            output=root/"build"
+            output.mkdir()
+            expert,manifest=stage(output,library,artifact_generation_plan=plan_path)
+            self.assertTrue(manifest["execution_authorized"])
+            self.assertFalse(manifest["runtime_activation_authorized"])
+            self.assertFalse(manifest["armed"])
+            self.assertTrue(manifest["final_activation_required"])
+            self.assertEqual(manifest["artifact_generation_plan_sha256"],hashlib.sha256(plan_path.read_bytes()).hexdigest())
+            source=(output/"TRB1_ForwardSettings.mqh").read_text(encoding="utf-8")
+            self.assertIn("FD_EXECUTION_AUTHORIZED=true",source)
+            for symbol in SYMBOLS:
+                preset=(output/"presets"/f"{symbol}.set").read_text(encoding="utf-8")
+                self.assertIn("InpForwardEnabled=true",preset)
+                self.assertIn("InpV3AllowDemo=true",preset)
+                self.assertIn("InpV32RestrictedMask=0",preset)
+
+    def test_final_activation_approval_binds_generation_plan_manifest_binary_and_presets(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            generation=approved_plan()
+            generation.update(status="artifact_generation_approved",authorize_demo_orders=False,
+                authorize_outcome_access=False,exclusive_account_confirmed=False,
+                artifact_generation_reference="test-generation-only-approval",
+                artifact_generation_scope="compile_and_isolated_validation_only",
+                calendar_verified=False,calendar_status="rolling_evidence_required",
+                broker_dates=[],broker_utc_offsets_minutes={})
+            bind_generation_approval(generation,root)
+            generation_path=root/"artifact_generation_plan.json"
+            generation_path.write_text(json.dumps(generation),encoding="utf-8")
+            generation_hash=hashlib.sha256(generation_path.read_bytes()).hexdigest()
+            binary=root/"ORB_TRB1_Forward_Demo.ex5"
+            binary.write_bytes(b"execution-capable-test-binary")
+            file_hashes={"artifact_generation_plan.json":generation_hash,
+                         "ORB_TRB1_Forward_Demo.ex5":hashlib.sha256(binary.read_bytes()).hexdigest()}
+            preset_hashes={}
+            for symbol in SYMBOLS:
+                preset=root/f"{symbol}.set"
+                preset.write_text(f"{symbol}=isolated-test\n",encoding="ascii")
+                digest=hashlib.sha256(preset.read_bytes()).hexdigest()
+                preset_hashes[symbol]=digest
+                file_hashes[f"presets/{symbol}.set"]=digest
+            manifest={"armed":False,"runtime_activation_authorized":False,
+                "execution_authorized":True,"profile":"execution_capable_pending_final_activation",
+                "artifact_generation_authorized":True,"final_activation_required":True,
+                "artifact_generation_plan_sha256":generation_hash,
+                "artifact_generation_approval_sha256":generation["artifact_generation_approval_sha256"],
+                "run_id":generation["run_id"],"start_utc":generation["start_utc"],
+                "end_utc":generation["end_utc"],"symbols":list(SYMBOLS),
+                "eligible_broker_days":90,"maximum_duration_calendar_days":180,
+                "calendar_policy":generation["calendar_policy"],
+                "calendar_policy_binding":{"binding_sha256":generation["calendar_policy_binding_sha256"]},
+                "capital_risk_config_sha256":generation["capital_risk_config_sha256"],
+                "execution_cost_reserve":generation["execution_cost_reserve"],
+                "safety_limits":{"per_trade_percent_by_symbol":TRADE_RISK_PERCENT,
+                    "dynamic_trading_capital_percent":CAPITAL_ALLOCATION_PERCENT,
+                    "maximum_aggregate_margin_percent":MAX_MARGIN_UTILIZATION_PERCENT,
+                    "aggregate_open_percent":PORTFOLIO_RISK_PERCENT,
+                    "daily_loss_percent":DAILY_LOSS_PERCENT,
+                    "maximum_peak_equity_drawdown_percent":5.0,
+                    "maximum_consecutive_losses":3,"broker_expiration":"ORDER_TIME_DAY"},
+                "opportunity_cadence":{"max_trades_per_session":0,"signal_timeframe":"M5",
+                    "max_simultaneous_positions_or_pending":3},
+                "routing_treatment":{"enabled":True,"independent_models":["FVG","OTE","BPR","SilverBullet"]},
+                "sha256":file_hashes}
+            manifest_path=root/"manifest.json"
+            manifest_path.write_text(json.dumps(manifest),encoding="utf-8")
+            manifest_hash=hashlib.sha256(manifest_path.read_bytes()).hexdigest()
+            (root/"manifest.sha256").write_text(f"{manifest_hash}  manifest.json\n",encoding="ascii")
+            plan=approved_plan() | {
+                "artifact_generation_plan_path":str(generation_path),
+                "artifact_generation_plan_sha256":generation_hash,
+                "artifact_manifest_path":str(manifest_path),
+                "artifact_manifest_sha256":manifest_hash,
+                "artifact_binary_path":str(binary),
+                "artifact_binary_sha256":file_hashes["ORB_TRB1_Forward_Demo.ex5"],
+                "artifact_preset_sha256s":preset_hashes,
+            }
+            approval_path=root/"final-approval.json"
+            approval_path.write_text(json.dumps(plan),encoding="utf-8")
+            accepted,final_hash=approval(approval_path)
+            self.assertEqual(accepted["_lease_approval_sha256"],generation_hash)
+            self.assertNotEqual(final_hash,generation_hash)
+            binary.write_bytes(b"changed-after-review")
+            with self.assertRaisesRegex(ValueError,"binary differs"):
+                approval(approval_path)
 
     def test_candidate_must_keep_unverified_calendar_status_explicit(self):
         with tempfile.TemporaryDirectory() as temp:

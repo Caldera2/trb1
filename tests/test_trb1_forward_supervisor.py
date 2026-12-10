@@ -139,6 +139,72 @@ class ForwardSupervisorTest(unittest.TestCase):
             self.assertEqual(json.loads((directory / "run_state.json").read_text()),
                              control.run_state(p, proof))
 
+    def test_two_stage_approval_binds_run_state_to_final_plan_and_lease_to_built_artifact(self):
+        token, final_proof = "1"*64, "2"*64
+        p = plan() | {"_lease_approval_sha256":token}
+        with tempfile.TemporaryDirectory() as temp:
+            directory=Path(temp)/"run"
+            directory.mkdir()
+            control.atomic(directory/"run_state.json",control.run_state(p,final_proof))
+            control.atomic(directory/"risk_state.json",control.new_risk_state(p,final_proof,1000.0))
+            observed={}
+
+            def isolated(received,require_flat):
+                self.assertIs(received,p)
+                return directory
+
+            def stop_after_heartbeat(_):
+                fields=(directory/"lease.txt").read_text(encoding="ascii").strip().split("|")
+                observed["lease_token"]=fields[3]
+                self.assertEqual(json.loads((directory/"run_state.json").read_text())["approval_sha256"],final_proof)
+                control.stop(directory)
+
+            def calendar_refresh(*args,**kwargs):
+                observed["calendar_lease_token"]=kwargs.get("lease_proof")
+
+            with patch.object(control,"approval",return_value=(p,final_proof)), \
+                 patch.object(control,"isolate",side_effect=isolated), \
+                 patch.object(control,"update_risk_state",return_value=control.new_risk_state(p,final_proof,1000.0)), \
+                 patch.object(control,"refresh_calendar_leases",side_effect=calendar_refresh), \
+                 patch.object(control.time,"sleep",side_effect=stop_after_heartbeat):
+                control.supervise(Path("unused-final-approved-plan.json"))
+            self.assertEqual(observed,{"lease_token":token,"calendar_lease_token":token})
+            self.assertFalse((directory/"lease.txt").exists())
+
+    def test_calendar_refresh_writes_generation_token_only_after_final_authorization(self):
+        now=datetime(2026,12,10,12,tzinfo=timezone.utc)
+        plan_data=plan()|{"calendar_policy_binding_sha256":"f"*64}
+        final_proof,build_token="a"*64,"b"*64
+        row={"record_sha256":"c"*64,"run_id":plan_data["run_id"],
+             "demo_login":plan_data["demo_login"],"server":"Headway-Demo",
+             "approval_sha256":final_proof,"policy_sha256":"f"*64,
+             "entry_allowed":True,"broker_date":"2026-12-10","offset_minutes":120,
+             "notice_page_sha256":"d"*64,"notice_retrieved_utc":now.isoformat(),
+             "source_url":control.HEADWAY_NEWS_INDEX,
+             "ntp_last_successful_sync_utc":now.isoformat(),
+             "session_spec_verified_utc":{symbol:now.isoformat() for symbol in SYMBOLS}}
+        with tempfile.TemporaryDirectory() as temp:
+            directory=Path(temp)
+            (directory/"calendar_journal.jsonl").write_text("fixture\n",encoding="utf-8")
+            control.atomic(directory/"calendar_authorization.json",row)
+            magics=run_magics(plan_data["run_id"])
+            utc_epoch=int(now.timestamp()); server_epoch=utc_epoch+7200
+            for symbol in SYMBOLS:
+                (directory/f"clock_{symbol}.txt").write_text("|".join((
+                    plan_data["run_id"],str(plan_data["demo_login"]),"Headway-Demo",
+                    str(utc_epoch),str(server_epoch),"2026.12.10",symbol,str(magics[symbol]),str(server_epoch)))+"\n",
+                    encoding="ascii")
+            with patch.object(control,"validate_journal",return_value=(row,)), \
+                 patch.object(control,"headway_notice_snapshot",return_value={"verified":True,"page_sha256":"d"*64}), \
+                 patch.object(control,"windows_time_sync",return_value={"verified":True}):
+                result=control.refresh_calendar_leases(directory,plan_data,final_proof,now=now,lease_proof=build_token)
+            self.assertEqual(set(result.values()),{"verified"})
+            for symbol in SYMBOLS:
+                line=(directory/f"calendar_{symbol}.txt").read_text(encoding="ascii")
+                self.assertEqual(line.strip().split("|")[3],build_token)
+                self.assertEqual(line.strip().split("|")[8],symbol)
+                self.assertEqual(line.strip().split("|")[-1],row["record_sha256"])
+
     def test_new_enrollment_requires_flat_account_before_durable_state(self):
         p, proof = plan(), "c" * 64
         with tempfile.TemporaryDirectory() as temp:

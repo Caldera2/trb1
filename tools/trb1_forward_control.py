@@ -19,7 +19,7 @@ from trb1_forward_plan import (DAILY_LOSS_PERCENT, EXECUTION_COST_RESERVE,
                                MAX_SPREAD_POINTS_BY_SYMBOL, PORTFOLIO_RISK_PERCENT,
                                SAFETY, SERVER, SYMBOLS, TRADE_RISK_PERCENT,
                                approval, run_magics, utc)
-from trb1_calendar import (MAX_OFFICIAL_CHECK_AGE, MAX_RUNTIME_LEASE_AGE_SECONDS,
+from trb1_calendar import (MAX_CLOCK_SKEW_SECONDS, MAX_OFFICIAL_CHECK_AGE, MAX_RUNTIME_LEASE_AGE_SECONDS,
                            MAX_SESSION_SPEC_AGE, advance_calendar_progress,
                            official_headway_url, validate_journal, write_runtime_lease)
 
@@ -603,9 +603,10 @@ def windows_time_sync(now=None):
     return state
 
 
-def refresh_calendar_leases(directory,plan,proof,now=None):
+def refresh_calendar_leases(directory,plan,proof,now=None,lease_proof=None):
     """Renew per-symbol calendar leases only from fresh, journaled evidence."""
     now=now or datetime.now(timezone.utc)
+    lease_proof=lease_proof or proof
     journal=directory/"calendar_journal.jsonl"
     auth_path=directory/"calendar_authorization.json"
     try:
@@ -676,9 +677,10 @@ def refresh_calendar_leases(directory,plan,proof,now=None):
             if not valid:
                 raise ValueError
             row=authorization | {"record_sha256":record_id}
+            lease_decision=row | {"approval_sha256":lease_proof}
             write_runtime_lease(directory/f"calendar_{symbol}.txt",run_id=plan["run_id"],
-                login=plan["demo_login"],approval_sha256=proof,
-                policy_sha256=plan["calendar_policy_binding_sha256"],decision=row,
+                login=plan["demo_login"],approval_sha256=lease_proof,
+                policy_sha256=plan["calendar_policy_binding_sha256"],decision=lease_decision,
                 broker_date=authorization["broker_date"],offset_minutes=expected_offset,
                 now_epoch=int(now.timestamp()),symbol=symbol)
             states[symbol]="verified"
@@ -733,6 +735,11 @@ def isolate(plan, require_flat):
             raise ValueError("Existing Headway trading tasks or worker processes are present.")
         if not reconcile_charts(Path(terminal.data_path),magics):
             raise ValueError("The isolated profile is missing the five exact experiment charts or contains another EA.")
+        expected_binary=plan.get("artifact_binary_sha256")
+        if expected_binary:
+            installed=Path(terminal.data_path)/"MQL5/Experts/ORB_TRB1_Forward_Demo.ex5"
+            if not installed.is_file() or sha256(installed.read_bytes()).hexdigest()!=expected_binary:
+                raise ValueError("The installed EA does not match the final-approved artifact binary hash.")
         positions,pending=account_inventory()
         if require_flat and (positions or pending):
             raise ValueError("Fresh experiment enrollment requires a flat account with zero orders.")
@@ -742,6 +749,7 @@ def isolate(plan, require_flat):
 
 def supervise(plan_file):
     plan,proof=approval(plan_file)
+    lease_proof=plan.get("_lease_approval_sha256",proof)
     directory=isolate(plan,require_flat=False)
     directory.mkdir(parents=True,exist_ok=True)
     with supervisor_lock(directory/"supervisor.lock"):
@@ -794,10 +802,10 @@ def supervise(plan_file):
                         "updated_utc":datetime.now(timezone.utc).isoformat()})
                     stop(directory)
                     break
-                refresh_calendar_leases(directory,plan,proof)
+                refresh_calendar_leases(directory,plan,proof,lease_proof=lease_proof)
                 lease=directory/"lease.txt"
                 temporary=lease.with_suffix(".partial")
-                temporary.write_text(f"{plan['run_id']}|{plan['demo_login']}|{SERVER}|{proof}|{int(time.time())}\n",encoding="ascii")
+                temporary.write_text(f"{plan['run_id']}|{plan['demo_login']}|{SERVER}|{lease_proof}|{int(time.time())}\n",encoding="ascii")
                 temporary.replace(lease)
                 time.sleep(3)
         finally:

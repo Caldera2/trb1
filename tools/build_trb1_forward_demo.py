@@ -14,7 +14,7 @@ from trb1_forward_plan import (DAILY_LOSS_PERCENT, ENGINE, EXECUTION_COST_RESERV
                                CAPITAL_ALLOCATION_PERCENT, MAX_MARGIN_UTILIZATION_PERCENT,
                                PORTFOLIO_RISK_PERCENT, ROOT, SERVER, STRATEGY, SYMBOLS,
                                MAX_SPREAD_POINTS_BY_SYMBOL, TRADE_RISK_PERCENT, approval,
-                               disarmed_candidate, run_magics, utc)
+                               artifact_generation_candidate, disarmed_candidate, run_magics, utc)
 
 
 def blob(rev, name):
@@ -98,13 +98,17 @@ def native_settings(ea, symbol_values, run):
     return "\n".join([*lines,"   return false;","}",""])
 
 
-def stage(directory, library, permit=None, disarmed_plan=None):
-    if permit and disarmed_plan:
-        raise ValueError("Choose either a disarmed candidate plan or a fully approved order plan.")
-    authorized = bool(permit)
-    account_bound = bool(permit or disarmed_plan)
+def stage(directory, library, permit=None, disarmed_plan=None, artifact_generation_plan=None):
+    modes = sum(value is not None for value in (permit, disarmed_plan, artifact_generation_plan))
+    if modes > 1:
+        raise ValueError("Choose exactly one of final activation approval, artifact-generation approval, or disarmed preparation.")
+    artifact_only = artifact_generation_plan is not None
+    authorized = bool(permit or artifact_only)
+    account_bound = bool(permit or disarmed_plan or artifact_only)
     if permit:
         plan, key = approval(permit)
+    elif artifact_only:
+        plan, key = artifact_generation_candidate(artifact_generation_plan)
     elif disarmed_plan:
         plan, key = disarmed_candidate(disarmed_plan)
     else:
@@ -404,19 +408,27 @@ def stage(directory, library, permit=None, disarmed_plan=None):
         values["InpForwardActiveDetectors"]="true"
         p=directory/"presets"/f"{symbol}.set"
         p.parent.mkdir(exist_ok=True)
-        state=("approved plan; supervisor lease still required" if authorized else
-               ("account-bound candidate; no order authority" if account_bound else "review-only; disarmed"))
+        state=("artifact generation approved; final runtime approval and supervisor lease required" if artifact_only else
+               ("approved plan; supervisor lease still required" if authorized else
+                ("account-bound candidate; no order authority" if account_bound else "review-only; disarmed")))
         p.write_text(f"; TRB1 V4.2 experimental demo, {state}\n"+"\n".join(f"{k}={v}" for k,v in values.items())+"\n",encoding="utf-8")
     manifest=dict(strategy_baseline=STRATEGY,engineering_baseline=ENGINE,documentation_baseline=HANDOVER,
-                  run_id=run,profile=("approved_account_bound_pending_lease" if authorized else
-                                     ("account_bound_disarmed_candidate" if account_bound else "review_only")),
+                  run_id=run,profile=("execution_capable_pending_final_activation" if artifact_only else
+                                     ("approved_account_bound_pending_lease" if authorized else
+                                      ("account_bound_disarmed_candidate" if account_bound else "review_only"))),
                   start_utc=plan.get("start_utc"),end_utc=plan.get("end_utc"),
                   absolute_deadline_utc=plan.get("absolute_deadline_utc"),
                   eligible_broker_days=90,maximum_duration_calendar_days=180,
                   calendar_policy=plan.get("calendar_policy"),
-                  detector_mode="independent_demo_active_disarmed" if not authorized else "independent_demo_active_pending_lease",
+                  detector_mode=("independent_demo_active_pending_final_activation" if artifact_only else
+                                 ("independent_demo_active_disarmed" if not authorized else "independent_demo_active_pending_lease")),
                   account_bound=account_bound,execution_authorized=authorized,armed=False,
                   approval_sha256=key, frozen_sources=pins, symbols=list(SYMBOLS),
+                  artifact_generation_authorized=artifact_only,
+                  artifact_generation_approval_sha256=(plan.get("artifact_generation_approval_sha256") if artifact_only else None),
+                  artifact_generation_plan_sha256=(key if artifact_only else None),
+                  runtime_activation_authorized=bool(permit),
+                  final_activation_required=artifact_only,
                   calendar_status=plan.get("calendar_status","not_applicable"),
                   calendar_verified=plan.get("calendar_verified",False),
                   calendar_policy_binding=calendar_binding,
@@ -449,14 +461,18 @@ def main():
     parser.add_argument("--approved-plan",type=Path)
     parser.add_argument("--disarmed-plan",type=Path,
                         help="Prepare an exact account-bound candidate with broker execution hard-disabled")
+    parser.add_argument("--artifact-generation-plan",type=Path,
+                        help="Compile the execution path under generation-only consent; final approval and the runtime supervisor lease remain required")
     args=parser.parse_args()
-    if args.approved_plan and args.disarmed_plan:
-        parser.error("Use one plan mode only.")
+    if sum(value is not None for value in (args.approved_plan,args.disarmed_plan,args.artifact_generation_plan))>1:
+        parser.error("Use exactly one plan mode.")
     path=args.output.resolve()
     if not path.is_relative_to((ROOT/".validation").resolve()):
         parser.error("Stage into a new repository .validation subdirectory.")
     path.mkdir(parents=True,exist_ok=False)
-    expert,manifest=stage(path,args.mql5.resolve(),args.approved_plan,args.disarmed_plan)
+    expert,manifest=stage(path,args.mql5.resolve(),args.approved_plan,args.disarmed_plan,args.artifact_generation_plan)
+    if args.artifact_generation_plan:
+        shutil.copy2(args.artifact_generation_plan,path/"artifact_generation_plan.json")
     log=path/"compile.log"
     subprocess.run([str(args.editor.resolve()),f"/compile:{expert}",f"/include:{path/'MQL5'}",f"/log:{log}"],
                    timeout=90,creationflags=subprocess.CREATE_NO_WINDOW if sys.platform=="win32" else 0,check=False)
@@ -477,7 +493,7 @@ def main():
     manifest["sha256"]={item.relative_to(path).as_posix():sha256(item.read_bytes()).hexdigest()
                         for item in (expert,binary,log,fixture,fixture.with_suffix(".ex5"),fixture_log,
                                      *(path/"presets").glob("*.set"),
-                                     *path.glob("TRB1_*.mqh"),*sources)}
+                                     *path.glob("TRB1_*.mqh"),*path.glob("artifact_generation_plan.json"),*sources)}
     manifest["sha256"]["tools/build_trb1_forward_demo.py"]=sha256(Path(__file__).read_bytes()).hexdigest()
     manifest["sha256"]["forward_demo/ORB_V42_Execution_Routing.mqh"]=sha256(
         (ROOT/"forward_demo/ORB_V42_Execution_Routing.mqh").read_bytes()).hexdigest()
