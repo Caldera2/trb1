@@ -41,19 +41,21 @@ journal and lease evidence. Unknown calendar facts block entries for the
 affected day while a weekday remains counted. No future UTC offset or holiday
 is inferred.
 
-## Read-only operational preflight — 9 December 2026
+## Read-only operational preflight — 10 December 2026 (08:38 UTC)
 
-The connected Headway-Demo account was confirmed as USD demo and flat, with
-equity/free margin of $1,108.11 and no positions or pending orders. Local
-isolation remained in place: no attached chart EA, zero detected worker
-processes, and all four inventoried scheduled tasks disabled. Global Algo
-Trading remained off. No bots, profiles, account state, terminal files or
-network settings were changed.
+The connected Headway-Demo account was confirmed as USD demo and flat in a
+fresh 08:36 UTC read-only preflight: equity/free margin $1,108.11, zero
+positions and zero pending orders. Local isolation remained in place: one
+chart with no attached EA, zero detected worker processes, and all four
+inventoried scheduled tasks disabled. MT5 terminal Algo Trading remained off;
+the broker account trade permission was true. No bots, profiles, account
+state, terminal files or network settings were changed.
 
-Fresh terminal ticks were available earlier in the inspection. A read-only
-MT5 API query showed that the installed Python package does not expose the
-symbol-session methods, so the five session tables were read from each
-instrument's MT5 Specification dialog. The visible Quote and Trade rows were:
+The installed Python MT5 package does not expose the symbol-session methods,
+so the five session tables were read from each instrument's MT5 Specification
+dialog at 22:02 UTC on 9 December. Fresh live quotes for all five instruments
+were available at the 08:36 UTC preflight and at 08:38 UTC when the rolling
+calendar decision was made. The visible Quote and Trade rows were:
 
 | Symbols | Monday–Thursday | Friday | Saturday/Sunday |
 |---|---|---|---|
@@ -61,39 +63,50 @@ instrument's MT5 Specification dialog. The visible Quote and Trade rows were:
 | USDJPY | 01:00–24:00 | 01:00–23:59 | Closed |
 | XAUUSD, XAGUSD | 01:05–23:58 | 01:05–23:58 | Closed |
 
-The broker wall clock was UTC+2 at observation time; fresh quote timestamps
-were used to confirm the currently observed offset. This is current evidence,
-not a forecast of a future DST transition.
+At 08:38 UTC on 10 December the fresh Headway tick showed broker wall time
+10:38 and UTC+2, agreeing with synchronized system UTC within the approved
+90-second tolerance. This is current evidence, not a forecast of a future DST
+transition. All five observed quote timestamps were fresh after applying the
+UTC+2 offset.
 
 Headway's official company-news index was retrieved successfully and hashed
-at 2026-12-09 21:27 UTC. A separate local fetch briefly failed at 20:54 UTC;
+at 2026-12-10 08:36 UTC. A separate local fetch briefly failed on 9 December;
 the later successful retrieval supersedes that transient failure. Public news
-index inspection showed the latest company notice dated 7 December and the
-most recent trading-hours notice dated 19 November, which covered only
-20–27 November 2026. No future holiday schedule was represented as verified.
+index inspection showed a company post dated 7 December and the most recent
+trading-hours notice dated 19 November, which covered only 20–27 November
+2026. No future holiday schedule was represented as verified. Under the
+approved rolling policy, this missing future schedule is not independently an
+activation blocker; current-day official notices, clock, sessions and leases
+remain required.
 
-Windows Time service was running and configured Automatic, but `w32tm`
-reported `Leap Indicator: 3 (not synchronized)` and `Stratum: 0 (unspecified)`.
-Its last successful sync timestamp was recent; the NTP probe returned one
-sample near +0.327 seconds and then timed out. The hardened parser correctly
-rejects this state despite the recent timestamp. Consequently, the actual
-calendar decision is fail-closed and no account-bound calendar lease was
-issued. This operational clock failure is the current activation blocker.
-System time settings were not changed.
+Windows Time initially reported `Leap Indicator: 3` / stratum 0 on 9 December,
+so that day's decision correctly failed closed. At 08:36 UTC on 10 December it
+reported `Leap Indicator: 0`, stratum 5, source `time.windows.com`, and a
+successful sync at 09:30:27 Africa/Lagos, about six minutes earlier. A prior
+NTP stripchart probe had returned one sample near +0.327 seconds and then
+timed out; the later synchronized status supersedes that observation. At
+08:38 UTC, a fresh rolling decision using the current broker tick, official
+Headway notice and five symbol-session fingerprints was written to a private
+SHA-256 chained journal and validated by reading it back. The calendar-only
+decision had no blockers; the run is still `not_started` because its pinned
+start is 11 December 00:00 UTC. No runtime calendar lease was issued. System
+time settings were not changed.
 
 The fresh calendar decision and journal-integrity evidence are retained in
-private ignored `.validation/` storage. A lease can be generated, renewed and
-expired in the non-authorizing isolated fixture; no live supervisor lease or
-account-connected authorization was created. Emergency STOP, supervisor
-recovery, persistent safety-state handling and lease expiry are covered by
-offline regression tests. Dashboard rendering was checked with synthetic
-data only.
+private ignored `.validation/` storage; the latest record hash is
+`34a730e27cf48779e4cf926f115b9e5deba204dde0118e2e3d1be91b27120f9d`. A lease
+can be generated, renewed and expired in the non-authorizing isolated fixture;
+no live supervisor lease or account-connected authorization was created.
+Emergency STOP, supervisor recovery with protected run-owned exposure,
+persistent safety-state handling and lease expiry are covered by offline
+regression tests. Dashboard rendering was checked with synthetic data only.
 
 ## Limitations
 
 Offline tests verify decision validation, journal integrity, lease renewal and
 rejection behavior. They do not prove future Headway notice completeness,
-Windows time synchronization availability, future broker sessions, or a
-running account-connected supervisor recovery. No order or account-authorized
-monitor was run for this validation. Actual trading profitability remains
-unproven.
+future broker sessions, or a running account-connected supervisor recovery.
+The fresh no-send preflight verified current account flatness, identity,
+isolation, broker offset, sessions, current official notice and clock sync. No
+order, account-connected supervisor, or profitability monitor was run. Actual
+trading profitability remains unproven.
