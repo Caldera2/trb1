@@ -17,7 +17,7 @@ from statistics import mean
 from tempfile import NamedTemporaryFile
 
 from trb1_forward_plan import (EXPERIMENT_EARLIEST_START, REPLACEMENT_HOLDOUT_END,
-                               REPLACEMENT_HOLDOUT_START, approval, run_magics,
+                               REPLACEMENT_HOLDOUT_START, monitoring_plan as approval, run_magics,
                                utc as approved_utc)
 
 
@@ -399,15 +399,19 @@ def build_dataset(data, source, plan=None, now=None):
             raise ReportError("Actual reporting requires a started exact run, current as-of time, and a clock outside the replacement sealed holdout.")
         if (plan["run_id"] != run_id or approved_utc(plan["start_utc"]) != start or
                 approved_utc(plan["end_utc"]) != end or
-                data.get("broker_dates", plan.get("broker_dates", [])) != plan.get("broker_dates", [])):
+                data.get("approval_sha256") != plan.get("_final_approval_sha256",data.get("approval_sha256"))):
             raise ReportError("The outcome dataset does not match the approved run or calendar.")
         offsets = dict(plan.get("broker_utc_offsets_minutes", {}))
-        for item in data.get("calendar_decisions", []):
-            day, value = item.get("broker_date"), item.get("offset_minutes")
-            if day and type(value) is int:
-                if day in offsets and offsets[day] != value:
-                    raise ReportError("Calendar journal has conflicting offsets for one broker date.")
-                offsets[day] = value
+        if "calendar_policy_binding_sha256" in plan:
+            from trb1_calendar import verified_calendar
+            offsets, progress = verified_calendar(data.get("calendar_decisions",[]),plan,data["approval_sha256"],as_of)
+            if (data.get("demo_login")!=plan["demo_login"] or data.get("server")!=plan["server"] or
+                    data.get("broker_dates")!=sorted(offsets) or data.get("calendar_progress")!=progress or
+                    data.get("monitoring",{}).get("no_send") is not bool(plan.get("_rehearsal")) or
+                    (plan.get("_rehearsal") and (data.get("trades") or data.get("cash_deals")))):
+                raise ReportError("Rolling calendar, monitoring mode or account binding mismatch.")
+        elif data.get("broker_dates",plan.get("broker_dates",[])) != plan.get("broker_dates",[]):
+            raise ReportError("Unverified broker dates.")
 
     def stamp(row, field):
         row_source(row, source)
@@ -543,6 +547,8 @@ def build_dataset(data, source, plan=None, now=None):
     decision_counts = Counter((row["decision"], str(row["reason"])) for row in decisions)
     error_counts = Counter((str(row["category"]), row["code"]) for row in errors)
     return dict(schema_version=1, run_id=run_id, source=source, currency=currency, start_utc=start, end_utc=end, as_of_utc=as_of,
+                monitoring=data.get("monitoring",{}),calendar_progress=data.get("calendar_progress"),
+                dataset_stale=bool(now and (now-as_of).total_seconds()>300),
                 summary=metrics(trades) | {"starting_balance":starting_balance,"current_balance":current_balance,
                 "starting_equity":starting_equity,"current_equity":current_equity,
                 "raw_balance_return_pct":return_pct(starting_balance,current_balance),
@@ -567,6 +573,16 @@ def read_actual(path, approval_path, now):
     data = json.loads(path.read_text(encoding="utf-8-sig"))
     if not isinstance(data, dict) or data.get("approval_sha256") != digest:
         raise ReportError("The outcome dataset is missing an exact approval binding.")
+    if "calendar_policy_binding_sha256" in plan:
+        from trb1_calendar import validate_journal
+        common = Path(plan["terminal_data_path"]).resolve(strict=True).parent/"Common"/"Files"
+        root = common/("TRB1Rehearsal" if plan.get("_rehearsal") else "TRB1Forward")/plan["run_id"]
+        rows = validate_journal(root/"calendar_journal.jsonl")
+        embedded = data.get("calendar_decisions",[])
+        if not embedded or list(rows[:len(embedded)])!=embedded:
+            raise ReportError("Dataset calendar differs from the private journal.")
+        if (root/"STOP").exists():
+            data["monitoring"]["stopped"]=True
     return build_dataset(data, "headway_demo", plan, now)
 
 
@@ -634,6 +650,7 @@ def render_html(data):
     capital=summary.get("capital_allocation")
     if isinstance(capital,dict):
         capital_cards=(
+            ("Free margin","free_margin",capital.get("free_margin")),
             ("Allocated trading capital","allocated_trading_capital",capital.get("allocated_trading_capital")),
             ("Used broker and reserved margin","used_margin_including_unresolved",capital.get("used_margin_including_unresolved")),
             ("Available margin budget","available_margin_budget",capital.get("available_margin_budget")),
@@ -654,6 +671,20 @@ def render_html(data):
     groups_html = "".join(f'<section id="{field}"><h2>{title}</h2>{html_table(title, GROUP_COLUMNS, data["groups"][field])}</section>'
                           for field, title in headings.items())
     source = 'Headway-Demo broker observations' if data["source"] == "headway_demo" else 'Synthetic fixture. No broker observations.'
+    health = data.get("monitoring",{})
+    if health:
+        progress = data["calendar_progress"] or {}
+        if health["no_send"]:
+            source += " | NO-SEND rehearsal. Trading performance unmeasured."
+        if health["stopped"]:
+            source += " | STOP latched."
+        if health["stopped"]:
+            progress = progress | {"status":"stopped"}
+        source += f" | {progress.get('count')} counted days, {progress.get('status')}. "
+        source += f"Open positions {health['positions']}, pending {health['pending']}."
+        if (health["missing_sources"] or health["stale_symbols"] or health.get("unmapped_symbols") or
+                health["missing_current_broker_date"] or data["dataset_stale"]):
+            source += " | Missing or stale observations. Activity unknown. " + str(health)
     unresolved = html_table("Unresolved observations", (("position_id", "Position"), ("symbol", "Instrument"), ("reason", "Reason")), data["unresolved"])
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

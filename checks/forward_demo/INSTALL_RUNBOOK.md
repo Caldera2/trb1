@@ -16,40 +16,44 @@ python tools/trb1_forward_control.py preflight --output 'C:\private\TRB1\preflig
 
 ## 2. Pin exact run dates and account
 
-The approved holdout amendment retires affected original Dec 2026–May 2027 evidence and seals 1 Mar–31 Aug 2028. The current hard-disarmed candidate is bound to 11 Dec 2026 00:00 UTC through 9 Jun 2027 00:00 UTC, with a 90 eligible broker-day objective and an independent 180-calendar-day deadline. This is a prepared schedule, not an authorized start. The approved rolling policy does not require a complete future 2027 holiday calendar to activate by itself; each operating day still requires fresh synchronized UTC, broker timestamp/offset, five quote/trade sessions, eligible strategy windows, official notice retrieval, journal integrity and a valid short-lived lease. Start at 00:00 UTC and count dates deterministically, excluding only a dated official all-symbol closure that eliminates every registered strategy window. If approval moves beyond the proposed start, regenerate and rehash a fresh non-authorizing candidate with a new run ID.
+The approved holdout amendment retires affected original Dec 2026–May 2027 evidence and seals 1 Mar–31 Aug 2028. An intraday run uses a minute-aligned UTC start and run ID trb1fd-YYYYMMDDTHHMM.
+Count the partial first broker date. The absolute cutoff is exactly 180 days
+later. The failed 04:00 UTC run of 16 December remains permanently stopped.
 
-Complete a private copy of [APPROVAL_TEMPLATE.json](APPROVAL_TEMPLATE.json), binding the exact Headway login and data path, run ID, 00:00 UTC start, exclusive end exactly 180 days later, calendar-policy hashes, capital/risk limits, 5% drawdown, three-loss stop, per-symbol and portfolio caps, outcome access, and approval reference. The candidate remains `prepared_not_approved`; approval must be a separate operator action and the private file must stay outside the repository.
+Complete a private copy of [APPROVAL_TEMPLATE.json](APPROVAL_TEMPLATE.json), binding the exact Headway login and data path, run ID, reviewed UTC start, exclusive end exactly 180 days later, calendar-policy hashes, capital/risk limits, 5% drawdown, three-loss stop, per-symbol and portfolio caps, outcome access, and approval reference. The candidate remains `prepared_not_approved`; approval must be a separate operator action and the private file must stay outside the repository.
 
 ## 3. Build and inspect without arming
 
 The exact-account-bound, non-authorizing capital/calendar candidate is stored privately under `.validation/` and embeds the existing demo identity and data path. It has `FD_EXECUTION_AUTHORIZED=false`, `InpForwardEnabled=false`, and `InpV3AllowDemo=false`. Its experimental copy has all 21 detector modes Active while execution remains hard-disabled. Do not install or attach it. If isolation and calendar gates later pass, regenerate the approved build and review all hashes before any installation.
 
-After the exact private plan and final activation decision are approved, create a fresh account-bound build:
+Only after successful rehearsal and explicit generation authority, stage the generation-only package for separate final review. Never rebuild from a final approval.
 
 ```powershell
 python tools/build_trb1_forward_demo.py `
   --output .validation/forward-<run-id> `
   --editor 'C:\Program Files\MetaTrader 5\MetaEditor64.exe' `
   --mql5 'C:\path\to\identified\terminal\MQL5' `
-  --approved-plan 'C:\private\TRB1\plan.json'
+  --artifact-generation-plan 'C:\private\TRB1\generation.json'
 ```
 
 Require MetaEditor `0 errors, 0 warnings`. Review `manifest.json` and its detached checksum, account-bound EA source/binary, required source modules, supervisor/collector/reporter artifacts, capital/calendar policy, and all five preset hashes. Confirm all presets use `InpMaxTrades=0`, `InpForwardActiveDetectors=true`, `InpV32ShadowMask=0`, `InpV32RestrictedMask=0`, exact account and magic, 0.10% FX/0.40% metals risk, 0.50% aggregate stop risk, 1% daily loss, 10% dynamic capital/margin budgets, 5% drawdown, three-loss stop, three total positions/orders, and broker-side SL/TP. The run-bound supervisor and fresh calendar lease are required before any entry. Any settings or hash change requires a new exact review.
+
+Use the verified Python environment with beautifulsoup4 4.15.0 for the v2 notice reader.
 
 ## 4. Activation sequence after approval only
 
 1. Reverify fresh account identity and flatness, quotes/specs, margin, current spreads and each symbol's stop/lot constraints using `OrderCalcProfit`, `OrderCalcMargin`, and `OrderCheck`.
 2. Verify the already-held isolation, refreshed backup, flat account, and global Algo-off state. Do not resume or re-suspend the preserved bots during enrollment. If the verified state has been lost, stop and obtain a new maintenance decision before restoring isolation.
 3. Create an isolated profile with exactly one M5 chart for EURUSD, GBPUSD, USDJPY, XAUUSD and XAGUSD, each with the exact run preset. Leave the original profile and configs untouched.
-4. Start the attended supervisor:
+4. Verify all five effective input sets and binary hashes with global Algo off. Only under separate final activation authority and at the approved time, enable the isolated demo terminal and start the attended supervisor:
 
    ```powershell
    python tools/trb1_forward_control.py supervise --approved-plan 'C:\private\TRB1\plan.json'
    ```
 
-   The supervisor renews a 15-second lease every three seconds only while identity, tasks/workers, charts, inventory, run state and risk history are valid. New enrollment requires a flat account. Restart may recover only the same run with durable state and protected run-owned exposure.
+   The supervisor renews a 15-second lease after each verification cycle, with a three-second pause, only while identity, tasks/workers, charts, inventory, run state and risk history are valid. New enrollment requires a flat account. Restart may recover only the same run with durable state and protected run-owned exposure.
 
-5. Attach the account-bound EA/presets only after final approval. Confirm `InpForwardEnabled=true`, the exact demo-only guard, the three risk stop levels, zero trade-count cap, duplicate setup state, and broker SL/TP.
+5. Confirm `InpForwardEnabled=true`, the exact demo-only guard, the three risk stop levels, zero trade-count cap, duplicate setup state, and broker SL/TP.
 
 ## 5. Stop, daily report and restore
 

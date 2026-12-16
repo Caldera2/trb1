@@ -18,7 +18,8 @@ if ($Out.StartsWith($TerminalDataPath, [System.StringComparison]::OrdinalIgnoreC
 $RunId = (Get-Content -LiteralPath $PlanPath -Raw | ConvertFrom-Json).run_id
 if ($RunId -notmatch '^[A-Za-z0-9_-]{4,24}$') { throw 'Invalid approved run identifier.' }
 $RunOut = Join-Path $Out $RunId
-$Dataset = Join-Path $RunOut 'actual_dataset.json'
+$Name = if ($RunId.StartsWith('nosend-')) { 'read_only_dataset.json' } else { 'actual_dataset.json' }
+$Dataset = Join-Path $RunOut $Name
 $Report = Join-Path $RunOut 'dashboard'
 New-Item -ItemType Directory -Path $RunOut -Force | Out-Null
 

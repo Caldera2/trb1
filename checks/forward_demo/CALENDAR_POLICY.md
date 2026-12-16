@@ -1,6 +1,6 @@
 # Rolling Headway calendar policy
 
-**Version:** `headway-rolling-calendar-v1`  
+**Version:** `headway-rolling-calendar-v2`
 **Scope:** forward-demo preparation only; this policy does not authorize orders.  
 **Maximum duration:** 180 calendar days from the exact approved UTC start.  
 **Objective:** 90 eligible broker trading dates; descriptive reviews after
@@ -40,12 +40,10 @@ Before each broker weekday, the calendar verifier must capture:
    checks the live broker session API for its own instrument.
 
 The supervisor polls the official Headway company-news index every five
-minutes. It compares the current response-body SHA-256 with the exact page
-hash in the daily authorization. A changed page or failed fetch removes all
-calendar leases until the operator captures and reviews the new official
-notice and records a fresh decision. Use
-`python tools/trb1_forward_control.py calendar-notice` to capture the live
-index hash; this command does not connect to or modify MT5. There is no
+minutes. Compare the versioned content fingerprint with the reviewed decision.
+An unavailable response withdraws leases until a complete fresh check agrees.
+Changed content latches a review requirement. Capture the index and articles
+with python tools/trb1_forward_control.py calendar-notice. There is no
 complete dated 2027 Headway holiday/early-close or account-specific DST
 schedule in the official sources found on 9 December 2026, so no future offset
 is inferred. The rolling gate verifies the current observed offset and blocks
@@ -109,3 +107,15 @@ the calendar implementation SHA-256 and their combined binding hash. It must
 also pin exact start/deadline, run ID, account, day-count rules, journal
 location, replacement holdout bounds and daily authorization scope. The
 deployment candidate currently has no order authorization and no live lease.
+
+## Notice verification in v2
+
+Review the complete current company index and every listed article using
+`headway-company-content-v1` (Python 3.11 with beautifulsoup4). Keep the raw
+index and article SHA-256 values for each review and independent recheck.
+The comparison covers the parsed main index and each article including tables,
+text, links, dates and titles. It excludes the outer page shell, script chunks
+and resource preloads. An unexpected layout, incomplete response, redirection
+or stale HTTP evidence withdraws permission. Content changes require a new
+reviewed journal decision even if the old content returns. No article grants
+a trading window automatically. The index is a current feed, not an archive.

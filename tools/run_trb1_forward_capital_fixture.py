@@ -16,6 +16,11 @@ def run(binary: Path, output: Path, timeout: int = 120) -> dict:
     if (not binary.is_file() or not binary.name.endswith("ORB_Forward_Capital_Margin.ex5") or
             output.exists() or not output.is_relative_to(ROOT/".validation")):
         raise ValueError("Use the freshly compiled capital fixture and a new .validation output directory.")
+    manifest=json.loads((binary.parent/"manifest.json").read_bytes())
+    if (manifest["execution_authorized"] is not False or manifest["armed"] is not False or
+            manifest["sha256"][binary.name]!=__import__("hashlib").sha256(binary.read_bytes()).hexdigest() or
+            TESTER.resolve() != (ROOT/".validation/trb1_v3_terminal").resolve()):
+        raise ValueError("Only a verified disarmed fixture in the dedicated tester is allowed.")
     fixture_source=binary.with_suffix(".mq5")
     source=fixture_source.read_text(encoding="utf-8")
     if any(token in source for token in ("OrderSend(", ".Buy(", ".Sell(", ".PositionOpen(",
@@ -24,7 +29,7 @@ def run(binary: Path, output: Path, timeout: int = 120) -> dict:
     output.mkdir(parents=True)
     PERIODS["forward_capital_margin"]=("2026.11.20","2026.12.01")
     config=SimpleNamespace(terminal=TESTER,baseline=binary,candidate=binary,login=None,
-        server="Headway-Demo",timeout=timeout,tester_trade_api=True,full_input={
+        server="Headway-Demo",timeout=timeout,tester_trade_api=False,full_input={
             "InpEntryModel":"4","InpSignalTF":"5","InpSizing":"0",
             "InpRiskPercent":"0.10","InpV3PortfolioRisk":"0.50",
             "InpV3CurrencyRisk":"0.50","InpV32MetalRisk":"0.50",

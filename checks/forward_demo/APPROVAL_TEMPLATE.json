@@ -13,7 +13,7 @@
   "end_utc": "",
   "absolute_deadline_utc": "",
   "calendar_policy": {
-    "version": "headway-rolling-calendar-v1",
+    "version": "headway-rolling-calendar-v2",
     "eligible_broker_days": 90,
     "maximum_duration_calendar_days": 180,
     "unknown_weekdays": "counted_entries_blocked",

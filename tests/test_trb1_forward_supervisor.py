@@ -21,15 +21,16 @@ def plan():
     }
 
 
+def bound(plan,proof,token="7"*64):
+    return plan | {"_lease_approval_sha256":token, "_final_approval_sha256":proof,
+                   "artifact_generation_plan_sha256":token}
+
+
 class ForwardSupervisorTest(unittest.TestCase):
     def test_headway_notice_poll_hashes_the_actual_official_page_and_caches(self):
-        class Response:
-            def __enter__(self): return self
-            def __exit__(self, *args): return False
-            def geturl(self): return control.HEADWAY_NEWS_INDEX
-            def read(self, limit): return b"<html>official notice index</html>"
         control._NOTICE_INDEX_CACHE.update(until=0.0, snapshot=None)
-        with patch.object(control, "urlopen", return_value=Response()) as open_page:
+        result = {"verified":True, "page_sha256":control.sha256(b"<html>official notice index</html>").hexdigest()}
+        with patch.object(control, "fetch_notices", return_value=result) as open_page:
             first=control.headway_notice_snapshot(force=True)
             second=control.headway_notice_snapshot()
         self.assertTrue(first["verified"])
@@ -109,7 +110,7 @@ class ForwardSupervisorTest(unittest.TestCase):
             control.verify_owned_inventory([position],[pending],magics)
 
     def test_same_approved_run_restarts_with_open_position_and_releases_stale_lease(self):
-        p, proof = plan(), "b" * 64
+        p, proof = bound(plan(),"b"*64), "b" * 64
         with tempfile.TemporaryDirectory() as temp:
             directory = Path(temp) / "run"
             directory.mkdir()
@@ -130,6 +131,7 @@ class ForwardSupervisorTest(unittest.TestCase):
             with patch.object(control, "approval", return_value=(p, proof)), \
                  patch.object(control, "isolate", side_effect=isolated), \
                  patch.object(control, "update_risk_state", return_value=control.new_risk_state(p, proof, 1000.0)), \
+                 patch.object(control,"refresh_calendar_leases",return_value={"EURUSD":"verified"}), \
                  patch.object(control.time, "sleep", side_effect=stop_after_heartbeat):
                 control.supervise(Path("unused-approved-plan.json"))
 
@@ -141,7 +143,7 @@ class ForwardSupervisorTest(unittest.TestCase):
 
     def test_two_stage_approval_binds_run_state_to_final_plan_and_lease_to_built_artifact(self):
         token, final_proof = "1"*64, "2"*64
-        p = plan() | {"_lease_approval_sha256":token}
+        p = bound(plan(),final_proof,token)
         with tempfile.TemporaryDirectory() as temp:
             directory=Path(temp)/"run"
             directory.mkdir()
@@ -161,6 +163,7 @@ class ForwardSupervisorTest(unittest.TestCase):
 
             def calendar_refresh(*args,**kwargs):
                 observed["calendar_lease_token"]=kwargs.get("lease_proof")
+                return {"EURUSD":"verified"}
 
             with patch.object(control,"approval",return_value=(p,final_proof)), \
                  patch.object(control,"isolate",side_effect=isolated), \
@@ -175,7 +178,8 @@ class ForwardSupervisorTest(unittest.TestCase):
         now=datetime(2026,12,10,12,tzinfo=timezone.utc)
         plan_data=plan()|{"calendar_policy_binding_sha256":"f"*64}
         final_proof,build_token="a"*64,"b"*64
-        row={"record_sha256":"c"*64,"run_id":plan_data["run_id"],
+        plan_data=bound(plan_data,final_proof,build_token)
+        row={"notice_version":control.VERSION,"notice_content_sha256":"e"*64,"record_sha256":"c"*64,"run_id":plan_data["run_id"],
              "demo_login":plan_data["demo_login"],"server":"Headway-Demo",
              "approval_sha256":final_proof,"policy_sha256":"f"*64,
              "entry_allowed":True,"broker_date":"2026-12-10","offset_minutes":120,
@@ -195,7 +199,7 @@ class ForwardSupervisorTest(unittest.TestCase):
                     str(utc_epoch),str(server_epoch),"2026.12.10",symbol,str(magics[symbol]),str(server_epoch)))+"\n",
                     encoding="ascii")
             with patch.object(control,"validate_journal",return_value=(row,)), \
-                 patch.object(control,"headway_notice_snapshot",return_value={"verified":True,"page_sha256":"d"*64}), \
+                 patch.object(control,"headway_notice_snapshot",return_value={"verified":True,"retrieved_utc":now.isoformat(),"page_sha256":"0"*64,"content_sha256":"e"*64,"fingerprint_version":control.VERSION}), \
                  patch.object(control,"windows_time_sync",return_value={"verified":True}):
                 result=control.refresh_calendar_leases(directory,plan_data,final_proof,now=now,lease_proof=build_token)
             self.assertEqual(set(result.values()),{"verified"})
@@ -206,7 +210,7 @@ class ForwardSupervisorTest(unittest.TestCase):
                 self.assertEqual(line.strip().split("|")[-1],row["record_sha256"])
 
     def test_new_enrollment_requires_flat_account_before_durable_state(self):
-        p, proof = plan(), "c" * 64
+        p, proof = bound(plan(),"c"*64), "c" * 64
         with tempfile.TemporaryDirectory() as temp:
             directory = Path(temp) / "run"
             calls = []
@@ -230,6 +234,7 @@ class ForwardSupervisorTest(unittest.TestCase):
                  patch.object(control, "isolate", side_effect=isolated), \
                  patch.object(control, "initialize_risk_state", side_effect=initialize_risk), \
                  patch.object(control, "update_risk_state", return_value=control.new_risk_state(p, proof, 1000.0)), \
+                 patch.object(control,"refresh_calendar_leases",return_value={"EURUSD":"verified"}), \
                  patch.object(control.time, "sleep", side_effect=stop_after_heartbeat):
                 control.supervise(Path("unused-approved-plan.json"))
 
@@ -273,7 +278,7 @@ class ForwardSupervisorTest(unittest.TestCase):
                 control.verify_or_create_risk_state(Path(temp),p,proof)
 
     def test_supervisor_withdraws_lease_and_latches_stop_on_persistent_drawdown_breach(self):
-        p,proof=plan(),"0"*64
+        p,proof=bound(plan(),"0"*64),"0"*64
         with tempfile.TemporaryDirectory() as temp:
             directory=Path(temp)/"run"
             directory.mkdir()
@@ -361,7 +366,7 @@ class ForwardSupervisorTest(unittest.TestCase):
                 pass
 
     def test_capital_margin_snapshot_separates_broker_usage_from_local_reservations(self):
-        p = plan() | {"_approval_sha256":"9"*64}
+        p = bound(plan(),"9"*64)
         account=SimpleNamespace(balance=1000.0,equity=1000.0,margin=50.0,margin_initial=20.0,margin_free=930.0)
         with tempfile.TemporaryDirectory() as temp, patch.object(control,"mt5",SimpleNamespace()):
             snapshot=control.capital_margin_snapshot(account,[],[],p,"9"*64,Path(temp))
@@ -371,7 +376,7 @@ class ForwardSupervisorTest(unittest.TestCase):
         self.assertFalse(snapshot["over_allocated"])
 
     def test_existing_exposure_over_new_equity_cap_is_reported_without_liquidation(self):
-        p=plan() | {"_approval_sha256":"8"*64}
+        p=bound(plan(),"8"*64)
         account=SimpleNamespace(balance=500.0,equity=500.0,margin=52.0,margin_initial=0.0,margin_free=448.0)
         with tempfile.TemporaryDirectory() as temp, patch.object(control,"mt5",SimpleNamespace()):
             snapshot=control.capital_margin_snapshot(account,[],[],p,"8"*64,Path(temp))

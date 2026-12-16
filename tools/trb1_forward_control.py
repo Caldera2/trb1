@@ -11,14 +11,14 @@ from pathlib import Path
 import re
 import subprocess
 import time
-from urllib.request import Request, urlopen
+from trb1_notices import INDEX, VERSION, snapshot as fetch_notices
 
 from trb1_demo_maintenance import account_inventory, atomic, bot_processes, chart_fingerprint, connect, mt5, profile_name, task_snapshot
 from trb1_forward_plan import (DAILY_LOSS_PERCENT, EXECUTION_COST_RESERVE,
                                CAPITAL_ALLOCATION_PERCENT, MAX_MARGIN_UTILIZATION_PERCENT,
                                MAX_SPREAD_POINTS_BY_SYMBOL, PORTFOLIO_RISK_PERCENT,
                                SAFETY, SERVER, SYMBOLS, TRADE_RISK_PERCENT,
-                               approval, run_magics, utc)
+                               approval, run_magics, utc, runtime_identity, monitoring_plan)
 from trb1_calendar import (MAX_CLOCK_SKEW_SECONDS, MAX_OFFICIAL_CHECK_AGE, MAX_RUNTIME_LEASE_AGE_SECONDS,
                            MAX_SESSION_SPEC_AGE, advance_calendar_progress,
                            official_headway_url, validate_journal, write_runtime_lease)
@@ -29,7 +29,7 @@ SYMBOL_EXPIRATION_DAY_FLAG = 2
 SYMBOL_ORDER_LIMIT_FLAG = 2
 MAX_DEVIATION_POINTS = EXECUTION_COST_RESERVE["maximum_adverse_deviation_points"]
 ROUND_TRIP_COMMISSION_USD_PER_LOT = EXECUTION_COST_RESERVE["round_trip_commission_usd_per_lot"]
-HEADWAY_NEWS_INDEX = "https://hw.online/company-news/company/"
+HEADWAY_NEWS_INDEX = INDEX
 _NOTICE_INDEX_CACHE = {"until": 0.0, "snapshot": None}
 
 
@@ -39,19 +39,9 @@ def headway_notice_snapshot(now=None, *, force=False):
     monotonic = time.monotonic()
     if not force and monotonic < _NOTICE_INDEX_CACHE["until"]:
         return _NOTICE_INDEX_CACHE["snapshot"]
-    request = Request(HEADWAY_NEWS_INDEX, headers={"User-Agent": "TRB1-calendar-monitor/1.0"})
     try:
-        with urlopen(request, timeout=8) as response:
-            final_url = response.geturl()
-            body = response.read(2_000_001)
-        if (not official_headway_url(final_url) or len(body) > 2_000_000 or not body):
-            raise ValueError("Headway notice page is not the expected official public page.")
-        snapshot = {"source_url": HEADWAY_NEWS_INDEX,
-                    "final_url": final_url,
-                    "page_sha256": sha256(body).hexdigest(),
-                    "retrieved_utc": now.astimezone(timezone.utc).isoformat(),
-                    "verified": True}
-    except (OSError, ValueError, TimeoutError) as error:
+        snapshot = fetch_notices()
+    except Exception as error:
         snapshot = {"source_url": HEADWAY_NEWS_INDEX, "verified": False,
                     "reason": type(error).__name__}
         _NOTICE_INDEX_CACHE.update(until=monotonic + 30.0, snapshot=snapshot)
@@ -85,7 +75,7 @@ def inspect(terminal, account):
     risk_verified=True
     for item in (*positions,*pending):
         try:
-            if hasattr(item,"price_open"):
+            if hasattr(item,"volume"):
                 side=mt5.ORDER_TYPE_BUY if item.type==mt5.POSITION_TYPE_BUY else mt5.ORDER_TYPE_SELL
                 volume=float(item.volume); price=float(item.price_open); stop=float(item.sl)
             else:
@@ -153,17 +143,19 @@ def inspect(terminal, account):
 
 def control_path(common, run):
     run_magics(run)  # Also validates the directory component.
-    return common/"Files"/"TRB1Forward"/run
+    return common/"Files"/("TRB1Rehearsal" if run.startswith("nosend-") else "TRB1Forward")/run
 
 
 def stop(directory):
     directory.mkdir(parents=True,exist_ok=True)
     (directory/"STOP").touch()
     (directory/"lease.txt").unlink(missing_ok=True)
+    clear_calendar_leases(directory)
 
 
 def clear_lease(directory):
     (directory/"lease.txt").unlink(missing_ok=True)
+    clear_calendar_leases(directory)
 
 
 def lease_is_fresh(line,plan,proof,now=None):
@@ -223,6 +215,7 @@ def run_state(plan, proof):
         "schema_version":1,
         "run_id":plan["run_id"],
         "approval_sha256":proof,
+        "runtime_sha256":plan.get("_lease_approval_sha256"),
         "demo_login":plan["demo_login"],
         "server":SERVER,
         "terminal_data_path":str(Path(plan["terminal_data_path"]).resolve()),
@@ -255,6 +248,7 @@ def risk_state_identity(plan,proof):
         "schema_version":1,
         "run_id":plan["run_id"],
         "approval_sha256":proof,
+        "runtime_sha256":plan.get("_lease_approval_sha256"),
         "demo_login":plan["demo_login"],
         "server":SERVER,
         "terminal_data_path":str(Path(plan["terminal_data_path"]).resolve()),
@@ -407,7 +401,12 @@ def update_risk_state(plan,proof,directory):
         positions,pending=account_inventory()
         verify_owned_inventory(positions,pending,run_magics(plan["run_id"]),account.equity)
         state=verify_or_create_risk_state(directory,plan,proof)
-        streak,latest=closed_run_loss_streak(plan,positions)
+        if plan.get("_rehearsal"):
+            if terminal.trade_allowed or positions or pending:
+                raise ValueError("Read-only rehearsal requires Algo off and a flat account.")
+            streak,latest=state["consecutive_losses"],state["last_closed_position_id"]
+        else:
+            streak,latest=closed_run_loss_streak(plan,positions)
         advanced=advance_risk_state(state,account.equity,streak,latest)
         margin=capital_margin_snapshot(account,positions,pending,plan,proof,directory)
         advanced=advanced|{"capital_margin_snapshot":margin}
@@ -454,7 +453,9 @@ def verify_owned_inventory(positions,pending,magics,equity=None):
     counts={symbol:0 for symbol in SYMBOLS}
     total=0.0
     for item in (*positions,*pending):
-        if magics.get(item.symbol)!=item.magic or "|V" not in item.comment or item.sl<=0 or item.tp<=0:
+        if (magics.get(item.symbol)!=item.magic or
+                not re.fullmatch(r"ORB\|(?:[01]\|\d{8}\||SB\|[123]\|\d{8}\|)?V[1-9]\d*",item.comment) or
+                not all(math.isfinite(x) and x>0 for x in (item.sl,item.tp))):
             raise ValueError("Foreign or unprotected exposure detected.")
         if item.symbol not in counts:
             raise ValueError("Unsupported symbol exposure detected.")
@@ -462,7 +463,7 @@ def verify_owned_inventory(positions,pending,magics,equity=None):
         if counts[item.symbol]>1:
             raise ValueError("More than one position or pending order exists on a symbol.")
         if equity is not None:
-            if hasattr(item,"price_open"):
+            if hasattr(item,"volume"):
                 side=mt5.ORDER_TYPE_BUY if item.type==mt5.POSITION_TYPE_BUY else mt5.ORDER_TYPE_SELL
                 volume=item.volume
                 open_price=item.price_open
@@ -482,27 +483,43 @@ def verify_owned_inventory(positions,pending,magics,equity=None):
 
 def unresolved_margin_reservation(directory,plan,positions,pending,now=None):
     path=directory/"margin_reservation.txt"
+    # An atomic publish may be in flight. Never admit against a partial file.
+    for stage in directory.glob("margin_reservation.txt.*.partial"):
+        for _ in range(5):
+            if not stage.exists():
+                break
+            time.sleep(0.02)
+        if stage.exists():
+            raise ValueError("Unfinished reservation write requires reconciliation.")
     if not path.exists():
         return 0.0
     try:
-        fields=path.read_text(encoding="ascii").strip().split("|")
-        if len(fields)!=9:
+        raw=path.read_bytes()
+        if len(raw)>512 or not raw.endswith(b"\n"):
             raise ValueError
-        run,login,server,proof,amount,symbol,magic,setup,stamp=fields
+        payload,checksum=raw.removesuffix(b"\n").removesuffix(b"\r").decode("ascii").rsplit("|",1)
+        if checksum!=sha256(payload.encode("ascii")).hexdigest():
+            raise ValueError
+        run,login,server,proof,amount,symbol,magic,setup,stamp=payload.split("|")
+        if (not re.fullmatch(r"(?:0|[1-9]\d*)\.\d{8}",amount) or
+                not all(re.fullmatch(r"[1-9]\d*",v) for v in (magic,setup,stamp))):
+            raise ValueError
         reserved=float(amount); magic=int(magic); setup=int(setup); stamp=int(stamp)
     except (OSError,UnicodeError,ValueError) as error:
         raise ValueError("Unresolved margin reservation is corrupt; fail closed.") from error
     if (run!=plan["run_id"] or login!=str(plan["demo_login"]) or server!=SERVER or
-            proof!=plan.get("_approval_sha256") or symbol not in SYMBOLS or
-            magic!=run_magics(plan["run_id"])[symbol] or setup<=0 or stamp<=0 or
+            stamp<int(utc(plan["start_utc"]).timestamp()) or stamp>=int(utc(plan["end_utc"]).timestamp()) or
+            proof!=plan.get("_runtime_identity") or symbol not in SYMBOLS or
+            magic!=run_magics(plan["run_id"])[symbol] or not 0<setup<2**64 or stamp<=0 or stamp>int(time.time() if now is None else now)+90 or
             not math.isfinite(reserved) or reserved<=0):
         raise ValueError("Unresolved margin reservation is not bound to this run.")
-    marker=f"|V{setup}"
     # A broker-visible exact request is already included in ACCOUNT_MARGIN or
     # ACCOUNT_MARGIN_INITIAL, so do not add its local reservation a second time.
     for item in (*positions,*pending):
-        if (item.symbol==symbol and item.magic==magic and
-                marker in str(getattr(item,"comment",""))):
+        if item.symbol==symbol or item.magic==magic:
+            if (item.symbol!=symbol or item.magic!=magic or
+                    not re.fullmatch(r"ORB\|(?:[01]|SB\|[123])\|[0-9]{8}\|V"+str(setup),str(getattr(item,"comment","")))):
+                raise ValueError("Reservation conflicts with broker setup identity.")
             return 0.0
     return reserved
 
@@ -515,17 +532,21 @@ def capital_margin_snapshot(account,positions,pending,plan,proof,directory):
     pending_margin=float(getattr(account,"margin_initial",float("nan")))
     if any(not math.isfinite(value) or value<0 for value in (equity,balance,free,open_margin,pending_margin)) or equity<=0:
         raise ValueError("Current account balance, equity, broker margin and free margin must be verifiable.")
-    plan_with_proof=plan | {"_approval_sha256":proof}
+    if (plan.get("server",SERVER)!=SERVER or
+            getattr(account,"login",plan["demo_login"])!=plan["demo_login"] or
+            getattr(account,"server",SERVER)!=SERVER):
+        raise ValueError("Foreign margin account.")
+    plan_with_proof=plan | {"_runtime_identity":runtime_identity(plan,proof)}
     reservation=unresolved_margin_reservation(directory,plan_with_proof,positions,pending)
     used=open_margin+pending_margin+reservation
     cap=equity*MAX_MARGIN_UTILIZATION_PERCENT/100.0
     available=max(0.0,min(cap-used,free-reservation))
     aggregate_risk=sum(
         buffered_inventory_risk(item.symbol,
-            mt5.ORDER_TYPE_BUY if (item.type==mt5.POSITION_TYPE_BUY if hasattr(item,"price_open") else
+            mt5.ORDER_TYPE_BUY if (item.type==mt5.POSITION_TYPE_BUY if hasattr(item,"volume") else
                 item.type in (mt5.ORDER_TYPE_BUY_LIMIT,mt5.ORDER_TYPE_BUY_STOP,mt5.ORDER_TYPE_BUY_STOP_LIMIT))
             else mt5.ORDER_TYPE_SELL,
-            float(item.volume if hasattr(item,"price_open") else
+            float(item.volume if hasattr(item,"volume") else
                 getattr(item,"volume_current",getattr(item,"volume_initial",0.0))),
             float(item.price_open),float(item.sl))
         for item in (*positions,*pending))
@@ -605,8 +626,13 @@ def windows_time_sync(now=None):
 
 def refresh_calendar_leases(directory,plan,proof,now=None,lease_proof=None):
     """Renew per-symbol calendar leases only from fresh, journaled evidence."""
+    real_clock=now is None
     now=now or datetime.now(timezone.utc)
-    lease_proof=lease_proof or proof
+    expected=runtime_identity(plan,proof)
+    if (directory/"STOP").exists() or lease_proof not in (None,expected):
+        clear_lease(directory)
+        return {}
+    lease_proof=expected
     journal=directory/"calendar_journal.jsonl"
     auth_path=directory/"calendar_authorization.json"
     try:
@@ -619,7 +645,7 @@ def refresh_calendar_leases(directory,plan,proof,now=None,lease_proof=None):
     record_id=authorization.get("record_sha256")
     matches=[row for row in rows if row.get("record_sha256")==record_id]
     latest_for_date=[row for row in rows if row.get("broker_date")==authorization.get("broker_date")]
-    if (len(matches)!=1 or not latest_for_date or latest_for_date[-1].get("record_sha256")!=record_id or
+    if (len(matches)!=1 or matches[0]!=authorization or not latest_for_date or latest_for_date[-1].get("record_sha256")!=record_id or
             authorization.get("run_id")!=plan["run_id"] or authorization.get("demo_login")!=plan["demo_login"] or
             authorization.get("server")!=SERVER or authorization.get("approval_sha256")!=proof or
             authorization.get("policy_sha256")!=plan["calendar_policy_binding_sha256"] or
@@ -627,10 +653,34 @@ def refresh_calendar_leases(directory,plan,proof,now=None,lease_proof=None):
         for symbol in SYMBOLS:
             (directory/f"calendar_{symbol}.txt").unlink(missing_ok=True)
         return {}
+    review = directory/"notice_review_required.json"
+    if review.exists() and json.loads(review.read_text(encoding="utf8"))["blocked_record"]==record_id:
+        clear_lease(directory)
+        return {}
     live_notice = headway_notice_snapshot(now)
-    if (not live_notice.get("verified") or
-            live_notice.get("page_sha256") != authorization.get("notice_page_sha256")):
-        clear_calendar_leases(directory)
+    if (directory/"STOP").exists():
+        clear_lease(directory)
+        return {}
+    if real_clock:
+        now=datetime.now(timezone.utc)
+    if live_notice.get("verified") and isinstance(live_notice.get("retrieved_utc"),str):
+        audit=directory/"notice_checks"/(sha256(live_notice["retrieved_utc"].encode()).hexdigest()+".json")
+        if not audit.exists():
+            audit.parent.mkdir(exist_ok=True)
+            atomic(audit,{k:v for k,v in live_notice.items() if k!="content"})
+    try:
+        live_age = now - utc(live_notice["retrieved_utc"])
+    except (ValueError,KeyError,TypeError,AttributeError):
+        live_age = timedelta(days=1)
+    if (not live_notice.get("verified") or not -timedelta(seconds=5)<=live_age<=timedelta(seconds=300) or
+            live_notice.get("fingerprint_version") != VERSION or
+            authorization.get("notice_version") != VERSION or
+            live_notice.get("content_sha256") != authorization.get("notice_content_sha256") or
+            not live_notice.get("content_sha256")):
+        clear_lease(directory)
+        if live_notice.get("verified") and live_notice.get("content_sha256")!=authorization.get("notice_content_sha256"):
+            atomic(directory/"notice_review_required.json",{"blocked_record":record_id,
+                   "observed":live_notice.get("content_sha256"),"raw":live_notice.get("page_sha256")})
         return {symbol: "official_notice_changed_or_unavailable" for symbol in SYMBOLS}
     try:
         retrieved=datetime.fromisoformat(authorization["notice_retrieved_utc"].replace("Z","+00:00"))
@@ -691,15 +741,23 @@ def refresh_calendar_leases(directory,plan,proof,now=None,lease_proof=None):
 
 
 def record_calendar_authorization(plan_path,evidence_path):
-    plan,proof=approval(plan_path)
+    plan,proof=monitoring_plan(plan_path)
+    runtime_identity(plan, proof)
     evidence=json.loads(evidence_path.read_text(encoding="utf-8"))
     notice=evidence.get("headway_notice_check",{})
     live_notice=headway_notice_snapshot(force=True)
     if (not live_notice.get("verified") or notice.get("source_url")!=HEADWAY_NEWS_INDEX or
-            notice.get("page_sha256")!=live_notice.get("page_sha256")):
+            notice.get("fingerprint_version")!=VERSION or not notice.get("content_sha256") or
+            notice.get("content_sha256")!=live_notice.get("content_sha256") or
+            notice.get("content")!=live_notice.get("content") or
+            set(notice.get("article_raw_sha256",{}))!=set(live_notice["article_raw_sha256"]) or
+            not all(re.fullmatch("[0-9a-f]{64}",v) for v in [notice.get("page_sha256",""),
+                *notice.get("article_raw_sha256",{}).values()])):
         raise ValueError("Calendar evidence must match a fresh retrieval of Headway's official notice index.")
     with connect({"login":plan["demo_login"],"data":plan["terminal_data_path"]}) as (terminal,account):
-        if (not terminal.connected or account.login!=plan["demo_login"] or account.server!=SERVER or
+        if ((plan.get("_rehearsal") and terminal.trade_allowed) or
+                Path(terminal.commondata_path).resolve()!=Path(plan["terminal_data_path"]).resolve().parent/"Common" or
+                not terminal.connected or account.login!=plan["demo_login"] or account.server!=SERVER or
                 account.currency!="USD" or account.trade_mode!=mt5.ACCOUNT_TRADE_MODE_DEMO):
             raise ValueError("Exact USD Headway-Demo identity is required to record daily calendar evidence.")
         directory=control_path(Path(terminal.commondata_path),plan["run_id"])
@@ -709,9 +767,16 @@ def record_calendar_authorization(plan_path,evidence_path):
     previous=next((row["offset_minutes"] for row in reversed(existing)
                    if row.get("offset_verified") is True and type(row.get("offset_minutes")) is int),None)
     from trb1_calendar import append_hash_chained,evaluate_day
+    if (directory/"STOP").exists():
+        raise ValueError("STOP prevents calendar enrollment.")
     decision=evaluate_day(evidence,expected_run=plan["run_id"],expected_login=plan["demo_login"],
         approval_sha256=proof,policy_sha256=plan["calendar_policy_binding_sha256"],
         previous_confirmed_offset=previous)
+    from trb1_calendar import verified_calendar, canonical_hash, GENESIS
+    trial = decision | {"previous_sha256":existing[-1]["record_sha256"] if existing else GENESIS}
+    verified_calendar([*existing,trial | {"record_sha256":canonical_hash(trial)}],plan,proof,datetime.now(timezone.utc))
+    decision["independent_notice_raw_sha256"]=live_notice["page_sha256"]
+    decision["independent_article_raw_sha256"]=live_notice["article_raw_sha256"]
     row=append_hash_chained(journal,decision)
     atomic(directory/"calendar_authorization.json",row)
     return {"record_sha256":row["record_sha256"],"broker_date":row["broker_date"],
@@ -727,21 +792,26 @@ def isolate(plan, require_flat):
         raise ValueError("Outside the exact approved exploratory run window.")
     magics=run_magics(plan["run_id"])
     with connect({"login":plan["demo_login"],"data":plan["terminal_data_path"]}) as (terminal, account):
-        if (account.margin_mode!=ACCOUNT_MARGIN_MODE_RETAIL_HEDGING or account.equity<=0 or
+        if (Path(terminal.commondata_path).resolve()!=Path(plan["terminal_data_path"]).resolve().parent/"Common" or
+                account.margin_mode!=ACCOUNT_MARGIN_MODE_RETAIL_HEDGING or account.equity<=0 or
                 (require_flat and account.margin_free<=0) or
-                not terminal.connected or not terminal.trade_allowed or not account.trade_allowed or not account.trade_expert):
+                not terminal.connected or terminal.trade_allowed == bool(plan.get("_rehearsal")) or
+                not account.trade_allowed or not account.trade_expert):
             raise ValueError("Exact hedging demo with available funds is required.")
         if any(row["enabled"] or row["state"]=="Running" for row in task_snapshot()) or bot_processes():
             raise ValueError("Existing Headway trading tasks or worker processes are present.")
         if not reconcile_charts(Path(terminal.data_path),magics):
             raise ValueError("The isolated profile is missing the five exact experiment charts or contains another EA.")
         expected_binary=plan.get("artifact_binary_sha256")
+        if plan.get("_rehearsal"):
+            if profile_name(Path(terminal.data_path)) != plan["run_id"]:
+                raise ValueError("Diagnostic profile was replaced.")
         if expected_binary:
             installed=Path(terminal.data_path)/"MQL5/Experts/ORB_TRB1_Forward_Demo.ex5"
             if not installed.is_file() or sha256(installed.read_bytes()).hexdigest()!=expected_binary:
                 raise ValueError("The installed EA does not match the final-approved artifact binary hash.")
         positions,pending=account_inventory()
-        if require_flat and (positions or pending):
+        if (require_flat or plan.get("_rehearsal")) and (positions or pending):
             raise ValueError("Fresh experiment enrollment requires a flat account with zero orders.")
         verify_owned_inventory(positions,pending,magics,account.equity)
         return control_path(Path(terminal.commondata_path),plan["run_id"])
@@ -749,10 +819,24 @@ def isolate(plan, require_flat):
 
 def supervise(plan_file):
     plan,proof=approval(plan_file)
-    lease_proof=plan.get("_lease_approval_sha256",proof)
+    _supervisor(plan,proof)
+
+
+def rehearse(plan_file):
+    plan,proof=monitoring_plan(plan_file)
+    if not plan.get("_rehearsal") or plan["authorize_demo_orders"] is not False:
+        raise ValueError("Only a non-authorizing diagnostics plan is permitted.")
+    _supervisor(plan,proof)
+
+
+def _supervisor(plan,proof):
+    lease_proof=runtime_identity(plan,proof)
     directory=isolate(plan,require_flat=False)
     directory.mkdir(parents=True,exist_ok=True)
     with supervisor_lock(directory/"supervisor.lock"):
+        if (directory/"STOP").exists():
+            clear_lease(directory)
+            raise ValueError("STOP is latched. No supervisor enrollment.")
         try:
             # Enrollment must be flat. A restart may recover only the exact same
             # durable run, and only if all remaining exposure is protected and owned.
@@ -787,6 +871,9 @@ def supervise(plan_file):
                     stop(directory)
                     raise
                 journal_rows=validate_journal(directory/"calendar_journal.jsonl")
+                if journal_rows:
+                    from trb1_calendar import verified_calendar
+                    verified_calendar(journal_rows,plan,proof,datetime.now(timezone.utc))
                 progress=advance_calendar_progress(directory/"calendar_progress.json",
                     start_utc=utc(plan["start_utc"]),deadline_utc=utc(plan["end_utc"]),
                     now=datetime.now(timezone.utc),decisions=journal_rows)
@@ -802,10 +889,17 @@ def supervise(plan_file):
                         "updated_utc":datetime.now(timezone.utc).isoformat()})
                     stop(directory)
                     break
-                refresh_calendar_leases(directory,plan,proof,lease_proof=lease_proof)
+                states=refresh_calendar_leases(directory,plan,proof,lease_proof=lease_proof)
+                if "verified" not in states.values() or (directory/"STOP").exists():
+                    clear_lease(directory)
+                    time.sleep(3)
+                    continue
                 lease=directory/"lease.txt"
                 temporary=lease.with_suffix(".partial")
                 temporary.write_text(f"{plan['run_id']}|{plan['demo_login']}|{SERVER}|{lease_proof}|{int(time.time())}\n",encoding="ascii")
+                if (directory/"STOP").exists():
+                    temporary.unlink(missing_ok=True)
+                    break
                 temporary.replace(lease)
                 time.sleep(3)
         finally:
@@ -819,6 +913,8 @@ def main():
     actions=parser.add_subparsers(dest="action",required=True)
     pre=actions.add_parser("preflight")
     pre.add_argument("--output",type=Path,required=True)
+    diagnostic=actions.add_parser("rehearse")
+    diagnostic.add_argument("--plan",type=Path,required=True)
     watch=actions.add_parser("supervise")
     watch.add_argument("--approved-plan",type=Path,required=True)
     calendar=actions.add_parser("calendar-record")
@@ -835,6 +931,8 @@ def main():
         args.output.parent.mkdir(parents=True,exist_ok=True)
         atomic(args.output,result)
         print(f"Read-only report saved to {args.output}")
+    elif args.action=="rehearse":
+        rehearse(args.plan)
     elif args.action=="stop":
         stop(control_path(args.common_data.resolve(),args.run_id))
     elif args.action=="calendar-record":

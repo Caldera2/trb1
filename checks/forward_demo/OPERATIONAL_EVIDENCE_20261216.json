@@ -1,0 +1,251 @@
+{
+  "scope": "diagnostic only, not enrollment",
+  "run_id": "nosend-134ecc66f740",
+  "manifest_sha256": "f74e0e8358039c4cff7602541d0281163be0da8e1e9c938dfee6fec1f4c4bd1a",
+  "native_binary_sha256": "195b7ae2b4cb27f75fc1f4752db58f63c4bfd1391dd7a90d90f0215c03cb7e62",
+  "manifest_files_verified": 44,
+  "frozen_sources": 10,
+  "data_sha256": "5b2282147589c2135d7e3b59ae54b63cad601a803933cd34ee3e2b54baa1dafb",
+  "html_sha256": "082fe80482c3933e311922649578eb63d42b4365c5bf428a4c574a1f90361218",
+  "journal_head": "d6e5fbb45a1a3d6a5154aecacc95e60a545f94d8a568f6c5c99039136f40c998",
+  "offset_minutes": 120,
+  "policy_sha256": "976478f588447d650194b55c62f69f3517ec22959deefa8ffe327987d8a6e4a7",
+  "notice_content_sha256": "c405311a6fbb4ef6c793ac437fd7778dc984b0a2dc619747ec0044e17cce3fc1",
+  "runtime_notice_raw_hashes": [
+    "0e693dcd615b960640c890c242575f4341886af1d598b7b3d5015d4ee3a75610",
+    "782096f9e94abe7158fe9af8ae34330804a46f4c83379e02e57adaba9985a7e2"
+  ],
+  "account_snapshots": 7,
+  "health": {
+    "no_send": true,
+    "stopped": true,
+    "positions": 0,
+    "pending": 0,
+    "missing_sources": [],
+    "stale_symbols": [],
+    "unmapped_symbols": [],
+    "missing_current_broker_date": false
+  },
+  "sample_reservation_usd": [
+    1.07,
+    1.07,
+    0
+  ],
+  "native_transitions": {
+    "EURUSD": [
+      [
+        1797425204,
+        "chart_initialized"
+      ],
+      [
+        1797425204,
+        "reservation_exclusive"
+      ],
+      [
+        1797425207,
+        "no_valid_pair"
+      ],
+      [
+        1797425270,
+        "paired_read_only"
+      ],
+      [
+        1797425294,
+        "no_valid_pair"
+      ],
+      [
+        1797425321,
+        "paired_read_only"
+      ],
+      [
+        1797425330,
+        "stopped"
+      ]
+    ],
+    "GBPUSD": [
+      [
+        1797425204,
+        "chart_initialized"
+      ],
+      [
+        1797425207,
+        "no_valid_pair"
+      ],
+      [
+        1797425270,
+        "paired_read_only"
+      ],
+      [
+        1797425294,
+        "no_valid_pair"
+      ],
+      [
+        1797425321,
+        "paired_read_only"
+      ],
+      [
+        1797425330,
+        "stopped"
+      ]
+    ],
+    "USDJPY": [
+      [
+        1797425204,
+        "chart_initialized"
+      ],
+      [
+        1797425207,
+        "no_valid_pair"
+      ],
+      [
+        1797425270,
+        "paired_read_only"
+      ],
+      [
+        1797425294,
+        "no_valid_pair"
+      ],
+      [
+        1797425321,
+        "paired_read_only"
+      ],
+      [
+        1797425330,
+        "stopped"
+      ]
+    ],
+    "XAUUSD": [
+      [
+        1797425204,
+        "chart_initialized"
+      ],
+      [
+        1797425207,
+        "no_valid_pair"
+      ],
+      [
+        1797425270,
+        "paired_read_only"
+      ],
+      [
+        1797425294,
+        "no_valid_pair"
+      ],
+      [
+        1797425321,
+        "paired_read_only"
+      ],
+      [
+        1797425330,
+        "stopped"
+      ]
+    ],
+    "XAGUSD": [
+      [
+        1797425204,
+        "chart_initialized"
+      ],
+      [
+        1797425207,
+        "no_valid_pair"
+      ],
+      [
+        1797425270,
+        "paired_read_only"
+      ],
+      [
+        1797425294,
+        "no_valid_pair"
+      ],
+      [
+        1797425321,
+        "paired_read_only"
+      ],
+      [
+        1797425330,
+        "stopped"
+      ]
+    ]
+  },
+  "supervisor_heartbeat_epochs": [
+    1797425268,
+    1797425277,
+    1797425320
+  ],
+  "fixture": {
+    "fixture": "ORB_Forward_Capital_Margin",
+    "checks": 7,
+    "failures": 0,
+    "orders": 0,
+    "deals": 0,
+    "simulator_trades": 0,
+    "scope": "isolated MT5 Strategy Tester; no broker submission",
+    "tester_history_quality": "100% real ticks",
+    "binary_sha256": "e825fab194d8e2dba347d56f75406c46b5001fd7f898dca976abac43ac3ff6ff",
+    "source_sha256": "1524e4d34d63bf9d6019d845c71eda386a06bd112bfdae880a046e1bb926a291",
+    "log_sha256": "fab7c2596afe81cfb2ccb96af29efc056feab18590149ada681d362ff0f79c02"
+  },
+  "old_evidence_files": 142,
+  "old_evidence_index_sha256": "52ade9a7f58eec19caa4bb28f6362b1d324d92cba971be9081e8447ab05e082a",
+  "old_stop_preserved": true,
+  "live_notice_checks": [
+    {
+      "retrieved_utc": "2026-12-16T12:22:53.481192+00:00",
+      "index_raw": "a310f39d3e630722f70104a1f90a7534b1617eb718a4e03a1261d10ae3390ef2",
+      "index_content": "f7780093d8f115d5bd870e3e9d4aa6f9f14e1fcd98c05188a32cc1f080069a0d",
+      "article_count": 13,
+      "fingerprint": "c405311a6fbb4ef6c793ac437fd7778dc984b0a2dc619747ec0044e17cce3fc1"
+    },
+    {
+      "retrieved_utc": "2026-12-16T12:23:01.401608+00:00",
+      "index_raw": "a310f39d3e630722f70104a1f90a7534b1617eb718a4e03a1261d10ae3390ef2",
+      "index_content": "f7780093d8f115d5bd870e3e9d4aa6f9f14e1fcd98c05188a32cc1f080069a0d",
+      "article_count": 13,
+      "fingerprint": "c405311a6fbb4ef6c793ac437fd7778dc984b0a2dc619747ec0044e17cce3fc1"
+    },
+    {
+      "retrieved_utc": "2026-12-16T12:23:06.439302+00:00",
+      "index_raw": "782096f9e94abe7158fe9af8ae34330804a46f4c83379e02e57adaba9985a7e2",
+      "index_content": "f7780093d8f115d5bd870e3e9d4aa6f9f14e1fcd98c05188a32cc1f080069a0d",
+      "article_count": 13,
+      "fingerprint": "c405311a6fbb4ef6c793ac437fd7778dc984b0a2dc619747ec0044e17cce3fc1"
+    }
+  ],
+  "regression": {
+    "unittest": 121,
+    "pytest_same_suite": 121,
+    "existing": 107,
+    "additional": 14
+  },
+  "expiry_observed_utc": "2026-12-16T12:48:14Z",
+  "stop_restart_refused": true,
+  "charts_verified": 5,
+  "effective_inputs_per_chart": 152,
+  "tester_ticks": 881591,
+  "tester_bars": 1986,
+  "tester_window": [
+    "2026-11-20",
+    "2026-12-01"
+  ],
+  "no_send_compile": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "reviewed_intraday_planner_sha256": "ef2b47ac5566ea299ad4848f310c52c5c890788aff06c14a1cc82f740df99e66",
+  "failed_run_source_sha256": "54f5b02fcbe6ff4368773a9045f5a86b8bd4a11280e69cf25599bd23518fda42",
+  "failed_index_hashes": [
+    "d1051a10dd510a533d197ffa85fcf9a842df6cc17e6cdebfb0f8a68420e586e1",
+    "a310f39d3e630722f70104a1f90a7534b1617eb718a4e03a1261d10ae3390ef2"
+  ],
+  "after_preflight": {
+    "demo": true,
+    "flat": true,
+    "algo": false,
+    "external_workers": 0,
+    "conflicting_tasks_disabled": 4,
+    "clock_leap": 0,
+    "clock_stratum": 4,
+    "order_checks_accepted": 10,
+    "order_submission": false
+  }
+}

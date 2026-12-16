@@ -28,7 +28,8 @@ class RollingCalendarTest(unittest.TestCase):
             "headway_notice_check": {
                 "source_url": "https://hw.online/company-news/company/",
                 "retrieved_utc": observed, "page_sha256": digest("notice-index"),
-                "status": "no_relevant_change",
+                "status": "no_relevant_change", "verified":True,
+                "fingerprint_version":"headway-company-content-v1", "content_sha256":digest("content"),
             },
             "symbol_sessions": {
                 symbol: {"source": "MT5 SymbolInfoSessionQuote/SymbolInfoSessionTrade",

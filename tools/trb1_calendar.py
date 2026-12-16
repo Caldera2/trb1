@@ -10,13 +10,16 @@ from datetime import date, datetime, timedelta, timezone
 from hashlib import sha256
 import json
 import os
+import re
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from urllib.parse import urlparse
 
 from trb1_forward_plan import SERVER, SYMBOLS, utc
 
-POLICY_VERSION = "headway-rolling-calendar-v1"
+from trb1_notices import INDEX, VERSION
+
+POLICY_VERSION = "headway-rolling-calendar-v2"
 TARGET_ELIGIBLE_DAYS = 90
 MAX_DURATION_DAYS = 180
 MAX_CLOCK_SKEW_SECONDS = 90
@@ -55,14 +58,15 @@ def policy_binding(root: Path) -> dict[str, str]:
     if not code.is_file() or not policy.is_file():
         raise CalendarError("Calendar implementation or policy is missing.")
     code_hash = sha256(code.read_bytes()).hexdigest()
+    notice_hash = sha256((root/"tools"/"trb1_notices.py").read_bytes()).hexdigest()
     policy_hash = sha256(policy.read_bytes()).hexdigest()
     return {
         "version": POLICY_VERSION,
-        "implementation_sha256": code_hash,
+        "implementation_sha256": code_hash, "notice_sha256": notice_hash,
         "policy_sha256": policy_hash,
         "binding_sha256": canonical_hash({
             "version": POLICY_VERSION,
-            "implementation_sha256": code_hash,
+            "implementation_sha256": code_hash, "notice_sha256": notice_hash,
             "policy_sha256": policy_hash,
         }),
     }
@@ -107,6 +111,8 @@ def evaluate_day(evidence: dict, *, expected_run: str, expected_login: int,
     server_utc = _time(evidence.get("fresh_server_timestamp_utc"))
     if abs((system_utc - server_utc).total_seconds()) > MAX_CLOCK_SKEW_SECONDS:
         blockers.append("broker_timestamp_stale_or_unsynchronized")
+    if abs((system_utc-now).total_seconds()) > MAX_CLOCK_SKEW_SECONDS:
+        blockers.append("system_timestamp_stale")
     broker_wall = evidence.get("broker_server_wall_time")
     try:
         wall = datetime.fromisoformat(broker_wall)
@@ -140,8 +146,10 @@ def evaluate_day(evidence: dict, *, expected_run: str, expected_login: int,
         retrieved = _time(notice["retrieved_utc"])
         notice_hash = notice["page_sha256"]
         status = notice["status"]
-        if (not official_headway_url(notice_url) or not isinstance(notice_hash, str) or
-                len(notice_hash) != 64 or status not in {"no_relevant_change", "notice_recorded"}):
+        if (notice_url != INDEX or notice.get("fingerprint_version") != VERSION or
+                notice.get("verified") is not True or
+                not re.fullmatch("[0-9a-f]{64}",notice.get("content_sha256","")) or
+                not re.fullmatch("[0-9a-f]{64}",notice_hash) or status not in {"no_relevant_change", "notice_recorded"}):
             blockers.append("official_headway_notice_check_invalid")
         if not timedelta(0) <= now - retrieved <= MAX_OFFICIAL_CHECK_AGE:
             blockers.append("official_headway_notice_check_stale")
@@ -225,8 +233,17 @@ def evaluate_day(evidence: dict, *, expected_run: str, expected_login: int,
         "eligible_window_symbols": eligible_windows if isinstance(eligible_windows, list) else [],
         "blockers": blockers,
         "source_url": notice.get("source_url") if isinstance(notice, dict) else None,
+        "review_status": notice.get("status") if isinstance(notice,dict) else None,
+        "notice_version": notice.get("fingerprint_version") if isinstance(notice,dict) else None,
+        "notice_content_sha256": notice.get("content_sha256") if isinstance(notice,dict) else None,
+        "article_raw_sha256": notice.get("article_raw_sha256") if isinstance(notice,dict) else None,
+        "closure_evidence": closure if confirmed_closure else None,
+        "offset_change_notice": offset_notice,
         "notice_page_sha256": notice.get("page_sha256") if isinstance(notice, dict) else None,
         "notice_retrieved_utc": notice.get("retrieved_utc") if isinstance(notice, dict) else None,
+        "quote_session_hashes": {
+            symbol: sessions[symbol].get("quote_session_sha256") for symbol in SYMBOLS
+        } if isinstance(sessions, dict) and set(sessions) == set(SYMBOLS) else {},
         "session_spec_hashes": {
             symbol: sessions[symbol].get("trade_session_sha256")
             for symbol in SYMBOLS
@@ -311,7 +328,7 @@ def write_runtime_lease(path: Path, *, run_id: str, login: int, approval_sha256:
     os.replace(temporary, path)
 
 
-def advance_calendar_progress(path: Path, *, start_utc: datetime, deadline_utc: datetime,
+def calendar_progress(*, start_utc: datetime, deadline_utc: datetime,
                               now: datetime, decisions: tuple[dict, ...] | list[dict]) -> dict:
     """Count all weekdays in the fixed window; only confirmed full closures are omitted."""
     start_utc = start_utc.astimezone(timezone.utc)
@@ -320,12 +337,17 @@ def advance_calendar_progress(path: Path, *, start_utc: datetime, deadline_utc: 
     if now < start_utc:
         return {"schema_version": 1, "counted_broker_days": [], "count": 0,
                 "target": TARGET_ELIGIBLE_DAYS, "status": "not_started"}
-    through = min(now, deadline_utc).date()
-    current = start_utc.date()
+    def broker_day(at):
+        applicable = [r for r in decisions if r.get("offset_verified") and _time(r["decided_utc"]) <= at]
+        initial = next((r for r in decisions if r.get("offset_verified")), {})
+        offset = (applicable[-1] if applicable else initial).get("offset_minutes", 0)
+        return (at + timedelta(minutes=offset)).date()
+    through = broker_day(min(now, deadline_utc-timedelta(microseconds=1)))
+    current = broker_day(start_utc)
     excluded = {row["broker_date"] for row in decisions
                 if row.get("excluded_confirmed_full_closure") is True}
     counted = []
-    while current <= through:
+    while current <= through and len(counted) < TARGET_ELIGIBLE_DAYS:
         iso = current.isoformat()
         # In the absence of official all-market closure evidence, a weekday is
         # counted even when evidence, quotes, signals, or execution are absent.
@@ -347,6 +369,11 @@ def advance_calendar_progress(path: Path, *, start_utc: datetime, deadline_utc: 
         "status": state,
         "updated_utc": now.isoformat(),
     }
+    return result
+
+
+def advance_calendar_progress(path: Path, **kwargs):
+    result = calendar_progress(**kwargs)
     path.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile("w", encoding="utf-8", newline="\n", dir=path.parent, delete=False) as output:
         temporary = Path(output.name)
@@ -356,3 +383,64 @@ def advance_calendar_progress(path: Path, *, start_utc: datetime, deadline_utc: 
     os.replace(temporary, path)
     return result
 
+
+def verified_calendar(rows, plan, proof, observed):
+    """Revalidate embedded journal rows, including chain and observed broker clock."""
+    offsets, previous, prior, last_offset = {}, GENESIS, None, None
+    if not rows:
+        raise CalendarError("Missing rolling calendar journal.")
+    start, end = utc(plan["start_utc"]), utc(plan["end_utc"])
+    if end-start != timedelta(days=180) or plan["absolute_deadline_utc"] != plan["end_utc"]:
+        raise CalendarError("Invalid calendar deadline.")
+    excluded = {}
+    for row in rows:
+        body = dict(row)
+        supplied = body.pop("record_sha256", None)
+        if (body.get("previous_sha256") != previous or canonical_hash(body) != supplied or
+                body.get("run_id") != plan["run_id"] or body.get("demo_login") != plan["demo_login"] or
+                body.get("server") != SERVER or body.get("approval_sha256") != proof or
+                body.get("policy_version") != POLICY_VERSION or
+                body.get("policy_sha256") != plan["calendar_policy_binding_sha256"]):
+            raise CalendarError("Calendar chain, identity or policy mismatch.")
+        previous = supplied
+        when = _time(row["decided_utc"])
+        day, offset = row["broker_date"], row["offset_minutes"]
+        if (when > observed or when >= end or (prior and when < prior) or
+                (row["entry_allowed"] and abs((_time(row["fresh_server_timestamp_utc"])-
+                                              _time(row["system_utc"])).total_seconds()) > MAX_CLOCK_SKEW_SECONDS) or
+                type(offset) is not int or not -720 <= offset <= 840 or
+                row.get("offset_verified") is not True or offsets.get(day,offset) != offset or
+                abs((when-_time(row["system_utc"])).total_seconds()) > MAX_CLOCK_SKEW_SECONDS or
+                (_time(row["system_utc"])+timedelta(minutes=offset)).date().isoformat() != day or
+                (start+timedelta(minutes=offset)).date().isoformat() > day):
+            raise CalendarError("Inconsistent rolling timestamp, offset or enrollment date.")
+        if last_offset not in (None,offset):
+            change = row.get("offset_change_notice") or {}
+            if (change.get("confirmed") is not True or change.get("broker_date") != day or
+                    not official_headway_url(change.get("source_url","")) or
+                    len(change.get("source_sha256","")) != 64 or
+                    not _time(change["published_utc"]) <= _time(change["retrieved_utc"]) <= when):
+                raise CalendarError("Unverified offset transition.")
+        closure = row.get("closure_evidence") or {}
+        closed = bool(closure)
+        if closed and (closure.get("confirmed") is not True or closure.get("broker_date") != day or
+                       closure.get("eliminates_every_eligible_window") is not True or
+                       set(closure.get("affected_symbols",[])) != set(SYMBOLS) or row["eligible_window_symbols"] or
+                       not official_headway_url(closure["source_url"]) or len(closure["source_sha256"]) != 64 or
+                       not _time(closure["published_utc"]) <= _time(closure["retrieved_utc"]) <= when):
+            raise CalendarError("Invalid exclusion evidence.")
+        counted = date.fromisoformat(day).weekday() < 5 and not closed
+        if (row["counted_toward_90_day_objective"] is not counted or
+                row["excluded_confirmed_full_closure"] is not closed or excluded.get(day,closed) != closed or
+                row["entry_allowed"] is not (not row["blockers"]) or
+                (row["entry_allowed"] and (not counted or row.get("notice_version") != VERSION or
+                    row.get("review_status") not in {"notice_recorded","no_relevant_change"} or
+                    row.get("source_url") != INDEX or not row.get("ntp_verified") or
+                    not re.fullmatch("[0-9a-f]{64}",row.get("notice_content_sha256","")) or
+                    not re.fullmatch("[0-9a-f]{64}",row.get("notice_page_sha256","")) or
+                    not row["eligible_window_symbols"] or not set(row["eligible_window_symbols"])<=set(SYMBOLS) or
+                    any(set(row[key])!=set(SYMBOLS) for key in ("session_spec_hashes","quote_session_hashes")) or
+                    not timedelta(0) <= when-_time(row["notice_retrieved_utc"]) <= MAX_OFFICIAL_CHECK_AGE))):
+            raise CalendarError("Inconsistent broker day classification.")
+        excluded[day], offsets[day], prior, last_offset = closed, offset, when, offset
+    return offsets, calendar_progress(start_utc=start,deadline_utc=end,now=observed,decisions=rows)

@@ -190,13 +190,17 @@ class ForwardPlanTest(unittest.TestCase):
             file_hashes={"artifact_generation_plan.json":generation_hash,
                          "ORB_TRB1_Forward_Demo.ex5":hashlib.sha256(binary.read_bytes()).hexdigest()}
             preset_hashes={}
+            for name in ("trb1_forward_control.py","trb1_forward_plan.py","trb1_forward_collect.py",
+                         "trb1_forward_report.py","trb1_calendar.py","trb1_notices.py"):
+                file_hashes["tools/"+name]=hashlib.sha256((Path(__file__).resolve().parents[1]/"tools"/name).read_bytes()).hexdigest()
+            (root/"presets").mkdir()
             for symbol in SYMBOLS:
-                preset=root/f"{symbol}.set"
+                preset=root/"presets"/f"{symbol}.set"
                 preset.write_text(f"{symbol}=isolated-test\n",encoding="ascii")
                 digest=hashlib.sha256(preset.read_bytes()).hexdigest()
                 preset_hashes[symbol]=digest
                 file_hashes[f"presets/{symbol}.set"]=digest
-            manifest={"armed":False,"runtime_activation_authorized":False,
+            manifest={"armed":False,"runtime_activation_authorized":False,"approval_sha256":generation_hash,"no_send_diagnostics":False,
                 "execution_authorized":True,"profile":"execution_capable_pending_final_activation",
                 "artifact_generation_authorized":True,"final_activation_required":True,
                 "artifact_generation_plan_sha256":generation_hash,
@@ -292,7 +296,8 @@ class ForwardPlanTest(unittest.TestCase):
         from datetime import datetime, timezone
         plan = approved_plan()
         with tempfile.TemporaryDirectory() as temp:
-            dataset = aggregate(Path(temp), plan,
+            dataset = aggregate(Path(temp), plan | {"_final_approval_sha256":"a"*64,
+                                "_lease_approval_sha256":"b"*64,"artifact_generation_plan_sha256":"b"*64},
                                 SimpleNamespace(positions_get=lambda: [], orders_get=lambda: []),
                                 SimpleNamespace(currency="USD", equity=10000.0, balance=10000.0,
                                                  margin_free=10000.0, margin=0.0, margin_initial=0.0),

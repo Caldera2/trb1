@@ -19,20 +19,44 @@ string FDControl(const string leaf) { return "TRB1Forward\\"+FD_RUN+"\\"+leaf; }
 bool FDReserveMargin(const double margin,const ulong setup)
 {
    if(margin<=0 || !MathIsValidNumber(margin) || setup==0) return false;
-   int file=FileOpen(FDControl("margin_reservation.txt"),FILE_COMMON|FILE_WRITE|FILE_TXT|FILE_ANSI);
-   if(file==INVALID_HANDLE) return false;
+   string target=FDControl("margin_reservation.txt");
+   string stage=target+"."+(string)InpMagic+".partial";
+   if(FileIsExist(target,FILE_COMMON)) return false;
    string row=FD_RUN+"|"+(string)FD_LOGIN+"|Headway-Demo|"+FD_APPROVAL+"|"+
       DoubleToString(margin,8)+"|"+_Symbol+"|"+(string)InpMagic+"|"+(string)setup+"|"+
-      (string)(long)TimeGMT()+"\n";
-   bool ok=FileWriteString(file,row)>0;
+      (string)(long)TimeGMT();
+   uchar data[],key[],digest[];
+   if(StringToCharArray(row,data,0,StringLen(row),CP_UTF8)!=StringLen(row) ||
+      CryptEncode(CRYPT_HASH_SHA256,data,key,digest)!=32) return false;
+   row+="|";
+   for(int i=0;i<32;i++) row+=StringFormat("%02x",digest[i]);
+   row+="\r\n";
+   int file=FileOpen(stage,FILE_COMMON|FILE_WRITE|FILE_TXT|FILE_ANSI);
+   if(file==INVALID_HANDLE) return false;
+   bool ok=FileWriteString(file,row)==(uint)StringLen(row);
    FileFlush(file);
    FileClose(file);
-   return ok;
+   // No FILE_REWRITE. A surviving intent remains a hard admission barrier.
+   return ok && FileMove(stage,FILE_COMMON,target,FILE_COMMON);
 }
 
-void FDClearMarginReserve()
+void FDClearMarginReserve(const ulong setup)
 {
-   FileDelete(FDControl("margin_reservation.txt"),FILE_COMMON);
+   string target=FDControl("margin_reservation.txt");
+   int file=FileOpen(target,FILE_COMMON|FILE_READ|FILE_TXT|FILE_ANSI);
+   if(file==INVALID_HANDLE) return;
+   string fields[],row=FileReadString(file);
+   FileClose(file);
+   if(StringSplit(row,'|',fields)!=10 || fields[0]!=FD_RUN || fields[1]!=(string)FD_LOGIN ||
+      fields[2]!="Headway-Demo" || fields[3]!=FD_APPROVAL || fields[5]!=_Symbol ||
+      fields[6]!=(string)InpMagic || fields[7]!=(string)setup) return;
+   string payload=StringSubstr(row,0,StringLen(row)-StringLen(fields[9])-1);
+   uchar data[],key[],digest[];
+   if(StringToCharArray(payload,data,0,StringLen(payload),CP_UTF8)!=StringLen(payload) ||
+      CryptEncode(CRYPT_HASH_SHA256,data,key,digest)!=32) return;
+   string expected="";
+   for(int i=0;i<32;i++) expected+=StringFormat("%02x",digest[i]);
+   if(expected==fields[9]) FileDelete(target,FILE_COMMON);
 }
 
 bool FDAccount()

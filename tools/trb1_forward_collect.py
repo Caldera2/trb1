@@ -16,7 +16,7 @@ import re
 from tempfile import NamedTemporaryFile
 
 from trb1_forward_plan import (EXPERIMENT_EARLIEST_START, REPLACEMENT_HOLDOUT_END,
-                               REPLACEMENT_HOLDOUT_START, SERVER, approval, run_magics, utc)
+                               REPLACEMENT_HOLDOUT_START, SERVER, monitoring_plan, run_magics, utc)
 
 
 STRATEGIES = frozenset((
@@ -122,7 +122,7 @@ def frozen_journal_name(symbol, magic, login, run):
 
 
 def csv_rows(path, expected):
-    if not path.is_file():
+    if not path.is_file() or not path.stat().st_size:
         return
     # MQL writes ASCII-compatible FILE_ANSI records while open. Ignore a
     # writer's incomplete final line and revisit it on the next refresh.
@@ -163,9 +163,16 @@ def journal_decision(row, when):
 
 def read_native(files, plan, clock):
     native = dict(decisions={}, equity={}, errors={}, closes={}, candidate_orders={}, observed_positions={})
+    native["missing"] = []
+    native["stale"] = []
+    native["unmapped"] = set()
     for symbol, magic in run_magics(plan["run_id"]).items():
         journal = files / frozen_journal_name(symbol, magic, plan["demo_login"], plan["run_id"])
         ledger = files / f"TRB1Forward_{plan['run_id']}_{symbol}.csv"
+        for source in (journal,ledger):
+            if not source.is_file() or not source.stat().st_size:
+                native["missing"].append(source.name)
+        latest = None
         for row in csv_rows(journal, JOURNAL_REQUIRED):
             verify_scope(row, symbol, magic)
             event = row["event"]
@@ -175,6 +182,7 @@ def read_native(files, plan, clock):
             try:
                 when, _ = clock.broker(wall)
             except CollectionError:
+                native["unmapped"].add(symbol)
                 if event == "closed":
                     native["observed_positions"][identifier(row["position"])] = (symbol, magic, "closed_event_outside_window")
                 continue
@@ -195,12 +203,16 @@ def read_native(files, plan, clock):
         for row in csv_rows(ledger, TELEMETRY_REQUIRED):
             verify_scope(row, symbol, magic)
             when = datetime.fromtimestamp(int(row["utc_epoch"]), timezone.utc)
+            if when <= clock.observed:
+                latest = when if latest is None else max(latest,when)
             day = clock.utc_day(when)
             if row["kind"] in {"deal", "broker_deal"} and day:
                 position = optional_id(row["position_id"])
                 if position:
                     native["observed_positions"][position] = (symbol, magic, "deal_observed")
             if not day:
+                if clock.contains(when):
+                    native["unmapped"].add(symbol)
                 continue
             key = event_key(row)
             if row["kind"] == "equity" and symbol == "EURUSD":
@@ -223,6 +235,8 @@ def read_native(files, plan, clock):
                     session=("SilverBullet" if silver_session else "A" if session < 2 else "B"),
                     regime=row["regime"], side="long" if row["side"] == "1" else "short",
                     status="formation_detected", setup_id=origin, event_id=key)
+        if latest is None or clock.observed-latest > timedelta(seconds=120):
+            native["stale"].append(symbol)
     return native
 
 
@@ -383,23 +397,17 @@ def reconcile_position(mt5, row, clock, active, points, decisions=()):
 
 
 def aggregate(files, plan, mt5, account, observed, plan_sha256):
-    decisions = []
+    rows, progress = [], None
     journal_path = plan.get("_calendar_journal")
     offsets = dict(plan.get("broker_utc_offsets_minutes", {}))
     if journal_path is not None:
-        from trb1_calendar import validate_journal
-        decisions = list(validate_journal(Path(journal_path)))
-        for item in decisions:
-            if (item.get("run_id") != plan["run_id"] or item.get("demo_login") != plan["demo_login"] or
-                    item.get("server") != SERVER or item.get("approval_sha256") != plan_sha256 or
-                    item.get("policy_sha256") != plan["calendar_policy_binding_sha256"]):
-                raise CollectionError("Calendar journal does not belong to the exact approved run.")
-            day, value = item.get("broker_date"), item.get("offset_minutes")
-            if type(value) is not int:
-                raise CollectionError("Calendar journal has no verified offset for an observed broker date.")
-            if day in offsets and offsets[day] != value:
-                raise CollectionError("Conflicting broker offsets were recorded for one date.")
-            offsets[day] = value
+        from trb1_calendar import validate_journal, verified_calendar
+        rows = list(validate_journal(Path(journal_path)))
+        offsets, progress = verified_calendar(rows, plan, plan_sha256, observed)
+        latest = Path(journal_path).with_name("calendar_authorization.json")
+        if plan.get("_control_directory") and (not latest.is_file() or
+                json.loads(latest.read_bytes()) != rows[-1]):
+            raise CollectionError("Calendar head missing, truncated or inconsistent.")
     clock = Clock(utc(plan["start_utc"]), utc(plan["end_utc"]), observed, offsets)
     native = read_native(files, plan, clock)
     magics = run_magics(plan["run_id"])
@@ -408,6 +416,8 @@ def aggregate(files, plan, mt5, account, observed, plan_sha256):
     # inspect a different terminal/account than the one being reconciled.
     all_positions = mt5.positions_get()
     all_pending = mt5.orders_get()
+    if plan.get("_rehearsal") and (all_positions or all_pending or native["closes"] or native["candidate_orders"]):
+        raise CollectionError("No-send monitoring refuses exposure or history requests.")
     if all_positions is None or all_pending is None:
         raise CollectionError("Connected account exposure inventory is unavailable.")
     from trb1_forward_control import capital_margin_snapshot,verify_owned_inventory
@@ -416,7 +426,7 @@ def aggregate(files, plan, mt5, account, observed, plan_sha256):
     capital=capital_margin_snapshot(account,all_positions,all_pending,plan,plan_sha256,
                                     Path(control_directory) if control_directory else Path(files))
     open_positions = mt5.positions_get()
-    if open_positions is None:
+    if open_positions is None or open_positions != all_positions or mt5.orders_get() != all_pending:
         raise CollectionError("Live position inventory is unavailable. Reconciliation cannot establish closure.")
     active = {identifier(item.identifier) for item in open_positions}
     points = {symbol: positive(info["point"]) for symbol, info in plan.get("instrument_contracts", {}).items()
@@ -476,9 +486,20 @@ def aggregate(files, plan, mt5, account, observed, plan_sha256):
         del equity[tick]
         native["errors"][tick] = dict(timestamp_utc=tick, symbol="EURUSD", status="conflicting_account_snapshot",
                                      category="collection")
+    observed_day = clock.utc_day(observed)
+    if observed_day:
+        equity[stamp(observed)] = dict(timestamp_utc=stamp(observed),broker_date=observed_day,
+                                       equity=account.equity,balance=account.balance)
+    stopped = bool(control_directory and (Path(control_directory)/"STOP").exists())
     return dict(schema_version=1, source="headway_demo", run_id=plan["run_id"], currency=account.currency,
                 approval_sha256=plan_sha256, start_utc=stamp(clock.start), end_utc=stamp(clock.end),
-                as_of_utc=stamp(observed), broker_dates=sorted(offsets), calendar_decisions=decisions,
+                as_of_utc=stamp(observed), broker_dates=sorted(offsets), calendar_decisions=rows,
+                calendar_progress=progress, demo_login=plan["demo_login"],server=SERVER,
+                monitoring=dict(no_send=bool(plan.get("_rehearsal")), stopped=stopped,
+                                positions=len(all_positions),pending=len(all_pending),
+                                missing_sources=native["missing"],stale_symbols=native["stale"],
+                                unmapped_symbols=sorted(native["unmapped"]),
+                                missing_current_broker_date=not observed_day),
                 capital_snapshot=capital,
                 account_snapshots=list(equity.values()),
                 trades=trades, cash_deals=cash_deals, decisions=list(native["decisions"].values()),
@@ -498,21 +519,26 @@ def matching_processes(path, psutil):
 
 
 class ReadOnlyBroker:
-    reads = frozenset(("positions_get", "history_orders_get", "history_deals_get", "copy_ticks_range"))
+    reads = frozenset(("positions_get", "orders_get", "history_orders_get", "history_deals_get", "copy_ticks_range"))
 
-    def __init__(self, mt5, verify):
-        self._mt5 = mt5
+    def __init__(self, mt5, verify, common=None, no_send=False):
+        self.common = common
+        self.no_send = no_send
+        self._calls = {name:getattr(mt5,name) for name in self.reads
+                       if hasattr(mt5,name) and (not no_send or name in {"positions_get","orders_get"})}
+        self._constants = {k:getattr(mt5,k) for k in dir(mt5)
+                           if k.startswith(("DEAL_", "ORDER_STATE_", "COPY_TICKS_")) and k.isupper()}
         self._verify = verify
 
     def __getattr__(self, name):
-        if name.startswith(("DEAL_", "ORDER_STATE_", "COPY_TICKS_")) and name.isupper():
-            return getattr(self._mt5, name)
-        if name not in self.reads:
+        if name in self._constants:
+            return self._constants[name]
+        if name not in self._calls:
             raise AttributeError(name)
 
         def read(*args, **kwargs):
             self._verify()
-            result = getattr(self._mt5, name)(*args, **kwargs)
+            result = self._calls[name](*args, **kwargs)
             self._verify()
             return result
 
@@ -530,18 +556,22 @@ def connect(terminal, data, plan, mt5, psutil):
     if not mt5.initialize(path=str(executable), timeout=2500):
         raise CollectionError("Cannot attach the read-only bridge to the approved experiment terminal.")
     try:
+        common = (data.parent/"Common").resolve(strict=True)
         def verify():
             info, account = mt5.terminal_info(), mt5.account_info()
             if (not info or not account or not info.connected or account.server != SERVER or
                     account.trade_mode != mt5.ACCOUNT_TRADE_MODE_DEMO or account.login != plan["demo_login"] or
                     account.margin_mode != mt5.ACCOUNT_MARGIN_MODE_RETAIL_HEDGING or
+                    account.currency!="USD" or (plan.get("_rehearsal") and info.trade_allowed) or
+                    Path(plan["terminal_data_path"]).resolve(strict=True)!=data or
+                    Path(info.commondata_path).resolve(strict=True)!=common or
                     Path(info.path).resolve() != executable.parent or Path(info.data_path).resolve() != data or
                     matching_processes(executable, psutil) != existing):
                 raise CollectionError("The existing terminal, exact demo identity or approved data directory changed.")
             return account
 
         account = verify()
-        yield ReadOnlyBroker(mt5, verify), account
+        yield ReadOnlyBroker(mt5, verify, common, plan.get("_rehearsal",False)), account
         verify()
     finally:
         mt5.shutdown()
@@ -573,8 +603,9 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         now = datetime.now(timezone.utc)
+        now = now.replace(microsecond=now.microsecond//1000*1000)
         require_collection_date(now)  # Generic gate before opening the private plan.
-        plan, digest = approval(args.approved_plan)
+        plan, digest = monitoring_plan(args.approved_plan)
         require_collection_date(now, plan)
         if args.output.resolve() == args.approved_plan.resolve():
             raise CollectionError("The output cannot replace the approved plan.")
@@ -587,10 +618,14 @@ def main(argv=None):
         import psutil
 
         with connect(args.terminal, data, plan, mt5, psutil) as (broker, account):
-            calendar_journal = Path(terminal.commondata_path)/"Files"/"TRB1Forward"/plan["run_id"]/"calendar_journal.jsonl"
+            calendar_journal = broker.common/"Files"/("TRB1Rehearsal" if plan.get("_rehearsal") else "TRB1Forward")/plan["run_id"]/"calendar_journal.jsonl"
+            if args.output.resolve().is_relative_to(broker.common):
+                raise CollectionError("Output may not replace MT5 controls.")
             plan["_calendar_journal"] = calendar_journal
             plan["_control_directory"] = calendar_journal.parent
             dataset = aggregate(data / "MQL5" / "Files", plan, broker, account, now, digest)
+            if plan.get("_rehearsal") and (broker.positions_get() != () or broker.orders_get() != ()):
+                raise CollectionError("Read-only account changed during monitoring.")
         write_dataset(args.output, dataset)
     except (OSError, ValueError, TypeError, KeyError, OverflowError) as error:
         parser.exit(2, f"Forward collection refused: {error}\n")

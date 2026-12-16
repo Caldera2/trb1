@@ -29,7 +29,7 @@ MAX_MARGIN_UTILIZATION_PERCENT = 10.00
 MAX_EXPERIMENT_DURATION_DAYS = 180
 ELIGIBLE_BROKER_DAYS = 90
 CALENDAR_POLICY = {
-    "version": "headway-rolling-calendar-v1",
+    "version": "headway-rolling-calendar-v2",
     "eligible_broker_days": 90,
     "maximum_duration_calendar_days": 180,
     "unknown_weekdays": "counted_entries_blocked",
@@ -92,8 +92,15 @@ def validate_calendar_plan(data):
     if data.get("capital_risk_config_sha256") != risk_hash:
         raise ValueError("The capital/risk configuration hash must match the approved source.")
     start, end = utc(data["start_utc"]), utc(data["end_utc"])
-    if start.time() != datetime.min.time():
-        raise ValueError("Pin the experiment start at 00:00 UTC so the first broker day is not a partial enrollment day.")
+    run = data.get("run_id", "")
+    if run == "trb1fd-20261216T0400":
+        raise ValueError("The failed attended enrollment is permanently retired.")
+    if start.time() != datetime.min.time() or re.fullmatch(r"trb1fd-\d{8}T\d{4}", run):
+        if (start.second or start.microsecond or run != start.strftime("trb1fd-%Y%m%dT%H%M")
+                or data["start_utc"] != start.strftime("%Y-%m-%dT%H:%M:00Z")
+                or data.get("status") not in ("artifact_generation_approved", "approved")
+                or (data["status"] == "approved" and not data.get("artifact_manifest_sha256"))):
+            raise ValueError("Intraday enrollment requires the exact reviewed start, run and two-stage artifact binding.")
     if start < REPLACEMENT_HOLDOUT_END and end > REPLACEMENT_HOLDOUT_START:
         raise ValueError("The experiment window overlaps the replacement sealed holdout.")
     if (end-start != timedelta(days=MAX_EXPERIMENT_DURATION_DAYS) or
@@ -106,6 +113,8 @@ def approval(path):
     """Validate an operator-held approval record. This never supplies consent itself."""
     raw = path.read_bytes()
     data = json.loads(raw)
+    if any(k.startswith("_") for k in data) or str(data.get("run_id")).startswith("nosend-"):
+        raise ValueError("Internal identity fields and rehearsal namespaces cannot be approved.")
     if (data.get("schema_version") != 3 or data.get("status") != "approved" or
             data.get("authorize_demo_orders") is not True or data.get("authorize_outcome_access") is not True or
             data.get("exclusive_account_confirmed") is not True or data.get("server") != SERVER or
@@ -142,8 +151,21 @@ def approval(path):
         # The EA embeds the generation-plan digest. A separate final approval
         # binds the exact artifact and is still required for this supervisor to
         # issue that digest as a short-lived runtime lease.
-        data = data | {"_lease_approval_sha256": data["artifact_generation_plan_sha256"]}
+        data = data | {"_lease_approval_sha256": data["artifact_generation_plan_sha256"],
+                       "_final_approval_sha256": proof}
     return data, proof
+
+
+def runtime_identity(plan, proof):
+    """Only a validated binding maps the final record to the installed EA token."""
+    if not isinstance(proof,str) or not re.fullmatch("[0-9a-f]{64}", proof):
+        raise ValueError("Invalid final record digest.")
+    token = plan.get("_lease_approval_sha256")
+    if (not isinstance(token,str) or token != plan.get("artifact_generation_plan_sha256")
+            or not re.fullmatch("[0-9a-f]{64}", token) or token == proof
+            or plan.get("_final_approval_sha256") != proof):
+        raise ValueError("Missing or inconsistent two-stage EA identity.")
+    return token
 
 
 def _validate_prepared_candidate(data):
@@ -195,6 +217,8 @@ def _validate_artifact_activation_binding(data):
             raise ValueError("Final activation artifact bindings must be SHA-256 digests.")
     if sha256(generation_raw).hexdigest() != expected_generation:
         raise ValueError("The generation-only approval plan changed after artifact generation.")
+    if artifact_generation_candidate(generation_path)[1] != expected_generation:
+        raise ValueError("Generation authorization changed during verification.")
     if sha256(manifest_raw).hexdigest() != expected_manifest:
         raise ValueError("The build manifest differs from the exact hash receiving final approval.")
     if sha256(binary_path.read_bytes()).hexdigest() != expected_binary:
@@ -204,6 +228,7 @@ def _validate_artifact_activation_binding(data):
         raise ValueError("The detached manifest checksum does not match the reviewed manifest.")
     file_hashes = manifest.get("sha256", {})
     if (manifest.get("armed") is not False or manifest.get("runtime_activation_authorized") is not False or
+            manifest.get("approval_sha256")!=expected_generation or manifest.get("no_send_diagnostics") is not False or
             manifest.get("execution_authorized") is not True or
             manifest.get("profile") != "execution_capable_pending_final_activation" or
             manifest.get("artifact_generation_authorized") is not True or
@@ -252,6 +277,14 @@ def _validate_artifact_activation_binding(data):
             any(not isinstance(value, str) or not re.fullmatch(r"[0-9a-f]{64}", value)
                 for value in expected_presets.values())):
         raise ValueError("Final activation must approve the exact hash of each of the five symbol presets.")
+    for symbol, expected in expected_presets.items():
+        preset = manifest_path.parent/"presets"/f"{symbol}.set"
+        if not preset.is_file() or sha256(preset.read_bytes()).hexdigest()!=expected:
+            raise ValueError("Reviewed preset file missing or changed.")
+    for name in ("trb1_forward_control.py","trb1_forward_plan.py","trb1_forward_collect.py",
+                 "trb1_forward_report.py","trb1_calendar.py","trb1_notices.py"):
+        if file_hashes.get("tools/"+name)!=sha256((ROOT/"tools"/name).read_bytes()).hexdigest():
+            raise ValueError("Reviewed runtime component changed: "+name)
 
 
 def disarmed_candidate(path):
@@ -275,7 +308,8 @@ def artifact_generation_candidate(path):
     """Validate a separate generation-approved plan without order authority."""
     raw = path.read_bytes()
     data = json.loads(raw)
-    if (data.get("schema_version") != 3 or data.get("status") != "artifact_generation_approved" or
+    if (str(data.get("run_id")).startswith("nosend-") or any(k.startswith("_") for k in data) or
+            data.get("schema_version") != 3 or data.get("status") != "artifact_generation_approved" or
             data.get("authorize_demo_orders") is not False or
             data.get("authorize_outcome_access") is not False or
             data.get("exclusive_account_confirmed") is not False or data.get("server") != SERVER or
@@ -298,3 +332,14 @@ def artifact_generation_candidate(path):
         raise ValueError("The generation-only approval text hash does not match the plan.")
     _validate_prepared_candidate(data)
     return data, sha256(raw).hexdigest()
+
+def monitoring_plan(path):
+    """Read a final approval or a disarmed rehearsal. Never used by activation."""
+    if json.loads(path.read_bytes()).get("status") != "prepared_not_approved":
+        return approval(path)
+    plan, token = disarmed_candidate(path)
+    if not re.fullmatch(r"nosend-[a-f0-9]{12}",plan["run_id"]) or any(k.startswith("_") for k in plan):
+        raise ValueError("Only the reserved no-send namespace may use the rehearsal bridge.")
+    receipt = sha256(("TRB1-no-send-monitor-v1:"+token).encode()).hexdigest()
+    return plan | {"_rehearsal":True, "_lease_approval_sha256":token,
+                   "_final_approval_sha256":receipt,"artifact_generation_plan_sha256":token}, receipt

@@ -106,7 +106,7 @@ def stage(directory, library, permit=None, disarmed_plan=None, artifact_generati
     authorized = bool(permit or artifact_only)
     account_bound = bool(permit or disarmed_plan or artifact_only)
     if permit:
-        plan, key = approval(permit)
+        raise ValueError("Final approval verifies the reviewed binary in place. Do not recompile an approved artifact.")
     elif artifact_only:
         plan, key = artifact_generation_candidate(artifact_generation_plan)
     elif disarmed_plan:
@@ -162,7 +162,7 @@ def stage(directory, library, permit=None, disarmed_plan=None, artifact_generati
     shutil.copy2(ROOT/"forward_demo/TRB1_Forward.mqh",directory)
     declarations = ("datetime FDHistoryStart();\n"
                     "bool FDReserveMargin(const double margin,const ulong setup);\n"
-                    "void FDClearMarginReserve();\n"
+                    "void FDClearMarginReserve(const ulong setup);\n"
                     "input bool InpForwardEnabled=false;\n"
                     "bool FDAccount();\nbool FDInit();\nvoid FDRelease();\nbool FDOwnedPosition();\n"
                     "string FDEntryGate();\nbool FDWrite(const string kind,const string status,const int model=-1,"
@@ -182,7 +182,23 @@ def stage(directory, library, permit=None, disarmed_plan=None, artifact_generati
     source=changed(source,"HistorySelect(0,now)","HistorySelect(FDHistoryStart(),now)")
     source=changed(source,"   if(!always && InpVerbosity<1) return;",
                    '   FDWrite("error",code+"_"+cause,-1,-1,0,-1,0,position);\n   if(!always && InpVerbosity<1) return;')
+    rehearsal = bool(disarmed_plan and re.fullmatch(r"nosend-[a-f0-9]{12}",run))
+    if run.startswith("nosend-") and not rehearsal:
+        raise ValueError("Reserved hard-disarmed diagnostics namespace.")
+    if rehearsal:
+        # No event can enter strategy, execution, management or history paths.
+        # Use the native FDInit input/warmup guard, journal and clock transport.
+        namespace = source[source.index("   string identity=AccountInfoString",source.index("int OnInit()")):
+                           source.index('   g_objects="ORB_',source.index("int OnInit()"))]
+        for handler in ("OnInit","OnTick","OnDeinit","OnTradeTransaction"):
+            source=changed(source," "+handler+"("," Inert"+handler+"(")
+        source += "\n"
+        monitor=(ROOT/"forward_demo/TRB1_NoSend.mqh").read_text(encoding="utf-8")
+        (directory/"TRB1_NoSend.mqh").write_text(monitor.replace("// IDENTITY",namespace),encoding="utf-8")
     target.write_text(declarations+source+'\n#include "TRB1_ForwardSettings.mqh"\n#include "TRB1_Forward.mqh"\n',encoding="utf-8")
+    if rehearsal:
+        with target.open("a",encoding="utf-8") as output:
+            output.write('\n#include "TRB1_NoSend.mqh"\n')
     source_path.unlink()
     adapter = directory/"TRB1_Forward.mqh"
     patch(adapter, "input bool InpForwardEnabled=false;\n", "")
@@ -193,6 +209,9 @@ def stage(directory, library, permit=None, disarmed_plan=None, artifact_generati
           '   if(_Symbol=="EURUSD" && !FDWrite("equity","startup_snapshot")) return false;')
     patch(adapter, "const string kind,const string status,const int model=-1,const int regime=-1,\n             const int side=0,const int session=-1,const datetime origin=0,const ulong position=0)",
           "const string kind,const string status,const int model,const int regime,\n             const int side,const int session,const datetime origin,const ulong position)")
+    if rehearsal:
+        patch(adapter,'return "TRB1Forward', 'return "TRB1Rehearsal')
+        patch(adapter,'void OnTimer()', 'void InertTimer()')
     engine=directory/"ORB_V3_Execution.mqh"
     body=engine.read_text(encoding="utf-8")
     start=body.index("bool V3TradeAllowed()\n{")
@@ -204,8 +223,10 @@ def stage(directory, library, permit=None, disarmed_plan=None, artifact_generati
           "   Session routed_session=V42ExecutionSession(s,now);\n"
           "   if(forward_gate!=\"\") return forward_gate;\n"
           "   if(s.stop<=0 || s.target<=0 || s.direction*(s.entry-s.stop)<=0 || s.direction*(s.target-s.entry)<=0) return \"forward_missing_protection\";")
+    patch(engine,"   return FileSeek(g_v3_journal,0,SEEK_END);",
+          "   FileFlush(g_v3_journal);\n   return FileSeek(g_v3_journal,0,SEEK_END);")
     patch(engine,'GlobalVariableDel(Key("V3Setup"));',
-          'GlobalVariableDel(Key("V3Setup")); GlobalVariableSet(g_v3_account+"ForwardMarginReserve",0); FDClearMarginReserve();')
+          'FDClearMarginReserve((ulong)Saved("V3Setup")); GlobalVariableDel(Key("V3Setup")); GlobalVariableSet(g_v3_account+"ForwardMarginReserve",0);')
     patch(engine,'if(V3Save(Key("VO"+(string)order),(double)s.id)) V3ClearIntent();',
           'V3Save(Key("VO"+(string)order),(double)s.id); // Keep reservation until broker order/history reconciliation')
     patch(engine,
@@ -366,7 +387,7 @@ def stage(directory, library, permit=None, disarmed_plan=None, artifact_generati
           "   if(!V3Save(g_v3_account+\"ForwardMarginReserve\",margin)) return \"durable_margin_reservation_unavailable\";\n"
           "   GlobalVariablesFlush();\n"
           "   if(!FDReserveMargin(margin,s.id)) { V3Save(g_v3_account+\"ForwardMarginReserve\",0); GlobalVariablesFlush(); return \"durable_margin_reservation_unavailable\"; }\n"
-          "   if(!V3BeginIntent(s.id)) { V3Save(g_v3_account+\"ForwardMarginReserve\",0); FDClearMarginReserve(); GlobalVariablesFlush(); return \"durable_state_unavailable\"; }")
+          "   if(!V3BeginIntent(s.id)) { V3Save(g_v3_account+\"ForwardMarginReserve\",0); FDClearMarginReserve(s.id); GlobalVariablesFlush(); return \"durable_state_unavailable\"; }")
     patch(engine,"   uint code=g_trade.ResultRetcode();\n   ulong order=g_trade.ResultOrder();",
           "   uint code=g_trade.ResultRetcode();\n   FDWrite(\"broker\",(string)code,s.model,s.regime,s.direction,s.session_id,s.origin);\n   ulong order=g_trade.ResultOrder();")
     patch(directory/"ORB_V3.mqh","      V3SessionLevels(signals[i].session,levels);",
@@ -412,7 +433,7 @@ def stage(directory, library, permit=None, disarmed_plan=None, artifact_generati
                ("approved plan; supervisor lease still required" if authorized else
                 ("account-bound candidate; no order authority" if account_bound else "review-only; disarmed")))
         p.write_text(f"; TRB1 V4.2 experimental demo, {state}\n"+"\n".join(f"{k}={v}" for k,v in values.items())+"\n",encoding="utf-8")
-    manifest=dict(strategy_baseline=STRATEGY,engineering_baseline=ENGINE,documentation_baseline=HANDOVER,
+    manifest=dict(no_send_diagnostics=rehearsal,strategy_baseline=STRATEGY,engineering_baseline=ENGINE,documentation_baseline=HANDOVER,
                   run_id=run,profile=("execution_capable_pending_final_activation" if artifact_only else
                                      ("approved_account_bound_pending_lease" if authorized else
                                       ("account_bound_disarmed_candidate" if account_bound else "review_only"))),
@@ -500,7 +521,7 @@ def main():
     for relative in (
             "tools/trb1_forward_control.py", "tools/trb1_forward_collect.py",
             "tools/trb1_forward_report.py", "tools/trb1_forward_plan.py",
-            "tools/trb1_calendar.py", "tools/trb1_capital.py",
+            "tools/trb1_calendar.py", "tools/trb1_notices.py", "tools/trb1_capital.py",
              "tools/run_trb1_v3.py", "tools/run_trb1_forward_capital_fixture.py",
             "tools/trb1_forward_daily.ps1",
             "checks/forward_demo/CAPITAL_RISK_CONFIG.json",
